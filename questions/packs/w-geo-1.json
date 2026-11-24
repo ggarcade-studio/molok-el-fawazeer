@@ -1,0 +1,1857 @@
+{
+  "pack": "w-geo-1",
+  "about": "World geography: capitals, continents, mountains, rivers, oceans, deserts and famous landmarks.",
+  "questions": [
+    {
+      "id": "w-geo-1-001",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة تركيا؟",
+        "en": "What is the capital of Turkey?"
+      },
+      "a": {
+        "ar": "أنقرة",
+        "en": "Ankara"
+      },
+      "x": [
+        {
+          "ar": "إسطنبول",
+          "en": "Istanbul"
+        },
+        {
+          "ar": "إزمير",
+          "en": "Izmir"
+        },
+        {
+          "ar": "بورصة",
+          "en": "Bursa"
+        }
+      ],
+      "note": {
+        "ar": "إسطنبول أكبر مدينة، بس العاصمة أنقرة.",
+        "en": "Istanbul is the largest city, but the capital is Ankara."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Turkey",
+          "ev": [
+            "capital Ankara",
+            "largest city Istanbul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-002",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة البرازيل؟",
+        "en": "What is the capital of Brazil?"
+      },
+      "a": {
+        "ar": "برازيليا",
+        "en": "Brasília"
+      },
+      "x": [
+        {
+          "ar": "ريو دي جانيرو",
+          "en": "Rio de Janeiro"
+        },
+        {
+          "ar": "ساو باولو",
+          "en": "São Paulo"
+        },
+        {
+          "ar": "سلفادور",
+          "en": "Salvador"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brazil",
+          "ev": [
+            "capital Brasília",
+            "largest city São Paulo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-003",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة كندا؟",
+        "en": "What is the capital of Canada?"
+      },
+      "a": {
+        "ar": "أوتاوا",
+        "en": "Ottawa"
+      },
+      "x": [
+        {
+          "ar": "تورونتو",
+          "en": "Toronto"
+        },
+        {
+          "ar": "فانكوفر",
+          "en": "Vancouver"
+        },
+        {
+          "ar": "مونتريال",
+          "en": "Montreal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Canada",
+          "ev": [
+            "Ottawa",
+            "Toronto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-005",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة هي العاصمة التنفيذية لجنوب أفريقيا؟",
+        "en": "Which city is South Africa's executive capital?"
+      },
+      "a": {
+        "ar": "بريتوريا",
+        "en": "Pretoria"
+      },
+      "x": [
+        {
+          "ar": "كيب تاون",
+          "en": "Cape Town"
+        },
+        {
+          "ar": "جوهانسبرج",
+          "en": "Johannesburg"
+        },
+        {
+          "ar": "دوربان",
+          "en": "Durban"
+        }
+      ],
+      "note": {
+        "ar": "عندها 3 عواصم: بريتوريا تنفيذية، كيب تاون تشريعية، بلومفونتين قضائية.",
+        "en": "It has three capitals: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "South Africa",
+          "ev": [
+            "Pretoria",
+            "Cape Town",
+            "Bloemfontein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-006",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أكبر دولة في العالم من حيث المساحة؟",
+        "en": "Which is the largest country in the world by area?"
+      },
+      "a": {
+        "ar": "روسيا",
+        "en": "Russia"
+      },
+      "x": [
+        {
+          "ar": "كندا",
+          "en": "Canada"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "الولايات المتحدة",
+          "en": "The United States"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Russia",
+          "ev": [
+            "Russia",
+            "largest country in the world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-007",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أصغر دولة في العالم؟",
+        "en": "Which is the smallest country in the world?"
+      },
+      "a": {
+        "ar": "الفاتيكان",
+        "en": "Vatican City"
+      },
+      "x": [
+        {
+          "ar": "موناكو",
+          "en": "Monaco"
+        },
+        {
+          "ar": "سان مارينو",
+          "en": "San Marino"
+        },
+        {
+          "ar": "ليختنشتاين",
+          "en": "Liechtenstein"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vatican City",
+          "ev": [
+            "Vatican City",
+            "smallest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-008",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أعلى جبل في العالم فوق مستوى سطح البحر؟",
+        "en": "What is the highest mountain in the world above sea level?"
+      },
+      "a": {
+        "ar": "إفرست",
+        "en": "Mount Everest"
+      },
+      "x": [
+        {
+          "ar": "كيه 2",
+          "en": "K2"
+        },
+        {
+          "ar": "كليمنجارو",
+          "en": "Kilimanjaro"
+        },
+        {
+          "ar": "مون بلان",
+          "en": "Mont Blanc"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Everest",
+          "ev": [
+            "Everest",
+            "Earth's highest mountain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-009",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جبل تاني أعلى جبل في العالم؟",
+        "en": "Which mountain is the second highest on Earth?"
+      },
+      "a": {
+        "ar": "كيه 2",
+        "en": "K2"
+      },
+      "x": [
+        {
+          "ar": "كانشينجونجا",
+          "en": "Kangchenjunga"
+        },
+        {
+          "ar": "أكونكاجوا",
+          "en": "Aconcagua"
+        },
+        {
+          "ar": "دينالي",
+          "en": "Denali"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "K2",
+          "ev": [
+            "K2",
+            "second-highest mountain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-010",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهر بيصب أكبر كمية مياه في العالم؟",
+        "en": "Which river carries the largest volume of water in the world?"
+      },
+      "a": {
+        "ar": "الأمازون",
+        "en": "Amazon River"
+      },
+      "x": [
+        {
+          "ar": "النيل",
+          "en": "Nile River"
+        },
+        {
+          "ar": "اليانجتسي",
+          "en": "Yangtze River"
+        },
+        {
+          "ar": "المسيسيبي",
+          "en": "Mississippi River"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amazon River",
+          "ev": [
+            "Amazon River",
+            "largest river in the world by discharge volume of water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-011",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر صحرا حارة في العالم؟",
+        "en": "What is the largest hot desert in the world?"
+      },
+      "a": {
+        "ar": "الصحرا الكبرى",
+        "en": "The Sahara"
+      },
+      "x": [
+        {
+          "ar": "صحرا كالاهاري",
+          "en": "The Kalahari"
+        },
+        {
+          "ar": "صحرا جوبي",
+          "en": "The Gobi"
+        },
+        {
+          "ar": "صحرا أتاكاما",
+          "en": "The Atacama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sahara",
+          "ev": [
+            "Sahara",
+            "largest hot desert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-012",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر محيط في العالم؟",
+        "en": "What is the largest ocean in the world?"
+      },
+      "a": {
+        "ar": "المحيط الهادي",
+        "en": "The Pacific Ocean"
+      },
+      "x": [
+        {
+          "ar": "المحيط الأطلسي",
+          "en": "The Atlantic Ocean"
+        },
+        {
+          "ar": "المحيط الهندي",
+          "en": "The Indian Ocean"
+        },
+        {
+          "ar": "المحيط المتجمد الشمالي",
+          "en": "The Arctic Ocean"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pacific Ocean",
+          "ev": [
+            "Pacific Ocean",
+            "largest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-013",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "تاج محل موجود في أنهي مدينة هندية؟",
+        "en": "In which Indian city is the Taj Mahal?"
+      },
+      "a": {
+        "ar": "أجرا",
+        "en": "Agra"
+      },
+      "x": [
+        {
+          "ar": "دلهي",
+          "en": "Delhi"
+        },
+        {
+          "ar": "مومباي",
+          "en": "Mumbai"
+        },
+        {
+          "ar": "جايبور",
+          "en": "Jaipur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Taj Mahal",
+          "ev": [
+            "Taj Mahal",
+            "marble mausoleum in Agra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-014",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ماتشو بيتشو، مدينة الإنكا القديمة، في أنهي دولة؟",
+        "en": "Machu Picchu, the ancient Inca city, is in which country?"
+      },
+      "a": {
+        "ar": "بيرو",
+        "en": "Peru"
+      },
+      "x": [
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        },
+        {
+          "ar": "تشيلي",
+          "en": "Chile"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "Inca citadel in Peru",
+            "15th century"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-015",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عملة سويسرا؟",
+        "en": "What is the currency of Switzerland?"
+      },
+      "a": {
+        "ar": "الفرنك السويسري",
+        "en": "The Swiss franc"
+      },
+      "x": [
+        {
+          "ar": "اليورو",
+          "en": "The euro"
+        },
+        {
+          "ar": "الكرونة",
+          "en": "The krone"
+        },
+        {
+          "ar": "الجنيه الإسترليني",
+          "en": "The pound sterling"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Switzerland",
+          "ev": [
+            "Swiss franc",
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-016",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة بتتوصف إنها أكبر دولة أرخبيلية (جزر كتير) في العالم؟",
+        "en": "Which country is described as the world's largest archipelagic state, made of thousands of islands?"
+      },
+      "a": {
+        "ar": "إندونيسيا",
+        "en": "Indonesia"
+      },
+      "x": [
+        {
+          "ar": "الفلبين",
+          "en": "The Philippines"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "ماليزيا",
+          "en": "Malaysia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Indonesia",
+          "ev": [
+            "Indonesia",
+            "world's largest archipelagic state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-017",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أعلى جبل في أفريقيا؟",
+        "en": "What is the highest mountain in Africa?"
+      },
+      "a": {
+        "ar": "كليمنجارو",
+        "en": "Kilimanjaro"
+      },
+      "x": [
+        {
+          "ar": "جبل كينيا",
+          "en": "Mount Kenya"
+        },
+        {
+          "ar": "جبل ستانلي",
+          "en": "Mount Stanley"
+        },
+        {
+          "ar": "جبل توبقال",
+          "en": "Toubkal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Kilimanjaro",
+          "ev": [
+            "Kilimanjaro",
+            "dormant stratovolcano in Tanzania",
+            "highest mountain in Africa",
+            "5895 m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-018",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "جرينلاند أكبر جزيرة في العالم.",
+        "en": "Greenland is the largest island in the world."
+      },
+      "a": true,
+      "note": {
+        "ar": "وهي تابعة لمملكة الدنمارك.",
+        "en": "It belongs to the Kingdom of Denmark."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Greenland",
+          "ev": [
+            "world's largest island",
+            "Greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-019",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "إسطنبول مدينة على قارتين: أوروبا وآسيا.",
+        "en": "Istanbul is a city on two continents, Europe and Asia."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Istanbul",
+          "ev": [
+            "transcontinental",
+            "Europe",
+            "Asia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-020",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "قمة إفرست على الحدود بين نيبال والصين.",
+        "en": "Mount Everest lies on the border between Nepal and China."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Everest",
+          "ev": [
+            "China Nepal border",
+            "Himalayas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-021",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "منغوليا ليها ساحل على البحر.",
+        "en": "Mongolia has a sea coast."
+      },
+      "a": false,
+      "note": {
+        "ar": "منغوليا دولة حبيسة؛ ما فيهاش أي ساحل.",
+        "en": "Mongolia is landlocked; it has no coastline."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mongolia",
+          "ev": [
+            "Mongolia",
+            "landlocked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-022",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "كازاخستان أكبر دولة حبيسة في العالم (من غير ساحل).",
+        "en": "Kazakhstan is the largest landlocked country in the world."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kazakhstan",
+          "ev": [
+            "Kazakhstan",
+            "largest landlocked country"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-023",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "ارتفاع قمة إفرست كام متر تقريبًا؟",
+        "en": "About how high is Mount Everest, in metres?"
+      },
+      "a": 8848,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Everest",
+          "ev": [
+            "8848 m",
+            "Everest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-024",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "برج إيفل اتبنى في أنهي سنة؟",
+        "en": "In what year was the Eiffel Tower completed?"
+      },
+      "a": 1889,
+      "note": {
+        "ar": "اتبنى لمعرض باريس العالمي.",
+        "en": "It was built for the Paris World's Fair."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eiffel Tower",
+          "ev": [
+            "1889",
+            "World's Fair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-025",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "ماتشو بيتشو ارتفاعها كام متر فوق سطح البحر؟",
+        "en": "How high above sea level is Machu Picchu, in metres?"
+      },
+      "a": 2430,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "2,430",
+            "Machu Picchu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-026",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "تمثال الحرية اتفتتح في أنهي سنة؟",
+        "en": "In what year was the Statue of Liberty dedicated?"
+      },
+      "a": 1886,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Statue of Liberty",
+          "ev": [
+            "1886",
+            "dedicated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-027",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدول دي من الأكبر للأصغر مساحة.",
+        "en": "Put these countries in order of area, largest first."
+      },
+      "items": [
+        {
+          "ar": "روسيا",
+          "en": "Russia",
+          "v": "17,098,246"
+        },
+        {
+          "ar": "كندا",
+          "en": "Canada",
+          "v": "9,984,670"
+        },
+        {
+          "ar": "الهند",
+          "en": "India",
+          "v": "3,287,263"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy",
+          "v": "301,340"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Russia",
+          "ev": [
+            "17,098,246",
+            "Russia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Canada",
+          "ev": [
+            "9,984,670",
+            "Canada"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "India",
+          "ev": [
+            "3,287,263",
+            "India"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Italy",
+          "ev": [
+            "301,340",
+            "Italy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-028",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الجبال دي من الأقصر للأعلى.",
+        "en": "Put these mountains in order of height, lowest first."
+      },
+      "items": [
+        {
+          "ar": "مون بلان",
+          "en": "Mont Blanc",
+          "v": "4,806 m"
+        },
+        {
+          "ar": "كليمنجارو",
+          "en": "Kilimanjaro",
+          "v": "5,895 m"
+        },
+        {
+          "ar": "أكونكاجوا",
+          "en": "Aconcagua",
+          "v": "6,967 m"
+        },
+        {
+          "ar": "إفرست",
+          "en": "Everest",
+          "v": "8,848 m"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mont Blanc",
+          "ev": [
+            "4,806",
+            "Mont"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mount Kilimanjaro",
+          "ev": [
+            "Kilimanjaro",
+            "5895 m above sea level"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aconcagua",
+          "ev": [
+            "6967.15 m",
+            "Aconcagua"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mount Everest",
+          "ev": [
+            "8848 m",
+            "Mount"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-029",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المحيطات دي من الأكبر للأصغر.",
+        "en": "Put these oceans in order of size, largest first."
+      },
+      "items": [
+        {
+          "ar": "الهادي",
+          "en": "Pacific",
+          "v": "165,250,000"
+        },
+        {
+          "ar": "الأطلسي",
+          "en": "Atlantic",
+          "v": "85,133,000"
+        },
+        {
+          "ar": "الهندي",
+          "en": "Indian",
+          "v": "70,560,000"
+        },
+        {
+          "ar": "المتجمد الشمالي",
+          "en": "Arctic",
+          "v": "14,060,000"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pacific Ocean",
+          "ev": [
+            "165250000 km2",
+            "Pacific"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Atlantic Ocean",
+          "ev": [
+            "85133000 km2",
+            "Atlantic"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Indian Ocean",
+          "ev": [
+            "70560000 km2",
+            "Indian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arctic Ocean",
+          "ev": [
+            "14060000 km2",
+            "Arctic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-030",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المعالم دي من الأقدم للأحدث.",
+        "en": "Put these landmarks in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "ماتشو بيتشو",
+          "en": "Machu Picchu",
+          "v": "c. 1450"
+        },
+        {
+          "ar": "تاج محل",
+          "en": "Taj Mahal",
+          "v": "1653"
+        },
+        {
+          "ar": "تمثال الحرية",
+          "en": "Statue of Liberty",
+          "v": "1886"
+        },
+        {
+          "ar": "دار أوبرا سيدني",
+          "en": "Sydney Opera House",
+          "v": "1973"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "Machu Picchu",
+            "built around 1450"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taj Mahal",
+          "ev": [
+            "1653",
+            "Taj"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Statue of Liberty",
+          "ev": [
+            "dedicated",
+            "October 28 1886"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sydney Opera House",
+          "ev": [
+            "1973",
+            "Sydney"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-031",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي دولة فيهم عندها ساحل على البحر؟",
+        "en": "Which of these countries is not landlocked?"
+      },
+      "a": {
+        "ar": "البرتغال",
+        "en": "Portugal"
+      },
+      "x": [
+        {
+          "ar": "النمسا",
+          "en": "Austria"
+        },
+        {
+          "ar": "بوليفيا",
+          "en": "Bolivia"
+        },
+        {
+          "ar": "نيبال",
+          "en": "Nepal"
+        }
+      ],
+      "why": {
+        "ar": "النمسا وبوليفيا ونيبال من غير ساحل؛ البرتغال على المحيط الأطلسي.",
+        "en": "Austria, Bolivia and Nepal have no coast; Portugal is on the Atlantic."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Austria",
+          "ev": [
+            "Austria",
+            "landlocked country in central Europe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bolivia",
+          "ev": [
+            "Bolivia",
+            "landlocked country located in central South America"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nepal",
+          "ev": [
+            "Nepal",
+            "landlocked country in South Asia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Portugal",
+          "ev": [
+            "bordered by Spain to the north and east",
+            "Madeira and the Azores in the Atlantic Ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-032",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي دولة فيهم مش جزيرة؟",
+        "en": "Which of these is not an island country?"
+      },
+      "a": {
+        "ar": "بولندا",
+        "en": "Poland"
+      },
+      "x": [
+        {
+          "ar": "كوبا",
+          "en": "Cuba"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "نيوزيلندا",
+          "en": "New Zealand"
+        }
+      ],
+      "why": {
+        "ar": "كوبا واليابان ونيوزيلندا دول جزر؛ بولندا على اليابسة في أوروبا.",
+        "en": "Cuba, Japan and New Zealand are islands; Poland is on mainland Europe."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cuba",
+          "ev": [
+            "Cuba",
+            "island country in the Caribbean"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Japan",
+          "ev": [
+            "island country",
+            "Japan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "New Zealand",
+          "ev": [
+            "New Zealand",
+            "island country in the southwestern Pacific Ocean"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Poland",
+          "ev": [
+            "Poland",
+            "country in Central Europe",
+            "Baltic Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-033",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي دولة فيهم مش في أمريكا الجنوبية؟",
+        "en": "Which of these countries is not in South America?"
+      },
+      "a": {
+        "ar": "المكسيك",
+        "en": "Mexico"
+      },
+      "x": [
+        {
+          "ar": "بيرو",
+          "en": "Peru"
+        },
+        {
+          "ar": "تشيلي",
+          "en": "Chile"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        }
+      ],
+      "why": {
+        "ar": "المكسيك في أمريكا الشمالية.",
+        "en": "Mexico is in North America."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mexico",
+          "ev": [
+            "Mexico",
+            "country in North America"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Peru",
+          "ev": [
+            "Peru",
+            "country in western South America"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Chile",
+          "ev": [
+            "Chile",
+            "country in South America"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Colombia",
+          "ev": [
+            "Colombia",
+            "country located in South America"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-034",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد فيهم مش صحرا؟",
+        "en": "Which of these is not a desert?"
+      },
+      "a": {
+        "ar": "الأمازون",
+        "en": "The Amazon"
+      },
+      "x": [
+        {
+          "ar": "جوبي",
+          "en": "The Gobi"
+        },
+        {
+          "ar": "كالاهاري",
+          "en": "The Kalahari"
+        },
+        {
+          "ar": "أتاكاما",
+          "en": "The Atacama"
+        }
+      ],
+      "why": {
+        "ar": "الأمازون غابة مطيرة؛ الباقي صحاري.",
+        "en": "The Amazon is a rainforest; the others are deserts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amazon rainforest",
+          "ev": [
+            "Amazon rainforest",
+            "tropical rainforest in the Amazon biome"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gobi Desert",
+          "ev": [
+            "Gobi Desert",
+            "desert in East Asia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kalahari Desert",
+          "ev": [
+            "Kalahari Desert",
+            "semiarid sandy savanna in southern Africa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Atacama Desert",
+          "ev": [
+            "Atacama Desert",
+            "desert plateau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-035",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد فيهم مش دولة مستقلة؟",
+        "en": "Which of these is not an independent country?"
+      },
+      "a": {
+        "ar": "جبل طارق",
+        "en": "Gibraltar"
+      },
+      "x": [
+        {
+          "ar": "موناكو",
+          "en": "Monaco"
+        },
+        {
+          "ar": "أندورا",
+          "en": "Andorra"
+        },
+        {
+          "ar": "ليختنشتاين",
+          "en": "Liechtenstein"
+        }
+      ],
+      "why": {
+        "ar": "جبل طارق إقليم بريطاني ما وراء البحار.",
+        "en": "Gibraltar is a British Overseas Territory."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gibraltar",
+          "ev": [
+            "British Overseas Territory",
+            "Gibraltar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Monaco",
+          "ev": [
+            "sovereign city-state",
+            "Monaco"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Andorra",
+          "ev": [
+            "Andorra",
+            "microstate in southern Europe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Liechtenstein",
+          "ev": [
+            "Liechtenstein",
+            "microstate in central Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-036",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتبنيت علشان معرض عالمي.",
+          "en": "I was built for a world's fair."
+        },
+        {
+          "ar": "الهيكل بتاعي حديد مشغول على شكل شبكة.",
+          "en": "My frame is a lattice of wrought iron."
+        },
+        {
+          "ar": "شركة مهندس فرنسي هي اللي صممتني وبنتني، واتسميت باسمه.",
+          "en": "A French engineer's company designed and built me, and I carry his name."
+        },
+        {
+          "ar": "واقف في باريس على ميدان المريخ (شان دو مارس).",
+          "en": "I stand in Paris on the Champ de Mars."
+        }
+      ],
+      "a": {
+        "ar": "برج إيفل",
+        "en": "The Eiffel Tower"
+      },
+      "x": [
+        {
+          "ar": "برج بيزا المائل",
+          "en": "The Leaning Tower of Pisa"
+        },
+        {
+          "ar": "بيج بن",
+          "en": "Big Ben"
+        },
+        {
+          "ar": "بوابة براندنبورج",
+          "en": "The Brandenburg Gate"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eiffel Tower",
+          "ev": [
+            "lattice tower",
+            "Champ de Mars",
+            "Gustave Eiffel",
+            "wrought iron"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-037",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا بصب أكبر كمية مياه في العالم.",
+          "en": "I carry more water than any other river on Earth."
+        },
+        {
+          "ar": "بعدّي على أكتر من دولة، وأغلبي في البرازيل.",
+          "en": "I cross several countries, mostly Brazil."
+        },
+        {
+          "ar": "حواليا أكبر غابة مطيرة في العالم.",
+          "en": "Around me lies the biggest rainforest on Earth."
+        },
+        {
+          "ar": "بصب في المحيط الأطلسي.",
+          "en": "I flow into the Atlantic Ocean."
+        }
+      ],
+      "a": {
+        "ar": "نهر الأمازون",
+        "en": "The Amazon River"
+      },
+      "x": [
+        {
+          "ar": "نهر النيل",
+          "en": "The Nile"
+        },
+        {
+          "ar": "نهر المسيسيبي",
+          "en": "The Mississippi"
+        },
+        {
+          "ar": "نهر الراين",
+          "en": "The Rhine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amazon River",
+          "ev": [
+            "in South America",
+            "largest river in the world by discharge volume of water"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Amazon River",
+          "ev": [
+            "Atlantic Ocean",
+            "Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-038",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بدأوا يبنوني من حوالي القرن السابع قبل الميلاد.",
+          "en": "Work on me began in the 7th century BC."
+        },
+        {
+          "ar": "طولي آلاف الكيلومترات.",
+          "en": "I run for thousands of kilometres."
+        },
+        {
+          "ar": "اتبنيت علشان أحمي الحدود الشمالية لإمبراطورية.",
+          "en": "I was built to protect the northern borders of an empire."
+        },
+        {
+          "ar": "أشهر سور في الصين.",
+          "en": "I am the most famous wall in China."
+        }
+      ],
+      "a": {
+        "ar": "سور الصين العظيم",
+        "en": "The Great Wall of China"
+      },
+      "x": [
+        {
+          "ar": "سور هادريان",
+          "en": "Hadrian's Wall"
+        },
+        {
+          "ar": "سور برلين",
+          "en": "The Berlin Wall"
+        },
+        {
+          "ar": "سور المدينة المحرمة",
+          "en": "The Forbidden City wall"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Wall of China",
+          "ev": [
+            "first walls date to the 7th century BC",
+            "northern borders",
+            "protection against Eurasian nomads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-039",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا فوق في جبال الأنديز.",
+          "en": "I sit high in the Andes."
+        },
+        {
+          "ar": "شعب الإنكا بناني في القرن الخامس عشر.",
+          "en": "The Inca built me in the 15th century."
+        },
+        {
+          "ar": "فضلت مهجورة قرون لحد ما اتعرفت للعالم سنة 1911.",
+          "en": "I lay abandoned for centuries until the world learned of me in 1911."
+        },
+        {
+          "ar": "قريبة من مدينة كوزكو في بيرو.",
+          "en": "I am near Cusco in Peru."
+        }
+      ],
+      "a": {
+        "ar": "ماتشو بيتشو",
+        "en": "Machu Picchu"
+      },
+      "x": [
+        {
+          "ar": "شيتشن إيتزا",
+          "en": "Chichen Itza"
+        },
+        {
+          "ar": "تياواناكو",
+          "en": "Tiwanaku"
+        },
+        {
+          "ar": "بترا",
+          "en": "Petra"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "15th century",
+            "Inca citadel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "international attention in 1911",
+            "Hiram Bingham"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Machu Picchu",
+          "ev": [
+            "urubamba cusco peru",
+            "region andes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-040",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المقولة: «كل الطرق بتودي إلى ___»",
+        "en": "Finish the saying: \"All roads lead to ___\""
+      },
+      "a": {
+        "ar": "روما",
+        "en": "Rome"
+      },
+      "x": [
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "أثينا",
+          "en": "Athens"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "All roads lead to Rome",
+          "ev": [
+            "All roads lead to Rome",
+            "All"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-041",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "القصيدة المكتوبة على قاعدة تمثال الحرية اسمها «The New ___»",
+        "en": "The poem on the Statue of Liberty's pedestal is called \"The New ___\""
+      },
+      "a": {
+        "ar": "كولوسوس",
+        "en": "Colossus"
+      },
+      "x": [
+        {
+          "ar": "كولوسيوم",
+          "en": "Coliseum"
+        },
+        {
+          "ar": "فريدوم",
+          "en": "Freedom"
+        },
+        {
+          "ar": "هورايزن",
+          "en": "Horizon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Statue of Liberty",
+          "ev": [
+            "The New Colossus",
+            "Statue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-042",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "اليابان بتتسمى «أرض الـ___ المشرقة»",
+        "en": "Japan is nicknamed \"the Land of the Rising ___\""
+      },
+      "a": {
+        "ar": "شمس",
+        "en": "Sun"
+      },
+      "x": [
+        {
+          "ar": "قمر",
+          "en": "Moon"
+        },
+        {
+          "ar": "نجم",
+          "en": "Star"
+        },
+        {
+          "ar": "زهرة",
+          "en": "Flower"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Japan",
+          "ev": [
+            "Land of the Rising Sun",
+            "Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-043",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🕛🗼",
+      "q": {
+        "ar": "فيلم إيه ده؟ (اسمه فيه اسم مدينة)",
+        "en": "Which film is this? (Its title names a city.)"
+      },
+      "a": {
+        "ar": "منتصف الليل في باريس",
+        "en": "Midnight in Paris"
+      },
+      "x": [
+        {
+          "ar": "أمريكي في باريس",
+          "en": "An American in Paris"
+        },
+        {
+          "ar": "باريس، تكساس",
+          "en": "Paris, Texas"
+        },
+        {
+          "ar": "أميلي",
+          "en": "Amélie"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Midnight in Paris",
+          "ev": [
+            "Midnight in Paris",
+            "2011 film by Woody Allen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-1-044",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦁🦓🦒🏝️",
+      "q": {
+        "ar": "فيلم كرتون من 2005 إيه ده؟",
+        "en": "Which animated film from 2005 is this?"
+      },
+      "a": {
+        "ar": "مدغشقر",
+        "en": "Madagascar"
+      },
+      "x": [
+        {
+          "ar": "عصر الجليد",
+          "en": "Ice Age"
+        },
+        {
+          "ar": "زوتوبيا",
+          "en": "Zootopia"
+        },
+        {
+          "ar": "كونغ فو باندا",
+          "en": "Kung Fu Panda"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Madagascar (2005 film)",
+          "ev": [
+            "Madagascar",
+            "2005 film by Eric Darnell and Tom McGrath"
+          ]
+        }
+      ]
+    }
+  ]
+}

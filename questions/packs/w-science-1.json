@@ -1,0 +1,1735 @@
+{
+  "pack": "w-science-1",
+  "about": "Science and nature: planets, space, scientists, elements, the body, animals and the Earth.",
+  "questions": [
+    {
+      "id": "w-science-1-001",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أكبر كوكب في المجموعة الشمسية هو أنهي كوكب؟",
+        "en": "Which is the largest planet in the Solar System?"
+      },
+      "a": {
+        "ar": "المشتري",
+        "en": "Jupiter"
+      },
+      "x": [
+        {
+          "ar": "زحل",
+          "en": "Saturn"
+        },
+        {
+          "ar": "نبتون",
+          "en": "Neptune"
+        },
+        {
+          "ar": "أورانوس",
+          "en": "Uranus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jupiter",
+          "ev": [
+            "Jupiter",
+            "fifth planet from the Sun",
+            "largest in the Solar System"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-002",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي كوكب بيتقال عليه «الكوكب الأحمر»؟",
+        "en": "Which planet is nicknamed the Red Planet?"
+      },
+      "a": {
+        "ar": "المريخ",
+        "en": "Mars"
+      },
+      "x": [
+        {
+          "ar": "عطارد",
+          "en": "Mercury"
+        },
+        {
+          "ar": "الزهرة",
+          "en": "Venus"
+        },
+        {
+          "ar": "زحل",
+          "en": "Saturn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mars",
+          "ev": [
+            "Mars is the fourth planet",
+            "Red Planet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-003",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول إنسان راح الفضاء؟",
+        "en": "Who was the first human to travel into space?"
+      },
+      "a": {
+        "ar": "يوري غاغارين",
+        "en": "Yuri Gagarin"
+      },
+      "x": [
+        {
+          "ar": "نيل أرمسترونغ",
+          "en": "Neil Armstrong"
+        },
+        {
+          "ar": "آلان شيبرد",
+          "en": "Alan Shepard"
+        },
+        {
+          "ar": "جون غلين",
+          "en": "John Glenn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vostok 1",
+          "ev": [
+            "Yuri Gagarin aboard",
+            "the first human"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-004",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول سيدة راحت الفضاء؟",
+        "en": "Who was the first woman to travel into space?"
+      },
+      "a": {
+        "ar": "فالنتينا تيريشكوفا",
+        "en": "Valentina Tereshkova"
+      },
+      "x": [
+        {
+          "ar": "سالي رايد",
+          "en": "Sally Ride"
+        },
+        {
+          "ar": "سفيتلانا سافيتسكايا",
+          "en": "Svetlana Savitskaya"
+        },
+        {
+          "ar": "ماي جيمسون",
+          "en": "Mae Jemison"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Valentina Tereshkova",
+          "ev": [
+            "Valentina Tereshkova",
+            "first woman",
+            "space"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-005",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي اكتشف البنسلين سنة 1928؟",
+        "en": "Which scientist discovered penicillin in 1928?"
+      },
+      "a": {
+        "ar": "ألكسندر فلمنغ",
+        "en": "Alexander Fleming"
+      },
+      "x": [
+        {
+          "ar": "لويس باستور",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "جوزيف ليستر",
+          "en": "Joseph Lister"
+        },
+        {
+          "ar": "روبرت كوخ",
+          "en": "Robert Koch"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Penicillin",
+          "ev": [
+            "Alexander Fleming",
+            "1928"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-006",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "النباتات بتاخد أنهي غاز من الهوا علشان تصنع غذاها بالتمثيل الضوئي؟",
+        "en": "Which gas do plants take from the air to make food by photosynthesis?"
+      },
+      "a": {
+        "ar": "ثاني أكسيد الكربون",
+        "en": "Carbon dioxide"
+      },
+      "x": [
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "النيتروجين",
+          "en": "Nitrogen"
+        },
+        {
+          "ar": "الهيدروجين",
+          "en": "Hydrogen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Photosynthesis",
+          "ev": [
+            "carbon dioxide",
+            "light energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-007",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أكبر محيط في العالم هو؟",
+        "en": "Which is the largest ocean in the world?"
+      },
+      "a": {
+        "ar": "المحيط الهادي",
+        "en": "The Pacific Ocean"
+      },
+      "x": [
+        {
+          "ar": "المحيط الأطلسي",
+          "en": "The Atlantic Ocean"
+        },
+        {
+          "ar": "المحيط الهندي",
+          "en": "The Indian Ocean"
+        },
+        {
+          "ar": "المحيط المتجمد الشمالي",
+          "en": "The Arctic Ocean"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pacific Ocean",
+          "ev": [
+            "Pacific Ocean",
+            "largest",
+            "deepest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-008",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أكتر غاز موجود في هوا الأرض هو؟",
+        "en": "Which gas makes up most of Earth's atmosphere?"
+      },
+      "a": {
+        "ar": "النيتروجين",
+        "en": "Nitrogen"
+      },
+      "x": [
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "ثاني أكسيد الكربون",
+          "en": "Carbon dioxide"
+        },
+        {
+          "ar": "الأرجون",
+          "en": "Argon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atmosphere of Earth",
+          "ev": [
+            "78%",
+            "nitrogen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-009",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الرمز الكيميائي للدهب؟",
+        "en": "What is the chemical symbol for gold?"
+      },
+      "a": {
+        "ar": "Au",
+        "en": "Au"
+      },
+      "x": [
+        {
+          "ar": "Ag",
+          "en": "Ag"
+        },
+        {
+          "ar": "Gd",
+          "en": "Gd"
+        },
+        {
+          "ar": "Pt",
+          "en": "Pt"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gold",
+          "ev": [
+            "Au",
+            "aurum",
+            "atomic number 79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-010",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي وضع قوانين الحركة وقانون الجاذبية العام؟",
+        "en": "Which scientist set out the laws of motion and the law of universal gravitation?"
+      },
+      "a": {
+        "ar": "إسحاق نيوتن",
+        "en": "Isaac Newton"
+      },
+      "x": [
+        {
+          "ar": "غاليليو غاليلي",
+          "en": "Galileo Galilei"
+        },
+        {
+          "ar": "ألبرت أينشتاين",
+          "en": "Albert Einstein"
+        },
+        {
+          "ar": "يوهانس كبلر",
+          "en": "Johannes Kepler"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Isaac Newton",
+          "ev": [
+            "Isaac Newton",
+            "laws of motion",
+            "universal gravitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-011",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد زويل خد جايزة نوبل في أنهي مجال؟",
+        "en": "In which field did Ahmed Zewail win the Nobel Prize?"
+      },
+      "a": {
+        "ar": "الكيمياء",
+        "en": "Chemistry"
+      },
+      "x": [
+        {
+          "ar": "الفيزياء",
+          "en": "Physics"
+        },
+        {
+          "ar": "الطب",
+          "en": "Medicine"
+        },
+        {
+          "ar": "الأدب",
+          "en": "Literature"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Zewail",
+          "ev": [
+            "1999",
+            "Nobel Prize in Chemistry",
+            "femtochemistry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-012",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول واحد خد براءة اختراع أمريكية للتليفون سنة 1876؟",
+        "en": "Who was the first person granted a US patent for the telephone, in 1876?"
+      },
+      "a": {
+        "ar": "ألكسندر غراهام بل",
+        "en": "Alexander Graham Bell"
+      },
+      "x": [
+        {
+          "ar": "توماس إديسون",
+          "en": "Thomas Edison"
+        },
+        {
+          "ar": "نيكولا تسلا",
+          "en": "Nikola Tesla"
+        },
+        {
+          "ar": "غوليلمو ماركوني",
+          "en": "Guglielmo Marconi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Telephone",
+          "ev": [
+            "1876",
+            "Alexander Graham Bell",
+            "first to be granted a United States patent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-013",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اللي بينقل الأكسجين في الدم؟",
+        "en": "What carries oxygen around in the blood?"
+      },
+      "a": {
+        "ar": "خلايا الدم الحمراء",
+        "en": "Red blood cells"
+      },
+      "x": [
+        {
+          "ar": "خلايا الدم البيضاء",
+          "en": "White blood cells"
+        },
+        {
+          "ar": "الصفائح الدموية",
+          "en": "Platelets"
+        },
+        {
+          "ar": "البلازما",
+          "en": "Plasma"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Red blood cell",
+          "ev": [
+            "Red blood cells",
+            "oxygen",
+            "hemoglobin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-014",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أسرع حيوان بري في العالم هو؟",
+        "en": "Which is the fastest land animal?"
+      },
+      "a": {
+        "ar": "الفهد الصياد (الشيتا)",
+        "en": "The cheetah"
+      },
+      "x": [
+        {
+          "ar": "الأسد",
+          "en": "The lion"
+        },
+        {
+          "ar": "الغزال",
+          "en": "The gazelle"
+        },
+        {
+          "ar": "الحصان",
+          "en": "The horse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cheetah",
+          "ev": [
+            "cheetah",
+            "fastest land animal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-015",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أكبر حيوان عاش على الأرض ولسه موجود هو؟",
+        "en": "Which is the largest animal that lives on Earth today?"
+      },
+      "a": {
+        "ar": "الحوت الأزرق",
+        "en": "The blue whale"
+      },
+      "x": [
+        {
+          "ar": "الفيل الأفريقي",
+          "en": "The African elephant"
+        },
+        {
+          "ar": "القرش الحوتي",
+          "en": "The whale shark"
+        },
+        {
+          "ar": "الحبار العملاق",
+          "en": "The giant squid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Blue whale",
+          "ev": [
+            "blue whale",
+            "largest animal",
+            "largest and heaviest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-016",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أسخن كوكب في المجموعة الشمسية من حيث سطحه هو؟",
+        "en": "Which planet has the hottest surface in the Solar System?"
+      },
+      "a": {
+        "ar": "الزهرة",
+        "en": "Venus"
+      },
+      "x": [
+        {
+          "ar": "عطارد",
+          "en": "Mercury"
+        },
+        {
+          "ar": "المريخ",
+          "en": "Mars"
+        },
+        {
+          "ar": "المشتري",
+          "en": "Jupiter"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Venus",
+          "ev": [
+            "Venus",
+            "hottest planet in the Solar System"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-017",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كتاب «المناظر» لابن الهيثم بيتكلم أساساً عن إيه؟",
+        "en": "Ibn al-Haytham's Book of Optics is mainly about what?"
+      },
+      "a": {
+        "ar": "الضوء والإبصار",
+        "en": "Light and vision"
+      },
+      "x": [
+        {
+          "ar": "حركة النجوم",
+          "en": "The motion of the stars"
+        },
+        {
+          "ar": "أمراض القلب",
+          "en": "Heart diseases"
+        },
+        {
+          "ar": "حل المعادلات",
+          "en": "Solving equations"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn al-Haytham",
+          "ev": [
+            "Book of Optics",
+            "vision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-018",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الصوت مبيتنقلش في الفراغ.",
+        "en": "Sound cannot travel through a vacuum."
+      },
+      "a": true,
+      "note": {
+        "ar": "علشان كده مفيش صوت في الفضاء.",
+        "en": "That is why there is no sound in space."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sound",
+          "ev": [
+            "sound",
+            "vacuum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-019",
+      "cat": "w-science",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "الأخطبوط عنده تلات قلوب.",
+        "en": "An octopus has three hearts."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Octopus",
+          "ev": [
+            "octopus",
+            "three hearts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-020",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الألماس والجرافيت (اللي في قلم الرصاص) الاتنين مصنوعين من الكربون.",
+        "en": "Diamond and graphite (the pencil \"lead\") are both made of carbon."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Diamond",
+          "ev": [
+            "solid form of pure carbon",
+            "diamond and graphite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-021",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الإنسان بيستخدم 10% بس من مخه.",
+        "en": "Humans use only 10 percent of their brains."
+      },
+      "a": false,
+      "note": {
+        "ar": "دي خرافة؛ بنستخدم كل أجزاء المخ.",
+        "en": "It is a myth; we use every part of the brain."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ten percent of the brain myth",
+          "ev": [
+            "10 percent",
+            "myth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-022",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "سنام الجمل مليان مية.",
+        "en": "A camel's hump is full of water."
+      },
+      "a": false,
+      "note": {
+        "ar": "السنام بيخزّن دهون مش مية.",
+        "en": "The hump stores fat, not water."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Camel",
+          "ev": [
+            "hump",
+            "fat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-023",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "القمر بيطلّع نور من نفسه.",
+        "en": "The Moon produces its own light."
+      },
+      "a": false,
+      "note": {
+        "ar": "القمر بيعكس نور الشمس.",
+        "en": "The Moon reflects sunlight."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Moonlight",
+          "ev": [
+            "moonlight",
+            "consisting mostly of reflected sunlight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-024",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام عضمة في جسم الإنسان البالغ؟",
+        "en": "How many bones does an adult human have?"
+      },
+      "a": 206,
+      "unit": {
+        "ar": "عضمة",
+        "en": "bones"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Human skeleton",
+          "ev": [
+            "206 bones",
+            "adult"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-025",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام سنة وضرس في فم الإنسان البالغ لما تطلع كلها؟",
+        "en": "How many teeth does a full adult set have?"
+      },
+      "a": 32,
+      "unit": {
+        "ar": "سنة",
+        "en": "teeth"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tooth eruption",
+          "ev": [
+            "32",
+            "permanent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-026",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "ضوء الشمس بياخد كام دقيقة تقريباً علشان يوصل للأرض؟",
+        "en": "Roughly how many minutes does sunlight take to reach the Earth?"
+      },
+      "a": 8,
+      "unit": {
+        "ar": "دقيقة",
+        "en": "minutes"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Speed of light",
+          "ev": [
+            "sunlight takes 8 minutes",
+            "reach Earth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-027",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام كروموسوم في خلية الإنسان العادية؟",
+        "en": "How many chromosomes are in a normal human cell?"
+      },
+      "a": 46,
+      "unit": {
+        "ar": "كروموسوم",
+        "en": "chromosomes"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chromosome",
+          "ev": [
+            "23 pairs of chromosomes",
+            "total of 46"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-028",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "تلسكوب هابل الفضائي اتطلق في أنهي سنة؟",
+        "en": "In which year was the Hubble Space Telescope launched?"
+      },
+      "a": 1990,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hubble Space Telescope",
+          "ev": [
+            "Hubble",
+            "1990",
+            "low Earth orbit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-030",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب العلماء دول حسب سنة الميلاد، من الأقدم للأحدث.",
+        "en": "Put these scientists in order of birth year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "غاليليو غاليلي",
+          "en": "Galileo Galilei",
+          "v": "1564"
+        },
+        {
+          "ar": "تشارلز داروين",
+          "en": "Charles Darwin",
+          "v": "1809"
+        },
+        {
+          "ar": "ماري كوري",
+          "en": "Marie Curie",
+          "v": "1867"
+        },
+        {
+          "ar": "ألبرت أينشتاين",
+          "en": "Albert Einstein",
+          "v": "1879"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Galileo Galilei",
+          "ev": [
+            "Galileo",
+            "1564"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "Darwin",
+            "1809"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marie Curie",
+          "ev": [
+            "Curie",
+            "1867"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Albert Einstein",
+          "ev": [
+            "Einstein",
+            "1879"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-031",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
+        "en": "Put these space events in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "إطلاق القمر الصناعي سبوتنيك 1",
+          "en": "Launch of Sputnik 1",
+          "v": "1957"
+        },
+        {
+          "ar": "رحلة يوري غاغارين",
+          "en": "Yuri Gagarin's flight",
+          "v": "1961"
+        },
+        {
+          "ar": "هبوط أبولو 11 على القمر",
+          "en": "Apollo 11 lands on the Moon",
+          "v": "1969"
+        },
+        {
+          "ar": "إطلاق تلسكوب هابل",
+          "en": "Launch of the Hubble Telescope",
+          "v": "1990"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sputnik 1",
+          "ev": [
+            "Sputnik 1",
+            "1957"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "Gagarin",
+            "1961"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Apollo 11",
+          "ev": [
+            "arrival date July 20, 1969",
+            "Tranquility Base"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hubble Space Telescope",
+          "ev": [
+            "Hubble",
+            "1990"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-032",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الاختراعات دي من الأقدم للأحدث.",
+        "en": "Put these inventions in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "مطبعة غوتنبرغ",
+          "en": "Gutenberg's printing press",
+          "v": "1440"
+        },
+        {
+          "ar": "التليفون",
+          "en": "The telephone",
+          "v": "1876"
+        },
+        {
+          "ar": "أول طيران بمحرك (الأخوان رايت)",
+          "en": "First powered flight (Wright brothers)",
+          "v": "1903"
+        },
+        {
+          "ar": "الويب (WWW)",
+          "en": "The World Wide Web",
+          "v": "1989"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Printing press",
+          "ev": [
+            "Gutenberg",
+            "1440",
+            "printing"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexander Graham Bell",
+          "ev": [
+            "1876",
+            "telephone"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wright brothers",
+          "ev": [
+            "1903",
+            "flight"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "World Wide Web",
+          "ev": [
+            "1989",
+            "Berners-Lee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-033",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش كوكب؟",
+        "en": "Which of these is not a planet?"
+      },
+      "a": {
+        "ar": "بلوتو",
+        "en": "Pluto"
+      },
+      "x": [
+        {
+          "ar": "المريخ",
+          "en": "Mars"
+        },
+        {
+          "ar": "الزهرة",
+          "en": "Venus"
+        },
+        {
+          "ar": "نبتون",
+          "en": "Neptune"
+        }
+      ],
+      "why": {
+        "ar": "بلوتو كوكب قزم؛ التلاتة التانيين كواكب.",
+        "en": "Pluto is a dwarf planet; the other three are planets."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pluto",
+          "ev": [
+            "Pluto",
+            "dwarf planet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Neptune",
+          "ev": [
+            "Neptune",
+            "eighth",
+            "planet from the Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-034",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من الثدييات؟",
+        "en": "Which of these is not a mammal?"
+      },
+      "a": {
+        "ar": "القرش",
+        "en": "The shark"
+      },
+      "x": [
+        {
+          "ar": "الدلفين",
+          "en": "The dolphin"
+        },
+        {
+          "ar": "الخفاش",
+          "en": "The bat"
+        },
+        {
+          "ar": "الحوت الأزرق",
+          "en": "The blue whale"
+        }
+      ],
+      "why": {
+        "ar": "القرش سمكة؛ التلاتة التانيين ثدييات.",
+        "en": "A shark is a fish; the other three are mammals."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shark",
+          "ev": [
+            "sharks are a group of elasmobranch",
+            "cartilaginous fish"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dolphin",
+          "ev": [
+            "dolphin",
+            "aquatic mammals"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bat",
+          "ev": [
+            "bat",
+            "mammals"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Blue whale",
+          "ev": [
+            "blue whale",
+            "marine mammal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-035",
+      "cat": "w-science",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من الغازات النبيلة؟",
+        "en": "Which of these is not a noble gas?"
+      },
+      "a": {
+        "ar": "النيتروجين",
+        "en": "Nitrogen"
+      },
+      "x": [
+        {
+          "ar": "الهيليوم",
+          "en": "Helium"
+        },
+        {
+          "ar": "النيون",
+          "en": "Neon"
+        },
+        {
+          "ar": "الأرجون",
+          "en": "Argon"
+        }
+      ],
+      "why": {
+        "ar": "الغازات النبيلة هي الهيليوم والنيون والأرجون والكريبتون والزينون والرادون.",
+        "en": "The noble gases are helium, neon, argon, krypton, xenon and radon."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Noble gas",
+          "ev": [
+            "helium",
+            "neon",
+            "argon",
+            "krypton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-036",
+      "cat": "w-science",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش حشرة؟",
+        "en": "Which of these is not an insect?"
+      },
+      "a": {
+        "ar": "العنكبوت",
+        "en": "The spider"
+      },
+      "x": [
+        {
+          "ar": "النملة",
+          "en": "The ant"
+        },
+        {
+          "ar": "النحلة",
+          "en": "The bee"
+        },
+        {
+          "ar": "الخنفسا",
+          "en": "The beetle"
+        }
+      ],
+      "why": {
+        "ar": "العنكبوت من العنكبيات وليه تمان رجلين؛ الحشرات ليها ست رجلين.",
+        "en": "Spiders are arachnids with eight legs; insects have six."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spider",
+          "ev": [
+            "spiders",
+            "have eight limbs",
+            "order of arachnid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Insect",
+          "ev": [
+            "insects",
+            "three pairs of legs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-037",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا تاني أكبر كوكب في المجموعة الشمسية.",
+          "en": "I am the second-largest planet in the Solar System."
+        },
+        {
+          "ar": "ترتيبي السادس من الشمس.",
+          "en": "I am the sixth planet from the Sun."
+        },
+        {
+          "ar": "حلقاتي معظمها حبيبات من الجليد.",
+          "en": "My rings are made mostly of ice particles."
+        },
+        {
+          "ar": "الحلقات هي أشهر حاجة فيّا.",
+          "en": "My rings are the most famous thing about me."
+        }
+      ],
+      "a": {
+        "ar": "زحل",
+        "en": "Saturn"
+      },
+      "x": [
+        {
+          "ar": "المشتري",
+          "en": "Jupiter"
+        },
+        {
+          "ar": "أورانوس",
+          "en": "Uranus"
+        },
+        {
+          "ar": "نبتون",
+          "en": "Neptune"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saturn",
+          "ev": [
+            "Saturn is the sixth planet from the Sun",
+            "second largest planet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saturn",
+          "ev": [
+            "composed mainly of ice particles",
+            "rings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-038",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في وارسو سنة 1867.",
+          "en": "I was born in Warsaw in 1867."
+        },
+        {
+          "ar": "اكتشفت عنصرين: البولونيوم والراديوم.",
+          "en": "I discovered two elements: polonium and radium."
+        },
+        {
+          "ar": "خدت نوبل مرتين: في الفيزياء والكيمياء.",
+          "en": "I won the Nobel Prize twice: in Physics and in Chemistry."
+        },
+        {
+          "ar": "كنت أول سيدة تاخد جايزة نوبل.",
+          "en": "I was the first woman to win a Nobel Prize."
+        }
+      ],
+      "a": {
+        "ar": "ماري كوري",
+        "en": "Marie Curie"
+      },
+      "x": [
+        {
+          "ar": "روزاليند فرانكلين",
+          "en": "Rosalind Franklin"
+        },
+        {
+          "ar": "ليزه مايتنر",
+          "en": "Lise Meitner"
+        },
+        {
+          "ar": "آدا لافلايس",
+          "en": "Ada Lovelace"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Marie Curie",
+          "ev": [
+            "Warsaw",
+            "1867",
+            "polonium",
+            "radium"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marie Curie",
+          "ev": [
+            "first woman",
+            "Nobel Prize"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-039",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "باكل الورق من فوق الشجر، خصوصاً الأكاسيا.",
+          "en": "I eat leaves from trees, especially acacia."
+        },
+        {
+          "ar": "عايش في سافانا أفريقيا.",
+          "en": "I live in the African savanna."
+        },
+        {
+          "ar": "رقبتي طويلة وجلدي عليه بقع.",
+          "en": "I have a long neck and a patterned coat."
+        },
+        {
+          "ar": "أنا أطول حيوان عايش على اليابسة.",
+          "en": "I am the tallest living land animal."
+        }
+      ],
+      "a": {
+        "ar": "الزرافة",
+        "en": "The giraffe"
+      },
+      "x": [
+        {
+          "ar": "الفيل",
+          "en": "The elephant"
+        },
+        {
+          "ar": "الجمل",
+          "en": "The camel"
+        },
+        {
+          "ar": "النعامة",
+          "en": "The ostrich"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Giraffe",
+          "ev": [
+            "giraffes",
+            "tallest living terrestrial animal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Giraffe",
+          "ev": [
+            "giraffes usually inhabit savannah",
+            "acacia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-040",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "رمزي O.",
+          "en": "My symbol is O."
+        },
+        {
+          "ar": "رقمي الذري 8.",
+          "en": "My atomic number is 8."
+        },
+        {
+          "ar": "أنا حوالي 21% من هوا الأرض.",
+          "en": "I make up about 21% of Earth's air."
+        },
+        {
+          "ar": "من غيري النار تطفي وأنت متقدرش تتنفس.",
+          "en": "Without me a fire goes out and you cannot breathe."
+        }
+      ],
+      "a": {
+        "ar": "الأكسجين",
+        "en": "Oxygen"
+      },
+      "x": [
+        {
+          "ar": "النيتروجين",
+          "en": "Nitrogen"
+        },
+        {
+          "ar": "الهيدروجين",
+          "en": "Hydrogen"
+        },
+        {
+          "ar": "الكربون",
+          "en": "Carbon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Oxygen",
+          "ev": [
+            "Oxygen is a chemical element",
+            "chemical symbol",
+            "atomic number is nbsp 8"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Atmosphere of Earth",
+          "ev": [
+            "oxygen",
+            "21%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-041",
+      "cat": "w-science",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "قانون نيوتن التالت: «لكل فعل ___ مساوٍ له في القوة ومضاد له في الاتجاه»",
+        "en": "Newton's third law: for every action there is an equal and opposite ___"
+      },
+      "a": {
+        "ar": "رد فعل",
+        "en": "reaction"
+      },
+      "x": [
+        {
+          "ar": "حجم",
+          "en": "size"
+        },
+        {
+          "ar": "سرعة",
+          "en": "speed"
+        },
+        {
+          "ar": "وزن",
+          "en": "weight"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Newton's laws of motion",
+          "ev": [
+            "third law",
+            "to every action there is always opposed an equal reaction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-042",
+      "cat": "w-science",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "نيل أرمسترونغ لما نزل على القمر قال: «خطوة صغيرة للإنسان، و___ كبيرة للبشرية»",
+        "en": "Neil Armstrong on the Moon: \"One small step for man, one giant ___ for mankind\""
+      },
+      "a": {
+        "ar": "قفزة",
+        "en": "leap"
+      },
+      "x": [
+        {
+          "ar": "طريق",
+          "en": "road"
+        },
+        {
+          "ar": "خطوة",
+          "en": "stride"
+        },
+        {
+          "ar": "رحلة",
+          "en": "journey"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo 11",
+          "ev": [
+            "one small step for a man",
+            "one giant leap for mankind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-043",
+      "cat": "w-science",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦖🌴",
+      "q": {
+        "ar": "فيلم الديناصورات ده اسمه إيه؟",
+        "en": "Which dinosaur film is this?"
+      },
+      "a": {
+        "ar": "Jurassic Park",
+        "en": "Jurassic Park"
+      },
+      "x": [
+        {
+          "ar": "King Kong",
+          "en": "King Kong"
+        },
+        {
+          "ar": "Godzilla",
+          "en": "Godzilla"
+        },
+        {
+          "ar": "Ice Age",
+          "en": "Ice Age"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jurassic Park (film)",
+          "ev": [
+            "Jurassic Park",
+            "1993",
+            "Steven Spielberg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-1-044",
+      "cat": "w-science",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🚀🔴🥔",
+      "q": {
+        "ar": "فيلم الفضاء ده اسمه إيه؟",
+        "en": "Which space film is this?"
+      },
+      "a": {
+        "ar": "The Martian",
+        "en": "The Martian"
+      },
+      "x": [
+        {
+          "ar": "Interstellar",
+          "en": "Interstellar"
+        },
+        {
+          "ar": "Gravity",
+          "en": "Gravity"
+        },
+        {
+          "ar": "Apollo 13",
+          "en": "Apollo 13"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Martian (film)",
+          "ev": [
+            "The Martian",
+            "2015",
+            "Ridley Scott"
+          ]
+        }
+      ]
+    }
+  ]
+}

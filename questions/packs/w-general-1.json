@@ -1,0 +1,1823 @@
+{
+  "pack": "w-general-1",
+  "about": "General knowledge: calendar and numbers, languages, organisations, chess and cards, books, paintings, mythology and world brands.",
+  "questions": [
+    {
+      "id": "w-general-1-001",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي سنة من دول سنة كبيسة؟",
+        "en": "Which of these years is a leap year?"
+      },
+      "a": {
+        "ar": "2000",
+        "en": "2000"
+      },
+      "x": [
+        {
+          "ar": "1900",
+          "en": "1900"
+        },
+        {
+          "ar": "2100",
+          "en": "2100"
+        },
+        {
+          "ar": "2022",
+          "en": "2022"
+        }
+      ],
+      "note": {
+        "ar": "السنين اللي بتقبل القسمة على 100 مش كبيسة إلا لو بتقبل القسمة على 400.",
+        "en": "Century years are leap years only if divisible by 400."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Leap year",
+          "ev": [
+            "1900",
+            "2000",
+            "leap year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-002",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الحرف L في الأرقام الرومانية بيساوي كام؟",
+        "en": "In Roman numerals, what number is the letter L?"
+      },
+      "a": {
+        "ar": "50",
+        "en": "50"
+      },
+      "x": [
+        {
+          "ar": "5",
+          "en": "5"
+        },
+        {
+          "ar": "100",
+          "en": "100"
+        },
+        {
+          "ar": "500",
+          "en": "500"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Roman numerals",
+          "ev": [
+            "l meaning 50",
+            "c meaning 100",
+            "d meaning 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-003",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "جوايز نوبل اتعملت بناءً على وصية مين؟",
+        "en": "The Nobel Prizes were created through whose will?"
+      },
+      "a": {
+        "ar": "ألفريد نوبل",
+        "en": "Alfred Nobel"
+      },
+      "x": [
+        {
+          "ar": "ألبرت أينشتاين",
+          "en": "Albert Einstein"
+        },
+        {
+          "ar": "توماس إديسون",
+          "en": "Thomas Edison"
+        },
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alfred Nobel",
+          "ev": [
+            "obituary of alfred nobel",
+            "signed his last will",
+            "establish the nobel prize"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-004",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اللجنة الدولية للصليب الأحمر اتأسست في أنهي مدينة؟",
+        "en": "In which city was the International Committee of the Red Cross founded?"
+      },
+      "a": {
+        "ar": "جنيف",
+        "en": "Geneva"
+      },
+      "x": [
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "بروكسل",
+          "en": "Brussels"
+        },
+        {
+          "ar": "فيينا",
+          "en": "Vienna"
+        }
+      ],
+      "note": {
+        "ar": "اتأسست سنة 1863.",
+        "en": "It was founded in 1863."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "International Committee of the Red Cross",
+          "ev": [
+            "1863",
+            "Geneva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-005",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "حرف E في اسم اليونسكو UNESCO معناه إيه؟",
+        "en": "What does the E in UNESCO stand for?"
+      },
+      "a": {
+        "ar": "Educational (التعليم)",
+        "en": "Educational"
+      },
+      "x": [
+        {
+          "ar": "Economic (الاقتصاد)",
+          "en": "Economic"
+        },
+        {
+          "ar": "Environmental (البيئة)",
+          "en": "Environmental"
+        },
+        {
+          "ar": "Ethical (الأخلاق)",
+          "en": "Ethical"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UNESCO",
+          "ev": [
+            "United Nations Educational, Scientific and Cultural Organization",
+            "UNESCO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-006",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في الشطرنج، أنهي قطعة بتتحرك على شكل حرف L؟",
+        "en": "In chess, which piece moves in an L shape?"
+      },
+      "a": {
+        "ar": "الحصان",
+        "en": "The knight"
+      },
+      "x": [
+        {
+          "ar": "الفيل",
+          "en": "The bishop"
+        },
+        {
+          "ar": "الطابية",
+          "en": "The rook"
+        },
+        {
+          "ar": "الوزير",
+          "en": "The queen"
+        }
+      ],
+      "note": {
+        "ar": "هو القطعة الوحيدة اللي تقدر تعدّي فوق القطع التانية.",
+        "en": "It is the only piece that can jump over other pieces."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Knight (chess)",
+          "ev": [
+            "capital L",
+            "jumping over other pieces",
+            "knight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-007",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه العملة الرسمية في اليابان؟",
+        "en": "What is the official currency of Japan?"
+      },
+      "a": {
+        "ar": "الين الياباني",
+        "en": "Yen"
+      },
+      "x": [
+        {
+          "ar": "الوون الكوري",
+          "en": "Won"
+        },
+        {
+          "ar": "اليوان الصيني",
+          "en": "Yuan"
+        },
+        {
+          "ar": "البات التايلاندي",
+          "en": "Baht"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Japanese yen",
+          "ev": [
+            "yen",
+            "is the official currency of Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-008",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي برج رمزه الميزان؟",
+        "en": "Which zodiac sign is symbolised by the scales?"
+      },
+      "a": {
+        "ar": "الميزان",
+        "en": "Libra"
+      },
+      "x": [
+        {
+          "ar": "العذراء",
+          "en": "Virgo"
+        },
+        {
+          "ar": "العقرب",
+          "en": "Scorpio"
+        },
+        {
+          "ar": "الجوزاء",
+          "en": "Gemini"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Libra (astrology)",
+          "ev": [
+            "Libra",
+            "scales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-009",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كتب رواية «دون كيشوت»؟",
+        "en": "Who wrote the novel Don Quixote?"
+      },
+      "a": {
+        "ar": "ميغيل دي ثربانتس",
+        "en": "Miguel de Cervantes"
+      },
+      "x": [
+        {
+          "ar": "لوبي دي فيغا",
+          "en": "Lope de Vega"
+        },
+        {
+          "ar": "دانتي",
+          "en": "Dante"
+        },
+        {
+          "ar": "فيكتور هوغو",
+          "en": "Victor Hugo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Don Quixote",
+          "ev": [
+            "Miguel de Cervantes",
+            "Spanish",
+            "novel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-010",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كتب «الأمير الصغير»؟",
+        "en": "Who wrote The Little Prince?"
+      },
+      "a": {
+        "ar": "أنطوان دو سانت-إكزوبيري",
+        "en": "Antoine de Saint-Exupery"
+      },
+      "x": [
+        {
+          "ar": "جول فيرن",
+          "en": "Jules Verne"
+        },
+        {
+          "ar": "فيكتور هوغو",
+          "en": "Victor Hugo"
+        },
+        {
+          "ar": "ألبير كامو",
+          "en": "Albert Camus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Little Prince",
+          "ev": [
+            "Antoine de Saint-Exupéry",
+            "novella"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-011",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين رسم لوحة «غرنيكا»؟",
+        "en": "Who painted Guernica?"
+      },
+      "a": {
+        "ar": "بابلو بيكاسو",
+        "en": "Pablo Picasso"
+      },
+      "x": [
+        {
+          "ar": "سلفادور دالي",
+          "en": "Salvador Dali"
+        },
+        {
+          "ar": "كلود مونيه",
+          "en": "Claude Monet"
+        },
+        {
+          "ar": "هنري ماتيس",
+          "en": "Henri Matisse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Guernica (Picasso)",
+          "ev": [
+            "Pablo Picasso",
+            "1937"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-012",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين إلهة الحكمة عند الإغريق؟",
+        "en": "Who was the Greek goddess of wisdom?"
+      },
+      "a": {
+        "ar": "أثينا",
+        "en": "Athena"
+      },
+      "x": [
+        {
+          "ar": "هيرا",
+          "en": "Hera"
+        },
+        {
+          "ar": "أفروديت",
+          "en": "Aphrodite"
+        },
+        {
+          "ar": "أرتميس",
+          "en": "Artemis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Athena",
+          "ev": [
+            "Athena",
+            "goddess associated with wisdom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-013",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شركة إيكيا IKEA أصلها من أنهي بلد؟",
+        "en": "Which country is the furniture company IKEA from?"
+      },
+      "a": {
+        "ar": "السويد",
+        "en": "Sweden"
+      },
+      "x": [
+        {
+          "ar": "النرويج",
+          "en": "Norway"
+        },
+        {
+          "ar": "الدنمارك",
+          "en": "Denmark"
+        },
+        {
+          "ar": "فنلندا",
+          "en": "Finland"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "IKEA",
+          "ev": [
+            "Sweden",
+            "furniture company"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-014",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "شهر يوليو (July) اسمه جاي من اسم مين؟",
+        "en": "The month of July is named after which Roman?"
+      },
+      "a": {
+        "ar": "يوليوس قيصر",
+        "en": "Julius Caesar"
+      },
+      "x": [
+        {
+          "ar": "أغسطس",
+          "en": "Augustus"
+        },
+        {
+          "ar": "نيرون",
+          "en": "Nero"
+        },
+        {
+          "ar": "ماركوس أوريليوس",
+          "en": "Marcus Aurelius"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "July",
+          "ev": [
+            "named by the roman senate in honour of",
+            "Julius Caesar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-015",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الاختصار RSVP في دعوات الفرح جاي من أنهي لغة؟",
+        "en": "The abbreviation RSVP on invitations comes from which language?"
+      },
+      "a": {
+        "ar": "الفرنسي",
+        "en": "French"
+      },
+      "x": [
+        {
+          "ar": "اللاتيني",
+          "en": "Latin"
+        },
+        {
+          "ar": "الإيطالي",
+          "en": "Italian"
+        },
+        {
+          "ar": "الإسباني",
+          "en": "Spanish"
+        }
+      ],
+      "note": {
+        "ar": "معناه «من فضلك رد».",
+        "en": "It means \"please reply\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "RSVP",
+          "ev": [
+            "French",
+            "répondez s'il vous plaît"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-017",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اختصار GMT معناه إيه؟",
+        "en": "What does GMT stand for?"
+      },
+      "a": {
+        "ar": "Greenwich Mean Time",
+        "en": "Greenwich Mean Time"
+      },
+      "x": [
+        {
+          "ar": "Global Meridian Time",
+          "en": "Global Meridian Time"
+        },
+        {
+          "ar": "General Mean Time",
+          "en": "General Mean Time"
+        },
+        {
+          "ar": "Greenwich Master Time",
+          "en": "Greenwich Master Time"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Greenwich Mean Time",
+          "ev": [
+            "Greenwich Mean Time",
+            "GMT",
+            "local mean time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-018",
+      "cat": "w-general",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شركة ليغو Lego أصلها من الدنمارك.",
+        "en": "The toy company Lego comes from Denmark."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lego",
+          "ev": [
+            "Denmark",
+            "Billund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-019",
+      "cat": "w-general",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شركة نوكيا Nokia شركة سويدية.",
+        "en": "Nokia is a Swedish company."
+      },
+      "a": false,
+      "note": {
+        "ar": "نوكيا شركة فنلندية.",
+        "en": "Nokia is a Finnish company."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nokia",
+          "ev": [
+            "Finnish",
+            "multinational"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-020",
+      "cat": "w-general",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "شعار الصليب الأحمر هو علم سويسرا بألوانه معكوسة.",
+        "en": "The Red Cross emblem is the Swiss flag with its colours reversed."
+      },
+      "a": true,
+      "note": {
+        "ar": "تكريم لسويسرا بلد مؤسسه.",
+        "en": "A tribute to Switzerland, the home of its founder."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "International Red Cross and Red Crescent Movement",
+          "ev": [
+            "Swiss flag",
+            "reversal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-021",
+      "cat": "w-general",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "شهر فبراير سنة 2100 هيبقى فيه 29 يوم.",
+        "en": "February in the year 2100 will have 29 days."
+      },
+      "a": false,
+      "note": {
+        "ar": "2100 مش كبيسة لأنها بتقبل القسمة على 100 ومش على 400.",
+        "en": "2100 is not a leap year: divisible by 100 but not by 400."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Leap year",
+          "ev": [
+            "2100",
+            "evenly divisible by 100 but not by 400"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-022",
+      "cat": "w-general",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "في الشطرنج، البيدق لما يوصل لآخر الرقعة بيتحوّل لقطعة تانية.",
+        "en": "In chess, a pawn that reaches the far end of the board is promoted to another piece."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Promotion (chess)",
+          "ev": [
+            "promotion is the replacement of a pawn",
+            "eighth rank",
+            "last rank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-023",
+      "cat": "w-general",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كل جوايز نوبل بتتسلّم في السويد.",
+        "en": "All the Nobel Prizes are presented in Sweden."
+      },
+      "a": false,
+      "note": {
+        "ar": "جايزة السلام بتتسلّم في أوسلو بالنرويج.",
+        "en": "The Peace Prize is presented in Oslo, Norway."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nobel Prize",
+          "ev": [
+            "Oslo",
+            "Peace Prize"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-024",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كام كارت في الدستة العادية (الكوتشينة) من غير الجوكر؟",
+        "en": "How many cards are in a standard deck of playing cards, without jokers?"
+      },
+      "a": 52,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Standard 52-card deck",
+          "ev": [
+            "52 card",
+            "French suited",
+            "playing cards"
+          ]
+        }
+      ],
+      "unit": {
+        "ar": "كارت",
+        "en": "cards"
+      }
+    },
+    {
+      "id": "w-general-1-025",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كام حرف في الأبجدية الإنجليزية؟",
+        "en": "How many letters are in the English alphabet?"
+      },
+      "a": 26,
+      "unit": {
+        "ar": "حرف",
+        "en": "letters"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "English alphabet",
+          "ev": [
+            "consisting of 26 letter",
+            "Latin script"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-026",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كام مربع في رقعة الشطرنج؟",
+        "en": "How many squares are on a chessboard?"
+      },
+      "a": 64,
+      "unit": {
+        "ar": "مربع",
+        "en": "squares"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chessboard",
+          "ev": [
+            "64 squares",
+            "chessboard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-027",
+      "cat": "w-general",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام حرف في الأبجدية العربية؟",
+        "en": "How many letters are in the Arabic alphabet?"
+      },
+      "a": 28,
+      "unit": {
+        "ar": "حرف",
+        "en": "letters"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic alphabet",
+          "ev": [
+            "28 letters",
+            "Arabic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-028",
+      "cat": "w-general",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "«الدستة الخبّازي» (baker's dozen) بتساوي كام؟",
+        "en": "How many is a \"baker's dozen\"?"
+      },
+      "a": 13,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dozen",
+          "ev": [
+            "baker's dozen",
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-029",
+      "cat": "w-general",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الحروف الرومانية دي من الأصغر للأكبر في قيمتها.",
+        "en": "Put these Roman numerals in order of value, smallest first."
+      },
+      "items": [
+        {
+          "ar": "X",
+          "en": "X",
+          "v": "10"
+        },
+        {
+          "ar": "L",
+          "en": "L",
+          "v": "50"
+        },
+        {
+          "ar": "C",
+          "en": "C",
+          "v": "100"
+        },
+        {
+          "ar": "D",
+          "en": "D",
+          "v": "500"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Roman numerals",
+          "ev": [
+            "x meaning 10",
+            "l meaning 50",
+            "c meaning 100",
+            "d meaning 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-030",
+      "cat": "w-general",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الكتب دي من الأقدم للأحدث.",
+        "en": "Put these books in order of publication, oldest first."
+      },
+      "items": [
+        {
+          "ar": "دون كيشوت",
+          "en": "Don Quixote",
+          "v": "1605"
+        },
+        {
+          "ar": "فرانكنشتاين",
+          "en": "Frankenstein",
+          "v": "1818"
+        },
+        {
+          "ar": "دراسة في اللون القرمزي (شرلوك هولمز)",
+          "en": "A Study in Scarlet (Sherlock Holmes)",
+          "v": "1887"
+        },
+        {
+          "ar": "هاري بوتر وحجر الفيلسوف",
+          "en": "Harry Potter, Philosopher's Stone",
+          "v": "1997"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Don Quixote",
+          "ev": [
+            "1605",
+            "Cervantes"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Frankenstein",
+          "ev": [
+            "1818",
+            "Mary Shelley"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "A Study in Scarlet",
+          "ev": [
+            "1887",
+            "Sherlock Holmes"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harry Potter and the Philosopher's Stone",
+          "ev": [
+            "1997",
+            "Rowling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-031",
+      "cat": "w-general",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب اللوحات دي من الأقدم للأحدث.",
+        "en": "Put these paintings in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الموناليزا",
+          "en": "Mona Lisa",
+          "v": "1503"
+        },
+        {
+          "ar": "الفتاة ذات القرط اللؤلؤي",
+          "en": "Girl with a Pearl Earring",
+          "v": "1665"
+        },
+        {
+          "ar": "الصرخة",
+          "en": "The Scream",
+          "v": "1893"
+        },
+        {
+          "ar": "غرنيكا",
+          "en": "Guernica",
+          "v": "1937"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "1503",
+            "Leonardo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Girl with a Pearl Earring",
+          "ev": [
+            "1665",
+            "Vermeer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Scream",
+          "ev": [
+            "1893",
+            "Munch"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Guernica (Picasso)",
+          "ev": [
+            "1937",
+            "Picasso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-032",
+      "cat": "w-general",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب دول من الأقدم للأحدث من ناحية سنة التأسيس.",
+        "en": "Put these in order of founding, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الصليب الأحمر الدولي",
+          "en": "Red Cross committee",
+          "v": "1863"
+        },
+        {
+          "ar": "الأولمبياد الحديثة (أول دورة)",
+          "en": "Modern Olympics (first Games)",
+          "v": "1896"
+        },
+        {
+          "ar": "جوايز نوبل (أول تسليم)",
+          "en": "Nobel Prizes (first awarded)",
+          "v": "1901"
+        },
+        {
+          "ar": "الأمم المتحدة",
+          "en": "United Nations",
+          "v": "1945"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "International Committee of the Red Cross",
+          "ev": [
+            "1863",
+            "Geneva"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1896 Summer Olympics",
+          "ev": [
+            "1896",
+            "Athens"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nobel Prize",
+          "ev": [
+            "1901",
+            "first"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "United Nations",
+          "ev": [
+            "26 June 1945",
+            "charter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-033",
+      "cat": "w-general",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم شركة مش يابانية؟",
+        "en": "Which of these companies is not Japanese?"
+      },
+      "a": {
+        "ar": "سامسونج",
+        "en": "Samsung"
+      },
+      "x": [
+        {
+          "ar": "تويوتا",
+          "en": "Toyota"
+        },
+        {
+          "ar": "سوني",
+          "en": "Sony"
+        },
+        {
+          "ar": "هوندا",
+          "en": "Honda"
+        }
+      ],
+      "why": {
+        "ar": "سامسونج كورية جنوبية والباقي يابانية.",
+        "en": "Samsung is South Korean; the others are Japanese."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Samsung",
+          "ev": [
+            "South Korean",
+            "multinational"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Toyota",
+          "ev": [
+            "Japanese",
+            "automotive"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sony",
+          "ev": [
+            "Japanese",
+            "multinational"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Honda",
+          "ev": [
+            "Japanese",
+            "multinational"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-034",
+      "cat": "w-general",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش إله إغريقي؟",
+        "en": "Which of these is not a Greek god?"
+      },
+      "a": {
+        "ar": "جوبيتر",
+        "en": "Jupiter"
+      },
+      "x": [
+        {
+          "ar": "زيوس",
+          "en": "Zeus"
+        },
+        {
+          "ar": "بوسيدون",
+          "en": "Poseidon"
+        },
+        {
+          "ar": "هيرميس",
+          "en": "Hermes"
+        }
+      ],
+      "why": {
+        "ar": "جوبيتر إله روماني، والباقي إغريق.",
+        "en": "Jupiter is a Roman god; the others are Greek."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jupiter (mythology)",
+          "ev": [
+            "Roman",
+            "king of the gods"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Zeus",
+          "ev": [
+            "Greek",
+            "king of the gods"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Poseidon",
+          "ev": [
+            "ancient greek god of the sea",
+            "Poseidon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hermes",
+          "ev": [
+            "messenger of the gods",
+            "Hermes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-035",
+      "cat": "w-general",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش لون من ألوان قوس قزح التقليدية؟",
+        "en": "Which of these is not a colour of the traditional rainbow?"
+      },
+      "a": {
+        "ar": "الوردي",
+        "en": "Pink"
+      },
+      "x": [
+        {
+          "ar": "الأحمر",
+          "en": "Red"
+        },
+        {
+          "ar": "الأخضر",
+          "en": "Green"
+        },
+        {
+          "ar": "البرتقالي",
+          "en": "Orange"
+        }
+      ],
+      "why": {
+        "ar": "الوردي مش من الألوان السبعة التقليدية.",
+        "en": "Pink is not one of the seven traditional colours."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rainbow",
+          "ev": [
+            "Newton",
+            "indigo",
+            "violet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-036",
+      "cat": "w-general",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مفيش له جايزة نوبل؟",
+        "en": "Which of these has no Nobel Prize of its own?"
+      },
+      "a": {
+        "ar": "الرياضيات",
+        "en": "Mathematics"
+      },
+      "x": [
+        {
+          "ar": "الفيزياء",
+          "en": "Physics"
+        },
+        {
+          "ar": "الأدب",
+          "en": "Literature"
+        },
+        {
+          "ar": "السلام",
+          "en": "Peace"
+        }
+      ],
+      "why": {
+        "ar": "مفيش نوبل في الرياضيات.",
+        "en": "There is no Nobel Prize in mathematics."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nobel Prize",
+          "ev": [
+            "Physics",
+            "Chemistry",
+            "Literature",
+            "Peace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-037",
+      "cat": "w-general",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اترسمت بالزيت على لوح من خشب الحور.",
+          "en": "I was painted in oil on a panel of poplar wood."
+        },
+        {
+          "ar": "الست اللي فيّا هي ليزا ديل جوكوندو، مرات تاجر حرير من فلورنسا.",
+          "en": "The woman in me is Lisa del Giocondo, wife of a Florentine silk merchant."
+        },
+        {
+          "ar": "متعلّقة في متحف اللوفر في باريس.",
+          "en": "I hang in the Louvre in Paris."
+        },
+        {
+          "ar": "اللي رسمني ليوناردو دا فينشي، وابتسامتي مشهورة في الدنيا كلها.",
+          "en": "Leonardo da Vinci painted me, and my smile is famous worldwide."
+        }
+      ],
+      "a": {
+        "ar": "الموناليزا",
+        "en": "The Mona Lisa"
+      },
+      "x": [
+        {
+          "ar": "الصرخة",
+          "en": "The Scream"
+        },
+        {
+          "ar": "الفتاة ذات القرط اللؤلؤي",
+          "en": "Girl with a Pearl Earring"
+        },
+        {
+          "ar": "ليلة النجوم",
+          "en": "The Starry Night"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "poplar",
+            "oil"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "Lisa del Giocondo",
+            "Florentine",
+            "silk merchant"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "Louvre",
+            "Paris"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "Leonardo",
+            "painted such a work",
+            "Mona Lisa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-038",
+      "cat": "w-general",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مجموعة حكايات شعبية من الشرق.",
+          "en": "I am a collection of folk tales from the East."
+        },
+        {
+          "ar": "الحكايات فيّا بتحكيها شهرزاد للملك عشان تأجّل مصيرها.",
+          "en": "My stories are told by Scheherazade to a king to put off her fate."
+        },
+        {
+          "ar": "حكاية السندباد البحري جوايا.",
+          "en": "The tale of Sinbad the Sailor is inside me."
+        },
+        {
+          "ar": "الإنجليز بيسموني «Arabian Nights».",
+          "en": "In English I am also called the Arabian Nights."
+        }
+      ],
+      "a": {
+        "ar": "ألف ليلة وليلة",
+        "en": "One Thousand and One Nights"
+      },
+      "x": [
+        {
+          "ar": "كليلة ودمنة",
+          "en": "Kalila and Dimna"
+        },
+        {
+          "ar": "الشاهنامة",
+          "en": "The Shahnameh"
+        },
+        {
+          "ar": "حكايات كانتربري",
+          "en": "The Canterbury Tales"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "One Thousand and One Nights",
+          "ev": [
+            "folk tales",
+            "Middle East"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "One Thousand and One Nights",
+          "ev": [
+            "Scheherazade",
+            "king"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "One Thousand and One Nights",
+          "ev": [
+            "Sinbad",
+            "Sailor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "One Thousand and One Nights",
+          "ev": [
+            "Arabian Nights",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-039",
+      "cat": "w-general",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مخبر خيالي في روايات إنجليزية.",
+          "en": "I am a fictional detective in English stories."
+        },
+        {
+          "ar": "عنواني 221B شارع بيكر في لندن.",
+          "en": "My address is 221B Baker Street, London."
+        },
+        {
+          "ar": "صاحبي الدكتور واتسون هو اللي بيحكي حكاياتي.",
+          "en": "My friend Dr. Watson narrates most of my stories."
+        },
+        {
+          "ar": "اللي ألّفني آرثر كونان دويل.",
+          "en": "Arthur Conan Doyle created me."
+        }
+      ],
+      "a": {
+        "ar": "شرلوك هولمز",
+        "en": "Sherlock Holmes"
+      },
+      "x": [
+        {
+          "ar": "هيركيول بوارو",
+          "en": "Hercule Poirot"
+        },
+        {
+          "ar": "الآنسة ماربل",
+          "en": "Miss Marple"
+        },
+        {
+          "ar": "أرسين لوبين",
+          "en": "Arsene Lupin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherlock Holmes",
+          "ev": [
+            "fictional detective",
+            "Arthur Conan Doyle"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherlock Holmes",
+          "ev": [
+            "221B Baker Street",
+            "London"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherlock Holmes",
+          "ev": [
+            "Dr. Watson",
+            "narrat"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherlock Holmes",
+          "ev": [
+            "Arthur Conan Doyle",
+            "created"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-040",
+      "cat": "w-general",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اترسمت سنة 1889.",
+          "en": "I was painted in 1889."
+        },
+        {
+          "ar": "رسّامي كان في مصحة في سان ريمي بفرنسا وقت ما رسمني.",
+          "en": "My painter was at an asylum in Saint-Rémy, France, when he painted me."
+        },
+        {
+          "ar": "أنا دلوقتي في متحف الفن الحديث MoMA في نيويورك.",
+          "en": "I now hang in the Museum of Modern Art in New York."
+        },
+        {
+          "ar": "فيّا سما بتلف بدوامات، ورسّامي فينسنت فان غوخ.",
+          "en": "My sky swirls, and my painter was Vincent van Gogh."
+        }
+      ],
+      "a": {
+        "ar": "ليلة النجوم",
+        "en": "The Starry Night"
+      },
+      "x": [
+        {
+          "ar": "عباد الشمس",
+          "en": "Sunflowers"
+        },
+        {
+          "ar": "الصرخة",
+          "en": "The Scream"
+        },
+        {
+          "ar": "زنابق الماء",
+          "en": "Water Lilies"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Starry Night",
+          "ev": [
+            "1889",
+            "Saint-Rémy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Starry Night",
+          "ev": [
+            "asylum",
+            "Saint-Rémy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Starry Night",
+          "ev": [
+            "Museum of Modern Art",
+            "New York"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Starry Night",
+          "ev": [
+            "Vincent van Gogh",
+            "swirl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-041",
+      "cat": "w-general",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم مسرحية شكسبير: «روميو و___»",
+        "en": "Finish the title of Shakespeare's play: \"Romeo and ___\""
+      },
+      "a": {
+        "ar": "جولييت",
+        "en": "Juliet"
+      },
+      "x": [
+        {
+          "ar": "أوفيليا",
+          "en": "Ophelia"
+        },
+        {
+          "ar": "ديدمونة",
+          "en": "Desdemona"
+        },
+        {
+          "ar": "كورديليا",
+          "en": "Cordelia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Romeo and Juliet",
+          "ev": [
+            "Romeo and Juliet",
+            "William Shakespeare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-042",
+      "cat": "w-general",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الرواية: «أليس في بلاد ___»",
+        "en": "Finish the title: \"Alice's Adventures in ___\""
+      },
+      "a": {
+        "ar": "العجائب",
+        "en": "Wonderland"
+      },
+      "x": [
+        {
+          "ar": "الأحلام",
+          "en": "Dreamland"
+        },
+        {
+          "ar": "الخيال",
+          "en": "Fairyland"
+        },
+        {
+          "ar": "نارنيا",
+          "en": "Narnia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alice's Adventures in Wonderland",
+          "ev": [
+            "Wonderland",
+            "Lewis Carroll"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-043",
+      "cat": "w-general",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🧙⚡📚",
+      "q": {
+        "ar": "اسم أنهي سلسلة كتب ده؟",
+        "en": "Which book series is this?"
+      },
+      "a": {
+        "ar": "هاري بوتر",
+        "en": "Harry Potter"
+      },
+      "x": [
+        {
+          "ar": "الهوبيت",
+          "en": "The Hobbit"
+        },
+        {
+          "ar": "بيرسي جاكسون",
+          "en": "Percy Jackson"
+        },
+        {
+          "ar": "مباريات الجوع",
+          "en": "The Hunger Games"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Harry Potter",
+          "ev": [
+            "Harry Potter",
+            "J. K. Rowling",
+            "wizard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-1-044",
+      "cat": "w-general",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "💍🧙🌋",
+      "q": {
+        "ar": "اسم أنهي رواية ده؟",
+        "en": "Which novel is this?"
+      },
+      "a": {
+        "ar": "سيد الخواتم",
+        "en": "The Lord of the Rings"
+      },
+      "x": [
+        {
+          "ar": "الهوبيت",
+          "en": "The Hobbit"
+        },
+        {
+          "ar": "إيراجون",
+          "en": "Eragon"
+        },
+        {
+          "ar": "أغنية الجليد والنار",
+          "en": "A Song of Ice and Fire"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lord of the Rings",
+          "ev": [
+            "The Lord of the Rings",
+            "J. R. R. Tolkien"
+          ]
+        }
+      ]
+    }
+  ]
+}

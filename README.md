@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of LIBRARY_COUNT source-checked questions in 19 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 1,654 source-checked questions in 19 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** LIBRARY_COUNT questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** 1,654 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography and general knowledge. Every question is written in both languages.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
 - **Nine ways of asking.** Four choices, true or false, picture rounds (the photo starts zoomed in or blurred and clears with the clock), "who am I?" with clues that appear one at a time for fewer points, closest number wins, put four things in order, odd one out, complete the proverb or title, and titles spelled in emoji.

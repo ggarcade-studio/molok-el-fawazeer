@@ -1,0 +1,1859 @@
+{
+  "pack": "w-history-1",
+  "about": "World history: Greece and Rome, the Mongols, Vikings, Renaissance, exploration, revolutions, the world wars and the Cold War.",
+  "questions": [
+    {
+      "id": "w-history-1-001",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان معلّم الإسكندر الأكبر وهو صغير؟",
+        "en": "Who was the teacher of Alexander the Great when he was young?"
+      },
+      "a": {
+        "ar": "أرسطو",
+        "en": "Aristotle"
+      },
+      "x": [
+        {
+          "ar": "أفلاطون",
+          "en": "Plato"
+        },
+        {
+          "ar": "سقراط",
+          "en": "Socrates"
+        },
+        {
+          "ar": "هيبوقراط",
+          "en": "Hippocrates"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alexander the Great",
+          "ev": [
+            "tutored",
+            "Aristotle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-002",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "يوليوس قيصر اتقتل في أنهي شهر سنة 44 قبل الميلاد؟",
+        "en": "In which month was Julius Caesar assassinated in 44 BC?"
+      },
+      "a": {
+        "ar": "مارس",
+        "en": "March"
+      },
+      "x": [
+        {
+          "ar": "يناير",
+          "en": "January"
+        },
+        {
+          "ar": "يوليو",
+          "en": "July"
+        },
+        {
+          "ar": "ديسمبر",
+          "en": "December"
+        }
+      ],
+      "note": {
+        "ar": "يوم 15 مارس، اللي كان اسمه «منتصف مارس» عند الرومان.",
+        "en": "On 15 March, the Romans' \"Ides of March\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Assassination of Julius Caesar",
+          "ev": [
+            "15 March",
+            "44 BC",
+            "Caesar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-003",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أسرة رومانية بدأت بناء الكولوسيوم؟",
+        "en": "Which Roman dynasty began building the Colosseum?"
+      },
+      "a": {
+        "ar": "الفلافيين",
+        "en": "The Flavians"
+      },
+      "x": [
+        {
+          "ar": "الأنطونيين",
+          "en": "The Antonines"
+        },
+        {
+          "ar": "الجوليو-كلوديين",
+          "en": "The Julio-Claudians"
+        },
+        {
+          "ar": "السيفريين",
+          "en": "The Severans"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Colosseum",
+          "ev": [
+            "Flavian",
+            "Vespasian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-004",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الملك الإسبرطي اللي قاد المحاربين في معركة ثيرموبيلاي؟",
+        "en": "Which Spartan king led the Greek defenders at the Battle of Thermopylae?"
+      },
+      "a": {
+        "ar": "ليونيداس",
+        "en": "Leonidas"
+      },
+      "x": [
+        {
+          "ar": "بريكليس",
+          "en": "Pericles"
+        },
+        {
+          "ar": "لوكورجوس",
+          "en": "Lycurgus"
+        },
+        {
+          "ar": "أجيسيلاوس",
+          "en": "Agesilaus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Battle of Thermopylae",
+          "ev": [
+            "Leonidas I of Sparta",
+            "Xerxes I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-005",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الاسم اللي اتولد بيه جنكيز خان؟",
+        "en": "What was the birth name of Genghis Khan?"
+      },
+      "a": {
+        "ar": "تيموجين",
+        "en": "Temüjin"
+      },
+      "x": [
+        {
+          "ar": "تيمورلنك",
+          "en": "Timur"
+        },
+        {
+          "ar": "باتو",
+          "en": "Batu"
+        },
+        {
+          "ar": "أوغيداي",
+          "en": "Ögedei"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Genghis Khan",
+          "ev": [
+            "Temüjin",
+            "Genghis Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-006",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المستكشف الفايكنجي اللي بيتقال إنه وصل أمريكا الشمالية قبل كولومبوس بحوالي 500 سنة؟",
+        "en": "Which Viking explorer reached North America about 500 years before Columbus?"
+      },
+      "a": {
+        "ar": "ليف إريكسون",
+        "en": "Leif Erikson"
+      },
+      "x": [
+        {
+          "ar": "إريك الأحمر",
+          "en": "Erik the Red"
+        },
+        {
+          "ar": "راجنار لوثبروك",
+          "en": "Ragnar Lothbrok"
+        },
+        {
+          "ar": "هارولد هاردرادا",
+          "en": "Harald Hardrada"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Leif Erikson",
+          "ev": [
+            "Leif Erikson",
+            "North America",
+            "Columbus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-007",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي بكتيريا بيعتبرها العلماء سبب الطاعون الأسود في أوروبا؟",
+        "en": "Which bacterium do scientists blame for the Black Death in Europe?"
+      },
+      "a": {
+        "ar": "يرسينيا بيستيس",
+        "en": "Yersinia pestis"
+      },
+      "x": [
+        {
+          "ar": "ميكروب السل",
+          "en": "Mycobacterium tuberculosis"
+        },
+        {
+          "ar": "ميكروب الكوليرا",
+          "en": "Vibrio cholerae"
+        },
+        {
+          "ar": "ميكروب التيفود",
+          "en": "Salmonella typhi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Black Death",
+          "ev": [
+            "Yersinia pestis",
+            "bacterium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-008",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي سلطان عثماني فتح القسطنطينية سنة 1453؟",
+        "en": "Which Ottoman sultan conquered Constantinople in 1453?"
+      },
+      "a": {
+        "ar": "محمد الفاتح",
+        "en": "Mehmed II"
+      },
+      "x": [
+        {
+          "ar": "سليمان القانوني",
+          "en": "Suleiman the Magnificent"
+        },
+        {
+          "ar": "سليم الأول",
+          "en": "Selim I"
+        },
+        {
+          "ar": "بايزيد الأول",
+          "en": "Bayezid I"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fall of Constantinople",
+          "ev": [
+            "Mehmed II",
+            "1453",
+            "Ottoman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-009",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين رسم سقف كنيسة سيستين في الفاتيكان؟",
+        "en": "Who painted the ceiling of the Sistine Chapel in the Vatican?"
+      },
+      "a": {
+        "ar": "مايكل أنجلو",
+        "en": "Michelangelo"
+      },
+      "x": [
+        {
+          "ar": "ليوناردو دا فينشي",
+          "en": "Leonardo da Vinci"
+        },
+        {
+          "ar": "رافاييل",
+          "en": "Raphael"
+        },
+        {
+          "ar": "بوتيتشيلي",
+          "en": "Botticelli"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sistine Chapel ceiling",
+          "ev": [
+            "Michelangelo",
+            "ceiling",
+            "Sistine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-010",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كولومبوس سافر سنة 1492 وهو شغال لحساب ملوك أنهي دولة؟",
+        "en": "In 1492 Columbus sailed on behalf of the monarchs of which country?"
+      },
+      "a": {
+        "ar": "إسبانيا",
+        "en": "Spain"
+      },
+      "x": [
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        },
+        {
+          "ar": "إنجلترا",
+          "en": "England"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Christopher Columbus",
+          "ev": [
+            "1492",
+            "Catholic Monarchs",
+            "Spain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-011",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الألماني اللي اخترع المطبعة بالحروف المتحركة في أوروبا؟",
+        "en": "Which German is credited with bringing movable-type printing to Europe?"
+      },
+      "a": {
+        "ar": "يوهانس جوتنبرج",
+        "en": "Johannes Gutenberg"
+      },
+      "x": [
+        {
+          "ar": "مارتن لوثر",
+          "en": "Martin Luther"
+        },
+        {
+          "ar": "ألبرخت دورر",
+          "en": "Albrecht Dürer"
+        },
+        {
+          "ar": "يوهان كيبلر",
+          "en": "Johannes Kepler"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Johannes Gutenberg",
+          "ev": [
+            "Gutenberg",
+            "Mainz",
+            "movable type"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-012",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان قائد الجيش الأمريكي في حرب الاستقلال؟",
+        "en": "Who commanded the American army in the War of Independence?"
+      },
+      "a": {
+        "ar": "جورج واشنطن",
+        "en": "George Washington"
+      },
+      "x": [
+        {
+          "ar": "توماس جيفرسون",
+          "en": "Thomas Jefferson"
+        },
+        {
+          "ar": "بنجامين فرانكلين",
+          "en": "Benjamin Franklin"
+        },
+        {
+          "ar": "أبراهام لينكولن",
+          "en": "Abraham Lincoln"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "George Washington",
+          "ev": [
+            "George Washington",
+            "commander in chief of the Continental Army"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-013",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الحصن اللي اقتحمه أهل باريس يوم 14 يوليو 1789 وبدأت بيه الثورة الفرنسية؟",
+        "en": "Which fortress did Parisians storm on 14 July 1789, an early moment of the French Revolution?"
+      },
+      "a": {
+        "ar": "الباستيل",
+        "en": "The Bastille"
+      },
+      "x": [
+        {
+          "ar": "قصر فرساي",
+          "en": "The Palace of Versailles"
+        },
+        {
+          "ar": "متحف اللوفر",
+          "en": "The Louvre"
+        },
+        {
+          "ar": "قصر التويلري",
+          "en": "The Tuileries Palace"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Storming of the Bastille",
+          "ev": [
+            "14 July 1789",
+            "Bastille"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-014",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي حفيد لجنكيز خان أسس أسرة يوان في الصين؟",
+        "en": "Which grandson of Genghis Khan founded the Yuan dynasty in China?"
+      },
+      "a": {
+        "ar": "قوبلاي خان",
+        "en": "Kublai Khan"
+      },
+      "x": [
+        {
+          "ar": "هولاكو",
+          "en": "Hulagu Khan"
+        },
+        {
+          "ar": "باتو خان",
+          "en": "Batu Khan"
+        },
+        {
+          "ar": "أوغيداي خان",
+          "en": "Ögedei Khan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kublai Khan",
+          "ev": [
+            "Kublai",
+            "ruled Yuan China",
+            "grandson of Genghis Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-015",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الثورة الصناعية بدأت في أنهي بلد؟",
+        "en": "In which country did the Industrial Revolution begin?"
+      },
+      "a": {
+        "ar": "بريطانيا",
+        "en": "Great Britain"
+      },
+      "x": [
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "الولايات المتحدة",
+          "en": "The United States"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Industrial Revolution",
+          "ev": [
+            "beginning in",
+            "Great Britain",
+            "around 1760"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-016",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول إنسان مشي على سطح القمر؟",
+        "en": "Who was the first person to walk on the Moon?"
+      },
+      "a": {
+        "ar": "نيل أرمسترونج",
+        "en": "Neil Armstrong"
+      },
+      "x": [
+        {
+          "ar": "باز ألدرين",
+          "en": "Buzz Aldrin"
+        },
+        {
+          "ar": "يوري جاجارين",
+          "en": "Yuri Gagarin"
+        },
+        {
+          "ar": "جون جلين",
+          "en": "John Glenn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Neil Armstrong",
+          "ev": [
+            "Armstrong",
+            "first person to walk on the Moon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-017",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مسيرة غاندي الشهيرة سنة 1930 كانت احتجاج على إيه؟",
+        "en": "Gandhi's famous march in 1930 protested against what?"
+      },
+      "a": {
+        "ar": "ضريبة الملح",
+        "en": "The salt tax"
+      },
+      "x": [
+        {
+          "ar": "ضريبة الأراضي",
+          "en": "The land tax"
+        },
+        {
+          "ar": "ضريبة الشاي",
+          "en": "The tea tax"
+        },
+        {
+          "ar": "ضريبة القطن",
+          "en": "The cotton tax"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Salt March",
+          "ev": [
+            "salt tax",
+            "1930",
+            "Gandhi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-018",
+      "cat": "w-history",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "سور الصين العظيم بيتشاف بالعين المجردة من القمر.",
+        "en": "The Great Wall of China can be seen from the Moon with the naked eye."
+      },
+      "a": false,
+      "note": {
+        "ar": "ده كلام مشهور بس غلط؛ السور مش باين من القمر بالعين المجردة.",
+        "en": "A popular myth: the wall cannot be seen from the Moon with the naked eye."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Wall of China",
+          "ev": [
+            "naked eye",
+            "Moon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-019",
+      "cat": "w-history",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "تيتانيك غرقت في أول رحلة ليها.",
+        "en": "The Titanic sank on her first voyage."
+      },
+      "a": true,
+      "note": {
+        "ar": "غرقت في أبريل 1912.",
+        "en": "She sank in April 1912."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Titanic",
+          "ev": [
+            "maiden voyage",
+            "1912"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-020",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الإمبراطورية المغولية هي أكبر إمبراطورية متصلة في التاريخ.",
+        "en": "The Mongol Empire was the largest contiguous empire in history."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mongol Empire",
+          "ev": [
+            "largest contiguous empire in human history",
+            "Mongol Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-021",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المحاربين الفايكنج كانوا بيلبسوا خوذ فيها قرون في المعارك.",
+        "en": "Viking warriors wore horned helmets in battle."
+      },
+      "a": false,
+      "note": {
+        "ar": "الخوذ ذات القرون خيال من رسومات وأوبرا القرن التاسع عشر.",
+        "en": "Horned helmets are mostly an image from nineteenth-century art and opera."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vikings",
+          "ev": [
+            "no evidence that they wore horned",
+            "19th century"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-022",
+      "cat": "w-history",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "سور برلين وقع سنة 1989.",
+        "en": "The Berlin Wall fell in 1989."
+      },
+      "a": true,
+      "note": {
+        "ar": "يوم 9 نوفمبر 1989.",
+        "en": "On 9 November 1989."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Berlin Wall",
+          "ev": [
+            "9 November 1989",
+            "fall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-023",
+      "cat": "w-history",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "تيتانيك غرقت في أنهي سنة؟",
+        "en": "In what year did the Titanic sink?"
+      },
+      "a": 1912,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Titanic",
+          "ev": [
+            "15 April 1912",
+            "sank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-024",
+      "cat": "w-history",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "أبولو 11 هبطت على القمر سنة كام؟",
+        "en": "In what year did Apollo 11 land on the Moon?"
+      },
+      "a": 1969,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo 11",
+          "ev": [
+            "July 20, 1969",
+            "lunar module",
+            "Tranquility Base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-026",
+      "cat": "w-history",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الحرب العالمية التانية بدأت سنة كام؟",
+        "en": "In what year did the Second World War begin?"
+      },
+      "a": 1939,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World War II",
+          "ev": [
+            "1 September 1939",
+            "invasion of Poland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-027",
+      "cat": "w-history",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "حرب المئة سنة بين إنجلترا وفرنسا فضلت كام سنة بالظبط؟",
+        "en": "How many years did the Hundred Years' War between England and France actually last?"
+      },
+      "a": 116,
+      "unit": {
+        "ar": "سنة",
+        "en": "years"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hundred Years' War",
+          "ev": [
+            "116 years",
+            "Hundred Years"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-028",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أحداث العالم القديم دي من الأقدم للأحدث.",
+        "en": "Put these ancient-world events in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "معركة ماراثون",
+          "en": "Battle of Marathon",
+          "v": "490 BC"
+        },
+        {
+          "ar": "موت الإسكندر الأكبر",
+          "en": "Death of Alexander the Great",
+          "v": "323 BC"
+        },
+        {
+          "ar": "افتتاح الكولوسيوم",
+          "en": "Opening of the Colosseum",
+          "v": "AD 80"
+        },
+        {
+          "ar": "سقوط الإمبراطورية الرومانية الغربية",
+          "en": "Fall of the Western Roman Empire",
+          "v": "AD 476"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Battle of Marathon",
+          "ev": [
+            "490 BC",
+            "Athens"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexander the Great",
+          "ev": [
+            "323 BC",
+            "Babylon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Colosseum",
+          "ev": [
+            "AD 80",
+            "Titus"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fall of the Western Roman Empire",
+          "ev": [
+            "476",
+            "Odoacer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-030",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أحداث القرنين الأخيرين دي من الأقدم للأحدث.",
+        "en": "Put these events from the last 250 years in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "إعلان الاستقلال الأمريكي",
+          "en": "US Declaration of Independence",
+          "v": "1776"
+        },
+        {
+          "ar": "معركة واترلو",
+          "en": "The Battle of Waterloo",
+          "v": "1815"
+        },
+        {
+          "ar": "بداية الحرب العالمية الأولى",
+          "en": "The start of the First World War",
+          "v": "1914"
+        },
+        {
+          "ar": "نهاية الحرب العالمية التانية",
+          "en": "The end of the Second World War",
+          "v": "1945"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "United States Declaration of Independence",
+          "ev": [
+            "1776",
+            "adopted"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Battle of Waterloo",
+          "ev": [
+            "1815",
+            "Napoleon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "World War I",
+          "ev": [
+            "28 July 1914",
+            "11 November 1918"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "World War II",
+          "ev": [
+            "1945",
+            "Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-031",
+      "cat": "w-history",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أحداث الحرب الباردة دي من الأقدم للأحدث.",
+        "en": "Put these Cold War events in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "تأسيس حلف الناتو",
+          "en": "Founding of NATO",
+          "v": "1949"
+        },
+        {
+          "ar": "بناء سور برلين",
+          "en": "Building of the Berlin Wall",
+          "v": "1961"
+        },
+        {
+          "ar": "نهاية حرب فيتنام",
+          "en": "End of the Vietnam War",
+          "v": "1975"
+        },
+        {
+          "ar": "تفكك الاتحاد السوفيتي",
+          "en": "Dissolution of the Soviet Union",
+          "v": "1991"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NATO",
+          "ev": [
+            "4 April 1949",
+            "Washington"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Berlin Wall",
+          "ev": [
+            "13 August 1961",
+            "construction"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vietnam War",
+          "ev": [
+            "30 April 1975",
+            "Saigon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dissolution of the Soviet Union",
+          "ev": [
+            "26 December 1991",
+            "dissolved"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-032",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الاختراعات والاكتشافات دي من الأقدم للأحدث.",
+        "en": "Put these discoveries and inventions in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "طبعة جوتنبرج للإنجيل",
+          "en": "The Gutenberg Bible",
+          "v": "c. 1455"
+        },
+        {
+          "ar": "وصول فاسكو دا جاما للهند",
+          "en": "Vasco da Gama reaches India",
+          "v": "1498"
+        },
+        {
+          "ar": "أول طيران للأخوين رايت",
+          "en": "The Wright brothers' first flight",
+          "v": "1903"
+        },
+        {
+          "ar": "أول إنسان في الفضاء",
+          "en": "The first human in space",
+          "v": "1961"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gutenberg Bible",
+          "ev": [
+            "first finished copies were available in 1454 or 1455",
+            "Gutenberg"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vasco da Gama",
+          "ev": [
+            "1498",
+            "India"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wright brothers",
+          "ev": [
+            "1903",
+            "first"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "12 April 1961",
+            "first human"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-033",
+      "cat": "w-history",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما كانش إمبراطور روماني؟",
+        "en": "Which of these was not a Roman emperor?"
+      },
+      "a": {
+        "ar": "الإسكندر الأكبر",
+        "en": "Alexander the Great"
+      },
+      "x": [
+        {
+          "ar": "أغسطس",
+          "en": "Augustus"
+        },
+        {
+          "ar": "نيرون",
+          "en": "Nero"
+        },
+        {
+          "ar": "هادريان",
+          "en": "Hadrian"
+        }
+      ],
+      "why": {
+        "ar": "الإسكندر ملك مقدوني؛ التلاتة التانيين أباطرة رومان.",
+        "en": "Alexander was a Macedonian king; the other three were Roman emperors."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alexander the Great",
+          "ev": [
+            "King of Macedon",
+            "Alexander"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Augustus",
+          "ev": [
+            "Roman emperor",
+            "first"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nero",
+          "ev": [
+            "Roman emperor",
+            "Nero"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hadrian",
+          "ev": [
+            "Roman emperor",
+            "Hadrian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-034",
+      "cat": "w-history",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين من المستكشفين دول ما كانش برتغالي؟",
+        "en": "Which of these explorers was not Portuguese?"
+      },
+      "a": {
+        "ar": "كريستوفر كولومبوس",
+        "en": "Christopher Columbus"
+      },
+      "x": [
+        {
+          "ar": "ماجلان",
+          "en": "Ferdinand Magellan"
+        },
+        {
+          "ar": "فاسكو دا جاما",
+          "en": "Vasco da Gama"
+        },
+        {
+          "ar": "بارتولوميو دياز",
+          "en": "Bartolomeu Dias"
+        }
+      ],
+      "why": {
+        "ar": "كولومبوس من جنوة في إيطاليا؛ التلاتة التانيين برتغاليين.",
+        "en": "Columbus was from Genoa in Italy; the other three were Portuguese."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Christopher Columbus",
+          "ev": [
+            "Italian",
+            "Genoa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ferdinand Magellan",
+          "ev": [
+            "Portuguese",
+            "explorer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vasco da Gama",
+          "ev": [
+            "Portuguese",
+            "explorer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bartolomeu Dias",
+          "ev": [
+            "Portuguese",
+            "explorer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-035",
+      "cat": "w-history",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين من الرسامين دول ما كانش إيطالي؟",
+        "en": "Which of these painters was not Italian?"
+      },
+      "a": {
+        "ar": "رامبرانت",
+        "en": "Rembrandt"
+      },
+      "x": [
+        {
+          "ar": "رافاييل",
+          "en": "Raphael"
+        },
+        {
+          "ar": "بوتيتشيلي",
+          "en": "Botticelli"
+        },
+        {
+          "ar": "تيتيان",
+          "en": "Titian"
+        }
+      ],
+      "why": {
+        "ar": "رامبرانت هولندي؛ التلاتة التانيين إيطاليين من عصر النهضة.",
+        "en": "Rembrandt was Dutch; the other three were Italian Renaissance painters."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rembrandt",
+          "ev": [
+            "Dutch",
+            "Rembrandt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Raphael",
+          "ev": [
+            "Italian",
+            "Raphael"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sandro Botticelli",
+          "ev": [
+            "Italian",
+            "Botticelli"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Titian",
+          "ev": [
+            "Italian",
+            "Titian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-036",
+      "cat": "w-history",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما كانش من دول المحور في الحرب العالمية التانية؟",
+        "en": "Which of these was not an Axis power in the Second World War?"
+      },
+      "a": {
+        "ar": "الاتحاد السوفيتي",
+        "en": "The Soviet Union"
+      },
+      "x": [
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        }
+      ],
+      "why": {
+        "ar": "الاتحاد السوفيتي كان من الحلفاء.",
+        "en": "The Soviet Union was one of the Allies."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Axis powers",
+          "ev": [
+            "Germany",
+            "Italy",
+            "Japan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Allies of World War II",
+          "ev": [
+            "Soviet Union",
+            "Allies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-037",
+      "cat": "w-history",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في جزيرة كورسيكا سنة 1769.",
+          "en": "I was born on the island of Corsica in 1769."
+        },
+        {
+          "ar": "اتتوجت إمبراطور على فرنسا سنة 1804.",
+          "en": "I crowned myself Emperor of the French in 1804."
+        },
+        {
+          "ar": "اتنفيت لجزيرة إلبا وبعدين رجعت، لحد ما اتهزمت في واترلو.",
+          "en": "I was exiled to Elba, came back, and was beaten at Waterloo."
+        },
+        {
+          "ar": "مت وأنا منفي في جزيرة سانت هيلانة.",
+          "en": "I died in exile on the island of Saint Helena."
+        }
+      ],
+      "a": {
+        "ar": "نابليون بونابرت",
+        "en": "Napoleon Bonaparte"
+      },
+      "x": [
+        {
+          "ar": "لويس الرابع عشر",
+          "en": "Louis XIV"
+        },
+        {
+          "ar": "روبسبير",
+          "en": "Robespierre"
+        },
+        {
+          "ar": "شارلمان",
+          "en": "Charlemagne"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Napoleon",
+          "ev": [
+            "Corsica",
+            "1769"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Napoleon",
+          "ev": [
+            "Emperor of the French",
+            "1804"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Napoleon",
+          "ev": [
+            "Elba",
+            "Waterloo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Napoleon",
+          "ev": [
+            "Saint Helena",
+            "died"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-038",
+      "cat": "w-history",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في أتلانتا سنة 1929.",
+          "en": "I was born in Atlanta in 1929."
+        },
+        {
+          "ar": "خدت جايزة نوبل للسلام سنة 1964.",
+          "en": "I won the Nobel Peace Prize in 1964."
+        },
+        {
+          "ar": "سنة 1963 قلت خطاب شهير اسمه «عندي حلم».",
+          "en": "In 1963 I gave a famous speech, \"I Have a Dream\"."
+        },
+        {
+          "ar": "اتقتلت في ممفيس سنة 1968 وأنا بقاتل ضد التمييز العنصري.",
+          "en": "I was assassinated in Memphis in 1968 while fighting racial segregation."
+        }
+      ],
+      "a": {
+        "ar": "مارتن لوثر كينج",
+        "en": "Martin Luther King Jr."
+      },
+      "x": [
+        {
+          "ar": "مالكوم إكس",
+          "en": "Malcolm X"
+        },
+        {
+          "ar": "فريدريك دوجلاس",
+          "en": "Frederick Douglass"
+        },
+        {
+          "ar": "روزا باركس",
+          "en": "Rosa Parks"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Martin Luther King Jr.",
+          "ev": [
+            "Atlanta",
+            "1929"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Martin Luther King Jr.",
+          "ev": [
+            "Nobel Peace Prize",
+            "1964"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Martin Luther King Jr.",
+          "ev": [
+            "I Have a Dream",
+            "1963"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Martin Luther King Jr.",
+          "ev": [
+            "Memphis",
+            "1968"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-039",
+      "cat": "w-history",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بلدة اسمها فينشي في إيطاليا سنة 1452.",
+          "en": "I was born in the town of Vinci in Italy in 1452."
+        },
+        {
+          "ar": "كنت برسم وبنحت وبخترع وبدرس التشريح.",
+          "en": "I painted, sculpted, invented and studied anatomy."
+        },
+        {
+          "ar": "رسمت «العشاء الأخير».",
+          "en": "I painted \"The Last Supper\"."
+        },
+        {
+          "ar": "أشهر لوحة ليا بتبتسم من متحف اللوفر: الموناليزا.",
+          "en": "My most famous painting smiles from the Louvre: the Mona Lisa."
+        }
+      ],
+      "a": {
+        "ar": "ليوناردو دا فينشي",
+        "en": "Leonardo da Vinci"
+      },
+      "x": [
+        {
+          "ar": "مايكل أنجلو",
+          "en": "Michelangelo"
+        },
+        {
+          "ar": "رافاييل",
+          "en": "Raphael"
+        },
+        {
+          "ar": "دوناتيلو",
+          "en": "Donatello"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Leonardo da Vinci",
+          "ev": [
+            "Vinci",
+            "1452"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Leonardo da Vinci",
+          "ev": [
+            "painter",
+            "sculptor",
+            "anatomy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Leonardo da Vinci",
+          "ev": [
+            "Last Supper",
+            "Mona Lisa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mona Lisa",
+          "ev": [
+            "Louvre",
+            "Leonardo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-040",
+      "cat": "w-history",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1918 في جنوب أفريقيا.",
+          "en": "I was born in South Africa in 1918."
+        },
+        {
+          "ar": "قضيت 27 سنة في السجن، أغلبها في جزيرة روبن.",
+          "en": "I spent 27 years in prison, much of it on Robben Island."
+        },
+        {
+          "ar": "خدت جايزة نوبل للسلام سنة 1993.",
+          "en": "I shared the Nobel Peace Prize in 1993."
+        },
+        {
+          "ar": "بقيت أول رئيس أسود لجنوب أفريقيا سنة 1994.",
+          "en": "In 1994 I became South Africa's first Black president."
+        }
+      ],
+      "a": {
+        "ar": "نيلسون مانديلا",
+        "en": "Nelson Mandela"
+      },
+      "x": [
+        {
+          "ar": "ديزموند توتو",
+          "en": "Desmond Tutu"
+        },
+        {
+          "ar": "ستيف بيكو",
+          "en": "Steve Biko"
+        },
+        {
+          "ar": "كوامي نكروما",
+          "en": "Kwame Nkrumah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nelson Mandela",
+          "ev": [
+            "1918",
+            "South Africa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nelson Mandela",
+          "ev": [
+            "27 years",
+            "Robben Island"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nelson Mandela",
+          "ev": [
+            "Nobel Peace Prize",
+            "1993"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nelson Mandela",
+          "ev": [
+            "1994",
+            "first black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-041",
+      "cat": "w-history",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل جملة يوليوس قيصر اللاتينية الشهيرة: «Veni, vidi, ___»",
+        "en": "Finish Julius Caesar's famous Latin line: \"Veni, vidi, ___\""
+      },
+      "a": {
+        "ar": "vici",
+        "en": "vici"
+      },
+      "x": [
+        {
+          "ar": "vita",
+          "en": "vita"
+        },
+        {
+          "ar": "vale",
+          "en": "vale"
+        },
+        {
+          "ar": "vero",
+          "en": "vero"
+        }
+      ],
+      "note": {
+        "ar": "معناها «جيت، شُفت، انتصرت».",
+        "en": "It means \"I came, I saw, I conquered\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Veni, vidi, vici",
+          "ev": [
+            "Veni, vidi, vici",
+            "Julius Caesar",
+            "I came, I saw, I conquered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-042",
+      "cat": "w-history",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل جملة الرئيس كينيدي سنة 1963 في برلين: «Ich bin ein ___»",
+        "en": "Finish President Kennedy's 1963 line in Berlin: \"Ich bin ein ___\""
+      },
+      "a": {
+        "ar": "Berliner",
+        "en": "Berliner"
+      },
+      "x": [
+        {
+          "ar": "Frankfurter",
+          "en": "Frankfurter"
+        },
+        {
+          "ar": "Münchner",
+          "en": "Münchner"
+        },
+        {
+          "ar": "Deutscher",
+          "en": "Deutscher"
+        }
+      ],
+      "note": {
+        "ar": "معناها «أنا برليني».",
+        "en": "It means \"I am a Berliner\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ich bin ein Berliner",
+          "ev": [
+            "Ich bin ein Berliner",
+            "Kennedy",
+            "1963"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-043",
+      "cat": "w-history",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🐴🏛️🔥",
+      "q": {
+        "ar": "إيه الخدعة الشهيرة اللي دخل بيها اليونانيين مدينة طروادة؟",
+        "en": "What famous trick got the Greeks into the city of Troy?"
+      },
+      "a": {
+        "ar": "الحصان الخشبي",
+        "en": "The Trojan Horse"
+      },
+      "x": [
+        {
+          "ar": "السلم الخشبي",
+          "en": "The wooden ladder"
+        },
+        {
+          "ar": "السفينة الشبح",
+          "en": "The ghost ship"
+        },
+        {
+          "ar": "البوابة الذهبية",
+          "en": "The golden gate"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Trojan Horse",
+          "ev": [
+            "Trojan Horse",
+            "Greeks",
+            "Troy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-1-044",
+      "cat": "w-history",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🗽🇫🇷🎁",
+      "q": {
+        "ar": "إيه التمثال ده، وهدية من فرنسا لأمريكا؟",
+        "en": "Which statue is this, a gift from France to America?"
+      },
+      "a": {
+        "ar": "تمثال الحرية",
+        "en": "The Statue of Liberty"
+      },
+      "x": [
+        {
+          "ar": "تمثال المسيح الفادي",
+          "en": "Christ the Redeemer"
+        },
+        {
+          "ar": "تمثال داود",
+          "en": "Michelangelo's David"
+        },
+        {
+          "ar": "أبو الهول",
+          "en": "The Sphinx"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Statue of Liberty",
+          "ev": [
+            "gift",
+            "France",
+            "Statue of Liberty"
+          ]
+        }
+      ]
+    }
+  ]
+}

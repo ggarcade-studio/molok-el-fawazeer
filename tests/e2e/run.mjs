@@ -581,7 +581,9 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   equal(await stampText(host), "Right!", "the host's stamp");
   equal(await stampText(guest), "Wrong!", "the guest's stamp");
   const first = await myScore(host);
-  assert(first >= 200 && first <= 300, `a doubled right answer with a speed bonus should be 200 to 300, got ${first}`);
+  // Doubled, with up to half again for speed: true/false is worth 60, the others 100.
+  const worth = q.type === "tf" ? 60 : 100;
+  assert(first >= worth * 2 && first <= worth * 3, `a doubled right answer with a speed bonus should be ${worth * 2} to ${worth * 3}, got ${first}`);
   equal(await myScore(guest), 0, "a wrong answer scores nothing");
   await host.locator(".answer-band").getByText(byId.get(q.id).type === "tf" ? /True|False/ : byId.get(q.id).a.en).first().waitFor();
   assert(await fits(host), "the reveal should fit one phone screen");

@@ -272,10 +272,12 @@ for (const [group, members] of groups) {
   if (members.length < 8) continue;
   members.forEach((entry, rank) => {
     const { topic, qid, kind, file, url } = entry;
-    const share = rank / members.length;
     // Only the best known of each kind are asked: the rest are too obscure to be
     // fun (they still serve as wrong answers), and no kind should swamp its category.
-    if (rank >= (PER_KIND_OF[kind] ?? PER_KIND) || share > 0.9 || topic.v < 1500) return;
+    const asked = Math.min(PER_KIND_OF[kind] ?? PER_KIND, Math.ceil(members.length * 0.9));
+    if (rank >= asked || topic.v < 1500) return;
+    // Difficulty is fame among the ones that are asked.
+    const share = rank / asked;
     const d = share < 0.4 ? 1 : share < 0.75 ? 2 : 3;
 
     // Wrong answers: neighbours in fame, shuffled, never the same name twice.
