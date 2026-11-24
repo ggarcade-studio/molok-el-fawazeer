@@ -55,14 +55,14 @@ All share these fields: `id` (`<pack name>-<number>`, for example `a-film-1-014`
 | `who` | "Who am I?", clues appear one at a time for fewer points | `clues` (four, hardest first, in the first person), `a`, `x` |
 | `fill` | Complete the proverb, title or line | `q` with the gap written `___`, `a`, `x` |
 | `emoji` | Work out a title from emoji | `emoji`, `q`, `a`, `x` |
-| `pic` | Name what is in a photo | Built by `npm run questions:pictures` from Wikidata; not written by hand |
+| `pic` | Name what is in a photo or flag | Built by `npm run questions:pictures` from Wikidata; not written by hand. The `w-flags` category holds only these |
 
 Notes on each:
 
 - **Wrong answers (`x`)** must be the same kind of thing as the right one and believable: for a footballer, three other footballers of the same era. No joke options, no "all of the above", and none that is also correct.
 - **`tf`**: about half true, half false. A false statement should be false in an interesting way, not by changing a digit.
 - **`num`**: pick numbers people can estimate and enjoy arguing about: a height, a year, a count, a distance. A question whose answer is a year has no `unit`.
-- **`order`**: values must be clearly apart (years at least two apart). Say the direction in the question: "oldest first", "من الأقدم للأحدث".
+- **`order`**: values must be clearly apart (years at least two apart). Say the direction in the question: "oldest first", "من الأقدم للأحدث". Write each `v` in digits ("1998", "4,806"): it is shown on Arabic screens too. A few common units and dates are translated for Arabic readers (BC, AD, c., months, m, km², kg, g), but digits alone are safest.
 - **`odd`**: three share one clear property and the fourth clearly does not. `why` states the property.
 - **`who`**: the subject can be a person, a place, a club, a film, an animal or a thing. The first clue should stump most people; the last should give it away. The three wrong answers appear only after a player commits, so make them close.
 - **`fill`**: proverbs, film and song titles, famous sayings. For songs use the title only (titles are often the opening words); we do not quote lyrics beyond that.

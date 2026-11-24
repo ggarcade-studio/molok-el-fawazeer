@@ -124,6 +124,13 @@ try {
   const lobby = await game("all", []);
   await lobby.page.evaluate(() => window.scrollTo(0, 0));
   await shot(lobby.page, "3-lobby.jpg");
+  // A guest's lobby: the host's choices as a summary, and the question language.
+  const guest = await open(`/ar/room/${lobby.code}`);
+  await guest.locator("input").fill("سلمى");
+  await guest.locator("form button[type=submit]").click();
+  await guest.locator("[data-summary]").waitFor();
+  await guest.locator("[data-summary]").evaluate((el) => el.previousElementSibling?.scrollIntoView({ block: "start" }));
+  await shot(guest, "3b-lobby-guest.jpg");
 
   // 3. A four-choice question, then its reveal.
   const mc = await game("all", ["mc"]);

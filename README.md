@@ -1,21 +1,22 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 1,654 source-checked questions in 19 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of LIBRARY_COUNT source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 1,654 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** LIBRARY_COUNT questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
+- **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
-- **Nine ways of asking.** Four choices, true or false, picture rounds (the photo starts zoomed in or blurred and clears with the clock), "who am I?" with clues that appear one at a time for fewer points, closest number wins, put four things in order, odd one out, complete the proverb or title, and titles spelled in emoji.
+- **Nine ways of asking.** Four choices, true or false, picture rounds (a face, a city, a landmark, a dish or a flag that starts zoomed in or blurred and clears with the clock), "who am I?" with clues that appear one at a time for fewer points, closest number wins, put four things in order, odd one out, complete the proverb or title, and titles spelled in emoji.
 - **Two formats, chosen before the room is made.** *Everyone answers*: the question shows on every phone and everyone answers against the clock. *Buzzer*: first to buzz gets the choices; a wrong answer costs 50 and opens the question to the others.
-- **Rounds with a topic.** Five questions a round on one category, easy to hard. Quick (3 rounds), standard (5) or long (7) games; the host picks the categories, the difficulty and which ways of asking are in play.
+- **Rounds with a topic.** Five questions a round on one category, easy to hard. Games of 10, 20, 30 or 40 questions (two to eight rounds); the host picks the categories, the difficulty and which ways of asking are in play.
 - **Twists, each with a switch.** Speed and streak bonuses; a double to play twice per game (×2 if right, minus 100 if wrong); whoever is last picks the next round's topic; and a secret bet on the last question.
 - **Teams or everyone for themselves.** Two to four teams, picked in the lobby. When everyone answers a team earns its members' average, so uneven teams stay fair; on the buzzer one member answers for the team.
 - **A big screen if you have one.** Open the room's screen link on a TV or laptop: the invite in the lobby, then each question, who buzzed, the answer and the standings. It is optional; phones show everything too.
-- **One phone works too.** Pass it around: everyone gets a question of their own.
+- **One phone works too.** Pass it around: everyone gets questions of their own, 10 to 40 each.
 - **Online rooms without accounts.** A four-letter code, a QR code and a link. Late arrivals can join mid-game, a refresh puts you back in your seat, and the host can pause, skip ahead, remove players or end the game.
 - **The server keeps the secrets.** The right answer never reaches a browser before the reveal: options stay hidden until they are yours to pick from, clues arrive one at a time, and photos are served under random addresses so a file name cannot give them away. The server runs the clock, the buzzer order and the scoring.
 - **A wrong question can be pulled on the spot.** The host's flag button at the reveal removes the question from play for good.
@@ -43,11 +44,56 @@ Online rooms live in the memory of the one server process, so any setup with a s
 
 - **Same Wi-Fi.** Run `npm run party` and create a room. The lobby shows a QR code and a link with your computer's network address (for example `http://192.168.1.20:3000/room/ABCD`) for phones on the same network.
 - **Friends somewhere else.** Run `npm run party`, then open a tunnel to port 3000, for example `cloudflared tunnel --url http://localhost:3000` or `ngrok http 3000`. Open the game through the tunnel's address and share the room link from the lobby.
-- **Always on.** Deploy to a host that keeps one Node process running (Railway, Render, Fly.io, a VPS) with `npm run build` and `npm start`.
-
-Serverless hosting that spreads requests over several instances (Vercel's default) will not keep a room together as it stands.
+- **Always on.** Put it on a server: see the next section.
 
 What the server remembers between nights lives in the `data/` folder: `data/crews/` (what each crew has seen), `data/flagged.json` (reported questions) and `data/photos/` (photos it has already fetched). Keep that folder when you move or redeploy the game; delete it to start fresh.
+
+## Put it on a server
+
+The game is one Node server that keeps rooms in memory and writes a little to disk, so it needs a host that runs **one long-lived instance with a persistent folder**. That rules out serverless hosting that spreads requests over several instances (Vercel's default): a room would not stay together.
+
+**With Docker** (any VPS, or a host that builds from a Dockerfile, such as Railway, Render or Fly.io):
+
+```bash
+docker compose up -d --build
+```
+
+or by hand:
+
+```bash
+docker build -t molok-el-fawazeer .
+docker run -d -p 3000:3000 -v fawazeer-data:/data -e MOLOK_PASSWORD=something --restart unless-stopped molok-el-fawazeer
+```
+
+The image runs Next's standalone server on port 3000 (`PORT` changes it) and keeps what the game remembers in the `/data` volume. On a hosting platform, attach a persistent volume at `/data` and keep the service to one instance. `/api/health` answers `{"ok":true}` for health checks.
+
+**Without Docker** (a VPS with Node 24):
+
+```bash
+npm ci
+npm run build
+MOLOK_PASSWORD=something PORT=3000 npm start
+```
+
+Keep it running with a process manager such as `pm2` or a systemd service, and keep the `data/` folder between deploys.
+
+**HTTPS.** Phones are happiest on https, and the share sheet and clipboard buttons need it. Put a reverse proxy in front. With [Caddy](https://caddyserver.com), which fetches the certificate itself, the whole configuration is:
+
+```
+trivia.example.com {
+    reverse_proxy localhost:3000
+}
+```
+
+The live feed is a long-lived server-sent-events stream; Caddy passes it through as it is. With nginx, turn off buffering for `/api/rooms/` (`proxy_buffering off;`) and raise `proxy_read_timeout` to an hour.
+
+**A password.** Anyone who has the address can play, create crews and reset what a crew has seen. On a public server set `MOLOK_PASSWORD`: every browser then asks for it once (any user name, that password) before showing anything. A room link sent to a friend asks for it too. `/api/health` stays open so the host can check on the server.
+
+| Setting | What it does |
+|---|---|
+| `PORT` | The port to listen on (default 3000) |
+| `MOLOK_PASSWORD` | Ask for this password before anything else (default: no password) |
+| `MOLOK_DATA_DIR` | Where crews, reported questions and photos are kept (default `data/`, `/data` in Docker) |
 
 ## Project layout
 
@@ -69,7 +115,8 @@ What the server remembers between nights lives in the `data/` folder: `data/crew
 | `src/app/[lang]/` | The pages: home, a room, its big screen, and one phone |
 | `src/components/Board.tsx`, `Dock.tsx` | The question card (all nine types and the reveal) and the answer controls under it |
 | `src/components/OnlineRoom.tsx`, `ScreenRoom.tsx`, `LocalGame.tsx`, `Home.tsx` | The screens built around them |
-| `src/proxy.ts` | Sends a link without a language (such as a shared room link) to `/ar` or `/en` |
+| `src/proxy.ts` | Asks for the site password if one is set; sends a link without a language (such as a shared room link) to `/ar` or `/en` |
+| `Dockerfile`, `docker-compose.yml` | The server as a container, with its `/data` volume |
 | `tests/unit/` | Tests for the rules, the room server, crews, the text and the library |
 | `tests/e2e/run.mjs` | Tests that build the game and play every format in a real browser |
 | `dev/bot.mjs`, `dev/shots.mjs` | Bot players for trying rooms by hand; the script that takes the screenshots |
@@ -112,7 +159,7 @@ Wikipedia limits anonymous scripts to about 10 requests a minute, so the scripts
 WIKI_CONTACT="you@example.com" npm run questions:verify
 ```
 
-`npm run questions:pictures` rebuilds the picture questions. A topic becomes one only if Wikidata confirms what it is (a footballer, a singer, a city, a landmark, a dish) and that the photo is the image it holds for that subject. Wrong answers are the same kind of thing, the same gender for people, from the same part of the world and about as well known. Photos are loaded from Wikimedia Commons by the server and cached in `data/photos/`.
+`npm run questions:pictures` rebuilds the picture questions. A topic becomes one only if Wikidata confirms what it is (a footballer, a singer, a city, a landmark, a dish) and that the photo is the image it holds for that subject. Wrong answers are the same kind of thing, the same gender for people, from the same part of the world and about as well known. The same script asks Wikidata for the flag of every UN member and Palestine; wrong answers come from the same region (Arab flags against Arab flags), and near-identical flags such as Chad and Romania are never offered together. Photos are loaded from Wikimedia Commons by the server and cached in `data/photos/`.
 
 A question reported during a game (the host's flag button at the reveal) is listed in `data/flagged.json` and not asked again. `node scripts/drop-questions.mjs --flagged` takes the reported ones out of their packs.
 
@@ -120,7 +167,7 @@ A question reported during a game (the host's flag button at the reveal) is list
 
 ## Next steps
 
-- **More packs.** Each category has one pack of about 40 written questions; a second pack per category with a different theme (the list is in `questions/README.md`) would double the written library. Picture questions could also cover flags and club crests.
+- **More packs.** The themes still waiting for a second pack are listed in `questions/README.md`.
 - **Reversed words and "name a song with this word".** Two formats from Egyptian game shows that need a judge rather than a right answer; they would suit a quizmaster mode.
 - **Online play on serverless hosting.** Move the room store in `src/lib/server/rooms.ts` and the crew files to a shared database such as Redis.
 

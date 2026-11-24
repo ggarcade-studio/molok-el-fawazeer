@@ -1,0 +1,1989 @@
+{
+  "pack": "a-geo-2",
+  "about": "The Arab world beyond Egypt: capitals, currencies, rivers, deserts, straits, islands and landmarks.",
+  "questions": [
+    {
+      "id": "a-geo-2-001",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة المغرب إيه؟",
+        "en": "What is the capital of Morocco?"
+      },
+      "a": {
+        "ar": "الرباط",
+        "en": "Rabat"
+      },
+      "x": [
+        {
+          "ar": "الدار البيضاء",
+          "en": "Casablanca"
+        },
+        {
+          "ar": "مراكش",
+          "en": "Marrakesh"
+        },
+        {
+          "ar": "فاس",
+          "en": "Fez"
+        }
+      ],
+      "note": {
+        "ar": "الدار البيضاء أكبر مدينة، بس العاصمة الرباط.",
+        "en": "Casablanca is the largest city, but the capital is Rabat."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Morocco",
+          "ev": [
+            "its capital is Rabat",
+            "largest city is Casablanca"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-002",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم عملة السعودية؟",
+        "en": "What is the name of Saudi Arabia's currency?"
+      },
+      "a": {
+        "ar": "الريال",
+        "en": "Riyal"
+      },
+      "x": [
+        {
+          "ar": "الدينار",
+          "en": "Dinar"
+        },
+        {
+          "ar": "الدرهم",
+          "en": "Dirham"
+        },
+        {
+          "ar": "الجنيه",
+          "en": "Pound"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia",
+          "ev": [
+            "Saudi riyal",
+            "riyal",
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-003",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهرين بيعدّوا في العراق؟",
+        "en": "Which pair of rivers flows through Iraq?"
+      },
+      "a": {
+        "ar": "دجلة والفرات",
+        "en": "The Tigris and the Euphrates"
+      },
+      "x": [
+        {
+          "ar": "النيل والعطبرة",
+          "en": "The Nile and the Atbara"
+        },
+        {
+          "ar": "الأردن واليرموك",
+          "en": "The Jordan and the Yarmouk"
+        },
+        {
+          "ar": "العاصي والليطاني",
+          "en": "The Orontes and the Litani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iraq",
+          "ev": [
+            "Tigris",
+            "Euphrates",
+            "Mesopotamia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-004",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة من دول أكبر في المساحة؟",
+        "en": "Which of these Arab countries is the largest by area?"
+      },
+      "a": {
+        "ar": "الجزائر",
+        "en": "Algeria"
+      },
+      "x": [
+        {
+          "ar": "السعودية",
+          "en": "Saudi Arabia"
+        },
+        {
+          "ar": "ليبيا",
+          "en": "Libya"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        }
+      ],
+      "note": {
+        "ar": "مساحتها حوالي 2,381,741 كم².",
+        "en": "Its area is about 2,381,741 km²."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algeria",
+          "ev": [
+            "Algeria",
+            "2,381,741",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia",
+          "ev": [
+            "2,149,690",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Libya",
+          "ev": [
+            "1,759,540",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iraq",
+          "ev": [
+            "438,317",
+            "area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-005",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مضيق باب المندب بيوصّل البحر الأحمر بأنهي خليج؟",
+        "en": "The Bab-el-Mandeb strait links the Red Sea to which gulf?"
+      },
+      "a": {
+        "ar": "خليج عدن",
+        "en": "The Gulf of Aden"
+      },
+      "x": [
+        {
+          "ar": "الخليج العربي",
+          "en": "The Persian Gulf"
+        },
+        {
+          "ar": "خليج السويس",
+          "en": "The Gulf of Suez"
+        },
+        {
+          "ar": "خليج عمان",
+          "en": "The Gulf of Oman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bab-el-Mandeb",
+          "ev": [
+            "Red Sea",
+            "Gulf of Aden",
+            "strait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-006",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مضيق هرمز بيوصّل الخليج العربي بأنهي خليج؟",
+        "en": "The Strait of Hormuz links the Persian Gulf to which gulf?"
+      },
+      "a": {
+        "ar": "خليج عمان",
+        "en": "The Gulf of Oman"
+      },
+      "x": [
+        {
+          "ar": "خليج عدن",
+          "en": "The Gulf of Aden"
+        },
+        {
+          "ar": "خليج السويس",
+          "en": "The Gulf of Suez"
+        },
+        {
+          "ar": "خليج العقبة",
+          "en": "The Gulf of Aqaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Strait of Hormuz",
+          "ev": [
+            "Persian Gulf",
+            "Gulf of Oman",
+            "strait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-007",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الجامع الأموي الشهير موجود في أنهي عاصمة؟",
+        "en": "The famous Umayyad Mosque is in which capital?"
+      },
+      "a": {
+        "ar": "دمشق",
+        "en": "Damascus"
+      },
+      "x": [
+        {
+          "ar": "بغداد",
+          "en": "Baghdad"
+        },
+        {
+          "ar": "عمّان",
+          "en": "Amman"
+        },
+        {
+          "ar": "بيروت",
+          "en": "Beirut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Umayyad Mosque",
+          "ev": [
+            "Damascus",
+            "oldest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-008",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المدينة المغربية شفشاون مشهورة بحيطانها المدهونة بلون إيه؟",
+        "en": "The Moroccan city of Chefchaouen is famous for its walls painted which colour?"
+      },
+      "a": {
+        "ar": "أزرق",
+        "en": "Blue"
+      },
+      "x": [
+        {
+          "ar": "وردي",
+          "en": "Pink"
+        },
+        {
+          "ar": "أصفر",
+          "en": "Yellow"
+        },
+        {
+          "ar": "أخضر",
+          "en": "Green"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chefchaouen",
+          "ev": [
+            "blue",
+            "Chefchaouen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-009",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة قطر إيه؟",
+        "en": "What is the capital of Qatar?"
+      },
+      "a": {
+        "ar": "الدوحة",
+        "en": "Doha"
+      },
+      "x": [
+        {
+          "ar": "المنامة",
+          "en": "Manama"
+        },
+        {
+          "ar": "مسقط",
+          "en": "Muscat"
+        },
+        {
+          "ar": "أبوظبي",
+          "en": "Abu Dhabi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Qatar",
+          "ev": [
+            "Doha",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-010",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في أنهي عاصمة عربية بيتقابل النيل الأزرق والنيل الأبيض؟",
+        "en": "In which Arab capital do the Blue Nile and the White Nile meet?"
+      },
+      "a": {
+        "ar": "الخرطوم",
+        "en": "Khartoum"
+      },
+      "x": [
+        {
+          "ar": "القاهرة",
+          "en": "Cairo"
+        },
+        {
+          "ar": "أسوان",
+          "en": "Aswan"
+        },
+        {
+          "ar": "جوبا",
+          "en": "Juba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khartoum",
+          "ev": [
+            "Khartoum",
+            "Blue Nile",
+            "White Nile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-011",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة لبنان إيه؟",
+        "en": "What is the capital of Lebanon?"
+      },
+      "a": {
+        "ar": "بيروت",
+        "en": "Beirut"
+      },
+      "x": [
+        {
+          "ar": "طرابلس",
+          "en": "Tripoli"
+        },
+        {
+          "ar": "صيدا",
+          "en": "Sidon"
+        },
+        {
+          "ar": "صور",
+          "en": "Tyre"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lebanon",
+          "ev": [
+            "Beirut",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-012",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة الجزائر إيه؟",
+        "en": "What is the capital of Algeria?"
+      },
+      "a": {
+        "ar": "الجزائر العاصمة",
+        "en": "Algiers"
+      },
+      "x": [
+        {
+          "ar": "وهران",
+          "en": "Oran"
+        },
+        {
+          "ar": "قسنطينة",
+          "en": "Constantine"
+        },
+        {
+          "ar": "عنابة",
+          "en": "Annaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algeria",
+          "ev": [
+            "Algiers",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-013",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة عربية على حدود مصر الجنوبية؟",
+        "en": "Which Arab country lies on Egypt's southern border?"
+      },
+      "a": {
+        "ar": "السودان",
+        "en": "Sudan"
+      },
+      "x": [
+        {
+          "ar": "ليبيا",
+          "en": "Libya"
+        },
+        {
+          "ar": "تشاد",
+          "en": "Chad"
+        },
+        {
+          "ar": "إريتريا",
+          "en": "Eritrea"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt",
+          "ev": [
+            "Sudan",
+            "south",
+            "Libya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-014",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عملة الكويت اسمها إيه؟",
+        "en": "What is the currency of Kuwait called?"
+      },
+      "a": {
+        "ar": "الدينار",
+        "en": "Dinar"
+      },
+      "x": [
+        {
+          "ar": "الريال",
+          "en": "Riyal"
+        },
+        {
+          "ar": "الدرهم",
+          "en": "Dirham"
+        },
+        {
+          "ar": "الجنيه",
+          "en": "Pound"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kuwait",
+          "ev": [
+            "Kuwaiti dinar",
+            "dinar",
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-015",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة الأردن إيه؟",
+        "en": "What is the capital of Jordan?"
+      },
+      "a": {
+        "ar": "عمّان",
+        "en": "Amman"
+      },
+      "x": [
+        {
+          "ar": "إربد",
+          "en": "Irbid"
+        },
+        {
+          "ar": "الزرقاء",
+          "en": "Zarqa"
+        },
+        {
+          "ar": "العقبة",
+          "en": "Aqaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jordan",
+          "ev": [
+            "Amman",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-016",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة سلطنة عُمان إيه؟",
+        "en": "What is the capital of Oman?"
+      },
+      "a": {
+        "ar": "مسقط",
+        "en": "Muscat"
+      },
+      "x": [
+        {
+          "ar": "صحار",
+          "en": "Sohar"
+        },
+        {
+          "ar": "نزوى",
+          "en": "Nizwa"
+        },
+        {
+          "ar": "صور",
+          "en": "Sur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Oman",
+          "ev": [
+            "Muscat",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-017",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "نهر الأردن بينتهي في أنهي بحيرة أو بحر؟",
+        "en": "The Jordan River ends in which body of water?"
+      },
+      "a": {
+        "ar": "البحر الميت",
+        "en": "The Dead Sea"
+      },
+      "x": [
+        {
+          "ar": "البحر الأحمر",
+          "en": "The Red Sea"
+        },
+        {
+          "ar": "البحر المتوسط",
+          "en": "The Mediterranean Sea"
+        },
+        {
+          "ar": "خليج العقبة",
+          "en": "The Gulf of Aqaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jordan River",
+          "ev": [
+            "Dead Sea",
+            "Sea of Galilee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-018",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "البحرين دولة جزرية.",
+        "en": "Bahrain is an island country."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bahrain",
+          "ev": [
+            "island country",
+            "Bahrain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-019",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "دبي هي عاصمة الإمارات.",
+        "en": "Dubai is the capital of the United Arab Emirates."
+      },
+      "a": false,
+      "note": {
+        "ar": "العاصمة أبوظبي، ودبي أكبر مدينة.",
+        "en": "The capital is Abu Dhabi; Dubai is the largest city."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "United Arab Emirates",
+          "ev": [
+            "Abu Dhabi",
+            "capital",
+            "Dubai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-020",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الحدود البرية الوحيدة لقطر هي مع السعودية.",
+        "en": "Qatar's only land border is with Saudi Arabia."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Qatar",
+          "ev": [
+            "Saudi Arabia",
+            "sole land border"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-021",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "جزر القمر، الدولة الجزرية في المحيط الهندي، عضو في جامعة الدول العربية.",
+        "en": "The island nation of Comoros, in the Indian Ocean, is a member of the Arab League."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab League",
+          "ev": [
+            "Comoros",
+            "Djibouti",
+            "Somalia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-022",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "نهرا دجلة والفرات بيصبّوا في البحر الأحمر.",
+        "en": "The Tigris and the Euphrates both flow into the Red Sea."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيتقابلوا في شط العرب ويصبّوا في الخليج.",
+        "en": "They meet at the Shatt al-Arab and flow into the Gulf."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shatt al-Arab",
+          "ev": [
+            "Tigris",
+            "Euphrates",
+            "Persian Gulf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-023",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "برج خليفة في دبي ارتفاعه كام متر؟",
+        "en": "How tall is the Burj Khalifa in Dubai, in metres?"
+      },
+      "a": 828,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "828 m",
+            "tallest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-024",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "نهر دجلة طوله حوالي كام كيلومتر؟",
+        "en": "About how long is the Tigris, in kilometres?"
+      },
+      "a": 1750,
+      "unit": {
+        "ar": "كيلومتر",
+        "en": "kilometres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tigris",
+          "ev": [
+            "1,750 km",
+            "Tigris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-025",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "أعلى قمة في جبال الأطلس (جبل توبقال) ارتفاعها كام متر؟",
+        "en": "How high is Mount Toubkal, the highest peak of the Atlas Mountains, in metres?"
+      },
+      "a": 4167,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Toubkal",
+          "ev": [
+            "4,167 m",
+            "highest peak",
+            "Atlas Mountains"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-026",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "جبال الأطلس بتمتد حوالي كام كيلومتر؟",
+        "en": "About how far do the Atlas Mountains stretch, in kilometres?"
+      },
+      "a": 2500,
+      "unit": {
+        "ar": "كيلومتر",
+        "en": "kilometres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atlas Mountains",
+          "ev": [
+            "2,500 km",
+            "Morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-027",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدول العربية دي من الأكبر للأصغر في المساحة.",
+        "en": "Put these Arab countries in order of area, largest first."
+      },
+      "items": [
+        {
+          "ar": "الجزائر",
+          "en": "Algeria",
+          "v": "2,381,741"
+        },
+        {
+          "ar": "ليبيا",
+          "en": "Libya",
+          "v": "1,759,540"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq",
+          "v": "438,317"
+        },
+        {
+          "ar": "لبنان",
+          "en": "Lebanon",
+          "v": "10,452"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algeria",
+          "ev": [
+            "2,381,741",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Libya",
+          "ev": [
+            "1,759,540",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iraq",
+          "ev": [
+            "438,317",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lebanon",
+          "ev": [
+            "10,452",
+            "area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-028",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدول دي من الأصغر للأكبر في المساحة.",
+        "en": "Put these countries in order of area, smallest first."
+      },
+      "items": [
+        {
+          "ar": "البحرين",
+          "en": "Bahrain",
+          "v": "786.8"
+        },
+        {
+          "ar": "قطر",
+          "en": "Qatar",
+          "v": "11,581"
+        },
+        {
+          "ar": "الكويت",
+          "en": "Kuwait",
+          "v": "17,818"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria",
+          "v": "185,180"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bahrain",
+          "ev": [
+            "786.8",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qatar",
+          "ev": [
+            "11,581",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kuwait",
+          "ev": [
+            "17,818",
+            "area"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Syria",
+          "ev": [
+            "185,180",
+            "area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-029",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الجبال دي من الأعلى للأقل ارتفاعًا.",
+        "en": "Put these mountains in order of height, highest first."
+      },
+      "items": [
+        {
+          "ar": "جبل توبقال",
+          "en": "Mount Toubkal",
+          "v": "4,167"
+        },
+        {
+          "ar": "جبل شمس",
+          "en": "Jabal Shams",
+          "v": "3,009"
+        },
+        {
+          "ar": "جبل اللوز",
+          "en": "Jabal al-Lawz",
+          "v": "2,580"
+        },
+        {
+          "ar": "جبل موسى (سيناء)",
+          "en": "Mount Sinai",
+          "v": "2,285"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Toubkal",
+          "ev": [
+            "4,167 m",
+            "highest peak"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jabal Shams",
+          "ev": [
+            "3,009 m",
+            "Oman"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jabal al-Lawz",
+          "ev": [
+            "2,580 m",
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mount Sinai",
+          "ev": [
+            "2,285 m",
+            "Sinai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-030",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأبراج دي من الأطول للأقصر (بالمتر).",
+        "en": "Put these towers in order of height in metres, tallest first."
+      },
+      "items": [
+        {
+          "ar": "أبراج البيت (مكة)",
+          "en": "Abraj Al Bait, Mecca",
+          "v": "601"
+        },
+        {
+          "ar": "برج التحرير (الكويت)",
+          "en": "Liberation Tower, Kuwait",
+          "v": "372"
+        },
+        {
+          "ar": "برج المملكة (الرياض)",
+          "en": "Kingdom Centre, Riyadh",
+          "v": "302"
+        },
+        {
+          "ar": "برج القاهرة",
+          "en": "Cairo Tower",
+          "v": "187"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abraj Al Bait",
+          "ev": [
+            "601 m",
+            "Mecca"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Liberation Tower (Kuwait)",
+          "ev": [
+            "372 m",
+            "Kuwait"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kingdom Centre",
+          "ev": [
+            "302.3 m",
+            "Riyadh"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo Tower",
+          "ev": [
+            "187 m",
+            "Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-031",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي مدينة من دول مش عاصمة؟",
+        "en": "Which of these cities is not a capital?"
+      },
+      "a": {
+        "ar": "حلب",
+        "en": "Aleppo"
+      },
+      "x": [
+        {
+          "ar": "بيروت",
+          "en": "Beirut"
+        },
+        {
+          "ar": "بغداد",
+          "en": "Baghdad"
+        },
+        {
+          "ar": "عمّان",
+          "en": "Amman"
+        }
+      ],
+      "why": {
+        "ar": "عاصمة سوريا دمشق، وحلب مدينة بس.",
+        "en": "Syria's capital is Damascus; Aleppo is a city but not the capital."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Syria",
+          "ev": [
+            "Damascus",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lebanon",
+          "ev": [
+            "Beirut",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iraq",
+          "ev": [
+            "Baghdad",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jordan",
+          "ev": [
+            "Amman",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-032",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش اسم صحرا؟",
+        "en": "Which of these names is not a desert?"
+      },
+      "a": {
+        "ar": "الأطلس",
+        "en": "The Atlas"
+      },
+      "x": [
+        {
+          "ar": "الربع الخالي",
+          "en": "Rub' al Khali"
+        },
+        {
+          "ar": "صحراء النوبة",
+          "en": "The Nubian Desert"
+        },
+        {
+          "ar": "البادية السورية",
+          "en": "The Syrian Desert"
+        }
+      ],
+      "why": {
+        "ar": "الأطلس سلسلة جبال، والباقي صحاري.",
+        "en": "The Atlas is a mountain range; the others are deserts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atlas Mountains",
+          "ev": [
+            "mountain range",
+            "Atlas"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rub' al Khali",
+          "ev": [
+            "desert",
+            "Empty Quarter"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nubian Desert",
+          "ev": [
+            "desert",
+            "Nubian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Syrian Desert",
+          "ev": [
+            "desert",
+            "Syrian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-033",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مضيق؟",
+        "en": "Which of these is not a strait?"
+      },
+      "a": {
+        "ar": "خليج عدن",
+        "en": "The Gulf of Aden"
+      },
+      "x": [
+        {
+          "ar": "باب المندب",
+          "en": "Bab-el-Mandeb"
+        },
+        {
+          "ar": "هرمز",
+          "en": "Hormuz"
+        },
+        {
+          "ar": "جبل طارق",
+          "en": "Gibraltar"
+        }
+      ],
+      "why": {
+        "ar": "خليج عدن خليج، والباقي مضايق.",
+        "en": "The Gulf of Aden is a gulf; the others are straits."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gulf of Aden",
+          "ev": [
+            "gulf",
+            "Aden"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bab-el-Mandeb",
+          "ev": [
+            "strait",
+            "Bab-el-Mandeb"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Strait of Hormuz",
+          "ev": [
+            "strait",
+            "Hormuz"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Strait of Gibraltar",
+          "ev": [
+            "strait",
+            "Gibraltar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-034",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مالوش حدود مع ليبيا؟",
+        "en": "Which of these does not share a border with Libya?"
+      },
+      "a": {
+        "ar": "موريتانيا",
+        "en": "Mauritania"
+      },
+      "x": [
+        {
+          "ar": "مصر",
+          "en": "Egypt"
+        },
+        {
+          "ar": "تشاد",
+          "en": "Chad"
+        },
+        {
+          "ar": "النيجر",
+          "en": "Niger"
+        }
+      ],
+      "why": {
+        "ar": "موريتانيا بعيدة على الأطلسي، ومالهاش حدود مع ليبيا.",
+        "en": "Mauritania lies far west on the Atlantic and has no border with Libya."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Libya",
+          "ev": [
+            "Egypt",
+            "Chad",
+            "Niger"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mauritania",
+          "ev": [
+            "Mauritania",
+            "Atlantic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-035",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحدة من دول مش عاصمة؟",
+        "en": "Which one of these is not a capital city?"
+      },
+      "a": {
+        "ar": "صلالة",
+        "en": "Salalah"
+      },
+      "x": [
+        {
+          "ar": "المنامة",
+          "en": "Manama"
+        },
+        {
+          "ar": "الدوحة",
+          "en": "Doha"
+        },
+        {
+          "ar": "الكويت",
+          "en": "Kuwait City"
+        }
+      ],
+      "why": {
+        "ar": "عاصمة عُمان مسقط، وصلالة مدينة بس.",
+        "en": "Oman's capital is Muscat; Salalah is a city but not the capital."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Oman",
+          "ev": [
+            "Muscat",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bahrain",
+          "ev": [
+            "Manama",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qatar",
+          "ev": [
+            "Doha",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kuwait",
+          "ev": [
+            "Kuwait City",
+            "capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-036",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "سنة 1985 اليونسكو حطتني على قايمة التراث العالمي.",
+          "en": "In 1985 UNESCO put me on the World Heritage list."
+        },
+        {
+          "ar": "مبانيا متنحتة في صخر لونه وردي، ولقبي «المدينة الوردية».",
+          "en": "My buildings are carved into rose-coloured rock, and I am called the Rose City."
+        },
+        {
+          "ar": "كنت عاصمة الأنباط.",
+          "en": "I was the capital of the Nabataeans."
+        },
+        {
+          "ar": "أشهر مبنى عندي اسمه الخزنة، وأنا في الأردن.",
+          "en": "My best-known building is the Treasury, and I am in Jordan."
+        }
+      ],
+      "a": {
+        "ar": "البتراء",
+        "en": "Petra"
+      },
+      "x": [
+        {
+          "ar": "جرش",
+          "en": "Jerash"
+        },
+        {
+          "ar": "تدمر",
+          "en": "Palmyra"
+        },
+        {
+          "ar": "لبدة الكبرى",
+          "en": "Leptis Magna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "1985",
+            "World Heritage"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "Rose City",
+            "Petra"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "Nabataean",
+            "capital"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "Treasury",
+            "Jordan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-037",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "حسب الأسطورة الملكة الفينيقية ديدو هي اللي أسستني.",
+          "en": "According to legend, the Phoenician queen Dido founded me."
+        },
+        {
+          "ar": "أنا على الجانب الشرقي من بحيرة تونس.",
+          "en": "I lie on the eastern side of the Lake of Tunis."
+        },
+        {
+          "ar": "قائد من عندي اسمه هنيبعل فضل 15 سنة محتل جزء كبير من إيطاليا الرومانية.",
+          "en": "A general of mine, Hannibal, held much of Roman Italy for 15 years."
+        },
+        {
+          "ar": "وقعت سنة 146 قبل الميلاد في الحرب البونيقية التالتة.",
+          "en": "I fell in 146 BC, at the end of the Third Punic War."
+        }
+      ],
+      "a": {
+        "ar": "قرطاج",
+        "en": "Carthage"
+      },
+      "x": [
+        {
+          "ar": "لبدة الكبرى",
+          "en": "Leptis Magna"
+        },
+        {
+          "ar": "أوتيكا",
+          "en": "Utica"
+        },
+        {
+          "ar": "قورينا",
+          "en": "Cyrene"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Carthage",
+          "ev": [
+            "Dido",
+            "Phoenician",
+            "founded"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Carthage",
+          "ev": [
+            "Lake of Tunis",
+            "Tunisia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Carthage",
+          "ev": [
+            "Hannibal",
+            "15 year",
+            "Roman Italy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Carthage",
+          "ev": [
+            "146 BC",
+            "Third Punic War"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-038",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "سنة 1984 اليونسكو سجلتني على قايمة التراث العالمي.",
+          "en": "In 1984 UNESCO listed me as a World Heritage Site."
+        },
+        {
+          "ar": "اسمي الإغريقي معناه «مدينة الشمس».",
+          "en": "My Greek name means \"City of the Sun\"."
+        },
+        {
+          "ar": "عندي معبد المشتري، من أكبر المعابد الرومانية.",
+          "en": "I have the Temple of Jupiter, one of the largest Roman temples."
+        },
+        {
+          "ar": "أنا في وادي البقاع في لبنان.",
+          "en": "I am in the Beqaa Valley in Lebanon."
+        }
+      ],
+      "a": {
+        "ar": "بعلبك",
+        "en": "Baalbek"
+      },
+      "x": [
+        {
+          "ar": "صور",
+          "en": "Tyre"
+        },
+        {
+          "ar": "جبيل",
+          "en": "Byblos"
+        },
+        {
+          "ar": "صيدا",
+          "en": "Sidon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Baalbek",
+          "ev": [
+            "1984",
+            "World Heritage"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Baalbek",
+          "ev": [
+            "Heliopolis",
+            "Sun"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Baalbek",
+          "ev": [
+            "Temple of Jupiter",
+            "Roman"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Baalbek",
+          "ev": [
+            "Beqaa Valley",
+            "Lebanon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-039",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "سنة 2008 اليونسكو ضمّتني للتراث الطبيعي العالمي.",
+          "en": "In 2008 UNESCO added me to its World Heritage natural sites."
+        },
+        {
+          "ar": "نباتات كتير عندي مالهاش وجود في أي مكان تاني في الدنيا.",
+          "en": "Many of my plants grow nowhere else on Earth."
+        },
+        {
+          "ar": "أشهر شجرة عندي بتنزل عصارة حمرا اسمها دم التنين.",
+          "en": "My most famous tree drips a red sap called dragon's blood."
+        },
+        {
+          "ar": "أنا جزيرة في بحر العرب، وتابعة لليمن.",
+          "en": "I am an island in the Arabian Sea, and I belong to Yemen."
+        }
+      ],
+      "a": {
+        "ar": "سقطرى",
+        "en": "Socotra"
+      },
+      "x": [
+        {
+          "ar": "جربة",
+          "en": "Djerba"
+        },
+        {
+          "ar": "كمران",
+          "en": "Kamaran"
+        },
+        {
+          "ar": "مصيرة",
+          "en": "Masirah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Socotra",
+          "ev": [
+            "2008",
+            "World Heritage"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Socotra",
+          "ev": [
+            "endemic",
+            "plants"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Socotra",
+          "ev": [
+            "dragon's blood",
+            "tree"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Socotra",
+          "ev": [
+            "Yemen",
+            "Arabian Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-040",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الصحرا العربية الكبيرة: «الربع ___»",
+        "en": "Complete the name of the great Arabian desert: \"Rub' al ___\""
+      },
+      "a": {
+        "ar": "الخالي",
+        "en": "Khali (the Empty Quarter)"
+      },
+      "x": [
+        {
+          "ar": "الشمالي",
+          "en": "Shamali (the Northern)"
+        },
+        {
+          "ar": "الأحمر",
+          "en": "Ahmar (the Red)"
+        },
+        {
+          "ar": "المهجور",
+          "en": "Mahjur (the Abandoned)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rub' al Khali",
+          "ev": [
+            "Rub' al Khali",
+            "Empty Quarter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-041",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم القرية التونسية الزرقاء والبيضا على الجرف: «سيدي بو ___»",
+        "en": "Complete the name of the blue-and-white clifftop village in Tunisia: \"Sidi Bou ___\""
+      },
+      "a": {
+        "ar": "سعيد",
+        "en": "Said"
+      },
+      "x": [
+        {
+          "ar": "علي",
+          "en": "Ali"
+        },
+        {
+          "ar": "عمر",
+          "en": "Omar"
+        },
+        {
+          "ar": "يوسف",
+          "en": "Youssef"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sidi Bou Said",
+          "ev": [
+            "Sidi Bou Said",
+            "Tunisia",
+            "blue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-042",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الوادي الصحراوي الأردني اللي بيتسمّى «وادي القمر»: «وادي ___»",
+        "en": "Complete the name of Jordan's desert valley nicknamed the Valley of the Moon: \"Wadi ___\""
+      },
+      "a": {
+        "ar": "رم",
+        "en": "Rum"
+      },
+      "x": [
+        {
+          "ar": "النطرون",
+          "en": "Natrun"
+        },
+        {
+          "ar": "حلفا",
+          "en": "Halfa"
+        },
+        {
+          "ar": "دجلة",
+          "en": "Degla"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wadi Rum",
+          "ev": [
+            "Wadi Rum",
+            "Valley of the Moon",
+            "Jordan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-043",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🧂🌊",
+      "q": {
+        "ar": "أنهي بحر ده؟",
+        "en": "Which sea is this?"
+      },
+      "a": {
+        "ar": "البحر الميت",
+        "en": "The Dead Sea"
+      },
+      "x": [
+        {
+          "ar": "البحر الأحمر",
+          "en": "The Red Sea"
+        },
+        {
+          "ar": "البحر الأسود",
+          "en": "The Black Sea"
+        },
+        {
+          "ar": "بحر قزوين",
+          "en": "The Caspian Sea"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dead Sea",
+          "ev": [
+            "Dead Sea",
+            "salt lake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-2-044",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🕋🕌",
+      "q": {
+        "ar": "أنهي مدينة دي؟",
+        "en": "Which city is this?"
+      },
+      "a": {
+        "ar": "مكة",
+        "en": "Mecca"
+      },
+      "x": [
+        {
+          "ar": "المدينة المنورة",
+          "en": "Medina"
+        },
+        {
+          "ar": "القدس",
+          "en": "Jerusalem"
+        },
+        {
+          "ar": "جدة",
+          "en": "Jeddah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mecca",
+          "ev": [
+            "Great Mosque of Mecca",
+            "Masjid al Haram",
+            "home to the Kaaba"
+          ]
+        }
+      ]
+    }
+  ]
+}

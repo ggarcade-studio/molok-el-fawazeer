@@ -70,8 +70,9 @@
      "wiki": "en",
      "title": "Fustat",
      "ev": [
-      "Amr ibn al-As",
-      "capital"
+      "founder Amr ibn al-As",
+      "Fustat",
+      "capital of Egypt under Muslim rule"
      ]
     }
    ],
@@ -222,9 +223,9 @@
      "wiki": "en",
      "title": "Battle of Ain Jalut",
      "ev": [
-      "1260",
-      "Mamluk",
-      "Mongol"
+      "Mamluk victory",
+      "the Mongols withdraw",
+      "1260"
      ]
     }
    ],
@@ -273,34 +274,34 @@
    "d": 2,
    "type": "mc",
    "q": {
-    "ar": "محمد علي باشا اتولد في ميناء كافالا، اللي النهارده في أنهي دولة؟",
-    "en": "Muhammad Ali Pasha was born in the port of Kavala, today in which country?"
+    "ar": "صلاح الدين انتصر على الصليبيين سنة 1187 في أنهي معركة؟",
+    "en": "Saladin defeated the Crusaders in 1187 at which battle?"
    },
    "a": {
-    "ar": "اليونان",
-    "en": "Greece"
+    "ar": "حطين",
+    "en": "Hattin"
    },
    "x": [
     {
-     "ar": "ألبانيا",
-     "en": "Albania"
+     "ar": "عين جالوت",
+     "en": "Ain Jalut"
     },
     {
-     "ar": "تركيا",
-     "en": "Turkey"
+     "ar": "المنصورة",
+     "en": "Mansurah"
     },
     {
-     "ar": "بلغاريا",
-     "en": "Bulgaria"
+     "ar": "اليرموك",
+     "en": "Yarmouk"
     }
    ],
    "src": [
     {
      "wiki": "en",
-     "title": "Muhammad Ali of Egypt",
+     "title": "Battle of Hattin",
      "ev": [
-      "Kavala",
-      "Greece"
+      "Battle of Hattin",
+      "1187 Saladin victory over the Crusaders"
      ]
     }
    ],
@@ -308,37 +309,37 @@
    "id": "a-history-2-008"
   },
   {
-   "d": 2,
+   "d": 1,
    "type": "mc",
    "q": {
-    "ar": "مين كان والي مصر لما اتفتحت قناة السويس سنة 1869؟",
-    "en": "Who ruled Egypt when the Suez Canal opened in 1869?"
+    "ar": "المماليك كانوا في الأصل إيه؟",
+    "en": "What were the Mamluks originally?"
    },
    "a": {
-    "ar": "الخديوي إسماعيل",
-    "en": "Khedive Ismail"
+    "ar": "جنود من العبيد",
+    "en": "Slave soldiers"
    },
    "x": [
     {
-     "ar": "سعيد باشا",
-     "en": "Said Pasha"
+     "ar": "تجار",
+     "en": "Merchants"
     },
     {
-     "ar": "عباس الأول",
-     "en": "Abbas I"
+     "ar": "فلاحين",
+     "en": "Peasant farmers"
     },
     {
-     "ar": "الخديوي توفيق",
-     "en": "Khedive Tewfik"
+     "ar": "علماء دين",
+     "en": "Religious scholars"
     }
    ],
    "src": [
     {
      "wiki": "en",
-     "title": "Isma'il Pasha",
+     "title": "Mamluk",
      "ev": [
-      "Suez Canal",
-      "1869"
+      "slave soldiers",
+      "Mamluk"
      ]
     }
    ],
@@ -375,9 +376,8 @@
      "wiki": "en",
      "title": "Suez Crisis",
      "ev": [
-      "Nasser",
-      "nationalised",
-      "1956"
+      "Gamal Abdel Nasser",
+      "Nasser had nationalised"
      ]
     }
    ],
@@ -385,7 +385,7 @@
    "id": "a-history-2-010"
   },
   {
-   "d": 2,
+   "d": 1,
    "type": "mc",
    "q": {
     "ar": "مين كان أول رئيس لمصر؟",
@@ -423,7 +423,7 @@
    "id": "a-history-2-011"
   },
   {
-   "d": 2,
+   "d": 1,
    "type": "mc",
    "q": {
     "ar": "السد العالي اتبنى بمساعدة أنهي دولة؟",
@@ -452,8 +452,8 @@
      "wiki": "en",
      "title": "Aswan Dam",
      "ev": [
-      "Soviet Union",
-      "High Dam"
+      "with the help of the Soviet Union",
+      "Aswan High Dam"
      ]
     }
    ],
@@ -614,7 +614,7 @@
    "id": "a-history-2-016"
   },
   {
-   "d": 2,
+   "d": 3,
    "type": "mc",
    "q": {
     "ar": "مين السلطان العثماني اللي فتح مصر سنة 1517؟",
@@ -664,8 +664,8 @@
      "wiki": "en",
      "title": "Al-Azhar Mosque",
      "ev": [
-      "Fatimid",
-      "Al-Azhar"
+      "commissioned as the new capital of the Fatimid Caliphate",
+      "970"
      ]
     }
    ],
@@ -743,9 +743,8 @@
      "wiki": "en",
      "title": "Egypt–Israel peace treaty",
      "ev": [
-      "1979",
-      "Sadat",
-      "Begin"
+      "signed in Washington",
+      "26 March 1979"
      ]
     }
    ],
@@ -765,7 +764,7 @@
      "wiki": "en",
      "title": "United Arab Republic",
      "ev": [
-      "1958",
+      "established on 1 February 1958",
       "Egypt",
       "Syria"
      ]
@@ -809,7 +808,7 @@
      "title": "Algerian War",
      "ev": [
       "1962",
-      "independence"
+      "winning its independence from France"
      ]
     }
    ],
@@ -817,7 +816,7 @@
    "id": "a-history-2-024"
   },
   {
-   "d": 2,
+   "d": 1,
    "type": "num",
    "q": {
     "ar": "الحملة الفرنسية على مصر بدأت سنة كام؟",
@@ -838,20 +837,20 @@
    "id": "a-history-2-025"
   },
   {
-   "d": 3,
+   "d": 1,
    "type": "num",
    "q": {
-    "ar": "صلاح الدين انتصر على الصليبيين في معركة حطين سنة كام؟",
-    "en": "In which year did Saladin defeat the Crusaders at the Battle of Hattin?"
+    "ar": "ثورة الضباط الأحرار قامت سنة كام؟",
+    "en": "In which year did the Free Officers carry out the Egyptian revolution?"
    },
-   "a": 1187,
+   "a": 1952,
    "src": [
     {
      "wiki": "en",
-     "title": "Battle of Hattin",
+     "title": "1952 Egyptian revolution",
      "ev": [
-      "1187",
-      "Saladin"
+      "23 July 1952",
+      "Free Officers"
      ]
     }
    ],
@@ -1016,7 +1015,7 @@
    "type": "order",
    "q": {
     "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
-    "en": "Put these events in order, earliest first."
+    "en": "Order these Egypt and Suez events from the earliest to the latest."
    },
    "items": [
     {
@@ -1046,7 +1045,7 @@
      "title": "French campaign in Egypt and Syria",
      "ev": [
       "1798",
-      "French"
+      "Napoleon"
      ]
     },
     {
@@ -1054,7 +1053,7 @@
      "title": "Suez Canal",
      "ev": [
       "1869",
-      "Suez"
+      "opened"
      ]
     },
     {
@@ -1062,7 +1061,7 @@
      "title": "Anglo-Egyptian War",
      "ev": [
       "1882",
-      "Anglo-Egyptian"
+      "British"
      ]
     },
     {
@@ -1070,7 +1069,7 @@
      "title": "Egyptian revolution of 1919",
      "ev": [
       "1919",
-      "Egyptian"
+      "Zaghloul"
      ]
     }
    ],
@@ -1136,7 +1135,7 @@
      "title": "Algerian War",
      "ev": [
       "1962",
-      "independence"
+      "winning its independence from France"
      ]
     }
    ],
@@ -1148,7 +1147,7 @@
    "type": "order",
    "q": {
     "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
-    "en": "Put these events in order, earliest first."
+    "en": "Order these Arab world events from the earliest to the latest."
    },
    "items": [
     {
@@ -1178,15 +1177,15 @@
      "title": "Arab League",
      "ev": [
       "1945",
-      "Arab"
+      "Cairo"
      ]
     },
     {
      "wiki": "en",
      "title": "1952 Egyptian revolution",
      "ev": [
-      "1952",
-      "1952"
+      "23 July 1952",
+      "Free Officers"
      ]
     },
     {
@@ -1194,7 +1193,7 @@
      "title": "United Arab Republic",
      "ev": [
       "1958",
-      "United"
+      "Syria"
      ]
     },
     {
@@ -1202,7 +1201,7 @@
      "title": "Aswan Dam",
      "ev": [
       "1960",
-      "Aswan"
+      "construction began"
      ]
     }
    ],
@@ -1283,8 +1282,8 @@
     "en": "Which of these was not a ruler from Muhammad Ali's dynasty?"
    },
    "a": {
-    "ar": "جمال عبد الناصر",
-    "en": "Gamal Abdel Nasser"
+    "ar": "حسني مبارك",
+    "en": "Hosni Mubarak"
    },
    "x": [
     {
@@ -1301,8 +1300,8 @@
     }
    ],
    "why": {
-    "ar": "ناصر كان رئيس جمهورية، والباقيين من الأسرة الملكية.",
-    "en": "Nasser was a president; the others ruled from the royal dynasty."
+    "ar": "مبارك كان رئيس جمهورية، والباقيين من الأسرة الملكية.",
+    "en": "Mubarak was a president; the others ruled from the royal dynasty."
    },
    "src": [
     {
@@ -1316,10 +1315,10 @@
     },
     {
      "wiki": "en",
-     "title": "Gamal Abdel Nasser",
+     "title": "Hosni Mubarak",
      "ev": [
-      "president",
-      "Gamal"
+      "President of Egypt",
+      "1981"
      ]
     }
    ],
@@ -1352,25 +1351,17 @@
     }
    ],
    "why": {
-    "ar": "المغرب انضم سنة 1958.",
-    "en": "Morocco joined in 1958."
+    "ar": "المغرب انضم بعد التأسيس، والباقيين كانوا من المؤسسين.",
+    "en": "Morocco joined later; the others were founding members."
    },
    "src": [
     {
      "wiki": "en",
      "title": "Arab League",
      "ev": [
-      "Egypt",
-      "Syria",
-      "Iraq"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Arab League",
-     "ev": [
-      "Morocco",
-      "1958"
+      "formed in Cairo on 22 March 1945 initially with seven members",
+      "Iraq",
+      "Syria"
      ]
     }
    ],
@@ -1485,11 +1476,18 @@
    "src": [
     {
      "wiki": "en",
-     "title": "Baibars",
+     "title": "Baybars",
      "ev": [
-      "Kipchak",
-      "Mansurah",
-      "Ain Jalut"
+      "sold into slavery",
+      "Kipchak"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baybars",
+     "ev": [
+      "Battle of Mansurah",
+      "Battle of Ain Jalut"
      ]
     }
    ],
@@ -1501,16 +1499,16 @@
    "type": "who",
    "clues": [
     {
-     "ar": "اتولدت سنة 1859 في الغربية.",
-     "en": "I was born in 1859 in the Gharbia area."
+     "ar": "اتولدت سنة 1859 في كفر الشيخ.",
+     "en": "I was born in 1859 in Kafr el-Sheikh."
     },
     {
      "ar": "اتنفيت لمالطا سنة 1919.",
      "en": "I was exiled to Malta in 1919."
     },
     {
-     "ar": "قدت وفد مصري طلب الاستقلال.",
-     "en": "I led an Egyptian delegation demanding independence."
+     "ar": "كنت رئيس الوفد المصري في مؤتمر باريس للسلام سنة 1919.",
+     "en": "I headed the Egyptian delegation to the 1919 Paris Peace Conference."
     },
     {
      "ar": "بقيت رئيس وزراء سنة 1924 وكنت زعيم الوفد.",
@@ -1540,8 +1538,31 @@
      "wiki": "en",
      "title": "Saad Zaghloul",
      "ev": [
-      "1859",
-      "Malta",
+      "1 July 1859",
+      "Kafr el Sheikh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saad Zaghloul",
+     "ev": [
+      "deported to Malta",
+      "1919"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saad Zaghloul",
+     "ev": [
+      "head of the Egyptian delegation",
+      "Paris Peace Conference"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saad Zaghloul",
+     "ev": [
+      "Prime Minister of Egypt",
       "1924"
      ]
     }
@@ -1550,60 +1571,67 @@
    "id": "a-history-2-038"
   },
   {
-   "d": 1,
+   "d": 2,
    "type": "who",
    "clues": [
     {
-     "ar": "اتولدت سنة 1918 في الإسكندرية.",
-     "en": "I was born in 1918 in Alexandria."
+     "ar": "اتولدت في تكريت حوالي سنة 1137.",
+     "en": "I was born in Tikrit around 1137."
     },
     {
-     "ar": "كنت من الضباط الأحرار.",
-     "en": "I was one of the Free Officers."
+     "ar": "أصلي كردي.",
+     "en": "I am of Kurdish origin."
     },
     {
-     "ar": "مصر اتحدت مع سوريا في عهدي.",
-     "en": "Egypt united with Syria in my time."
+     "ar": "أسّست الدولة الأيوبية.",
+     "en": "I founded the Ayyubid dynasty."
     },
     {
-     "ar": "رئيس مصر ومت سنة 1970، وأمّمت قناة السويس.",
-     "en": "I was Egypt's president, died in 1970, and nationalised the Suez Canal."
+     "ar": "انتصرت على الصليبيين في حطين وفتحت القدس سنة 1187.",
+     "en": "I beat the Crusaders at Hattin and took Jerusalem in 1187."
     }
    ],
    "a": {
-    "ar": "جمال عبد الناصر",
-    "en": "Gamal Abdel Nasser"
+    "ar": "صلاح الدين",
+    "en": "Saladin"
    },
    "x": [
     {
-     "ar": "محمد نجيب",
-     "en": "Muhammad Naguib"
+     "ar": "نور الدين زنكي",
+     "en": "Nur ad-Din"
     },
     {
-     "ar": "أنور السادات",
-     "en": "Anwar Sadat"
+     "ar": "قطز",
+     "en": "Qutuz"
     },
     {
-     "ar": "حسني مبارك",
-     "en": "Hosni Mubarak"
+     "ar": "قلاوون",
+     "en": "Qalawun"
     }
    ],
    "src": [
     {
      "wiki": "en",
-     "title": "Gamal Abdel Nasser",
+     "title": "Saladin",
      "ev": [
-      "1918",
-      "Alexandria",
-      "1970"
+      "1137",
+      "birth place Tikrit"
      ]
     },
     {
      "wiki": "en",
-     "title": "Gamal Abdel Nasser",
+     "title": "Saladin",
      "ev": [
-      "Free Officers",
-      "Suez"
+      "Kurdish origin",
+      "founder of the Ayyubid dynasty"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battle of Hattin",
+     "ev": [
+      "1187",
+      "Jerusalem"
      ]
     }
    ],
@@ -1655,8 +1683,31 @@
      "title": "Ahmed Urabi",
      "ev": [
       "1841",
-      "Tel el-Kebir",
-      "Ceylon"
+      "military officer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmed Urabi",
+     "ev": [
+      "1881",
+      "revolution"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmed Urabi",
+     "ev": [
+      "Tell el-Kebir",
+      "defeated"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmed Urabi",
+     "ev": [
+      "Ceylon",
+      "exile"
      ]
     }
    ],
@@ -1702,37 +1753,37 @@
    "id": "a-history-2-041"
   },
   {
-   "d": 3,
+   "d": 1,
    "type": "fill",
    "q": {
-    "ar": "اسم عين جالوت معناه «عين ___».",
-    "en": "The name Ain Jalut means \"Spring of ___\"."
+    "ar": "الخزان اللي ورا السد العالي اسمه بحيرة ___.",
+    "en": "The reservoir behind the Aswan High Dam is called Lake ___."
    },
    "a": {
-    "ar": "جالوت",
-    "en": "Goliath"
+    "ar": "ناصر",
+    "en": "Nasser"
    },
    "x": [
     {
-     "ar": "سليمان",
-     "en": "Solomon"
+     "ar": "قارون",
+     "en": "Qarun"
     },
     {
-     "ar": "موسى",
-     "en": "Moses"
+     "ar": "مريوط",
+     "en": "Mariout"
     },
     {
-     "ar": "فرعون",
-     "en": "Pharaoh"
+     "ar": "فيكتوريا",
+     "en": "Victoria"
     }
    ],
    "src": [
     {
      "wiki": "en",
-     "title": "Battle of Ain Jalut",
+     "title": "Aswan Dam",
      "ev": [
-      "Goliath",
-      "Ain Jalut"
+      "created the Lake Nasser reservoir",
+      "Aswan High Dam"
      ]
     }
    ],
