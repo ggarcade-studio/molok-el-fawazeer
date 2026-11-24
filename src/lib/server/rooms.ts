@@ -44,6 +44,7 @@ import {
   type Solution,
 } from "../types";
 import { getCrew, markSeen } from "./crews";
+import { flagQuestion } from "./flags";
 import { imageKey, isWarm, warm } from "./images";
 import { library } from "./library";
 
@@ -903,6 +904,14 @@ export function act(code: string, body: Record<string, unknown>) {
         room.nextAt = now + 1500;
         setTimer(room, 1500, () => room.pending?.());
       }
+      break;
+    }
+    case "flag": {
+      // The host reports the question on the table as wrong or unclear: it is never asked again.
+      if (!isHost) throw new RoomError("forbidden", 403);
+      if (!live || (room.phase !== "reveal" && room.phase !== "question")) return;
+      flagQuestion(live.s.q.id);
+      refreshStock(room);
       break;
     }
     case "pick": {

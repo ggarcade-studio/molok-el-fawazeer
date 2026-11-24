@@ -1,0 +1,1889 @@
+{
+  "pack": "a-geo-1",
+  "about": "The geography of Egypt: governorates and capitals, the Nile and the Delta, Sinai, the Suez Canal, the coasts, the oases, and Cairo's landmarks.",
+  "questions": [
+    {
+      "id": "a-geo-1-001",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة محافظة الدقهلية؟",
+        "en": "What is the capital of Egypt's Dakahlia Governorate?"
+      },
+      "a": {
+        "ar": "المنصورة",
+        "en": "Mansoura"
+      },
+      "x": [
+        {
+          "ar": "طنطا",
+          "en": "Tanta"
+        },
+        {
+          "ar": "الزقازيق",
+          "en": "Zagazig"
+        },
+        {
+          "ar": "دمنهور",
+          "en": "Damanhur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mansoura",
+          "ev": [
+            "Mansoura",
+            "the city is the capital of the Dakahlia Governorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-002",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "عاصمة محافظة الغربية أنهي مدينة؟",
+        "en": "Which city is the capital of Egypt's Gharbia Governorate?"
+      },
+      "a": {
+        "ar": "طنطا",
+        "en": "Tanta"
+      },
+      "x": [
+        {
+          "ar": "المحلة الكبرى",
+          "en": "El Mahalla El Kubra"
+        },
+        {
+          "ar": "كفر الزيات",
+          "en": "Kafr El Zayat"
+        },
+        {
+          "ar": "زفتى",
+          "en": "Zefta"
+        }
+      ],
+      "note": {
+        "ar": "المحلة الكبرى أكبر مدينة في الغربية، بس العاصمة طنطا.",
+        "en": "El Mahalla El Kubra is Gharbia's largest city, but the capital is Tanta."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gharbia Governorate",
+          "ev": [
+            "Its capital is Tanta",
+            "largest city in Gharbia is El Mahalla El Kubra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-003",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة محافظة المنوفية؟",
+        "en": "What is the capital of Egypt's Monufia Governorate?"
+      },
+      "a": {
+        "ar": "شبين الكوم",
+        "en": "Shibin El Kom"
+      },
+      "x": [
+        {
+          "ar": "منوف",
+          "en": "Menouf"
+        },
+        {
+          "ar": "بنها",
+          "en": "Banha"
+        },
+        {
+          "ar": "قويسنا",
+          "en": "Quesna"
+        }
+      ],
+      "note": {
+        "ar": "المحافظة متسمية على اسم مدينة منوف، اللي كانت العاصمة لحد سنة 1826.",
+        "en": "The governorate is named after Menouf, which was its capital until 1826."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Monufia Governorate",
+          "ev": [
+            "capital of the Monufia Governorate is the city of",
+            "Shibin El Kom"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Monufia Governorate",
+          "ev": [
+            "named after Menouf",
+            "capital of the governorate until 1826"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-004",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة هي عاصمة محافظة جنوب سيناء؟",
+        "en": "Which city is the capital of Egypt's South Sinai Governorate?"
+      },
+      "a": {
+        "ar": "الطور",
+        "en": "El Tor"
+      },
+      "x": [
+        {
+          "ar": "شرم الشيخ",
+          "en": "Sharm El Sheikh"
+        },
+        {
+          "ar": "دهب",
+          "en": "Dahab"
+        },
+        {
+          "ar": "سانت كاترين",
+          "en": "Saint Catherine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "El Tor, Egypt",
+          "ev": [
+            "El Tor",
+            "is a city and the capital of the South Sinai Governorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-005",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة محافظة البحر الأحمر؟",
+        "en": "What is the capital of Egypt's Red Sea Governorate?"
+      },
+      "a": {
+        "ar": "الغردقة",
+        "en": "Hurghada"
+      },
+      "x": [
+        {
+          "ar": "سفاجا",
+          "en": "Safaga"
+        },
+        {
+          "ar": "مرسى علم",
+          "en": "Marsa Alam"
+        },
+        {
+          "ar": "القصير",
+          "en": "El Quseir"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Red Sea Governorate",
+          "ev": [
+            "capital",
+            "largest city is Hurghada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-006",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي محافظة هي الأكبر في المساحة في مصر؟",
+        "en": "Which is Egypt's largest governorate by area?"
+      },
+      "a": {
+        "ar": "الوادي الجديد",
+        "en": "New Valley"
+      },
+      "x": [
+        {
+          "ar": "مطروح",
+          "en": "Matrouh"
+        },
+        {
+          "ar": "البحر الأحمر",
+          "en": "Red Sea"
+        },
+        {
+          "ar": "أسوان",
+          "en": "Aswan"
+        }
+      ],
+      "note": {
+        "ar": "مساحتها حوالي نص مساحة مصر.",
+        "en": "It covers roughly half of Egypt's area."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "New Valley Governorate",
+          "ev": [
+            "half of Egypt's area",
+            "this governorate is the country's largest",
+            "New Valley Governorate is named"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-007",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "النيل بيتفرع في الدلتا لفرعين: فرع رشيد وفرع إيه؟",
+        "en": "In the Delta the Nile splits into two branches: the Rosetta branch and which other?"
+      },
+      "a": {
+        "ar": "دمياط",
+        "en": "Damietta"
+      },
+      "x": [
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "المنصورة",
+          "en": "Mansoura"
+        },
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        }
+      ],
+      "note": {
+        "ar": "كل فرع بيصب في البحر المتوسط عند مدينة بنفس اسمه.",
+        "en": "Each branch reaches the Mediterranean at a port city of the same name."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nile Delta",
+          "ev": [
+            "two main",
+            "the Damietta and the Rosetta",
+            "port cities with the same names"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-008",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أوطى نقطة في مصر موجودة فين؟",
+        "en": "Where is the lowest point in Egypt?"
+      },
+      "a": {
+        "ar": "منخفض القطارة",
+        "en": "The Qattara Depression"
+      },
+      "x": [
+        {
+          "ar": "واحة سيوة",
+          "en": "Siwa Oasis"
+        },
+        {
+          "ar": "بحيرة قارون",
+          "en": "Lake Qarun"
+        },
+        {
+          "ar": "وادي النطرون",
+          "en": "Wadi El Natrun"
+        }
+      ],
+      "note": {
+        "ar": "بينزل 133 متر تحت مستوى البحر، وهو تاني أوطى نقطة في أفريقيا.",
+        "en": "It drops to 133 m below sea level, the second lowest point in Africa."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Geography of Egypt",
+          "ev": [
+            "Qattara Depression",
+            "includes the country's lowest point"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qattara Depression",
+          "ev": [
+            "second lowest point in Africa",
+            "133 m",
+            "below sea level"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-009",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة مصرية لقبها «عروس البحر المتوسط»؟",
+        "en": "Which Egyptian city is nicknamed the \"Bride of the Mediterranean\"?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
+      "x": [
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "مرسى مطروح",
+          "en": "Marsa Matruh"
+        },
+        {
+          "ar": "دمياط",
+          "en": "Damietta"
+        }
+      ],
+      "note": {
+        "ar": "أسسها الإسكندر الأكبر سنة 331 قبل الميلاد.",
+        "en": "It was founded by Alexander the Great in 331 BC."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alexandria",
+          "ev": [
+            "founded in 331 BC by Alexander the Great",
+            "Alexandria was one of the largest",
+            "Bride of the Mediterranean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-010",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة مصرية مشهورة قوي بصناعة الأثاث؟",
+        "en": "Which Egyptian city is very famous for its furniture industry?"
+      },
+      "a": {
+        "ar": "دمياط",
+        "en": "Damietta"
+      },
+      "x": [
+        {
+          "ar": "المحلة الكبرى",
+          "en": "El Mahalla El Kubra"
+        },
+        {
+          "ar": "طنطا",
+          "en": "Tanta"
+        },
+        {
+          "ar": "بنها",
+          "en": "Banha"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Damietta",
+          "ev": [
+            "Damietta is very famous for its furniture industry",
+            "its furniture is sold in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-011",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مدينة المحلة الكبرى مشهورة بأنهي صناعة؟",
+        "en": "The Nile Delta city of El Mahalla El Kubra is known for which industry?"
+      },
+      "a": {
+        "ar": "الغزل والنسيج",
+        "en": "The textile industry"
+      },
+      "x": [
+        {
+          "ar": "الأثاث",
+          "en": "Furniture"
+        },
+        {
+          "ar": "السكر",
+          "en": "Sugar"
+        },
+        {
+          "ar": "الأسمنت",
+          "en": "Cement"
+        }
+      ],
+      "note": {
+        "ar": "فيها شركة مصر للغزل والنسيج.",
+        "en": "It is home to the Misr Spinning and Weaving Company."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "El Mahalla El Kubra",
+          "ev": [
+            "the city is known for its",
+            "textile industry",
+            "Misr Spinning and Weaving Company"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-012",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي حي من دول في القاهرة موجود على جزيرة في وسط النيل؟",
+        "en": "Which of these Cairo districts sits on an island in the middle of the Nile?"
+      },
+      "a": {
+        "ar": "الزمالك",
+        "en": "Zamalek"
+      },
+      "x": [
+        {
+          "ar": "المعادي",
+          "en": "Maadi"
+        },
+        {
+          "ar": "مصر الجديدة",
+          "en": "Heliopolis"
+        },
+        {
+          "ar": "شبرا",
+          "en": "Shubra"
+        }
+      ],
+      "note": {
+        "ar": "الجزيرة اسمها «الجزيرة»، والزمالك في التلت الشمالي منها.",
+        "en": "The island is simply called Gezira, \"the island\"; Zamalek is its northern third."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gezira Island",
+          "ev": [
+            "Gezira is an island in the Nile",
+            "northern third contains the Zamalek district",
+            "Egyptian Arabic word for island"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-013",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "ميدان التحرير في القاهرة كان اسمه إيه في الأول؟",
+        "en": "What was Cairo's Tahrir Square originally called?"
+      },
+      "a": {
+        "ar": "ميدان الإسماعيلية",
+        "en": "Ismailia Square"
+      },
+      "x": [
+        {
+          "ar": "ميدان الأوبرا",
+          "en": "Opera Square"
+        },
+        {
+          "ar": "ميدان عابدين",
+          "en": "Abdeen Square"
+        },
+        {
+          "ar": "ميدان رمسيس",
+          "en": "Ramses Square"
+        }
+      ],
+      "note": {
+        "ar": "اتسمى على اسم الخديوي إسماعيل.",
+        "en": "It was named after Khedive Ismail."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tahrir Square",
+          "ev": [
+            "originally called Ismailia Square",
+            "Khedive Ismail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-014",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مدينة الإسماعيلية موجودة على شط أنهي بحيرة؟",
+        "en": "The Egyptian city of Ismailia lies on the shore of which lake?"
+      },
+      "a": {
+        "ar": "بحيرة التمساح",
+        "en": "Lake Timsah"
+      },
+      "x": [
+        {
+          "ar": "بحيرة المنزلة",
+          "en": "Lake Manzala"
+        },
+        {
+          "ar": "بحيرة البردويل",
+          "en": "Lake Bardawil"
+        },
+        {
+          "ar": "بحيرة قارون",
+          "en": "Lake Qarun"
+        }
+      ],
+      "note": {
+        "ar": "المدينة في نص قناة السويس تقريبًا.",
+        "en": "The city sits near the midpoint of the Suez Canal."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ismailia",
+          "ev": [
+            "midpoint of the Suez Canal",
+            "northwestern shore of Lake",
+            "Timsah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-015",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "بحيرة قارون موجودة في أنهي محافظة؟",
+        "en": "Lake Qarun is in which Egyptian governorate?"
+      },
+      "a": {
+        "ar": "الفيوم",
+        "en": "Faiyum"
+      },
+      "x": [
+        {
+          "ar": "البحيرة",
+          "en": "Beheira"
+        },
+        {
+          "ar": "بني سويف",
+          "en": "Beni Suef"
+        },
+        {
+          "ar": "المنيا",
+          "en": "Minya"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lake Qarun",
+          "ev": [
+            "Lake Qarun",
+            "Faiyum Governorate"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Faiyum Oasis",
+          "ev": [
+            "Birket Qarun",
+            "is located in the Faiyum Oasis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-016",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أعلى جبل في مصر؟",
+        "en": "What is the highest mountain in Egypt?"
+      },
+      "a": {
+        "ar": "جبل كاترين",
+        "en": "Mount Catherine"
+      },
+      "x": [
+        {
+          "ar": "جبل موسى",
+          "en": "Mount Sinai (Jabal Musa)"
+        },
+        {
+          "ar": "جبل شايب البنات",
+          "en": "Mount Shaiyb al-Banat"
+        },
+        {
+          "ar": "جبل علبة",
+          "en": "Mount Elba"
+        }
+      ],
+      "note": {
+        "ar": "موجود في سيناء جنب جبل موسى.",
+        "en": "It stands in Sinai, right next to Mount Sinai."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Catherine",
+          "ev": [
+            "Mount Catherine",
+            "is the highest mountain in Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mount Sinai",
+          "ev": [
+            "adjacent to Mount Catherine",
+            "highest peak in Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-017",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي محمية موجودة في أقصى جنوب سيناء، بين خليج السويس وخليج العقبة؟",
+        "en": "Which national park lies at Sinai's southern tip, between the Gulf of Suez and the Gulf of Aqaba?"
+      },
+      "a": {
+        "ar": "رأس محمد",
+        "en": "Ras Muhammad"
+      },
+      "x": [
+        {
+          "ar": "نبق",
+          "en": "Nabq"
+        },
+        {
+          "ar": "وادي الجمال",
+          "en": "Wadi El Gemal"
+        },
+        {
+          "ar": "وادي الريان",
+          "en": "Wadi El Rayan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ras Muhammad National Park",
+          "ev": [
+            "Ras Muhammad",
+            "southern extreme of the Sinai Peninsula",
+            "Gulf of Suez",
+            "Gulf of Aqaba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-018",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«الصحراء البيضاء» هي أشهر معالم أنهي واحة من دول؟",
+        "en": "The White Desert is the main attraction of which of these Egyptian oases?"
+      },
+      "a": {
+        "ar": "الفرافرة",
+        "en": "Farafra"
+      },
+      "x": [
+        {
+          "ar": "سيوة",
+          "en": "Siwa"
+        },
+        {
+          "ar": "الخارجة",
+          "en": "Kharga"
+        },
+        {
+          "ar": "الفيوم",
+          "en": "Faiyum"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Farafra, Egypt",
+          "ev": [
+            "main geographic attraction of Farafra",
+            "White Desert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-019",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "نهر النيل بيجري من الجنوب للشمال.",
+        "en": "The Nile flows from south to north."
+      },
+      "a": true,
+      "note": {
+        "ar": "بيعدي على القاهرة وبيصب في البحر المتوسط.",
+        "en": "It passes Cairo and empties into the Mediterranean Sea."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nile",
+          "ev": [
+            "the Nile flows north",
+            "Cairo",
+            "empties into the Mediterranean Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-020",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شبه جزيرة سيناء هي الجزء الوحيد من مصر اللي في قارة آسيا.",
+        "en": "The Sinai Peninsula is the only part of Egypt that lies in Asia."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sinai Peninsula",
+          "ev": [
+            "peninsula in Egypt",
+            "the only part of the country located in",
+            "Asia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-021",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "قناة السويس فيها أهوسة (بوابات) بترفع السفن وتنزّلها.",
+        "en": "The Suez Canal has locks that raise and lower the ships."
+      },
+      "a": false,
+      "note": {
+        "ar": "القناة من غير أهوسة خالص، ومية البحر بتعدي فيها بحرية.",
+        "en": "The canal has no locks at all; seawater flows freely through it."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez Canal",
+          "ev": [
+            "Negrelli",
+            "without",
+            "locks",
+            "seawater flows freely through it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-022",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "بحيرة ناصر كلها جوه حدود مصر.",
+        "en": "Lake Nasser lies entirely inside Egypt."
+      },
+      "a": false,
+      "note": {
+        "ar": "حوالي 83% منها في مصر، والباقي في السودان واسمه هناك بحيرة النوبة.",
+        "en": "About 83% is in Egypt; the rest is in Sudan, where it is called Lake Nubia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lake Nasser",
+          "ev": [
+            "Egyptian territory",
+            "83",
+            "Sudanese",
+            "Lake Nubia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-023",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مصر ليها حدود برية مع السعودية.",
+        "en": "Egypt shares a land border with Saudi Arabia."
+      },
+      "a": false,
+      "note": {
+        "ar": "خليج العقبة بيفصل مصر عن الأردن والسعودية.",
+        "en": "The Gulf of Aqaba separates Egypt from Jordan and Saudi Arabia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt",
+          "ev": [
+            "Sudan",
+            "Libya",
+            "Gulf of Aqaba",
+            "separates Egypt from Jordan and Saudi Arabia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-024",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مترو القاهرة كان أول مترو أنفاق في أفريقيا.",
+        "en": "The Cairo Metro was the first metro system in Africa."
+      },
+      "a": true,
+      "note": {
+        "ar": "اتفتح سنة 1987، وكان كمان الأول في الشرق الأوسط.",
+        "en": "It opened in 1987 and was also the first in the Middle East."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Metro",
+          "ev": [
+            "first of the three full-fledged metro systems in Africa",
+            "first in the Middle East",
+            "opened in 1987"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-025",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "قناة السويس طولها كام كيلومتر تقريبًا؟",
+        "en": "About how long is the Suez Canal, in kilometres?"
+      },
+      "a": 193,
+      "unit": {
+        "ar": "كم",
+        "en": "km"
+      },
+      "note": {
+        "ar": "اتفتحت سنة 1869.",
+        "en": "It opened in 1869."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez Canal",
+          "ev": [
+            "opened in 1869",
+            "193.3 km",
+            "canal is a key trade route"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-026",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "السد العالي في أسوان ارتفاعه كام متر؟",
+        "en": "How tall is the Aswan High Dam, in metres?"
+      },
+      "a": 111,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "note": {
+        "ar": "وطوله 3830 متر.",
+        "en": "It is 3,830 metres long."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aswan Dam",
+          "ev": [
+            "Aswan High Dam is",
+            "3830 m long",
+            "111 m tall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-027",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "مدينة القاهرة اتأسست سنة كام ميلادية؟",
+        "en": "In which year AD was the city of Cairo founded?"
+      },
+      "a": 969,
+      "note": {
+        "ar": "قبلها كانت الفسطاط، وبقت القاهرة عاصمة الخلافة الفاطمية سنة 973.",
+        "en": "Fustat came before it; Cairo became the Fatimid Caliphate's capital in 973."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo",
+          "ev": [
+            "predecessor city was Fustat",
+            "Cairo was founded in 969",
+            "capital of the Fatimid Caliphate in 973"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-028",
+      "cat": "a-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "جبل موسى في سيناء ارتفاعه كام متر؟",
+        "en": "How high is Mount Sinai (Jabal Musa), in metres?"
+      },
+      "a": 2285,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "note": {
+        "ar": "جنبه على طول جبل كاترين، أعلى قمة في مصر.",
+        "en": "Right next to it is Mount Catherine, the highest peak in Egypt."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Sinai",
+          "ev": [
+            "Moses",
+            "2285 m",
+            "mountain near the city of Saint Catherine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mount Sinai",
+          "ev": [
+            "adjacent to Mount Catherine",
+            "highest peak in Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-031",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المشاريع دي حسب سنة الافتتاح، من الأقدم للأحدث.",
+        "en": "Put these Egyptian projects in order of opening, oldest first."
+      },
+      "items": [
+        {
+          "ar": "خزان أسوان",
+          "en": "Aswan Low Dam",
+          "v": "1902"
+        },
+        {
+          "ar": "كوبري قصر النيل",
+          "en": "Qasr El Nil Bridge",
+          "v": "1933"
+        },
+        {
+          "ar": "السد العالي",
+          "en": "Aswan High Dam",
+          "v": "1970"
+        },
+        {
+          "ar": "مترو أنفاق القاهرة",
+          "en": "Cairo Metro",
+          "v": "1987"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aswan Low Dam",
+          "ev": [
+            "constructed between 1899 and 1902",
+            "largest masonry dam in the world"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qasr El Nil Bridge",
+          "ev": [
+            "King Fuad inaugurated the bridge",
+            "June 6, 1933"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aswan Dam",
+          "ev": [
+            "Aswan High Dam",
+            "was built between 1960 and 1970"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo Metro",
+          "ev": [
+            "first of the three full-fledged metro systems in Africa",
+            "opened in 1987"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-032",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المحافظات دي من الأكبر مساحة للأصغر.",
+        "en": "Put these Egyptian governorates in order of area, largest first."
+      },
+      "items": [
+        {
+          "ar": "البحر الأحمر",
+          "en": "Red Sea",
+          "v": "119,099 km²"
+        },
+        {
+          "ar": "جنوب سيناء",
+          "en": "South Sinai",
+          "v": "33,140 km²"
+        },
+        {
+          "ar": "الدقهلية",
+          "en": "Dakahlia",
+          "v": "3,500 km²"
+        },
+        {
+          "ar": "الغربية",
+          "en": "Gharbia",
+          "v": "1,942 km²"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Red Sea Governorate",
+          "ev": [
+            "Hurghada",
+            "area_total_km2",
+            "119099"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "South Sinai Governorate",
+          "ev": [
+            "El Tor",
+            "area_total_km2",
+            "33140"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dakahlia Governorate",
+          "ev": [
+            "Its area is approximately",
+            "3500 km2"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gharbia Governorate",
+          "ev": [
+            "total area of Gharbia Governorate is",
+            "1942 km"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-033",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي مدينة من دول مش على البحر الأحمر؟",
+        "en": "Which of these Egyptian towns is not on the Red Sea?"
+      },
+      "a": {
+        "ar": "مرسى مطروح",
+        "en": "Marsa Matruh"
+      },
+      "x": [
+        {
+          "ar": "الغردقة",
+          "en": "Hurghada"
+        },
+        {
+          "ar": "سفاجا",
+          "en": "Safaga"
+        },
+        {
+          "ar": "مرسى علم",
+          "en": "Marsa Alam"
+        }
+      ],
+      "why": {
+        "ar": "مرسى مطروح على البحر المتوسط غرب الإسكندرية، والتلاتة التانيين على البحر الأحمر.",
+        "en": "Marsa Matruh is on the Mediterranean, west of Alexandria; the other three are on the Red Sea."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Marsa Matruh",
+          "ev": [
+            "Mersa Matruh",
+            "winds blowing from the Mediterranean Sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hurghada",
+          "ev": [
+            "Hurghada",
+            "resort destinations along the Red Sea coast"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Safaga",
+          "ev": [
+            "Safaga",
+            "port city in Egypt",
+            "on the coast of the Red Sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marsa Alam",
+          "ev": [
+            "Marsa Alam",
+            "town in south-eastern Egypt",
+            "located on the western shore of the Red Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-034",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي منتجع من دول مش في سيناء؟",
+        "en": "Which of these Egyptian resorts is not in Sinai?"
+      },
+      "a": {
+        "ar": "الجونة",
+        "en": "El Gouna"
+      },
+      "x": [
+        {
+          "ar": "دهب",
+          "en": "Dahab"
+        },
+        {
+          "ar": "نويبع",
+          "en": "Nuweiba"
+        },
+        {
+          "ar": "طابا",
+          "en": "Taba"
+        }
+      ],
+      "why": {
+        "ar": "الجونة في محافظة البحر الأحمر شمال الغردقة، والتلاتة التانيين في سيناء.",
+        "en": "El Gouna is in the Red Sea Governorate, north of Hurghada; the other three are in Sinai."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "El Gouna",
+          "ev": [
+            "Egyptian city located on the Red Sea in the Red Sea Governorate",
+            "north of Hurghada"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dahab",
+          "ev": [
+            "Dahab",
+            "small town on the southeast coast of the Sinai Peninsula"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nuweiba",
+          "ev": [
+            "coastal town in the eastern part of",
+            "Sinai Peninsula",
+            "Gulf of Aqaba"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taba, Egypt",
+          "ev": [
+            "is a town in the South Sinai Governorate",
+            "northern tip of the Gulf of Aqaba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-035",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي مدينة من دول مش على قناة السويس؟",
+        "en": "Which of these Egyptian cities is not on the Suez Canal?"
+      },
+      "a": {
+        "ar": "الزقازيق",
+        "en": "Zagazig"
+      },
+      "x": [
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "الإسماعيلية",
+          "en": "Ismailia"
+        },
+        {
+          "ar": "السويس",
+          "en": "Suez"
+        }
+      ],
+      "why": {
+        "ar": "الزقازيق في شرق الدلتا وهي عاصمة الشرقية، والتلاتة التانيين على القناة.",
+        "en": "Zagazig is in the eastern Nile Delta, capital of Sharqia; the other three are on the canal."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zagazig",
+          "ev": [
+            "eastern part of the Nile Delta",
+            "it is the capital of the",
+            "Sharkia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "northern mouth of the Suez Canal",
+            "Mediterranean Sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismailia",
+          "ev": [
+            "midpoint of the Suez Canal",
+            "halfway between Port Said"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Suez",
+          "ev": [
+            "Gulf of Suez",
+            "southern terminus of the Suez Canal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-036",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا بين منخفض القطارة وبحر الرمال الأعظم.",
+          "en": "I lie between the Qattara Depression and the Great Sand Sea."
+        },
+        {
+          "ar": "عندي حوالي 200 عين ميّه طبيعية.",
+          "en": "I have about 200 natural springs."
+        },
+        {
+          "ar": "الإسكندر الأكبر جالي مخصوص عشان وحي آمون.",
+          "en": "Alexander the Great came to me to consult the oracle of Amun."
+        },
+        {
+          "ar": "واحة في الصحراء الغربية، على بُعد حوالي 50 كيلو من حدود ليبيا.",
+          "en": "I am an oasis in Egypt's Western Desert, about 50 km from the Libyan border."
+        }
+      ],
+      "a": {
+        "ar": "واحة سيوة",
+        "en": "Siwa Oasis"
+      },
+      "x": [
+        {
+          "ar": "الواحات البحرية",
+          "en": "Bahariya Oasis"
+        },
+        {
+          "ar": "واحة الفرافرة",
+          "en": "Farafra Oasis"
+        },
+        {
+          "ar": "واحة الداخلة",
+          "en": "Dakhla Oasis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Siwa Oasis",
+          "ev": [
+            "between the Qattara Depression and the Great Sand Sea",
+            "50 km",
+            "Egypt–Libya border",
+            "oracle of Amun"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Siwa Oasis",
+          "ev": [
+            "Alexander the Great reached the oasis",
+            "the oracle"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Siwa Oasis",
+          "ev": [
+            "site of about 200 natural springs",
+            "Siwa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-037",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اسمي عند المصريين القدماء كان «سونت».",
+          "en": "The ancient Egyptians called me Swenett."
+        },
+        {
+          "ar": "من محاجري طلع الجرانيت بتاع آثار كتير من آثار الفراعنة.",
+          "en": "My quarries supplied the granite for many ancient Egyptian monuments."
+        },
+        {
+          "ar": "أنا عند الشلال الأول للنيل، وكنت الحد الجنوبي لمصر القديمة.",
+          "en": "I sit at the Nile's First Cataract and was ancient Egypt's southern frontier."
+        },
+        {
+          "ar": "مدينة في أقصى جنوب مصر، والسد العالي جنبي على طول.",
+          "en": "I am a city in Egypt's far south, with the High Dam right beside me."
+        }
+      ],
+      "a": {
+        "ar": "أسوان",
+        "en": "Aswan"
+      },
+      "x": [
+        {
+          "ar": "الأقصر",
+          "en": "Luxor"
+        },
+        {
+          "ar": "قنا",
+          "en": "Qena"
+        },
+        {
+          "ar": "إدفو",
+          "en": "Edfu"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aswan",
+          "ev": [
+            "ancient Egyptian",
+            "Swenett"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aswan",
+          "ev": [
+            "just north of the Aswan Dam",
+            "First Cataract",
+            "southern frontier of ancient Egypt",
+            "quarries supplied granite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-038",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اسمي معناه حرفيًا «خليج الشيخ».",
+          "en": "My name literally means \"bay of the sheikh\"."
+        },
+        {
+          "ar": "بيسموني «مدينة السلام» عشان مؤتمرات السلام الدولية الكتير اللي اتعملت عندي.",
+          "en": "I am called the \"City of Peace\" for the many international peace conferences held here."
+        },
+        {
+          "ar": "عندي خليج نعمة، ومحمية رأس محمد جنبي.",
+          "en": "I have Naama Bay, and Ras Muhammad National Park is next door."
+        },
+        {
+          "ar": "مدينة سياحية على البحر الأحمر في أقصى جنوب سيناء.",
+          "en": "I am a resort city on the Red Sea at the southern tip of Sinai."
+        }
+      ],
+      "a": {
+        "ar": "شرم الشيخ",
+        "en": "Sharm El Sheikh"
+      },
+      "x": [
+        {
+          "ar": "دهب",
+          "en": "Dahab"
+        },
+        {
+          "ar": "الغردقة",
+          "en": "Hurghada"
+        },
+        {
+          "ar": "طابا",
+          "en": "Taba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sharm El Sheikh",
+          "ev": [
+            "literally",
+            "bay of the sheikh",
+            "southern tip of the Sinai Peninsula",
+            "Red Sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sharm El Sheikh",
+          "ev": [
+            "City of Peace",
+            "international peace conference"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sharm El Sheikh",
+          "ev": [
+            "Ras Muhammad National Park",
+            "Naama Bay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-039",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتأسست سنة 1859 وقت حفر قناة مشهورة.",
+          "en": "I was founded in 1859, while a famous canal was being dug."
+        },
+        {
+          "ar": "اسمي نصه كلمة فرنساوي ونصه اسم حاكم مصر وقتها.",
+          "en": "Half my name is a French word, the other half is Egypt's ruler at the time."
+        },
+        {
+          "ar": "قصادي على الضفة التانية مدينة بورفؤاد اللي في آسيا.",
+          "en": "Across the water from me is Port Fuad, on the Asian side."
+        },
+        {
+          "ar": "مدينة على البحر المتوسط عند المدخل الشمالي لقناة السويس.",
+          "en": "I am a Mediterranean city at the northern entrance of the Suez Canal."
+        }
+      ],
+      "a": {
+        "ar": "بورسعيد",
+        "en": "Port Said"
+      },
+      "x": [
+        {
+          "ar": "السويس",
+          "en": "Suez"
+        },
+        {
+          "ar": "الإسماعيلية",
+          "en": "Ismailia"
+        },
+        {
+          "ar": "دمياط",
+          "en": "Damietta"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "established in 1859",
+            "building of the Suez Canal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "compound name",
+            "French word",
+            "the name of the ruler of Egypt at that time"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "Mediterranean Sea",
+            "northern mouth of the Suez Canal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Fuad",
+          "ev": [
+            "Asian side of the Suez Canal",
+            "across from the city of Port Said"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-040",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الكوبري المشهور في القاهرة: «كوبري 6 ___»",
+        "en": "Finish the name of this famous Cairo flyover: \"6th ___ Bridge\""
+      },
+      "a": {
+        "ar": "أكتوبر",
+        "en": "October"
+      },
+      "x": [
+        {
+          "ar": "مايو",
+          "en": "May"
+        },
+        {
+          "ar": "يوليو",
+          "en": "July"
+        },
+        {
+          "ar": "رمضان",
+          "en": "Ramadan"
+        }
+      ],
+      "note": {
+        "ar": "طوله 20.5 كيلومتر وبيعدي النيل مرتين.",
+        "en": "It is 20.5 km long and crosses the Nile twice."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "6th October Bridge",
+          "ev": [
+            "6th of October Bridge",
+            "is an elevated highway in Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "6th October Bridge",
+          "ev": [
+            "20.5 km",
+            "crosses the Nile twice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-041",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم المحافظة اللي في شمال الدلتا: «كفر ___»",
+        "en": "Finish the name of this Nile Delta governorate: \"Kafr ___\""
+      },
+      "a": {
+        "ar": "الشيخ",
+        "en": "El Sheikh"
+      },
+      "x": [
+        {
+          "ar": "الدوار",
+          "en": "El Dawwar"
+        },
+        {
+          "ar": "الزيات",
+          "en": "El Zayat"
+        },
+        {
+          "ar": "صقر",
+          "en": "Saqr"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kafr El Sheikh Governorate",
+          "ev": [
+            "one of the governorates of Egypt",
+            "in the Nile Delta",
+            "Its capital is the city of Kafr El Sheikh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-042",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الدير اللي عند جبل موسى في سيناء: «دير سانت ___»",
+        "en": "Finish the name of the monastery at the foot of Mount Sinai: \"Saint ___'s Monastery\""
+      },
+      "a": {
+        "ar": "كاترين",
+        "en": "Catherine"
+      },
+      "x": [
+        {
+          "ar": "تريزا",
+          "en": "Teresa"
+        },
+        {
+          "ar": "جورج",
+          "en": "George"
+        },
+        {
+          "ar": "مارك",
+          "en": "Mark"
+        }
+      ],
+      "note": {
+        "ar": "اتبنى بين سنة 548 و565، وهو أقدم دير مسيحي مسكون من غير انقطاع في العالم.",
+        "en": "Built between 548 and 565, it is the world's oldest continuously inhabited Christian monastery."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saint Catherine's Monastery",
+          "ev": [
+            "Saint Catherine",
+            "foot of Mount Sinai",
+            "built between 548 and 565",
+            "oldest continuously inhabited Christian monastery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-043",
+      "cat": "a-geo",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🐳🏜️",
+      "q": {
+        "ar": "أنهي محمية طبيعية في مصر دي؟",
+        "en": "Which Egyptian nature reserve is this?"
+      },
+      "a": {
+        "ar": "وادي الحيتان",
+        "en": "Wadi El Hitan (Valley of the Whales)"
+      },
+      "x": [
+        {
+          "ar": "وادي الريان",
+          "en": "Wadi El Rayan"
+        },
+        {
+          "ar": "وادي الجمال",
+          "en": "Wadi El Gemal (Valley of the Camels)"
+        },
+        {
+          "ar": "الصحراء البيضاء",
+          "en": "The White Desert"
+        }
+      ],
+      "note": {
+        "ar": "موقع حفريات في محافظة الفيوم.",
+        "en": "It is a fossil site in the Faiyum Governorate."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wadi al Hitan",
+          "ev": [
+            "Wadi of the Whales",
+            "Wadi El Hitan",
+            "paleontological site in the Faiyum Governorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-geo-1-044",
+      "cat": "a-geo",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦁🌉",
+      "q": {
+        "ar": "أنهي كوبري في القاهرة ده؟",
+        "en": "Which Cairo bridge is this?"
+      },
+      "a": {
+        "ar": "كوبري قصر النيل",
+        "en": "Qasr El Nil Bridge"
+      },
+      "x": [
+        {
+          "ar": "كوبري 6 أكتوبر",
+          "en": "6th October Bridge"
+        },
+        {
+          "ar": "كوبري عباس",
+          "en": "Abbas Bridge"
+        },
+        {
+          "ar": "كوبري إمبابة",
+          "en": "Imbaba Bridge"
+        }
+      ],
+      "note": {
+        "ar": "على مداخله أربع تماثيل أسود كبيرة من البرونز.",
+        "en": "Four large bronze lion statues stand at its approaches."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Qasr El Nil Bridge",
+          "ev": [
+            "Qasr El Nil",
+            "four large bronze lion statues"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -452,6 +452,34 @@ describe("a whole game", () => {
   });
 });
 
+describe("reporting a question", () => {
+  it("lets the host pull a wrong question, which is then never asked again", async () => {
+    const settings = { types: ["emoji" as const], cats: ["a-film"] };
+    const r = room(["Hamada", "Mokhtar"], settings);
+    expect(r.host.view.stock.total).toBe(6);
+    await begin(r);
+    const bad = r.host.view.q!.id;
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    expect(errorCode(() => r.seats[1].send("flag"))).toBe("forbidden");
+    r.host.send("flag");
+    expect(r.host.view.stock.total).toBe(5);
+    r.host.send("stop");
+
+    // A fresh crew, so "unseen first" cannot hide it: it still never comes up.
+    resetCrew("main");
+    const next = room(["Hamada", "Mokhtar"], settings);
+    expect(next.host.view.stock).toEqual({ total: 5, fresh: 5 });
+    await begin(next);
+    const asked: string[] = [];
+    for (let i = 0; i < 5; i++) {
+      asked.push(next.host.view.q!.id);
+      next.seats.forEach((s) => s.send("answer", { answer: truth(next.code) }));
+      await tick(REVEAL_MS + 50);
+    }
+    expect(asked).not.toContain(bad);
+  });
+});
+
 describe("last place picks the category", () => {
   it("asks whoever is last, and plays what they choose", async () => {
     const r = room(["Hamada", "Mokhtar"], { types: ["mc"], pick: true });

@@ -7,24 +7,66 @@
       "cat": "a-food",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "اسم «الكشري» جاي أصلًا من أنهي لغة؟", "en": "The name of the Egyptian dish koshary originally comes from which language?" },
-      "a": { "ar": "الهندية", "en": "Hindi" },
+      "q": {
+        "ar": "اسم «الكشري» جاي أصلًا من أنهي لغة؟",
+        "en": "The name of the Egyptian dish koshary originally comes from which language?"
+      },
+      "a": {
+        "ar": "الهندية",
+        "en": "Hindi"
+      },
       "x": [
-        { "ar": "التركية", "en": "Turkish" },
-        { "ar": "الفارسية", "en": "Persian" },
-        { "ar": "الإيطالية", "en": "Italian" }
+        {
+          "ar": "التركية",
+          "en": "Turkish"
+        },
+        {
+          "ar": "الفارسية",
+          "en": "Persian"
+        },
+        {
+          "ar": "الإيطالية",
+          "en": "Italian"
+        }
       ],
-      "note": { "ar": "من كلمة «كِتشري» الهندية، ومنها كمان اسم أكلة «كيدجري» الإنجليزية.", "en": "From the Hindi word khichri, which also gave English the dish name kedgeree." },
-      "src": [{ "wiki": "en", "title": "Koshary", "ev": ["name comes from", "Hindi", "khichri", "kedgeree"] }]
+      "note": {
+        "ar": "من كلمة «كِتشري» الهندية، ومنها كمان اسم أكلة «كيدجري» الإنجليزية.",
+        "en": "From the Hindi word khichri, which also gave English the dish name kedgeree."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Koshary",
+          "ev": [
+            "name comes from",
+            "Hindi",
+            "khichri",
+            "kedgeree"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-002",
       "cat": "a-food",
       "d": 2,
       "type": "num",
-      "q": { "ar": "اليونسكو سجّلت الكشري في قائمة التراث الثقافي غير المادي سنة كام؟", "en": "In which year did UNESCO recognise koshary as intangible cultural heritage?" },
+      "q": {
+        "ar": "اليونسكو سجّلت الكشري في قائمة التراث الثقافي غير المادي سنة كام؟",
+        "en": "In which year did UNESCO recognise koshary as intangible cultural heritage?"
+      },
       "a": 2025,
-      "src": [{ "wiki": "en", "title": "Koshary", "ev": ["2025", "koshary was recognized as intangible cultural heritage", "UNESCO"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Koshary",
+          "ev": [
+            "2025",
+            "koshary was recognized as intangible cultural heritage",
+            "UNESCO"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-003",
@@ -32,20 +74,61 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "في العصور الوسطى، تسويتي في القاهرة كانت حكر على الناس اللي ساكنين حوالين حمّام عام.", "en": "In the Middle Ages, cooking me in Cairo was monopolized by the people living around a public bath." },
-        { "ar": "اسمي معناه الحرفي «مدفون».", "en": "My name literally means \"buried\"." },
-        { "ar": "في العادة بتسوّى وبتقدّم من قِدرة معدن كبيرة.", "en": "I am traditionally made in and served out of a large metal jug." },
-        { "ar": "أنا فطار المصريين: فول مستوي بالزيت والكمون.", "en": "I am Egypt's breakfast staple: stewed fava beans with oil and cumin." }
+        {
+          "ar": "في العصور الوسطى، تسويتي في القاهرة كانت حكر على الناس اللي ساكنين حوالين حمّام عام.",
+          "en": "In the Middle Ages, cooking me in Cairo was monopolized by the people living around a public bath."
+        },
+        {
+          "ar": "اسمي معناه الحرفي «مدفون».",
+          "en": "My name literally means \"buried\"."
+        },
+        {
+          "ar": "في العادة بتسوّى وبتقدّم من قِدرة معدن كبيرة.",
+          "en": "I am traditionally made in and served out of a large metal jug."
+        },
+        {
+          "ar": "أنا فطار المصريين: فول مستوي بالزيت والكمون.",
+          "en": "I am Egypt's breakfast staple: stewed fava beans with oil and cumin."
+        }
       ],
-      "a": { "ar": "فول مدمس", "en": "Ful medames" },
+      "a": {
+        "ar": "فول مدمس",
+        "en": "Ful medames"
+      },
       "x": [
-        { "ar": "طعمية", "en": "Ta'ameya (falafel)" },
-        { "ar": "بصارة", "en": "Bissara (fava bean dip)" },
-        { "ar": "كشري", "en": "Koshary" }
+        {
+          "ar": "طعمية",
+          "en": "Ta'ameya (falafel)"
+        },
+        {
+          "ar": "بصارة",
+          "en": "Bissara (fava bean dip)"
+        },
+        {
+          "ar": "كشري",
+          "en": "Koshary"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Ful medames", "ev": ["buried favas", "large metal jug", "staple food in Egypt"] },
-        { "wiki": "en", "title": "Ful medames", "ev": ["Middle Ages", "monopolized", "Princess Baths", "public bath"] }
+        {
+          "wiki": "en",
+          "title": "Ful medames",
+          "ev": [
+            "buried favas",
+            "large metal jug",
+            "staple food in Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ful medames",
+          "ev": [
+            "Middle Ages",
+            "monopolized",
+            "Princess Baths",
+            "public bath"
+          ]
+        }
       ]
     },
     {
@@ -53,96 +136,269 @@
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "الطعمية المصرية بتتعمل أساسًا من إيه؟", "en": "What is Egyptian ta'ameya (falafel) mainly made from?" },
-      "a": { "ar": "الفول", "en": "Fava beans" },
+      "q": {
+        "ar": "الطعمية المصرية بتتعمل أساسًا من إيه؟",
+        "en": "What is Egyptian ta'ameya (falafel) mainly made from?"
+      },
+      "a": {
+        "ar": "الفول",
+        "en": "Fava beans"
+      },
       "x": [
-        { "ar": "الحمص", "en": "Chickpeas" },
-        { "ar": "العدس", "en": "Lentils" },
-        { "ar": "الفاصوليا البيضا", "en": "White beans" }
+        {
+          "ar": "الحمص",
+          "en": "Chickpeas"
+        },
+        {
+          "ar": "العدس",
+          "en": "Lentils"
+        },
+        {
+          "ar": "الفاصوليا البيضا",
+          "en": "White beans"
+        }
       ],
-      "note": { "ar": "في الشام الفلافل بتتعمل غالبًا بالحمص.", "en": "In the Levant, falafel is typically made with chickpeas." },
-      "src": [{ "wiki": "en", "title": "Falafel", "ev": ["in Egypt", "most often made with fava beans", "in the Levant it is typically made with chickpeas"] }]
+      "note": {
+        "ar": "في الشام الفلافل بتتعمل غالبًا بالحمص.",
+        "en": "In the Levant, falafel is typically made with chickpeas."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Falafel",
+          "ev": [
+            "in Egypt",
+            "most often made with fava beans",
+            "in the Levant it is typically made with chickpeas"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-005",
       "cat": "a-food",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "ماكدونالدز في مصر قدّم في وقت من الأوقات ساندوتش اسمه «ماك فلافل».", "en": "McDonald's in Egypt once served a sandwich called the McFalafel." },
+      "q": {
+        "ar": "ماكدونالدز في مصر قدّم في وقت من الأوقات ساندوتش اسمه «ماك فلافل».",
+        "en": "McDonald's in Egypt once served a sandwich called the McFalafel."
+      },
       "a": true,
-      "note": { "ar": "كان في منيو الفطار.", "en": "It was on the breakfast menu." },
-      "src": [{ "wiki": "en", "title": "Falafel", "ev": ["McDonald's", "McFalafel", "breakfast menu in Egypt"] }]
+      "note": {
+        "ar": "كان في منيو الفطار.",
+        "en": "It was on the breakfast menu."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Falafel",
+          "ev": [
+            "McDonald's",
+            "McFalafel",
+            "breakfast menu in Egypt"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-006",
       "cat": "a-food",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي حاكم لمصر منع الناس من أكل الملوخية؟", "en": "Which ruler of Egypt banned people from eating molokhia?" },
-      "a": { "ar": "الحاكم بأمر الله", "en": "Al-Hakim bi-Amr Allah" },
+      "q": {
+        "ar": "أنهي حاكم لمصر منع الناس من أكل الملوخية؟",
+        "en": "Which ruler of Egypt banned people from eating molokhia?"
+      },
+      "a": {
+        "ar": "الحاكم بأمر الله",
+        "en": "Al-Hakim bi-Amr Allah"
+      },
       "x": [
-        { "ar": "صلاح الدين الأيوبي", "en": "Saladin" },
-        { "ar": "الظاهر بيبرس", "en": "Baibars" },
-        { "ar": "محمد علي باشا", "en": "Muhammad Ali Pasha" }
+        {
+          "ar": "صلاح الدين الأيوبي",
+          "en": "Saladin"
+        },
+        {
+          "ar": "الظاهر بيبرس",
+          "en": "Baibars"
+        },
+        {
+          "ar": "محمد علي باشا",
+          "en": "Muhammad Ali Pasha"
+        }
       ],
-      "note": { "ar": "الخليفة الفاطمي منعها سنة 1005، واللي جه بعده سمح بيها تاني.", "en": "The Fatimid caliph banned it in 1005; his successor allowed it again." },
-      "src": [{ "wiki": "en", "title": "Mulukhiyah", "ev": ["1005", "al-Hakim bi-Amr Allah", "prohibited his subjects from eating", "permitted the eating of mulukhiyah again"] }]
+      "note": {
+        "ar": "الخليفة الفاطمي منعها سنة 1005، واللي جه بعده سمح بيها تاني.",
+        "en": "The Fatimid caliph banned it in 1005; his successor allowed it again."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mulukhiyah",
+          "ev": [
+            "1005",
+            "al-Hakim bi-Amr Allah",
+            "prohibited his subjects from eating",
+            "permitted the eating of mulukhiyah again"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-007",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "«التقلية» اللي بتتحط على الملوخية في الآخر: توم متحمّر مع إيه؟", "en": "The sizzling \"ta'leya\" added to Egyptian molokhia at the end is garlic fried with what?" },
-      "a": { "ar": "كزبرة", "en": "Coriander" },
+      "q": {
+        "ar": "«التقلية» اللي بتتحط على الملوخية في الآخر: توم متحمّر مع إيه؟",
+        "en": "The sizzling \"ta'leya\" added to Egyptian molokhia at the end is garlic fried with what?"
+      },
+      "a": {
+        "ar": "كزبرة",
+        "en": "Coriander"
+      },
       "x": [
-        { "ar": "كمون", "en": "Cumin" },
-        { "ar": "شبت", "en": "Dill" },
-        { "ar": "نعناع", "en": "Mint" }
+        {
+          "ar": "كمون",
+          "en": "Cumin"
+        },
+        {
+          "ar": "شبت",
+          "en": "Dill"
+        },
+        {
+          "ar": "نعناع",
+          "en": "Mint"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Mulukhiyah", "ev": ["coriander and garlic are fried separately", "added to the soup at the end"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mulukhiyah",
+          "ev": [
+            "coriander and garlic are fried separately",
+            "added to the soup at the end"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-008",
       "cat": "a-food",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي محشي معروف في مصر إنه أكلة الشتا؟", "en": "Which mahshi (stuffed vegetable) is traditionally the winter one in Egypt?" },
-      "a": { "ar": "محشي كرنب", "en": "Stuffed cabbage" },
+      "q": {
+        "ar": "أنهي محشي معروف في مصر إنه أكلة الشتا؟",
+        "en": "Which mahshi (stuffed vegetable) is traditionally the winter one in Egypt?"
+      },
+      "a": {
+        "ar": "محشي كرنب",
+        "en": "Stuffed cabbage"
+      },
       "x": [
-        { "ar": "محشي ورق عنب", "en": "Stuffed vine leaves" },
-        { "ar": "محشي كوسة", "en": "Stuffed zucchini" },
-        { "ar": "محشي فلفل", "en": "Stuffed peppers" }
+        {
+          "ar": "محشي ورق عنب",
+          "en": "Stuffed vine leaves"
+        },
+        {
+          "ar": "محشي كوسة",
+          "en": "Stuffed zucchini"
+        },
+        {
+          "ar": "محشي فلفل",
+          "en": "Stuffed peppers"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Dolma", "ev": ["during winter in Egypt", "cabbage", "traditionally used to make mahshi"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dolma",
+          "ev": [
+            "during winter in Egypt",
+            "cabbage",
+            "traditionally used to make mahshi"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-009",
       "cat": "a-food",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "الحمام المحشي في مصر بيتحشي رز أو إيه؟", "en": "Egyptian stuffed pigeon (hamam mahshi) is filled with rice or with what?" },
-      "a": { "ar": "فريك", "en": "Green wheat (freekeh)" },
+      "q": {
+        "ar": "الحمام المحشي في مصر بيتحشي رز أو إيه؟",
+        "en": "Egyptian stuffed pigeon (hamam mahshi) is filled with rice or with what?"
+      },
+      "a": {
+        "ar": "فريك",
+        "en": "Green wheat (freekeh)"
+      },
       "x": [
-        { "ar": "برغل", "en": "Bulgur" },
-        { "ar": "عدس", "en": "Lentils" },
-        { "ar": "لسان عصفور", "en": "Orzo pasta" }
+        {
+          "ar": "برغل",
+          "en": "Bulgur"
+        },
+        {
+          "ar": "عدس",
+          "en": "Lentils"
+        },
+        {
+          "ar": "لسان عصفور",
+          "en": "Orzo pasta"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["hamam mahshi", "pigeon stuffed with rice", "green wheat"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "hamam mahshi",
+            "pigeon stuffed with rice",
+            "green wheat"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-010",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "الفتة المصرية (رز وعيش ولحمة) مرتبطة أكتر بأنهي مناسبة؟", "en": "Egyptian fatta (rice, bread and lamb) is tied above all to which occasion?" },
-      "a": { "ar": "عيد الأضحى", "en": "Eid al-Adha" },
+      "q": {
+        "ar": "الفتة المصرية (رز وعيش ولحمة) مرتبطة أكتر بأنهي مناسبة؟",
+        "en": "Egyptian fatta (rice, bread and lamb) is tied above all to which occasion?"
+      },
+      "a": {
+        "ar": "عيد الأضحى",
+        "en": "Eid al-Adha"
+      },
       "x": [
-        { "ar": "عيد الفطر", "en": "Eid al-Fitr" },
-        { "ar": "شم النسيم", "en": "Sham El-Nessim" },
-        { "ar": "المولد النبوي", "en": "The Prophet's birthday (Mawlid)" }
+        {
+          "ar": "عيد الفطر",
+          "en": "Eid al-Fitr"
+        },
+        {
+          "ar": "شم النسيم",
+          "en": "Sham El-Nessim"
+        },
+        {
+          "ar": "المولد النبوي",
+          "en": "The Prophet's birthday (Mawlid)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["fatta", "festive occasions", "particularly Eid al-Adha", "mixture of rice"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "fatta",
+            "festive occasions",
+            "particularly Eid al-Adha",
+            "mixture of rice"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-011",
@@ -150,22 +406,77 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "المؤرخ اليوناني هيرودوت وصف إن المصريين بياكلوا سمك متحضّر بطريقة شبه طريقتي.", "en": "The Greek historian Herodotus described Egyptians eating fish prepared much like me." },
-        { "ar": "في غزة بيحشوني بصل ويقلوني في عيد الفطر.", "en": "In Gaza I am stuffed with onions and fried for Eid al-Fitr." },
-        { "ar": "وزارة الصحة دايمًا بتنبّه الناس يشتروني من بيّاع معروف وموثوق.", "en": "The Ministry of Health keeps urging people to buy me only from known, trusted vendors." },
-        { "ar": "أنا سمك بوري مملّح ومخمّر، وأكلة شم النسيم.", "en": "I am salted, fermented mullet, the dish of the Sham El-Nessim spring festival." }
+        {
+          "ar": "المؤرخ اليوناني هيرودوت وصف إن المصريين بياكلوا سمك متحضّر بطريقة شبه طريقتي.",
+          "en": "The Greek historian Herodotus described Egyptians eating fish prepared much like me."
+        },
+        {
+          "ar": "في غزة بيحشوني بصل ويقلوني في عيد الفطر.",
+          "en": "In Gaza I am stuffed with onions and fried for Eid al-Fitr."
+        },
+        {
+          "ar": "وزارة الصحة دايمًا بتنبّه الناس يشتروني من بيّاع معروف وموثوق.",
+          "en": "The Ministry of Health keeps urging people to buy me only from known, trusted vendors."
+        },
+        {
+          "ar": "أنا سمك بوري مملّح ومخمّر، وأكلة شم النسيم.",
+          "en": "I am salted, fermented mullet, the dish of the Sham El-Nessim spring festival."
+        }
       ],
-      "a": { "ar": "فسيخ", "en": "Fesikh" },
+      "a": {
+        "ar": "فسيخ",
+        "en": "Fesikh"
+      },
       "x": [
-        { "ar": "رنجة", "en": "Smoked herring (renga)" },
-        { "ar": "بطارخ", "en": "Bottarga (batarekh)" },
-        { "ar": "سردين مملّح", "en": "Salted sardines" }
+        {
+          "ar": "رنجة",
+          "en": "Smoked herring (renga)"
+        },
+        {
+          "ar": "بطارخ",
+          "en": "Bottarga (batarekh)"
+        },
+        {
+          "ar": "سردين مملّح",
+          "en": "Salted sardines"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Fesikh", "ev": ["Herodotus", "sun-dried", "preserved with brine"] },
-        { "wiki": "en", "title": "Fesikh", "ev": ["Gaza Strip", "Eid al-Fitr", "stuffed with onions and fried"] },
-        { "wiki": "en", "title": "Fesikh", "ev": ["Ministry of Health", "known and trusted vendors"] },
-        { "wiki": "en", "title": "Fesikh", "ev": ["Sham Ennessim", "fermented", "gray mullet"] }
+        {
+          "wiki": "en",
+          "title": "Fesikh",
+          "ev": [
+            "Herodotus",
+            "sun-dried",
+            "preserved with brine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fesikh",
+          "ev": [
+            "Gaza Strip",
+            "Eid al-Fitr",
+            "stuffed with onions and fried"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fesikh",
+          "ev": [
+            "Ministry of Health",
+            "known and trusted vendors"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fesikh",
+          "ev": [
+            "Sham Ennessim",
+            "fermented",
+            "gray mullet"
+          ]
+        }
       ]
     },
     {
@@ -173,82 +484,204 @@
       "cat": "a-food",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "شم النسيم بييجي دايمًا يوم حد.", "en": "Sham El-Nessim, Egypt's spring festival of fesikh and coloured eggs, always falls on a Sunday." },
+      "q": {
+        "ar": "شم النسيم بييجي دايمًا يوم حد.",
+        "en": "Sham El-Nessim, Egypt's spring festival of fesikh and coloured eggs, always falls on a Sunday."
+      },
       "a": false,
-      "note": { "ar": "بييجي دايمًا يوم الاتنين، تاني يوم عيد القيامة عند الأقباط.", "en": "It always falls on a Monday, the day after Coptic Easter." },
-      "src": [{ "wiki": "en", "title": "Sham Ennessim", "ev": ["always falls on Easter Monday", "day after Easter", "Coptic"] }]
+      "note": {
+        "ar": "بييجي دايمًا يوم الاتنين، تاني يوم عيد القيامة عند الأقباط.",
+        "en": "It always falls on a Monday, the day after Coptic Easter."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sham Ennessim",
+          "ev": [
+            "always falls on Easter Monday",
+            "day after Easter",
+            "Coptic"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-013",
       "cat": "a-food",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "أنهي واحدة من دول مش من أكل شم النسيم؟", "en": "Which of these is not a traditional food of Sham El-Nessim, Egypt's spring festival?" },
-      "a": { "ar": "كحك", "en": "Kahk (sugar-dusted biscuits)" },
+      "q": {
+        "ar": "أنهي واحدة من دول مش من أكل شم النسيم؟",
+        "en": "Which of these is not a traditional food of Sham El-Nessim, Egypt's spring festival?"
+      },
+      "a": {
+        "ar": "كحك",
+        "en": "Kahk (sugar-dusted biscuits)"
+      },
       "x": [
-        { "ar": "فسيخ", "en": "Fesikh (salted mullet)" },
-        { "ar": "ترمس", "en": "Lupin beans" },
-        { "ar": "بيض ملوّن", "en": "Coloured eggs" }
+        {
+          "ar": "فسيخ",
+          "en": "Fesikh (salted mullet)"
+        },
+        {
+          "ar": "ترمس",
+          "en": "Lupin beans"
+        },
+        {
+          "ar": "بيض ملوّن",
+          "en": "Coloured eggs"
+        }
       ],
-      "why": { "ar": "الكحك بتاع عيد الفطر؛ التلاتة التانيين من أكل شم النسيم.", "en": "Kahk belongs to Eid al-Fitr; the other three are Sham El-Nessim foods." },
+      "why": {
+        "ar": "الكحك بتاع عيد الفطر؛ التلاتة التانيين من أكل شم النسيم.",
+        "en": "Kahk belongs to Eid al-Fitr; the other three are Sham El-Nessim foods."
+      },
       "src": [
-        { "wiki": "en", "title": "Sham Ennessim", "ev": ["customary foods", "fesikh", "lupin bean", "eggs"] },
-        { "wiki": "en", "title": "Kahk", "ev": ["kahk", "shortbread biscuit", "Eid al-Fitr"] }
+        {
+          "wiki": "en",
+          "title": "Sham Ennessim",
+          "ev": [
+            "customary foods",
+            "fesikh",
+            "lupin bean",
+            "eggs"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kahk",
+          "ev": [
+            "kahk",
+            "shortbread biscuit",
+            "Eid al-Fitr"
+          ]
+        }
       ]
-    },
-    {
-      "id": "a-food-1-014",
-      "cat": "a-food",
-      "d": 3,
-      "type": "num",
-      "q": { "ar": "حسب الحكاية المشهورة، الجزار أحمد الحواوش اخترع الحواوشي في القاهرة سنة كام؟", "en": "According to the popular story, in which year did Cairo butcher Ahmed al-Hawawsh invent hawawshi (meat-stuffed bread)?" },
-      "a": 1971,
-      "note": { "ar": "دي أشهر حكاية؛ فيه حكايات تانية بترجّعه لوصفة من القرن التلاتاشر.", "en": "That is the best-known story; others trace it back to a 13th-century recipe." },
-      "src": [{ "wiki": "en", "title": "Hawawshi", "ev": ["invented in 1971", "Egyptian butcher", "Ahmed al-Hawawsh", "13th century recipe"] }]
     },
     {
       "id": "a-food-1-015",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي رئيس أمريكي اتقدّمله فطير مشلتت في زيارته لمصر سنة 2009؟", "en": "Which US president was served feteer meshaltet (Egyptian layered pastry) on his 2009 visit to Egypt?" },
-      "a": { "ar": "باراك أوباما", "en": "Barack Obama" },
+      "q": {
+        "ar": "أنهي رئيس أمريكي اتقدّمله فطير مشلتت في زيارته لمصر سنة 2009؟",
+        "en": "Which US president was served feteer meshaltet (Egyptian layered pastry) on his 2009 visit to Egypt?"
+      },
+      "a": {
+        "ar": "باراك أوباما",
+        "en": "Barack Obama"
+      },
       "x": [
-        { "ar": "جورج بوش الابن", "en": "George W. Bush" },
-        { "ar": "بيل كلينتون", "en": "Bill Clinton" },
-        { "ar": "جيمي كارتر", "en": "Jimmy Carter" }
+        {
+          "ar": "جورج بوش الابن",
+          "en": "George W. Bush"
+        },
+        {
+          "ar": "بيل كلينتون",
+          "en": "Bill Clinton"
+        },
+        {
+          "ar": "جيمي كارتر",
+          "en": "Jimmy Carter"
+        }
       ],
-      "note": { "ar": "الفطير المشلتت بيتعتبر رمز للكرم في مصر.", "en": "Feteer meshaltet is considered a symbol of hospitality in Egypt." },
-      "src": [{ "wiki": "en", "title": "Feteer meshaltet", "ev": ["symbol of hospitality", "Barack Obama", "June 2009"] }]
+      "note": {
+        "ar": "الفطير المشلتت بيتعتبر رمز للكرم في مصر.",
+        "en": "Feteer meshaltet is considered a symbol of hospitality in Egypt."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Feteer meshaltet",
+          "ev": [
+            "symbol of hospitality",
+            "Barack Obama",
+            "June 2009"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-016",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "سندوتشات الكبدة معروفة إنها تخصص أنهي مدينة مصرية؟", "en": "Fried liver sandwiches (kebda) are known as the specialty of which Egyptian city?" },
-      "a": { "ar": "الإسكندرية", "en": "Alexandria" },
+      "q": {
+        "ar": "سندوتشات الكبدة معروفة إنها تخصص أنهي مدينة مصرية؟",
+        "en": "Fried liver sandwiches (kebda) are known as the specialty of which Egyptian city?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
       "x": [
-        { "ar": "بورسعيد", "en": "Port Said" },
-        { "ar": "طنطا", "en": "Tanta" },
-        { "ar": "أسوان", "en": "Aswan" }
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "طنطا",
+          "en": "Tanta"
+        },
+        {
+          "ar": "أسوان",
+          "en": "Aswan"
+        }
       ],
-      "note": { "ar": "بتتقدّم في عيش فينو.", "en": "They are served in a baguette-like bread called eish fino." },
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["liver sandwiches", "specialty of Alexandria", "eish fino"] }]
+      "note": {
+        "ar": "بتتقدّم في عيش فينو.",
+        "en": "They are served in a baguette-like bread called eish fino."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "liver sandwiches",
+            "specialty of Alexandria",
+            "eish fino"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-017",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "البسبوسة بتتعمل أساسًا من إيه؟", "en": "What is basbousa, the syrup-soaked cake, mainly made from?" },
-      "a": { "ar": "السميد", "en": "Semolina" },
+      "q": {
+        "ar": "البسبوسة بتتعمل أساسًا من إيه؟",
+        "en": "What is basbousa, the syrup-soaked cake, mainly made from?"
+      },
+      "a": {
+        "ar": "السميد",
+        "en": "Semolina"
+      },
       "x": [
-        { "ar": "دقيق الرز", "en": "Rice flour" },
-        { "ar": "النشا", "en": "Cornstarch" },
-        { "ar": "عجينة الجلاش", "en": "Phyllo dough" }
+        {
+          "ar": "دقيق الرز",
+          "en": "Rice flour"
+        },
+        {
+          "ar": "النشا",
+          "en": "Cornstarch"
+        },
+        {
+          "ar": "عجينة الجلاش",
+          "en": "Phyllo dough"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Basbousa", "ev": ["basbousa", "syrup soaked", "semolina dessert"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Basbousa",
+          "ev": [
+            "basbousa",
+            "syrup soaked",
+            "semolina dessert"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-018",
@@ -256,22 +689,77 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "أول وصفة معروفة ليّا من القرن التسعتاشر بس، مع إن حكايتي أقدم بكتير.", "en": "My first known recipe dates only to the 19th century, though my legend is far older." },
-        { "ar": "الحكاية بتقول إني اتعملت احتفالًا بموت شجر الدر سنة 1257.", "en": "Legend says I was first made to celebrate the death of Shajar al-Durr in 1257." },
-        { "ar": "أنا عجين متقطّع مع لبن وسكر وزبيب وجوز هند، وبدخل الفرن.", "en": "I am pieces of pastry with milk, sugar, raisins and coconut, baked in the oven." },
-        { "ar": "اسمي معناه «والدة علي».", "en": "My name means \"Ali's mother\"." }
+        {
+          "ar": "أول وصفة معروفة ليّا من القرن التسعتاشر بس، مع إن حكايتي أقدم بكتير.",
+          "en": "My first known recipe dates only to the 19th century, though my legend is far older."
+        },
+        {
+          "ar": "الحكاية بتقول إني اتعملت احتفالًا بموت شجر الدر سنة 1257.",
+          "en": "Legend says I was first made to celebrate the death of Shajar al-Durr in 1257."
+        },
+        {
+          "ar": "أنا عجين متقطّع مع لبن وسكر وزبيب وجوز هند، وبدخل الفرن.",
+          "en": "I am pieces of pastry with milk, sugar, raisins and coconut, baked in the oven."
+        },
+        {
+          "ar": "اسمي معناه «والدة علي».",
+          "en": "My name means \"Ali's mother\"."
+        }
       ],
-      "a": { "ar": "أم علي", "en": "Om Ali" },
+      "a": {
+        "ar": "أم علي",
+        "en": "Om Ali"
+      },
       "x": [
-        { "ar": "رز بلبن", "en": "Rice pudding (roz bel laban)" },
-        { "ar": "مهلبية", "en": "Mehalabeya (milk pudding)" },
-        { "ar": "بسبوسة", "en": "Basbousa" }
+        {
+          "ar": "رز بلبن",
+          "en": "Rice pudding (roz bel laban)"
+        },
+        {
+          "ar": "مهلبية",
+          "en": "Mehalabeya (milk pudding)"
+        },
+        {
+          "ar": "بسبوسة",
+          "en": "Basbousa"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Om Ali", "ev": ["first known recipe", "19th century"] },
-        { "wiki": "en", "title": "Om Ali", "ev": ["celebration of the 1257 death of", "Shajar al-Durr"] },
-        { "wiki": "en", "title": "Om Ali", "ev": ["coconut", "raisin", "milk", "baked in the oven"] },
-        { "wiki": "en", "title": "Om Ali", "ev": ["Ali's mother", "traditional", "dessert"] }
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "first known recipe",
+            "19th century"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "celebration of the 1257 death of",
+            "Shajar al-Durr"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "coconut",
+            "raisin",
+            "milk",
+            "baked in the oven"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "Ali's mother",
+            "traditional",
+            "dessert"
+          ]
+        }
       ]
     },
     {
@@ -279,17 +767,50 @@
       "cat": "a-food",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "في الحكاية المشهورة، «أم علي» اللي اتسمّى الحلو على اسمها كانت مرات أنهي سلطان؟", "en": "In the famous legend, Om Ali, who gave the dessert its name, was the wife of which sultan?" },
-      "a": { "ar": "عز الدين أيبك", "en": "Izz al-Din Aybak" },
+      "q": {
+        "ar": "في الحكاية المشهورة، «أم علي» اللي اتسمّى الحلو على اسمها كانت مرات أنهي سلطان؟",
+        "en": "In the famous legend, Om Ali, who gave the dessert its name, was the wife of which sultan?"
+      },
+      "a": {
+        "ar": "عز الدين أيبك",
+        "en": "Izz al-Din Aybak"
+      },
       "x": [
-        { "ar": "سيف الدين قطز", "en": "Qutuz" },
-        { "ar": "الناصر محمد بن قلاوون", "en": "Al-Nasir Muhammad" },
-        { "ar": "قنصوه الغوري", "en": "Qansuh al-Ghuri" }
+        {
+          "ar": "سيف الدين قطز",
+          "en": "Qutuz"
+        },
+        {
+          "ar": "الناصر محمد بن قلاوون",
+          "en": "Al-Nasir Muhammad"
+        },
+        {
+          "ar": "قنصوه الغوري",
+          "en": "Qansuh al-Ghuri"
+        }
       ],
-      "note": { "ar": "مفيش دليل تاريخي يربط الحلو بالحكاية، بس دي أشهر رواية.", "en": "There is no historical evidence linking the dessert to the legend, but it is the best-known version." },
+      "note": {
+        "ar": "مفيش دليل تاريخي يربط الحلو بالحكاية، بس دي أشهر رواية.",
+        "en": "There is no historical evidence linking the dessert to the legend, but it is the best-known version."
+      },
       "src": [
-        { "wiki": "en", "title": "Om Ali", "ev": ["Aybak", "first wife", "known as Om Ali"] },
-        { "wiki": "en", "title": "Om Ali", "ev": ["no historical evidence", "connecting the dessert to the legend"] }
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "Aybak",
+            "first wife",
+            "known as Om Ali"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "no historical evidence",
+            "connecting the dessert to the legend"
+          ]
+        }
       ]
     },
     {
@@ -298,39 +819,109 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🍚🥛",
-      "q": { "ar": "أنهي حلو مصري ده؟", "en": "Which Egyptian dessert do these emoji spell out?" },
-      "a": { "ar": "رز بلبن", "en": "Rice pudding (roz bel laban)" },
+      "q": {
+        "ar": "أنهي حلو مصري ده؟",
+        "en": "Which Egyptian dessert do these emoji spell out?"
+      },
+      "a": {
+        "ar": "رز بلبن",
+        "en": "Rice pudding (roz bel laban)"
+      },
       "x": [
-        { "ar": "مهلبية", "en": "Mehalabeya (milk pudding)" },
-        { "ar": "أم علي", "en": "Om Ali" },
-        { "ar": "بليلة", "en": "Belila (wheat in milk)" }
+        {
+          "ar": "مهلبية",
+          "en": "Mehalabeya (milk pudding)"
+        },
+        {
+          "ar": "أم علي",
+          "en": "Om Ali"
+        },
+        {
+          "ar": "بليلة",
+          "en": "Belila (wheat in milk)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Rice pudding", "ev": ["رز بلبن", "rozz be laban", "rice with milk", "traditional Egyptian dessert"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rice pudding",
+          "ev": [
+            "رز بلبن",
+            "rozz be laban",
+            "rice with milk",
+            "traditional Egyptian dessert"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-021",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي حلو عبارة عن فطيرة صغيرة محشية قشطة أو مكسرات وبيتقدّم في رمضان بس؟", "en": "Which sweet is a small stuffed pancake, filled with cream or nuts, that is served only in Ramadan?" },
-      "a": { "ar": "قطايف", "en": "Qatayef" },
+      "q": {
+        "ar": "أنهي حلو عبارة عن فطيرة صغيرة محشية قشطة أو مكسرات وبيتقدّم في رمضان بس؟",
+        "en": "Which sweet is a small stuffed pancake, filled with cream or nuts, that is served only in Ramadan?"
+      },
+      "a": {
+        "ar": "قطايف",
+        "en": "Qatayef"
+      },
       "x": [
-        { "ar": "بسبوسة", "en": "Basbousa" },
-        { "ar": "أم علي", "en": "Om Ali" },
-        { "ar": "غريبة", "en": "Ghorayeba" }
+        {
+          "ar": "بسبوسة",
+          "en": "Basbousa"
+        },
+        {
+          "ar": "أم علي",
+          "en": "Om Ali"
+        },
+        {
+          "ar": "غريبة",
+          "en": "Ghorayeba"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["qatayef", "served exclusively during the month of Ramadan", "mini pancake", "filled with cream and nuts"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "qatayef",
+            "served exclusively during the month of Ramadan",
+            "mini pancake",
+            "filled with cream and nuts"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-022",
       "cat": "a-food",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "عصير القصب واحد من الخامات الأساسية اللي بيتعمل منها مشروب الرَّم.", "en": "Sugarcane juice, sold as \"asab\" in juice shops all over Egypt, is one of the main raw materials of rum." },
+      "q": {
+        "ar": "عصير القصب واحد من الخامات الأساسية اللي بيتعمل منها مشروب الرَّم.",
+        "en": "Sugarcane juice, sold as \"asab\" in juice shops all over Egypt, is one of the main raw materials of rum."
+      },
       "a": true,
       "src": [
-        { "wiki": "en", "title": "Sugarcane juice", "ev": ["sugarcane juice", "one of the main precursors of rum"] },
-        { "wiki": "en", "title": "Sugarcane juice", "ev": ["in Egypt", "known as asab", "sold in juice shops around the country"] }
+        {
+          "wiki": "en",
+          "title": "Sugarcane juice",
+          "ev": [
+            "sugarcane juice",
+            "one of the main precursors of rum"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sugarcane juice",
+          "ev": [
+            "in Egypt",
+            "known as asab",
+            "sold in juice shops around the country"
+          ]
+        }
       ]
     },
     {
@@ -338,31 +929,91 @@
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي مشروب بيتقال إنه كان المفضّل عند الفراعنة، وبيتشرب في الأفراح في مصر والسودان؟", "en": "Which drink is said to have been the pharaohs' favourite and is used to toast weddings in Egypt and Sudan?" },
-      "a": { "ar": "كركديه", "en": "Karkade (hibiscus tea)" },
+      "q": {
+        "ar": "أنهي مشروب بيتقال إنه كان المفضّل عند الفراعنة، وبيتشرب في الأفراح في مصر والسودان؟",
+        "en": "Which drink is said to have been the pharaohs' favourite and is used to toast weddings in Egypt and Sudan?"
+      },
+      "a": {
+        "ar": "كركديه",
+        "en": "Karkade (hibiscus tea)"
+      },
       "x": [
-        { "ar": "تمر هندي", "en": "Tamarind drink (tamr hindi)" },
-        { "ar": "سوبيا", "en": "Sobia" },
-        { "ar": "عرقسوس", "en": "Liquorice drink (erq sous)" }
+        {
+          "ar": "تمر هندي",
+          "en": "Tamarind drink (tamr hindi)"
+        },
+        {
+          "ar": "سوبيا",
+          "en": "Sobia"
+        },
+        {
+          "ar": "عرقسوس",
+          "en": "Liquorice drink (erq sous)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["karkadeh", "preferred drink of the pharaohs", "wedding celebrations", "hibiscus tea"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "karkadeh",
+            "preferred drink of the pharaohs",
+            "wedding celebrations",
+            "hibiscus tea"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-024",
       "cat": "a-food",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "بودرة السحلب الأصلي بتتعمل من درنات أنهي نبات؟", "en": "Real sahlab powder, the base of the hot winter drink, is made from the tubers of which plant?" },
-      "a": { "ar": "الأوركيد", "en": "Orchid" },
+      "q": {
+        "ar": "بودرة السحلب الأصلي بتتعمل من درنات أنهي نبات؟",
+        "en": "Real sahlab powder, the base of the hot winter drink, is made from the tubers of which plant?"
+      },
+      "a": {
+        "ar": "الأوركيد",
+        "en": "Orchid"
+      },
       "x": [
-        { "ar": "القلقاس", "en": "Taro" },
-        { "ar": "البطاطا", "en": "Sweet potato" },
-        { "ar": "الزنجبيل", "en": "Ginger" }
+        {
+          "ar": "القلقاس",
+          "en": "Taro"
+        },
+        {
+          "ar": "البطاطا",
+          "en": "Sweet potato"
+        },
+        {
+          "ar": "الزنجبيل",
+          "en": "Ginger"
+        }
       ],
-      "note": { "ar": "الطلب الزايد عليه بيهدّد الأوركيد بالانقراض في أماكن في اليونان وتركيا وإيران.", "en": "Rising demand is causing local extinctions of orchids in parts of Greece, Turkey and Iran." },
+      "note": {
+        "ar": "الطلب الزايد عليه بيهدّد الأوركيد بالانقراض في أماكن في اليونان وتركيا وإيران.",
+        "en": "Rising demand is causing local extinctions of orchids in parts of Greece, Turkey and Iran."
+      },
       "src": [
-        { "wiki": "en", "title": "Salep", "ev": ["sahlab", "flour made from the tubers of the orchid"] },
-        { "wiki": "en", "title": "Salep", "ev": ["local extinctions of orchids", "Greece", "Turkey", "Iran"] }
+        {
+          "wiki": "en",
+          "title": "Salep",
+          "ev": [
+            "sahlab",
+            "flour made from the tubers of the orchid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Salep",
+          "ev": [
+            "local extinctions of orchids",
+            "Greece",
+            "Turkey",
+            "Iran"
+          ]
+        }
       ]
     },
     {
@@ -370,65 +1021,155 @@
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "المصريين بيسمّوا الخبز «عيش». الكلمة جاية من جذر معناه إيه؟", "en": "Egyptians call bread \"eish\". The word comes from a root meaning what?" },
-      "a": { "ar": "الحياة والمعيشة", "en": "To live; life" },
+      "q": {
+        "ar": "المصريين بيسمّوا الخبز «عيش». الكلمة جاية من جذر معناه إيه؟",
+        "en": "Egyptians call bread \"eish\". The word comes from a root meaning what?"
+      },
+      "a": {
+        "ar": "الحياة والمعيشة",
+        "en": "To live; life"
+      },
       "x": [
-        { "ar": "القمح", "en": "Wheat" },
-        { "ar": "النار", "en": "Fire" },
-        { "ar": "الشبع", "en": "Being full" }
+        {
+          "ar": "القمح",
+          "en": "Wheat"
+        },
+        {
+          "ar": "النار",
+          "en": "Fire"
+        },
+        {
+          "ar": "الشبع",
+          "en": "Being full"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["eish baladi", "with the meaning to live", "life", "livelihood"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "eish baladi",
+            "with the meaning to live",
+            "life",
+            "livelihood"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-026",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "الجبنة البيضا المصرية اسمها التاني جاي من اسم أنهي مدينة؟", "en": "Egypt's soft white cheese (gebna beda) takes its other name from which city?" },
-      "a": { "ar": "دمياط", "en": "Damietta" },
+      "q": {
+        "ar": "الجبنة البيضا المصرية اسمها التاني جاي من اسم أنهي مدينة؟",
+        "en": "Egypt's soft white cheese (gebna beda) takes its other name from which city?"
+      },
+      "a": {
+        "ar": "دمياط",
+        "en": "Damietta"
+      },
       "x": [
-        { "ar": "المنصورة", "en": "Mansoura" },
-        { "ar": "الإسكندرية", "en": "Alexandria" },
-        { "ar": "بورسعيد", "en": "Port Said" }
+        {
+          "ar": "المنصورة",
+          "en": "Mansoura"
+        },
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Domiati", "ev": ["domiati", "white cheese", "named after the seaport city of Damietta"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Domiati",
+          "ev": [
+            "domiati",
+            "white cheese",
+            "named after the seaport city of Damietta"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-027",
       "cat": "a-food",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "الجبنة الرومي أصلها من روما في إيطاليا.", "en": "Rumi cheese, whose name literally means \"Roman\", originally comes from Rome." },
+      "q": {
+        "ar": "الجبنة الرومي أصلها من روما في إيطاليا.",
+        "en": "Rumi cheese, whose name literally means \"Roman\", originally comes from Rome."
+      },
       "a": false,
-      "note": { "ar": "اسمها معناه «روماني»، بس هي جبنة مصرية.", "en": "The name means \"Roman\", but the cheese is Egyptian." },
-      "src": [{ "wiki": "en", "title": "Rumi cheese", "ev": ["despite its name", "literally roman", "the cheese is Egyptian"] }]
-    },
-    {
-      "id": "a-food-1-028",
-      "cat": "a-food",
-      "d": 3,
-      "type": "num",
-      "q": { "ar": "قرص الجبنة الرومي الكامل بيوزن كام كيلو؟", "en": "How many kilograms does a whole disc of Egyptian rumi cheese weigh?" },
-      "a": 10,
-      "unit": { "ar": "كيلو", "en": "kg" },
-      "src": [{ "wiki": "en", "title": "Rumi cheese", "ev": ["rumi is available in", "10 kg", "discs"] }]
+      "note": {
+        "ar": "اسمها معناه «روماني»، بس هي جبنة مصرية.",
+        "en": "The name means \"Roman\", but the cheese is Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rumi cheese",
+          "ev": [
+            "despite its name",
+            "literally roman",
+            "the cheese is Egyptian"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-029",
       "cat": "a-food",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي جبنة من دول مش مصرية؟", "en": "Which of these cheeses is not Egyptian?" },
-      "a": { "ar": "جبنة نابلسي", "en": "Nabulsi cheese" },
+      "q": {
+        "ar": "أنهي جبنة من دول مش مصرية؟",
+        "en": "Which of these cheeses is not Egyptian?"
+      },
+      "a": {
+        "ar": "جبنة نابلسي",
+        "en": "Nabulsi cheese"
+      },
       "x": [
-        { "ar": "جبنة دمياطي", "en": "Domiati" },
-        { "ar": "جبنة قريش", "en": "Areesh cheese" },
-        { "ar": "مش", "en": "Mish" }
+        {
+          "ar": "جبنة دمياطي",
+          "en": "Domiati"
+        },
+        {
+          "ar": "جبنة قريش",
+          "en": "Areesh cheese"
+        },
+        {
+          "ar": "مش",
+          "en": "Mish"
+        }
       ],
-      "why": { "ar": "النابلسي جبنة مدينة نابلس الفلسطينية؛ التلاتة التانيين جبن مصري.", "en": "Nabulsi is the cheese of the Palestinian city of Nablus; the other three are Egyptian." },
+      "why": {
+        "ar": "النابلسي جبنة مدينة نابلس الفلسطينية؛ التلاتة التانيين جبن مصري.",
+        "en": "Nabulsi is the cheese of the Palestinian city of Nablus; the other three are Egyptian."
+      },
       "src": [
-        { "wiki": "en", "title": "Knafeh", "ev": ["Palestinian city of Nablus", "nabulsi cheese"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["mish", "cheeses include domiati", "areesh cheese"] }
+        {
+          "wiki": "en",
+          "title": "Knafeh",
+          "ev": [
+            "Palestinian city of Nablus",
+            "nabulsi cheese"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "mish",
+            "cheeses include domiati",
+            "areesh cheese"
+          ]
+        }
       ]
     },
     {
@@ -437,21 +1178,71 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "جبنة يمكن تكون شبهي اتلقت في مقبرة فرعون من الأسرة الأولى في سقارة.", "en": "Cheese that may be like me was found in the tomb of a First Dynasty pharaoh at Saqqara." },
-        { "ar": "بتساب في وعاء فخار مقفول سنة أو أكتر.", "en": "I am left in a sealed earthenware jar for a year or more." },
-        { "ar": "في العادة بتعمل في البيت من الجبنة القريش مع ملح وفلفل.", "en": "I am usually made at home from areesh cheese layered with salt, plus peppers." },
-        { "ar": "جبنة مصرية معتّقة، حرّاقة ومالحة، واسمي حرفين بس.", "en": "An aged Egyptian cheese, sharp and salty; in Arabic my name is just two letters." }
+        {
+          "ar": "جبنة يمكن تكون شبهي اتلقت في مقبرة فرعون من الأسرة الأولى في سقارة.",
+          "en": "Cheese that may be like me was found in the tomb of a First Dynasty pharaoh at Saqqara."
+        },
+        {
+          "ar": "بتساب في وعاء فخار مقفول سنة أو أكتر.",
+          "en": "I am left in a sealed earthenware jar for a year or more."
+        },
+        {
+          "ar": "في العادة بتعمل في البيت من الجبنة القريش مع ملح وفلفل.",
+          "en": "I am usually made at home from areesh cheese layered with salt, plus peppers."
+        },
+        {
+          "ar": "جبنة مصرية معتّقة، حرّاقة ومالحة، واسمي حرفين بس.",
+          "en": "An aged Egyptian cheese, sharp and salty; in Arabic my name is just two letters."
+        }
       ],
-      "a": { "ar": "مش", "en": "Mish" },
+      "a": {
+        "ar": "مش",
+        "en": "Mish"
+      },
       "x": [
-        { "ar": "جبنة رومي", "en": "Rumi cheese" },
-        { "ar": "جبنة دمياطي", "en": "Domiati cheese" },
-        { "ar": "جبنة قريش", "en": "Areesh cheese" }
+        {
+          "ar": "جبنة رومي",
+          "en": "Rumi cheese"
+        },
+        {
+          "ar": "جبنة دمياطي",
+          "en": "Domiati cheese"
+        },
+        {
+          "ar": "جبنة قريش",
+          "en": "Areesh cheese"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Mish", "ev": ["mish may be similar to cheese", "tomb", "first dynasty", "Saqqara"] },
-        { "wiki": "en", "title": "Mish", "ev": ["areesh cheese", "earthenware jar", "peppers", "year or more"] },
-        { "wiki": "en", "title": "Mish", "ev": ["مش", "traditional Egyptian cheese", "sharp salty and pungent"] }
+        {
+          "wiki": "en",
+          "title": "Mish",
+          "ev": [
+            "mish may be similar to cheese",
+            "tomb",
+            "first dynasty",
+            "Saqqara"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mish",
+          "ev": [
+            "areesh cheese",
+            "earthenware jar",
+            "peppers",
+            "year or more"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mish",
+          "ev": [
+            "مش",
+            "traditional Egyptian cheese",
+            "sharp salty and pungent"
+          ]
+        }
       ]
     },
     {
@@ -459,93 +1250,162 @@
       "cat": "a-food",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "زمان في مصر، كان فيه مسؤولين وحكّام بيخبّوا دنانير دهب جوه كحك العيد اللي بيتوزّع على الناس.", "en": "In medieval Egypt, officials and rulers hid gold dinars inside the Eid kahk biscuits handed out to the public." },
+      "q": {
+        "ar": "زمان في مصر، كان فيه مسؤولين وحكّام بيخبّوا دنانير دهب جوه كحك العيد اللي بيتوزّع على الناس.",
+        "en": "In medieval Egypt, officials and rulers hid gold dinars inside the Eid kahk biscuits handed out to the public."
+      },
       "a": true,
-      "src": [{ "wiki": "en", "title": "Kahk", "ev": ["hiding gold dinar", "inside kahk distributed to the public", "emulated by other rulers"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kahk",
+          "ev": [
+            "hiding gold dinar",
+            "inside kahk distributed to the public",
+            "emulated by other rulers"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-032",
       "cat": "a-food",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "السوبيا المصرية بتتعمل من لبن وجوز هند وإيه كمان؟", "en": "Egyptian sobia, the cold white Ramadan drink, is made from milk, coconut and what else?" },
-      "a": { "ar": "رز", "en": "Rice" },
+      "q": {
+        "ar": "السوبيا المصرية بتتعمل من لبن وجوز هند وإيه كمان؟",
+        "en": "Egyptian sobia, the cold white Ramadan drink, is made from milk, coconut and what else?"
+      },
+      "a": {
+        "ar": "رز",
+        "en": "Rice"
+      },
       "x": [
-        { "ar": "قمح", "en": "Wheat" },
-        { "ar": "شعير", "en": "Barley" },
-        { "ar": "درة", "en": "Corn" }
+        {
+          "ar": "قمح",
+          "en": "Wheat"
+        },
+        {
+          "ar": "شعير",
+          "en": "Barley"
+        },
+        {
+          "ar": "درة",
+          "en": "Corn"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Sobia", "ev": ["sobia", "in Egypt it is prepared from a mixture of coconut rice and milk"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sobia",
+          "ev": [
+            "sobia",
+            "in Egypt it is prepared from a mixture of coconut rice and milk"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-033",
       "cat": "a-food",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "قمر الدين، مشروب رمضان، بيتعمل من أنهي فاكهة؟", "en": "Qamar al-din, the Ramadan drink, is made from which fruit?" },
-      "a": { "ar": "مشمش", "en": "Apricot" },
+      "q": {
+        "ar": "قمر الدين، مشروب رمضان، بيتعمل من أنهي فاكهة؟",
+        "en": "Qamar al-din, the Ramadan drink, is made from which fruit?"
+      },
+      "a": {
+        "ar": "مشمش",
+        "en": "Apricot"
+      },
       "x": [
-        { "ar": "خوخ", "en": "Peach" },
-        { "ar": "مانجة", "en": "Mango" },
-        { "ar": "برتقان", "en": "Orange" }
+        {
+          "ar": "خوخ",
+          "en": "Peach"
+        },
+        {
+          "ar": "مانجة",
+          "en": "Mango"
+        },
+        {
+          "ar": "برتقان",
+          "en": "Orange"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["Ramadan", "qamar al-din", "sheets of dried apricot"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "Ramadan",
+            "qamar al-din",
+            "sheets of dried apricot"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-034",
       "cat": "a-food",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "الشاي الخفيف اللي بيتنقع في مية مغلية من غير ما يتغلي، ومشهور في وجه بحري، اسمه إيه؟", "en": "In Egypt, what is the light tea called that is steeped in boiled water, not boiled, and is popular in Lower Egypt?" },
-      "a": { "ar": "شاي كشري", "en": "Koshari tea" },
+      "q": {
+        "ar": "الشاي الخفيف اللي بيتنقع في مية مغلية من غير ما يتغلي، ومشهور في وجه بحري، اسمه إيه؟",
+        "en": "In Egypt, what is the light tea called that is steeped in boiled water, not boiled, and is popular in Lower Egypt?"
+      },
+      "a": {
+        "ar": "شاي كشري",
+        "en": "Koshari tea"
+      },
       "x": [
-        { "ar": "شاي صعيدي", "en": "Sa'idi tea" },
-        { "ar": "شاي بدوي", "en": "Bedouin tea" },
-        { "ar": "شاي كرك", "en": "Karak tea" }
+        {
+          "ar": "شاي صعيدي",
+          "en": "Sa'idi tea"
+        },
+        {
+          "ar": "شاي بدوي",
+          "en": "Bedouin tea"
+        },
+        {
+          "ar": "شاي كرك",
+          "en": "Karak tea"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["koshari tea", "popular in Lower Egypt", "steeping black tea in boiled water"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "koshari tea",
+            "popular in Lower Egypt",
+            "steeping black tea in boiled water"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-035",
       "cat": "a-food",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "المشروب القومي في مصر هو القهوة.", "en": "Coffee is the national drink of Egypt." },
+      "q": {
+        "ar": "المشروب القومي في مصر هو القهوة.",
+        "en": "Coffee is the national drink of Egypt."
+      },
       "a": false,
-      "note": { "ar": "المشروب القومي هو الشاي، والقهوة بتيجي بعده بمسافة.", "en": "Tea is the national drink; coffee follows only distantly." },
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["is the national drink in Egypt", "followed only distantly by coffee"] }]
-    },
-    {
-      "id": "a-food-1-036",
-      "cat": "a-food",
-      "d": 2,
-      "type": "order",
-      "q": { "ar": "رتّب طلبات القهوة التركي دي من الأقل سكر للأكتر.", "en": "Put these Egyptian ways of ordering Turkish coffee in order, from least sugar to most." },
-      "items": [
-        { "ar": "سادة", "en": "Sada", "v": "—" },
-        { "ar": "عَ الريحة", "en": "'Al-riha", "v": "+" },
-        { "ar": "مضبوط", "en": "Mazbout", "v": "++" },
-        { "ar": "زيادة", "en": "Ziyada", "v": "+++" }
-      ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["sweetened with sugar to various degrees", "aal riha", "mazbout", "ziyada", "unsweetened is sada"] }]
-    },
-    {
-      "id": "a-food-1-037",
-      "cat": "a-food",
-      "d": 2,
-      "type": "order",
-      "q": { "ar": "رتّب الأحداث دي في تاريخ الأكل المصري من الأقدم للأحدث.", "en": "Put these moments in Egyptian food history in order, oldest first." },
-      "items": [
-        { "ar": "القصب والرز يدخلوا مصر بعد الفتح", "en": "Sugarcane, rice arrive after conquest", "v": "641+" },
-        { "ar": "صلاح الدين يحاول يمنع كحك العيد", "en": "Saladin tries to stop Eid kahk", "v": "1174+" },
-        { "ar": "كتاب أبلة نظيرة ينزل لأول مرة", "en": "Abla Nazira's cookbook comes out", "v": "1941" },
-        { "ar": "مائدة المطرية الرمضانية تبدأ", "en": "Matareya's big Ramadan table starts", "v": "2013" }
-      ],
+      "note": {
+        "ar": "المشروب القومي هو الشاي، والقهوة بتيجي بعده بمسافة.",
+        "en": "Tea is the national drink; coffee follows only distantly."
+      },
       "src": [
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["rice sugarcane and citrus fruits", "arrived following the Arab conquest in 641"] },
-        { "wiki": "en", "title": "Kahk", "ev": ["1174", "Saladin", "attempted to suppress the practice of consuming kahk"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["Kitab Abla Nazira", "first published in 1941"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["communal Ramadan table", "Matareya", "established in 2013"] }
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "is the national drink in Egypt",
+            "followed only distantly by coffee"
+          ]
+        }
       ]
     },
     {
@@ -553,17 +1413,52 @@
       "cat": "a-food",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي واحد من دول مش نوع عيش؟", "en": "Which of these is not a kind of Egyptian bread?" },
-      "a": { "ar": "ممبار", "en": "Mombar" },
+      "q": {
+        "ar": "أنهي واحد من دول مش نوع عيش؟",
+        "en": "Which of these is not a kind of Egyptian bread?"
+      },
+      "a": {
+        "ar": "ممبار",
+        "en": "Mombar"
+      },
       "x": [
-        { "ar": "بتّاو", "en": "Bataw" },
-        { "ar": "عيش شمسي", "en": "Eish shamsi" },
-        { "ar": "عيش مرحرح", "en": "Eish merahrah" }
+        {
+          "ar": "بتّاو",
+          "en": "Bataw"
+        },
+        {
+          "ar": "عيش شمسي",
+          "en": "Eish shamsi"
+        },
+        {
+          "ar": "عيش مرحرح",
+          "en": "Eish merahrah"
+        }
       ],
-      "why": { "ar": "الممبار مصارين خروف محشية رز ومقلية؛ الباقي أنواع عيش.", "en": "Mombar is sheep intestines stuffed with rice and fried; the others are breads." },
+      "why": {
+        "ar": "الممبار مصارين خروف محشية رز ومقلية؛ الباقي أنواع عيش.",
+        "en": "Mombar is sheep intestines stuffed with rice and fried; the others are breads."
+      },
       "src": [
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["mombar", "sheep intestines stuffed with a rice mixture", "deep fried"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["common breads include", "bataw", "eish merahrah", "eish shamsi"] }
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "mombar",
+            "sheep intestines stuffed with a rice mixture",
+            "deep fried"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "common breads include",
+            "bataw",
+            "eish merahrah",
+            "eish shamsi"
+          ]
+        }
       ]
     },
     {
@@ -571,17 +1466,52 @@
       "cat": "a-food",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي واحد من دول مش مشروب؟", "en": "Which of these Egyptian treats is not a drink?" },
-      "a": { "ar": "مفتّقة", "en": "Mefatta'a" },
+      "q": {
+        "ar": "أنهي واحد من دول مش مشروب؟",
+        "en": "Which of these Egyptian treats is not a drink?"
+      },
+      "a": {
+        "ar": "مفتّقة",
+        "en": "Mefatta'a"
+      },
       "x": [
-        { "ar": "سوبيا", "en": "Sobia" },
-        { "ar": "خرّوب", "en": "Kharoub" },
-        { "ar": "عرقسوس", "en": "Erq sous" }
+        {
+          "ar": "سوبيا",
+          "en": "Sobia"
+        },
+        {
+          "ar": "خرّوب",
+          "en": "Kharoub"
+        },
+        {
+          "ar": "عرقسوس",
+          "en": "Erq sous"
+        }
       ],
-      "why": { "ar": "المفتقة عجينة تقيلة من السمسم والعسل الأسود؛ الباقي مشروبات.", "en": "Mefatta'a is a thick paste of sesame and molasses; the others are drinks." },
+      "why": {
+        "ar": "المفتقة عجينة تقيلة من السمسم والعسل الأسود؛ الباقي مشروبات.",
+        "en": "Mefatta'a is a thick paste of sesame and molasses; the others are drinks."
+      },
       "src": [
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["مفتاه", "thick paste made from sesame and molasses"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["erq sous", "licorice juice", "kharob", "sobia", "beverage"] }
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "مفتاه",
+            "thick paste made from sesame and molasses"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "erq sous",
+            "licorice juice",
+            "kharob",
+            "sobia",
+            "beverage"
+          ]
+        }
       ]
     },
     {
@@ -589,19 +1519,66 @@
       "cat": "a-food",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي أكلة من دول مفيهاش رز؟", "en": "Which of these Egyptian dishes has no rice in it?" },
-      "a": { "ar": "بصارة", "en": "Bissara" },
+      "q": {
+        "ar": "أنهي أكلة من دول مفيهاش رز؟",
+        "en": "Which of these Egyptian dishes has no rice in it?"
+      },
+      "a": {
+        "ar": "بصارة",
+        "en": "Bissara"
+      },
       "x": [
-        { "ar": "كشري", "en": "Koshary" },
-        { "ar": "فتة", "en": "Fatta" },
-        { "ar": "محشي", "en": "Mahshi" }
+        {
+          "ar": "كشري",
+          "en": "Koshary"
+        },
+        {
+          "ar": "فتة",
+          "en": "Fatta"
+        },
+        {
+          "ar": "محشي",
+          "en": "Mahshi"
+        }
       ],
-      "why": { "ar": "البصارة غموس من الفول المقشّر والخضرة؛ التلاتة التانيين فيهم رز.", "en": "Bissara is a dip of peeled fava beans and leafy greens; the other three contain rice." },
+      "why": {
+        "ar": "البصارة غموس من الفول المقشّر والخضرة؛ التلاتة التانيين فيهم رز.",
+        "en": "Bissara is a dip of peeled fava beans and leafy greens; the other three contain rice."
+      },
       "src": [
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["besarah", "dip made from peeled fava beans and leafy greens"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["kushari", "made of rice macaroni and lentils"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["fatta", "mixture of rice", "eish baladi"] },
-        { "wiki": "en", "title": "Egyptian cuisine", "ev": ["mahshi", "stuffing of rice"] }
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "besarah",
+            "dip made from peeled fava beans and leafy greens"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "kushari",
+            "made of rice macaroni and lentils"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "fatta",
+            "mixture of rice",
+            "eish baladi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "mahshi",
+            "stuffing of rice"
+          ]
+        }
       ]
     },
     {
@@ -609,42 +1586,118 @@
       "cat": "a-food",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم الحلو المصري: «لقمة ___»", "en": "Complete the name of the Egyptian doughnut balls: \"Loqmet el-___\" (the ___'s bite)" },
-      "a": { "ar": "القاضي", "en": "Qadi (the judge)" },
+      "q": {
+        "ar": "كمّل اسم الحلو المصري: «لقمة ___»",
+        "en": "Complete the name of the Egyptian doughnut balls: \"Loqmet el-___\" (the ___'s bite)"
+      },
+      "a": {
+        "ar": "القاضي",
+        "en": "Qadi (the judge)"
+      },
       "x": [
-        { "ar": "السلطان", "en": "Sultan (the sultan)" },
-        { "ar": "الباشا", "en": "Basha (the pasha)" },
-        { "ar": "العمدة", "en": "Omda (the village mayor)" }
+        {
+          "ar": "السلطان",
+          "en": "Sultan (the sultan)"
+        },
+        {
+          "ar": "الباشا",
+          "en": "Basha (the pasha)"
+        },
+        {
+          "ar": "العمدة",
+          "en": "Omda (the village mayor)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["loqmet el qadi", "لقمة القاضي", "small round donuts", "the judge's bite"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "loqmet el qadi",
+            "لقمة القاضي",
+            "small round donuts",
+            "the judge's bite"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-042",
       "cat": "a-food",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم الحلو المصري: «صوابع ___»", "en": "Complete the name of the Egyptian fried sweet: \"Sawabe' ___\" (___'s fingers)" },
-      "a": { "ar": "زينب", "en": "Zeinab" },
+      "q": {
+        "ar": "كمّل اسم الحلو المصري: «صوابع ___»",
+        "en": "Complete the name of the Egyptian fried sweet: \"Sawabe' ___\" (___'s fingers)"
+      },
+      "a": {
+        "ar": "زينب",
+        "en": "Zeinab"
+      },
       "x": [
-        { "ar": "ليلى", "en": "Layla" },
-        { "ar": "سعاد", "en": "Soad" },
-        { "ar": "نفيسة", "en": "Nafisa" }
+        {
+          "ar": "ليلى",
+          "en": "Layla"
+        },
+        {
+          "ar": "سعاد",
+          "en": "Soad"
+        },
+        {
+          "ar": "نفيسة",
+          "en": "Nafisa"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["sawabe zeinab", "صوابع زينب", "finger-like pieces"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "sawabe zeinab",
+            "صوابع زينب",
+            "finger-like pieces"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-043",
       "cat": "a-food",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم مائدة الإفطار المجانية في رمضان: «مائدة ___»", "en": "Complete the name of the free Ramadan iftar table: \"Ma'edet er-___\" (table of the ___)" },
-      "a": { "ar": "الرحمن", "en": "Rahman (the Merciful)" },
+      "q": {
+        "ar": "كمّل اسم مائدة الإفطار المجانية في رمضان: «مائدة ___»",
+        "en": "Complete the name of the free Ramadan iftar table: \"Ma'edet er-___\" (table of the ___)"
+      },
+      "a": {
+        "ar": "الرحمن",
+        "en": "Rahman (the Merciful)"
+      },
       "x": [
-        { "ar": "الكريم", "en": "Karim (the Generous)" },
-        { "ar": "الخير", "en": "Kheir (goodness)" },
-        { "ar": "الصايمين", "en": "Saymeen (the fasters)" }
+        {
+          "ar": "الكريم",
+          "en": "Karim (the Generous)"
+        },
+        {
+          "ar": "الخير",
+          "en": "Kheir (goodness)"
+        },
+        {
+          "ar": "الصايمين",
+          "en": "Saymeen (the fasters)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["table for the poor", "مائدة الرحمن", "table of the merciful"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "table for the poor",
+            "مائدة الرحمن",
+            "table of the merciful"
+          ]
+        }
+      ]
     },
     {
       "id": "a-food-1-044",
@@ -652,15 +1705,43 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🌴🇮🇳🥤",
-      "q": { "ar": "أنهي مشروب مصري اسمه مستخبّي في الإيموجي دي؟", "en": "Which Egyptian drink's name is hidden in these emoji?" },
-      "a": { "ar": "تمر هندي", "en": "Tamr hindi (tamarind drink)" },
+      "q": {
+        "ar": "أنهي مشروب مصري اسمه مستخبّي في الإيموجي دي؟",
+        "en": "Which Egyptian drink's name is hidden in these emoji?"
+      },
+      "a": {
+        "ar": "تمر هندي",
+        "en": "Tamr hindi (tamarind drink)"
+      },
       "x": [
-        { "ar": "خرّوب", "en": "Kharoub (carob drink)" },
-        { "ar": "سوبيا", "en": "Sobia" },
-        { "ar": "قمر الدين", "en": "Qamar al-din (apricot drink)" }
+        {
+          "ar": "خرّوب",
+          "en": "Kharoub (carob drink)"
+        },
+        {
+          "ar": "سوبيا",
+          "en": "Sobia"
+        },
+        {
+          "ar": "قمر الدين",
+          "en": "Qamar al-din (apricot drink)"
+        }
       ],
-      "note": { "ar": "الاسم معناه الحرفي «تمر من الهند».", "en": "The name literally translates to \"Indian dates\"." },
-      "src": [{ "wiki": "en", "title": "Egyptian cuisine", "ev": ["made from tamarind", "tamr hindi", "Indian dates"] }]
+      "note": {
+        "ar": "الاسم معناه الحرفي «تمر من الهند».",
+        "en": "The name literally translates to \"Indian dates\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian cuisine",
+          "ev": [
+            "made from tamarind",
+            "tamr hindi",
+            "Indian dates"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -92,16 +92,16 @@ describe("the question library", () => {
   });
 
   it("only holds questions whose check record matches the pack as it is written now", () => {
-    const inPacks = new Map<string, { q: Question; record: { h: string } | undefined }>();
+    const inPacks = new Map<string, { q: Question; pack: string; record: { h: string } | undefined }>();
     for (const pack of readPacks()) {
       expect(pack.error, pack.name).toBeNull();
       const checked = readChecked(pack.name) as Record<string, { h: string }>;
-      for (const q of pack.questions as Question[]) inPacks.set(q.id, { q, record: checked[q.id] });
+      for (const q of pack.questions as Question[]) inPacks.set(q.id, { q, pack: pack.name, record: checked[q.id] });
     }
     for (const q of questions) {
       const source = inPacks.get(q.id);
       expect(source, `${q.id}: in the library but in no pack`).toBeDefined();
-      expect(validateQuestion(source!.q, q.id.replace(/-\d+$/, "")), q.id).toEqual([]);
+      expect(validateQuestion(source!.q, source!.pack), q.id).toEqual([]);
       expect(source!.record?.h, `${q.id}: edited since it was checked; run npm run questions:verify`).toBe(hashQuestion(source!.q));
     }
   });

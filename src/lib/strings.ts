@@ -136,6 +136,9 @@ const ar = {
   held: "اللعبة واقفة شوية",
   stop: "انهي اللعبة",
   stopConfirm: "ننهي اللعبة دلوقتي ونشوف النتيجة؟",
+  flag: "السؤال فيه غلط",
+  flagConfirm: "نشيل السؤال ده من اللعبة علشان فيه غلط أو مش واضح؟",
+  flagDone: "اتشال، ومش هيتسأل تاني.",
   everyone: "الكل يجاوب",
   lastQuestion: "آخر سؤال",
 
@@ -338,6 +341,9 @@ const en: typeof ar = {
   held: "The game is paused",
   stop: "End the game",
   stopConfirm: "End the game now and see the results?",
+  flag: "Report this question",
+  flagConfirm: "Remove this question from the game because it is wrong or unclear?",
+  flagDone: "Removed. It will not be asked again.",
   everyone: "Everyone answers",
   lastQuestion: "Last question",
 

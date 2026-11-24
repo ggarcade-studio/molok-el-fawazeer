@@ -1,0 +1,1146 @@
+// End-to-end tests: builds the game, starts it, and plays it in a real browser.
+//
+//   npm run test:e2e                 build, start on a spare port, run every test
+//   npm run test:e2e -- --no-build   reuse the last build
+//   npm run test:e2e -- buzzer       only tests whose name contains "buzzer"
+//
+// Uses the Edge or Chrome already installed on this computer (through
+// playwright-core), so there is no browser to download. The server runs with
+// a throwaway data folder and drawn placeholder photos, so the tests touch
+// neither your crews nor Wikimedia. A failing test saves a screenshot to
+// tests/e2e/failures/.
+
+import { spawn, spawnSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, readFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { chromium } from "playwright-core";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const NEXT = path.join(ROOT, "node_modules", "next", "dist", "bin", "next");
+const PORT = 3210;
+const BASE = `http://localhost:${PORT}`;
+const args = process.argv.slice(2);
+const only = args.find((a) => !a.startsWith("--"));
+const PHONE = { width: 390, height: 844 };
+const SMALL_PHONE = { width: 360, height: 640 };
+const DESKTOP = { width: 1280, height: 760 };
+
+/** The real library, to know the right answer to whatever the server asks. */
+const LIBRARY = JSON.parse(readFileSync(path.join(ROOT, "src", "data", "library.json"), "utf8")).questions;
+const byId = new Map(LIBRARY.map((q) => [q.id, q]));
+const TYPES = [...new Set(LIBRARY.map((q) => q.type))];
+
+// ---------- a very small test harness ----------
+
+const tests = [];
+const test = (name, fn) => tests.push({ name, fn });
+
+function assert(condition, message) {
+  if (!condition) throw new Error(message);
+}
+function equal(actual, expected, message) {
+  const a = JSON.stringify(actual);
+  const e = JSON.stringify(expected);
+  if (a !== e) throw new Error(`${message}: expected ${e}, got ${a}`);
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function until(fn, message, timeout = 15000) {
+  const end = Date.now() + timeout;
+  for (;;) {
+    try {
+      const value = await fn();
+      if (value) return value;
+    } catch {
+      // not yet
+    }
+    if (Date.now() > end) throw new Error(`timed out waiting: ${message}`);
+    await sleep(80);
+  }
+}
+
+// ---------- server and browser ----------
+
+let server;
+let browser;
+const openContexts = new Set();
+const openFeeds = new Set();
+
+async function startServer() {
+  if (!args.includes("--no-build")) {
+    console.log("Building…");
+    const built = spawnSync(process.execPath, [NEXT, "build"], { cwd: ROOT, stdio: "pipe" });
+    if (built.status !== 0) {
+      console.error(String(built.stdout) + String(built.stderr));
+      throw new Error("the build failed");
+    }
+  }
+  server = spawn(process.execPath, [NEXT, "start", "-p", String(PORT)], {
+    cwd: ROOT,
+    stdio: "pipe",
+    env: { ...process.env, MOLOK_DATA_DIR: mkdtempSync(path.join(tmpdir(), "molok-e2e-")), MOLOK_FAKE_IMAGES: "1" },
+  });
+  let log = "";
+  server.stdout.on("data", (d) => (log += d));
+  server.stderr.on("data", (d) => (log += d));
+  await until(async () => (await fetch(`${BASE}/en`)).ok, `the server did not start:\n${log}`, 30000);
+}
+
+async function startBrowser() {
+  for (const channel of ["msedge", "chrome"]) {
+    try {
+      browser = await chromium.launch({ channel });
+      return;
+    } catch {
+      // try the next one
+    }
+  }
+  throw new Error("No Edge or Chrome found to run the tests in.");
+}
+
+/** A fresh browser profile with one page. Console errors fail the test that opened it. */
+async function open(urlPath, { viewport = DESKTOP, locale = "en-US" } = {}) {
+  const context = await browser.newContext({ viewport, locale });
+  openContexts.add(context);
+  const page = await context.newPage();
+  page.problems = [];
+  page.on("pageerror", (e) => page.problems.push(String(e)));
+  page.on("console", (m) => {
+    // A live feed that closes when a test leaves a room is not a fault.
+    if (m.type() === "error" && !/Failed to load resource|EventSource/.test(m.text())) page.problems.push(m.text());
+  });
+  await page.goto(BASE + urlPath, { waitUntil: "networkidle" });
+  return page;
+}
+
+// ---------- API helpers ----------
+
+async function api(method, urlPath, body) {
+  const res = await fetch(BASE + urlPath, {
+    method,
+    headers: body === undefined ? {} : { "Content-Type": "application/json" },
+    body: body === undefined ? undefined : typeof body === "string" ? body : JSON.stringify(body),
+  });
+  let json = null;
+  try {
+    json = await res.json();
+  } catch {
+    // no JSON body
+  }
+  return { status: res.status, json };
+}
+const newRoom = async (format = "all") => (await api("POST", "/api/rooms", { format })).json.code;
+const joinApi = async (code, name) => (await api("POST", `/api/rooms/${code}/join`, { name })).json;
+const act = (code, seat, type, extra = {}) => api("POST", `/api/rooms/${code}/action`, { pid: seat.pid, token: seat.token, type, ...extra });
+
+/** Opens a seat's live feed. `feed.view` is always the latest state; `feed.raw` is everything received. */
+async function watch(code, seat) {
+  const controller = new AbortController();
+  const res = await fetch(`${BASE}/api/rooms/${code}/events?pid=${seat.pid}&token=${seat.token}`, { signal: controller.signal });
+  const feed = { view: null, raw: "", events: [], close: () => controller.abort() };
+  openFeeds.add(feed);
+  (async () => {
+    const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+    let buffer = "";
+    try {
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        feed.raw += value;
+        buffer += value;
+        let cut;
+        while ((cut = buffer.indexOf("\n\n")) >= 0) {
+          const line = buffer
+            .slice(0, cut)
+            .split("\n")
+            .find((l) => l.startsWith("data: "));
+          buffer = buffer.slice(cut + 2);
+          if (!line) continue;
+          const event = JSON.parse(line.slice(6));
+          feed.events.push(event);
+          if (event.type === "state") feed.view = event.state;
+        }
+      }
+    } catch {
+      // closed
+    }
+  })();
+  await until(() => feed.view, "the first state on a live feed");
+  return feed;
+}
+
+/** A player who exists only through the API: joined, with a live feed open. */
+async function bot(code, name) {
+  const seat = await joinApi(code, name);
+  return { ...seat, name, feed: await watch(code, seat) };
+}
+
+// Twists off unless a test asks for them, and a short game.
+const PLAIN = { speed: false, joker: false, pick: false, wager: false, length: "quick", seconds: 30 };
+
+// ---------- answers ----------
+
+/** The right (or a wrong) answer to a question, in the form the API takes. */
+function answerFor(q, how = "right") {
+  const full = byId.get(q.id);
+  assert(full, `question ${q.id} is not in the library`);
+  const right = how === "right";
+  if (q.type === "tf") return right ? full.a : !full.a;
+  if (q.type === "num") return right ? full.a : full.a + 5000;
+  if (q.type === "order") {
+    const seats = full.items.map((item) => q.items.findIndex((shown) => shown.en === item.en));
+    return right ? seats : [...seats].reverse();
+  }
+  const text = right ? full.a.en : full.x[0].en;
+  const at = q.options.findIndex((o) => o.en === text);
+  assert(at >= 0, `option "${text}" is not on the table for ${q.id}`);
+  return at;
+}
+
+/** Answers the question on a page the way a player would, by tapping. English pages only. */
+async function tapAnswer(page, q, how = "right") {
+  const full = byId.get(q.id);
+  const right = how === "right";
+  const dock = page.locator("footer .dock");
+  if (q.type === "tf") return dock.getByRole("button", { name: (right ? full.a : !full.a) ? "True" : "False", exact: true }).click();
+  if (q.type === "num") {
+    for (const digit of String(right ? full.a : full.a + 5000)) await dock.locator(".keypad .key", { hasText: new RegExp(`^${digit}$`) }).click();
+    return dock.getByRole("button", { name: "Send", exact: true }).click();
+  }
+  if (q.type === "order") {
+    const items = right ? full.items : [...full.items].reverse();
+    for (const item of items) await dock.locator(".order-item", { hasText: item.en }).first().click();
+    return dock.getByRole("button", { name: "Done", exact: true }).click();
+  }
+  if (q.type === "who" && (await dock.getByRole("button", { name: /I know!/ }).count())) await dock.getByRole("button", { name: /I know!/ }).click();
+  await dock.getByRole("button", { name: right ? full.a.en : full.x[0].en, exact: true }).click();
+}
+
+// ---------- rooms in a browser ----------
+
+/** Opens a room in a browser and joins it. Returns the page, with its seat and a live feed of its own. */
+async function seatInBrowser(code, name, options = {}) {
+  const page = await open(`/room/${code}`, options);
+  await page.locator("form input").fill(name);
+  await page.locator("form button[type=submit]").click();
+  await page.locator("[data-format]").waitFor();
+  page.seat = JSON.parse(await page.evaluate((c) => localStorage.getItem(`molok-fawazeer:room:${c}`), code));
+  page.feed = await watch(code, page.seat);
+  return page;
+}
+
+/** A room with a browser as host. `settings` go on top of the plain defaults. */
+async function hostRoom({ format = "all", settings = {}, name = "Hamada", ...options } = {}) {
+  const code = await newRoom(format);
+  const host = await seatInBrowser(code, name, options);
+  await act(code, host.seat, "settings", { ...PLAIN, ...settings });
+  return { code, host };
+}
+
+/** Starts the game and waits for the first question to reach the host's feed. */
+async function start(code, host) {
+  await act(code, host.seat, "start");
+  return question(host);
+}
+/** The question on the table, once it is there (optionally a different one from `after`). */
+const question = async (page, after = null) => (await until(() => page.feed.view.phase === "question" && page.feed.view.q && page.feed.view.q.key !== after && page.feed.view, "a question", 20000)).q;
+const phase = (page, wanted, timeout = 20000) => until(() => page.feed.view.phase === wanted && page.feed.view, `phase "${wanted}" (now "${page.feed.view.phase}")`, timeout);
+const skip = (code, host) => act(code, host.seat, "next");
+const stampText = async (page) => (await page.locator(".stamp").textContent()).trim();
+const myScore = async (page) => Number((await page.locator(".player-chip-turn [data-score]").textContent()).replace(/[^\d-]/g, ""));
+const fits = (page) => page.evaluate(() => document.documentElement.scrollHeight <= window.innerHeight + 1 && document.documentElement.scrollWidth <= window.innerWidth);
+const lobbyNames = (page) => page.locator("li[data-player] .truncate").allTextContents();
+
+// ======================================================================
+// the API
+// ======================================================================
+
+test("api: creating a room gives a four-letter code and remembers its format", async () => {
+  for (const format of ["all", "buzz"]) {
+    const res = await api("POST", "/api/rooms", { format });
+    equal(res.status, 200, "status");
+    assert(/^[A-HJ-NP-Z]{4}$/.test(res.json.code), `odd code ${res.json.code}`);
+    const info = await api("GET", `/api/rooms/${res.json.code}`);
+    equal([info.json.format, info.json.phase, info.json.players, info.json.full], [format, "lobby", 0, false], "a new room");
+  }
+  equal((await api("GET", `/api/rooms/${(await api("POST", "/api/rooms", {})).json.code}`)).json.format, "all", "the default format");
+});
+
+test("api: an unknown room is a 404 everywhere", async () => {
+  equal((await api("GET", "/api/rooms/QQQQ")).status, 404, "summary");
+  equal((await api("POST", "/api/rooms/QQQQ/join", { name: "x" })).status, 404, "join");
+  equal((await api("POST", "/api/rooms/QQQQ/screen")).status, 404, "screen");
+  equal((await api("POST", "/api/rooms/QQQQ/action", { pid: "a", token: "b", type: "start" })).status, 404, "action");
+});
+
+test("api: joining needs a real name, and bad requests are refused", async () => {
+  const code = await newRoom();
+  equal((await api("POST", `/api/rooms/${code}/join`, { name: "   " })).status, 400, "blank name");
+  equal((await api("POST", `/api/rooms/${code}/join`, "{not json")).status, 400, "broken JSON");
+  equal((await api("POST", `/api/rooms/${code}/join`, "[1]")).status, 400, "not an object");
+  equal((await api("POST", `/api/rooms/${code}/join`, { name: "x".repeat(20000) })).status, 400, "too large");
+  const seat = await joinApi(code, "  Hamada   Emad ");
+  assert(seat.pid && seat.token, "a seat");
+  const feed = await watch(code, seat);
+  equal(feed.view.players[0].name, "Hamada Emad", "the tidied name");
+});
+
+test("api: actions need the player's own token", async () => {
+  const code = await newRoom();
+  const seat = await joinApi(code, "Hamada");
+  equal((await act(code, { pid: seat.pid, token: "nope" }, "start")).status, 403, "wrong token");
+  equal((await act(code, seat, "dance")).status, 400, "unknown action");
+  const guest = await joinApi(code, "Mokhtar");
+  equal((await act(code, guest, "start")).status, 403, "a guest starting the game");
+  equal((await act(code, guest, "settings", { length: "long" })).status, 403, "a guest changing settings");
+});
+
+test("api: the live feed refuses a wrong token", async () => {
+  const code = await newRoom();
+  const seat = await joinApi(code, "Hamada");
+  const res = await fetch(`${BASE}/api/rooms/${code}/events?pid=${seat.pid}&token=wrong`);
+  const text = await res.text();
+  assert(text.includes("event: refused"), `expected a refusal, got ${text.slice(0, 80)}`);
+});
+
+test("api: the answer never reaches a player before the reveal, in any kind of question", async () => {
+  for (const type of TYPES) {
+    const code = await newRoom();
+    const a = await bot(code, "Hamada");
+    const b = await bot(code, "Mokhtar");
+    await act(code, a, "settings", { ...PLAIN, types: [type] });
+    await act(code, a, "start");
+    const view = await until(() => b.feed.view.phase === "question" && b.feed.view, `a ${type} question`);
+    const full = byId.get(view.q.id);
+    equal(view.q.type, type, "the type asked");
+    equal(view.sol, null, `${type}: a solution before the reveal`);
+    const sent = b.feed.raw;
+    assert(!sent.includes('"right"'), `${type}: the feed names the right answer`);
+    assert(!sent.includes("wikimedia"), `${type}: the feed shows a photo's real address`);
+    assert(!("a" in view.q) && !("x" in view.q) && !("note" in view.q), `${type}: the question carries its answer`);
+    // A long number cannot be anything else; a short one would match scores and counters.
+    if (type === "num" && full.a >= 100000) assert(!sent.includes(String(full.a)), "the number is in the feed");
+    if (type === "who") {
+      equal(view.q.clues.length, 1, "clues shown at the start");
+      equal(view.q.options, null, "options before committing");
+      assert(!sent.includes(full.a.en), "the feed names who it is");
+    }
+    if (type === "order") assert(!full.items.some((item) => sent.includes(`"${item.v}"`)), "the values are in the feed");
+    if (type === "tf" && full.note) assert(!sent.includes(full.note.en), "the note is in the feed");
+    // One player answering tells the other nothing.
+    if (type === "who") await act(code, a, "lock");
+    await act(code, a, "answer", { answer: answerFor(a.feed.view.q, "right") });
+    await sleep(150);
+    const other = b.feed.view.players.find((p) => p.id === a.pid);
+    equal([other.answered, other.answer, other.correct], [true, null, null], `${type}: what the other player sees`);
+    if (type === "who") await act(code, b, "lock");
+    await until(() => b.feed.view.q?.options !== null || type !== "who", "options after committing");
+    await act(code, b, "answer", { answer: answerFor(b.feed.view.q, "wrong") });
+    const revealed = await until(() => b.feed.view.phase === "reveal" && b.feed.view, `${type}: the reveal`);
+    assert(revealed.sol !== null, "the solution at the reveal");
+    equal(revealed.players.find((p) => p.id === a.pid).correct, true, `${type}: the right answer is judged right`);
+    equal(revealed.players.find((p) => p.id === b.pid).correct, false, `${type}: the wrong answer is judged wrong`);
+  }
+});
+
+test("api: photos are served under a random address, and an unknown one is a 404", async () => {
+  if (!TYPES.includes("pic")) return;
+  const code = await newRoom();
+  const a = await bot(code, "Hamada");
+  await act(code, a, "settings", { ...PLAIN, types: ["pic"] });
+  await act(code, a, "start");
+  const view = await until(() => a.feed.view.phase === "question" && a.feed.view, "a picture question");
+  assert(/^\/api\/img\/[\w-]{12,}$/.test(view.q.img), `odd photo address ${view.q.img}`);
+  const res = await fetch(BASE + view.q.img);
+  equal(res.status, 200, "the photo");
+  assert((res.headers.get("content-type") ?? "").startsWith("image/"), "an image");
+  equal((await fetch(`${BASE}/api/img/nothing-here`)).status, 404, "an unknown key");
+});
+
+test("api: crews remember what they have seen, and a one-phone deal avoids it", async () => {
+  const before = (await api("GET", "/api/crews")).json;
+  equal(before.total, LIBRARY.length, "the library size");
+  equal(before.crews[0].id, "main", "the default crew");
+  const made = (await api("POST", "/api/crews", { name: "  Test   crew " })).json.crew;
+  equal(made.name, "Test crew", "the tidied crew name");
+  equal((await api("POST", "/api/crews", { name: " " })).status, 400, "a crew without a name");
+
+  const dealt = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10 })).json.questions;
+  equal(dealt.length, 10, "questions dealt");
+  assert(dealt.every((q) => q.cat === "a-proverbs"), "only the chosen category");
+  assert(dealt.every((q) => q.type !== "num"), "no closest-number question on one phone");
+  equal(new Set(dealt.map((q) => q.id)).size, 10, "no repeats within a deal");
+
+  const ids = dealt.map((q) => q.id);
+  equal((await api("POST", "/api/seen", { crew: made.id, ids: [...ids, "made-up-id"] })).json.marked, 10, "marked seen");
+  const after = (await api("GET", `/api/crews?crew=${made.id}&cats=a-proverbs`)).json;
+  equal(after.stock.total - after.stock.fresh, 10, "seen in this category");
+  equal(after.crews.find((c) => c.id === made.id).seen, 10, "seen by the crew");
+  equal(after.crews.find((c) => c.id === "main").seen, before.crews[0].seen, "the other crew is untouched");
+
+  const again = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10 })).json.questions;
+  assert(!again.some((q) => ids.includes(q.id)), "a second deal repeats a question the crew has seen");
+
+  equal((await api("POST", "/api/crews", { reset: made.id })).json.ok, true, "reset");
+  equal((await api("GET", `/api/crews?crew=${made.id}`)).json.crews.find((c) => c.id === made.id).seen, 0, "seen after a reset");
+});
+
+test("api: the host's network addresses are listed for the lobby link", async () => {
+  const res = await api("GET", "/api/host-info");
+  equal(res.status, 200, "status");
+  assert(Array.isArray(res.json.addresses), "addresses");
+  for (const address of res.json.addresses) assert(/^\d+\.\d+\.\d+\.\d+$/.test(address), `odd address ${address}`);
+});
+
+// ======================================================================
+// pages
+// ======================================================================
+
+test("pages: a link without a language goes to the visitor's language", async () => {
+  const english = await open("/", { locale: "en-US" });
+  assert(english.url().endsWith("/en"), `English browser landed on ${english.url()}`);
+  const arabic = await open("/", { locale: "ar-EG" });
+  assert(arabic.url().endsWith("/ar"), `Arabic browser landed on ${arabic.url()}`);
+  const room = await open("/room/QQQQ", { locale: "ar-EG" });
+  assert(room.url().endsWith("/ar/room/QQQQ"), `a shared room link landed on ${room.url()}`);
+  const screen = await open("/room/QQQQ/screen", { locale: "en-US" });
+  assert(screen.url().endsWith("/en/room/QQQQ/screen"), `a big-screen link landed on ${screen.url()}`);
+});
+
+test("pages: Arabic is right-to-left, English left-to-right, and the switch keeps your place", async () => {
+  const page = await open("/ar/party");
+  equal(await page.locator("html").getAttribute("dir"), "rtl", "Arabic direction");
+  await page.getByRole("link", { name: "English" }).click();
+  await page.waitForURL("**/en/party");
+  equal(await page.locator("html").getAttribute("dir"), "ltr", "English direction");
+  equal(await page.locator("html").getAttribute("lang"), "en", "language");
+  equal(page.problems, [], "errors on screen");
+});
+
+test("pages: nothing scrolls sideways on a phone, in either language", async () => {
+  for (const lang of ["ar", "en"]) {
+    for (const where of ["", "/party"]) {
+      const page = await open(`/${lang}${where}`, { viewport: SMALL_PHONE });
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      assert(overflow <= 0, `/${lang}${where} is ${overflow}px too wide`);
+      equal(page.problems, [], `errors on /${lang}${where}`);
+    }
+  }
+});
+
+// ======================================================================
+// home
+// ======================================================================
+
+test("home: both formats are offered before a room exists, each with a line on how it plays", async () => {
+  const page = await open("/en", { viewport: PHONE });
+  const formats = page.getByRole("radio");
+  equal(await formats.count(), 2, "formats on offer");
+  const all = page.getByRole("radio", { name: /Everyone answers/ });
+  const buzz = page.getByRole("radio", { name: /Buzzer/ });
+  assert((await all.textContent()).includes("everyone answers before the clock runs out"), "how 'everyone answers' plays");
+  assert((await buzz.textContent()).includes("First to buzz gets to answer"), "how the buzzer plays");
+  equal(await all.getAttribute("aria-checked"), "true", "the default choice");
+  // The choice sits above the button that makes the room.
+  const choiceY = (await buzz.boundingBox()).y;
+  const buttonY = (await page.getByRole("button", { name: "Create a room" }).boundingBox()).y;
+  assert(choiceY < buttonY, "the format choice comes before the create button");
+  await buzz.click();
+  equal(await buzz.getAttribute("aria-checked"), "true", "buzzer chosen");
+  equal(await all.getAttribute("aria-checked"), "false", "the other one released");
+});
+
+test("home: the chosen format makes that kind of room", async () => {
+  for (const [name, format] of [
+    [/Buzzer/, "buzz"],
+    [/Everyone answers/, "all"],
+  ]) {
+    const page = await open("/en");
+    await page.getByRole("radio", { name }).click();
+    await page.getByRole("button", { name: "Create a room" }).click();
+    await page.waitForURL("**/en/room/*");
+    const code = page.url().split("/").pop();
+    equal((await api("GET", `/api/rooms/${code}`)).json.format, format, "the room's format");
+    await page.getByRole("textbox", { name: "Name", exact: true }).fill("Hamada");
+    await page.getByRole("button", { name: "Join the room" }).click();
+    equal(await page.locator("section[data-format]").getAttribute("data-format"), format, "the lobby's format card");
+    equal(page.problems, [], "errors on screen");
+  }
+});
+
+test("home: the room code field tidies what you type and only joins with four letters", async () => {
+  const page = await open("/en");
+  const field = page.getByLabel("Room code");
+  const join = page.getByRole("button", { name: "Join", exact: true });
+  await field.fill("ab1");
+  equal(await field.inputValue(), "AB", "digits are dropped and letters capitalised");
+  assert(await join.isDisabled(), "Join should wait for four letters");
+  await field.fill("qqqq");
+  await join.click();
+  await page.waitForURL("**/en/room/QQQQ");
+  await page.getByText("This room doesn't exist").waitFor();
+});
+
+test("home: shows a QR code and address for opening the game on a phone", async () => {
+  const page = await open("/en");
+  const qr = page.getByRole("img", { name: "Open the game on your phone" });
+  await qr.waitFor();
+  assert((await qr.getAttribute("src")).startsWith("data:image/png"), "the QR code is an image");
+});
+
+test("home: the sound switch is remembered", async () => {
+  const page = await open("/en");
+  const toggle = page.getByRole("button", { name: "Sound" });
+  equal(await toggle.getAttribute("aria-pressed"), "true", "sound starts on");
+  await toggle.click();
+  equal(await toggle.getAttribute("aria-pressed"), "false", "sound off");
+  await page.reload({ waitUntil: "networkidle" });
+  equal(await page.getByRole("button", { name: "Sound" }).getAttribute("aria-pressed"), "false", "still off after a reload");
+});
+
+test("home: the crew shows how many questions are still new, and a new crew starts fresh", async () => {
+  const page = await open("/en");
+  const stock = page.locator("[data-stock]");
+  await stock.waitFor();
+  const [, total] = (await stock.getAttribute("data-stock")).split("/").map(Number);
+  equal(total, LIBRARY.length, "the library size on the home page");
+  await page.getByRole("button", { name: "New crew" }).click();
+  await page.getByLabel("Crew name").fill("Thursday lot");
+  await page.getByRole("button", { name: "Add", exact: true }).click();
+  await until(async () => (await page.locator("#crew option:checked").textContent()) === "Thursday lot", "the new crew to be chosen");
+  equal(await stock.getAttribute("data-stock"), `${LIBRARY.length}/${LIBRARY.length}`, "a new crew has seen nothing");
+  equal(page.problems, [], "errors on screen");
+});
+
+// ======================================================================
+// online: everyone answers
+// ======================================================================
+
+test("online: creating a room from the home page leads to the name form, then the lobby", async () => {
+  const page = await open("/en");
+  await page.getByRole("button", { name: "Create a room" }).click();
+  await page.waitForURL("**/en/room/*");
+  await page.getByRole("heading", { name: "What's your name?" }).waitFor();
+  await page.getByRole("button", { name: "Join the room" }).click();
+  await page.getByText("Type a name to join.").waitFor();
+  await page.getByRole("textbox", { name: "Name", exact: true }).fill("Hamada");
+  await page.getByRole("button", { name: "Join the room" }).click();
+  await page.getByRole("button", { name: "Start the game" }).waitFor();
+  const code = page.url().split("/").pop();
+  equal((await page.locator(".ticket-mango .display").first().textContent()).trim(), code, "the code on the invite");
+  assert((await page.getByRole("img", { name: "Room code" }).getAttribute("src")).startsWith("data:image/png"), "the invite QR code");
+  assert((await page.locator(".ticket", { hasText: "Got a big screen?" }).textContent()).includes(`/room/${code}/screen`), "the big-screen link");
+  equal(page.problems, [], "errors on screen");
+});
+
+test("online: the lobby shows everyone, only the host can change settings or remove players", async () => {
+  const { code, host } = await hostRoom();
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  await until(async () => (await lobbyNames(host)).length === 2, "both players in the host's list");
+  equal(await lobbyNames(guest), ["Hamada", "Mokhtar"], "the guest's list");
+  await guest.getByText("Waiting for Hamada to start…").waitFor();
+  assert(await guest.getByRole("radio", { name: /Long/ }).isDisabled(), "a guest's settings are locked");
+  equal(await guest.getByRole("button", { name: "Start the game" }).count(), 0, "a guest has no start button");
+  await host.getByRole("radio", { name: /Long/ }).click();
+  await until(async () => (await guest.getByRole("radio", { name: /Long/ }).getAttribute("aria-checked")) === "true", "the guest to see the new length");
+  // Narrowing the topics changes how many questions are on offer.
+  const everything = await host.locator("p[data-stock]").getAttribute("data-stock");
+  await host.locator('[data-cat="a-proverbs"]').click();
+  await until(async () => (await host.locator("p[data-stock]").getAttribute("data-stock")) !== everything, "the stock to follow the topics");
+  const expected = LIBRARY.filter((q) => q.cat === "a-proverbs").length;
+  equal(Number((await guest.locator("p[data-stock]").getAttribute("data-stock")).split("/")[1]), expected, "the guest's stock line");
+  await host.getByRole("switch", { name: "Final bet" }).click();
+  await until(() => guest.feed.view.settings.wager === true, "the twist switch to reach the guest");
+  await host.getByRole("button", { name: "Remove Mokhtar" }).click();
+  await guest.getByText("You're no longer in this room.").waitFor();
+  equal(await lobbyNames(host), ["Hamada"], "the host's list");
+});
+
+test("online: a full game between two browsers, with jokers, reactions, a refresh and the invite", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc", "tf", "fill"], joker: true, speed: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  await host.getByRole("button", { name: "Start the game" }).click();
+
+  // The round's title card, then the first question.
+  await host.locator(".interlude").getByText("Round 1").waitFor();
+  let q = await question(host);
+  await host.locator(".qcard").waitFor();
+  await host.getByText("Round 1/3").waitFor();
+  assert(await fits(host), "the question should fit one phone screen");
+  equal(await host.locator(".clock").count(), 1, "a clock on the card");
+
+  // Hamada doubles and is right; Mokhtar is wrong.
+  await host.getByRole("button", { name: /Double ×2/ }).click();
+  await tapAnswer(host, q, "right");
+  await host.getByText("Double is on ×2").waitFor();
+  await host.getByText("1 of 2 answered").waitFor();
+  assert(await fits(host), "the waiting line should fit one phone screen");
+  await tapAnswer(guest, q, "wrong");
+  equal(await stampText(host), "Right!", "the host's stamp");
+  equal(await stampText(guest), "Wrong!", "the guest's stamp");
+  const first = await myScore(host);
+  assert(first >= 200 && first <= 300, `a doubled right answer with a speed bonus should be 200 to 300, got ${first}`);
+  equal(await myScore(guest), 0, "a wrong answer scores nothing");
+  await host.locator(".answer-band").getByText(byId.get(q.id).type === "tf" ? /True|False/ : byId.get(q.id).a.en).first().waitFor();
+  assert(await fits(host), "the reveal should fit one phone screen");
+
+  // A reaction floats up on the other phone.
+  await guest.getByRole("button", { name: "Send a reaction" }).click();
+  await guest.getByRole("button", { name: "🔥" }).click();
+  await host.locator(".reaction").getByText("Mokhtar").waitFor();
+
+  // The host need not wait: Next moves on.
+  await host.getByRole("button", { name: "Next", exact: true }).click();
+  q = await question(host, q.key);
+  await host.getByText("Question 2/5").waitFor();
+
+  // A refresh puts you back in your seat with your score.
+  await host.reload({ waitUntil: "networkidle" });
+  await host.locator(".qcard").waitFor();
+  equal(await myScore(host), first, "the score after a refresh");
+
+  // The room code opens the invite, for someone arriving late.
+  await host.getByRole("button", { name: `Invite friends ${code}` }).click();
+  await host.getByRole("dialog").getByRole("img", { name: "Room code" }).waitFor();
+  await host.getByRole("dialog").getByRole("button", { name: "Close" }).click();
+
+  // Play the rest: Hamada always right, Mokhtar always wrong.
+  for (let asked = 1; asked < 15; asked++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (asked % 5 === 4 && asked < 14) {
+      // Between rounds: the standings, then the next round's card.
+      await phase(host, "scores");
+      await host.getByRole("heading", { name: "Standings" }).waitFor();
+      assert(await fits(host), "the standings should fit one phone screen");
+      await skip(code, host);
+      await phase(host, "intro");
+      await skip(code, host);
+    }
+    if (asked < 14) q = await question(host, q.key);
+  }
+
+  await host.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
+  await guest.getByText("Waiting for Hamada to start a new game…").waitFor();
+  const rows = await host.locator("ol li").allTextContents();
+  assert(rows[0].includes("Hamada") && rows[1].includes("Mokhtar"), `final order: ${rows.join(" | ")}`);
+  equal(await host.locator(".confetti").count(), 1, "confetti for the winner");
+
+  // The crew has now seen those fifteen.
+  equal((await api("GET", "/api/crews")).json.crews[0].seen >= 15, true, "questions remembered as seen");
+
+  await host.getByRole("button", { name: "Back to the room" }).click();
+  await host.getByRole("button", { name: "Start the game" }).waitFor();
+  equal(host.problems, [], "errors on the host's screen");
+  equal(guest.problems, [], "errors on the guest's screen");
+});
+
+for (const type of ["num", "order", "who", "pic", "emoji", "odd", "fill", "tf", "mc"]) {
+  test(`online: a "${type}" question can be read and answered on a small phone`, async () => {
+    if (!TYPES.includes(type)) return console.log(`        (no "${type}" questions in the library yet)`);
+    const { code, host } = await hostRoom({ settings: { types: [type] }, viewport: SMALL_PHONE });
+    const rival = await bot(code, "Mokhtar");
+    const q = await start(code, host);
+    equal(q.type, type, "the type asked");
+    await host.locator(".qcard").waitFor();
+    assert(await fits(host), `a "${type}" question should fit a small phone without scrolling`);
+    if (type === "pic") {
+      const img = host.locator(".pic img");
+      await img.waitFor();
+      await until(() => img.evaluate((el) => el.complete && el.naturalWidth > 0), "the photo to load");
+      assert(/fx-(zoom|blur)/.test(await img.getAttribute("class")), "the photo starts zoomed or blurred");
+    }
+    if (type === "who") {
+      equal(await host.locator(".clue:not(.clue-wait)").count(), 1, "clues showing at the start");
+      equal(await host.locator(".opts").count(), 0, "choices before committing");
+    }
+    if (type === "emoji") assert((await host.locator(".emoji-line").textContent()).trim().length > 0, "the emoji");
+    await tapAnswer(host, q, "right");
+    await act(code, rival, type === "who" ? "lock" : "react", type === "who" ? {} : { emoji: "🔥" });
+    await until(() => rival.feed.view.q?.options !== null || type !== "who", "the rival's options");
+    await act(code, rival, "answer", { answer: answerFor(rival.feed.view.q, "wrong") });
+    await host.locator(".stamp").waitFor();
+    equal(await stampText(host), type === "num" ? "Closest!" : "Right!", "the stamp");
+    assert((await myScore(host)) > 0, "points for a right answer");
+    assert(await fits(host), `the reveal of a "${type}" question should fit a small phone`);
+    if (type === "order") equal(await host.locator(".qcard .ranked li").count(), 4, "the right order on the card");
+    if (type === "num") assert((await host.locator(".dock .ranked li").count()) >= 2, "everyone's numbers at the reveal");
+    equal(host.problems, [], "errors on screen");
+  });
+}
+
+test("online: a question nobody answers ends with the time, and says so", async () => {
+  if (!TYPES.includes("tf")) return;
+  const { code, host } = await hostRoom({ settings: { types: ["tf"], seconds: 15 } });
+  await start(code, host);
+  await host.locator(".stamp").waitFor({ timeout: 15000 });
+  equal(await stampText(host), "Time's up!", "the stamp");
+  await host.getByText("No answer").waitFor();
+  equal(await myScore(host), 0, "no points");
+});
+
+test("online: last place picks the next round's topic", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], pick: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  let q = await start(code, host);
+  for (let i = 0; i < 5; i++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (i < 4) q = await question(host, q.key);
+  }
+  await phase(host, "scores");
+  await skip(code, host);
+  const view = await phase(host, "pick");
+  equal(view.pick.by, guest.seat.pid, "who picks");
+  await host.getByText("Mokhtar is picking the round's topic…").waitFor();
+  await guest.getByRole("heading", { name: "Pick the round's topic" }).waitFor();
+  equal(await guest.locator("footer [data-cat]").count(), view.pick.choices.length, "topics on offer");
+  equal(await host.locator("footer [data-cat]").count(), 0, "the leader does not get to pick");
+  assert(await fits(guest), "the pick should fit one phone screen");
+  const chosen = view.pick.choices[1];
+  await guest.locator(`footer [data-cat="${chosen}"]`).click();
+  const intro = await phase(host, "intro");
+  equal([intro.cat, intro.round], [chosen, 1], "the round that follows");
+});
+
+test("online: the last question takes a secret bet from everyone", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], wager: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  let q = await start(code, host);
+  for (let asked = 0; asked < 14; asked++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (asked % 5 === 4) {
+      await phase(host, "scores");
+      await skip(code, host);
+      await phase(host, "intro");
+      await skip(code, host);
+    }
+    if (asked < 13) q = await question(host, q.key);
+  }
+  const view = await phase(host, "wager");
+  equal(view.q, null, "the question stays hidden while bets are made");
+  await host.getByRole("heading", { name: "Last question!" }).waitFor();
+  assert(await fits(host), "the bet should fit one phone screen");
+  const before = await myScore(host);
+  equal(before, 1400, "fourteen right answers");
+  const max = view.yours.maxBet;
+  equal(max, 700, "the most the leader may bet");
+  await host.locator(`[data-bet="${max}"]`).click();
+  await host.getByText(`You bet ${max}`).waitFor();
+  equal(await guest.locator("[data-bet]").evaluateAll((els) => els.map((el) => el.dataset.bet)), ["0", "50", "100"], "with nothing to lose you may still bet 100");
+  await guest.locator('[data-bet="100"]').click();
+  q = await question(host, q.key);
+  equal(q.wager, true, "the wager question");
+  await host.locator(".qcard").getByText("Last question").waitFor();
+  equal(await host.getByRole("button", { name: /Double ×2/ }).count(), 0, "no joker on top of a bet");
+  await tapAnswer(host, q, "wrong");
+  await tapAnswer(guest, q, "right");
+  await host.locator(".stamp").waitFor();
+  await guest.locator(".stamp").waitFor();
+  equal(await myScore(host), before - max, "a wrong answer loses the bet");
+  equal(await myScore(guest), 200, "a right answer wins the bet on top of the points");
+  await skip(code, host);
+  await host.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
+});
+
+test("online: the host can pause the game and end it early", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] } });
+  const guest = await seatInBrowser(code, "Mokhtar");
+  const q = await start(code, host);
+  await tapAnswer(host, q, "right");
+  await tapAnswer(guest, q, "right");
+  await host.locator(".stamp").waitFor();
+  equal(await guest.getByRole("button", { name: "Pause" }).count(), 0, "a guest cannot pause");
+  await host.getByRole("button", { name: "Pause" }).click();
+  await guest.getByText("The game is paused").waitFor();
+  await sleep(1200);
+  equal(host.feed.view.phase, "reveal", "still paused");
+  await host.getByRole("button", { name: "Resume" }).click();
+  await question(host, q.key);
+  // Ending the game is in the room menu, behind a confirmation.
+  host.once("dialog", (dialog) => dialog.accept());
+  await host.getByRole("button", { name: `Invite friends ${code}` }).click();
+  await host.getByRole("button", { name: "End the game" }).click();
+  await host.getByRole("heading", { name: /king of trivia|It's a tie/ }).waitFor();
+  equal(host.problems, [], "errors on screen");
+});
+
+// ======================================================================
+// online: the buzzer
+// ======================================================================
+
+test("buzzer: first to buzz answers, a wrong answer costs 50 and opens it to the others", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  let q = await start(code, host);
+
+  // Everyone sees the question and a buzzer, but no choices yet.
+  equal(q.options, null, "choices in the feed before a buzz");
+  for (const page of [host, guest]) {
+    await page.getByRole("button", { name: "BUZZ!" }).waitFor();
+    equal(await page.locator(".opts").count(), 0, "choices on screen before a buzz");
+  }
+  assert(await fits(host), "the buzzer should fit one phone screen");
+
+  // Hamada buzzes and is right: 100 points.
+  await host.getByRole("button", { name: "BUZZ!" }).click();
+  await guest.getByText("Hamada is answering…").waitFor();
+  equal(await guest.locator(".opts").count(), 0, "the choices are for the one who buzzed");
+  await host.getByText("Answer quickly!").waitFor();
+  equal(await host.locator(".opts .opt").count(), 4, "the buzzer's choices");
+  q = host.feed.view.q;
+  await tapAnswer(host, q, "right");
+  await host.locator(".stamp").waitFor();
+  equal(await stampText(host), "Right!", "the stamp");
+  equal(await myScore(host), 100, "points for the buzz");
+  equal(await guest.locator(".stamp").count(), 0, "no verdict for a player who did not buzz");
+  await guest.locator(".qcard").getByText("👑 Hamada").waitFor();
+  await skip(code, host);
+
+  // Next question: Hamada buzzes and is wrong, Mokhtar steals it.
+  q = await question(host, q.key);
+  await host.getByRole("button", { name: "BUZZ!" }).click();
+  await until(() => host.feed.view.q.options, "the choices");
+  const miss = byId.get(q.id).x[0].en;
+  await tapAnswer(host, host.feed.view.q, "wrong");
+  await host.getByText("Wrong. Wait for the next question.").waitFor();
+  equal(await myScore(host), 50, "a wrong buzz costs 50");
+  await guest.getByText("Still up for grabs!").waitFor();
+  await guest.getByRole("button", { name: "BUZZ!" }).click();
+  await guest.getByText("Answer quickly!").waitFor();
+  assert(await guest.getByRole("button", { name: miss, exact: true }).isDisabled(), "the wrong choice is ruled out");
+  await tapAnswer(guest, guest.feed.view.q, "right");
+  await guest.locator(".stamp").waitFor();
+  equal(await stampText(guest), "Right!", "the steal");
+  equal(await myScore(guest), 100, "points for the steal");
+  equal(await stampText(host), "Wrong!", "the host's stamp");
+  equal(host.problems, [], "errors on the host's screen");
+  equal(guest.problems, [], "errors on the guest's screen");
+});
+
+test("buzzer: nobody buzzing ends the question with no winner", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["tf"], seconds: 15 } });
+  if (!TYPES.includes("tf")) return;
+  await start(code, host);
+  await host.locator(".qcard").getByText("Nobody got it").waitFor({ timeout: 15000 });
+  equal(await host.locator(".stamp").count(), 0, "no stamp without a buzz");
+  equal(await myScore(host), 0, "no points");
+});
+
+test("buzzer: 'who am I?' pays by the clue, and number questions go to everyone", async () => {
+  if (!TYPES.includes("who") || !TYPES.includes("num")) return;
+  const who = await hostRoom({ format: "buzz", settings: { types: ["who"], seconds: 15 }, viewport: PHONE });
+  let q = await start(who.code, who.host);
+  await who.host.getByRole("heading", { name: "Who am I?" }).waitFor();
+  await until(() => who.host.feed.view.q.clues.length === 2, "the second clue", 12000);
+  equal(await who.host.locator(".clue:not(.clue-wait)").count(), 2, "clues on screen");
+  await who.host.getByRole("button", { name: "BUZZ!" }).click();
+  await until(() => who.host.feed.view.q.options, "the choices");
+  await tapAnswer(who.host, who.host.feed.view.q, "right");
+  await who.host.locator(".stamp").waitFor();
+  equal(await myScore(who.host), 120, "a right answer on the second clue");
+
+  const num = await hostRoom({ format: "buzz", settings: { types: ["num"] }, viewport: PHONE });
+  q = await start(num.code, num.host);
+  equal(q.mode, "all", "a number question in a buzzer game");
+  await num.host.locator(".qcard").getByText("Everyone answers").waitFor();
+  equal(await num.host.getByRole("button", { name: "BUZZ!" }).count(), 0, "no buzzer for a number");
+  await tapAnswer(num.host, q, "right");
+  equal(await stampText(num.host), "Closest!", "the stamp");
+});
+
+// ======================================================================
+// teams, the big screen, people coming and going
+// ======================================================================
+
+test("teams: players pick sides in the lobby and the teams share the score", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], teams: 2 } });
+  const guest = await seatInBrowser(code, "Mokhtar");
+  const third = await bot(code, "Salma");
+  await host.locator('[data-team="0"]').getByText("Salma").waitFor();
+  equal(await host.locator('[data-team="1"] li').count(), 1, "the second team");
+  // Salma is with Hamada; Mokhtar moves over to make it three against none, then back.
+  await guest.locator('[data-team="0"]').getByRole("button", { name: "Join" }).click();
+  await until(async () => (await host.locator('[data-team="0"] li').count()) === 3, "Mokhtar to change sides");
+  await guest.locator('[data-team="1"]').getByRole("button", { name: "Join" }).click();
+  await until(async () => (await host.locator('[data-team="1"] li').count()) === 1, "Mokhtar to go back");
+  equal(await guest.getByRole("button", { name: "Shuffle teams" }).count(), 0, "only the host shuffles");
+
+  const q = await start(code, host);
+  await tapAnswer(host, q, "right");
+  await act(code, third, "answer", { answer: answerFor(q, "wrong") });
+  await tapAnswer(guest, q, "right");
+  await phase(host, "reveal");
+  // Team Gold: one right and one wrong, so half; Team Sky: one right.
+  equal(host.feed.view.teamScores, [50, 100], "team scores");
+  await host.locator('[data-team="0"]').getByText("50").waitFor();
+  await act(code, host.seat, "stop");
+  await host.getByRole("heading", { name: "Team Sky are the kings of trivia!" }).waitFor();
+  equal(host.problems, [], "errors on screen");
+});
+
+test("big screen: shows the invite, then the question and the answer, and takes no part", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] } });
+  const screen = await open(`/en/room/${code}/screen`);
+  await screen.getByRole("heading", { name: "Join on your phones" }).waitFor();
+  await screen.getByRole("img", { name: "Room code" }).waitFor();
+  await screen.locator("li", { hasText: "Hamada" }).waitFor();
+  equal(host.feed.view.players.length, 1, "a screen is not a player");
+
+  const q = await start(code, host);
+  await screen.locator(".qcard").waitFor();
+  await screen.getByText(byId.get(q.id).q.en).waitFor();
+  equal(await screen.locator(".opts .opt").count(), 4, "the choices, for everyone to read");
+  assert(await screen.locator(".opts .opt").first().isDisabled(), "nobody answers on the screen");
+  await screen.getByText("0 of 1 answered").waitFor();
+  await screen.getByRole("heading", { name: "Standings" }).waitFor();
+  assert(await fits(screen), "the big screen should not scroll");
+  equal(await screen.locator(".answer-band").count(), 0, "no answer before the reveal");
+
+  await tapAnswer(host, q, "right");
+  await screen.locator(".answer-band").getByText(byId.get(q.id).a.en).waitFor();
+  equal(await screen.locator(".opt-right").count(), 1, "the right choice marked");
+  equal(await screen.locator(".stamp").count(), 0, "no personal verdict on the screen");
+  await screen.locator("aside").getByText("100").first().waitFor();
+
+  await act(code, host.seat, "stop");
+  await screen.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
+  equal(screen.problems, [], "errors on the big screen");
+});
+
+test("big screen: in a buzzer game it shows who buzzed, not the choices", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"] } });
+  const screen = await open(`/en/room/${code}/screen`);
+  await screen.getByText(/Buzzer:/).waitFor();
+  await start(code, host);
+  await screen.locator(".qcard").waitFor();
+  equal(await screen.locator(".opts").count(), 0, "choices before a buzz");
+  await host.getByRole("button", { name: "BUZZ!" }).click();
+  await screen.locator(".qcard").getByText("Hamada is answering…").waitFor();
+  equal(await screen.locator(".opts").count(), 0, "choices while someone answers");
+  await tapAnswer(host, host.feed.view.q, "right");
+  await screen.locator(".qcard").getByText("👑 Hamada").waitFor();
+  equal(await screen.locator(".opts .opt").count(), 4, "the choices at the reveal");
+});
+
+test("online: someone can join a game that has already started", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] } });
+  await start(code, host);
+  const late = await seatInBrowserMidGame(code, "Salma");
+  await late.locator(".qcard").waitFor();
+  equal(await late.locator(".opts .opt").count(), 4, "the latecomer can answer");
+  await until(() => host.feed.view.players.length === 2, "the host to see the latecomer");
+});
+
+/** Joining mid-game lands on the question, not the lobby. */
+async function seatInBrowserMidGame(code, name) {
+  const page = await open(`/room/${code}`);
+  await page.locator("form input").fill(name);
+  await page.locator("form button[type=submit]").click();
+  await page.locator("main header [data-progress]").waitFor();
+  return page;
+}
+
+test("online: the room passes to another player when the host leaves", async () => {
+  const { code, host } = await hostRoom();
+  const guest = await seatInBrowser(code, "Mokhtar");
+  await host.getByRole("button", { name: "Leave" }).click();
+  await host.waitForURL("**/en");
+  await guest.getByRole("button", { name: "Start the game" }).waitFor();
+  equal(await lobbyNames(guest), ["Mokhtar"], "who is left");
+});
+
+test("online: a full room and a closed room say so", async () => {
+  const code = await newRoom();
+  for (let i = 0; i < 10; i++) await joinApi(code, `Player ${i + 1}`);
+  const page = await open(`/room/${code}`);
+  await page.getByText("This room is full (10 players).").waitFor();
+  const missing = await open("/room/QQQQ");
+  await missing.getByText("This room doesn't exist").waitFor();
+  const screen = await open("/room/QQQQ/screen");
+  await screen.getByText("This room doesn't exist.").waitFor();
+});
+
+test("online: plays in Arabic on a phone, right to left, on one screen", async () => {
+  const code = await newRoom("all");
+  const host = await seatInBrowser(code, "حمادة", { viewport: PHONE, locale: "ar-EG" });
+  equal(await host.locator("html").getAttribute("dir"), "rtl", "direction");
+  await act(code, host.seat, "settings", { ...PLAIN, types: ["mc"] });
+  await host.getByRole("button", { name: "يلا نبدأ" }).click();
+  const q = await question(host);
+  await host.getByText("جولة 1/3").waitFor();
+  const full = byId.get(q.id);
+  await host.locator(".qcard").getByText(full.q.ar).waitFor();
+  assert(await fits(host), "the game should fit one phone screen");
+  await host.locator("footer .dock").getByRole("button", { name: full.a.ar, exact: true }).click();
+  await host.locator(".stamp").waitFor();
+  equal(await stampText(host), "صح!", "the verdict");
+  await host.locator(".answer-band").getByText(full.a.ar).waitFor();
+  assert(await fits(host), "the reveal should fit one phone screen");
+  equal(host.problems, [], "errors on screen");
+});
+
+// ======================================================================
+// one phone
+// ======================================================================
+
+test("one phone: players can be added up to ten, removed down to two, and are remembered", async () => {
+  const page = await open("/en/party");
+  equal(await page.getByRole("textbox").count(), 2, "seats to start with");
+  equal(await page.getByRole("button", { name: /^Remove/ }).count(), 0, "two is the minimum");
+  for (let i = 0; i < 8; i++) await page.getByRole("button", { name: "Add a player" }).click();
+  equal(await page.getByRole("textbox").count(), 10, "seats after adding");
+  equal(await page.getByRole("button", { name: "Add a player" }).count(), 0, "ten is the maximum");
+  for (let i = 0; i < 7; i++) await page.getByRole("button", { name: /^Remove/ }).last().click();
+  await page.getByRole("textbox", { name: "Player 1", exact: true }).fill("Hamada");
+  await page.getByRole("textbox", { name: "Player 2", exact: true }).fill("Mokhtar");
+  equal(await page.locator('[data-type="num"]').count(), 0, "no closest-number choice on one phone");
+  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("button", { name: "Start the game" }).click();
+  await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
+  await page.goto(`${BASE}/en/party`, { waitUntil: "networkidle" });
+  equal(await page.getByRole("textbox", { name: "Player 1", exact: true }).inputValue(), "Hamada", "the remembered name");
+  equal(await page.getByRole("textbox").count(), 3, "the remembered seats");
+});
+
+test("one phone: turns go round, right answers score, and the crew remembers the questions", async () => {
+  const page = await open("/en/party", { viewport: PHONE });
+  // The questions as dealt, to know the right answers.
+  let dealt = [];
+  page.on("response", async (res) => {
+    if (res.url().includes("/api/deal")) dealt = (await res.json()).questions;
+  });
+  await page.getByLabel("Player 1").fill("Hamada");
+  await page.getByLabel("Player 2").fill("Mokhtar");
+  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.locator('[data-type="mc"]').click();
+  await page.locator('[data-type="tf"]').click();
+  await page.locator('[data-type="order"]').click();
+  const before = (await api("GET", "/api/crews")).json.crews[0].seen;
+  await page.getByRole("button", { name: "Start the game" }).click();
+  await until(() => dealt.length === 6, "six questions to be dealt");
+
+  const scores = [0, 0];
+  for (let turn = 0; turn < 6; turn++) {
+    const seat = turn % 2;
+    await page.getByRole("heading", { name: `Hand the phone to ${["Hamada", "Mokhtar"][seat]}` }).waitFor();
+    assert(await fits(page), "the hand-over should fit one phone screen");
+    equal(await page.locator(".qcard").count(), 0, "the question stays hidden until the player is ready");
+    await page.getByRole("button", { name: "Ready" }).click();
+    await page.locator(".qcard").waitFor();
+    await page.getByText(`Turn ${Math.floor(turn / 2) + 1} of 3`).waitFor();
+    assert(await fits(page), "the question should fit one phone screen");
+    const q = dealt[turn];
+    // Hamada knows everything, Mokhtar nothing.
+    const how = seat === 0 ? "right" : "wrong";
+    const shown = { id: q.id, type: q.type };
+    await tapAnswer(page, shown, how);
+    await page.locator(".stamp").waitFor();
+    equal(await stampText(page), seat === 0 ? "Right!" : "Wrong!", `turn ${turn + 1}`);
+    if (seat === 0) scores[0] += (q.type === "tf" ? 60 : 100) + Math.min(50, 10 * Math.floor(turn / 2));
+    equal(Number(await page.locator(`[data-player="Hamada"] [data-score]`).textContent()), scores[0], "Hamada's score");
+    equal(Number(await page.locator(`[data-player="Mokhtar"] [data-score]`).textContent()), 0, "Mokhtar's score");
+    assert(await fits(page), "the reveal should fit one phone screen");
+    await page.getByRole("button", { name: turn === 5 ? "Results" : "Next player" }).click();
+  }
+  await page.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
+  equal(await page.locator(".confetti").count(), 1, "confetti");
+  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + 6, "the six questions to be remembered");
+  await page.getByRole("button", { name: "Play again" }).click();
+  await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
+  equal(page.problems, [], "errors on screen");
+});
+
+test("one phone: 'who am I?' gives clues on request, each for fewer points", async () => {
+  if (!TYPES.includes("who")) return;
+  const page = await open("/en/party", { viewport: PHONE });
+  let dealt = [];
+  page.on("response", async (res) => {
+    if (res.url().includes("/api/deal")) dealt = (await res.json()).questions;
+  });
+  await page.locator('[data-type="who"]').click();
+  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("button", { name: "Start the game" }).click();
+  await page.getByRole("button", { name: "Ready" }).click();
+  await page.getByRole("heading", { name: "Who am I?" }).waitFor();
+  equal(await page.locator(".clue:not(.clue-wait)").count(), 1, "clues at the start");
+  await page.getByText("Worth 150 points now").waitFor();
+  await page.getByRole("button", { name: "Another clue" }).click();
+  await page.getByRole("button", { name: "Another clue" }).click();
+  equal(await page.locator(".clue:not(.clue-wait)").count(), 3, "clues after asking twice");
+  await page.getByText("Worth 90 points now").waitFor();
+  equal(await page.locator(".opts").count(), 0, "no choices until you commit");
+  await tapAnswer(page, { id: dealt[0].id, type: "who" }, "right");
+  await page.locator(".stamp").waitFor();
+  equal(Number(await page.locator(`[data-player="Player 1"] [data-score]`).textContent()), 90, "points on the third clue");
+  equal(await page.locator(".clue:not(.clue-wait)").count(), 4, "every clue at the reveal");
+});
+
+test("one phone: plays in Arabic", async () => {
+  const page = await open("/ar/party", { viewport: PHONE, locale: "ar-EG" });
+  let dealt = [];
+  page.on("response", async (res) => {
+    if (res.url().includes("/api/deal")) dealt = (await res.json()).questions;
+  });
+  await page.locator('[data-type="mc"]').click();
+  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("button", { name: "يلا نبدأ" }).click();
+  await page.getByRole("heading", { name: "الموبايل مع لاعب 1" }).waitFor();
+  await page.getByRole("button", { name: "جاهز" }).click();
+  await page.locator(".qcard").getByText(dealt[0].q.ar).waitFor();
+  await page.locator("footer .dock").getByRole("button", { name: dealt[0].a.ar, exact: true }).click();
+  equal(await stampText(page), "صح!", "the verdict");
+  assert(await fits(page), "the reveal should fit one phone screen");
+  equal(page.problems, [], "errors on screen");
+});
+
+// ======================================================================
+// run
+// ======================================================================
+
+let failed = 0;
+try {
+  await startServer();
+  await startBrowser();
+  const chosen = tests.filter((t) => !only || t.name.includes(only));
+  console.log(`Running ${chosen.length} end-to-end tests against ${BASE} (${LIBRARY.length} questions, types: ${TYPES.join(", ")})\n`);
+  for (const t of chosen) {
+    const started = Date.now();
+    try {
+      await t.fn();
+      console.log(`  ok    ${t.name} (${((Date.now() - started) / 1000).toFixed(1)}s)`);
+    } catch (err) {
+      failed++;
+      console.log(`  FAIL  ${t.name}\n        ${String(err.message ?? err).split("\n").join("\n        ")}`);
+      const dir = path.join(ROOT, "tests", "e2e", "failures");
+      mkdirSync(dir, { recursive: true });
+      let n = 0;
+      for (const context of openContexts) {
+        for (const page of context.pages()) {
+          await page.screenshot({ path: path.join(dir, `${t.name.replace(/[^a-z0-9]+/gi, "-").slice(0, 80)}-${++n}.png`) }).catch(() => {});
+        }
+      }
+    }
+    for (const feed of openFeeds) feed.close();
+    openFeeds.clear();
+    for (const context of openContexts) await context.close().catch(() => {});
+    openContexts.clear();
+  }
+  console.log(`\n${chosen.length - failed} passed, ${failed} failed`);
+} catch (err) {
+  failed++;
+  console.error(err);
+} finally {
+  await browser?.close().catch(() => {});
+  server?.kill();
+}
+process.exit(failed ? 1 : 0);

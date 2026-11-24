@@ -7,59 +7,165 @@
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين اللي لعبت دور «زوزو» في فيلم «خلي بالك من زوزو»؟", "en": "Who played Zouzou in the Egyptian classic \"Watch Out for ZouZou\"?" },
-      "a": { "ar": "سعاد حسني", "en": "Soad Hosny" },
+      "q": {
+        "ar": "مين اللي لعبت دور «زوزو» في فيلم «خلي بالك من زوزو»؟",
+        "en": "Who played Zouzou in the Egyptian classic \"Watch Out for ZouZou\"?"
+      },
+      "a": {
+        "ar": "سعاد حسني",
+        "en": "Soad Hosny"
+      },
       "x": [
-        { "ar": "شادية", "en": "Shadia" },
-        { "ar": "نادية لطفي", "en": "Nadia Lutfi" },
-        { "ar": "ميرفت أمين", "en": "Mervat Amin" }
+        {
+          "ar": "شادية",
+          "en": "Shadia"
+        },
+        {
+          "ar": "نادية لطفي",
+          "en": "Nadia Lutfi"
+        },
+        {
+          "ar": "ميرفت أمين",
+          "en": "Mervat Amin"
+        }
       ],
-      "note": { "ar": "الفيلم من إخراج حسن الإمام، وقدامها حسين فهمي.", "en": "Hassan El-Imam directed it, and Hussein Fahmy co-starred." },
-      "src": [{ "wiki": "en", "title": "Watch Out for ZouZou", "ev": ["Soad Hosny", "as Zouzou"] }]
+      "note": {
+        "ar": "الفيلم من إخراج حسن الإمام، وقدامها حسين فهمي.",
+        "en": "Hassan El-Imam directed it, and Hussein Fahmy co-starred."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Watch Out for ZouZou",
+          "ev": [
+            "Soad Hosny",
+            "as Zouzou"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-002",
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين اللي لعبت دور «فؤادة» في فيلم «شيء من الخوف» (1969)؟", "en": "Who played Fouada in the 1969 Egyptian film \"A Taste of Fear\" (Shey min el-Khouf)?" },
-      "a": { "ar": "شادية", "en": "Shadia" },
+      "q": {
+        "ar": "مين اللي لعبت دور «فؤادة» في فيلم «شيء من الخوف» (1969)؟",
+        "en": "Who played Fouada in the 1969 Egyptian film \"A Taste of Fear\" (Shey min el-Khouf)?"
+      },
+      "a": {
+        "ar": "شادية",
+        "en": "Shadia"
+      },
       "x": [
-        { "ar": "فاتن حمامة", "en": "Faten Hamama" },
-        { "ar": "سعاد حسني", "en": "Soad Hosny" },
-        { "ar": "ماجدة", "en": "Magda" }
+        {
+          "ar": "فاتن حمامة",
+          "en": "Faten Hamama"
+        },
+        {
+          "ar": "سعاد حسني",
+          "en": "Soad Hosny"
+        },
+        {
+          "ar": "ماجدة",
+          "en": "Magda"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "A Taste of Fear", "ev": ["Atris has loved Fouadah", "played by Shadia"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "A Taste of Fear",
+          "ev": [
+            "Atris has loved Fouadah",
+            "played by Shadia"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-003",
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين النجمة اللي اتلقبت بـ«مارلين مونرو الشرق»؟", "en": "Which Egyptian actress was nicknamed \"the Marilyn Monroe of the East\"?" },
-      "a": { "ar": "هند رستم", "en": "Hind Rostom" },
+      "q": {
+        "ar": "مين النجمة اللي اتلقبت بـ«مارلين مونرو الشرق»؟",
+        "en": "Which Egyptian actress was nicknamed \"the Marilyn Monroe of the East\"?"
+      },
+      "a": {
+        "ar": "هند رستم",
+        "en": "Hind Rostom"
+      },
       "x": [
-        { "ar": "نادية لطفي", "en": "Nadia Lutfi" },
-        { "ar": "مريم فخر الدين", "en": "Mariam Fakhr Eddine" },
-        { "ar": "سامية جمال", "en": "Samia Gamal" }
+        {
+          "ar": "نادية لطفي",
+          "en": "Nadia Lutfi"
+        },
+        {
+          "ar": "مريم فخر الدين",
+          "en": "Mariam Fakhr Eddine"
+        },
+        {
+          "ar": "سامية جمال",
+          "en": "Samia Gamal"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Hind Rostom", "ev": ["Hind Rostom", "Marilyn Monroe", "of the east"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hind Rostom",
+          "ev": [
+            "Hind Rostom",
+            "Marilyn Monroe",
+            "of the east"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-004",
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين مخرج «باب الحديد» (1958) اللي مثّل فيه كمان دور «قناوي» بياع الجرايد؟", "en": "Who directed \"Cairo Station\" (Bab el-Hadid, 1958) and also played Qinawi, the newspaper seller, in it?" },
-      "a": { "ar": "يوسف شاهين", "en": "Youssef Chahine" },
+      "q": {
+        "ar": "مين مخرج «باب الحديد» (1958) اللي مثّل فيه كمان دور «قناوي» بياع الجرايد؟",
+        "en": "Who directed \"Cairo Station\" (Bab el-Hadid, 1958) and also played Qinawi, the newspaper seller, in it?"
+      },
+      "a": {
+        "ar": "يوسف شاهين",
+        "en": "Youssef Chahine"
+      },
       "x": [
-        { "ar": "صلاح أبو سيف", "en": "Salah Abu Seif" },
-        { "ar": "هنري بركات", "en": "Henry Barakat" },
-        { "ar": "كمال الشيخ", "en": "Kamal El Sheikh" }
+        {
+          "ar": "صلاح أبو سيف",
+          "en": "Salah Abu Seif"
+        },
+        {
+          "ar": "هنري بركات",
+          "en": "Henry Barakat"
+        },
+        {
+          "ar": "كمال الشيخ",
+          "en": "Kamal El Sheikh"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Cairo Station", "ev": ["Youssef Chahine", "as Qinawi"] },
-        { "wiki": "en", "title": "Cairo Station", "ev": ["is a 1958 Egyptian", "directed by", "Youssef Chahine"] }
+        {
+          "wiki": "en",
+          "title": "Cairo Station",
+          "ev": [
+            "Youssef Chahine",
+            "as Qinawi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo Station",
+          "ev": [
+            "is a 1958 Egyptian",
+            "directed by",
+            "Youssef Chahine"
+          ]
+        }
       ]
     },
     {
@@ -67,89 +173,259 @@
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين الممثل اللي اتلقب بـ«وحش الشاشة» و«ملك الترسو»؟", "en": "Which Egyptian actor was nicknamed \"the Monster of the Screen\" and \"King of the Terso\" (the cheap seats)?" },
-      "a": { "ar": "فريد شوقي", "en": "Farid Shawqi" },
+      "q": {
+        "ar": "مين الممثل اللي اتلقب بـ«وحش الشاشة» و«ملك الترسو»؟",
+        "en": "Which Egyptian actor was nicknamed \"the Monster of the Screen\" and \"King of the Terso\" (the cheap seats)?"
+      },
+      "a": {
+        "ar": "فريد شوقي",
+        "en": "Farid Shawqi"
+      },
       "x": [
-        { "ar": "رشدي أباظة", "en": "Rushdy Abaza" },
-        { "ar": "محمود المليجي", "en": "Mahmoud el-Meliguy" },
-        { "ar": "أحمد مظهر", "en": "Ahmed Mazhar" }
+        {
+          "ar": "رشدي أباظة",
+          "en": "Rushdy Abaza"
+        },
+        {
+          "ar": "محمود المليجي",
+          "en": "Mahmoud el-Meliguy"
+        },
+        {
+          "ar": "أحمد مظهر",
+          "en": "Ahmed Mazhar"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Farid Shawqi", "ev": ["Farid Shawqi", "Malek El Terso", "Wahsh ash-Shashah", "Monster of the Arab Silver Screen"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Farid Shawqi",
+          "ev": [
+            "Farid Shawqi",
+            "Malek El Terso",
+            "Wahsh ash-Shashah",
+            "Monster of the Arab Silver Screen"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-006",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "فيلم «دعاء الكروان» (1959) متاخد عن رواية لمين؟", "en": "The 1959 film \"The Nightingale's Prayer\" (Doaa al-Karawan) is based on a novel by which writer?" },
-      "a": { "ar": "طه حسين", "en": "Taha Hussein" },
+      "q": {
+        "ar": "فيلم «دعاء الكروان» (1959) متاخد عن رواية لمين؟",
+        "en": "The 1959 film \"The Nightingale's Prayer\" (Doaa al-Karawan) is based on a novel by which writer?"
+      },
+      "a": {
+        "ar": "طه حسين",
+        "en": "Taha Hussein"
+      },
       "x": [
-        { "ar": "نجيب محفوظ", "en": "Naguib Mahfouz" },
-        { "ar": "إحسان عبد القدوس", "en": "Ihsan Abdel Quddous" },
-        { "ar": "يوسف إدريس", "en": "Yusuf Idris" }
+        {
+          "ar": "نجيب محفوظ",
+          "en": "Naguib Mahfouz"
+        },
+        {
+          "ar": "إحسان عبد القدوس",
+          "en": "Ihsan Abdel Quddous"
+        },
+        {
+          "ar": "يوسف إدريس",
+          "en": "Yusuf Idris"
+        }
       ],
-      "note": { "ar": "الفيلم بطولة فاتن حمامة وأحمد مظهر وإخراج هنري بركات.", "en": "It stars Faten Hamama and Ahmed Mazhar and was directed by Henry Barakat." },
-      "src": [{ "wiki": "en", "title": "The Nightingale's Prayer", "ev": ["1959 Egyptian", "directed by", "Henry Barakat", "based on a novel", "Taha Hussein"] }]
+      "note": {
+        "ar": "الفيلم بطولة فاتن حمامة وأحمد مظهر وإخراج هنري بركات.",
+        "en": "It stars Faten Hamama and Ahmed Mazhar and was directed by Henry Barakat."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Nightingale's Prayer",
+          "ev": [
+            "1959 Egyptian",
+            "directed by",
+            "Henry Barakat",
+            "based on a novel",
+            "Taha Hussein"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-007",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "مين مخرج فيلم «المومياء» (1969)؟", "en": "Who directed the 1969 Egyptian film \"The Mummy\" (The Night of Counting the Years)?" },
-      "a": { "ar": "شادي عبد السلام", "en": "Shadi Abdel Salam" },
+      "q": {
+        "ar": "مين مخرج فيلم «المومياء» (1969)؟",
+        "en": "Who directed the 1969 Egyptian film \"The Mummy\" (The Night of Counting the Years)?"
+      },
+      "a": {
+        "ar": "شادي عبد السلام",
+        "en": "Shadi Abdel Salam"
+      },
       "x": [
-        { "ar": "يوسف شاهين", "en": "Youssef Chahine" },
-        { "ar": "صلاح أبو سيف", "en": "Salah Abu Seif" },
-        { "ar": "حسين كمال", "en": "Hussein Kamal" }
+        {
+          "ar": "يوسف شاهين",
+          "en": "Youssef Chahine"
+        },
+        {
+          "ar": "صلاح أبو سيف",
+          "en": "Salah Abu Seif"
+        },
+        {
+          "ar": "حسين كمال",
+          "en": "Hussein Kamal"
+        }
       ],
-      "note": { "ar": "ده الفيلم الروائي الطويل الوحيد اللي أخرجه.", "en": "It is the only feature film he ever directed." },
-      "src": [{ "wiki": "en", "title": "The Night of Counting the Years", "ev": ["The Mummy", "1969", "only feature film directed by", "Shadi Abdel Salam"] }]
+      "note": {
+        "ar": "ده الفيلم الروائي الطويل الوحيد اللي أخرجه.",
+        "en": "It is the only feature film he ever directed."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Night of Counting the Years",
+          "ev": [
+            "The Mummy",
+            "1969",
+            "only feature film directed by",
+            "Shadi Abdel Salam"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-008",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "مين اللي أسس «ستوديو مصر» سنة 1935؟", "en": "Who founded Studio Misr, Egypt's great film studio, in 1935?" },
-      "a": { "ar": "طلعت حرب", "en": "Talaat Harb" },
+      "q": {
+        "ar": "مين اللي أسس «ستوديو مصر» سنة 1935؟",
+        "en": "Who founded Studio Misr, Egypt's great film studio, in 1935?"
+      },
+      "a": {
+        "ar": "طلعت حرب",
+        "en": "Talaat Harb"
+      },
       "x": [
-        { "ar": "يوسف وهبي", "en": "Youssef Wahbi" },
-        { "ar": "محمد عبد الوهاب", "en": "Mohammed Abdel Wahab" },
-        { "ar": "محمد كريم", "en": "Mohammed Karim" }
+        {
+          "ar": "يوسف وهبي",
+          "en": "Youssef Wahbi"
+        },
+        {
+          "ar": "محمد عبد الوهاب",
+          "en": "Mohammed Abdel Wahab"
+        },
+        {
+          "ar": "محمد كريم",
+          "en": "Mohammed Karim"
+        }
       ],
-      "note": { "ar": "كان المشروع السينمائي الكبير لبنك مصر.", "en": "It was the giant cinema project of Banque Misr." },
-      "src": [{ "wiki": "en", "title": "Studio Misr", "ev": ["Studio Misr", "founded in 1935", "Talaat Harb", "Banque Misr"] }]
+      "note": {
+        "ar": "كان المشروع السينمائي الكبير لبنك مصر.",
+        "en": "It was the giant cinema project of Banque Misr."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Studio Misr",
+          "ev": [
+            "Studio Misr",
+            "founded in 1935",
+            "Talaat Harb",
+            "Banque Misr"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-009",
       "cat": "a-film",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين اللي لعب دور صلاح الدين في فيلم «الناصر صلاح الدين» (1963)؟", "en": "Who played Saladin in the 1963 Egyptian epic \"Saladin the Victorious\"?" },
-      "a": { "ar": "أحمد مظهر", "en": "Ahmed Mazhar" },
+      "q": {
+        "ar": "مين اللي لعب دور صلاح الدين في فيلم «الناصر صلاح الدين» (1963)؟",
+        "en": "Who played Saladin in the 1963 Egyptian epic \"Saladin the Victorious\"?"
+      },
+      "a": {
+        "ar": "أحمد مظهر",
+        "en": "Ahmed Mazhar"
+      },
       "x": [
-        { "ar": "صلاح ذو الفقار", "en": "Salah Zulfikar" },
-        { "ar": "رشدي أباظة", "en": "Rushdy Abaza" },
-        { "ar": "شكري سرحان", "en": "Shoukry Sarhan" }
+        {
+          "ar": "صلاح ذو الفقار",
+          "en": "Salah Zulfikar"
+        },
+        {
+          "ar": "رشدي أباظة",
+          "en": "Rushdy Abaza"
+        },
+        {
+          "ar": "شكري سرحان",
+          "en": "Shoukry Sarhan"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Saladin the Victorious", "ev": ["Saladin Ahmed Mazhar upon hearing this news", "reclamation of the holy lands"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saladin the Victorious",
+          "ev": [
+            "Saladin Ahmed Mazhar upon hearing this news",
+            "reclamation of the holy lands"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-010",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي فيلم لفاتن حمامة سنة 1975 انتقد قوانين الجواز والطلاق في مصر؟", "en": "Which 1975 Faten Hamama film criticized Egypt's marriage and divorce laws?" },
-      "a": { "ar": "أريد حلاً", "en": "I Want a Solution" },
+      "q": {
+        "ar": "أنهي فيلم لفاتن حمامة سنة 1975 انتقد قوانين الجواز والطلاق في مصر؟",
+        "en": "Which 1975 Faten Hamama film criticized Egypt's marriage and divorce laws?"
+      },
+      "a": {
+        "ar": "أريد حلاً",
+        "en": "I Want a Solution"
+      },
       "x": [
-        { "ar": "إمبراطورية ميم", "en": "Empire M" },
-        { "ar": "الحرام", "en": "The Sin" },
-        { "ar": "أفواه وأرانب", "en": "Mouths and Rabbits" }
+        {
+          "ar": "إمبراطورية ميم",
+          "en": "Empire M"
+        },
+        {
+          "ar": "الحرام",
+          "en": "The Sin"
+        },
+        {
+          "ar": "أفواه وأرانب",
+          "en": "Mouths and Rabbits"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "I Want a Solution", "ev": ["I Want a Solution", "1975", "Said Marzouk"] },
-        { "wiki": "en", "title": "I Want a Solution", "ev": ["criticized the laws governing", "marriage", "divorce", "Faten Hamama"] }
+        {
+          "wiki": "en",
+          "title": "I Want a Solution",
+          "ev": [
+            "I Want a Solution",
+            "1975",
+            "Said Marzouk"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "I Want a Solution",
+          "ev": [
+            "criticized the laws governing",
+            "marriage",
+            "divorce",
+            "Faten Hamama"
+          ]
+        }
       ]
     },
     {
@@ -157,61 +433,127 @@
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "فيلم «غزل البنات» (1949) كان آخر أفلام أنهي نجم كوميدي؟", "en": "The 1949 film \"Ghazal al-Banat\" (The Flirtation of Girls) was the last film of which comedy star?" },
-      "a": { "ar": "نجيب الريحاني", "en": "Naguib el-Rihani" },
+      "q": {
+        "ar": "فيلم «غزل البنات» (1949) كان آخر أفلام أنهي نجم كوميدي؟",
+        "en": "The 1949 film \"Ghazal al-Banat\" (The Flirtation of Girls) was the last film of which comedy star?"
+      },
+      "a": {
+        "ar": "نجيب الريحاني",
+        "en": "Naguib el-Rihani"
+      },
       "x": [
-        { "ar": "علي الكسار", "en": "Ali al-Kassar" },
-        { "ar": "إسماعيل ياسين", "en": "Ismail Yassine" },
-        { "ar": "يوسف وهبي", "en": "Youssef Wahbi" }
+        {
+          "ar": "علي الكسار",
+          "en": "Ali al-Kassar"
+        },
+        {
+          "ar": "إسماعيل ياسين",
+          "en": "Ismail Yassine"
+        },
+        {
+          "ar": "يوسف وهبي",
+          "en": "Youssef Wahbi"
+        }
       ],
-      "note": { "ar": "الفيلم اتعرض في السينمات بعد وفاته.", "en": "The film reached cinemas after his death." },
-      "src": [{ "wiki": "en", "title": "The Flirtation of Girls", "ev": ["Ghazal Al Banat", "1949", "Rihani", "last film", "after his death"] }]
+      "note": {
+        "ar": "الفيلم اتعرض في السينمات بعد وفاته.",
+        "en": "The film reached cinemas after his death."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Flirtation of Girls",
+          "ev": [
+            "Ghazal Al Banat",
+            "1949",
+            "Rihani",
+            "last film",
+            "after his death"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-012",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "في «البريء» (1986) لعاطف الطيب، مين اللي لعب دور المجند أحمد سبع الليل؟", "en": "In Atef El Tayeb's \"The Innocent\" (1986), who played the conscript Ahmed Sabe' El Leil?" },
-      "a": { "ar": "أحمد زكي", "en": "Ahmed Zaki" },
+      "q": {
+        "ar": "في «البريء» (1986) لعاطف الطيب، مين اللي لعب دور المجند أحمد سبع الليل؟",
+        "en": "In Atef El Tayeb's \"The Innocent\" (1986), who played the conscript Ahmed Sabe' El Leil?"
+      },
+      "a": {
+        "ar": "أحمد زكي",
+        "en": "Ahmed Zaki"
+      },
       "x": [
-        { "ar": "نور الشريف", "en": "Nour El-Sherif" },
-        { "ar": "محمود عبد العزيز", "en": "Mahmoud Abdel Aziz" },
-        { "ar": "عادل إمام", "en": "Adel Emam" }
+        {
+          "ar": "نور الشريف",
+          "en": "Nour El-Sherif"
+        },
+        {
+          "ar": "محمود عبد العزيز",
+          "en": "Mahmoud Abdel Aziz"
+        },
+        {
+          "ar": "عادل إمام",
+          "en": "Adel Emam"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "The Innocent (1986 film)", "ev": ["Ahmed Sabe", "Ahmed Zaki", "conscription", "prison guard"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Innocent (1986 film)",
+          "ev": [
+            "Ahmed Sabe",
+            "Ahmed Zaki",
+            "conscription",
+            "prison guard"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-013",
       "cat": "a-film",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "إيه آخر فيلم مثّله عبد الحليم حافظ، سنة 1969؟", "en": "Which 1969 film was the last one Abdel Halim Hafez acted in?" },
-      "a": { "ar": "أبي فوق الشجرة", "en": "My Father Atop a Tree" },
+      "q": {
+        "ar": "إيه آخر فيلم مثّله عبد الحليم حافظ، سنة 1969؟",
+        "en": "Which 1969 film was the last one Abdel Halim Hafez acted in?"
+      },
+      "a": {
+        "ar": "أبي فوق الشجرة",
+        "en": "My Father Atop a Tree"
+      },
       "x": [
-        { "ar": "معبودة الجماهير", "en": "Idol of the Masses" },
-        { "ar": "الوسادة الخالية", "en": "The Empty Pillow" },
-        { "ar": "الخطايا", "en": "The Sins" }
+        {
+          "ar": "معبودة الجماهير",
+          "en": "Idol of the Masses"
+        },
+        {
+          "ar": "الوسادة الخالية",
+          "en": "The Empty Pillow"
+        },
+        {
+          "ar": "الخطايا",
+          "en": "The Sins"
+        }
       ],
-      "note": { "ar": "الفيلم كان من إنتاجه كمان.", "en": "He produced the film as well." },
-      "src": [{ "wiki": "en", "title": "Abdel Halim Hafez", "ev": ["My Father Atop a Tree", "1969", "last film in which he appeared"] }]
-    },
-    {
-      "id": "a-film-1-014",
-      "cat": "a-film",
-      "d": 3,
-      "type": "mc",
-      "q": { "ar": "«ليلى» (1927) بيتقال عليه أول فيلم روائي طويل مصري. مين اللي أنتجته ولعبت دور ليلى؟", "en": "\"Laila\" (1927) is called the first Egyptian feature film. Who produced it and played Laila?" },
-      "a": { "ar": "عزيزة أمير", "en": "Aziza Amir" },
-      "x": [
-        { "ar": "بهيجة حافظ", "en": "Bahiga Hafez" },
-        { "ar": "فاطمة رشدي", "en": "Fatima Rushdi" },
-        { "ar": "ماري كويني", "en": "Mary Queeny" }
-      ],
+      "note": {
+        "ar": "الفيلم كان من إنتاجه كمان.",
+        "en": "He produced the film as well."
+      },
       "src": [
-        { "wiki": "en", "title": "Laila (1927 film)", "ev": ["1927", "Aziza Amir", "first feature-length Egyptian film"] },
-        { "wiki": "en", "title": "Laila (1927 film)", "ev": ["producer Aziza Amir", "Stephan Rosti"] },
-        { "wiki": "en", "title": "Laila (1927 film)", "ev": ["Aziza Amir as Laila", "Raouf Bey"] }
+        {
+          "wiki": "en",
+          "title": "Abdel Halim Hafez",
+          "ev": [
+            "My Father Atop a Tree",
+            "1969",
+            "last film in which he appeared"
+          ]
+        }
       ]
     },
     {
@@ -219,76 +561,218 @@
       "cat": "a-film",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "مين مخرج «بداية ونهاية» (1960)، أول فيلم يتاخد عن رواية لنجيب محفوظ؟", "en": "Who directed \"The Beginning and the End\" (1960), the first film adapted from a Naguib Mahfouz novel?" },
-      "a": { "ar": "صلاح أبو سيف", "en": "Salah Abu Seif" },
+      "q": {
+        "ar": "مين مخرج «بداية ونهاية» (1960)، أول فيلم يتاخد عن رواية لنجيب محفوظ؟",
+        "en": "Who directed \"The Beginning and the End\" (1960), the first film adapted from a Naguib Mahfouz novel?"
+      },
+      "a": {
+        "ar": "صلاح أبو سيف",
+        "en": "Salah Abu Seif"
+      },
       "x": [
-        { "ar": "كمال الشيخ", "en": "Kamal El Sheikh" },
-        { "ar": "حسين كمال", "en": "Hussein Kamal" },
-        { "ar": "حسن الإمام", "en": "Hassan el-Imam" }
+        {
+          "ar": "كمال الشيخ",
+          "en": "Kamal El Sheikh"
+        },
+        {
+          "ar": "حسين كمال",
+          "en": "Hussein Kamal"
+        },
+        {
+          "ar": "حسن الإمام",
+          "en": "Hassan el-Imam"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Salah Abu Seif", "ev": ["Abu Seif", "The Beginning and the End", "1960", "first adaptation of a novel", "Naguib Mahfouz"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Salah Abu Seif",
+          "ev": [
+            "Abu Seif",
+            "The Beginning and the End",
+            "1960",
+            "first adaptation of a novel",
+            "Naguib Mahfouz"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-016",
       "cat": "a-film",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "مين المخرج اللي اتلقب بـ«هيتشكوك مصر»؟", "en": "Which Egyptian director was known as \"the Hitchcock of Egypt\"?" },
-      "a": { "ar": "كمال الشيخ", "en": "Kamal El Sheikh" },
+      "q": {
+        "ar": "مين المخرج اللي اتلقب بـ«هيتشكوك مصر»؟",
+        "en": "Which Egyptian director was known as \"the Hitchcock of Egypt\"?"
+      },
+      "a": {
+        "ar": "كمال الشيخ",
+        "en": "Kamal El Sheikh"
+      },
       "x": [
-        { "ar": "نيازي مصطفى", "en": "Niazi Mostafa" },
-        { "ar": "هنري بركات", "en": "Henry Barakat" },
-        { "ar": "عاطف سالم", "en": "Atef Salem" }
+        {
+          "ar": "نيازي مصطفى",
+          "en": "Niazi Mostafa"
+        },
+        {
+          "ar": "هنري بركات",
+          "en": "Henry Barakat"
+        },
+        {
+          "ar": "عاطف سالم",
+          "en": "Atef Salem"
+        }
       ],
-      "note": { "ar": "أخرج 28 فيلم بين 1952 و1987.", "en": "He directed 28 films between 1952 and 1987." },
-      "src": [{ "wiki": "en", "title": "Kamal El Sheikh", "ev": ["Kamal El Sheikh", "28 films between 1952 and 1987", "Hitchcock of Egypt"] }]
+      "note": {
+        "ar": "أخرج 28 فيلم بين 1952 و1987.",
+        "en": "He directed 28 films between 1952 and 1987."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kamal El Sheikh",
+          "ev": [
+            "Kamal El Sheikh",
+            "28 films between 1952 and 1987",
+            "Hitchcock of Egypt"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-017",
       "cat": "a-film",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "أنهي فيلم من دول كان أول فيلم مصري ناطق، سنة 1932؟", "en": "Which of these was the first Egyptian sound film, released in 1932?" },
-      "a": { "ar": "أولاد الذوات", "en": "Sons of Aristocrats (Awlad El Zawat)" },
+      "q": {
+        "ar": "أنهي فيلم من دول كان أول فيلم مصري ناطق، سنة 1932؟",
+        "en": "Which of these was the first Egyptian sound film, released in 1932?"
+      },
+      "a": {
+        "ar": "أولاد الذوات",
+        "en": "Sons of Aristocrats (Awlad El Zawat)"
+      },
       "x": [
-        { "ar": "الوردة البيضاء", "en": "The White Rose" },
-        { "ar": "وداد", "en": "Weddad" },
-        { "ar": "زينب", "en": "Zaynab" }
+        {
+          "ar": "الوردة البيضاء",
+          "en": "The White Rose"
+        },
+        {
+          "ar": "وداد",
+          "en": "Weddad"
+        },
+        {
+          "ar": "زينب",
+          "en": "Zaynab"
+        }
       ],
-      "note": { "ar": "من إخراج محمد كريم وبطولة يوسف وهبي وأمينة رزق.", "en": "Directed by Mohammed Karim, starring Youssef Wahbi and Amina Rizk." },
-      "src": [{ "wiki": "en", "title": "Sons of Aristocrats", "ev": ["Sons of Aristocrats", "1932", "Mohammed Karim", "first Egyptian", "sound film"] }]
+      "note": {
+        "ar": "من إخراج محمد كريم وبطولة يوسف وهبي وأمينة رزق.",
+        "en": "Directed by Mohammed Karim, starring Youssef Wahbi and Amina Rizk."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sons of Aristocrats",
+          "ev": [
+            "Sons of Aristocrats",
+            "1932",
+            "Mohammed Karim",
+            "first Egyptian",
+            "sound film"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-018",
       "cat": "a-film",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "عمر الشريف كسب جايزة الأوسكار عن دوره في «لورانس العرب».", "en": "Omar Sharif won an Oscar for his role in \"Lawrence of Arabia\"." },
+      "q": {
+        "ar": "عمر الشريف كسب جايزة الأوسكار عن دوره في «لورانس العرب».",
+        "en": "Omar Sharif won an Oscar for his role in \"Lawrence of Arabia\"."
+      },
       "a": false,
-      "note": { "ar": "اترشح للأوسكار كأحسن ممثل مساعد بس، وكسب عن الدور جولدن جلوب.", "en": "He was only nominated, for Best Supporting Actor; the role did win him a Golden Globe." },
-      "src": [{ "wiki": "en", "title": "Omar Sharif", "ev": ["Lawrence of Arabia", "Academy Award for Best Supporting Actor", "nomination", "Golden Globe Award for Best Supporting Actor"] }]
+      "note": {
+        "ar": "اترشح للأوسكار كأحسن ممثل مساعد بس، وكسب عن الدور جولدن جلوب.",
+        "en": "He was only nominated, for Best Supporting Actor; the role did win him a Golden Globe."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Omar Sharif",
+          "ev": [
+            "Lawrence of Arabia",
+            "Academy Award for Best Supporting Actor",
+            "nomination",
+            "Golden Globe Award for Best Supporting Actor"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-019",
       "cat": "a-film",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "أم كلثوم عمرها ما مثّلت في السينما.", "en": "The singer Umm Kulthum never acted in a film." },
+      "q": {
+        "ar": "أم كلثوم عمرها ما مثّلت في السينما.",
+        "en": "The singer Umm Kulthum never acted in a film."
+      },
       "a": false,
-      "note": { "ar": "مثّلت في السينما، وأول أفلامها «وداد» سنة 1936 في ستوديو مصر.", "en": "She did: her film debut was \"Weddad\" in 1936, made at Studio Misr." },
-      "src": [{ "wiki": "en", "title": "Weddad", "ev": ["1936", "film debut of", "Um Kalthoum", "Studio Misr"] }]
+      "note": {
+        "ar": "مثّلت في السينما، وأول أفلامها «وداد» سنة 1936 في ستوديو مصر.",
+        "en": "She did: her film debut was \"Weddad\" in 1936, made at Studio Misr."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Weddad",
+          "ev": [
+            "1936",
+            "film debut of",
+            "Um Kalthoum",
+            "Studio Misr"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-020",
       "cat": "a-film",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "المطربة نجاة الصغيرة تبقى أخت سعاد حسني.", "en": "The singer Nagat El-Sagheera is Soad Hosny's sister." },
+      "q": {
+        "ar": "المطربة نجاة الصغيرة تبقى أخت سعاد حسني.",
+        "en": "The singer Nagat El-Sagheera is Soad Hosny's sister."
+      },
       "a": true,
-      "note": { "ar": "أخوات مش أشقاء، وأبوهم الخطاط محمد حسني.", "en": "They are half-sisters; their father was the calligrapher Mohammad Hosni." },
+      "note": {
+        "ar": "أخوات مش أشقاء، وأبوهم الخطاط محمد حسني.",
+        "en": "They are half-sisters; their father was the calligrapher Mohammad Hosni."
+      },
       "src": [
-        { "wiki": "en", "title": "Soad Hosny", "ev": ["calligraphers", "sister of the singer", "Nagat El-Sagheera"] },
-        { "wiki": "en", "title": "Soad Hosny", "ev": ["his children", "half-sister", "Nagat", "singer"] }
+        {
+          "wiki": "en",
+          "title": "Soad Hosny",
+          "ev": [
+            "calligraphers",
+            "sister of the singer",
+            "Nagat El-Sagheera"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Soad Hosny",
+          "ev": [
+            "his children",
+            "half-sister",
+            "Nagat",
+            "singer"
+          ]
+        }
       ]
     },
     {
@@ -296,22 +780,60 @@
       "cat": "a-film",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "«شادية» هو الاسم الحقيقي اللي اتولدت بيه النجمة شادية.", "en": "\"Shadia\" is the name the Egyptian star Shadia was born with." },
+      "q": {
+        "ar": "«شادية» هو الاسم الحقيقي اللي اتولدت بيه النجمة شادية.",
+        "en": "\"Shadia\" is the name the Egyptian star Shadia was born with."
+      },
       "a": false,
-      "note": { "ar": "اسمها الحقيقي فاطمة أحمد كمال شاكر، و«شادية» اسم فني.", "en": "She was born Fatma Ahmad Kamal Shaker; Shadia is a stage name." },
-      "src": [{ "wiki": "en", "title": "Shadia", "ev": ["Fatma Ahmad Kamal Shaker", "better known by her stage name", "Shadia"] }]
+      "note": {
+        "ar": "اسمها الحقيقي فاطمة أحمد كمال شاكر، و«شادية» اسم فني.",
+        "en": "She was born Fatma Ahmad Kamal Shaker; Shadia is a stage name."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shadia",
+          "ev": [
+            "Fatma Ahmad Kamal Shaker",
+            "better known by her stage name",
+            "Shadia"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-022",
       "cat": "a-film",
       "d": 3,
       "type": "tf",
-      "q": { "ar": "نادية لطفي أخدت اسمها الفني من اسم شخصية لعبتها فاتن حمامة في فيلم «لا أنام».", "en": "Nadia Lutfi took her stage name from a character Faten Hamama played in the film \"La Anam\" (Sleepless)." },
+      "q": {
+        "ar": "نادية لطفي أخدت اسمها الفني من اسم شخصية لعبتها فاتن حمامة في فيلم «لا أنام».",
+        "en": "Nadia Lutfi took her stage name from a character Faten Hamama played in the film \"La Anam\" (Sleepless)."
+      },
       "a": true,
-      "note": { "ar": "اسمها الحقيقي بولا محمد مصطفى شفيق.", "en": "Her real name was Paula Mohamed Mostafa Shafik." },
+      "note": {
+        "ar": "اسمها الحقيقي بولا محمد مصطفى شفيق.",
+        "en": "Her real name was Paula Mohamed Mostafa Shafik."
+      },
       "src": [
-        { "wiki": "en", "title": "Nadia Lutfi", "ev": ["La Anam", "Hamama as", "Nadia Lotfy", "Paula adopted the forename"] },
-        { "wiki": "en", "title": "Nadia Lutfi", "ev": ["Nadia Lutfi", "Paula Mohamed Mostafa Shafik"] }
+        {
+          "wiki": "en",
+          "title": "Nadia Lutfi",
+          "ev": [
+            "La Anam",
+            "Hamama as",
+            "Nadia Lotfy",
+            "Paula adopted the forename"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nadia Lutfi",
+          "ev": [
+            "Nadia Lutfi",
+            "Paula Mohamed Mostafa Shafik"
+          ]
+        }
       ]
     },
     {
@@ -319,56 +841,135 @@
       "cat": "a-film",
       "d": 2,
       "type": "num",
-      "q": { "ar": "مهرجان القاهرة السينمائي الدولي بدأ سنة كام؟", "en": "In what year was the Cairo International Film Festival launched?" },
+      "q": {
+        "ar": "مهرجان القاهرة السينمائي الدولي بدأ سنة كام؟",
+        "en": "In what year was the Cairo International Film Festival launched?"
+      },
       "a": 1976,
-      "src": [{ "wiki": "en", "title": "Cairo International Film Festival", "ev": ["Cairo International Film Festival was launched in 1976", "The 1976 festival featured"] }]
-    },
-    {
-      "id": "a-film-1-024",
-      "cat": "a-film",
-      "d": 2,
-      "type": "num",
-      "q": { "ar": "عبد الحليم حافظ قام ببطولة كام فيلم سينمائي؟", "en": "How many films did Abdel Halim Hafez star in?" },
-      "a": 16,
-      "unit": { "ar": "فيلم", "en": "films" },
-      "note": { "ar": "واتسجل له أكتر من 300 أغنية.", "en": "More than 300 of his songs were recorded." },
-      "src": [{ "wiki": "en", "title": "Abdel Halim Hafez", "ev": ["Over 300 of Abdel Halim Hafez's songs", "he starred in 16", "films"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo International Film Festival",
+          "ev": [
+            "Cairo International Film Festival was launched in 1976",
+            "The 1976 festival featured"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-025",
       "cat": "a-film",
       "d": 2,
       "type": "num",
-      "q": { "ar": "فيلم «خلي بالك من زوزو» نزل السينما سنة كام؟", "en": "In what year was \"Watch Out for ZouZou\" (Khalli Balak min Zouzou) released?" },
+      "q": {
+        "ar": "فيلم «خلي بالك من زوزو» نزل السينما سنة كام؟",
+        "en": "In what year was \"Watch Out for ZouZou\" (Khalli Balak min Zouzou) released?"
+      },
       "a": 1972,
-      "src": [{ "wiki": "en", "title": "Watch Out for ZouZou", "ev": ["Khalli Balak Min ZouZou", "is a 1972 Egyptian movie", "Soad Hosny"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Watch Out for ZouZou",
+          "ev": [
+            "Khalli Balak Min ZouZou",
+            "is a 1972 Egyptian movie",
+            "Soad Hosny"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-026",
       "cat": "a-film",
       "d": 2,
       "type": "num",
-      "q": { "ar": "فيلم «باب الحديد» ليوسف شاهين اتعرض سنة كام؟", "en": "In what year was Youssef Chahine's \"Cairo Station\" (Bab el-Hadid) released?" },
+      "q": {
+        "ar": "فيلم «باب الحديد» ليوسف شاهين اتعرض سنة كام؟",
+        "en": "In what year was Youssef Chahine's \"Cairo Station\" (Bab el-Hadid) released?"
+      },
       "a": 1958,
-      "src": [{ "wiki": "en", "title": "Cairo Station", "ev": ["The Iron Gate", "is a 1958 Egyptian", "directed by", "Youssef Chahine"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Station",
+          "ev": [
+            "The Iron Gate",
+            "is a 1958 Egyptian",
+            "directed by",
+            "Youssef Chahine"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-027",
       "cat": "a-film",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الأفلام المصرية دي من الأقدم للأحدث.", "en": "Put these Egyptian films in order, oldest first." },
+      "q": {
+        "ar": "رتّب الأفلام المصرية دي من الأقدم للأحدث.",
+        "en": "Put these Egyptian films in order, oldest first."
+      },
       "items": [
-        { "ar": "العزيمة", "en": "The Will (El-Azeema)", "v": "1939" },
-        { "ar": "أيامنا الحلوة", "en": "Our Beautiful Days", "v": "1955" },
-        { "ar": "الحرام", "en": "The Sin (Al-Haram)", "v": "1965" },
-        { "ar": "الكرنك", "en": "Karnak", "v": "1975" }
+        {
+          "ar": "العزيمة",
+          "en": "The Will (El-Azeema)",
+          "v": "1939"
+        },
+        {
+          "ar": "أيامنا الحلوة",
+          "en": "Our Beautiful Days",
+          "v": "1955"
+        },
+        {
+          "ar": "الحرام",
+          "en": "The Sin (Al-Haram)",
+          "v": "1965"
+        },
+        {
+          "ar": "الكرنك",
+          "en": "Karnak",
+          "v": "1975"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "The Will (1939 film)", "ev": ["El-Azeema", "is a 1939 Egyptian film", "Kamal Selim"] },
-        { "wiki": "en", "title": "Our Best Days", "ev": ["Ayyamna al-Holwa", "1955", "Helmy Halim"] },
-        { "wiki": "en", "title": "The Sin (1965 film)", "ev": ["Al Haram", "1965", "Henry Barakat"] },
-        { "wiki": "en", "title": "Karnak (film)", "ev": ["Al-Karnak", "is a 1975 Egyptian", "Ali Badrakhan"] }
+        {
+          "wiki": "en",
+          "title": "The Will (1939 film)",
+          "ev": [
+            "El-Azeema",
+            "is a 1939 Egyptian film",
+            "Kamal Selim"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Our Best Days",
+          "ev": [
+            "Ayyamna al-Holwa",
+            "1955",
+            "Helmy Halim"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Sin (1965 film)",
+          "ev": [
+            "Al Haram",
+            "1965",
+            "Henry Barakat"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Karnak (film)",
+          "ev": [
+            "Al-Karnak",
+            "is a 1975 Egyptian",
+            "Ali Badrakhan"
+          ]
+        }
       ]
     },
     {
@@ -376,18 +977,70 @@
       "cat": "a-film",
       "d": 3,
       "type": "order",
-      "q": { "ar": "رتّب الأفلام دي المتاخدة عن روايات نجيب محفوظ من الأقدم للأحدث.", "en": "Put these films based on Naguib Mahfouz novels in order, oldest first." },
+      "q": {
+        "ar": "رتّب الأفلام دي المتاخدة عن روايات نجيب محفوظ من الأقدم للأحدث.",
+        "en": "Put these films based on Naguib Mahfouz novels in order, oldest first."
+      },
       "items": [
-        { "ar": "بداية ونهاية", "en": "The Beginning and the End", "v": "1960" },
-        { "ar": "اللص والكلاب", "en": "The Thief and the Dogs", "v": "1962" },
-        { "ar": "القاهرة 30", "en": "Cairo 30", "v": "1966" },
-        { "ar": "ثرثرة فوق النيل", "en": "Chitchat on the Nile", "v": "1971" }
+        {
+          "ar": "بداية ونهاية",
+          "en": "The Beginning and the End",
+          "v": "1960"
+        },
+        {
+          "ar": "اللص والكلاب",
+          "en": "The Thief and the Dogs",
+          "v": "1962"
+        },
+        {
+          "ar": "القاهرة 30",
+          "en": "Cairo 30",
+          "v": "1966"
+        },
+        {
+          "ar": "ثرثرة فوق النيل",
+          "en": "Chitchat on the Nile",
+          "v": "1971"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Salah Abu Seif", "ev": ["The Beginning and the End", "1960", "first adaptation of a novel", "Naguib Mahfouz"] },
-        { "wiki": "en", "title": "Chased by the Dogs", "ev": ["The Thief and the Dogs", "is a 1962 Egyptian film", "Naguib Mahfouz"] },
-        { "wiki": "en", "title": "Cairo 30", "ev": ["Cairo 30", "is a 1966 Egyptian", "Naguib Mahfouz"] },
-        { "wiki": "en", "title": "Chitchat on the Nile", "ev": ["Adrift on the Nile", "is a 1971 film based on", "Naguib Mahfouz"] }
+        {
+          "wiki": "en",
+          "title": "Salah Abu Seif",
+          "ev": [
+            "The Beginning and the End",
+            "1960",
+            "first adaptation of a novel",
+            "Naguib Mahfouz"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Chased by the Dogs",
+          "ev": [
+            "The Thief and the Dogs",
+            "is a 1962 Egyptian film",
+            "Naguib Mahfouz"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo 30",
+          "ev": [
+            "Cairo 30",
+            "is a 1966 Egyptian",
+            "Naguib Mahfouz"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Chitchat on the Nile",
+          "ev": [
+            "Adrift on the Nile",
+            "is a 1971 film based on",
+            "Naguib Mahfouz"
+          ]
+        }
       ]
     },
     {
@@ -395,18 +1048,65 @@
       "cat": "a-film",
       "d": 1,
       "type": "order",
-      "q": { "ar": "رتّب النجوم دول حسب سنة الميلاد، من الأكبر للأصغر.", "en": "Put these Egyptian stars in order of birth, earliest-born first." },
+      "q": {
+        "ar": "رتّب النجوم دول حسب سنة الميلاد، من الأكبر للأصغر.",
+        "en": "Put these Egyptian stars in order of birth, earliest-born first."
+      },
       "items": [
-        { "ar": "نجيب الريحاني", "en": "Naguib el-Rihani", "v": "1889" },
-        { "ar": "إسماعيل ياسين", "en": "Ismail Yassine", "v": "1912" },
-        { "ar": "فاتن حمامة", "en": "Faten Hamama", "v": "1931" },
-        { "ar": "سعاد حسني", "en": "Soad Hosny", "v": "1943" }
+        {
+          "ar": "نجيب الريحاني",
+          "en": "Naguib el-Rihani",
+          "v": "1889"
+        },
+        {
+          "ar": "إسماعيل ياسين",
+          "en": "Ismail Yassine",
+          "v": "1912"
+        },
+        {
+          "ar": "فاتن حمامة",
+          "en": "Faten Hamama",
+          "v": "1931"
+        },
+        {
+          "ar": "سعاد حسني",
+          "en": "Soad Hosny",
+          "v": "1943"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Naguib el-Rihani", "ev": ["Naguib el-Rihani", "January 21, 1889"] },
-        { "wiki": "en", "title": "Ismail Yassine", "ev": ["Ismail Yassine", "15 September 1912"] },
-        { "wiki": "en", "title": "Faten Hamama", "ev": ["Faten Ahmed Hamama", "27 May 1931"] },
-        { "wiki": "en", "title": "Soad Hosny", "ev": ["Soad Mohammad Kamal Hosny", "26 January 1943"] }
+        {
+          "wiki": "en",
+          "title": "Naguib el-Rihani",
+          "ev": [
+            "Naguib el-Rihani",
+            "January 21, 1889"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail Yassine",
+          "ev": [
+            "Ismail Yassine",
+            "15 September 1912"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Faten Hamama",
+          "ev": [
+            "Faten Ahmed Hamama",
+            "27 May 1931"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Soad Hosny",
+          "ev": [
+            "Soad Mohammad Kamal Hosny",
+            "26 January 1943"
+          ]
+        }
       ]
     },
     {
@@ -414,18 +1114,69 @@
       "cat": "a-film",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الأفلام دي حسب سنة العرض، من الأقدم للأحدث.", "en": "Put these Egyptian films in order of release, oldest first." },
+      "q": {
+        "ar": "رتّب الأفلام دي حسب سنة العرض، من الأقدم للأحدث.",
+        "en": "Put these Egyptian films in order of release, oldest first."
+      },
       "items": [
-        { "ar": "سلامة في خير", "en": "Salama Is Okay", "v": "1937" },
-        { "ar": "صراع في الميناء", "en": "Struggle in the Pier", "v": "1956" },
-        { "ar": "الأيدي الناعمة", "en": "Soft Hands", "v": "1963" },
-        { "ar": "زوجة رجل مهم", "en": "The Wife of an Important Man", "v": "1988" }
+        {
+          "ar": "سلامة في خير",
+          "en": "Salama Is Okay",
+          "v": "1937"
+        },
+        {
+          "ar": "صراع في الميناء",
+          "en": "Struggle in the Pier",
+          "v": "1956"
+        },
+        {
+          "ar": "الأيدي الناعمة",
+          "en": "Soft Hands",
+          "v": "1963"
+        },
+        {
+          "ar": "زوجة رجل مهم",
+          "en": "The Wife of an Important Man",
+          "v": "1988"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Salama Is Safe", "ev": ["Salama Is Okay", "is a 1937 comedy film", "Naguib el-Rihani"] },
-        { "wiki": "en", "title": "Dark Waters (1956 film)", "ev": ["Struggle in the Pier", "1956", "Youssef Chahine"] },
-        { "wiki": "en", "title": "Soft Hands (film)", "ev": ["Soft Hands", "1963", "Mahmoud Zulfikar"] },
-        { "wiki": "en", "title": "The Wife of an Important Man", "ev": ["is a 1988 Egyptian", "directed by", "Mohamed Khan"] }
+        {
+          "wiki": "en",
+          "title": "Salama Is Safe",
+          "ev": [
+            "Salama Is Okay",
+            "is a 1937 comedy film",
+            "Naguib el-Rihani"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dark Waters (1956 film)",
+          "ev": [
+            "Struggle in the Pier",
+            "1956",
+            "Youssef Chahine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Soft Hands (film)",
+          "ev": [
+            "Soft Hands",
+            "1963",
+            "Mahmoud Zulfikar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Wife of an Important Man",
+          "ev": [
+            "is a 1988 Egyptian",
+            "directed by",
+            "Mohamed Khan"
+          ]
+        }
       ]
     },
     {
@@ -433,39 +1184,71 @@
       "cat": "a-film",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "تلاتة من الأفلام دي من إخراج يوسف شاهين. أنهي واحد لأ؟", "en": "Three of these films were directed by Youssef Chahine. Which one was not?" },
-      "a": { "ar": "الزوجة الثانية", "en": "The Second Wife" },
+      "q": {
+        "ar": "تلاتة من الأفلام دي من إخراج يوسف شاهين. أنهي واحد لأ؟",
+        "en": "Three of these films were directed by Youssef Chahine. Which one was not?"
+      },
+      "a": {
+        "ar": "الزوجة الثانية",
+        "en": "The Second Wife"
+      },
       "x": [
-        { "ar": "الناصر صلاح الدين", "en": "Saladin the Victorious" },
-        { "ar": "العصفور", "en": "The Sparrow" },
-        { "ar": "عودة الابن الضال", "en": "The Return of the Prodigal Son" }
+        {
+          "ar": "الناصر صلاح الدين",
+          "en": "Saladin the Victorious"
+        },
+        {
+          "ar": "العصفور",
+          "en": "The Sparrow"
+        },
+        {
+          "ar": "عودة الابن الضال",
+          "en": "The Return of the Prodigal Son"
+        }
       ],
-      "why": { "ar": "«الزوجة الثانية» (1967) من إخراج صلاح أبو سيف، والباقي ليوسف شاهين.", "en": "The Second Wife (1967) was directed by Salah Abu Seif; the others are Chahine's." },
+      "why": {
+        "ar": "«الزوجة الثانية» (1967) من إخراج صلاح أبو سيف، والباقي ليوسف شاهين.",
+        "en": "The Second Wife (1967) was directed by Salah Abu Seif; the others are Chahine's."
+      },
       "src": [
-        { "wiki": "en", "title": "The Second Wife (1967 film)", "ev": ["El Zawga El Thania", "is a 1967 Egyptian", "directed by", "Salah Abu Seif"] },
-        { "wiki": "en", "title": "Saladin the Victorious", "ev": ["Saladin the Victorious", "epic film", "directed by", "Youssef Chahine"] },
-        { "wiki": "en", "title": "The Sparrow (1972 film)", "ev": ["The Sparrow", "is a 1972 film directed by", "Youssef Chahine"] },
-        { "wiki": "en", "title": "The Return of the Prodigal Son (1976 film)", "ev": ["The Return of the Prodigal Son", "is a 1976 Egyptian", "Youssef Chahine"] }
-      ]
-    },
-    {
-      "id": "a-film-1-032",
-      "cat": "a-film",
-      "d": 3,
-      "type": "odd",
-      "q": { "ar": "تلاتة من الأفلام دي عن قصص لإحسان عبد القدوس. أنهي واحد لأ؟", "en": "Three of these films come from stories by Ihsan Abdel Quddous. Which one does not?" },
-      "a": { "ar": "الحرام", "en": "The Sin (Al-Haram)" },
-      "x": [
-        { "ar": "لا أنام", "en": "Sleepless (La Anam)" },
-        { "ar": "في بيتنا رجل", "en": "There Is a Man in Our House" },
-        { "ar": "إمبراطورية ميم", "en": "Empire M" }
-      ],
-      "why": { "ar": "«الحرام» عن رواية ليوسف إدريس، والتلاتة التانيين عن إحسان عبد القدوس.", "en": "The Sin is from a Yusuf Idris novel; the other three are from Ihsan Abdel Quddous." },
-      "src": [
-        { "wiki": "en", "title": "The Sin (1965 film)", "ev": ["Al Haram", "based on a novel", "Yusuf Idris"] },
-        { "wiki": "en", "title": "Sleepless (1957 film)", "ev": ["Sleepless", "story Ihsan Abdel Quddous"] },
-        { "wiki": "en", "title": "A Man in Our House", "ev": ["1961", "novel of the same name", "Ihsan Abdel Quddous"] },
-        { "wiki": "en", "title": "Empire M", "ev": ["Empire M", "writer Ihsan Abd al-Qudus"] }
+        {
+          "wiki": "en",
+          "title": "The Second Wife (1967 film)",
+          "ev": [
+            "El Zawga El Thania",
+            "is a 1967 Egyptian",
+            "directed by",
+            "Salah Abu Seif"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saladin the Victorious",
+          "ev": [
+            "Saladin the Victorious",
+            "epic film",
+            "directed by",
+            "Youssef Chahine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Sparrow (1972 film)",
+          "ev": [
+            "The Sparrow",
+            "is a 1972 film directed by",
+            "Youssef Chahine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Return of the Prodigal Son (1976 film)",
+          "ev": [
+            "The Return of the Prodigal Son",
+            "is a 1976 Egyptian",
+            "Youssef Chahine"
+          ]
+        }
       ]
     },
     {
@@ -473,19 +1256,66 @@
       "cat": "a-film",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "تلاتة من النجمات دول كانوا راقصات شرقي مشهورين. مين اللي لأ؟", "en": "Three of these Egyptian film stars were famous belly dancers. Which one was not?" },
-      "a": { "ar": "ماجدة", "en": "Magda" },
+      "q": {
+        "ar": "تلاتة من النجمات دول كانوا راقصات شرقي مشهورين. مين اللي لأ؟",
+        "en": "Three of these Egyptian film stars were famous belly dancers. Which one was not?"
+      },
+      "a": {
+        "ar": "ماجدة",
+        "en": "Magda"
+      },
       "x": [
-        { "ar": "تحية كاريوكا", "en": "Taheyya Kariokka" },
-        { "ar": "سامية جمال", "en": "Samia Gamal" },
-        { "ar": "نعيمة عاكف", "en": "Naima Akef" }
+        {
+          "ar": "تحية كاريوكا",
+          "en": "Taheyya Kariokka"
+        },
+        {
+          "ar": "سامية جمال",
+          "en": "Samia Gamal"
+        },
+        {
+          "ar": "نعيمة عاكف",
+          "en": "Naima Akef"
+        }
       ],
-      "why": { "ar": "ماجدة ممثلة ومنتجة، والتلاتة التانيين راقصات شرقي وممثلات.", "en": "Magda was an actress and producer; the other three were belly dancers as well as actresses." },
+      "why": {
+        "ar": "ماجدة ممثلة ومنتجة، والتلاتة التانيين راقصات شرقي وممثلات.",
+        "en": "Magda was an actress and producer; the other three were belly dancers as well as actresses."
+      },
       "src": [
-        { "wiki": "en", "title": "Magda (actress)", "ev": ["Magda el-Sabbahi", "Egyptian film actress and producer"] },
-        { "wiki": "en", "title": "Taheyya Kariokka", "ev": ["Egyptian belly dancer and actress", "Taheyya Kariokka"] },
-        { "wiki": "en", "title": "Samia Gamal", "ev": ["Egyptian belly dancer and actress", "Samia Gamal"] },
-        { "wiki": "en", "title": "Naima Akef", "ev": ["Naima Akef", "Egyptian", "belly dancer"] }
+        {
+          "wiki": "en",
+          "title": "Magda (actress)",
+          "ev": [
+            "Magda el-Sabbahi",
+            "Egyptian film actress and producer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taheyya Kariokka",
+          "ev": [
+            "Egyptian belly dancer and actress",
+            "Taheyya Kariokka"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Samia Gamal",
+          "ev": [
+            "Egyptian belly dancer and actress",
+            "Samia Gamal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Naima Akef",
+          "ev": [
+            "Naima Akef",
+            "Egyptian",
+            "belly dancer"
+          ]
+        }
       ]
     },
     {
@@ -493,19 +1323,67 @@
       "cat": "a-film",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "تلاتة منهم نجوم كوميديا، وواحد اشتهر بأدوار الشر. مين هو؟", "en": "Three of these were comedy stars and one was famous for playing villains. Which one?" },
-      "a": { "ar": "محمود المليجي", "en": "Mahmoud el-Meliguy" },
+      "q": {
+        "ar": "تلاتة منهم نجوم كوميديا، وواحد اشتهر بأدوار الشر. مين هو؟",
+        "en": "Three of these were comedy stars and one was famous for playing villains. Which one?"
+      },
+      "a": {
+        "ar": "محمود المليجي",
+        "en": "Mahmoud el-Meliguy"
+      },
       "x": [
-        { "ar": "فؤاد المهندس", "en": "Fouad el-Mohandes" },
-        { "ar": "زينات صدقي", "en": "Zeinat Sedki" },
-        { "ar": "ماري منيب", "en": "Mary Mounib" }
+        {
+          "ar": "فؤاد المهندس",
+          "en": "Fouad el-Mohandes"
+        },
+        {
+          "ar": "زينات صدقي",
+          "en": "Zeinat Sedki"
+        },
+        {
+          "ar": "ماري منيب",
+          "en": "Mary Mounib"
+        }
       ],
-      "why": { "ar": "المليجي اشتهر بأدوار الشرير، والتلاتة التانيين من نجوم الكوميديا.", "en": "El-Meliguy was famous for his villain roles; the other three were comedy stars." },
+      "why": {
+        "ar": "المليجي اشتهر بأدوار الشرير، والتلاتة التانيين من نجوم الكوميديا.",
+        "en": "El-Meliguy was famous for his villain roles; the other three were comedy stars."
+      },
       "src": [
-        { "wiki": "en", "title": "Mahmoud el-Meliguy", "ev": ["Meligy", "famous for his evil", "villain"] },
-        { "wiki": "en", "title": "Fouad el-Mohandes", "ev": ["Fouad El Mohandes", "comedian", "comedy roles"] },
-        { "wiki": "en", "title": "Zeinat Sedki", "ev": ["Zeinat Sedki", "Egyptian actress and comedian"] },
-        { "wiki": "en", "title": "Mary Mounib", "ev": ["Mary Mounib", "funniest mother-in-law"] }
+        {
+          "wiki": "en",
+          "title": "Mahmoud el-Meliguy",
+          "ev": [
+            "Meligy",
+            "famous for his evil",
+            "villain"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fouad el-Mohandes",
+          "ev": [
+            "Fouad El Mohandes",
+            "comedian",
+            "comedy roles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Zeinat Sedki",
+          "ev": [
+            "Zeinat Sedki",
+            "Egyptian actress and comedian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mary Mounib",
+          "ev": [
+            "Mary Mounib",
+            "funniest mother-in-law"
+          ]
+        }
       ]
     },
     {
@@ -514,22 +1392,81 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "كنت بتكلم خمس لغات، وكنت في وقت من الأوقات من أحسن لعيبة البريدج في العالم.", "en": "I spoke five languages and at one time ranked among the world's top bridge players." },
-        { "ar": "اتولدت في إسكندرية سنة 1932 واسمي الأصلي ميشيل شلهوب.", "en": "I was born in Alexandria in 1932 as Michel Chalhoub." },
-        { "ar": "أول أفلامي «صراع في الوادي» سنة 1954 قدام فاتن حمامة ومن إخراج يوسف شاهين.", "en": "My first film was Youssef Chahine's \"The Blazing Sun\" (1954), opposite Faten Hamama." },
-        { "ar": "لعبت الشريف علي في «لورانس العرب» ودور البطولة في «دكتور جيفاغو».", "en": "I played Sherif Ali in \"Lawrence of Arabia\" and the title role in \"Doctor Zhivago\"." }
+        {
+          "ar": "كنت بتكلم خمس لغات، وكنت في وقت من الأوقات من أحسن لعيبة البريدج في العالم.",
+          "en": "I spoke five languages and at one time ranked among the world's top bridge players."
+        },
+        {
+          "ar": "اتولدت في إسكندرية سنة 1932 واسمي الأصلي ميشيل شلهوب.",
+          "en": "I was born in Alexandria in 1932 as Michel Chalhoub."
+        },
+        {
+          "ar": "أول أفلامي «صراع في الوادي» سنة 1954 قدام فاتن حمامة ومن إخراج يوسف شاهين.",
+          "en": "My first film was Youssef Chahine's \"The Blazing Sun\" (1954), opposite Faten Hamama."
+        },
+        {
+          "ar": "لعبت الشريف علي في «لورانس العرب» ودور البطولة في «دكتور جيفاغو».",
+          "en": "I played Sherif Ali in \"Lawrence of Arabia\" and the title role in \"Doctor Zhivago\"."
+        }
       ],
-      "a": { "ar": "عمر الشريف", "en": "Omar Sharif" },
+      "a": {
+        "ar": "عمر الشريف",
+        "en": "Omar Sharif"
+      },
       "x": [
-        { "ar": "أحمد رمزي", "en": "Ahmed Ramzy" },
-        { "ar": "شكري سرحان", "en": "Shoukry Sarhan" },
-        { "ar": "كمال الشناوي", "en": "Kamal el-Shennawi" }
+        {
+          "ar": "أحمد رمزي",
+          "en": "Ahmed Ramzy"
+        },
+        {
+          "ar": "شكري سرحان",
+          "en": "Shoukry Sarhan"
+        },
+        {
+          "ar": "كمال الشناوي",
+          "en": "Kamal el-Shennawi"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Omar Sharif", "ev": ["Sharif spoke five languages", "ranked among the world's top", "contract bridge"] },
-        { "wiki": "en", "title": "Omar Sharif", "ev": ["birth name Michel Yusef Dimitri Chalhoub", "1932", "birth place Alexandria"] },
-        { "wiki": "en", "title": "The Blazing Sun (1954 film)", "ev": ["is a 1954 Egyptian", "Youssef Chahine", "Omar Sharif", "in his film debut", "Faten Hamama"] },
-        { "wiki": "en", "title": "Omar Sharif", "ev": ["Sherif Ali", "Lawrence of Arabia", "title role", "Doctor Zhivago"] }
+        {
+          "wiki": "en",
+          "title": "Omar Sharif",
+          "ev": [
+            "Sharif spoke five languages",
+            "ranked among the world's top",
+            "contract bridge"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Omar Sharif",
+          "ev": [
+            "birth name Michel Yusef Dimitri Chalhoub",
+            "1932",
+            "birth place Alexandria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Blazing Sun (1954 film)",
+          "ev": [
+            "is a 1954 Egyptian",
+            "Youssef Chahine",
+            "Omar Sharif",
+            "in his film debut",
+            "Faten Hamama"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Omar Sharif",
+          "ev": [
+            "Sherif Ali",
+            "Lawrence of Arabia",
+            "title role",
+            "Doctor Zhivago"
+          ]
+        }
       ]
     },
     {
@@ -538,22 +1475,77 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "اتولدت في السويس سنة 1912، وأبويا كان صايغ.", "en": "I was born in Suez in 1912, the son of a jeweler." },
-        { "ar": "اشتهرت بالمونولوجات عشر سنين، من 1935 لـ1945.", "en": "I was famous for my comic monologues for ten years, from 1935 to 1945." },
-        { "ar": "أفلامي الكوميدية اتشبّهت بأفلام شارلي شابلن.", "en": "My slapstick comedy films have been compared to Charlie Chaplin's." },
-        { "ar": "اسمي في عناوين أفلامي: «... في الجيش»، «... في الأسطول»، «... في متحف الشمع».", "en": "My name is in my film titles: \"... in the Army\", \"... in the Navy\", \"... in the Wax Museum\"." }
+        {
+          "ar": "اتولدت في السويس سنة 1912، وأبويا كان صايغ.",
+          "en": "I was born in Suez in 1912, the son of a jeweler."
+        },
+        {
+          "ar": "اشتهرت بالمونولوجات عشر سنين، من 1935 لـ1945.",
+          "en": "I was famous for my comic monologues for ten years, from 1935 to 1945."
+        },
+        {
+          "ar": "أفلامي الكوميدية اتشبّهت بأفلام شارلي شابلن.",
+          "en": "My slapstick comedy films have been compared to Charlie Chaplin's."
+        },
+        {
+          "ar": "اسمي في عناوين أفلامي: «... في الجيش»، «... في الأسطول»، «... في متحف الشمع».",
+          "en": "My name is in my film titles: \"... in the Army\", \"... in the Navy\", \"... in the Wax Museum\"."
+        }
       ],
-      "a": { "ar": "إسماعيل ياسين", "en": "Ismail Yassine" },
+      "a": {
+        "ar": "إسماعيل ياسين",
+        "en": "Ismail Yassine"
+      },
       "x": [
-        { "ar": "عبد الفتاح القصري", "en": "Abdel Fattah El Kosary" },
-        { "ar": "حسن فايق", "en": "Hassan Fayek" },
-        { "ar": "عبد السلام النابلسي", "en": "Abdel Salam Al Nabulsy" }
+        {
+          "ar": "عبد الفتاح القصري",
+          "en": "Abdel Fattah El Kosary"
+        },
+        {
+          "ar": "حسن فايق",
+          "en": "Hassan Fayek"
+        },
+        {
+          "ar": "عبد السلام النابلسي",
+          "en": "Abdel Salam Al Nabulsy"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Ismail Yassine", "ev": ["September 15, 1912", "prosperous jeweler", "Suez"] },
-        { "wiki": "en", "title": "Ismail Yassine", "ev": ["monologue", "from 1935 to 1945"] },
-        { "wiki": "en", "title": "Ismail Yassine", "ev": ["slapstick", "comedy films", "Charlie Chaplin"] },
-        { "wiki": "en", "title": "Ismail Yassine", "ev": ["Wax Museum", "Ismail Yassine in the Army", "Ismail Yassine in the Navy"] }
+        {
+          "wiki": "en",
+          "title": "Ismail Yassine",
+          "ev": [
+            "September 15, 1912",
+            "prosperous jeweler",
+            "Suez"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail Yassine",
+          "ev": [
+            "monologue",
+            "from 1935 to 1945"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail Yassine",
+          "ev": [
+            "slapstick",
+            "comedy films",
+            "Charlie Chaplin"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail Yassine",
+          "ev": [
+            "Wax Museum",
+            "Ismail Yassine in the Army",
+            "Ismail Yassine in the Navy"
+          ]
+        }
       ]
     },
     {
@@ -562,22 +1554,80 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "اسمي عند الولادة ليليان، واتولدت في القاهرة سنة 1918.", "en": "I was named Lilian at birth, in Cairo in 1918." },
-        { "ar": "أخويا هو الملحن والممثل منير مراد.", "en": "My brother was the composer and actor Mounir Mourad." },
-        { "ar": "سنة 1945 عملت «ليلى بنت الفقراء» مع أنور وجدي واتجوزنا بعدها.", "en": "In 1945 I made \"Layla Bint al-Fuqara\" with Anwar Wagdi, and we married soon after." },
-        { "ar": "مطربة وممثلة، ومن أشهر أفلامي «غزل البنات» مع نجيب الريحاني.", "en": "I am a singer and actress; my best-known film is \"Ghazal al-Banat\", with Naguib el-Rihani." }
+        {
+          "ar": "اسمي عند الولادة ليليان، واتولدت في القاهرة سنة 1918.",
+          "en": "I was named Lilian at birth, in Cairo in 1918."
+        },
+        {
+          "ar": "أخويا هو الملحن والممثل منير مراد.",
+          "en": "My brother was the composer and actor Mounir Mourad."
+        },
+        {
+          "ar": "سنة 1945 عملت «ليلى بنت الفقراء» مع أنور وجدي واتجوزنا بعدها.",
+          "en": "In 1945 I made \"Layla Bint al-Fuqara\" with Anwar Wagdi, and we married soon after."
+        },
+        {
+          "ar": "مطربة وممثلة، ومن أشهر أفلامي «غزل البنات» مع نجيب الريحاني.",
+          "en": "I am a singer and actress; my best-known film is \"Ghazal al-Banat\", with Naguib el-Rihani."
+        }
       ],
-      "a": { "ar": "ليلى مراد", "en": "Leila Mourad" },
+      "a": {
+        "ar": "ليلى مراد",
+        "en": "Leila Mourad"
+      },
       "x": [
-        { "ar": "صباح", "en": "Sabah" },
-        { "ar": "أسمهان", "en": "Asmahan" },
-        { "ar": "نور الهدى", "en": "Nour Al Hoda" }
+        {
+          "ar": "صباح",
+          "en": "Sabah"
+        },
+        {
+          "ar": "أسمهان",
+          "en": "Asmahan"
+        },
+        {
+          "ar": "نور الهدى",
+          "en": "Nour Al Hoda"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Laila Mourad", "ev": ["February 17, 1918", "singer and", "actress", "Born Lilian Zaki Ibrahim Mourad", "Cairo"] },
-        { "wiki": "en", "title": "Laila Mourad", "ev": ["Mounir Mourad", "was an actor and composer"] },
-        { "wiki": "en", "title": "Laila Mourad", "ev": ["In 1945", "Layla Bint al-Fuqara", "Anwar Wagdi", "whom she married shortly after"] },
-        { "wiki": "en", "title": "Laila Mourad", "ev": ["the most outstanding", "Ghazel el-Banat", "Nagib al-Rihani"] }
+        {
+          "wiki": "en",
+          "title": "Laila Mourad",
+          "ev": [
+            "February 17, 1918",
+            "singer and",
+            "actress",
+            "Born Lilian Zaki Ibrahim Mourad",
+            "Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Laila Mourad",
+          "ev": [
+            "Mounir Mourad",
+            "was an actor and composer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Laila Mourad",
+          "ev": [
+            "In 1945",
+            "Layla Bint al-Fuqara",
+            "Anwar Wagdi",
+            "whom she married shortly after"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Laila Mourad",
+          "ev": [
+            "the most outstanding",
+            "Ghazel el-Banat",
+            "Nagib al-Rihani"
+          ]
+        }
       ]
     },
     {
@@ -586,22 +1636,81 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "أمي إيطالية اسمها تيريزا، وأبويا مصري.", "en": "My mother was an Italian named Teresa; my father was Egyptian." },
-        { "ar": "اتعلمت في مدرسة سان مارك في إسكندرية.", "en": "I went to school at Collège Saint Marc in Alexandria." },
-        { "ar": "اتولدت في الشرقية سنة 1926 لعيلة من أشهر عائلات مصر.", "en": "I was born in Sharqia in 1926 into one of Egypt's best-known families." },
-        { "ar": "ممثل، واتجوزت تحية كاريوكا وسامية جمال وصباح.", "en": "I am an actor, and I married Taheyya Kariokka, Samia Gamal and Sabah." }
+        {
+          "ar": "أمي إيطالية اسمها تيريزا، وأبويا مصري.",
+          "en": "My mother was an Italian named Teresa; my father was Egyptian."
+        },
+        {
+          "ar": "اتعلمت في مدرسة سان مارك في إسكندرية.",
+          "en": "I went to school at Collège Saint Marc in Alexandria."
+        },
+        {
+          "ar": "اتولدت في الشرقية سنة 1926 لعيلة من أشهر عائلات مصر.",
+          "en": "I was born in Sharqia in 1926 into one of Egypt's best-known families."
+        },
+        {
+          "ar": "ممثل، واتجوزت تحية كاريوكا وسامية جمال وصباح.",
+          "en": "I am an actor, and I married Taheyya Kariokka, Samia Gamal and Sabah."
+        }
       ],
-      "a": { "ar": "رشدي أباظة", "en": "Rushdy Abaza" },
+      "a": {
+        "ar": "رشدي أباظة",
+        "en": "Rushdy Abaza"
+      },
       "x": [
-        { "ar": "عماد حمدي", "en": "Emad Hamdy" },
-        { "ar": "صلاح ذو الفقار", "en": "Salah Zulfikar" },
-        { "ar": "يحيى شاهين", "en": "Yehia Chahine" }
+        {
+          "ar": "عماد حمدي",
+          "en": "Emad Hamdy"
+        },
+        {
+          "ar": "صلاح ذو الفقار",
+          "en": "Salah Zulfikar"
+        },
+        {
+          "ar": "يحيى شاهين",
+          "en": "Yehia Chahine"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Rushdy Abaza", "ev": ["Rushdy Abaza was born in", "Sharqia", "Italian", "mother, Teresa Luigi", "most well-known families"] },
-        { "wiki": "en", "title": "Rushdy Abaza", "ev": ["attended school at", "Collège Saint Marc", "Alexandria"] },
-        { "wiki": "en", "title": "Rushdy Abaza", "ev": ["Rushdy Saeed Baghdadi Abaza", "3 August 1926", "film and television actor"] },
-        { "wiki": "en", "title": "Rushdy Abaza", "ev": ["Marriages", "Tahiya Karioka", "Samia Gamal", "Sabah"] }
+        {
+          "wiki": "en",
+          "title": "Rushdy Abaza",
+          "ev": [
+            "Rushdy Abaza was born in",
+            "Sharqia",
+            "Italian",
+            "mother, Teresa Luigi",
+            "most well-known families"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rushdy Abaza",
+          "ev": [
+            "attended school at",
+            "Collège Saint Marc",
+            "Alexandria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rushdy Abaza",
+          "ev": [
+            "Rushdy Saeed Baghdadi Abaza",
+            "3 August 1926",
+            "film and television actor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rushdy Abaza",
+          "ev": [
+            "Marriages",
+            "Tahiya Karioka",
+            "Samia Gamal",
+            "Sabah"
+          ]
+        }
       ]
     },
     {
@@ -609,44 +1718,127 @@
       "cat": "a-film",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم فيلم المخرج حسين كمال بتاع سنة 1971: «ثرثرة فوق ___»", "en": "Finish the title of Hussein Kamal's 1971 film: \"Chitchat on the ___\"" },
-      "a": { "ar": "النيل", "en": "Nile" },
+      "q": {
+        "ar": "كمّل اسم فيلم المخرج حسين كمال بتاع سنة 1971: «ثرثرة فوق ___»",
+        "en": "Finish the title of Hussein Kamal's 1971 film: \"Chitchat on the ___\""
+      },
+      "a": {
+        "ar": "النيل",
+        "en": "Nile"
+      },
       "x": [
-        { "ar": "السطوح", "en": "Roof" },
-        { "ar": "الكوبري", "en": "Bridge" },
-        { "ar": "الشاطئ", "en": "Beach" }
+        {
+          "ar": "السطوح",
+          "en": "Roof"
+        },
+        {
+          "ar": "الكوبري",
+          "en": "Bridge"
+        },
+        {
+          "ar": "الشاطئ",
+          "en": "Beach"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Chitchat on the Nile", "ev": ["Chitchat on the Nile", "is a 1971 film based on", "directed by", "Hussein Kamal"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chitchat on the Nile",
+          "ev": [
+            "Chitchat on the Nile",
+            "is a 1971 film based on",
+            "directed by",
+            "Hussein Kamal"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-040",
       "cat": "a-film",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم فيلم هنري بركات بتاع سنة 1961: «في بيتنا ___»", "en": "Finish the title of Henry Barakat's 1961 film: \"There Is a ___ in Our House\"" },
-      "a": { "ar": "رجل", "en": "Man" },
+      "q": {
+        "ar": "كمّل اسم فيلم هنري بركات بتاع سنة 1961: «في بيتنا ___»",
+        "en": "Finish the title of Henry Barakat's 1961 film: \"There Is a ___ in Our House\""
+      },
+      "a": {
+        "ar": "رجل",
+        "en": "Man"
+      },
       "x": [
-        { "ar": "ضيف", "en": "Guest" },
-        { "ar": "غريب", "en": "Stranger" },
-        { "ar": "جاسوس", "en": "Spy" }
+        {
+          "ar": "ضيف",
+          "en": "Guest"
+        },
+        {
+          "ar": "غريب",
+          "en": "Stranger"
+        },
+        {
+          "ar": "جاسوس",
+          "en": "Spy"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "A Man in Our House", "ev": ["There Is a Man in Our House", "is a 1961 Egyptian", "directed by", "Henry Barakat"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "A Man in Our House",
+          "ev": [
+            "There Is a Man in Our House",
+            "is a 1961 Egyptian",
+            "directed by",
+            "Henry Barakat"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-041",
       "cat": "a-film",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم فيلم 1957 عن حب علي ابن الجنايني والأميرة إنجي: «رد ___»", "en": "Finish the title of the 1957 film about Ali, the gardener's son, and Princess Engy: \"Return My ___\"" },
-      "a": { "ar": "قلبي", "en": "Heart" },
+      "q": {
+        "ar": "كمّل اسم فيلم 1957 عن حب علي ابن الجنايني والأميرة إنجي: «رد ___»",
+        "en": "Finish the title of the 1957 film about Ali, the gardener's son, and Princess Engy: \"Return My ___\""
+      },
+      "a": {
+        "ar": "قلبي",
+        "en": "Heart"
+      },
       "x": [
-        { "ar": "روحي", "en": "Soul" },
-        { "ar": "حبي", "en": "Love" },
-        { "ar": "عمري", "en": "Life" }
+        {
+          "ar": "روحي",
+          "en": "Soul"
+        },
+        {
+          "ar": "حبي",
+          "en": "Love"
+        },
+        {
+          "ar": "عمري",
+          "en": "Life"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Return My Heart", "ev": ["Return My Heart", "is a 1957", "Ezz El-Dine Zulficar"] },
-        { "wiki": "en", "title": "Return My Heart", "ev": ["son of a gardener", "named Ali", "princess named Engy"] }
+        {
+          "wiki": "en",
+          "title": "Return My Heart",
+          "ev": [
+            "Return My Heart",
+            "is a 1957",
+            "Ezz El-Dine Zulficar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Return My Heart",
+          "ev": [
+            "son of a gardener",
+            "named Ali",
+            "princess named Engy"
+          ]
+        }
       ]
     },
     {
@@ -654,14 +1846,40 @@
       "cat": "a-film",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل اسم الفيلم الكوميدي بتاع سنة 1966 للمخرج فطين عبد الوهاب: «مراتي مدير ___»", "en": "Finish the title of Fatin Abdel Wahab's 1966 comedy: \"My Wife, the Director ___\"" },
-      "a": { "ar": "عام", "en": "General" },
+      "q": {
+        "ar": "كمّل اسم الفيلم الكوميدي بتاع سنة 1966 للمخرج فطين عبد الوهاب: «مراتي مدير ___»",
+        "en": "Finish the title of Fatin Abdel Wahab's 1966 comedy: \"My Wife, the Director ___\""
+      },
+      "a": {
+        "ar": "عام",
+        "en": "General"
+      },
       "x": [
-        { "ar": "بنك", "en": "of the Bank" },
-        { "ar": "مدرسة", "en": "of the School" },
-        { "ar": "مصنع", "en": "of the Factory" }
+        {
+          "ar": "بنك",
+          "en": "of the Bank"
+        },
+        {
+          "ar": "مدرسة",
+          "en": "of the School"
+        },
+        {
+          "ar": "مصنع",
+          "en": "of the Factory"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "My Wife, the Director General", "ev": ["My Wife, the Director General", "is a 1966 Egyptian", "comedy film", "Fatin Abdel Wahab"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "My Wife, the Director General",
+          "ev": [
+            "My Wife, the Director General",
+            "is a 1966 Egyptian",
+            "comedy film",
+            "Fatin Abdel Wahab"
+          ]
+        }
+      ]
     },
     {
       "id": "a-film-1-043",
@@ -669,29 +1887,39 @@
       "d": 1,
       "type": "emoji",
       "emoji": "👄🐇",
-      "q": { "ar": "أنهي فيلم مصري من سنة 1977 ده؟", "en": "Which 1977 Egyptian film do these emoji spell?" },
-      "a": { "ar": "أفواه وأرانب", "en": "Mouths and Rabbits" },
+      "q": {
+        "ar": "أنهي فيلم مصري من سنة 1977 ده؟",
+        "en": "Which 1977 Egyptian film do these emoji spell?"
+      },
+      "a": {
+        "ar": "أفواه وأرانب",
+        "en": "Mouths and Rabbits"
+      },
       "x": [
-        { "ar": "الأيدي الناعمة", "en": "Soft Hands" },
-        { "ar": "لا أنام", "en": "Sleepless" },
-        { "ar": "شيء من الخوف", "en": "A Taste of Fear" }
+        {
+          "ar": "الأيدي الناعمة",
+          "en": "Soft Hands"
+        },
+        {
+          "ar": "لا أنام",
+          "en": "Sleepless"
+        },
+        {
+          "ar": "شيء من الخوف",
+          "en": "A Taste of Fear"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Mouths and Rabbits", "ev": ["Mouths and Rabbits", "released in 1977", "Henry Barakat"] }]
-    },
-    {
-      "id": "a-film-1-044",
-      "cat": "a-film",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "🦹🐕🐕",
-      "q": { "ar": "أنهي فيلم مصري من سنة 1962 ده؟", "en": "Which 1962 Egyptian film is this?" },
-      "a": { "ar": "اللص والكلاب", "en": "The Thief and the Dogs" },
-      "x": [
-        { "ar": "الوحش", "en": "The Monster" },
-        { "ar": "العصفور", "en": "The Sparrow" },
-        { "ar": "الأرض", "en": "The Land" }
-      ],
-      "src": [{ "wiki": "en", "title": "Chased by the Dogs", "ev": ["The Thief and the Dogs", "is a 1962 Egyptian film", "Kamal El Sheikh", "Naguib Mahfouz"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mouths and Rabbits",
+          "ev": [
+            "Mouths and Rabbits",
+            "released in 1977",
+            "Henry Barakat"
+          ]
+        }
+      ]
     }
   ]
 }

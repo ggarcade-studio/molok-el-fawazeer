@@ -7,57 +7,158 @@
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «ابن الوز ___»", "en": "Finish the Egyptian proverb: \"The goose's son is a ___\"" },
-      "a": { "ar": "عوّام", "en": "swimmer" },
+      "q": {
+        "ar": "كمّل المثل: «ابن الوز ___»",
+        "en": "Finish the Egyptian proverb: \"The goose's son is a ___\""
+      },
+      "a": {
+        "ar": "عوّام",
+        "en": "swimmer"
+      },
       "x": [
-        { "ar": "طيّار", "en": "flyer" },
-        { "ar": "صيّاد", "en": "hunter" },
-        { "ar": "عدّاء", "en": "runner" }
+        {
+          "ar": "طيّار",
+          "en": "flyer"
+        },
+        {
+          "ar": "صيّاد",
+          "en": "hunter"
+        },
+        {
+          "ar": "عدّاء",
+          "en": "runner"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["ابن الوز", "عوام"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ابن الوز",
+            "عوام"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-002",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «القرش الأبيض ينفع في اليوم ___»", "en": "Finish the Egyptian proverb: \"The white piastre comes in handy on the ___ day\"" },
-      "a": { "ar": "الأسود", "en": "black" },
+      "q": {
+        "ar": "كمّل المثل: «القرش الأبيض ينفع في اليوم ___»",
+        "en": "Finish the Egyptian proverb: \"The white piastre comes in handy on the ___ day\""
+      },
+      "a": {
+        "ar": "الأسود",
+        "en": "black"
+      },
       "x": [
-        { "ar": "الأحمر", "en": "red" },
-        { "ar": "الأخضر", "en": "green" },
-        { "ar": "الأصفر", "en": "yellow" }
+        {
+          "ar": "الأحمر",
+          "en": "red"
+        },
+        {
+          "ar": "الأخضر",
+          "en": "green"
+        },
+        {
+          "ar": "الأصفر",
+          "en": "yellow"
+        }
       ],
-      "note": { "ar": "يعني حوّش شوية من فلوسك لوقت الضيق.", "en": "Meaning: put some of your money aside for hard times." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["القرش الأبيض ينفع في اليوم الأسود", "ادخار", "لوقت الضيق"] }]
+      "note": {
+        "ar": "يعني حوّش شوية من فلوسك لوقت الضيق.",
+        "en": "Meaning: put some of your money aside for hard times."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "القرش الأبيض ينفع في اليوم الأسود",
+            "ادخار",
+            "لوقت الضيق"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-003",
       "cat": "a-proverbs",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "المثل «اللي اتلسع من الشوربة ينفخ في الزبادي» بيتقال على مين؟", "en": "The Egyptian proverb \"He who was scalded by the soup blows on the yogurt\" describes whom?" },
-      "a": { "ar": "اللي له خبرة سيئة فبقى يشك في كله", "en": "Someone made wary by a bad experience" },
+      "q": {
+        "ar": "المثل «اللي اتلسع من الشوربة ينفخ في الزبادي» بيتقال على مين؟",
+        "en": "The Egyptian proverb \"He who was scalded by the soup blows on the yogurt\" describes whom?"
+      },
+      "a": {
+        "ar": "اللي له خبرة سيئة فبقى يشك في كله",
+        "en": "Someone made wary by a bad experience"
+      },
       "x": [
-        { "ar": "اللي بياكل بسرعة ومش بيصبر", "en": "Someone who eats fast and can't wait" },
-        { "ar": "اللي بيحب الأكل ساقع", "en": "Someone who likes his food cold" },
-        { "ar": "اللي بيقلد غيره في كل حاجة", "en": "Someone who copies everyone else" }
+        {
+          "ar": "اللي بياكل بسرعة ومش بيصبر",
+          "en": "Someone who eats fast and can't wait"
+        },
+        {
+          "ar": "اللي بيحب الأكل ساقع",
+          "en": "Someone who likes his food cold"
+        },
+        {
+          "ar": "اللي بيقلد غيره في كل حاجة",
+          "en": "Someone who copies everyone else"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللى اتلسع من الشوربه", "ينفخ في الزبادي", "خبرة سيئة"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى اتلسع من الشوربه",
+            "ينفخ في الزبادي",
+            "خبرة سيئة"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-004",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «البعيد عن العين بعيد عن ___»", "en": "Finish the Egyptian proverb: \"Far from the eye, far from the ___\"" },
-      "a": { "ar": "القلب", "en": "heart" },
+      "q": {
+        "ar": "كمّل المثل: «البعيد عن العين بعيد عن ___»",
+        "en": "Finish the Egyptian proverb: \"Far from the eye, far from the ___\""
+      },
+      "a": {
+        "ar": "القلب",
+        "en": "heart"
+      },
       "x": [
-        { "ar": "الجيب", "en": "pocket" },
-        { "ar": "الودن", "en": "ear" },
-        { "ar": "البيت", "en": "house" }
+        {
+          "ar": "الجيب",
+          "en": "pocket"
+        },
+        {
+          "ar": "الودن",
+          "en": "ear"
+        },
+        {
+          "ar": "البيت",
+          "en": "house"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["البعيد عن العين", "بعيد عن القلب"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "البعيد عن العين",
+            "بعيد عن القلب"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-005",
@@ -65,114 +166,325 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🧱👂",
-      "q": { "ar": "أنهي مثل مصري ده؟", "en": "Which Egyptian proverb is this?" },
-      "a": { "ar": "الحيطان ليها ودان", "en": "The walls have ears" },
+      "q": {
+        "ar": "أنهي مثل مصري ده؟",
+        "en": "Which Egyptian proverb is this?"
+      },
+      "a": {
+        "ar": "الحيطان ليها ودان",
+        "en": "The walls have ears"
+      },
       "x": [
-        { "ar": "عاملي ودن من طين وودن من عجين", "en": "One ear of clay and one ear of dough" },
-        { "ar": "الجار قبل الدار", "en": "The neighbour before the house" },
-        { "ar": "جنة من غير ناس ما تنداس", "en": "A paradise without people isn't worth it" }
+        {
+          "ar": "عاملي ودن من طين وودن من عجين",
+          "en": "One ear of clay and one ear of dough"
+        },
+        {
+          "ar": "الجار قبل الدار",
+          "en": "The neighbour before the house"
+        },
+        {
+          "ar": "جنة من غير ناس ما تنداس",
+          "en": "A paradise without people isn't worth it"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["الحيطان", "ليها ودان"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الحيطان",
+            "ليها ودان"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-006",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «باب ___ مخلّع»", "en": "Finish the Egyptian proverb: \"The ___'s door is falling off its hinges\"" },
-      "a": { "ar": "النجار", "en": "carpenter" },
+      "q": {
+        "ar": "كمّل المثل: «باب ___ مخلّع»",
+        "en": "Finish the Egyptian proverb: \"The ___'s door is falling off its hinges\""
+      },
+      "a": {
+        "ar": "النجار",
+        "en": "carpenter"
+      },
       "x": [
-        { "ar": "الحداد", "en": "blacksmith" },
-        { "ar": "البواب", "en": "doorman" },
-        { "ar": "السباك", "en": "plumber" }
+        {
+          "ar": "الحداد",
+          "en": "blacksmith"
+        },
+        {
+          "ar": "البواب",
+          "en": "doorman"
+        },
+        {
+          "ar": "السباك",
+          "en": "plumber"
+        }
       ],
-      "note": { "ar": "بيتقال على اللي بينفع الناس بمهنته وما بينفعش بيها بيته.", "en": "Said of someone whose trade helps everybody except his own home." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["باب النجار مخلع", "ينفع الناس بمهنته"] }]
+      "note": {
+        "ar": "بيتقال على اللي بينفع الناس بمهنته وما بينفعش بيها بيته.",
+        "en": "Said of someone whose trade helps everybody except his own home."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "باب النجار مخلع",
+            "ينفع الناس بمهنته"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-007",
       "cat": "a-proverbs",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "المثل «صباح الخير يا جاري، انت في حالك وأنا في حالي» بيتقال لجار علشان ما يتدخلش في شئون غيره.", "en": "The Egyptian saying \"Good morning, neighbour: you mind your business and I mind mine\" tells a neighbour not to meddle." },
+      "q": {
+        "ar": "المثل «صباح الخير يا جاري، انت في حالك وأنا في حالي» بيتقال لجار علشان ما يتدخلش في شئون غيره.",
+        "en": "The Egyptian saying \"Good morning, neighbour: you mind your business and I mind mine\" tells a neighbour not to meddle."
+      },
       "a": true,
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["صباح الخير يا جاري", "وانا في حالي", "يتدخل في شئونه"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "صباح الخير يا جاري",
+            "وانا في حالي",
+            "يتدخل في شئونه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-008",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اقلب القدرة على فمها تطلع البنت لـ___»", "en": "Finish the Egyptian proverb: \"Turn the pot upside down, and the girl turns out like her ___\"" },
-      "a": { "ar": "أمها", "en": "mother" },
+      "q": {
+        "ar": "كمّل المثل: «اقلب القدرة على فمها تطلع البنت لـ___»",
+        "en": "Finish the Egyptian proverb: \"Turn the pot upside down, and the girl turns out like her ___\""
+      },
+      "a": {
+        "ar": "أمها",
+        "en": "mother"
+      },
       "x": [
-        { "ar": "أبوها", "en": "father" },
-        { "ar": "خالتها", "en": "aunt" },
-        { "ar": "جدتها", "en": "grandmother" }
+        {
+          "ar": "أبوها",
+          "en": "father"
+        },
+        {
+          "ar": "خالتها",
+          "en": "aunt"
+        },
+        {
+          "ar": "جدتها",
+          "en": "grandmother"
+        }
       ],
-      "note": { "ar": "القدرة هي الوعاء الكبير اللي بيتسوّى فيه الفول.", "en": "The pot here is the \"qidra\", the big pot used for cooking fava beans." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اقلب القدرة على فمها", "تطلع البنت لأمها", "طهى الفول"] }]
+      "note": {
+        "ar": "القدرة هي الوعاء الكبير اللي بيتسوّى فيه الفول.",
+        "en": "The pot here is the \"qidra\", the big pot used for cooking fava beans."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اقلب القدرة على فمها",
+            "تطلع البنت لأمها",
+            "طهى الفول"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-009",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اللي بيته من ___ مايحدفش الناس بالطوب»", "en": "Finish the Egyptian proverb: \"He whose house is made of ___ should not throw bricks at people\"" },
-      "a": { "ar": "إزاز", "en": "glass" },
+      "q": {
+        "ar": "كمّل المثل: «اللي بيته من ___ مايحدفش الناس بالطوب»",
+        "en": "Finish the Egyptian proverb: \"He whose house is made of ___ should not throw bricks at people\""
+      },
+      "a": {
+        "ar": "إزاز",
+        "en": "glass"
+      },
       "x": [
-        { "ar": "خشب", "en": "wood" },
-        { "ar": "طين", "en": "mud" },
-        { "ar": "قش", "en": "straw" }
+        {
+          "ar": "خشب",
+          "en": "wood"
+        },
+        {
+          "ar": "طين",
+          "en": "mud"
+        },
+        {
+          "ar": "قش",
+          "en": "straw"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللي بيته من إزاز", "مايحدفش الناس بالطوب"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي بيته من إزاز",
+            "مايحدفش الناس بالطوب"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-010",
       "cat": "a-proverbs",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "لما نقول على واحد «على راسه ريشة»، نقصد إيه؟", "en": "The Egyptian saying \"He has a feather on his head\" means what?" },
-      "a": { "ar": "إنه مستثنى ومختلف عن الباقي", "en": "He is an exception, unlike the rest" },
+      "q": {
+        "ar": "لما نقول على واحد «على راسه ريشة»، نقصد إيه؟",
+        "en": "The Egyptian saying \"He has a feather on his head\" means what?"
+      },
+      "a": {
+        "ar": "إنه مستثنى ومختلف عن الباقي",
+        "en": "He is an exception, unlike the rest"
+      },
       "x": [
-        { "ar": "إنه فرحان ومبسوط", "en": "He is happy and cheerful" },
-        { "ar": "إنه جبان وبيخاف بسرعة", "en": "He is a coward who scares easily" },
-        { "ar": "إنه حظه دايما وحش", "en": "He always has bad luck" }
+        {
+          "ar": "إنه فرحان ومبسوط",
+          "en": "He is happy and cheerful"
+        },
+        {
+          "ar": "إنه جبان وبيخاف بسرعة",
+          "en": "He is a coward who scares easily"
+        },
+        {
+          "ar": "إنه حظه دايما وحش",
+          "en": "He always has bad luck"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["على رأسه ريشة", "مستثنى ومختلف"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "على رأسه ريشة",
+            "مستثنى ومختلف"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-011",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «إيد واحدة ___»", "en": "Finish the Egyptian proverb: \"One hand alone ___\"" },
-      "a": { "ar": "ماتسقفش", "en": "does not clap" },
+      "q": {
+        "ar": "كمّل المثل: «إيد واحدة ___»",
+        "en": "Finish the Egyptian proverb: \"One hand alone ___\""
+      },
+      "a": {
+        "ar": "ماتسقفش",
+        "en": "does not clap"
+      },
       "x": [
-        { "ar": "ماتكتبش", "en": "does not write" },
-        { "ar": "ماتطبخش", "en": "does not cook" },
-        { "ar": "ماتعدّش", "en": "does not count" }
+        {
+          "ar": "ماتكتبش",
+          "en": "does not write"
+        },
+        {
+          "ar": "ماتطبخش",
+          "en": "does not cook"
+        },
+        {
+          "ar": "ماتعدّش",
+          "en": "does not count"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["ايد واحدة", "ماتسقفش"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ايد واحدة",
+            "ماتسقفش"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-012",
       "cat": "a-proverbs",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "تلاتة من الأمثال دي بيقولوا إن الطبع والعادة ما بيتغيروش. أنهي واحد المختلف؟", "en": "Three of these Egyptian proverbs say that habits and nature never change. Which is the odd one out?" },
-      "a": { "ar": "حاميها حراميها", "en": "Its guard is its thief" },
+      "q": {
+        "ar": "تلاتة من الأمثال دي بيقولوا إن الطبع والعادة ما بيتغيروش. أنهي واحد المختلف؟",
+        "en": "Three of these Egyptian proverbs say that habits and nature never change. Which is the odd one out?"
+      },
+      "a": {
+        "ar": "حاميها حراميها",
+        "en": "Its guard is its thief"
+      },
       "x": [
-        { "ar": "ديل الكلب عمره ما يتعدل", "en": "A dog's tail never gets straight" },
-        { "ar": "يموت الزمار وصوابعه بتلعب", "en": "The piper dies, his fingers still playing" },
-        { "ar": "رجعت حليمة لعادتها القديمة", "en": "Halima went back to her old habit" }
+        {
+          "ar": "ديل الكلب عمره ما يتعدل",
+          "en": "A dog's tail never gets straight"
+        },
+        {
+          "ar": "يموت الزمار وصوابعه بتلعب",
+          "en": "The piper dies, his fingers still playing"
+        },
+        {
+          "ar": "رجعت حليمة لعادتها القديمة",
+          "en": "Halima went back to her old habit"
+        }
       ],
-      "why": { "ar": "التلاتة عن الطبع والعادة اللي ما بيتغيروش، لكن ده عن الحارس اللي بيسرق اللي بيحميه.", "en": "The other three say habits die hard; this one is about a guard who robs what he protects." },
+      "why": {
+        "ar": "التلاتة عن الطبع والعادة اللي ما بيتغيروش، لكن ده عن الحارس اللي بيسرق اللي بيحميه.",
+        "en": "The other three say habits die hard; this one is about a guard who robs what he protects."
+      },
       "src": [
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["حاميها حراميها", "يسرقها"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["ديل الكلب عمره ما يتعدل", "يغير الانسان في شخصيته"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["يموت الزمار وصوابعه بتلعب", "عادة او طبع"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["عادت حليمة إلى عادتها القديمة", "غير عادته", "رجع لاصل عادته"] }
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "حاميها حراميها",
+            "يسرقها"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ديل الكلب عمره ما يتعدل",
+            "يغير الانسان في شخصيته"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يموت الزمار وصوابعه بتلعب",
+            "عادة او طبع"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "عادت حليمة إلى عادتها القديمة",
+            "غير عادته",
+            "رجع لاصل عادته"
+          ]
+        }
       ]
     },
     {
@@ -180,52 +492,139 @@
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «على قد لحافك مد ___»", "en": "Finish the Egyptian proverb: \"To the length of your blanket, stretch your ___\"" },
-      "a": { "ar": "رجليك", "en": "legs" },
+      "q": {
+        "ar": "كمّل المثل: «على قد لحافك مد ___»",
+        "en": "Finish the Egyptian proverb: \"To the length of your blanket, stretch your ___\""
+      },
+      "a": {
+        "ar": "رجليك",
+        "en": "legs"
+      },
       "x": [
-        { "ar": "إيديك", "en": "arms" },
-        { "ar": "رقبتك", "en": "neck" },
-        { "ar": "ضهرك", "en": "back" }
+        {
+          "ar": "إيديك",
+          "en": "arms"
+        },
+        {
+          "ar": "رقبتك",
+          "en": "neck"
+        },
+        {
+          "ar": "ضهرك",
+          "en": "back"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["على قد لحافك", "مد رجليك"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "على قد لحافك",
+            "مد رجليك"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-014",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «مش كل مرة تسلم ___»", "en": "Finish the Egyptian proverb: \"Not every time does the ___ come out unbroken\"" },
-      "a": { "ar": "الجرة", "en": "clay jar" },
+      "q": {
+        "ar": "كمّل المثل: «مش كل مرة تسلم ___»",
+        "en": "Finish the Egyptian proverb: \"Not every time does the ___ come out unbroken\""
+      },
+      "a": {
+        "ar": "الجرة",
+        "en": "clay jar"
+      },
       "x": [
-        { "ar": "القزازة", "en": "bottle" },
-        { "ar": "الكوباية", "en": "drinking glass" },
-        { "ar": "البيضة", "en": "egg" }
+        {
+          "ar": "القزازة",
+          "en": "bottle"
+        },
+        {
+          "ar": "الكوباية",
+          "en": "drinking glass"
+        },
+        {
+          "ar": "البيضة",
+          "en": "egg"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["مش كل مرة", "تسلم الجرة"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "مش كل مرة",
+            "تسلم الجرة"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-015",
       "cat": "a-proverbs",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "المثل «فولة وانقسمت نصين» بيتقال على اتنين اتخانقوا وكل واحد راح لحاله.", "en": "The Egyptian saying \"A bean split into two halves\" describes two people who quarrelled and went their separate ways." },
+      "q": {
+        "ar": "المثل «فولة وانقسمت نصين» بيتقال على اتنين اتخانقوا وكل واحد راح لحاله.",
+        "en": "The Egyptian saying \"A bean split into two halves\" describes two people who quarrelled and went their separate ways."
+      },
       "a": false,
-      "note": { "ar": "لأ، بيتقال على حاجتين أو اتنين متطابقين تماما.", "en": "No: it describes two things or two people that are exactly alike." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["فولة وانقسمت نصفين", "متطابقين تماما"] }]
+      "note": {
+        "ar": "لأ، بيتقال على حاجتين أو اتنين متطابقين تماما.",
+        "en": "No: it describes two things or two people that are exactly alike."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "فولة وانقسمت نصفين",
+            "متطابقين تماما"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-016",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اللي على راسه ___ يحسس عليها»", "en": "Finish the Egyptian proverb: \"He who has a ___ on his head keeps feeling for it\"" },
-      "a": { "ar": "بطحة", "en": "head wound" },
+      "q": {
+        "ar": "كمّل المثل: «اللي على راسه ___ يحسس عليها»",
+        "en": "Finish the Egyptian proverb: \"He who has a ___ on his head keeps feeling for it\""
+      },
+      "a": {
+        "ar": "بطحة",
+        "en": "head wound"
+      },
       "x": [
-        { "ar": "طاقية", "en": "skullcap" },
-        { "ar": "عمّة", "en": "turban" },
-        { "ar": "وردة", "en": "flower" }
+        {
+          "ar": "طاقية",
+          "en": "skullcap"
+        },
+        {
+          "ar": "عمّة",
+          "en": "turban"
+        },
+        {
+          "ar": "وردة",
+          "en": "flower"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللى على رأسه بطحة", "يحسس عليها"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى على رأسه بطحة",
+            "يحسس عليها"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-017",
@@ -233,142 +632,396 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🔪⚰️🚶",
-      "q": { "ar": "الإيموجي دي بتقول أنهي مثل مصري؟", "en": "Which Egyptian proverb do these emoji spell out?" },
-      "a": { "ar": "يقتل القتيل ويمشي في جنازته", "en": "He kills the man and walks in his funeral" },
+      "q": {
+        "ar": "الإيموجي دي بتقول أنهي مثل مصري؟",
+        "en": "Which Egyptian proverb do these emoji spell out?"
+      },
+      "a": {
+        "ar": "يقتل القتيل ويمشي في جنازته",
+        "en": "He kills the man and walks in his funeral"
+      },
       "x": [
-        { "ar": "امشي في جنازة ولا تمشي في جوازة", "en": "Walk in a funeral, not in a matchmaking" },
-        { "ar": "موت وخراب ديار", "en": "Death and ruined homes" },
-        { "ar": "اللي فات مات", "en": "What is past is dead" }
+        {
+          "ar": "امشي في جنازة ولا تمشي في جوازة",
+          "en": "Walk in a funeral, not in a matchmaking"
+        },
+        {
+          "ar": "موت وخراب ديار",
+          "en": "Death and ruined homes"
+        },
+        {
+          "ar": "اللي فات مات",
+          "en": "What is past is dead"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["يقتل القتيل", "ويمشي في جنازته"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يقتل القتيل",
+            "ويمشي في جنازته"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-018",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «يا واخدة ___ على ماله، يروح المال ويبقى ___ على حاله»", "en": "Finish the Egyptian proverb: \"You who marry the ___ for his money: the money goes and the ___ stays as he is\"" },
-      "a": { "ar": "القرد", "en": "monkey" },
+      "q": {
+        "ar": "كمّل المثل: «يا واخدة ___ على ماله، يروح المال ويبقى ___ على حاله»",
+        "en": "Finish the Egyptian proverb: \"You who marry the ___ for his money: the money goes and the ___ stays as he is\""
+      },
+      "a": {
+        "ar": "القرد",
+        "en": "monkey"
+      },
       "x": [
-        { "ar": "الغراب", "en": "crow" },
-        { "ar": "الحمار", "en": "donkey" },
-        { "ar": "الديب", "en": "wolf" }
+        {
+          "ar": "الغراب",
+          "en": "crow"
+        },
+        {
+          "ar": "الحمار",
+          "en": "donkey"
+        },
+        {
+          "ar": "الديب",
+          "en": "wolf"
+        }
       ],
-      "note": { "ar": "بيتقال للي يتجوز حد علشان فلوسه بس.", "en": "Said to someone who marries only for the money." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["يا واخده القرد على ماله", "ويبقى القرد على حاله", "من اجل ماله فقط"] }]
+      "note": {
+        "ar": "بيتقال للي يتجوز حد علشان فلوسه بس.",
+        "en": "Said to someone who marries only for the money."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا واخده القرد على ماله",
+            "ويبقى القرد على حاله",
+            "من اجل ماله فقط"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-019",
       "cat": "a-proverbs",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "المثل «القرعة تتباهى بشعر بنت أختها» بيتقال على مين؟", "en": "The Egyptian proverb \"The bald woman shows off her niece's hair\" describes whom?" },
-      "a": { "ar": "اللي بيتباهى بحاجة مش بتاعته", "en": "Someone who boasts of what isn't theirs" },
+      "q": {
+        "ar": "المثل «القرعة تتباهى بشعر بنت أختها» بيتقال على مين؟",
+        "en": "The Egyptian proverb \"The bald woman shows off her niece's hair\" describes whom?"
+      },
+      "a": {
+        "ar": "اللي بيتباهى بحاجة مش بتاعته",
+        "en": "Someone who boasts of what isn't theirs"
+      },
       "x": [
-        { "ar": "اللي بيغير من قرايبه", "en": "Someone jealous of their relatives" },
-        { "ar": "اللي بيصرف كتير على شكله", "en": "Someone who overspends on their looks" },
-        { "ar": "اللي بيحب ولاد أخته أوي", "en": "Someone who adores their nieces" }
+        {
+          "ar": "اللي بيغير من قرايبه",
+          "en": "Someone jealous of their relatives"
+        },
+        {
+          "ar": "اللي بيصرف كتير على شكله",
+          "en": "Someone who overspends on their looks"
+        },
+        {
+          "ar": "اللي بيحب ولاد أخته أوي",
+          "en": "Someone who adores their nieces"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["القرعة تتباهى بشعر بنت أختها", "يتباهى", "بما لا يملكه"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "القرعة تتباهى بشعر بنت أختها",
+            "يتباهى",
+            "بما لا يملكه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-020",
       "cat": "a-proverbs",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «خرج من المولد بلا ___»", "en": "Finish the Egyptian proverb: \"He left the mulid (the saint's festival) without any ___\"" },
-      "a": { "ar": "حمّص", "en": "chickpeas" },
+      "q": {
+        "ar": "كمّل المثل: «خرج من المولد بلا ___»",
+        "en": "Finish the Egyptian proverb: \"He left the mulid (the saint's festival) without any ___\""
+      },
+      "a": {
+        "ar": "حمّص",
+        "en": "chickpeas"
+      },
       "x": [
-        { "ar": "فول", "en": "fava beans" },
-        { "ar": "ترمس", "en": "lupin beans" },
-        { "ar": "سوداني", "en": "peanuts" }
+        {
+          "ar": "فول",
+          "en": "fava beans"
+        },
+        {
+          "ar": "ترمس",
+          "en": "lupin beans"
+        },
+        {
+          "ar": "سوداني",
+          "en": "peanuts"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["خرج من المولد", "بلا حمص"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "خرج من المولد",
+            "بلا حمص"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-021",
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «إن فاتك ___ اتمرّغ في ترابه»", "en": "Finish the Egyptian proverb: \"If the ___ passes you by, roll in its dust\"" },
-      "a": { "ar": "الميري", "en": "government job" },
+      "q": {
+        "ar": "كمّل المثل: «إن فاتك ___ اتمرّغ في ترابه»",
+        "en": "Finish the Egyptian proverb: \"If the ___ passes you by, roll in its dust\""
+      },
+      "a": {
+        "ar": "الميري",
+        "en": "government job"
+      },
       "x": [
-        { "ar": "القطر", "en": "train" },
-        { "ar": "الكنز", "en": "treasure" },
-        { "ar": "الدهب", "en": "gold" }
+        {
+          "ar": "القطر",
+          "en": "train"
+        },
+        {
+          "ar": "الكنز",
+          "en": "treasure"
+        },
+        {
+          "ar": "الدهب",
+          "en": "gold"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["إن فاتك الميري", "إتمرغ في ترابه"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إن فاتك الميري",
+            "إتمرغ في ترابه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-022",
       "cat": "a-proverbs",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "حسب الحكاية، اللي «اختشوا» في المثل «اللي اختشوا ماتوا» ماتوا فين؟", "en": "By the story behind the Egyptian proverb \"Those who felt shame died\", where did they die?" },
-      "a": { "ar": "جوه حمام عام", "en": "Inside a public bathhouse" },
+      "q": {
+        "ar": "حسب الحكاية، اللي «اختشوا» في المثل «اللي اختشوا ماتوا» ماتوا فين؟",
+        "en": "By the story behind the Egyptian proverb \"Those who felt shame died\", where did they die?"
+      },
+      "a": {
+        "ar": "جوه حمام عام",
+        "en": "Inside a public bathhouse"
+      },
       "x": [
-        { "ar": "في مركب في النيل", "en": "On a boat on the Nile" },
-        { "ar": "في سوق زحمة", "en": "In a crowded market" },
-        { "ar": "في فرح في الحارة", "en": "At a wedding in the alley" }
+        {
+          "ar": "في مركب في النيل",
+          "en": "On a boat on the Nile"
+        },
+        {
+          "ar": "في سوق زحمة",
+          "en": "In a crowded market"
+        },
+        {
+          "ar": "في فرح في الحارة",
+          "en": "At a wedding in the alley"
+        }
       ],
-      "note": { "ar": "الحكاية إن ستات اتكسفوا يخرجوا من الحمام من غير هدوم فماتوا جواه.", "en": "The story: women too ashamed to run out of the bathhouse undressed died inside it." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللي اختشوا ماتوا", "حمام", "خاف الفضيحة"] }]
+      "note": {
+        "ar": "الحكاية إن ستات اتكسفوا يخرجوا من الحمام من غير هدوم فماتوا جواه.",
+        "en": "The story: women too ashamed to run out of the bathhouse undressed died inside it."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي اختشوا ماتوا",
+            "حمام",
+            "خاف الفضيحة"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-023",
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اللي يتلسع من التعبان يخاف من ___»", "en": "Finish the Egyptian proverb: \"He who is bitten by a snake is afraid of the ___\"" },
-      "a": { "ar": "الحبل", "en": "rope" },
+      "q": {
+        "ar": "كمّل المثل: «اللي يتلسع من التعبان يخاف من ___»",
+        "en": "Finish the Egyptian proverb: \"He who is bitten by a snake is afraid of the ___\""
+      },
+      "a": {
+        "ar": "الحبل",
+        "en": "rope"
+      },
       "x": [
-        { "ar": "القطة", "en": "cat" },
-        { "ar": "الفار", "en": "mouse" },
-        { "ar": "الضلمة", "en": "dark" }
+        {
+          "ar": "القطة",
+          "en": "cat"
+        },
+        {
+          "ar": "الفار",
+          "en": "mouse"
+        },
+        {
+          "ar": "الضلمة",
+          "en": "dark"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللى يتلسع من التعبان", "يخاف من الحبل"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى يتلسع من التعبان",
+            "يخاف من الحبل"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-024",
       "cat": "a-proverbs",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "في المثل «اللي ياكل لوحده يزور»، كلمة «يزور» معناها إنه يروح يزور الناس.", "en": "In the Egyptian proverb about the man who eats alone and \"yezwar\", that last word means he goes visiting people." },
+      "q": {
+        "ar": "في المثل «اللي ياكل لوحده يزور»، كلمة «يزور» معناها إنه يروح يزور الناس.",
+        "en": "In the Egyptian proverb about the man who eats alone and \"yezwar\", that last word means he goes visiting people."
+      },
       "a": false,
-      "note": { "ar": "لأ، «يزور» هنا يعني الأكل يقف في زوره، يعني يشرق.", "en": "No: here it means the food sticks in his throat, so he chokes on it." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللى ياكل لوحده يزور", "يقف الطعام في بلعومه"] }]
+      "note": {
+        "ar": "لأ، «يزور» هنا يعني الأكل يقف في زوره، يعني يشرق.",
+        "en": "No: here it means the food sticks in his throat, so he chokes on it."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى ياكل لوحده يزور",
+            "يقف الطعام في بلعومه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-025",
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «ضربوا الأعور على عينه قال: ما هي ___»", "en": "Finish the Egyptian proverb: \"They hit the one-eyed man on his eye; he said: It's ___\"" },
-      "a": { "ar": "خربانة خربانة", "en": "ruined anyway" },
+      "q": {
+        "ar": "كمّل المثل: «ضربوا الأعور على عينه قال: ما هي ___»",
+        "en": "Finish the Egyptian proverb: \"They hit the one-eyed man on his eye; he said: It's ___\""
+      },
+      "a": {
+        "ar": "خربانة خربانة",
+        "en": "ruined anyway"
+      },
       "x": [
-        { "ar": "وارمة وارمة", "en": "swollen anyway" },
-        { "ar": "مقفولة مقفولة", "en": "shut anyway" },
-        { "ar": "وجعاني وجعاني", "en": "hurting anyway" }
+        {
+          "ar": "وارمة وارمة",
+          "en": "swollen anyway"
+        },
+        {
+          "ar": "مقفولة مقفولة",
+          "en": "shut anyway"
+        },
+        {
+          "ar": "وجعاني وجعاني",
+          "en": "hurting anyway"
+        }
       ],
-      "note": { "ar": "بيتقال على اللي مش فارق معاه يخسر علشان هو خسران من الأول.", "en": "Said of someone who doesn't mind losing because he has already lost." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["ضربوا الأعور على عينه", "ماهي خربانة خربانة", "خسر من قبل"] }]
+      "note": {
+        "ar": "بيتقال على اللي مش فارق معاه يخسر علشان هو خسران من الأول.",
+        "en": "Said of someone who doesn't mind losing because he has already lost."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ضربوا الأعور على عينه",
+            "ماهي خربانة خربانة",
+            "خسر من قبل"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-026",
       "cat": "a-proverbs",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي مثل بيتقال على حاجة معمول لها دوشة كبيرة وهي في الحقيقة صغيرة؟", "en": "Which Egyptian proverb is said about a great fuss made over something that is really small?" },
-      "a": { "ar": "الزفة مطرقعة والعروسة ضفدعة", "en": "A booming wedding, and the bride's a frog" },
+      "q": {
+        "ar": "أنهي مثل بيتقال على حاجة معمول لها دوشة كبيرة وهي في الحقيقة صغيرة؟",
+        "en": "Which Egyptian proverb is said about a great fuss made over something that is really small?"
+      },
+      "a": {
+        "ar": "الزفة مطرقعة والعروسة ضفدعة",
+        "en": "A booming wedding, and the bride's a frog"
+      },
       "x": [
-        { "ar": "اللي يعيش ياما يشوف", "en": "He who lives long sees a lot" },
-        { "ar": "خد صاحبك على عيبه", "en": "Take your friend with his flaw" },
-        { "ar": "يوم لك ويوم عليك", "en": "A day for you, a day against you" }
+        {
+          "ar": "اللي يعيش ياما يشوف",
+          "en": "He who lives long sees a lot"
+        },
+        {
+          "ar": "خد صاحبك على عيبه",
+          "en": "Take your friend with his flaw"
+        },
+        {
+          "ar": "يوم لك ويوم عليك",
+          "en": "A day for you, a day against you"
+        }
       ],
-      "note": { "ar": "وبنفس المعنى: «العزا حارة والميت كلب».", "en": "Same idea: \"The mourning is heated, and the dead one is a dog\"." },
+      "note": {
+        "ar": "وبنفس المعنى: «العزا حارة والميت كلب».",
+        "en": "Same idea: \"The mourning is heated, and the dead one is a dog\"."
+      },
       "src": [
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["الزفة مطرقعة والعروسة ضفدعة", "مبالغ فيه", "صغير جدا"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["العزا حارة", "والميت كلب", "مبالغ فيه"] }
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الزفة مطرقعة والعروسة ضفدعة",
+            "مبالغ فيه",
+            "صغير جدا"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "العزا حارة",
+            "والميت كلب",
+            "مبالغ فيه"
+          ]
+        }
       ]
     },
     {
@@ -376,33 +1029,37 @@
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «علّمناهم ___ سبقونا ع الأبواب»", "en": "Finish the Egyptian proverb: \"We taught them ___, and they beat us to the doors\"" },
-      "a": { "ar": "الشحاتة", "en": "begging" },
+      "q": {
+        "ar": "كمّل المثل: «علّمناهم ___ سبقونا ع الأبواب»",
+        "en": "Finish the Egyptian proverb: \"We taught them ___, and they beat us to the doors\""
+      },
+      "a": {
+        "ar": "الشحاتة",
+        "en": "begging"
+      },
       "x": [
-        { "ar": "التجارة", "en": "trading" },
-        { "ar": "النجارة", "en": "carpentry" },
-        { "ar": "الغُنا", "en": "singing" }
+        {
+          "ar": "التجارة",
+          "en": "trading"
+        },
+        {
+          "ar": "النجارة",
+          "en": "carpentry"
+        },
+        {
+          "ar": "الغُنا",
+          "en": "singing"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["علمناهم الشحاته", "سبقونا عالابواب"] }]
-    },
-    {
-      "id": "a-proverbs-1-028",
-      "cat": "a-proverbs",
-      "d": 2,
-      "type": "odd",
-      "q": { "ar": "تلاتة من دول بيطلبوا من ربنا الصبر. أنهي واحد المختلف؟", "en": "Three of these Egyptian sayings ask God for patience. Which one is the odd one out?" },
-      "a": { "ar": "يا بخت من زار وخفف", "en": "Lucky is he who visits and keeps it short" },
-      "x": [
-        { "ar": "اللهم طولك يا روح", "en": "O Lord, lengthen your patience, my soul" },
-        { "ar": "يا مصبر الوحش على الجحش", "en": "Lord, who makes the beast bear the donkey" },
-        { "ar": "يا صبر أيوب", "en": "Oh, for the patience of Job (Ayyub)" }
-      ],
-      "why": { "ar": "التلاتة دعاء بالصبر على البلاء، لكن ده عن الضيف اللي زيارته خفيفة.", "en": "The other three ask for patience in hardship; this one praises a guest who keeps the visit short." },
       "src": [
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["يا بخت من زار وخفف", "خفيفا في زيارته"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللهم طولك يا روح", "دعاء", "الصبر"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["يا مصبر الوحش على الجحش", "دعاء لله", "الصبر"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["يا صبر أيوب", "دعاء أن يعطى الله", "على البلاء"] }
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "علمناهم الشحاته",
+            "سبقونا عالابواب"
+          ]
+        }
       ]
     },
     {
@@ -410,28 +1067,77 @@
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «لولاك يا ___ ما انضربت يا قفايا»", "en": "Finish the Egyptian proverb: \"If not for you, my ___, the back of my neck would never have been slapped\"" },
-      "a": { "ar": "لساني", "en": "tongue" },
+      "q": {
+        "ar": "كمّل المثل: «لولاك يا ___ ما انضربت يا قفايا»",
+        "en": "Finish the Egyptian proverb: \"If not for you, my ___, the back of my neck would never have been slapped\""
+      },
+      "a": {
+        "ar": "لساني",
+        "en": "tongue"
+      },
       "x": [
-        { "ar": "جيبي", "en": "pocket" },
-        { "ar": "قلبي", "en": "heart" },
-        { "ar": "عيني", "en": "eye" }
+        {
+          "ar": "جيبي",
+          "en": "pocket"
+        },
+        {
+          "ar": "قلبي",
+          "en": "heart"
+        },
+        {
+          "ar": "عيني",
+          "en": "eye"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["لولاك يا لساني", "ما انضربت يا قفايا"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "لولاك يا لساني",
+            "ما انضربت يا قفايا"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-030",
       "cat": "a-proverbs",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "إمتى نقول «المية تكدّب الغطاس»؟", "en": "When do Egyptians use the proverb \"The water will prove the diver a liar\"?" },
-      "a": { "ar": "لما ندخّل حد في تجربة تبيّن قدراته", "en": "When someone's claimed skill gets tested" },
+      "q": {
+        "ar": "إمتى نقول «المية تكدّب الغطاس»؟",
+        "en": "When do Egyptians use the proverb \"The water will prove the diver a liar\"?"
+      },
+      "a": {
+        "ar": "لما ندخّل حد في تجربة تبيّن قدراته",
+        "en": "When someone's claimed skill gets tested"
+      },
       "x": [
-        { "ar": "لما حد يغرق في شبر مية", "en": "When someone drowns in shallow water" },
-        { "ar": "لما الجو يقلب فجأة", "en": "When the weather suddenly turns" },
-        { "ar": "لما حد يرجع في كلامه", "en": "When someone goes back on his word" }
+        {
+          "ar": "لما حد يغرق في شبر مية",
+          "en": "When someone drowns in shallow water"
+        },
+        {
+          "ar": "لما الجو يقلب فجأة",
+          "en": "When the weather suddenly turns"
+        },
+        {
+          "ar": "لما حد يرجع في كلامه",
+          "en": "When someone goes back on his word"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["المية تكدب الغطاس", "تجربة", "يتاكدوا من قدراته"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "المية تكدب الغطاس",
+            "تجربة",
+            "يتاكدوا من قدراته"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-031",
@@ -439,99 +1145,286 @@
       "d": 2,
       "type": "emoji",
       "emoji": "🐂🥛",
-      "q": { "ar": "أنهي مثل مصري مستخبي في الإيموجي دي؟", "en": "Which Egyptian proverb is hiding in these emoji?" },
-      "a": { "ar": "نقول طور يقولوا احلبوه", "en": "We say it's a bull; they say milk it" },
+      "q": {
+        "ar": "أنهي مثل مصري مستخبي في الإيموجي دي؟",
+        "en": "Which Egyptian proverb is hiding in these emoji?"
+      },
+      "a": {
+        "ar": "نقول طور يقولوا احلبوه",
+        "en": "We say it's a bull; they say milk it"
+      },
       "x": [
-        { "ar": "كلب ومسك عظمة", "en": "A dog that got hold of a bone" },
-        { "ar": "ياما جاب الغراب لأمه", "en": "Oh, the things the crow brought his mother" },
-        { "ar": "جبت سيرة القط طلع ينط", "en": "Mention the cat and it jumps out" }
+        {
+          "ar": "كلب ومسك عظمة",
+          "en": "A dog that got hold of a bone"
+        },
+        {
+          "ar": "ياما جاب الغراب لأمه",
+          "en": "Oh, the things the crow brought his mother"
+        },
+        {
+          "ar": "جبت سيرة القط طلع ينط",
+          "en": "Mention the cat and it jumps out"
+        }
       ],
-      "note": { "ar": "بيتقال على اللي مصرّ على حاجة مستحيل تحصل.", "en": "Said of someone who insists on something impossible." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["نقول طور", "يقولوا احلبوه", "استحاله حدوثه"] }]
+      "note": {
+        "ar": "بيتقال على اللي مصرّ على حاجة مستحيل تحصل.",
+        "en": "Said of someone who insists on something impossible."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "نقول طور",
+            "يقولوا احلبوه",
+            "استحاله حدوثه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-032",
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «ما ينوب المخلّص إلا تقطيع ___»", "en": "Finish the Egyptian proverb: \"The one who breaks up the fight gets nothing but his torn ___\"" },
-      "a": { "ar": "هدومه", "en": "clothes" },
+      "q": {
+        "ar": "كمّل المثل: «ما ينوب المخلّص إلا تقطيع ___»",
+        "en": "Finish the Egyptian proverb: \"The one who breaks up the fight gets nothing but his torn ___\""
+      },
+      "a": {
+        "ar": "هدومه",
+        "en": "clothes"
+      },
       "x": [
-        { "ar": "شعره", "en": "hair" },
-        { "ar": "جزمته", "en": "shoes" },
-        { "ar": "ورقه", "en": "papers" }
+        {
+          "ar": "شعره",
+          "en": "hair"
+        },
+        {
+          "ar": "جزمته",
+          "en": "shoes"
+        },
+        {
+          "ar": "ورقه",
+          "en": "papers"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["ما ينوب المخلص", "تقطيع هدومه"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ما ينوب المخلص",
+            "تقطيع هدومه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-033",
       "cat": "a-proverbs",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "المثل «قالوا للحرامي احلف، قال جاني الفرج» بيتقال على مين؟", "en": "The Egyptian proverb \"They told the thief to swear; he said: relief at last!\" describes whom?" },
-      "a": { "ar": "اللي سهل عليه يحلف زور", "en": "Someone who swears falsely with ease" },
+      "q": {
+        "ar": "المثل «قالوا للحرامي احلف، قال جاني الفرج» بيتقال على مين؟",
+        "en": "The Egyptian proverb \"They told the thief to swear; he said: relief at last!\" describes whom?"
+      },
+      "a": {
+        "ar": "اللي سهل عليه يحلف زور",
+        "en": "Someone who swears falsely with ease"
+      },
       "x": [
-        { "ar": "اللي بيخاف من الحلفان", "en": "Someone afraid of taking an oath" },
-        { "ar": "اللي اتظلم وطلع بريء", "en": "Someone wronged who proved innocent" },
-        { "ar": "اللي بيسرق علشان محتاج", "en": "Someone who steals out of need" }
+        {
+          "ar": "اللي بيخاف من الحلفان",
+          "en": "Someone afraid of taking an oath"
+        },
+        {
+          "ar": "اللي اتظلم وطلع بريء",
+          "en": "Someone wronged who proved innocent"
+        },
+        {
+          "ar": "اللي بيسرق علشان محتاج",
+          "en": "Someone who steals out of need"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["قالوا للحرامي احلف قال جانى الفرج", "السهل عليه", "يحلف زور"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "قالوا للحرامي احلف قال جانى الفرج",
+            "السهل عليه",
+            "يحلف زور"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-034",
       "cat": "a-proverbs",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "المثل «الغريب أعمى ولو كان بصير» معناه إن الغريب عن البلد محتاج مساعدة مهما كان حكيم.", "en": "The Egyptian proverb \"The stranger is blind even if he can see\" means a newcomer needs help however wise he is." },
+      "q": {
+        "ar": "المثل «الغريب أعمى ولو كان بصير» معناه إن الغريب عن البلد محتاج مساعدة مهما كان حكيم.",
+        "en": "The Egyptian proverb \"The stranger is blind even if he can see\" means a newcomer needs help however wise he is."
+      },
       "a": true,
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["الغريب اعمى ولو كان بصير", "يحتاج للمساعدة", "مهما كانت حكمته"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الغريب اعمى ولو كان بصير",
+            "يحتاج للمساعدة",
+            "مهما كانت حكمته"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-035",
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «من كتر خطّابها ___»", "en": "Finish the Egyptian proverb: \"With so many suitors, she ___\"" },
-      "a": { "ar": "بارت", "en": "ended up unmarried" },
+      "q": {
+        "ar": "كمّل المثل: «من كتر خطّابها ___»",
+        "en": "Finish the Egyptian proverb: \"With so many suitors, she ___\""
+      },
+      "a": {
+        "ar": "بارت",
+        "en": "ended up unmarried"
+      },
       "x": [
-        { "ar": "اتجوزت", "en": "got married" },
-        { "ar": "سافرت", "en": "went abroad" },
-        { "ar": "غنّت", "en": "burst into song" }
+        {
+          "ar": "اتجوزت",
+          "en": "got married"
+        },
+        {
+          "ar": "سافرت",
+          "en": "went abroad"
+        },
+        {
+          "ar": "غنّت",
+          "en": "burst into song"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["من كتر خطابها", "بارت"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "من كتر خطابها",
+            "بارت"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-036",
       "cat": "a-proverbs",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "المثل «اطبخي يا جارية، كلّف يا سيدي» معناه إيه؟", "en": "What does the Egyptian proverb \"Cook, maid!\" \"Then pay up, master!\" mean?" },
-      "a": { "ar": "اللي عايز خدمة لازم يدفع تمنها", "en": "If you want a service, pay for it" },
+      "q": {
+        "ar": "المثل «اطبخي يا جارية، كلّف يا سيدي» معناه إيه؟",
+        "en": "What does the Egyptian proverb \"Cook, maid!\" \"Then pay up, master!\" mean?"
+      },
+      "a": {
+        "ar": "اللي عايز خدمة لازم يدفع تمنها",
+        "en": "If you want a service, pay for it"
+      },
       "x": [
-        { "ar": "الشغل الكتير بيهدّ الحيل", "en": "Too much work wears you out" },
-        { "ar": "الأكل البيتي أحسن من الجاهز", "en": "Home cooking beats takeaway" },
-        { "ar": "الست الشاطرة بتوفّر", "en": "A clever housewife saves money" }
+        {
+          "ar": "الشغل الكتير بيهدّ الحيل",
+          "en": "Too much work wears you out"
+        },
+        {
+          "ar": "الأكل البيتي أحسن من الجاهز",
+          "en": "Home cooking beats takeaway"
+        },
+        {
+          "ar": "الست الشاطرة بتوفّر",
+          "en": "A clever housewife saves money"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اطبخى ياجاريه", "كلف يا سيدي", "خدمة", "تدفع في المقابل"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اطبخى ياجاريه",
+            "كلف يا سيدي",
+            "خدمة",
+            "تدفع في المقابل"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-037",
       "cat": "a-proverbs",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "تلاتة من الأمثال دي عن قلة الحظ. أنهي واحد المختلف؟", "en": "Three of these Egyptian proverbs are about bad luck. Which one is the odd one out?" },
-      "a": { "ar": "الحظ لما يواتي يخلي الأعمى ساعاتي", "en": "When luck comes, the blind fix watches" },
+      "q": {
+        "ar": "تلاتة من الأمثال دي عن قلة الحظ. أنهي واحد المختلف؟",
+        "en": "Three of these Egyptian proverbs are about bad luck. Which one is the odd one out?"
+      },
+      "a": {
+        "ar": "الحظ لما يواتي يخلي الأعمى ساعاتي",
+        "en": "When luck comes, the blind fix watches"
+      },
       "x": [
-        { "ar": "المنحوس منحوس لو علقنا على راسه فانوس", "en": "Jinxed, even with a lantern on his head" },
-        { "ar": "قليل البخت يلاقي العضم في الكرشة", "en": "The luckless finds a bone in the tripe" },
-        { "ar": "جيت أتاجر في الكتان ماتت النسوان", "en": "I began selling linen, and the women died" }
+        {
+          "ar": "المنحوس منحوس لو علقنا على راسه فانوس",
+          "en": "Jinxed, even with a lantern on his head"
+        },
+        {
+          "ar": "قليل البخت يلاقي العضم في الكرشة",
+          "en": "The luckless finds a bone in the tripe"
+        },
+        {
+          "ar": "جيت أتاجر في الكتان ماتت النسوان",
+          "en": "I began selling linen, and the women died"
+        }
       ],
-      "why": { "ar": "التلاتة عن اللي النحس ملازمه، لكن ده عن الحظ الحلو لما ييجي ويغيّر الحال.", "en": "The other three are about someone dogged by bad luck; this one is about good luck arriving." },
+      "why": {
+        "ar": "التلاتة عن اللي النحس ملازمه، لكن ده عن الحظ الحلو لما ييجي ويغيّر الحال.",
+        "en": "The other three are about someone dogged by bad luck; this one is about good luck arriving."
+      },
       "src": [
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["الحظ لما يواتى يخلى الاعمى ساعاتى", "ياتى الحظ لشخص", "يغير حالته"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["المنحوس منحوس لو علقنا علي رأسه فانوس", "قلة الحظ"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["قليل البخت يلاقي العضم في الكرشه", "قله الحظ"] },
-        { "wiki": "arq", "title": "أمثال مصرية", "ev": ["جيت اتاجر في الكتان ماتت النسوان", "قليل الحظ"] }
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الحظ لما يواتى يخلى الاعمى ساعاتى",
+            "ياتى الحظ لشخص",
+            "يغير حالته"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "المنحوس منحوس لو علقنا علي رأسه فانوس",
+            "قلة الحظ"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "قليل البخت يلاقي العضم في الكرشه",
+            "قله الحظ"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "جيت اتاجر في الكتان ماتت النسوان",
+            "قليل الحظ"
+          ]
+        }
       ]
     },
     {
@@ -539,100 +1432,279 @@
       "cat": "a-proverbs",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «الحداية ما بتحدفش ___»", "en": "Finish the Egyptian proverb: \"The kite (the bird of prey) does not throw down ___\"" },
-      "a": { "ar": "كتاكيت", "en": "chicks" },
+      "q": {
+        "ar": "كمّل المثل: «الحداية ما بتحدفش ___»",
+        "en": "Finish the Egyptian proverb: \"The kite (the bird of prey) does not throw down ___\""
+      },
+      "a": {
+        "ar": "كتاكيت",
+        "en": "chicks"
+      },
       "x": [
-        { "ar": "بيض", "en": "eggs" },
-        { "ar": "سمك", "en": "fish" },
-        { "ar": "دهب", "en": "gold" }
+        {
+          "ar": "بيض",
+          "en": "eggs"
+        },
+        {
+          "ar": "سمك",
+          "en": "fish"
+        },
+        {
+          "ar": "دهب",
+          "en": "gold"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["الحداية", "ما بتحدفش كتاكيت"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الحداية",
+            "ما بتحدفش كتاكيت"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-039",
       "cat": "a-proverbs",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "في المثل «إيش تعمل الماشطة في الوش العكر»، الماشطة شغلتها إيه؟", "en": "In the Egyptian proverb \"What can the 'mashta' do with an ugly face?\", what is a mashta's trade?" },
-      "a": { "ar": "تسريح الشعر بالمشط", "en": "Combing and dressing hair" },
+      "q": {
+        "ar": "في المثل «إيش تعمل الماشطة في الوش العكر»، الماشطة شغلتها إيه؟",
+        "en": "In the Egyptian proverb \"What can the 'mashta' do with an ugly face?\", what is a mashta's trade?"
+      },
+      "a": {
+        "ar": "تسريح الشعر بالمشط",
+        "en": "Combing and dressing hair"
+      },
       "x": [
-        { "ar": "خبز العيش في الفرن", "en": "Baking bread" },
-        { "ar": "غسيل الهدوم", "en": "Washing clothes" },
-        { "ar": "تفصيل الفساتين", "en": "Sewing dresses" }
+        {
+          "ar": "خبز العيش في الفرن",
+          "en": "Baking bread"
+        },
+        {
+          "ar": "غسيل الهدوم",
+          "en": "Washing clothes"
+        },
+        {
+          "ar": "تفصيل الفساتين",
+          "en": "Sewing dresses"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["إش تعمل الماشطة في الوش العكر", "المشط", "حرفة"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إش تعمل الماشطة في الوش العكر",
+            "المشط",
+            "حرفة"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-040",
       "cat": "a-proverbs",
       "d": 3,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «هي الكحكة في إيد ___ عجبة؟»", "en": "Finish the Egyptian proverb: \"Is a kahk cookie in the hand of the ___ such a wonder?\"" },
-      "a": { "ar": "اليتيم", "en": "orphan" },
+      "q": {
+        "ar": "كمّل المثل: «هي الكحكة في إيد ___ عجبة؟»",
+        "en": "Finish the Egyptian proverb: \"Is a kahk cookie in the hand of the ___ such a wonder?\""
+      },
+      "a": {
+        "ar": "اليتيم",
+        "en": "orphan"
+      },
       "x": [
-        { "ar": "العريس", "en": "bridegroom" },
-        { "ar": "البواب", "en": "doorman" },
-        { "ar": "الخباز", "en": "baker" }
+        {
+          "ar": "العريس",
+          "en": "bridegroom"
+        },
+        {
+          "ar": "البواب",
+          "en": "doorman"
+        },
+        {
+          "ar": "الخباز",
+          "en": "baker"
+        }
       ],
-      "note": { "ar": "بيتقال على حد نال حاجة كبيرة ما حدش كان متوقعها له.", "en": "Said of someone who got something big that nobody expected him to get." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["هي الكحكه في إيد اليتيم", "عجبة", "نال شيئا كبيرا"] }]
+      "note": {
+        "ar": "بيتقال على حد نال حاجة كبيرة ما حدش كان متوقعها له.",
+        "en": "Said of someone who got something big that nobody expected him to get."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "هي الكحكه في إيد اليتيم",
+            "عجبة",
+            "نال شيئا كبيرا"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-041",
       "cat": "a-proverbs",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "في حكاية المثل «اللي ميعرفش يقول عدس»، البقال كان بيجري ورا مين؟", "en": "In the story behind the Egyptian proverb \"He who doesn't know says: lentils\", who was the grocer chasing?" },
-      "a": { "ar": "حرامي سرق فلوسه", "en": "A thief who stole his money" },
+      "q": {
+        "ar": "في حكاية المثل «اللي ميعرفش يقول عدس»، البقال كان بيجري ورا مين؟",
+        "en": "In the story behind the Egyptian proverb \"He who doesn't know says: lentils\", who was the grocer chasing?"
+      },
+      "a": {
+        "ar": "حرامي سرق فلوسه",
+        "en": "A thief who stole his money"
+      },
       "x": [
-        { "ar": "عيل خطف شوية عدس", "en": "A boy who grabbed some lentils" },
-        { "ar": "زبون مشي من غير ما يدفع", "en": "A customer who left without paying" },
-        { "ar": "حمار وقّع شوال العدس", "en": "A donkey that knocked over the lentils" }
+        {
+          "ar": "عيل خطف شوية عدس",
+          "en": "A boy who grabbed some lentils"
+        },
+        {
+          "ar": "زبون مشي من غير ما يدفع",
+          "en": "A customer who left without paying"
+        },
+        {
+          "ar": "حمار وقّع شوال العدس",
+          "en": "A donkey that knocked over the lentils"
+        }
       ],
-      "note": { "ar": "الناس افتكروه بيجري علشان شوية عدس اتبعتروا، فرد عليهم بالمثل.", "en": "People thought he was running over a few spilled lentils, so he answered with the proverb." },
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["اللي ميعرفش يقول عدس", "بقال", "لص", "سرق", "نقوده"] }]
+      "note": {
+        "ar": "الناس افتكروه بيجري علشان شوية عدس اتبعتروا، فرد عليهم بالمثل.",
+        "en": "People thought he was running over a few spilled lentils, so he answered with the proverb."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي ميعرفش يقول عدس",
+            "بقال",
+            "لص",
+            "سرق",
+            "نقوده"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-042",
       "cat": "a-proverbs",
       "d": 3,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «كل ___ على قد دمه»", "en": "Finish the Egyptian proverb: \"Every ___ is only as big as its blood\"" },
-      "a": { "ar": "برغوت", "en": "flea" },
+      "q": {
+        "ar": "كمّل المثل: «كل ___ على قد دمه»",
+        "en": "Finish the Egyptian proverb: \"Every ___ is only as big as its blood\""
+      },
+      "a": {
+        "ar": "برغوت",
+        "en": "flea"
+      },
       "x": [
-        { "ar": "صرصار", "en": "cockroach" },
-        { "ar": "دبانة", "en": "fly" },
-        { "ar": "نملة", "en": "ant" }
+        {
+          "ar": "صرصار",
+          "en": "cockroach"
+        },
+        {
+          "ar": "دبانة",
+          "en": "fly"
+        },
+        {
+          "ar": "نملة",
+          "en": "ant"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["كل برغوت", "على قد دمه"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "كل برغوت",
+            "على قد دمه"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-043",
       "cat": "a-proverbs",
       "d": 3,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اللي ييجي في ___ بقشيش»", "en": "Finish the Egyptian proverb: \"Whatever only hits the ___ is a bonus\"" },
-      "a": { "ar": "الريش", "en": "feathers" },
+      "q": {
+        "ar": "كمّل المثل: «اللي ييجي في ___ بقشيش»",
+        "en": "Finish the Egyptian proverb: \"Whatever only hits the ___ is a bonus\""
+      },
+      "a": {
+        "ar": "الريش",
+        "en": "feathers"
+      },
       "x": [
-        { "ar": "الجيب", "en": "pocket" },
-        { "ar": "الهدوم", "en": "clothes" },
-        { "ar": "الجزمة", "en": "shoes" }
+        {
+          "ar": "الجيب",
+          "en": "pocket"
+        },
+        {
+          "ar": "الهدوم",
+          "en": "clothes"
+        },
+        {
+          "ar": "الجزمة",
+          "en": "shoes"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["يجي في الريش", "بقشيش"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يجي في الريش",
+            "بقشيش"
+          ]
+        }
+      ]
     },
     {
       "id": "a-proverbs-1-044",
       "cat": "a-proverbs",
       "d": 3,
       "type": "fill",
-      "q": { "ar": "كمّل المثل: «اللي معاه قرش محيّره يجيب ___ ويطيّره»", "en": "Finish the Egyptian proverb: \"He whose piastre is puzzling him buys ___ and sets them flying\"" },
-      "a": { "ar": "حمام", "en": "pigeons" },
+      "q": {
+        "ar": "كمّل المثل: «اللي معاه قرش محيّره يجيب ___ ويطيّره»",
+        "en": "Finish the Egyptian proverb: \"He whose piastre is puzzling him buys ___ and sets them flying\""
+      },
+      "a": {
+        "ar": "حمام",
+        "en": "pigeons"
+      },
       "x": [
-        { "ar": "فراخ", "en": "chickens" },
-        { "ar": "بط", "en": "ducks" },
-        { "ar": "وز", "en": "geese" }
+        {
+          "ar": "فراخ",
+          "en": "chickens"
+        },
+        {
+          "ar": "بط",
+          "en": "ducks"
+        },
+        {
+          "ar": "وز",
+          "en": "geese"
+        }
       ],
-      "src": [{ "wiki": "arq", "title": "أمثال مصرية", "ev": ["معاه قرش محيره", "يجيب حمام ويطيره"] }]
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "معاه قرش محيره",
+            "يجيب حمام ويطيره"
+          ]
+        }
+      ]
     }
   ]
 }

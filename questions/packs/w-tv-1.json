@@ -1,0 +1,1914 @@
+{
+  "pack": "w-tv-1",
+  "about": "World TV series Egyptians watch: Friends, Game of Thrones, Breaking Bad, Turkish dramas and more.",
+  "questions": [
+    {
+      "id": "w-tv-1-001",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اسم الكافيه اللي أبطال Friends بيقعدوا فيه على طول إيه؟",
+        "en": "What is the name of the coffee house where the Friends gang always hangs out?"
+      },
+      "a": {
+        "ar": "Central Perk",
+        "en": "Central Perk"
+      },
+      "x": [
+        {
+          "ar": "Moondance Diner",
+          "en": "Moondance Diner"
+        },
+        {
+          "ar": "Java Joe's",
+          "en": "Java Joe's"
+        },
+        {
+          "ar": "The Daily Grind",
+          "en": "The Daily Grind"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "Central Perk",
+            "coffee house"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-002",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل Game of Thrones متاخد عن سلسلة روايات مين كاتبها؟",
+        "en": "Game of Thrones is based on a series of novels by which author?"
+      },
+      "a": {
+        "ar": "جورج آر آر مارتن",
+        "en": "George R. R. Martin"
+      },
+      "x": [
+        {
+          "ar": "جي كيه رولينج",
+          "en": "J. K. Rowling"
+        },
+        {
+          "ar": "جيه آر آر تولكين",
+          "en": "J. R. R. Tolkien"
+        },
+        {
+          "ar": "ستيفن كينج",
+          "en": "Stephen King"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "George R. R. Martin",
+            "A Song of Ice and Fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-003",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في Prison Break، مايكل سكوفيلد بيحاول يهرّب أخوه من السجن. اسم أخوه إيه؟",
+        "en": "In Prison Break, Michael Scofield plans to break his brother out of jail. What is the brother's name?"
+      },
+      "a": {
+        "ar": "لينكولن بوروز",
+        "en": "Lincoln Burrows"
+      },
+      "x": [
+        {
+          "ar": "ثيودور باجويل",
+          "en": "Theodore Bagwell"
+        },
+        {
+          "ar": "فرناندو سوكري",
+          "en": "Fernando Sucre"
+        },
+        {
+          "ar": "ألكسندر ماهون",
+          "en": "Alexander Mahone"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Prison Break",
+          "ev": [
+            "Lincoln Burrows",
+            "Michael Scofield",
+            "brother"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-004",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أحداث Stranger Things بتدور في بلدة خيالية اسمها إيه؟",
+        "en": "Stranger Things takes place in a fictional town called what?"
+      },
+      "a": {
+        "ar": "هوكينز",
+        "en": "Hawkins"
+      },
+      "x": [
+        {
+          "ar": "وينزلو",
+          "en": "Winslow"
+        },
+        {
+          "ar": "سبرينغفيلد",
+          "en": "Springfield"
+        },
+        {
+          "ar": "رايدجمونت",
+          "en": "Ridgemont"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "Hawkins",
+            "Indiana",
+            "fictional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-005",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل La Casa de Papel (Money Heist) أصله من أنهي بلد؟",
+        "en": "Which country does Money Heist (La Casa de Papel) come from?"
+      },
+      "a": {
+        "ar": "إسبانيا",
+        "en": "Spain"
+      },
+      "x": [
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "Spanish",
+            "heist",
+            "Royal Mint of Spain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-006",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين صانع مسلسل Squid Game ومؤلفه؟",
+        "en": "Who created and wrote Squid Game?"
+      },
+      "a": {
+        "ar": "هوانج دونج هيوك",
+        "en": "Hwang Dong-hyuk"
+      },
+      "x": [
+        {
+          "ar": "بونج جون هو",
+          "en": "Bong Joon-ho"
+        },
+        {
+          "ar": "بارك تشان ووك",
+          "en": "Park Chan-wook"
+        },
+        {
+          "ar": "نا هونج جين",
+          "en": "Na Hong-jin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "Hwang Dong-hyuk",
+            "created",
+            "Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-007",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل The Crown بيحكي عن فترة حكم أنهي ملكة؟",
+        "en": "The Crown tells the story of the reign of which queen?"
+      },
+      "a": {
+        "ar": "إليزابيث الثانية",
+        "en": "Elizabeth II"
+      },
+      "x": [
+        {
+          "ar": "فيكتوريا",
+          "en": "Victoria"
+        },
+        {
+          "ar": "إليزابيث الأولى",
+          "en": "Elizabeth I"
+        },
+        {
+          "ar": "ماري الأولى",
+          "en": "Mary I"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "Elizabeth II",
+            "Peter Morgan",
+            "Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-008",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المسلسل الألماني Dark أحداثه في بلدة خيالية اسمها إيه؟",
+        "en": "The German series Dark is set in a fictional town called what?"
+      },
+      "a": {
+        "ar": "فيندن",
+        "en": "Winden"
+      },
+      "x": [
+        {
+          "ar": "هوكينز",
+          "en": "Hawkins"
+        },
+        {
+          "ar": "كوبلنتس",
+          "en": "Koblenz"
+        },
+        {
+          "ar": "هامل",
+          "en": "Hamel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dark (TV series)",
+          "ev": [
+            "Winden",
+            "fictional",
+            "German"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-009",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطل مسلسل Vikings في الأول؟",
+        "en": "Who is the main hero at the start of Vikings?"
+      },
+      "a": {
+        "ar": "راجنار لوثبروك",
+        "en": "Ragnar Lothbrok"
+      },
+      "x": [
+        {
+          "ar": "بيورن أيرونسايد",
+          "en": "Bjorn Ironside"
+        },
+        {
+          "ar": "أولاف تريجفاسون",
+          "en": "Olaf Tryggvason"
+        },
+        {
+          "ar": "هارالد هاردرادا",
+          "en": "Harald Hardrada"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vikings (2013 TV series)",
+          "ev": [
+            "legendary Viking chieftain",
+            "Ragnar Lothbrok"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-010",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عصابة Peaky Blinders بتتحرك في أنهي مدينة إنجليزية؟",
+        "en": "The Peaky Blinders gang operates in which English city?"
+      },
+      "a": {
+        "ar": "برمنجهام",
+        "en": "Birmingham"
+      },
+      "x": [
+        {
+          "ar": "ليفربول",
+          "en": "Liverpool"
+        },
+        {
+          "ar": "مانشستر",
+          "en": "Manchester"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders (TV series)",
+          "ev": [
+            "Birmingham",
+            "gang",
+            "Shelby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-011",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيمثّل دور دكتور واتسون في مسلسل Sherlock بتاع BBC؟",
+        "en": "Who plays Dr Watson in the BBC series Sherlock?"
+      },
+      "a": {
+        "ar": "مارتن فريمان",
+        "en": "Martin Freeman"
+      },
+      "x": [
+        {
+          "ar": "جود لو",
+          "en": "Jude Law"
+        },
+        {
+          "ar": "توم هيدلستون",
+          "en": "Tom Hiddleston"
+        },
+        {
+          "ar": "أندرو سكوت",
+          "en": "Andrew Scott"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherlock (TV series)",
+          "ev": [
+            "Martin Freeman",
+            "Watson",
+            "Benedict Cumberbatch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-012",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيمثّل دور مايكل سكوت في النسخة الأمريكية من The Office؟",
+        "en": "Who plays Michael Scott in the American version of The Office?"
+      },
+      "a": {
+        "ar": "ستيف كاريل",
+        "en": "Steve Carell"
+      },
+      "x": [
+        {
+          "ar": "ريكي جيرفيه",
+          "en": "Ricky Gervais"
+        },
+        {
+          "ar": "جيم كاري",
+          "en": "Jim Carrey"
+        },
+        {
+          "ar": "ويل فيريل",
+          "en": "Will Ferrell"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Office (American TV series)",
+          "ev": [
+            "Steve Carell",
+            "Michael Scott",
+            "Dunder Mifflin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-013",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في Lost، الطيارة اللي وقعت على الجزيرة رقم رحلتها كام؟",
+        "en": "In Lost, what is the flight number of the plane that crashes on the island?"
+      },
+      "a": {
+        "ar": "815",
+        "en": "815"
+      },
+      "x": [
+        {
+          "ar": "714",
+          "en": "714"
+        },
+        {
+          "ar": "777",
+          "en": "777"
+        },
+        {
+          "ar": "916",
+          "en": "916"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lost (TV series)",
+          "ev": [
+            "Oceanic Airlines Flight 815",
+            "uninhabited tropical island",
+            "plane crash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-014",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "السلطان اللي بيدور حواليه «حريم السلطان» هو السلطان مين؟",
+        "en": "The Turkish drama Magnificent Century (Harem Sultan) centres on which sultan?"
+      },
+      "a": {
+        "ar": "سليمان القانوني",
+        "en": "Suleiman the Magnificent"
+      },
+      "x": [
+        {
+          "ar": "محمد الفاتح",
+          "en": "Mehmed the Conqueror"
+        },
+        {
+          "ar": "عبد الحميد الثاني",
+          "en": "Abdulhamid II"
+        },
+        {
+          "ar": "سليم الأول",
+          "en": "Selim I"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Magnificent Century",
+          "ev": [
+            "Suleiman the Magnificent",
+            "Ottoman",
+            "Turkish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-015",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ابن أرطغرل في مسلسل «قيامة أرطغرل» هو مؤسس الدولة العثمانية. اسمه إيه؟",
+        "en": "In Ertuğrul, the hero's son founded the Ottoman Empire. What was his name?"
+      },
+      "a": {
+        "ar": "عثمان الأول",
+        "en": "Osman I"
+      },
+      "x": [
+        {
+          "ar": "أورخان",
+          "en": "Orhan"
+        },
+        {
+          "ar": "مراد الأول",
+          "en": "Murad I"
+        },
+        {
+          "ar": "بايزيد الأول",
+          "en": "Bayezid I"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Diriliş: Ertuğrul",
+          "ev": [
+            "Osman I",
+            "Ertuğrul",
+            "Ottoman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-016",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل The Walking Dead اتعرض على أنهي قناة أمريكاني؟",
+        "en": "The Walking Dead first aired on which American channel?"
+      },
+      "a": {
+        "ar": "AMC",
+        "en": "AMC"
+      },
+      "x": [
+        {
+          "ar": "HBO",
+          "en": "HBO"
+        },
+        {
+          "ar": "Showtime",
+          "en": "Showtime"
+        },
+        {
+          "ar": "FX",
+          "en": "FX"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "AMC",
+            "Robert Kirkman",
+            "comic book"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-017",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "House of the Dragon بيحكي عن أنهي عيلة؟",
+        "en": "House of the Dragon follows which noble family?"
+      },
+      "a": {
+        "ar": "عيلة تارجارين",
+        "en": "House Targaryen"
+      },
+      "x": [
+        {
+          "ar": "عيلة ستارك",
+          "en": "House Stark"
+        },
+        {
+          "ar": "عيلة لانيستر",
+          "en": "House Lannister"
+        },
+        {
+          "ar": "عيلة باراثيون",
+          "en": "House Baratheon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "House of the Dragon",
+          "ev": [
+            "House Targaryen",
+            "prequel",
+            "Game of Thrones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-018",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "أحداث Breaking Bad بتدور في مدينة ألبوكيرك في نيو مكسيكو.",
+        "en": "Breaking Bad is set in Albuquerque, New Mexico."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "Albuquerque",
+            "New Mexico",
+            "chemistry teacher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-019",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل Sherlock بتاع BBC أحداثه في العصر الفيكتوري.",
+        "en": "The BBC's Sherlock is set in Victorian times."
+      },
+      "a": false,
+      "note": {
+        "ar": "المسلسل بيحط شيرلوك هولمز في لندن في عصرنا الحالي.",
+        "en": "It moves Sherlock Holmes to modern-day London."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherlock (TV series)",
+          "ev": [
+            "modern-day",
+            "London",
+            "Sherlock Holmes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-020",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "The Walking Dead اتعرض أول مرة على قناة HBO.",
+        "en": "The Walking Dead first aired on HBO."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتعرض على قناة AMC سنة 2010.",
+        "en": "It aired on AMC, starting in 2010."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "AMC",
+            "2010",
+            "Frank Darabont"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-021",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "النسخة الأمريكية من The Office مأخودة عن مسلسل بريطاني بنفس الاسم.",
+        "en": "The American The Office is an adaptation of a British series of the same name."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Office (American TV series)",
+          "ev": [
+            "British",
+            "The Office",
+            "adaptation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-022",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل The Crown من إنتاج نتفليكس.",
+        "en": "The Crown is a Netflix series."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "Netflix",
+            "Peter Morgan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-023",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "Game of Thrones طلع في كام موسم؟",
+        "en": "How many seasons did Game of Thrones run for?"
+      },
+      "a": 8,
+      "unit": {
+        "ar": "مواسم",
+        "en": "seasons"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "num seasons 8",
+            "HBO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-024",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "في Squid Game، عدد اللاعبين اللي بيدخلوا اللعبة كام؟",
+        "en": "How many players enter the games in Squid Game?"
+      },
+      "a": 456,
+      "unit": {
+        "ar": "لاعب",
+        "en": "players"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "456",
+            "players",
+            "Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-025",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "The Crown استمر كام موسم؟",
+        "en": "How many seasons did The Crown run for?"
+      },
+      "a": 6,
+      "unit": {
+        "ar": "مواسم",
+        "en": "seasons"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "num seasons 6",
+            "num episodes 60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-026",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "Vikings طلع في كام موسم؟",
+        "en": "How many seasons did Vikings run for?"
+      },
+      "a": 6,
+      "unit": {
+        "ar": "مواسم",
+        "en": "seasons"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vikings (2013 TV series)",
+          "ev": [
+            "num seasons 6",
+            "num episodes 89"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-027",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات الأمريكاني دي من الأقدم للأحدث (سنة أول عرض).",
+        "en": "Put these American series in order of first broadcast, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Friends",
+          "en": "Friends",
+          "v": "1994"
+        },
+        {
+          "ar": "Lost",
+          "en": "Lost",
+          "v": "2004"
+        },
+        {
+          "ar": "Breaking Bad",
+          "en": "Breaking Bad",
+          "v": "2008"
+        },
+        {
+          "ar": "Game of Thrones",
+          "en": "Game of Thrones",
+          "v": "2011"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "September 22, 1994",
+            "NBC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lost (TV series)",
+          "ev": [
+            "September 22, 2004",
+            "ABC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "January 20, 2008",
+            "AMC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "April 17, 2011",
+            "HBO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-028",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات دي حسب أول عرض ليها، من الأقدم للأحدث.",
+        "en": "Order these series by their first airing, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Sherlock",
+          "en": "Sherlock",
+          "v": "2010"
+        },
+        {
+          "ar": "Vikings",
+          "en": "Vikings",
+          "v": "2013"
+        },
+        {
+          "ar": "Stranger Things",
+          "en": "Stranger Things",
+          "v": "2016"
+        },
+        {
+          "ar": "Squid Game",
+          "en": "Squid Game",
+          "v": "2021"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherlock (TV series)",
+          "ev": [
+            "25 July 2010",
+            "BBC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vikings (2013 TV series)",
+          "ev": [
+            "March 3, 2013",
+            "History"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "July 15, 2016",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "September 17, 2021",
+            "Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-029",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "المسلسلات دي كلها اتعرضت من 2005 لـ 2017. رتّبها من الأقدم للأحدث.",
+        "en": "These series all premiered between 2005 and 2017. Order them oldest first."
+      },
+      "items": [
+        {
+          "ar": "نور (Gümüş)",
+          "en": "Noor (Gümüş)",
+          "v": "2005"
+        },
+        {
+          "ar": "حريم السلطان",
+          "en": "Magnificent Century",
+          "v": "2011"
+        },
+        {
+          "ar": "قيامة أرطغرل",
+          "en": "Diriliş: Ertuğrul",
+          "v": "2014"
+        },
+        {
+          "ar": "لا كاسا دي بابل",
+          "en": "Money Heist",
+          "v": "2017"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gümüş (TV series)",
+          "ev": [
+            "2005",
+            "Kıvanç Tatlıtuğ"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Magnificent Century",
+          "ev": [
+            "2011",
+            "Show TV"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Diriliş: Ertuğrul",
+          "ev": [
+            "2014",
+            "TRT 1"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "2 May 2017",
+            "Antena 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-030",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "أي مسلسل بدأ قبل التاني؟ رتّب دول من الأقدم للأحدث.",
+        "en": "Which came first? Put these in order from the earliest premiere to the latest."
+      },
+      "items": [
+        {
+          "ar": "The Walking Dead",
+          "en": "The Walking Dead",
+          "v": "2010"
+        },
+        {
+          "ar": "The Crown",
+          "en": "The Crown",
+          "v": "2016"
+        },
+        {
+          "ar": "Dark",
+          "en": "Dark",
+          "v": "2017"
+        },
+        {
+          "ar": "House of the Dragon",
+          "en": "House of the Dragon",
+          "v": "2022"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "October 31, 2010",
+            "AMC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "released the first season on 4 November 2016",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dark (TV series)",
+          "ev": [
+            "1 December 2017",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "House of the Dragon",
+          "ev": [
+            "August 21, 2022",
+            "HBO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-031",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من إنتاج نتفليكس؟",
+        "en": "Which of these is not a Netflix series?"
+      },
+      "a": {
+        "ar": "Game of Thrones",
+        "en": "Game of Thrones"
+      },
+      "x": [
+        {
+          "ar": "Stranger Things",
+          "en": "Stranger Things"
+        },
+        {
+          "ar": "Squid Game",
+          "en": "Squid Game"
+        },
+        {
+          "ar": "The Crown",
+          "en": "The Crown"
+        }
+      ],
+      "why": {
+        "ar": "Game of Thrones من HBO، والباقي نتفليكس.",
+        "en": "Game of Thrones is an HBO show; the others are Netflix."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "HBO",
+            "George R. R. Martin"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "Netflix",
+            "Duffer Brothers"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "Netflix",
+            "Hwang Dong-hyuk"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "Netflix",
+            "Peter Morgan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-032",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم أحداثه مش في أمريكا؟",
+        "en": "Which of these is not set in the United States?"
+      },
+      "a": {
+        "ar": "Peaky Blinders",
+        "en": "Peaky Blinders"
+      },
+      "x": [
+        {
+          "ar": "Breaking Bad",
+          "en": "Breaking Bad"
+        },
+        {
+          "ar": "Stranger Things",
+          "en": "Stranger Things"
+        },
+        {
+          "ar": "The Walking Dead",
+          "en": "The Walking Dead"
+        }
+      ],
+      "why": {
+        "ar": "Peaky Blinders في برمنجهام بإنجلترا.",
+        "en": "Peaky Blinders is set in Birmingham, England."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders (TV series)",
+          "ev": [
+            "Birmingham",
+            "England",
+            "gang"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "Albuquerque",
+            "New Mexico"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "Hawkins",
+            "Indiana"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "Georgia",
+            "Atlanta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-033",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم اتصوّر أصلاً بالإنجليزي، والباقي بلغات تانية؟",
+        "en": "Which of these was made originally in English, while the others were not?"
+      },
+      "a": {
+        "ar": "Breaking Bad",
+        "en": "Breaking Bad"
+      },
+      "x": [
+        {
+          "ar": "Dark",
+          "en": "Dark"
+        },
+        {
+          "ar": "Squid Game",
+          "en": "Squid Game"
+        },
+        {
+          "ar": "قيامة أرطغرل",
+          "en": "Diriliş: Ertuğrul"
+        }
+      ],
+      "why": {
+        "ar": "Breaking Bad بالإنجليزي؛ والباقي ألماني وكوري وتركي.",
+        "en": "Breaking Bad is in English; the others are German, Korean and Turkish."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "American",
+            "AMC",
+            "Vince Gilligan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dark (TV series)",
+          "ev": [
+            "German",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "South Korean",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Diriliş: Ertuğrul",
+          "ev": [
+            "Turkish",
+            "TRT 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-034",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مسلسل مش تركي؟",
+        "en": "Which of these is not a Turkish series?"
+      },
+      "a": {
+        "ar": "La Casa de Papel",
+        "en": "Money Heist"
+      },
+      "x": [
+        {
+          "ar": "حريم السلطان",
+          "en": "Magnificent Century"
+        },
+        {
+          "ar": "نور",
+          "en": "Noor (Gümüş)"
+        },
+        {
+          "ar": "قيامة أرطغرل",
+          "en": "Diriliş: Ertuğrul"
+        }
+      ],
+      "why": {
+        "ar": "La Casa de Papel مسلسل إسباني.",
+        "en": "Money Heist is a Spanish series."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "Spanish",
+            "Antena 3"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Magnificent Century",
+          "ev": [
+            "Turkish",
+            "Show TV"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gümüş (TV series)",
+          "ev": [
+            "Turkish",
+            "Kanal D"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Diriliş: Ertuğrul",
+          "ev": [
+            "Turkish",
+            "TRT 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-035",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا بتاع كيمياء وبدرّس في مدرسة ثانوي في ألبوكيرك.",
+          "en": "I teach chemistry at a high school in Albuquerque."
+        },
+        {
+          "ar": "اكتشفت إني عندي سرطان في الرئة.",
+          "en": "I find out I have lung cancer."
+        },
+        {
+          "ar": "بقيت أصنّع مخدرات مع تلميذ قديم عندي.",
+          "en": "I start cooking drugs with a former student."
+        },
+        {
+          "ar": "بيمثّلني برايان كرانستون، واسمي المستعار هايزنبرج.",
+          "en": "Bryan Cranston plays me, and my alias is Heisenberg."
+        }
+      ],
+      "a": {
+        "ar": "والتر وايت",
+        "en": "Walter White"
+      },
+      "x": [
+        {
+          "ar": "جيسي بينكمان",
+          "en": "Jesse Pinkman"
+        },
+        {
+          "ar": "سول جودمان",
+          "en": "Saul Goodman"
+        },
+        {
+          "ar": "جوس فرينج",
+          "en": "Gus Fring"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "Walter White",
+            "chemistry teacher",
+            "lung cancer",
+            "Albuquerque"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "Bryan Cranston",
+            "Walter White",
+            "Jesse Pinkman"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "Heisenberg",
+            "Walter White"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-036",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مسلسل كوميدي أمريكي، وبدأت سنة 1994.",
+          "en": "I am an American sitcom, and I started in 1994."
+        },
+        {
+          "ar": "أبطالي ستة أصحاب عايشين في نيويورك.",
+          "en": "My heroes are six friends living in New York."
+        },
+        {
+          "ar": "عملت عشر مواسم على قناة NBC.",
+          "en": "I ran for ten seasons on NBC."
+        },
+        {
+          "ar": "فيّا رايتشل ومونيكا وفيبي وروس وتشاندلر وجوي.",
+          "en": "I star Rachel, Monica, Phoebe, Ross, Chandler and Joey."
+        }
+      ],
+      "a": {
+        "ar": "Friends",
+        "en": "Friends"
+      },
+      "x": [
+        {
+          "ar": "Seinfeld",
+          "en": "Seinfeld"
+        },
+        {
+          "ar": "How I Met Your Mother",
+          "en": "How I Met Your Mother"
+        },
+        {
+          "ar": "The Big Bang Theory",
+          "en": "The Big Bang Theory"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "American television sitcom",
+            "1994",
+            "NBC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "six friends",
+            "New York City"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "ten seasons",
+            "NBC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-037",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا شخصية في مسلسل تركي عن العهد العثماني.",
+          "en": "I am a character in a Turkish series about the Ottoman era."
+        },
+        {
+          "ar": "في الأول كنت جارية في الحريم.",
+          "en": "I begin as a slave girl in the harem."
+        },
+        {
+          "ar": "الممثلة ميريام أوزيرلي مثّلتني.",
+          "en": "The actress Meryem Uzerli played me."
+        },
+        {
+          "ar": "اتجوزت السلطان سليمان القانوني وبقيت زوجته.",
+          "en": "I married Sultan Suleiman and became his wife."
+        }
+      ],
+      "a": {
+        "ar": "هويام سلطان",
+        "en": "Hürrem Sultan"
+      },
+      "x": [
+        {
+          "ar": "ماه دوران",
+          "en": "Mahidevran"
+        },
+        {
+          "ar": "نيجار",
+          "en": "Nigar"
+        },
+        {
+          "ar": "نور",
+          "en": "Noor"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Magnificent Century",
+          "ev": [
+            "Hürrem",
+            "Meryem Uzerli",
+            "Suleiman"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hürrem Sultan",
+          "ev": [
+            "slave",
+            "harem",
+            "Suleiman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-038",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا قائد عصابة في برمنجهام بعد الحرب العالمية الأولى.",
+          "en": "I lead a gang in Birmingham after the First World War."
+        },
+        {
+          "ar": "أنا ذكي وطموح ومبحبش حد يستهين بيا.",
+          "en": "I am cunning and ambitious, and I do not like being underestimated."
+        },
+        {
+          "ar": "اسم عيلتي شيلبي، وإخواتي آرثر وجون.",
+          "en": "My family name is Shelby, and my brothers are Arthur and John."
+        },
+        {
+          "ar": "بيمثّلني الممثل الأيرلندي كيليان مورفي.",
+          "en": "The Irish actor Cillian Murphy plays me."
+        }
+      ],
+      "a": {
+        "ar": "توميا شيلبي",
+        "en": "Tommy Shelby"
+      },
+      "x": [
+        {
+          "ar": "آرثر شيلبي",
+          "en": "Arthur Shelby"
+        },
+        {
+          "ar": "ألفي سولومونز",
+          "en": "Alfie Solomons"
+        },
+        {
+          "ar": "تشارلي ستراونج",
+          "en": "Charlie Strong"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders (TV series)",
+          "ev": [
+            "Birmingham",
+            "first world war",
+            "crime boss Tommy Shelby",
+            "ambitious cunning"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders (TV series)",
+          "ev": [
+            "Cillian Murphy",
+            "Tommy Shelby",
+            "Arthur Shelby",
+            "John Shelby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-039",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم المسلسل: «Game of ___»",
+        "en": "Complete the series title: \"Game of ___\""
+      },
+      "a": {
+        "ar": "Thrones",
+        "en": "Thrones"
+      },
+      "x": [
+        {
+          "ar": "Kings",
+          "en": "Kings"
+        },
+        {
+          "ar": "Crowns",
+          "en": "Crowns"
+        },
+        {
+          "ar": "Swords",
+          "en": "Swords"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "Game of Thrones",
+            "HBO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-040",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم المسلسل: «Peaky ___»",
+        "en": "Complete the series title: \"Peaky ___\""
+      },
+      "a": {
+        "ar": "Blinders",
+        "en": "Blinders"
+      },
+      "x": [
+        {
+          "ar": "Fighters",
+          "en": "Fighters"
+        },
+        {
+          "ar": "Gangsters",
+          "en": "Gangsters"
+        },
+        {
+          "ar": "Hunters",
+          "en": "Hunters"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders (TV series)",
+          "ev": [
+            "Peaky Blinders",
+            "Birmingham"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-041",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم المسلسل: «The Walking ___»",
+        "en": "Complete the series title: \"The Walking ___\""
+      },
+      "a": {
+        "ar": "Dead",
+        "en": "Dead"
+      },
+      "x": [
+        {
+          "ar": "Living",
+          "en": "Living"
+        },
+        {
+          "ar": "Lost",
+          "en": "Lost"
+        },
+        {
+          "ar": "Fallen",
+          "en": "Fallen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "The Walking Dead",
+            "AMC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-042",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🎭💰🏦",
+      "q": {
+        "ar": "مسلسل إيه ده (عصابة بتسرق مطبعة العملة)؟",
+        "en": "Which series is this (a gang robs a mint)?"
+      },
+      "a": {
+        "ar": "La Casa de Papel",
+        "en": "Money Heist"
+      },
+      "x": [
+        {
+          "ar": "Prison Break",
+          "en": "Prison Break"
+        },
+        {
+          "ar": "Peaky Blinders",
+          "en": "Peaky Blinders"
+        },
+        {
+          "ar": "Narcos",
+          "en": "Narcos"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "Money Heist",
+            "heist",
+            "Royal Mint of Spain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-043",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🚶🧟",
+      "q": {
+        "ar": "مسلسل إيه ده (زومبي)؟",
+        "en": "Which zombie series is this?"
+      },
+      "a": {
+        "ar": "The Walking Dead",
+        "en": "The Walking Dead"
+      },
+      "x": [
+        {
+          "ar": "Stranger Things",
+          "en": "Stranger Things"
+        },
+        {
+          "ar": "Dark",
+          "en": "Dark"
+        },
+        {
+          "ar": "Lost",
+          "en": "Lost"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Walking Dead (TV series)",
+          "ev": [
+            "The Walking Dead",
+            "zombie",
+            "AMC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-1-044",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "⛓️🏃",
+      "q": {
+        "ar": "مسلسل إيه ده (هروب)؟",
+        "en": "Which series about an escape is this?"
+      },
+      "a": {
+        "ar": "Prison Break",
+        "en": "Prison Break"
+      },
+      "x": [
+        {
+          "ar": "Breaking Bad",
+          "en": "Breaking Bad"
+        },
+        {
+          "ar": "Vikings",
+          "en": "Vikings"
+        },
+        {
+          "ar": "Lost",
+          "en": "Lost"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Prison Break",
+          "ev": [
+            "Prison Break",
+            "prison",
+            "escape"
+          ]
+        }
+      ]
+    }
+  ]
+}

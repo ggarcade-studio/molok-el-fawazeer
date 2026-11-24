@@ -1,0 +1,1851 @@
+{
+  "pack": "w-music-1",
+  "about": "World music: the big names, famous albums and songs with their years, classical composers, instruments, Eurovision and musical terms.",
+  "questions": [
+    {
+      "id": "w-music-1-001",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فريدي ميركوري كان المغني الرئيسي في أنهي فرقة؟",
+        "en": "Freddie Mercury was the lead singer of which band?"
+      },
+      "a": {
+        "ar": "كوين",
+        "en": "Queen"
+      },
+      "x": [
+        {
+          "ar": "ليد زيبلين",
+          "en": "Led Zeppelin"
+        },
+        {
+          "ar": "رولينج ستونز",
+          "en": "The Rolling Stones"
+        },
+        {
+          "ar": "ذا هو",
+          "en": "The Who"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Freddie Mercury",
+          "ev": [
+            "Queen",
+            "lead vocalist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-002",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "بوب مارلي، ملك الريجي، من أنهي بلد؟",
+        "en": "Reggae legend Bob Marley came from which country?"
+      },
+      "a": {
+        "ar": "جامايكا",
+        "en": "Jamaica"
+      },
+      "x": [
+        {
+          "ar": "كوبا",
+          "en": "Cuba"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "هاييتي",
+          "en": "Haiti"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bob Marley",
+          "ev": [
+            "Bob Marley",
+            "Jamaican"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-003",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كاتبة أغنية «I Will Always Love You» اللي غنّتها ويتني هيوستن؟",
+        "en": "Who wrote \"I Will Always Love You\", the song Whitney Houston made a mega-hit?"
+      },
+      "a": {
+        "ar": "دولي بارتون",
+        "en": "Dolly Parton"
+      },
+      "x": [
+        {
+          "ar": "ستيفي ونْدر",
+          "en": "Stevie Wonder"
+        },
+        {
+          "ar": "كارول كينج",
+          "en": "Carole King"
+        },
+        {
+          "ar": "ليونيل ريتشي",
+          "en": "Lionel Richie"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "I Will Always Love You",
+          "ev": [
+            "Dolly Parton",
+            "Whitney Houston"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-004",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "سيلين ديون غنّت «My Heart Will Go On» لأنهي فيلم؟",
+        "en": "Celine Dion sang \"My Heart Will Go On\" for which film?"
+      },
+      "a": {
+        "ar": "تيتانيك",
+        "en": "Titanic"
+      },
+      "x": [
+        {
+          "ar": "الحارس الشخصي",
+          "en": "The Bodyguard"
+        },
+        {
+          "ar": "الأسد الملك",
+          "en": "The Lion King"
+        },
+        {
+          "ar": "غوست",
+          "en": "Ghost"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "My Heart Will Go On",
+          "ev": [
+            "Titanic",
+            "Celine Dion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-005",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Hello» بتاعة أديل موجودة في أنهي ألبوم؟",
+        "en": "Adele's song \"Hello\" appears on which album?"
+      },
+      "a": {
+        "ar": "25",
+        "en": "25"
+      },
+      "x": [
+        {
+          "ar": "19",
+          "en": "19"
+        },
+        {
+          "ar": "21",
+          "en": "21"
+        },
+        {
+          "ar": "30",
+          "en": "30"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hello (Adele song)",
+          "ev": [
+            "Hello",
+            "25",
+            "Adele"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-006",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "تيلور سويفت سمّت ألبوم باسم سنة ميلادها. الألبوم ده اسمه إيه؟",
+        "en": "Taylor Swift named an album after her birth year. What is it called?"
+      },
+      "a": {
+        "ar": "1989",
+        "en": "1989"
+      },
+      "x": [
+        {
+          "ar": "Fearless",
+          "en": "Fearless"
+        },
+        {
+          "ar": "Red",
+          "en": "Red"
+        },
+        {
+          "ar": "Lover",
+          "en": "Lover"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1989 (Taylor Swift album)",
+          "ev": [
+            "1989",
+            "Taylor Swift",
+            "birth year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-007",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المغني بتاع أغنية «Shape of You» اللي طلعت سنة 2017؟",
+        "en": "Which singer released the 2017 hit \"Shape of You\"?"
+      },
+      "a": {
+        "ar": "إد شيران",
+        "en": "Ed Sheeran"
+      },
+      "x": [
+        {
+          "ar": "شون مينديز",
+          "en": "Shawn Mendes"
+        },
+        {
+          "ar": "هاري ستايلز",
+          "en": "Harry Styles"
+        },
+        {
+          "ar": "جاستن بيبر",
+          "en": "Justin Bieber"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shape of You",
+          "ev": [
+            "Shape of You",
+            "Ed Sheeran",
+            "2017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-008",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Waka Waka» لشاكيرا كانت الأغنية الرسمية لكأس العالم اللي اتعمل في أنهي بلد؟",
+        "en": "Shakira's \"Waka Waka\" was the official song of the World Cup hosted by which country?"
+      },
+      "a": {
+        "ar": "جنوب أفريقيا",
+        "en": "South Africa"
+      },
+      "x": [
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Waka Waka (This Time for Africa)",
+          "ev": [
+            "Waka Waka",
+            "Shakira",
+            "South Africa",
+            "2010 FIFA World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-009",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة BTS جاية من أنهي بلد؟",
+        "en": "BTS comes from which country?"
+      },
+      "a": {
+        "ar": "كوريا الجنوبية",
+        "en": "South Korea"
+      },
+      "x": [
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "تايلاند",
+          "en": "Thailand"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "BTS",
+          "ev": [
+            "BTS",
+            "South Korean",
+            "boy band"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-010",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيمينيم اسمه الحقيقي إيه؟",
+        "en": "What is Eminem's real name?"
+      },
+      "a": {
+        "ar": "مارشال بروس ماذرز",
+        "en": "Marshall Bruce Mathers"
+      },
+      "x": [
+        {
+          "ar": "كيرتس جيمس جاكسون",
+          "en": "Curtis James Jackson"
+        },
+        {
+          "ar": "أندريه رومال يونج",
+          "en": "Andre Romelle Young"
+        },
+        {
+          "ar": "شون كوري كارتر",
+          "en": "Shawn Corey Carter"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eminem",
+          "ev": [
+            "Eminem",
+            "Marshall Bruce Mathers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-011",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب مسابقة الأوروفيجن سنة 2022؟",
+        "en": "Which country won the Eurovision Song Contest in 2022?"
+      },
+      "a": {
+        "ar": "أوكرانيا",
+        "en": "Ukraine"
+      },
+      "x": [
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        }
+      ],
+      "note": {
+        "ar": "الفرقة الفايزة اسمها Kalush Orchestra.",
+        "en": "The winning act was Kalush Orchestra."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eurovision Song Contest 2022",
+          "ev": [
+            "the winner was",
+            "Ukraine",
+            "Kalush Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-012",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "بيونسيه ابتدت مشوارها في أنهي فرقة بنات؟",
+        "en": "Beyoncé began her career in which girl group?"
+      },
+      "a": {
+        "ar": "Destiny's Child",
+        "en": "Destiny's Child"
+      },
+      "x": [
+        {
+          "ar": "Spice Girls",
+          "en": "Spice Girls"
+        },
+        {
+          "ar": "TLC",
+          "en": "TLC"
+        },
+        {
+          "ar": "The Supremes",
+          "en": "The Supremes"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Beyoncé",
+          "ev": [
+            "Destiny's Child",
+            "Beyoncé"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-013",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Another Brick in the Wall» لبينك فلويد موجودة في أنهي ألبوم؟",
+        "en": "Pink Floyd's \"Another Brick in the Wall\" comes from which album?"
+      },
+      "a": {
+        "ar": "The Wall",
+        "en": "The Wall"
+      },
+      "x": [
+        {
+          "ar": "Animals",
+          "en": "Animals"
+        },
+        {
+          "ar": "Wish You Were Here",
+          "en": "Wish You Were Here"
+        },
+        {
+          "ar": "Meddle",
+          "en": "Meddle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Another Brick in the Wall",
+          "ev": [
+            "Another Brick in the Wall",
+            "The Wall",
+            "Pink Floyd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-014",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي ألّف «الفصول الأربعة» الموسيقية الشهيرة؟",
+        "en": "Who composed the famous \"The Four Seasons\" violin concertos?"
+      },
+      "a": {
+        "ar": "فيفالدي",
+        "en": "Vivaldi"
+      },
+      "x": [
+        {
+          "ar": "هاندل",
+          "en": "Handel"
+        },
+        {
+          "ar": "شوبان",
+          "en": "Chopin"
+        },
+        {
+          "ar": "روسيني",
+          "en": "Rossini"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Four Seasons (Vivaldi)",
+          "ev": [
+            "Vivaldi",
+            "The Four Seasons",
+            "violin concertos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-015",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر آلة وترية في الأوركسترا؟",
+        "en": "Which is the largest bowed string instrument in the orchestra?"
+      },
+      "a": {
+        "ar": "الكونترباص",
+        "en": "The double bass"
+      },
+      "x": [
+        {
+          "ar": "الكمان",
+          "en": "The violin"
+        },
+        {
+          "ar": "الفيولا",
+          "en": "The viola"
+        },
+        {
+          "ar": "التشيلو",
+          "en": "The cello"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Double bass",
+          "ev": [
+            "double bass",
+            "largest",
+            "string instrument"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-016",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Wonderwall» بتاعة أنهي فرقة؟",
+        "en": "Which band is behind the song \"Wonderwall\"?"
+      },
+      "a": {
+        "ar": "أويسيس",
+        "en": "Oasis"
+      },
+      "x": [
+        {
+          "ar": "بلور",
+          "en": "Blur"
+        },
+        {
+          "ar": "كولد بلاي",
+          "en": "Coldplay"
+        },
+        {
+          "ar": "راديوهيد",
+          "en": "Radiohead"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wonderwall (song)",
+          "ev": [
+            "Wonderwall is a song by english rock",
+            "oasis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-017",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "إلفيس بريسلي اتولد في ممفيس بولاية تينيسي.",
+        "en": "Elvis Presley was born in Memphis, Tennessee."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولد في توبيلو بولاية ميسيسيبي، وبعدين عاش في ممفيس.",
+        "en": "He was born in Tupelo, Mississippi, and later lived in Memphis."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elvis Presley",
+          "ev": [
+            "Presley",
+            "Tupelo, Mississippi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-018",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مقطوعة «Für Elise» الشهيرة من تأليف موتسارت.",
+        "en": "The famous piece \"Für Elise\" was composed by Mozart."
+      },
+      "a": false,
+      "note": {
+        "ar": "هي لبيتهوفن.",
+        "en": "It was composed by Beethoven."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Für Elise",
+          "ev": [
+            "Für Elise",
+            "Ludwig van Beethoven"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-019",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الساكسفون آلة من عائلة الآلات الخشبية (النفخ الخشبي).",
+        "en": "The saxophone belongs to the woodwind family."
+      },
+      "a": true,
+      "note": {
+        "ar": "رغم إنه معدن، بيتحسب خشبي عشان صوته بيطلع من قصبة.",
+        "en": "Although made of metal, it counts as woodwind because its sound comes from a reed."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saxophone",
+          "ev": [
+            "woodwind",
+            "saxophone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-020",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فرقة أبّا (ABBA) كسبت الأوروفيجن سنة 1974 بأغنية «Waterloo».",
+        "en": "ABBA won Eurovision in 1974 with the song \"Waterloo\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eurovision Song Contest 1974",
+          "ev": [
+            "ABBA",
+            "Sweden",
+            "Waterloo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-021",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فرقة بوب مارلي اسمها The Wailers.",
+        "en": "Bob Marley's band was called The Wailers."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bob Marley",
+          "ev": [
+            "Bob Marley",
+            "the Wailers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-022",
+      "cat": "w-music",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كام مفتاح في البيانو العادي؟",
+        "en": "How many keys does a standard piano have?"
+      },
+      "a": 88,
+      "unit": {
+        "ar": "مفتاح",
+        "en": "keys"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Piano",
+          "ev": [
+            "88 keys",
+            "piano"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-023",
+      "cat": "w-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "إلفيس بريسلي مات سنة كام؟",
+        "en": "In what year did Elvis Presley die?"
+      },
+      "a": 1977,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elvis Presley",
+          "ev": [
+            "Presley",
+            "August 16, 1977"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-024",
+      "cat": "w-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "أول مسابقة أوروفيجن اتعملت سنة كام؟",
+        "en": "In what year was the first Eurovision Song Contest held?"
+      },
+      "a": 1956,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eurovision Song Contest",
+          "ev": [
+            "1956",
+            "Lugano"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-025",
+      "cat": "w-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "موتسارت اتولد سنة كام؟",
+        "en": "In what year was Mozart born?"
+      },
+      "a": 1756,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wolfgang Amadeus Mozart",
+          "ev": [
+            "Mozart",
+            "27 January 1756"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-026",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الألبومات دي من الأقدم للأحدث.",
+        "en": "Put these albums in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Sgt. Pepper (البيتلز)",
+          "en": "Sgt. Pepper's Lonely Hearts Club Band",
+          "v": "1967"
+        },
+        {
+          "ar": "The Dark Side of the Moon (بينك فلويد)",
+          "en": "The Dark Side of the Moon",
+          "v": "1973"
+        },
+        {
+          "ar": "Thriller (مايكل جاكسون)",
+          "en": "Thriller",
+          "v": "1982"
+        },
+        {
+          "ar": "Nevermind (نيرفانا)",
+          "en": "Nevermind",
+          "v": "1991"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sgt. Pepper's Lonely Hearts Club Band",
+          "ev": [
+            "1967",
+            "Beatles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Dark Side of the Moon",
+          "ev": [
+            "1973",
+            "Pink Floyd"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Thriller (album)",
+          "ev": [
+            "1982",
+            "Michael Jackson"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nevermind",
+          "ev": [
+            "1991",
+            "Nirvana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-027",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المؤلفين الموسيقيين دول من الأقدم للأحدث (حسب سنة الميلاد).",
+        "en": "Put these composers in order of birth year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "باخ",
+          "en": "Bach",
+          "v": "1685"
+        },
+        {
+          "ar": "موتسارت",
+          "en": "Mozart",
+          "v": "1756"
+        },
+        {
+          "ar": "بيتهوفن",
+          "en": "Beethoven",
+          "v": "1770"
+        },
+        {
+          "ar": "تشايكوفسكي",
+          "en": "Tchaikovsky",
+          "v": "1840"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Johann Sebastian Bach",
+          "ev": [
+            "German composer",
+            "1685 1750"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wolfgang Amadeus Mozart",
+          "ev": [
+            "Mozart",
+            "1756"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ludwig van Beethoven",
+          "ev": [
+            "Ludwig van Beethoven",
+            "baptised 17 December 1770"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pyotr Ilyich Tchaikovsky",
+          "ev": [
+            "Tchaikovsky",
+            "1840"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-028",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأغاني دي من الأقدم للأحدث.",
+        "en": "Put these songs in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Bohemian Rhapsody",
+          "en": "Bohemian Rhapsody",
+          "v": "1975"
+        },
+        {
+          "ar": "Like a Prayer",
+          "en": "Like a Prayer",
+          "v": "1989"
+        },
+        {
+          "ar": "Waka Waka",
+          "en": "Waka Waka",
+          "v": "2010"
+        },
+        {
+          "ar": "Shape of You",
+          "en": "Shape of You",
+          "v": "2017"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bohemian Rhapsody",
+          "ev": [
+            "1975",
+            "Queen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Like a Prayer",
+          "ev": [
+            "1989",
+            "Madonna"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Waka Waka (This Time for Africa)",
+          "ev": [
+            "2010",
+            "Shakira"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shape of You",
+          "ev": [
+            "2017",
+            "Ed Sheeran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-029",
+      "cat": "w-music",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب ألبومات تيلور سويفت دي من الأقدم للأحدث.",
+        "en": "Put these Taylor Swift albums in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Fearless",
+          "en": "Fearless",
+          "v": "2008"
+        },
+        {
+          "ar": "Red",
+          "en": "Red",
+          "v": "2012"
+        },
+        {
+          "ar": "1989",
+          "en": "1989",
+          "v": "2014"
+        },
+        {
+          "ar": "Folklore",
+          "en": "Folklore",
+          "v": "2020"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fearless (Taylor Swift album)",
+          "ev": [
+            "2008",
+            "Taylor Swift"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Red (Taylor Swift album)",
+          "ev": [
+            "2012",
+            "Taylor Swift"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1989 (Taylor Swift album)",
+          "ev": [
+            "2014",
+            "Taylor Swift"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Folklore (Taylor Swift album)",
+          "ev": [
+            "2020",
+            "Taylor Swift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-030",
+      "cat": "w-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي آلة من دول نحاسية؟",
+        "en": "Which of these is a brass instrument?"
+      },
+      "a": {
+        "ar": "البوق (الترومبيت)",
+        "en": "Trumpet"
+      },
+      "x": [
+        {
+          "ar": "الكمان",
+          "en": "Violin"
+        },
+        {
+          "ar": "التشيلو",
+          "en": "Cello"
+        },
+        {
+          "ar": "القيثارة (الهارب)",
+          "en": "Harp"
+        }
+      ],
+      "why": {
+        "ar": "الترومبيت نحاسية، والباقي آلات وترية.",
+        "en": "The trumpet is brass; the rest are string instruments."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Trumpet",
+          "ev": [
+            "brass instrument",
+            "trumpet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Violin",
+          "ev": [
+            "string instrument",
+            "violin"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cello",
+          "ev": [
+            "string instrument",
+            "cello"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harp",
+          "ev": [
+            "string instrument",
+            "harp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-031",
+      "cat": "w-music",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مؤلف نمساوي؟",
+        "en": "Which of these composers is not Austrian?"
+      },
+      "a": {
+        "ar": "تشايكوفسكي",
+        "en": "Tchaikovsky"
+      },
+      "x": [
+        {
+          "ar": "هايدن",
+          "en": "Haydn"
+        },
+        {
+          "ar": "شوبرت",
+          "en": "Schubert"
+        },
+        {
+          "ar": "يوهان شتراوس الابن",
+          "en": "Johann Strauss II"
+        }
+      ],
+      "why": {
+        "ar": "تشايكوفسكي روسي، والباقي نمساويين.",
+        "en": "Tchaikovsky was Russian; the others were Austrian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pyotr Ilyich Tchaikovsky",
+          "ev": [
+            "Russian composer",
+            "Tchaikovsky"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Joseph Haydn",
+          "ev": [
+            "Austrian composer",
+            "Haydn"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Franz Schubert",
+          "ev": [
+            "Austrian composer",
+            "Schubert"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Johann Strauss II",
+          "ev": [
+            "Austrian composer",
+            "Strauss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-032",
+      "cat": "w-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم فرقة، والباقي مغنيين فرديين؟",
+        "en": "Which of these is a band, while the others are solo artists?"
+      },
+      "a": {
+        "ar": "BTS",
+        "en": "BTS"
+      },
+      "x": [
+        {
+          "ar": "أديل",
+          "en": "Adele"
+        },
+        {
+          "ar": "إيمينيم",
+          "en": "Eminem"
+        },
+        {
+          "ar": "مادونا",
+          "en": "Madonna"
+        }
+      ],
+      "why": {
+        "ar": "BTS فرقة من سبعة أعضاء، والباقي بيغنّوا لوحدهم.",
+        "en": "BTS is a seven-member group; the others perform solo."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "BTS",
+          "ev": [
+            "BTS",
+            "boy band"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Adele",
+          "ev": [
+            "Adele",
+            "singer-songwriter"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Eminem",
+          "ev": [
+            "Eminem",
+            "rapper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Madonna",
+          "ev": [
+            "Madonna",
+            "singer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-033",
+      "cat": "w-music",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش علامة سرعة في الموسيقى؟",
+        "en": "Which of these is not a tempo (speed) marking in music?"
+      },
+      "a": {
+        "ar": "Forte",
+        "en": "Forte"
+      },
+      "x": [
+        {
+          "ar": "Allegro",
+          "en": "Allegro"
+        },
+        {
+          "ar": "Andante",
+          "en": "Andante"
+        },
+        {
+          "ar": "Adagio",
+          "en": "Adagio"
+        }
+      ],
+      "why": {
+        "ar": "Forte معناها بصوت عالي (مستوى الصوت)، والباقي سرعات.",
+        "en": "Forte means loud (a volume marking); the others are speeds."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dynamics (music)",
+          "ev": [
+            "forte",
+            "loud"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tempo",
+          "ev": [
+            "Allegro",
+            "Andante",
+            "Adagio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-034",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بون في ألمانيا سنة 1770.",
+          "en": "I was born in Bonn, Germany, in 1770."
+        },
+        {
+          "ar": "ألّفت تسع سيمفونيات.",
+          "en": "I composed nine symphonies."
+        },
+        {
+          "ar": "فقدت سمعي وأنا لسه بألّف.",
+          "en": "I lost my hearing while still composing."
+        },
+        {
+          "ar": "السيمفونية التاسعة بتاعتي فيها «نشيد الفرح».",
+          "en": "My Ninth Symphony contains the \"Ode to Joy\"."
+        }
+      ],
+      "a": {
+        "ar": "بيتهوفن",
+        "en": "Beethoven"
+      },
+      "x": [
+        {
+          "ar": "موتسارت",
+          "en": "Mozart"
+        },
+        {
+          "ar": "باخ",
+          "en": "Bach"
+        },
+        {
+          "ar": "شوبان",
+          "en": "Chopin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ludwig van Beethoven",
+          "ev": [
+            "Bonn",
+            "1770"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ludwig van Beethoven",
+          "ev": [
+            "Ninth Symphony",
+            "Ode to Joy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ludwig van Beethoven",
+          "ev": [
+            "heroic period",
+            "deafness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-035",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بي سيتي في ميشيجان سنة 1958.",
+          "en": "I was born in Bay City, Michigan, in 1958."
+        },
+        {
+          "ar": "سنة 1983 طلّعت ألبوم أول باسمي.",
+          "en": "In 1983 I released a self-titled debut album."
+        },
+        {
+          "ar": "من أشهر أغانيّ «Like a Prayer» و«Vogue».",
+          "en": "Among my best-known songs are \"Like a Prayer\" and \"Vogue\"."
+        },
+        {
+          "ar": "لقبي «ملكة البوب».",
+          "en": "They call me the \"Queen of Pop\"."
+        }
+      ],
+      "a": {
+        "ar": "مادونا",
+        "en": "Madonna"
+      },
+      "x": [
+        {
+          "ar": "شير",
+          "en": "Cher"
+        },
+        {
+          "ar": "سيندي لوبر",
+          "en": "Cyndi Lauper"
+        },
+        {
+          "ar": "كايلي مينوج",
+          "en": "Kylie Minogue"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Madonna",
+          "ev": [
+            "Bay City, Michigan",
+            "1958"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Madonna",
+          "ev": [
+            "Queen of Pop",
+            "Madonna"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Madonna",
+          "ev": [
+            "Like a Prayer",
+            "Vogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-036",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في كيبيك في كندا سنة 1968.",
+          "en": "I was born in Quebec, Canada, in 1968."
+        },
+        {
+          "ar": "أنا أصغر واحدة في عيلة فيها 14 أخ وأخت.",
+          "en": "I am the youngest of 14 children."
+        },
+        {
+          "ar": "سنة 1988 كسبت الأوروفيجن وأنا بغنّي لسويسرا.",
+          "en": "In 1988 I won Eurovision singing for Switzerland."
+        },
+        {
+          "ar": "غنّيت «My Heart Will Go On» لفيلم تيتانيك.",
+          "en": "I sang \"My Heart Will Go On\" for Titanic."
+        }
+      ],
+      "a": {
+        "ar": "سيلين ديون",
+        "en": "Celine Dion"
+      },
+      "x": [
+        {
+          "ar": "ماريا كاري",
+          "en": "Mariah Carey"
+        },
+        {
+          "ar": "شانيا توين",
+          "en": "Shania Twain"
+        },
+        {
+          "ar": "باربرا سترايسند",
+          "en": "Barbra Streisand"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Celine Dion",
+          "ev": [
+            "1968",
+            "Quebec",
+            "14"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Celine Dion",
+          "ev": [
+            "1988",
+            "Eurovision",
+            "Switzerland"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "My Heart Will Go On",
+          "ev": [
+            "Titanic",
+            "Celine Dion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-037",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في هيوستن بولاية تكساس سنة 1981.",
+          "en": "I was born in Houston, Texas, in 1981."
+        },
+        {
+          "ar": "ابتديت في فرقة بنات في التسعينات.",
+          "en": "I started out in a girl group in the 1990s."
+        },
+        {
+          "ar": "ألبومي «Lemonade» طلع سنة 2016.",
+          "en": "My album \"Lemonade\" came out in 2016."
+        },
+        {
+          "ar": "جوزي هو الراپر جاي زي.",
+          "en": "My husband is the rapper Jay-Z."
+        }
+      ],
+      "a": {
+        "ar": "بيونسيه",
+        "en": "Beyoncé"
+      },
+      "x": [
+        {
+          "ar": "ريانا",
+          "en": "Rihanna"
+        },
+        {
+          "ar": "أليشيا كيز",
+          "en": "Alicia Keys"
+        },
+        {
+          "ar": "ماريا كاري",
+          "en": "Mariah Carey"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Beyoncé",
+          "ev": [
+            "Houston",
+            "1981"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Beyoncé",
+          "ev": [
+            "Lemonade",
+            "2016"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Beyoncé",
+          "ev": [
+            "Jay-Z",
+            "married"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-038",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية البيتلز: «Hey ___»",
+        "en": "Complete the Beatles song title: \"Hey ___\""
+      },
+      "a": {
+        "ar": "Jude",
+        "en": "Jude"
+      },
+      "x": [
+        {
+          "ar": "Jack",
+          "en": "Jack"
+        },
+        {
+          "ar": "Tim",
+          "en": "Tim"
+        },
+        {
+          "ar": "Max",
+          "en": "Max"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hey Jude",
+          "ev": [
+            "Hey Jude",
+            "Beatles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-039",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية مايكل جاكسون: «Billie ___»",
+        "en": "Complete the Michael Jackson song title: \"Billie ___\""
+      },
+      "a": {
+        "ar": "Jean",
+        "en": "Jean"
+      },
+      "x": [
+        {
+          "ar": "Jane",
+          "en": "Jane"
+        },
+        {
+          "ar": "Rose",
+          "en": "Rose"
+        },
+        {
+          "ar": "Ann",
+          "en": "Ann"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Billie Jean",
+          "ev": [
+            "Billie Jean",
+            "Michael Jackson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-040",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية نيرفانا: «Smells Like ___ Spirit»",
+        "en": "Complete the Nirvana song title: \"Smells Like ___ Spirit\""
+      },
+      "a": {
+        "ar": "Teen",
+        "en": "Teen"
+      },
+      "x": [
+        {
+          "ar": "Young",
+          "en": "Young"
+        },
+        {
+          "ar": "Wild",
+          "en": "Wild"
+        },
+        {
+          "ar": "Free",
+          "en": "Free"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Smells Like Teen Spirit",
+          "ev": [
+            "Smells Like Teen Spirit",
+            "Nirvana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-041",
+      "cat": "w-music",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية أديل: «Rolling in the ___»",
+        "en": "Complete the Adele song title: \"Rolling in the ___\""
+      },
+      "a": {
+        "ar": "Deep",
+        "en": "Deep"
+      },
+      "x": [
+        {
+          "ar": "Dark",
+          "en": "Dark"
+        },
+        {
+          "ar": "Rain",
+          "en": "Rain"
+        },
+        {
+          "ar": "Night",
+          "en": "Night"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rolling in the Deep",
+          "ev": [
+            "Rolling in the Deep",
+            "Adele"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-042",
+      "cat": "w-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "💃👑",
+      "q": {
+        "ar": "أغنية أبّا إيه دي؟",
+        "en": "Which ABBA song is this?"
+      },
+      "a": {
+        "ar": "Dancing Queen",
+        "en": "Dancing Queen"
+      },
+      "x": [
+        {
+          "ar": "Waterloo",
+          "en": "Waterloo"
+        },
+        {
+          "ar": "Mamma Mia",
+          "en": "Mamma Mia"
+        },
+        {
+          "ar": "Super Trouper",
+          "en": "Super Trouper"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dancing Queen",
+          "ev": [
+            "Dancing Queen",
+            "ABBA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-1-043",
+      "cat": "w-music",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🟣🌧️",
+      "q": {
+        "ar": "أغنية مين دي؟ اسمها إيه؟",
+        "en": "Which song is this?"
+      },
+      "a": {
+        "ar": "Purple Rain",
+        "en": "Purple Rain"
+      },
+      "x": [
+        {
+          "ar": "Blue Moon",
+          "en": "Blue Moon"
+        },
+        {
+          "ar": "Black Rain",
+          "en": "Black Rain"
+        },
+        {
+          "ar": "Pink Cloud",
+          "en": "Pink Cloud"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Purple Rain (song)",
+          "ev": [
+            "Purple Rain",
+            "Prince"
+          ]
+        }
+      ]
+    }
+  ]
+}

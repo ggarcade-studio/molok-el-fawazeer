@@ -347,6 +347,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   const { lang, t, say } = useLang();
   const [armed, setArmed] = useState<string | null>(null); // the question the joker is switched on for
   const [menu, setMenu] = useState(false);
+  const [reported, setReported] = useState<string | null>(null); // the question the host has reported
 
   const q = view.q;
   const me = view.players.find((p) => p.id === view.you);
@@ -375,6 +376,21 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   let dock: React.ReactNode;
   const hostBar = isHost && (
     <span className="flex gap-2">
+      {revealed && q && reported !== q.key && (
+        <button
+          type="button"
+          className="btn btn-ghost btn-small"
+          aria-label={t.flag}
+          title={t.flag}
+          onClick={() => {
+            if (!window.confirm(t.flagConfirm)) return;
+            send("flag");
+            setReported(q.key);
+          }}
+        >
+          🚩
+        </button>
+      )}
       <button type="button" className="btn btn-ghost btn-small" onClick={() => send("hold")}>
         {view.hold ? t.resume : t.hold}
       </button>
@@ -385,7 +401,13 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   );
   const pauseRow = (
     <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
-      <NextIn at={view.nextAt - offset} last={revealed && last} held={view.hold} />
+      {revealed && q && reported === q.key ? (
+        <p className="dock-note" role="status">
+          {t.flagDone}
+        </p>
+      ) : (
+        <NextIn at={view.nextAt - offset} last={revealed && last} held={view.hold} />
+      )}
       {hostBar}
     </div>
   );
@@ -479,8 +501,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     );
   } else if (asking && q) {
     const acted = view.yours.answer !== null || view.yours.locked || view.buzz?.by === view.you || me?.out;
-    if (view.yours.armed) status = <p className="text-sm font-bold text-mango">{t.jokerOn}</p>;
-    else if (!acted && view.settings.joker && !q.wager) {
+    if (!acted && view.settings.joker && !q.wager) {
       status = (
         <button
           type="button"
@@ -497,10 +518,15 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
           <span className="text-xs font-semibold opacity-75">{fill(t.jokersLeft, { n: view.yours.jokers })}</span>
         </button>
       );
-    } else if (q.mode === "all" && acted) {
+    } else if (acted) {
       status = (
         <p className="min-w-0 text-sm font-semibold" role="status">
-          {t.waitingOthers} <span className="opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
+          {view.yours.armed && <span className="me-2 font-bold text-mango">{t.jokerOn}</span>}
+          {q.mode === "all" && (
+            <>
+              {t.waitingOthers} <span className="opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
+            </>
+          )}
         </p>
       );
     }

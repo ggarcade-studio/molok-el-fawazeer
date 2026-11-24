@@ -1,0 +1,1974 @@
+{
+  "pack": "w-football-1",
+  "about": "International football: World Cups, Euros, Copa América, the Olympics, national-team nicknames, balls, mascots and the rules.",
+  "questions": [
+    {
+      "id": "w-football-1-001",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كسب كاس العالم 1998؟",
+        "en": "Who won the 1998 World Cup?"
+      },
+      "a": {
+        "ar": "فرنسا",
+        "en": "France"
+      },
+      "x": [
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        }
+      ],
+      "note": {
+        "ar": "فرنسا كانت البلد المنظِّمة وكسبت البرازيل 3-0 في النهائي.",
+        "en": "France were the hosts and beat Brazil 3-0 in the final."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1998 FIFA World Cup",
+          "ev": [
+            "won by host country",
+            "France",
+            "Brazil",
+            "3–0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-002",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«الماراكانازو» سنة 1950: مين المنتخب اللي كسب البرازيل 2-1 في الماراكانا وخد كاس العالم؟",
+        "en": "The \"Maracanazo\" of 1950: which team beat Brazil 2-1 at the Maracanã to take the World Cup?"
+      },
+      "a": {
+        "ar": "الأوروغواي",
+        "en": "Uruguay"
+      },
+      "x": [
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Uruguay v Brazil (1950 FIFA World Cup)",
+          "ev": [
+            "Uruguay won 2–1",
+            "Jules Rimet Trophy",
+            "Maracanazo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-003",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في نهائي كاس العالم 2006، زيدان اتطرد بعد ما ضرب مين براسه؟",
+        "en": "In the 2006 World Cup final, Zidane was sent off for headbutting which player?"
+      },
+      "a": {
+        "ar": "ماركو ماتيراتزي",
+        "en": "Marco Materazzi"
+      },
+      "x": [
+        {
+          "ar": "جينارو غاتوزو",
+          "en": "Gennaro Gattuso"
+        },
+        {
+          "ar": "فابيو كانافارو",
+          "en": "Fabio Cannavaro"
+        },
+        {
+          "ar": "جانلويجي بوفون",
+          "en": "Gianluigi Buffon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2006 FIFA World Cup final",
+          "ev": [
+            "Zidane",
+            "headbutting",
+            "Marco Materazzi",
+            "sent off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-004",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ماتش ألمانيا والبرازيل 7-1 في كاس العالم 2014 اتلعب في أنهي مدينة؟",
+        "en": "In which city was Germany's 7-1 win over Brazil at the 2014 World Cup played?"
+      },
+      "a": {
+        "ar": "بيلو هوريزونتي",
+        "en": "Belo Horizonte"
+      },
+      "x": [
+        {
+          "ar": "ريو دي جانيرو",
+          "en": "Rio de Janeiro"
+        },
+        {
+          "ar": "ساو باولو",
+          "en": "São Paulo"
+        },
+        {
+          "ar": "برازيليا",
+          "en": "Brasília"
+        }
+      ],
+      "note": {
+        "ar": "كان ماتش نص النهائي، على ملعب مينيراو.",
+        "en": "It was the semi-final, at the Mineirão stadium."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brazil v Germany (2014 FIFA World Cup)",
+          "ev": [
+            "7–1",
+            "semi-final",
+            "Mineirão",
+            "Belo Horizonte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-005",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المنتخب اللي فاجئ الدنيا كلها وكسب يورو 2004؟",
+        "en": "Which team stunned everyone by winning Euro 2004?"
+      },
+      "a": {
+        "ar": "اليونان",
+        "en": "Greece"
+      },
+      "x": [
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        },
+        {
+          "ar": "التشيك",
+          "en": "Czech Republic"
+        },
+        {
+          "ar": "هولندا",
+          "en": "Netherlands"
+        }
+      ],
+      "note": {
+        "ar": "قبل البطولة كانت المراهنات على فوزها 150 لـ1.",
+        "en": "Before the tournament the odds on them winning were 150-1."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2004",
+          "ev": [
+            "Greece won the match 1–0",
+            "crowned European champions",
+            "150–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-006",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«الساموراي الأزرق» (Samurai Blue) لقب منتخب مين؟",
+        "en": "Which national team is nicknamed \"Samurai Blue\"?"
+      },
+      "a": {
+        "ar": "اليابان",
+        "en": "Japan"
+      },
+      "x": [
+        {
+          "ar": "كوريا الجنوبية",
+          "en": "South Korea"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "فيتنام",
+          "en": "Vietnam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Japan national football team",
+          "ev": [
+            "nickname",
+            "Samurai Blue",
+            "represents Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-007",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كسب يورو 1992 مع إنه دخل البطولة في آخر لحظة بدل يوغوسلافيا؟",
+        "en": "Who won Euro 1992 despite only getting in at the last minute in place of Yugoslavia?"
+      },
+      "a": {
+        "ar": "الدنمارك",
+        "en": "Denmark"
+      },
+      "x": [
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "هولندا",
+          "en": "Netherlands"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 1992",
+          "ev": [
+            "Denmark",
+            "won the title",
+            "only after",
+            "Yugoslavia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-008",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كسب أول دهبية أولمبية في تاريخه في كورة الرجال في أولمبياد ريو 2016؟",
+        "en": "Which country won its first ever Olympic gold in men's football at Rio 2016?"
+      },
+      "a": {
+        "ar": "البرازيل",
+        "en": "Brazil"
+      },
+      "x": [
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        }
+      ],
+      "note": {
+        "ar": "كسبت ألمانيا في النهائي بضربات الترجيح.",
+        "en": "They beat Germany on penalties in the final."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Football at the 2016 Summer Olympics – Men's tournament",
+          "ev": [
+            "Brazil captured their first gold medal",
+            "defeating Germany on penalties"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-009",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كسب كوبا أمريكا 2021 بعد ما غلب البرازيل 1-0 في النهائي؟",
+        "en": "Who won the 2021 Copa América by beating Brazil 1-0 in the final?"
+      },
+      "a": {
+        "ar": "الأرجنتين",
+        "en": "Argentina"
+      },
+      "x": [
+        {
+          "ar": "الأوروغواي",
+          "en": "Uruguay"
+        },
+        {
+          "ar": "تشيلي",
+          "en": "Chile"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2021 Copa América",
+          "ev": [
+            "Argentina",
+            "fifteenth title",
+            "defeating Brazil 1–0",
+            "final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-010",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أول بطولة أمم أوروبية (اليورو) سنة 1960، مين اللي كسبها؟",
+        "en": "Who won the very first European Championship, in 1960?"
+      },
+      "a": {
+        "ar": "الاتحاد السوفيتي",
+        "en": "Soviet Union"
+      },
+      "x": [
+        {
+          "ar": "يوغوسلافيا",
+          "en": "Yugoslavia"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        },
+        {
+          "ar": "ألمانيا الغربية",
+          "en": "West Germany"
+        }
+      ],
+      "note": {
+        "ar": "كسب يوغوسلافيا 2-1 في النهائي في باريس بعد وقت إضافي.",
+        "en": "They beat Yugoslavia 2-1 in the final in Paris after extra time."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1960 European Nations' Cup",
+          "ev": [
+            "inaugural",
+            "won by the Soviet Union",
+            "Yugoslavia",
+            "2–1 in Paris",
+            "extra time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-011",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي ضيّع ضربة الجزاء الحاسمة لإيطاليا في نهائي كاس العالم 1994 قدام البرازيل؟",
+        "en": "Who missed the decisive penalty for Italy in the 1994 World Cup final against Brazil?"
+      },
+      "a": {
+        "ar": "روبرتو باجيو",
+        "en": "Roberto Baggio"
+      },
+      "x": [
+        {
+          "ar": "باولو مالديني",
+          "en": "Paolo Maldini"
+        },
+        {
+          "ar": "جيانفرانكو زولا",
+          "en": "Gianfranco Zola"
+        },
+        {
+          "ar": "جوزيبي سينيوري",
+          "en": "Giuseppe Signori"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1994 FIFA World Cup final",
+          "ev": [
+            "Roberto Baggio",
+            "missed the decisive penalty",
+            "Italy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-012",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "نهائي كاس العالم 2002 بين البرازيل وألمانيا اتلعب في أنهي مدينة؟",
+        "en": "In which city was the 2002 World Cup final between Brazil and Germany played?"
+      },
+      "a": {
+        "ar": "يوكوهاما",
+        "en": "Yokohama"
+      },
+      "x": [
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo"
+        },
+        {
+          "ar": "سول",
+          "en": "Seoul"
+        },
+        {
+          "ar": "أوساكا",
+          "en": "Osaka"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2002 FIFA World Cup final",
+          "ev": [
+            "International Stadium",
+            "Yokohama",
+            "30 June 2002",
+            "Germany",
+            "Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-013",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الفيفا اتأسس سنة 1904 في أنهي مدينة؟",
+        "en": "In which city was FIFA founded in 1904?"
+      },
+      "a": {
+        "ar": "باريس",
+        "en": "Paris"
+      },
+      "x": [
+        {
+          "ar": "زيورخ",
+          "en": "Zurich"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        },
+        {
+          "ar": "جنيف",
+          "en": "Geneva"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA",
+          "ev": [
+            "FIFA",
+            "was founded in the rear",
+            "Paris",
+            "21 May 1904"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-014",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي بلد كانت أول بلد تنظّم كاس العالم مرتين؟",
+        "en": "Which country was the first to host the World Cup twice?"
+      },
+      "a": {
+        "ar": "المكسيك",
+        "en": "Mexico"
+      },
+      "x": [
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        }
+      ],
+      "note": {
+        "ar": "نظّمته سنة 1970 وبعدين سنة 1986.",
+        "en": "It hosted in 1970 and then again in 1986."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1986 FIFA World Cup",
+          "ev": [
+            "Mexico was selected as the new host",
+            "first country to host the World Cup more than once",
+            "1970"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-015",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "منتخب مين لقبه «Les Bleus»؟",
+        "en": "Which national team is nicknamed \"Les Bleus\"?"
+      },
+      "a": {
+        "ar": "فرنسا",
+        "en": "France"
+      },
+      "x": [
+        {
+          "ar": "بلجيكا",
+          "en": "Belgium"
+        },
+        {
+          "ar": "سويسرا",
+          "en": "Switzerland"
+        },
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "France national football team",
+          "ev": [
+            "France",
+            "nickname",
+            "Les Bleus",
+            "The Blues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-016",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أول ماتش دولي رسمي في تاريخ الكورة سنة 1872 كان بين مين ومين؟",
+        "en": "The first official international football match, in 1872, was between which two teams?"
+      },
+      "a": {
+        "ar": "اسكتلندا وإنجلترا",
+        "en": "Scotland and England"
+      },
+      "x": [
+        {
+          "ar": "إنجلترا وويلز",
+          "en": "England and Wales"
+        },
+        {
+          "ar": "إنجلترا وأيرلندا",
+          "en": "England and Ireland"
+        },
+        {
+          "ar": "إنجلترا وفرنسا",
+          "en": "England and France"
+        }
+      ],
+      "note": {
+        "ar": "اتلعب في جلاسكو وخلص 0-0.",
+        "en": "It was played in Glasgow and ended 0-0."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1872 Scotland v England football match",
+          "ev": [
+            "Scotland",
+            "England",
+            "officially recognised by FIFA as the first international",
+            "1872",
+            "0–0 draw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-017",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الجول اللي بيتسجل من ضربة ركنية مباشرة بيتسمى إيه؟",
+        "en": "What is a goal scored directly from a corner kick called?"
+      },
+      "a": {
+        "ar": "جول أوليمبي",
+        "en": "An Olympic goal"
+      },
+      "x": [
+        {
+          "ar": "جول دهبي",
+          "en": "A golden goal"
+        },
+        {
+          "ar": "بانينكا",
+          "en": "A Panenka"
+        },
+        {
+          "ar": "رابونا",
+          "en": "A rabona"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Corner kick",
+          "ev": [
+            "goal is scored from a corner",
+            "this type of rare goal is called an Olympic goal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-018",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "البرازيل هي المنتخب الوحيد اللي لعب في كل نسخ كاس العالم من 1930 لحد 2022.",
+        "en": "Brazil is the only national team to have played at every World Cup from 1930 to 2022."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brazil national football team",
+          "ev": [
+            "only national team to have played in all",
+            "World Cup editions",
+            "without missing an edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-019",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "في كورة الرجال في الأولمبياد اللاعيبة لازم يبقوا تحت 23 سنة، ومسموح بـ3 لاعيبة بس أكبر من كده في كل فريق.",
+        "en": "In Olympic men's football, players must be under 23, with only three older players allowed per squad."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Football at the Summer Olympics",
+          "ev": [
+            "required to be under 23 years old",
+            "maximum of",
+            "three",
+            "over 23 year old players"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-020",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "منتخب إيطاليا لعب في كاس العالم 2018.",
+        "en": "Italy played at the 2018 World Cup."
+      },
+      "a": false,
+      "note": {
+        "ar": "إيطاليا خسرت الملحق قدام السويد وما اتأهلتش، لأول مرة من مونديال 1958.",
+        "en": "Italy lost a play-off to Sweden and failed to qualify, for the first time since 1958."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Italy national football team",
+          "ev": [
+            "2018 FIFA World Cup qualification",
+            "Sweden",
+            "failed to qualify for the World Cup since",
+            "1958"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-021",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "لو رمية التماس دخلت الجون على طول من غير ما حد يلمس الكورة، الجول يتحسب.",
+        "en": "If a throw-in goes straight into the goal without anyone touching the ball, the goal counts."
+      },
+      "a": false,
+      "note": {
+        "ar": "قانون اللعبة بيقول إنه ما ينفعش يتسجل جول مباشر من رمية التماس.",
+        "en": "The Laws say a goal cannot be scored directly from a throw-in."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Throw-in",
+          "ev": [
+            "goal cannot be scored directly",
+            "from a throw-in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-022",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "كاس العالم ما اتلعبش سنة 1942 ولا سنة 1946 بسبب الحرب العالمية التانية.",
+        "en": "The World Cup was not held in 1942 or 1946 because of the Second World War."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA World Cup",
+          "ev": [
+            "World War II forced the cancellation",
+            "1942 and 1946"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-023",
+      "cat": "w-football",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "أول كاس عالم في التاريخ اتلعب سنة كام؟",
+        "en": "In which year was the first ever World Cup played?"
+      },
+      "a": 1930,
+      "note": {
+        "ar": "اتلعب في الأوروغواي، وهي اللي كسبته بعد ما غلبت الأرجنتين 4-2 في النهائي.",
+        "en": "It was played in Uruguay, who won it by beating Argentina 4-2 in the final."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA World Cup",
+          "ev": [
+            "every four years",
+            "inaugural tournament in 1930"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1930 FIFA World Cup",
+          "ev": [
+            "hosts",
+            "Uruguay defeated Argentina 4–2",
+            "first nation to win"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-024",
+      "cat": "w-football",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "نقطة الجزاء بتبعد عن خط المرمى كام متر؟",
+        "en": "How many metres is the penalty spot from the goal line?"
+      },
+      "a": 11,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Penalty kick (association football)",
+          "ev": [
+            "penalty spot",
+            "12 yards",
+            "11 metres",
+            "from the goal line"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-025",
+      "cat": "w-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "الفرنسي جوست فونتين جاب كام جول في كاس العالم 1958 لوحده؟",
+        "en": "How many goals did France's Just Fontaine score at the 1958 World Cup alone?"
+      },
+      "a": 13,
+      "unit": {
+        "ar": "جول",
+        "en": "goals"
+      },
+      "note": {
+        "ar": "جابهم في 6 ماتشات بس.",
+        "en": "He got them in just six matches."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Just Fontaine",
+          "ev": [
+            "1958 FIFA World Cup",
+            "he scored 13 goals",
+            "in just six matches"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-026",
+      "cat": "w-football",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "الكروت الصفرا والحمرا اتستخدمت لأول مرة في كاس العالم سنة كام؟",
+        "en": "In which year's World Cup were yellow and red cards used for the first time?"
+      },
+      "a": 1970,
+      "note": {
+        "ar": "كان في مونديال المكسيك.",
+        "en": "It was at the World Cup in Mexico."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Penalty card",
+          "ev": [
+            "yellow cards",
+            "red cards",
+            "for the first time",
+            "1970 FIFA World Cup",
+            "Mexico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-027",
+      "cat": "w-football",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المنتخبات دي حسب أول مرة كسبت فيها كاس العالم، من الأقدم للأحدث.",
+        "en": "Put these teams in order of their first World Cup title, earliest first."
+      },
+      "items": [
+        {
+          "ar": "الأوروغواي",
+          "en": "Uruguay",
+          "v": "1930"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil",
+          "v": "1958"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina",
+          "v": "1978"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain",
+          "v": "2010"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1930 FIFA World Cup",
+          "ev": [
+            "1930 FIFA World Cup final",
+            "Uruguay defeated Argentina 4–2",
+            "first nation to win"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Brazil national football team",
+          "ev": [
+            "World Champions",
+            "1958",
+            "first title"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1978 FIFA World Cup",
+          "ev": [
+            "1978 FIFA World Cup final",
+            "first World Cup title for Argentina"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Spain national football team",
+          "ev": [
+            "World Champions",
+            "2010",
+            "first title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-028",
+      "cat": "w-football",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب البلاد دي حسب السنة اللي نظّمت فيها كاس العالم، من الأقدم للأحدث.",
+        "en": "Put these countries in order of the year they hosted the World Cup, earliest first."
+      },
+      "items": [
+        {
+          "ar": "السويد",
+          "en": "Sweden",
+          "v": "1958"
+        },
+        {
+          "ar": "إنجلترا",
+          "en": "England",
+          "v": "1966"
+        },
+        {
+          "ar": "الولايات المتحدة",
+          "en": "United States",
+          "v": "1994"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany",
+          "v": "2006"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1958 FIFA World Cup",
+          "ev": [
+            "Nordic",
+            "to have hosted a FIFA World Cup",
+            "Sweden",
+            "1958 FIFA World Cup final"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1966 FIFA World Cup",
+          "ev": [
+            "played in England",
+            "30 July 1966"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1994 FIFA World Cup",
+          "ev": [
+            "hosted by the United States",
+            "July 17, 1994"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2006 FIFA World Cup",
+          "ev": [
+            "9 July 2006 in Germany",
+            "host the event"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-029",
+      "cat": "w-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المنتخبات دي حسب أول مرة كسبت فيها بطولة اليورو، من الأقدم للأحدث.",
+        "en": "Put these teams in order of their first European Championship title, earliest first."
+      },
+      "items": [
+        {
+          "ar": "إسبانيا",
+          "en": "Spain",
+          "v": "1964"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France",
+          "v": "1984"
+        },
+        {
+          "ar": "هولندا",
+          "en": "Netherlands",
+          "v": "1988"
+        },
+        {
+          "ar": "البرتغال",
+          "en": "Portugal",
+          "v": "2016"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spain national football team",
+          "ev": [
+            "Spain won their first major title since",
+            "1964 European Championship"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "France national football team",
+          "ev": [
+            "won their first title on home soil in 1984",
+            "Michel Platini"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Netherlands national football team",
+          "ev": [
+            "regional cup best",
+            "Champions",
+            "UEFA Euro 1988"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2016",
+          "ev": [
+            "Portugal",
+            "won the tournament for the first time",
+            "UEFA Euro 2016 final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-030",
+      "cat": "w-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب كور كاس العالم الرسمية دي من الأقدم للأحدث.",
+        "en": "Put these official World Cup match balls in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "تلستار",
+          "en": "Telstar",
+          "v": "1970"
+        },
+        {
+          "ar": "تانجو",
+          "en": "Tango",
+          "v": "1978"
+        },
+        {
+          "ar": "فيفرنوفا",
+          "en": "Fevernova",
+          "v": "2002"
+        },
+        {
+          "ar": "برازوكا",
+          "en": "Brazuca",
+          "v": "2014"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adidas Telstar",
+          "ev": [
+            "official match ball",
+            "1970 FIFA World Cup in Mexico"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Adidas Tango",
+          "ev": [
+            "Tango Durlast",
+            "1978 FIFA World Cup in Argentina"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Adidas Fevernova",
+          "ev": [
+            "official match ball",
+            "2002 FIFA World Cup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Adidas Brazuca",
+          "ev": [
+            "official match ball",
+            "2014 FIFA World Cup",
+            "held in Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-031",
+      "cat": "w-football",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش منتخب من أمريكا الجنوبية؟",
+        "en": "Which of these is not a South American national team?"
+      },
+      "a": {
+        "ar": "المكسيك",
+        "en": "Mexico"
+      },
+      "x": [
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        },
+        {
+          "ar": "تشيلي",
+          "en": "Chile"
+        },
+        {
+          "ar": "الإكوادور",
+          "en": "Ecuador"
+        }
+      ],
+      "why": {
+        "ar": "المكسيك عضو في الكونكاكاف (أمريكا الشمالية)؛ التلاتة التانيين أعضاء في الكونميبول.",
+        "en": "Mexico belongs to CONCACAF (North America); the other three are members of CONMEBOL."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mexico national football team",
+          "ev": [
+            "founding member of CONCACAF",
+            "1961"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "CONMEBOL",
+          "ev": [
+            "CONMEBOL Chile",
+            "CONMEBOL Colombia",
+            "CONMEBOL Ecuador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-033",
+      "cat": "w-football",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "تلاتة من دول تمائم (mascots) لكاس العالم، وواحد كورة رسمية للبطولة. أنهي واحد الكورة؟",
+        "en": "Three of these are World Cup mascots and one is an official match ball. Which is the ball?"
+      },
+      "a": {
+        "ar": "جابولاني",
+        "en": "Jabulani"
+      },
+      "x": [
+        {
+          "ar": "فوتيكس",
+          "en": "Footix"
+        },
+        {
+          "ar": "نارانخيتو",
+          "en": "Naranjito"
+        },
+        {
+          "ar": "زاكومي",
+          "en": "Zakumi"
+        }
+      ],
+      "why": {
+        "ar": "جابولاني كورة مونديال 2010؛ فوتيكس (1998) ونارانخيتو (1982) وزاكومي (2010) تمائم.",
+        "en": "Jabulani was the 2010 ball; Footix (1998), Naranjito (1982) and Zakumi (2010) were mascots."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adidas Jabulani",
+          "ev": [
+            "Jabulani",
+            "official match ball of the 2010 FIFA World Cup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "List of FIFA World Cup official mascots",
+          "ev": [
+            "1998",
+            "Footix",
+            "cockerel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "List of FIFA World Cup official mascots",
+          "ev": [
+            "1982",
+            "Naranjito",
+            "orange"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "List of FIFA World Cup official mascots",
+          "ev": [
+            "2010",
+            "Zakumi",
+            "leopard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-034",
+      "cat": "w-football",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي نهائي كاس عالم من دول ما اتحسمش بضربات الترجيح؟",
+        "en": "Which of these World Cup finals was not decided by a penalty shoot-out?"
+      },
+      "a": {
+        "ar": "2002: البرازيل وألمانيا",
+        "en": "2002: Brazil v Germany"
+      },
+      "x": [
+        {
+          "ar": "1994: البرازيل وإيطاليا",
+          "en": "1994: Brazil v Italy"
+        },
+        {
+          "ar": "2006: إيطاليا وفرنسا",
+          "en": "2006: Italy v France"
+        },
+        {
+          "ar": "2022: الأرجنتين وفرنسا",
+          "en": "2022: Argentina v France"
+        }
+      ],
+      "why": {
+        "ar": "البرازيل كسبت ألمانيا 2-0 سنة 2002؛ التلاتة التانيين اتحسموا بضربات الترجيح.",
+        "en": "Brazil beat Germany 2-0 in 2002; the other three all went to a penalty shoot-out."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2002 FIFA World Cup final",
+          "ev": [
+            "final score was 2–0 to Brazil",
+            "fifth World Cup title"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1994 FIFA World Cup final",
+          "ev": [
+            "first to be decided by a penalty shoot-out",
+            "Roberto Baggio"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2006 FIFA World Cup final",
+          "ev": [
+            "Italy won 5–3 on",
+            "penalties",
+            "9 July 2006"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup final",
+          "ev": [
+            "Argentina won 4–2 on",
+            "penalties"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-035",
+      "cat": "w-football",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "سنة 2018 اشتريت أغلبية أسهم نادي ريال بلد الوليد الإسباني.",
+          "en": "In 2018 I became the majority owner of the Spanish club Real Valladolid."
+        },
+        {
+          "ar": "وأنا عندي 17 سنة كنت أصغر لاعب في المنتخب اللي كسب كاس العالم 1994.",
+          "en": "At 17 I was the youngest member of the squad that won the 1994 World Cup."
+        },
+        {
+          "ar": "جبت 8 أجوال في كاس العالم 2002 وخدت الحذاء الدهبي.",
+          "en": "I scored eight goals at the 2002 World Cup and took the Golden Shoe."
+        },
+        {
+          "ar": "أنا مهاجم برازيلي ولقبي «الظاهرة».",
+          "en": "I am a Brazilian striker nicknamed \"O Fenômeno\", the Phenomenon."
+        }
+      ],
+      "a": {
+        "ar": "رونالدو (البرازيلي)",
+        "en": "Ronaldo (the Brazilian)"
+      },
+      "x": [
+        {
+          "ar": "روماريو",
+          "en": "Romário"
+        },
+        {
+          "ar": "ريفالدو",
+          "en": "Rivaldo"
+        },
+        {
+          "ar": "رونالدينيو",
+          "en": "Ronaldinho"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ronaldo (Brazilian footballer)",
+          "ev": [
+            "majority owner of Real Valladolid",
+            "2018"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ronaldo (Brazilian footballer)",
+          "ev": [
+            "age 17",
+            "youngest member of the Brazilian squad",
+            "won the 1994 FIFA World Cup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2002 FIFA World Cup",
+          "ev": [
+            "Ronaldo",
+            "Golden Shoe",
+            "scoring eight goals"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ronaldo (Brazilian footballer)",
+          "ev": [
+            "nicknamed",
+            "O Fenômeno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-036",
+      "cat": "w-football",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في باريس واتربيت في ضاحية اسمها بوندي.",
+          "en": "I was born in Paris and raised in the suburb of Bondy."
+        },
+        {
+          "ar": "بدأت مشواري مع الكبار سنة 2015 في نادي موناكو.",
+          "en": "I began my senior career in 2015 at Monaco."
+        },
+        {
+          "ar": "في 2018 بقيت تاني مراهق بعد بيليه يسجّل في نهائي كاس العالم.",
+          "en": "In 2018 I became the second teenager, after Pelé, to score in a World Cup final."
+        },
+        {
+          "ar": "سجّلت هاتريك في نهائي كاس العالم 2022 ومع ذلك فرنسا خسرت.",
+          "en": "I scored a hat-trick in the 2022 World Cup final and France still lost."
+        }
+      ],
+      "a": {
+        "ar": "كيليان مبابي",
+        "en": "Kylian Mbappé"
+      },
+      "x": [
+        {
+          "ar": "أنطوان غريزمان",
+          "en": "Antoine Griezmann"
+        },
+        {
+          "ar": "عثمان ديمبيلي",
+          "en": "Ousmane Dembélé"
+        },
+        {
+          "ar": "أوليفييه جيرو",
+          "en": "Olivier Giroud"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kylian Mbappé",
+          "ev": [
+            "Born in Paris and raised in Bondy",
+            "senior career in 2015",
+            "Monaco"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kylian Mbappé",
+          "ev": [
+            "2018 FIFA World Cup",
+            "second teenager",
+            "after Pelé",
+            "World Cup final"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kylian Mbappé",
+          "ev": [
+            "2022 FIFA World Cup final",
+            "hat-trick",
+            "France finished as runners-up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-037",
+      "cat": "w-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في مدينة أوبولي في بولندا.",
+          "en": "I was born in the city of Opole, in Poland."
+        },
+        {
+          "ar": "مرة احتفلت بجول مع منتخب بلدي بشقلباظ في الهوا.",
+          "en": "I once celebrated a goal for my country with a front flip."
+        },
+        {
+          "ar": "جبت 16 جول في نهائيات كاس العالم.",
+          "en": "I scored 16 goals at World Cup finals."
+        },
+        {
+          "ar": "مهاجم ألماني، وكنت في المنتخب اللي كسب كاس العالم 2014.",
+          "en": "I am a German striker, part of the squad that won the 2014 World Cup."
+        }
+      ],
+      "a": {
+        "ar": "ميروسلاف كلوزه",
+        "en": "Miroslav Klose"
+      },
+      "x": [
+        {
+          "ar": "لوكاس بودولسكي",
+          "en": "Lukas Podolski"
+        },
+        {
+          "ar": "توماس مولر",
+          "en": "Thomas Müller"
+        },
+        {
+          "ar": "غيرد مولر",
+          "en": "Gerd Müller"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Miroslav Klose",
+          "ev": [
+            "Klose was born",
+            "Opole",
+            "Poland"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Miroslav Klose",
+          "ev": [
+            "victory for Germany",
+            "celebrated with a front flip"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Miroslav Klose",
+          "ev": [
+            "FIFA World Cup",
+            "16 goals"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Miroslav Klose",
+          "ev": [
+            "Germany squad that won the",
+            "2014 FIFA World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-038",
+      "cat": "w-football",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا على شكل «نايكي»، إلهة النصر عند الإغريق.",
+          "en": "I am shaped like Nike, the Greek goddess of victory."
+        },
+        {
+          "ar": "اتسرقت في إنجلترا سنة 1966، واللي لقاني كلب اسمه «بيكلز».",
+          "en": "I was stolen in England in 1966 and found by a dog called Pickles."
+        },
+        {
+          "ar": "البرازيل خدتني للأبد بعد لقبها التالت سنة 1970.",
+          "en": "Brazil were given me for keeps after their third title in 1970."
+        },
+        {
+          "ar": "أنا أول كاس لبطولة كاس العالم، واسمي على اسم رئيس للفيفا.",
+          "en": "I am the original World Cup trophy, named after a FIFA president."
+        }
+      ],
+      "a": {
+        "ar": "كأس جول ريميه",
+        "en": "The Jules Rimet Trophy"
+      },
+      "x": [
+        {
+          "ar": "كأس العالم الحالية",
+          "en": "The current FIFA World Cup Trophy"
+        },
+        {
+          "ar": "كأس هنري ديلوناي (اليورو)",
+          "en": "The Henri Delaunay Trophy (Euros)"
+        },
+        {
+          "ar": "كأس كوبا أمريكا",
+          "en": "The Copa América trophy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA World Cup Trophy",
+          "ev": [
+            "originally named Victory",
+            "renamed in honor of FIFA president Jules Rimet",
+            "Nike",
+            "goddess of victory"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "FIFA World Cup Trophy",
+          "ev": [
+            "Brazil",
+            "awarded the trophy in perpetuity",
+            "third title in 1970"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "FIFA World Cup Trophy",
+          "ev": [
+            "1966 FIFA World Cup in England",
+            "trophy was stolen",
+            "dog named Pickles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-039",
+      "cat": "w-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "مارادونا قال عن جوله في إنجلترا سنة 1986 إنه جه «شوية براس مارادونا وشوية بـ___»",
+        "en": "Maradona said his 1986 goal against England came \"a little with the head of Maradona and a little with ___\""
+      },
+      "a": {
+        "ar": "يد الله",
+        "en": "the hand of God"
+      },
+      "x": [
+        {
+          "ar": "يد القدر",
+          "en": "the hand of fate"
+        },
+        {
+          "ar": "يد الحظ",
+          "en": "the hand of luck"
+        },
+        {
+          "ar": "يد الحَكَم",
+          "en": "the hand of the referee"
+        }
+      ],
+      "note": {
+        "ar": "بعد كده اعترف إنه لمس الكورة بإيده.",
+        "en": "He later admitted he had handled the ball."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The hand of God",
+          "ev": [
+            "a little with the head of Maradona",
+            "a little with the hand of God",
+            "later",
+            "acknowledged"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-040",
+      "cat": "w-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "أسلوب التمريرات القصيرة والاستحواذ اللي اشتهر بيه منتخب إسبانيا اسمه «تيكي-___»",
+        "en": "The short-passing, possession style made famous by Spain's national team is called \"tiki-___\""
+      },
+      "a": {
+        "ar": "تاكا",
+        "en": "taka"
+      },
+      "x": [
+        {
+          "ar": "توكا",
+          "en": "toka"
+        },
+        {
+          "ar": "تيكي",
+          "en": "tiki"
+        },
+        {
+          "ar": "تاكي",
+          "en": "taki"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tiki-taka",
+          "ev": [
+            "Tiki-taka",
+            "style of play",
+            "short passing",
+            "possession"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tiki-taka",
+          "ev": [
+            "tiki-taka",
+            "Spain national team",
+            "2010 World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-041",
+      "cat": "w-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "أغنية شاكيرا الرسمية لكاس العالم 2010 اسمها «Waka Waka (This Time for ___)»",
+        "en": "Shakira's official song for the 2010 World Cup is \"Waka Waka (This Time for ___)\""
+      },
+      "a": {
+        "ar": "Africa (أفريقيا)",
+        "en": "Africa"
+      },
+      "x": [
+        {
+          "ar": "Glory (المجد)",
+          "en": "Glory"
+        },
+        {
+          "ar": "Freedom (الحرية)",
+          "en": "Freedom"
+        },
+        {
+          "ar": "the World (العالم)",
+          "en": "the World"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Waka Waka (This Time for Africa)",
+          "ev": [
+            "Shakira",
+            "official song of the 2010 FIFA World Cup",
+            "South Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-042",
+      "cat": "w-football",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "أسلوب لعب أياكس ومنتخب هولندا في السبعينات مع المدرب رينوس ميتشلز اسمه «الكرة ___»",
+        "en": "The 1970s style of Ajax and the Netherlands under coach Rinus Michels is known as \"___ Football\""
+      },
+      "a": {
+        "ar": "الشاملة",
+        "en": "Total"
+      },
+      "x": [
+        {
+          "ar": "الحديثة",
+          "en": "Modern"
+        },
+        {
+          "ar": "الحرة",
+          "en": "Free"
+        },
+        {
+          "ar": "السريعة",
+          "en": "Fast"
+        }
+      ],
+      "note": {
+        "ar": "فكرته إن أي لاعب في الملعب يقدر ياخد دور أي لاعب تاني.",
+        "en": "The idea: any outfield player can take over the role of any other."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Total Football",
+          "ev": [
+            "Total Football",
+            "tactical system",
+            "outfield player",
+            "role of any other player"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Total Football",
+          "ev": [
+            "Rinus Michels",
+            "during the 1970s",
+            "Ajax",
+            "Netherlands national team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-043",
+      "cat": "w-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦘⚽",
+      "q": {
+        "ar": "ده لقب منتخب مين؟",
+        "en": "Which national team's nickname is this?"
+      },
+      "a": {
+        "ar": "أستراليا (Socceroos)",
+        "en": "Australia (the Socceroos)"
+      },
+      "x": [
+        {
+          "ar": "نيوزيلندا",
+          "en": "New Zealand"
+        },
+        {
+          "ar": "جنوب أفريقيا",
+          "en": "South Africa"
+        },
+        {
+          "ar": "النمسا",
+          "en": "Austria"
+        }
+      ],
+      "note": {
+        "ar": "اللقب اخترعه صحفي من سيدني سنة 1967.",
+        "en": "The nickname was coined by a Sydney journalist in 1967."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Australia men's national soccer team",
+          "ev": [
+            "Australia's nickname",
+            "Socceroos",
+            "coined in 1967",
+            "Sydney journalist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-1-044",
+      "cat": "w-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦁🦁🦁",
+      "q": {
+        "ar": "أنهي منتخب أوروبي بيتقال عليه كده؟",
+        "en": "Which European national team is known by this name?"
+      },
+      "a": {
+        "ar": "إنجلترا (الأسود الثلاثة)",
+        "en": "England (the Three Lions)"
+      },
+      "x": [
+        {
+          "ar": "اسكتلندا",
+          "en": "Scotland"
+        },
+        {
+          "ar": "هولندا",
+          "en": "Netherlands"
+        },
+        {
+          "ar": "بلجيكا",
+          "en": "Belgium"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "England national football team",
+          "ev": [
+            "nickname",
+            "The Three Lions",
+            "The Football Association"
+          ]
+        }
+      ]
+    }
+  ]
+}

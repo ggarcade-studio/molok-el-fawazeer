@@ -252,3 +252,32 @@ export function snippets(articleText, term, max = 3, around = 170) {
   }
   return out;
 }
+
+/** One paced question to Wikidata's query service. Returns the result rows. */
+export async function sparql(query) {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    await takeTurn();
+    let res;
+    try {
+      res = await fetch("https://query.wikidata.org/sparql", {
+        method: "POST",
+        headers: { "User-Agent": UA, Accept: "application/sparql-results+json", "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ query }).toString(),
+      });
+    } catch {
+      endTurn();
+      await sleep(5000 * (attempt + 1));
+      continue;
+    }
+    endTurn();
+    if (res.status === 429 || res.status >= 500) {
+      const retry = Number(res.headers.get("retry-after")) || 15 * (attempt + 1);
+      console.error(`  Wikidata asked us to wait ${retry}s`);
+      await sleep((retry + 2) * 1000);
+      continue;
+    }
+    if (!res.ok) throw new Error(`${res.status} from Wikidata: ${(await res.text()).slice(0, 200)}`);
+    return (await res.json()).results.bindings;
+  }
+  throw new Error("gave up on Wikidata");
+}

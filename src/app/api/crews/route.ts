@@ -24,7 +24,7 @@ export async function POST(request: Request) {
     const body = await readBody(request);
     if (typeof body.reset === "string") return { ok: resetCrew(body.reset), crews: listCrews() };
     const crew = addCrew(body.name);
-    if (!crew) return Response.json({ error: "bad-request" }, { status: 400 });
+    if (!crew) throw new SyntaxError("a crew needs a name");
     return { crew, crews: listCrews() };
   });
 }

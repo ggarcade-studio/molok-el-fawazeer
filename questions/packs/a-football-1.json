@@ -7,17 +7,51 @@
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "محمد صلاح بدأ مشواره مع الكبار في أنهي نادي مصري قبل ما يحترف في بازل؟", "en": "At which Egyptian club did Mohamed Salah start his senior career before moving to Basel?" },
-      "a": { "ar": "المقاولون العرب", "en": "Al Mokawloon" },
+      "q": {
+        "ar": "محمد صلاح بدأ مشواره مع الكبار في أنهي نادي مصري قبل ما يحترف في بازل؟",
+        "en": "At which Egyptian club did Mohamed Salah start his senior career before moving to Basel?"
+      },
+      "a": {
+        "ar": "المقاولون العرب",
+        "en": "Al Mokawloon"
+      },
       "x": [
-        { "ar": "الأهلي", "en": "Al Ahly" },
-        { "ar": "الزمالك", "en": "Zamalek" },
-        { "ar": "الإسماعيلي", "en": "Ismaily" }
+        {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek"
+        },
+        {
+          "ar": "الإسماعيلي",
+          "en": "Ismaily"
+        }
       ],
-      "note": { "ar": "محمد النني كمان طلع من المقاولون وراح بازل.", "en": "Mohamed Elneny also came through Al Mokawloon and went to Basel." },
+      "note": {
+        "ar": "محمد النني كمان طلع من المقاولون وراح بازل.",
+        "en": "Mohamed Elneny also came through Al Mokawloon and went to Basel."
+      },
       "src": [
-        { "wiki": "en", "title": "Mohamed Salah", "ev": ["began his senior career in 2010", "Al Mokawloon", "FC Basel"] },
-        { "wiki": "en", "title": "Mohamed Elneny", "ev": ["2010", "Al Mokawloon", "FC Basel"] }
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "began his senior career in 2010",
+            "Al Mokawloon",
+            "FC Basel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Elneny",
+          "ev": [
+            "2010",
+            "Al Mokawloon",
+            "FC Basel"
+          ]
+        }
       ]
     },
     {
@@ -25,59 +59,170 @@
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "ملعب الأهلي القديم، اللي الفريق بيتمرن عليه دلوقتي، متسمّي على اسم أنهي أسطورة من أساطير النادي؟", "en": "Al Ahly's old stadium, now the team's training ground, is named after which club legend?" },
-      "a": { "ar": "مختار التتش", "en": "Mokhtar El Tetsh" },
+      "q": {
+        "ar": "ملعب الأهلي القديم، اللي الفريق بيتمرن عليه دلوقتي، متسمّي على اسم أنهي أسطورة من أساطير النادي؟",
+        "en": "Al Ahly's old stadium, now the team's training ground, is named after which club legend?"
+      },
+      "a": {
+        "ar": "مختار التتش",
+        "en": "Mokhtar El Tetsh"
+      },
       "x": [
-        { "ar": "صالح سليم", "en": "Saleh Selim" },
-        { "ar": "محمود الخطيب", "en": "Mahmoud El Khatib" },
-        { "ar": "حسين حجازي", "en": "Hussein Hegazi" }
+        {
+          "ar": "صالح سليم",
+          "en": "Saleh Selim"
+        },
+        {
+          "ar": "محمود الخطيب",
+          "en": "Mahmoud El Khatib"
+        },
+        {
+          "ar": "حسين حجازي",
+          "en": "Hussein Hegazi"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["Mokhtar El Tetsh", "one of the club legends", "namesake of the club's old stadium"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "Mokhtar El Tetsh",
+            "one of the club legends",
+            "namesake of the club's old stadium"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-003",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "محمد أبو تريكة جه الأهلي في يناير 2004 من أنهي نادي؟", "en": "From which club did Mohamed Aboutrika join Al Ahly in January 2004?" },
-      "a": { "ar": "الترسانة", "en": "Tersana" },
+      "q": {
+        "ar": "محمد أبو تريكة جه الأهلي في يناير 2004 من أنهي نادي؟",
+        "en": "From which club did Mohamed Aboutrika join Al Ahly in January 2004?"
+      },
+      "a": {
+        "ar": "الترسانة",
+        "en": "Tersana"
+      },
       "x": [
-        { "ar": "الإسماعيلي", "en": "Ismaily" },
-        { "ar": "المقاولون العرب", "en": "Al Mokawloon" },
-        { "ar": "غزل المحلة", "en": "Ghazl El Mahalla" }
+        {
+          "ar": "الإسماعيلي",
+          "en": "Ismaily"
+        },
+        {
+          "ar": "المقاولون العرب",
+          "en": "Al Mokawloon"
+        },
+        {
+          "ar": "غزل المحلة",
+          "en": "Ghazl El Mahalla"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Mohamed Aboutrika", "ev": ["Tersana", "January 2004", "Al Ahly"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Aboutrika",
+          "ev": [
+            "Tersana",
+            "January 2004",
+            "Al Ahly"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-004",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "نادي بيراميدز كان اسمه إيه قبل ما يتباع ويتنقل القاهرة سنة 2018؟", "en": "What was Pyramids FC called before it was sold and moved to Cairo in 2018?" },
-      "a": { "ar": "الأسيوطي سبورت", "en": "Al Assiouty Sport" },
+      "q": {
+        "ar": "نادي بيراميدز كان اسمه إيه قبل ما يتباع ويتنقل القاهرة سنة 2018؟",
+        "en": "What was Pyramids FC called before it was sold and moved to Cairo in 2018?"
+      },
+      "a": {
+        "ar": "الأسيوطي سبورت",
+        "en": "Al Assiouty Sport"
+      },
       "x": [
-        { "ar": "وادي دجلة", "en": "Wadi Degla" },
-        { "ar": "مصر المقاصة", "en": "Misr Lel Makkasa" },
-        { "ar": "بتروجت", "en": "Petrojet" }
+        {
+          "ar": "وادي دجلة",
+          "en": "Wadi Degla"
+        },
+        {
+          "ar": "مصر المقاصة",
+          "en": "Misr Lel Makkasa"
+        },
+        {
+          "ar": "بتروجت",
+          "en": "Petrojet"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Pyramids FC", "ev": ["2008 as Al Assiouty Sport", "Beni Suef", "Turki Al-Sheikh", "2018"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pyramids FC",
+          "ev": [
+            "2008 as Al Assiouty Sport",
+            "Beni Suef",
+            "Turki Al-Sheikh",
+            "2018"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-005",
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين اللي جاب جول فوز الأهلي على الزمالك في نهائي دوري أبطال أفريقيا 2020؟", "en": "Who scored Al Ahly's winning goal against Zamalek in the 2020 CAF Champions League final?" },
-      "a": { "ar": "محمد مجدي «أفشة»", "en": "Mohamed Magdy \"Afsha\"" },
+      "q": {
+        "ar": "مين اللي جاب جول فوز الأهلي على الزمالك في نهائي دوري أبطال أفريقيا 2020؟",
+        "en": "Who scored Al Ahly's winning goal against Zamalek in the 2020 CAF Champions League final?"
+      },
+      "a": {
+        "ar": "محمد مجدي «أفشة»",
+        "en": "Mohamed Magdy \"Afsha\""
+      },
       "x": [
-        { "ar": "حسين الشحات", "en": "Hussein El Shahat" },
-        { "ar": "محمود كهربا", "en": "Mahmoud Kahraba" },
-        { "ar": "مروان محسن", "en": "Marwan Mohsen" }
+        {
+          "ar": "حسين الشحات",
+          "en": "Hussein El Shahat"
+        },
+        {
+          "ar": "محمود كهربا",
+          "en": "Mahmoud Kahraba"
+        },
+        {
+          "ar": "مروان محسن",
+          "en": "Marwan Mohsen"
+        }
       ],
-      "note": { "ar": "الجول جه في الدقيقة 86، والماتش اتلعب في ستاد القاهرة من غير جمهور بسبب كورونا.", "en": "It came in the 86th minute, at an empty Cairo Stadium because of COVID-19." },
+      "note": {
+        "ar": "الجول جه في الدقيقة 86، والماتش اتلعب في ستاد القاهرة من غير جمهور بسبب كورونا.",
+        "en": "It came in the 86th minute, at an empty Cairo Stadium because of COVID-19."
+      },
       "src": [
-        { "wiki": "en", "title": "2020 CAF Champions League final", "ev": ["Mohamed Magdy", "Afsha", "winning goal for Al Ahly", "86th minute"] },
-        { "wiki": "en", "title": "2020 CAF Champions League final", "ev": ["Cairo International Stadium", "behind closed doors", "COVID-19 pandemic"] }
+        {
+          "wiki": "en",
+          "title": "2020 CAF Champions League final",
+          "ev": [
+            "Mohamed Magdy",
+            "Afsha",
+            "winning goal for Al Ahly",
+            "86th minute"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2020 CAF Champions League final",
+          "ev": [
+            "Cairo International Stadium",
+            "behind closed doors",
+            "COVID-19 pandemic"
+          ]
+        }
       ]
     },
     {
@@ -85,17 +230,52 @@
       "cat": "a-football",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "الأهلي كسب برونزية كأس العالم للأندية 2006 في اليابان بعد ما غلب أنهي فريق 2–1؟", "en": "Al Ahly took bronze at the 2006 Club World Cup in Japan by beating which team 2–1?" },
-      "a": { "ar": "كلوب أمريكا المكسيكي", "en": "Club América" },
+      "q": {
+        "ar": "الأهلي كسب برونزية كأس العالم للأندية 2006 في اليابان بعد ما غلب أنهي فريق 2–1؟",
+        "en": "Al Ahly took bronze at the 2006 Club World Cup in Japan by beating which team 2–1?"
+      },
+      "a": {
+        "ar": "كلوب أمريكا المكسيكي",
+        "en": "Club América"
+      },
       "x": [
-        { "ar": "إنترناسيونال البرازيلي", "en": "Internacional" },
-        { "ar": "برشلونة الإسباني", "en": "Barcelona" },
-        { "ar": "ساو باولو البرازيلي", "en": "São Paulo" }
+        {
+          "ar": "إنترناسيونال البرازيلي",
+          "en": "Internacional"
+        },
+        {
+          "ar": "برشلونة الإسباني",
+          "en": "Barcelona"
+        },
+        {
+          "ar": "ساو باولو البرازيلي",
+          "en": "São Paulo"
+        }
       ],
-      "note": { "ar": "أبو تريكة طلع هداف البطولة بـ3 أجوال.", "en": "Aboutrika was the tournament's top scorer with 3 goals." },
+      "note": {
+        "ar": "أبو تريكة طلع هداف البطولة بـ3 أجوال.",
+        "en": "Aboutrika was the tournament's top scorer with 3 goals."
+      },
       "src": [
-        { "wiki": "en", "title": "Al Ahly SC", "ev": ["bronze medal", "Club América", "2–1", "Yokohama"] },
-        { "wiki": "en", "title": "2006 FIFA Club World Cup", "ev": ["top scorer", "Mohamed Aboutrika", "3 goals"] }
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "bronze medal",
+            "Club América",
+            "2–1",
+            "Yokohama"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2006 FIFA Club World Cup",
+          "ev": [
+            "top scorer",
+            "Mohamed Aboutrika",
+            "3 goals"
+          ]
+        }
       ]
     },
     {
@@ -103,17 +283,50 @@
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "بيتسو موسيماني، اللي مسك تدريب الأهلي سنة 2020، من أنهي بلد؟", "en": "Pitso Mosimane, who took over as Al Ahly coach in 2020, is from which country?" },
-      "a": { "ar": "جنوب أفريقيا", "en": "South Africa" },
+      "q": {
+        "ar": "بيتسو موسيماني، اللي مسك تدريب الأهلي سنة 2020، من أنهي بلد؟",
+        "en": "Pitso Mosimane, who took over as Al Ahly coach in 2020, is from which country?"
+      },
+      "a": {
+        "ar": "جنوب أفريقيا",
+        "en": "South Africa"
+      },
       "x": [
-        { "ar": "نيجيريا", "en": "Nigeria" },
-        { "ar": "غانا", "en": "Ghana" },
-        { "ar": "زامبيا", "en": "Zambia" }
+        {
+          "ar": "نيجيريا",
+          "en": "Nigeria"
+        },
+        {
+          "ar": "غانا",
+          "en": "Ghana"
+        },
+        {
+          "ar": "زامبيا",
+          "en": "Zambia"
+        }
       ],
-      "note": { "ar": "كان أول مدرب أفريقي غير مصري يدرب الأهلي.", "en": "He was the first non-Egyptian African to manage Al Ahly." },
+      "note": {
+        "ar": "كان أول مدرب أفريقي غير مصري يدرب الأهلي.",
+        "en": "He was the first non-Egyptian African to manage Al Ahly."
+      },
       "src": [
-        { "wiki": "en", "title": "Pitso Mosimane", "ev": ["Pitso John Hamilton Mosimane", "South African"] },
-        { "wiki": "en", "title": "Pitso Mosimane", "ev": ["30 September 2020", "head coach of Al Ahly", "first non-Egyptian African"] }
+        {
+          "wiki": "en",
+          "title": "Pitso Mosimane",
+          "ev": [
+            "Pitso John Hamilton Mosimane",
+            "South African"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pitso Mosimane",
+          "ev": [
+            "30 September 2020",
+            "head coach of Al Ahly",
+            "first non-Egyptian African"
+          ]
+        }
       ]
     },
     {
@@ -121,59 +334,168 @@
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "مين أول نادي كسب كأس مصر، سنة 1922؟", "en": "Which club was the first to win the Egypt Cup, in 1922?" },
-      "a": { "ar": "الزمالك", "en": "Zamalek" },
+      "q": {
+        "ar": "مين أول نادي كسب كأس مصر، سنة 1922؟",
+        "en": "Which club was the first to win the Egypt Cup, in 1922?"
+      },
+      "a": {
+        "ar": "الزمالك",
+        "en": "Zamalek"
+      },
       "x": [
-        { "ar": "الأهلي", "en": "Al Ahly" },
-        { "ar": "الترسانة", "en": "Tersana" },
-        { "ar": "الاتحاد السكندري", "en": "Al Ittihad Alexandria" }
+        {
+          "ar": "الأهلي",
+          "en": "Al Ahly"
+        },
+        {
+          "ar": "الترسانة",
+          "en": "Tersana"
+        },
+        {
+          "ar": "الاتحاد السكندري",
+          "en": "Al Ittihad Alexandria"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Egypt Cup", "ev": ["Zamalek", "first team to win the title in 1922"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt Cup",
+          "ev": [
+            "Zamalek",
+            "first team to win the title in 1922"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-009",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "بيراميدز كسب أول دوري أبطال أفريقيا في تاريخه سنة 2025 على حساب مين في النهائي؟", "en": "Pyramids won their first CAF Champions League in 2025 by beating which club in the final?" },
-      "a": { "ar": "ماميلودي صن داونز", "en": "Mamelodi Sundowns" },
+      "q": {
+        "ar": "بيراميدز كسب أول دوري أبطال أفريقيا في تاريخه سنة 2025 على حساب مين في النهائي؟",
+        "en": "Pyramids won their first CAF Champions League in 2025 by beating which club in the final?"
+      },
+      "a": {
+        "ar": "ماميلودي صن داونز",
+        "en": "Mamelodi Sundowns"
+      },
       "x": [
-        { "ar": "الوداد المغربي", "en": "Wydad Casablanca" },
-        { "ar": "الترجي التونسي", "en": "Espérance de Tunis" },
-        { "ar": "أورلاندو بايرتس", "en": "Orlando Pirates" }
+        {
+          "ar": "الوداد المغربي",
+          "en": "Wydad Casablanca"
+        },
+        {
+          "ar": "الترجي التونسي",
+          "en": "Espérance de Tunis"
+        },
+        {
+          "ar": "أورلاندو بايرتس",
+          "en": "Orlando Pirates"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "2025 CAF Champions League final", "ev": ["Pyramids", "defeated", "Mamelodi Sundowns", "3–2 on aggregate", "first CAF Champions League title"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2025 CAF Champions League final",
+          "ev": [
+            "Pyramids",
+            "defeated",
+            "Mamelodi Sundowns",
+            "3–2 on aggregate",
+            "first CAF Champions League title"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-010",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "في كأس العالم للأندية 2020، الأهلي خسر في نص النهائي 2–0 من أنهي فريق أوروبي؟", "en": "At the 2020 Club World Cup, Al Ahly lost their semi-final 2–0 to which European club?" },
-      "a": { "ar": "بايرن ميونخ", "en": "Bayern Munich" },
+      "q": {
+        "ar": "في كأس العالم للأندية 2020، الأهلي خسر في نص النهائي 2–0 من أنهي فريق أوروبي؟",
+        "en": "At the 2020 Club World Cup, Al Ahly lost their semi-final 2–0 to which European club?"
+      },
+      "a": {
+        "ar": "بايرن ميونخ",
+        "en": "Bayern Munich"
+      },
       "x": [
-        { "ar": "ريال مدريد", "en": "Real Madrid" },
-        { "ar": "ليفربول", "en": "Liverpool" },
-        { "ar": "تشيلسي", "en": "Chelsea" }
+        {
+          "ar": "ريال مدريد",
+          "en": "Real Madrid"
+        },
+        {
+          "ar": "ليفربول",
+          "en": "Liverpool"
+        },
+        {
+          "ar": "تشيلسي",
+          "en": "Chelsea"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["Bayern Munich", "2020 FIFA Club World Cup", "Bayern defeated Al Ahly 2–0"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "Bayern Munich",
+            "2020 FIFA Club World Cup",
+            "Bayern defeated Al Ahly 2–0"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-011",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "صالح سليم، نجم الأهلي ورئيسه بعد كده، كان لقبه إيه؟", "en": "What was the nickname of Saleh Selim, the Al Ahly star who later became club president?" },
-      "a": { "ar": "المايسترو", "en": "El Maestro" },
+      "q": {
+        "ar": "صالح سليم، نجم الأهلي ورئيسه بعد كده، كان لقبه إيه؟",
+        "en": "What was the nickname of Saleh Selim, the Al Ahly star who later became club president?"
+      },
+      "a": {
+        "ar": "المايسترو",
+        "en": "El Maestro"
+      },
       "x": [
-        { "ar": "الجنرال", "en": "The General" },
-        { "ar": "الثعلب", "en": "The Fox" },
-        { "ar": "المعلم", "en": "El Moallem (The Boss)" }
+        {
+          "ar": "الجنرال",
+          "en": "The General"
+        },
+        {
+          "ar": "الثعلب",
+          "en": "The Fox"
+        },
+        {
+          "ar": "المعلم",
+          "en": "El Moallem (The Boss)"
+        }
       ],
-      "note": { "ar": "ومثّل كمان في فيلم «الشموع السوداء» سنة 1962.", "en": "He also acted in the 1962 film Black Candles." },
+      "note": {
+        "ar": "ومثّل كمان في فيلم «الشموع السوداء» سنة 1962.",
+        "en": "He also acted in the 1962 film Black Candles."
+      },
       "src": [
-        { "wiki": "en", "title": "Saleh Selim", "ev": ["13th president of Al Ahly SC", "nicknamed", "El Maestro"] },
-        { "wiki": "en", "title": "Saleh Selim", "ev": ["1962 film", "Black Candles"] }
+        {
+          "wiki": "en",
+          "title": "Saleh Selim",
+          "ev": [
+            "13th president of Al Ahly SC",
+            "nicknamed",
+            "El Maestro"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saleh Selim",
+          "ev": [
+            "1962 film",
+            "Black Candles"
+          ]
+        }
       ]
     },
     {
@@ -181,30 +503,85 @@
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "وسام أبو علي سجل هاتريك للأهلي في كأس العالم للأندية 2025 في ماتش خلص 4–4. قدام مين؟", "en": "Wessam Abou Ali scored a hat-trick for Al Ahly in a 4–4 draw at the 2025 Club World Cup. Against whom?" },
-      "a": { "ar": "بورتو", "en": "Porto" },
+      "q": {
+        "ar": "وسام أبو علي سجل هاتريك للأهلي في كأس العالم للأندية 2025 في ماتش خلص 4–4. قدام مين؟",
+        "en": "Wessam Abou Ali scored a hat-trick for Al Ahly in a 4–4 draw at the 2025 Club World Cup. Against whom?"
+      },
+      "a": {
+        "ar": "بورتو",
+        "en": "Porto"
+      },
       "x": [
-        { "ar": "بالميراس", "en": "Palmeiras" },
-        { "ar": "إنتر ميامي", "en": "Inter Miami" },
-        { "ar": "بنفيكا", "en": "Benfica" }
+        {
+          "ar": "بالميراس",
+          "en": "Palmeiras"
+        },
+        {
+          "ar": "إنتر ميامي",
+          "en": "Inter Miami"
+        },
+        {
+          "ar": "بنفيكا",
+          "en": "Benfica"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Wessam Abou Ali", "ev": ["hat-trick", "4–4 draw", "Porto", "2025 FIFA Club World Cup"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wessam Abou Ali",
+          "ev": [
+            "hat-trick",
+            "4–4 draw",
+            "Porto",
+            "2025 FIFA Club World Cup"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-013",
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "نادي إنبي تبع شركة في أنهي مجال؟", "en": "The club ENPPI belongs to a company in which industry?" },
-      "a": { "ar": "البترول", "en": "Petroleum" },
+      "q": {
+        "ar": "نادي إنبي تبع شركة في أنهي مجال؟",
+        "en": "The club ENPPI belongs to a company in which industry?"
+      },
+      "a": {
+        "ar": "البترول",
+        "en": "Petroleum"
+      },
       "x": [
-        { "ar": "الكهرباء", "en": "Electricity" },
-        { "ar": "الاتصالات", "en": "Telecoms" },
-        { "ar": "البنوك", "en": "Banking" }
+        {
+          "ar": "الكهرباء",
+          "en": "Electricity"
+        },
+        {
+          "ar": "الاتصالات",
+          "en": "Telecoms"
+        },
+        {
+          "ar": "البنوك",
+          "en": "Banking"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "ENPPI SC", "ev": ["ENPPI", "The Petroleum Club"] },
-        { "wiki": "ar", "title": "نادي إنبي", "ev": ["يتبع لشركة إنبي", "للصناعات البترولية"] }
+        {
+          "wiki": "en",
+          "title": "ENPPI SC",
+          "ev": [
+            "ENPPI",
+            "The Petroleum Club"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "نادي إنبي",
+          "ev": [
+            "يتبع لشركة إنبي",
+            "للصناعات البترولية"
+          ]
+        }
       ]
     },
     {
@@ -212,59 +589,166 @@
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي نادي الكاف اختاره «نادي القرن العشرين» في أفريقيا؟", "en": "Which club did CAF name the African Club of the 20th Century?" },
-      "a": { "ar": "الأهلي", "en": "Al Ahly" },
+      "q": {
+        "ar": "أنهي نادي الكاف اختاره «نادي القرن العشرين» في أفريقيا؟",
+        "en": "Which club did CAF name the African Club of the 20th Century?"
+      },
+      "a": {
+        "ar": "الأهلي",
+        "en": "Al Ahly"
+      },
       "x": [
-        { "ar": "الزمالك", "en": "Zamalek" },
-        { "ar": "الترجي التونسي", "en": "Espérance de Tunis" },
-        { "ar": "مازيمبي الكونغولي", "en": "TP Mazembe" }
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek"
+        },
+        {
+          "ar": "الترجي التونسي",
+          "en": "Espérance de Tunis"
+        },
+        {
+          "ar": "مازيمبي الكونغولي",
+          "en": "TP Mazembe"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["Al Ahly was voted by CAF", "African Club of the 20th Century"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "Al Ahly was voted by CAF",
+            "African Club of the 20th Century"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-015",
       "cat": "a-football",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "الزمالك كسب دوري أبطال أفريقيا 2002، وكانت خامس بطولة ليه. غلب مين في النهائي؟", "en": "Zamalek won the 2002 CAF Champions League, their fifth title. Who did they beat in the final?" },
-      "a": { "ar": "الرجاء المغربي", "en": "Raja Casablanca" },
+      "q": {
+        "ar": "الزمالك كسب دوري أبطال أفريقيا 2002، وكانت خامس بطولة ليه. غلب مين في النهائي؟",
+        "en": "Zamalek won the 2002 CAF Champions League, their fifth title. Who did they beat in the final?"
+      },
+      "a": {
+        "ar": "الرجاء المغربي",
+        "en": "Raja Casablanca"
+      },
       "x": [
-        { "ar": "الترجي التونسي", "en": "Espérance de Tunis" },
-        { "ar": "أشانتي كوتوكو الغاني", "en": "Asante Kotoko" },
-        { "ar": "إنييمبا النيجيري", "en": "Enyimba" }
+        {
+          "ar": "الترجي التونسي",
+          "en": "Espérance de Tunis"
+        },
+        {
+          "ar": "أشانتي كوتوكو الغاني",
+          "en": "Asante Kotoko"
+        },
+        {
+          "ar": "إنييمبا النيجيري",
+          "en": "Enyimba"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "2002 CAF Champions League", "ev": ["Zamalek", "defeated", "Raja Casablanca", "in the final to win their fifth title"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2002 CAF Champions League",
+          "ev": [
+            "Zamalek",
+            "defeated",
+            "Raja Casablanca",
+            "in the final to win their fifth title"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-016",
       "cat": "a-football",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي نادي إسكندراني لقبه «سيد البلد»؟", "en": "Which Alexandria club is nicknamed \"Sayed El Balad\" (Masters of the City)?" },
-      "a": { "ar": "الاتحاد السكندري", "en": "Al Ittihad Alexandria" },
+      "q": {
+        "ar": "أنهي نادي إسكندراني لقبه «سيد البلد»؟",
+        "en": "Which Alexandria club is nicknamed \"Sayed El Balad\" (Masters of the City)?"
+      },
+      "a": {
+        "ar": "الاتحاد السكندري",
+        "en": "Al Ittihad Alexandria"
+      },
       "x": [
-        { "ar": "سموحة", "en": "Smouha" },
-        { "ar": "الأوليمبي", "en": "Olympic Club" },
-        { "ar": "حرس الحدود", "en": "Haras El Hodoud" }
+        {
+          "ar": "سموحة",
+          "en": "Smouha"
+        },
+        {
+          "ar": "الأوليمبي",
+          "en": "Olympic Club"
+        },
+        {
+          "ar": "حرس الحدود",
+          "en": "Haras El Hodoud"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Al Ittihad Alexandria Club", "ev": ["Al Ittihad", "سيد البلد", "Masters of the City"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ittihad Alexandria Club",
+          "ev": [
+            "Al Ittihad",
+            "سيد البلد",
+            "Masters of the City"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-017",
       "cat": "a-football",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "حازم إمام نجم الزمالك، أبوه كمان كان نجم في الزمالك. مين هو؟", "en": "Zamalek star Hazem Emam's father was a Zamalek star too. Who is he?" },
-      "a": { "ar": "حمادة إمام", "en": "Hamada Emam" },
+      "q": {
+        "ar": "حازم إمام نجم الزمالك، أبوه كمان كان نجم في الزمالك. مين هو؟",
+        "en": "Zamalek star Hazem Emam's father was a Zamalek star too. Who is he?"
+      },
+      "a": {
+        "ar": "حمادة إمام",
+        "en": "Hamada Emam"
+      },
       "x": [
-        { "ar": "طه بصري", "en": "Taha Basry" },
-        { "ar": "فاروق جعفر", "en": "Farouk Gaafar" },
-        { "ar": "علي خليل", "en": "Ali Khalil" }
+        {
+          "ar": "طه بصري",
+          "en": "Taha Basry"
+        },
+        {
+          "ar": "فاروق جعفر",
+          "en": "Farouk Gaafar"
+        },
+        {
+          "ar": "علي خليل",
+          "en": "Ali Khalil"
+        }
       ],
-      "note": { "ar": "حمادة إمام لعب مسيرته كلها في الزمالك وكان لقبه «الثعلب».", "en": "Hamada Emam spent his whole career at Zamalek and was nicknamed the Fox." },
+      "note": {
+        "ar": "حمادة إمام لعب مسيرته كلها في الزمالك وكان لقبه «الثعلب».",
+        "en": "Hamada Emam spent his whole career at Zamalek and was nicknamed the Fox."
+      },
       "src": [
-        { "wiki": "en", "title": "Hamada Emam", "ev": ["Hamada Emam", "with his son Hazem Emam"] },
-        { "wiki": "en", "title": "Hamada Emam", "ev": ["nicknamed the Fox", "spent his entire career with Zamalek"] }
+        {
+          "wiki": "en",
+          "title": "Hamada Emam",
+          "ev": [
+            "Hamada Emam",
+            "with his son Hazem Emam"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hamada Emam",
+          "ev": [
+            "nicknamed the Fox",
+            "spent his entire career with Zamalek"
+          ]
+        }
       ]
     },
     {
@@ -272,32 +756,87 @@
       "cat": "a-football",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "عصام الحضري لعب للأهلي والزمالك والإسماعيلي.", "en": "Goalkeeper Essam El Hadary played for Al Ahly, Zamalek and Ismaily." },
+      "q": {
+        "ar": "عصام الحضري لعب للأهلي والزمالك والإسماعيلي.",
+        "en": "Goalkeeper Essam El Hadary played for Al Ahly, Zamalek and Ismaily."
+      },
       "a": true,
-      "note": { "ar": "الأهلي من 1996 لـ 2008، وبعد سيون السويسري لعب للإسماعيلي وبعده الزمالك.", "en": "Al Ahly from 1996 to 2008; after Sion in Switzerland, Ismaily and then Zamalek." },
-      "src": [{ "wiki": "en", "title": "Essam El Hadary", "ev": ["1996–2008", "Al Ahly", "Sion", "Ismaily", "Zamalek"] }]
+      "note": {
+        "ar": "الأهلي من 1996 لـ 2008، وبعد سيون السويسري لعب للإسماعيلي وبعده الزمالك.",
+        "en": "Al Ahly from 1996 to 2008; after Sion in Switzerland, Ismaily and then Zamalek."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Essam El Hadary",
+          "ev": [
+            "1996–2008",
+            "Al Ahly",
+            "Sion",
+            "Ismaily",
+            "Zamalek"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-019",
       "cat": "a-football",
       "d": 3,
       "type": "tf",
-      "q": { "ar": "المهندس اللي صمم ستاد القاهرة الدولي هو نفسه اللي صمم الاستاد الأولمبي في برلين.", "en": "Cairo International Stadium was designed by the same architect as Berlin's Olympic Stadium." },
+      "q": {
+        "ar": "المهندس اللي صمم ستاد القاهرة الدولي هو نفسه اللي صمم الاستاد الأولمبي في برلين.",
+        "en": "Cairo International Stadium was designed by the same architect as Berlin's Olympic Stadium."
+      },
       "a": true,
-      "note": { "ar": "المهندس الألماني فيرنر مارش.", "en": "The German architect Werner March." },
-      "src": [{ "wiki": "en", "title": "Cairo International Stadium", "ev": ["architect of the stadium", "Werner March", "Olympic Stadium in Berlin"] }]
+      "note": {
+        "ar": "المهندس الألماني فيرنر مارش.",
+        "en": "The German architect Werner March."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo International Stadium",
+          "ev": [
+            "architect of the stadium",
+            "Werner March",
+            "Olympic Stadium in Berlin"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-020",
       "cat": "a-football",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "أكبر فوز في تاريخ ماتشات القمة كان 6–0، واللي كسب هو الأهلي.", "en": "The biggest win in the history of the Cairo derby was 6–0, and Al Ahly were the winners." },
+      "q": {
+        "ar": "أكبر فوز في تاريخ ماتشات القمة كان 6–0، واللي كسب هو الأهلي.",
+        "en": "The biggest win in the history of the Cairo derby was 6–0, and Al Ahly were the winners."
+      },
       "a": false,
-      "note": { "ar": "الزمالك هو اللي كسب 6–0، ومرتين: سنة 1942 وسنة 1944.", "en": "It was Zamalek who won 6–0, and twice: in 1942 and in 1944." },
+      "note": {
+        "ar": "الزمالك هو اللي كسب 6–0، ومرتين: سنة 1942 وسنة 1944.",
+        "en": "It was Zamalek who won 6–0, and twice: in 1942 and in 1944."
+      },
       "src": [
-        { "wiki": "en", "title": "Cairo derby", "ev": ["largest winning margin in this derby was 6–0 for Zamalek", "1942"] },
-        { "wiki": "en", "title": "Cairo derby", "ev": ["largest victory", "2 January 1942", "2 June 1944"] }
+        {
+          "wiki": "en",
+          "title": "Cairo derby",
+          "ev": [
+            "largest winning margin in this derby was 6–0 for Zamalek",
+            "1942"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo derby",
+          "ev": [
+            "largest victory",
+            "2 January 1942",
+            "2 June 1944"
+          ]
+        }
       ]
     },
     {
@@ -305,76 +844,189 @@
       "cat": "a-football",
       "d": 3,
       "type": "tf",
-      "q": { "ar": "أول رئيس للنادي الأهلي كان بريطاني.", "en": "Al Ahly's first president was British." },
+      "q": {
+        "ar": "أول رئيس للنادي الأهلي كان بريطاني.",
+        "en": "Al Ahly's first president was British."
+      },
       "a": true,
-      "note": { "ar": "ألفريد ميتشل إنس، مستشار وزارة المالية وقتها.", "en": "Alfred Mitchell-Innes, an adviser to the Ministry of Finance at the time." },
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["first headed by", "Alfred Mitchell-Innes", "British advisor to the Ministry of Finance"] }]
+      "note": {
+        "ar": "ألفريد ميتشل إنس، مستشار وزارة المالية وقتها.",
+        "en": "Alfred Mitchell-Innes, an adviser to the Ministry of Finance at the time."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "first headed by",
+            "Alfred Mitchell-Innes",
+            "British advisor to the Ministry of Finance"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-022",
       "cat": "a-football",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "حسام حسن لعب للأهلي بس، وعمره ما لبس فانلة الزمالك.", "en": "Hossam Hassan only ever played for Al Ahly and never wore a Zamalek shirt." },
+      "q": {
+        "ar": "حسام حسن لعب للأهلي بس، وعمره ما لبس فانلة الزمالك.",
+        "en": "Hossam Hassan only ever played for Al Ahly and never wore a Zamalek shirt."
+      },
       "a": false,
-      "note": { "ar": "لعب للزمالك من 2000 لـ 2004 بعد سنين طويلة في الأهلي.", "en": "He played for Zamalek from 2000 to 2004 after many years at Al Ahly." },
-      "src": [{ "wiki": "en", "title": "Hossam Hassan", "ev": ["1992–1999", "Al Ahly", "2000–2004", "Zamalek"] }]
+      "note": {
+        "ar": "لعب للزمالك من 2000 لـ 2004 بعد سنين طويلة في الأهلي.",
+        "en": "He played for Zamalek from 2000 to 2004 after many years at Al Ahly."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hossam Hassan",
+          "ev": [
+            "1992–1999",
+            "Al Ahly",
+            "2000–2004",
+            "Zamalek"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-023",
       "cat": "a-football",
       "d": 1,
       "type": "num",
-      "q": { "ar": "النادي الأهلي اتأسس سنة كام؟", "en": "In which year was Al Ahly founded?" },
+      "q": {
+        "ar": "النادي الأهلي اتأسس سنة كام؟",
+        "en": "In which year was Al Ahly founded?"
+      },
       "a": 1907,
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["Al Ahly", "Founded on 24 April 1907"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "Al Ahly",
+            "Founded on 24 April 1907"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-024",
       "cat": "a-football",
       "d": 2,
       "type": "num",
-      "q": { "ar": "الدوري المصري الممتاز بدأ سنة كام؟", "en": "In which year was the Egyptian Premier League founded?" },
+      "q": {
+        "ar": "الدوري المصري الممتاز بدأ سنة كام؟",
+        "en": "In which year was the Egyptian Premier League founded?"
+      },
       "a": 1948,
-      "src": [{ "wiki": "en", "title": "Egyptian Premier League", "ev": ["Egyptian Premier League was founded in 1948", "unifying the local leagues"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian Premier League",
+          "ev": [
+            "Egyptian Premier League was founded in 1948",
+            "unifying the local leagues"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-025",
       "cat": "a-football",
       "d": 3,
       "type": "num",
-      "q": { "ar": "أول ماتش في التاريخ بين الأهلي والزمالك اتلعب سنة كام؟", "en": "In which year was the very first match between Al Ahly and Zamalek played?" },
+      "q": {
+        "ar": "أول ماتش في التاريخ بين الأهلي والزمالك اتلعب سنة كام؟",
+        "en": "In which year was the very first match between Al Ahly and Zamalek played?"
+      },
       "a": 1917,
-      "note": { "ar": "كان يوم 9 فبراير والأهلي كسب 1–0.", "en": "It was on 9 February, and Al Ahly won 1–0." },
-      "src": [{ "wiki": "en", "title": "Cairo derby", "ev": ["On 9 February 1917", "the first match between Zamalek and Al Ahly", "Al Ahly defeating Zamalek by a score of 1–0"] }]
-    },
-    {
-      "id": "a-football-1-026",
-      "cat": "a-football",
-      "d": 3,
-      "type": "num",
-      "q": { "ar": "حسن الشاذلي، أسطورة الترسانة والهداف التاريخي للدوري المصري، سجل كام جول في الدوري؟", "en": "Tersana legend Hassan El-Shazly, the Egyptian league's record scorer, got how many league goals?" },
-      "a": 173,
-      "unit": { "ar": "جول", "en": "goals" },
-      "src": [{ "wiki": "en", "title": "Hassan El-Shazly", "ev": ["all-time goal scorer with 173 goals", "El Shazly with Tersana in 1967"] }]
+      "note": {
+        "ar": "كان يوم 9 فبراير والأهلي كسب 1–0.",
+        "en": "It was on 9 February, and Al Ahly won 1–0."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo derby",
+          "ev": [
+            "On 9 February 1917",
+            "the first match between Zamalek and Al Ahly",
+            "Al Ahly defeating Zamalek by a score of 1–0"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-027",
       "cat": "a-football",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الأندية دي حسب سنة التأسيس، من الأقدم للأحدث.", "en": "Put these clubs in order of the year they were founded, oldest first." },
+      "q": {
+        "ar": "رتّب الأندية دي حسب سنة التأسيس، من الأقدم للأحدث.",
+        "en": "Put these clubs in order of the year they were founded, oldest first."
+      },
       "items": [
-        { "ar": "الزمالك", "en": "Zamalek", "v": "1911" },
-        { "ar": "الترسانة", "en": "Tersana", "v": "1921" },
-        { "ar": "سموحة", "en": "Smouha", "v": "1949" },
-        { "ar": "المقاولون العرب", "en": "Al Mokawloon", "v": "1973" }
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek",
+          "v": "1911"
+        },
+        {
+          "ar": "الترسانة",
+          "en": "Tersana",
+          "v": "1921"
+        },
+        {
+          "ar": "سموحة",
+          "en": "Smouha",
+          "v": "1949"
+        },
+        {
+          "ar": "المقاولون العرب",
+          "en": "Al Mokawloon",
+          "v": "1973"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Zamalek SC", "ev": ["Founded on 5 January 1911", "Kasr El Nil Club"] },
-        { "wiki": "en", "title": "Tersana SC", "ev": ["Tersana", "founded", "1921", "Mit Okba"] },
-        { "wiki": "en", "title": "Smouha SC", "ev": ["Smouha Sporting Club", "founded", "1949"] },
-        { "wiki": "en", "title": "Al Mokawloon Al Arab SC", "ev": ["founded in 1973", "Osman Ahmed Osman"] }
+        {
+          "wiki": "en",
+          "title": "Zamalek SC",
+          "ev": [
+            "Founded on 5 January 1911",
+            "Kasr El Nil Club"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tersana SC",
+          "ev": [
+            "Tersana",
+            "founded",
+            "1921",
+            "Mit Okba"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Smouha SC",
+          "ev": [
+            "Smouha Sporting Club",
+            "founded",
+            "1949"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al Mokawloon Al Arab SC",
+          "ev": [
+            "founded in 1973",
+            "Osman Ahmed Osman"
+          ]
+        }
       ]
     },
     {
@@ -382,18 +1034,71 @@
       "cat": "a-football",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الأندية دي حسب أول مرة كسبت فيها بطولة أفريقيا للأندية الأبطال، من الأقدم للأحدث.", "en": "Order these clubs by when they first won Africa's champions' cup (now the CAF Champions League), earliest first." },
+      "q": {
+        "ar": "رتّب الأندية دي حسب أول مرة كسبت فيها بطولة أفريقيا للأندية الأبطال، من الأقدم للأحدث.",
+        "en": "Order these clubs by when they first won Africa's champions' cup (now the CAF Champions League), earliest first."
+      },
       "items": [
-        { "ar": "الإسماعيلي", "en": "Ismaily", "v": "1969" },
-        { "ar": "الأهلي", "en": "Al Ahly", "v": "1982" },
-        { "ar": "الزمالك", "en": "Zamalek", "v": "1984" },
-        { "ar": "بيراميدز", "en": "Pyramids", "v": "2025" }
+        {
+          "ar": "الإسماعيلي",
+          "en": "Ismaily",
+          "v": "1969"
+        },
+        {
+          "ar": "الأهلي",
+          "en": "Al Ahly",
+          "v": "1982"
+        },
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek",
+          "v": "1984"
+        },
+        {
+          "ar": "بيراميدز",
+          "en": "Pyramids",
+          "v": "2025"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Ismaily SC", "ev": ["1969", "the club won the CAF Champions League", "first continental title of an Egyptian team"] },
-        { "wiki": "en", "title": "1982 African Cup of Champions Clubs", "ev": ["year 1982", "Al Ahly", "count 1", "Asante Kotoko"] },
-        { "wiki": "en", "title": "1984 African Cup of Champions Clubs", "ev": ["year 1984", "Zamalek", "count 1", "Shooting Stars"] },
-        { "wiki": "en", "title": "2025 CAF Champions League final", "ev": ["2025 CAF Champions League final", "Pyramids", "first CAF Champions League title"] }
+        {
+          "wiki": "en",
+          "title": "Ismaily SC",
+          "ev": [
+            "1969",
+            "the club won the CAF Champions League",
+            "first continental title of an Egyptian team"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1982 African Cup of Champions Clubs",
+          "ev": [
+            "year 1982",
+            "Al Ahly",
+            "count 1",
+            "Asante Kotoko"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1984 African Cup of Champions Clubs",
+          "ev": [
+            "year 1984",
+            "Zamalek",
+            "count 1",
+            "Shooting Stars"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2025 CAF Champions League final",
+          "ev": [
+            "2025 CAF Champions League final",
+            "Pyramids",
+            "first CAF Champions League title"
+          ]
+        }
       ]
     },
     {
@@ -401,37 +1106,66 @@
       "cat": "a-football",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب النجوم دول حسب سنة الميلاد، من الأكبر للأصغر.", "en": "Put these Al Ahly greats in order of birth, oldest first." },
+      "q": {
+        "ar": "رتّب النجوم دول حسب سنة الميلاد، من الأكبر للأصغر.",
+        "en": "Put these Al Ahly greats in order of birth, oldest first."
+      },
       "items": [
-        { "ar": "صالح سليم", "en": "Saleh Selim", "v": "1930" },
-        { "ar": "محمود الخطيب", "en": "Mahmoud El Khatib", "v": "1954" },
-        { "ar": "حسام حسن", "en": "Hossam Hassan", "v": "1966" },
-        { "ar": "محمد أبو تريكة", "en": "Mohamed Aboutrika", "v": "1978" }
+        {
+          "ar": "صالح سليم",
+          "en": "Saleh Selim",
+          "v": "1930"
+        },
+        {
+          "ar": "محمود الخطيب",
+          "en": "Mahmoud El Khatib",
+          "v": "1954"
+        },
+        {
+          "ar": "حسام حسن",
+          "en": "Hossam Hassan",
+          "v": "1966"
+        },
+        {
+          "ar": "محمد أبو تريكة",
+          "en": "Mohamed Aboutrika",
+          "v": "1978"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Saleh Selim", "ev": ["Saleh Selim", "footballer", "1930"] },
-        { "wiki": "en", "title": "Mahmoud El Khatib", "ev": ["Mahmoud El Khatib", "born 1954"] },
-        { "wiki": "en", "title": "Hossam Hassan", "ev": ["Hossam Hassan", "born 1966"] },
-        { "wiki": "en", "title": "Mohamed Aboutrika", "ev": ["Mohamed Aboutrika", "born 1978"] }
-      ]
-    },
-    {
-      "id": "a-football-1-030",
-      "cat": "a-football",
-      "d": 2,
-      "type": "order",
-      "q": { "ar": "رتّب الاستادات دي حسب السعة، من الأكبر للأصغر.", "en": "Put these Egyptian stadiums in order of capacity, largest first." },
-      "items": [
-        { "ar": "ستاد برج العرب", "en": "Borg El Arab Stadium", "v": "86,000" },
-        { "ar": "ستاد القاهرة الدولي", "en": "Cairo International Stadium", "v": "75,000" },
-        { "ar": "ستاد 30 يونيو", "en": "30 June Stadium", "v": "30,000" },
-        { "ar": "ستاد الإسكندرية", "en": "Alexandria Stadium", "v": "13,660" }
-      ],
-      "src": [
-        { "wiki": "en", "title": "Borg El Arab Stadium", "ev": ["Borg El Arab", "capacity of 86,000"] },
-        { "wiki": "en", "title": "Cairo International Stadium", "ev": ["Cairo International Stadium", "all-seated capacity of 75,000"] },
-        { "wiki": "en", "title": "30 June Stadium", "ev": ["30 June Stadium", "has a capacity of 30,000"] },
-        { "wiki": "en", "title": "Alexandria Stadium", "ev": ["Alexandria Stadium", "capacity of 13,660"] }
+        {
+          "wiki": "en",
+          "title": "Saleh Selim",
+          "ev": [
+            "Saleh Selim",
+            "footballer",
+            "1930"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El Khatib",
+          "ev": [
+            "Mahmoud El Khatib",
+            "born 1954"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hossam Hassan",
+          "ev": [
+            "Hossam Hassan",
+            "born 1966"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Aboutrika",
+          "ev": [
+            "Mohamed Aboutrika",
+            "born 1978"
+          ]
+        }
       ]
     },
     {
@@ -439,17 +1173,51 @@
       "cat": "a-football",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "تلاتة من الأندية دي كسبوا الدوري المصري قبل كده. مين اللي عمره ما كسبه؟", "en": "Three of these clubs have won the Egyptian Premier League. Which one never has?" },
-      "a": { "ar": "المصري البورسعيدي", "en": "Al Masry" },
+      "q": {
+        "ar": "تلاتة من الأندية دي كسبوا الدوري المصري قبل كده. مين اللي عمره ما كسبه؟",
+        "en": "Three of these clubs have won the Egyptian Premier League. Which one never has?"
+      },
+      "a": {
+        "ar": "المصري البورسعيدي",
+        "en": "Al Masry"
+      },
       "x": [
-        { "ar": "الترسانة", "en": "Tersana" },
-        { "ar": "الأوليمبي", "en": "Olympic Club" },
-        { "ar": "غزل المحلة", "en": "Ghazl El Mahalla" }
+        {
+          "ar": "الترسانة",
+          "en": "Tersana"
+        },
+        {
+          "ar": "الأوليمبي",
+          "en": "Olympic Club"
+        },
+        {
+          "ar": "غزل المحلة",
+          "en": "Ghazl El Mahalla"
+        }
       ],
-      "why": { "ar": "المصري عمره ما كسب الدوري، وبطولته الكبيرة كأس مصر 1998. التلاتة التانيين كسبوا الدوري.", "en": "Al Masry have never won the league; their big trophy is the 1998 Egypt Cup. The other three have all won it." },
+      "why": {
+        "ar": "المصري عمره ما كسب الدوري، وبطولته الكبيرة كأس مصر 1998. التلاتة التانيين كسبوا الدوري.",
+        "en": "Al Masry have never won the league; their big trophy is the 1998 Egypt Cup. The other three have all won it."
+      },
       "src": [
-        { "wiki": "en", "title": "Al Masry SC", "ev": ["Al Masry has never won the league", "Egyptian Cup in 1998"] },
-        { "wiki": "en", "title": "Egyptian Premier League", "ev": ["Only five other clubs have won the league", "Ghazl El Mahalla", "Olympic Club", "Tersana"] }
+        {
+          "wiki": "en",
+          "title": "Al Masry SC",
+          "ev": [
+            "Al Masry has never won the league",
+            "Egyptian Cup in 1998"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian Premier League",
+          "ev": [
+            "Only five other clubs have won the league",
+            "Ghazl El Mahalla",
+            "Olympic Club",
+            "Tersana"
+          ]
+        }
       ]
     },
     {
@@ -457,19 +1225,65 @@
       "cat": "a-football",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "تلاتة من الأندية دي من إسكندرية. مين اللي مش إسكندراني؟", "en": "Three of these clubs are from Alexandria. Which one is not?" },
-      "a": { "ar": "إنبي", "en": "ENPPI" },
+      "q": {
+        "ar": "تلاتة من الأندية دي من إسكندرية. مين اللي مش إسكندراني؟",
+        "en": "Three of these clubs are from Alexandria. Which one is not?"
+      },
+      "a": {
+        "ar": "إنبي",
+        "en": "ENPPI"
+      },
       "x": [
-        { "ar": "الاتحاد السكندري", "en": "Al Ittihad Alexandria" },
-        { "ar": "سموحة", "en": "Smouha" },
-        { "ar": "حرس الحدود", "en": "Haras El Hodoud" }
+        {
+          "ar": "الاتحاد السكندري",
+          "en": "Al Ittihad Alexandria"
+        },
+        {
+          "ar": "سموحة",
+          "en": "Smouha"
+        },
+        {
+          "ar": "حرس الحدود",
+          "en": "Haras El Hodoud"
+        }
       ],
-      "why": { "ar": "إنبي نادي من شرق القاهرة؛ التلاتة التانيين من إسكندرية.", "en": "ENPPI is based in East Cairo; the other three are Alexandria clubs." },
+      "why": {
+        "ar": "إنبي نادي من شرق القاهرة؛ التلاتة التانيين من إسكندرية.",
+        "en": "ENPPI is based in East Cairo; the other three are Alexandria clubs."
+      },
       "src": [
-        { "wiki": "en", "title": "ENPPI SC", "ev": ["ENPPI SC", "football club based in East Cairo"] },
-        { "wiki": "en", "title": "Al Ittihad Alexandria Club", "ev": ["Al Ittihad Alexandria Club", "Egyptian sports club based in Alexandria"] },
-        { "wiki": "en", "title": "Smouha SC", "ev": ["Sports club in Alexandria", "Smouha"] },
-        { "wiki": "en", "title": "Haras El Hodoud SC", "ev": ["Association football club in Alexandria", "Haras El Hodoud"] }
+        {
+          "wiki": "en",
+          "title": "ENPPI SC",
+          "ev": [
+            "ENPPI SC",
+            "football club based in East Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al Ittihad Alexandria Club",
+          "ev": [
+            "Al Ittihad Alexandria Club",
+            "Egyptian sports club based in Alexandria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Smouha SC",
+          "ev": [
+            "Sports club in Alexandria",
+            "Smouha"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Haras El Hodoud SC",
+          "ev": [
+            "Association football club in Alexandria",
+            "Haras El Hodoud"
+          ]
+        }
       ]
     },
     {
@@ -477,19 +1291,66 @@
       "cat": "a-football",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "تلاتة من المدربين دول دربوا الأهلي. مين اللي درب الزمالك؟", "en": "Three of these coaches managed Al Ahly. Which one managed Zamalek?" },
-      "a": { "ar": "جيسوالدو فيريرا", "en": "Jesualdo Ferreira" },
+      "q": {
+        "ar": "تلاتة من المدربين دول دربوا الأهلي. مين اللي درب الزمالك؟",
+        "en": "Three of these coaches managed Al Ahly. Which one managed Zamalek?"
+      },
+      "a": {
+        "ar": "جيسوالدو فيريرا",
+        "en": "Jesualdo Ferreira"
+      },
       "x": [
-        { "ar": "مانويل جوزيه", "en": "Manuel José" },
-        { "ar": "بيتسو موسيماني", "en": "Pitso Mosimane" },
-        { "ar": "مارسيل كولر", "en": "Marcel Koller" }
+        {
+          "ar": "مانويل جوزيه",
+          "en": "Manuel José"
+        },
+        {
+          "ar": "بيتسو موسيماني",
+          "en": "Pitso Mosimane"
+        },
+        {
+          "ar": "مارسيل كولر",
+          "en": "Marcel Koller"
+        }
       ],
-      "why": { "ar": "فيريرا مسك الزمالك في فبراير 2015؛ التلاتة التانيين كانوا مدربين للأهلي.", "en": "Ferreira took charge of Zamalek in February 2015; the other three were Al Ahly managers." },
+      "why": {
+        "ar": "فيريرا مسك الزمالك في فبراير 2015؛ التلاتة التانيين كانوا مدربين للأهلي.",
+        "en": "Ferreira took charge of Zamalek in February 2015; the other three were Al Ahly managers."
+      },
       "src": [
-        { "wiki": "en", "title": "Jesualdo Ferreira", "ev": ["February 2015", "Ferreira was appointed as head coach of Zamalek"] },
-        { "wiki": "en", "title": "Manuel José de Jesus", "ev": ["Al Ahly", "four CAF Champions League titles"] },
-        { "wiki": "en", "title": "Pitso Mosimane", "ev": ["30 September 2020", "head coach of Al Ahly"] },
-        { "wiki": "en", "title": "Marcel Koller", "ev": ["9 September 2022", "Koller signed a two-year contract", "Al Ahly"] }
+        {
+          "wiki": "en",
+          "title": "Jesualdo Ferreira",
+          "ev": [
+            "February 2015",
+            "Ferreira was appointed as head coach of Zamalek"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manuel José de Jesus",
+          "ev": [
+            "Al Ahly",
+            "four CAF Champions League titles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pitso Mosimane",
+          "ev": [
+            "30 September 2020",
+            "head coach of Al Ahly"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marcel Koller",
+          "ev": [
+            "9 September 2022",
+            "Koller signed a two-year contract",
+            "Al Ahly"
+          ]
+        }
       ]
     },
     {
@@ -497,19 +1358,68 @@
       "cat": "a-football",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "تلاتة من دول كانوا حراس مرمى. مين اللي ما كانش حارس؟", "en": "Three of these were goalkeepers. Which one was not?" },
-      "a": { "ar": "وائل جمعة", "en": "Wael Gomaa" },
+      "q": {
+        "ar": "تلاتة من دول كانوا حراس مرمى. مين اللي ما كانش حارس؟",
+        "en": "Three of these were goalkeepers. Which one was not?"
+      },
+      "a": {
+        "ar": "وائل جمعة",
+        "en": "Wael Gomaa"
+      },
       "x": [
-        { "ar": "أحمد شوبير", "en": "Ahmed Shobair" },
-        { "ar": "ثابت البطل", "en": "Thabet El-Batal" },
-        { "ar": "عبد الواحد السيد", "en": "Abdel-Wahed El-Sayed" }
+        {
+          "ar": "أحمد شوبير",
+          "en": "Ahmed Shobair"
+        },
+        {
+          "ar": "ثابت البطل",
+          "en": "Thabet El-Batal"
+        },
+        {
+          "ar": "عبد الواحد السيد",
+          "en": "Abdel-Wahed El-Sayed"
+        }
       ],
-      "why": { "ar": "وائل جمعة كان مدافع (قلب دفاع)؛ التلاتة التانيين حراس مرمى.", "en": "Wael Gomaa was a centre-back; the other three were goalkeepers." },
+      "why": {
+        "ar": "وائل جمعة كان مدافع (قلب دفاع)؛ التلاتة التانيين حراس مرمى.",
+        "en": "Wael Gomaa was a centre-back; the other three were goalkeepers."
+      },
       "src": [
-        { "wiki": "en", "title": "Wael Gomaa", "ev": ["Wael Gomaa", "defender", "centre-back"] },
-        { "wiki": "en", "title": "Ahmed Shobair", "ev": ["Ahmed Shobair", "Tanta", "goalkeeper"] },
-        { "wiki": "en", "title": "Thabet El-Batal", "ev": ["Thabet El-Batal", "goalkeeper"] },
-        { "wiki": "en", "title": "Abdel-Wahed El-Sayed", "ev": ["Abdel-Wahed El-Sayed", "goalkeeper", "Zamalek"] }
+        {
+          "wiki": "en",
+          "title": "Wael Gomaa",
+          "ev": [
+            "Wael Gomaa",
+            "defender",
+            "centre-back"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Shobair",
+          "ev": [
+            "Ahmed Shobair",
+            "Tanta",
+            "goalkeeper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Thabet El-Batal",
+          "ev": [
+            "Thabet El-Batal",
+            "goalkeeper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Abdel-Wahed El-Sayed",
+          "ev": [
+            "Abdel-Wahed El-Sayed",
+            "goalkeeper",
+            "Zamalek"
+          ]
+        }
       ]
     },
     {
@@ -518,22 +1428,77 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "اتولدت سنة 1954 في قرية قرقيرة في السنبلاوين بالدقهلية.", "en": "I was born in 1954 in the village of Qarqirah, El Senbellawein, Dakahlia." },
-        { "ar": "لعبت مسيرتي كلها في نادي واحد وكسبت معاه الدوري 10 مرات.", "en": "I played my whole career at one club and won ten league titles with it." },
-        { "ar": "اتاخترت أحسن لاعب في أفريقيا سنة 1983.", "en": "I was named African Footballer of the Year in 1983." },
-        { "ar": "لقبي «بيبو»، وبقيت رئيس النادي الأهلي.", "en": "My nickname is \"Bibo\", and I became president of Al Ahly." }
+        {
+          "ar": "اتولدت سنة 1954 في قرية قرقيرة في السنبلاوين بالدقهلية.",
+          "en": "I was born in 1954 in the village of Qarqirah, El Senbellawein, Dakahlia."
+        },
+        {
+          "ar": "لعبت مسيرتي كلها في نادي واحد وكسبت معاه الدوري 10 مرات.",
+          "en": "I played my whole career at one club and won ten league titles with it."
+        },
+        {
+          "ar": "اتاخترت أحسن لاعب في أفريقيا سنة 1983.",
+          "en": "I was named African Footballer of the Year in 1983."
+        },
+        {
+          "ar": "لقبي «بيبو»، وبقيت رئيس النادي الأهلي.",
+          "en": "My nickname is \"Bibo\", and I became president of Al Ahly."
+        }
       ],
-      "a": { "ar": "محمود الخطيب", "en": "Mahmoud El Khatib" },
+      "a": {
+        "ar": "محمود الخطيب",
+        "en": "Mahmoud El Khatib"
+      },
       "x": [
-        { "ar": "طاهر أبو زيد", "en": "Taher Abouzeid" },
-        { "ar": "حسن شحاتة", "en": "Hassan Shehata" },
-        { "ar": "صالح سليم", "en": "Saleh Selim" }
+        {
+          "ar": "طاهر أبو زيد",
+          "en": "Taher Abouzeid"
+        },
+        {
+          "ar": "حسن شحاتة",
+          "en": "Hassan Shehata"
+        },
+        {
+          "ar": "صالح سليم",
+          "en": "Saleh Selim"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Mahmoud El Khatib", "ev": ["30 October 1954", "Qarqirah", "El Senbellawein", "Dakahlia"] },
-        { "wiki": "en", "title": "Mahmoud El Khatib", "ev": ["played his entire career in", "Al Ahly", "ten Egyptian Premier League titles"] },
-        { "wiki": "en", "title": "Mahmoud El Khatib", "ev": ["African Footballer of the Year", "1983"] },
-        { "wiki": "en", "title": "Mahmoud El Khatib", "ev": ["nicknamed Bibo", "president of Al Ahly"] }
+        {
+          "wiki": "en",
+          "title": "Mahmoud El Khatib",
+          "ev": [
+            "30 October 1954",
+            "Qarqirah",
+            "El Senbellawein",
+            "Dakahlia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El Khatib",
+          "ev": [
+            "played his entire career in",
+            "Al Ahly",
+            "ten Egyptian Premier League titles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El Khatib",
+          "ev": [
+            "African Footballer of the Year",
+            "1983"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El Khatib",
+          "ev": [
+            "nicknamed Bibo",
+            "president of Al Ahly"
+          ]
+        }
       ]
     },
     {
@@ -542,22 +1507,79 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "أنا نادي اتأسس سنة 1921 باسم «نادي النهضة».", "en": "I am a club founded in 1921 under the name El Nahda Sporting Club." },
-        { "ar": "كسبت الدوري المصري 3 مرات: 1967 و1991 و2002.", "en": "I have won the Egyptian league three times: 1967, 1991 and 2002." },
-        { "ar": "سنة 1969 جبت أول بطولة قارية لنادي مصري.", "en": "In 1969 I won the first continental title of any Egyptian club." },
-        { "ar": "لقبي «الدراويش» و«برازيل مصر».", "en": "My nicknames are \"the Dervishes\" and \"the Brazilians of Egypt\"." }
+        {
+          "ar": "أنا نادي اتأسس سنة 1921 باسم «نادي النهضة».",
+          "en": "I am a club founded in 1921 under the name El Nahda Sporting Club."
+        },
+        {
+          "ar": "كسبت الدوري المصري 3 مرات: 1967 و1991 و2002.",
+          "en": "I have won the Egyptian league three times: 1967, 1991 and 2002."
+        },
+        {
+          "ar": "سنة 1969 جبت أول بطولة قارية لنادي مصري.",
+          "en": "In 1969 I won the first continental title of any Egyptian club."
+        },
+        {
+          "ar": "لقبي «الدراويش» و«برازيل مصر».",
+          "en": "My nicknames are \"the Dervishes\" and \"the Brazilians of Egypt\"."
+        }
       ],
-      "a": { "ar": "الإسماعيلي", "en": "Ismaily" },
+      "a": {
+        "ar": "الإسماعيلي",
+        "en": "Ismaily"
+      },
       "x": [
-        { "ar": "المصري البورسعيدي", "en": "Al Masry" },
-        { "ar": "الاتحاد السكندري", "en": "Al Ittihad Alexandria" },
-        { "ar": "الترسانة", "en": "Tersana" }
+        {
+          "ar": "المصري البورسعيدي",
+          "en": "Al Masry"
+        },
+        {
+          "ar": "الاتحاد السكندري",
+          "en": "Al Ittihad Alexandria"
+        },
+        {
+          "ar": "الترسانة",
+          "en": "Tersana"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Ismaily SC", "ev": ["established on 20 March", "1921", "El Nahda Sporting Club"] },
-        { "wiki": "en", "title": "Ismaily SC", "ev": ["Ismaily won the Egyptian Premier League three times", "1967", "1991", "2002"] },
-        { "wiki": "en", "title": "Ismaily SC", "ev": ["1969", "the club won the CAF Champions League", "first continental title of an Egyptian team"] },
-        { "wiki": "en", "title": "Ismaily SC", "ev": ["Al Darawish", "The Dervish", "The Brazilians of Egypt"] }
+        {
+          "wiki": "en",
+          "title": "Ismaily SC",
+          "ev": [
+            "established on 20 March",
+            "1921",
+            "El Nahda Sporting Club"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismaily SC",
+          "ev": [
+            "Ismaily won the Egyptian Premier League three times",
+            "1967",
+            "1991",
+            "2002"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismaily SC",
+          "ev": [
+            "1969",
+            "the club won the CAF Champions League",
+            "first continental title of an Egyptian team"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismaily SC",
+          "ev": [
+            "Al Darawish",
+            "The Dervish",
+            "The Brazilians of Egypt"
+          ]
+        }
       ]
     },
     {
@@ -566,22 +1588,77 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "اسم شهرتي متاخد من اسم مهاجم زامبي.", "en": "The name everyone knows me by comes from a Zambian striker." },
-        { "ar": "اتولدت سنة 1986 في إدفو بأسوان.", "en": "I was born in 1986 in Edfu, Aswan." },
-        { "ar": "احترفت في باوك اليوناني وسبورتنج لشبونة البرتغالي.", "en": "I played abroad for PAOK in Greece and Sporting Lisbon in Portugal." },
-        { "ar": "كابتن الزمالك، والجمهور بيقول عليّا «الأباتشي».", "en": "I captained Zamalek, and the fans call me \"the Apache\"." }
+        {
+          "ar": "اسم شهرتي متاخد من اسم مهاجم زامبي.",
+          "en": "The name everyone knows me by comes from a Zambian striker."
+        },
+        {
+          "ar": "اتولدت سنة 1986 في إدفو بأسوان.",
+          "en": "I was born in 1986 in Edfu, Aswan."
+        },
+        {
+          "ar": "احترفت في باوك اليوناني وسبورتنج لشبونة البرتغالي.",
+          "en": "I played abroad for PAOK in Greece and Sporting Lisbon in Portugal."
+        },
+        {
+          "ar": "كابتن الزمالك، والجمهور بيقول عليّا «الأباتشي».",
+          "en": "I captained Zamalek, and the fans call me \"the Apache\"."
+        }
       ],
-      "a": { "ar": "شيكابالا", "en": "Shikabala" },
+      "a": {
+        "ar": "شيكابالا",
+        "en": "Shikabala"
+      },
       "x": [
-        { "ar": "حازم إمام", "en": "Hazem Emam" },
-        { "ar": "أحمد سيد «زيزو»", "en": "Ahmed Sayed \"Zizo\"" },
-        { "ar": "مصطفى محمد", "en": "Mostafa Mohamed" }
+        {
+          "ar": "حازم إمام",
+          "en": "Hazem Emam"
+        },
+        {
+          "ar": "أحمد سيد «زيزو»",
+          "en": "Ahmed Sayed \"Zizo\""
+        },
+        {
+          "ar": "مصطفى محمد",
+          "en": "Mostafa Mohamed"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Shikabala", "ev": ["nicknamed the Apache", "originates from Zambian striker Webster Chikabala"] },
-        { "wiki": "en", "title": "Shikabala", "ev": ["1986", "Edfu", "Aswan"] },
-        { "wiki": "en", "title": "Shikabala", "ev": ["PAOK", "of Greece", "Sporting Lisbon", "of Portugal"] },
-        { "wiki": "en", "title": "Shikabala", "ev": ["Shikabala", "Zamalek's captain"] }
+        {
+          "wiki": "en",
+          "title": "Shikabala",
+          "ev": [
+            "nicknamed the Apache",
+            "originates from Zambian striker Webster Chikabala"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shikabala",
+          "ev": [
+            "1986",
+            "Edfu",
+            "Aswan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shikabala",
+          "ev": [
+            "PAOK",
+            "of Greece",
+            "Sporting Lisbon",
+            "of Portugal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shikabala",
+          "ev": [
+            "Shikabala",
+            "Zamalek's captain"
+          ]
+        }
       ]
     },
     {
@@ -590,22 +1667,78 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "اتولدت سنة 1946 في البرتغال ولعبت في بنفيكا.", "en": "I was born in 1946 in Portugal and played for Benfica." },
-        { "ar": "أول فوز ليا مع فريقي المصري كان في ماتش ودي قدام ريال مدريد 1–0.", "en": "My first win with my Egyptian club was a 1–0 friendly victory over Real Madrid." },
-        { "ar": "فريقي كسب غريمه الزمالك 6–1.", "en": "My team beat its great rival Zamalek 6–1." },
-        { "ar": "كسبت مع الأهلي دوري أبطال أفريقيا 4 مرات.", "en": "I won the CAF Champions League four times with Al Ahly." }
+        {
+          "ar": "اتولدت سنة 1946 في البرتغال ولعبت في بنفيكا.",
+          "en": "I was born in 1946 in Portugal and played for Benfica."
+        },
+        {
+          "ar": "أول فوز ليا مع فريقي المصري كان في ماتش ودي قدام ريال مدريد 1–0.",
+          "en": "My first win with my Egyptian club was a 1–0 friendly victory over Real Madrid."
+        },
+        {
+          "ar": "فريقي كسب غريمه الزمالك 6–1.",
+          "en": "My team beat its great rival Zamalek 6–1."
+        },
+        {
+          "ar": "كسبت مع الأهلي دوري أبطال أفريقيا 4 مرات.",
+          "en": "I won the CAF Champions League four times with Al Ahly."
+        }
       ],
-      "a": { "ar": "مانويل جوزيه", "en": "Manuel José" },
+      "a": {
+        "ar": "مانويل جوزيه",
+        "en": "Manuel José"
+      },
       "x": [
-        { "ar": "جوزيه بيسيرو", "en": "José Peseiro" },
-        { "ar": "نيلو فينجادا", "en": "Nelo Vingada" },
-        { "ar": "جايمي باتشيكو", "en": "Jaime Pacheco" }
+        {
+          "ar": "جوزيه بيسيرو",
+          "en": "José Peseiro"
+        },
+        {
+          "ar": "نيلو فينجادا",
+          "en": "Nelo Vingada"
+        },
+        {
+          "ar": "جايمي باتشيكو",
+          "en": "Jaime Pacheco"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Manuel José de Jesus", "ev": ["Portuguese football manager", "born 1946", "Benfica"] },
-        { "wiki": "en", "title": "Manuel José de Jesus", "ev": ["first victory with Al Ahly", "friendly", "1–0", "Real Madrid"] },
-        { "wiki": "en", "title": "Manuel José de Jesus", "ev": ["biggest win against the rivals", "Zamalek", "6–1"] },
-        { "wiki": "en", "title": "Manuel José de Jesus", "ev": ["four CAF Champions League titles", "most successful manager of the competition"] }
+        {
+          "wiki": "en",
+          "title": "Manuel José de Jesus",
+          "ev": [
+            "Portuguese football manager",
+            "born 1946",
+            "Benfica"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manuel José de Jesus",
+          "ev": [
+            "first victory with Al Ahly",
+            "friendly",
+            "1–0",
+            "Real Madrid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manuel José de Jesus",
+          "ev": [
+            "biggest win against the rivals",
+            "Zamalek",
+            "6–1"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manuel José de Jesus",
+          "ev": [
+            "four CAF Champions League titles",
+            "most successful manager of the competition"
+          ]
+        }
       ]
     },
     {
@@ -613,56 +1746,157 @@
       "cat": "a-football",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "ماتش الأهلي والزمالك معروف في مصر باسم «مباراة ___».", "en": "In Egypt the Al Ahly–Zamalek derby is known as \"the ___ Match\"." },
-      "a": { "ar": "القمة", "en": "Top" },
+      "q": {
+        "ar": "ماتش الأهلي والزمالك معروف في مصر باسم «مباراة ___».",
+        "en": "In Egypt the Al Ahly–Zamalek derby is known as \"the ___ Match\"."
+      },
+      "a": {
+        "ar": "القمة",
+        "en": "Top"
+      },
       "x": [
-        { "ar": "الموسم", "en": "Season" },
-        { "ar": "القرن", "en": "Century" },
-        { "ar": "العمر", "en": "Lifetime" }
+        {
+          "ar": "الموسم",
+          "en": "Season"
+        },
+        {
+          "ar": "القرن",
+          "en": "Century"
+        },
+        {
+          "ar": "العمر",
+          "en": "Lifetime"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Cairo derby", "ev": ["Cairo derby", "the Top Match", "مباراة القمة"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo derby",
+          "ev": [
+            "Cairo derby",
+            "the Top Match",
+            "مباراة القمة"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-040",
       "cat": "a-football",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "من ألقاب الزمالك: «مدرسة الفن و___».", "en": "One of Zamalek's nicknames: \"The School of Art and ___\"." },
-      "a": { "ar": "الهندسة", "en": "Engineering" },
+      "q": {
+        "ar": "من ألقاب الزمالك: «مدرسة الفن و___».",
+        "en": "One of Zamalek's nicknames: \"The School of Art and ___\"."
+      },
+      "a": {
+        "ar": "الهندسة",
+        "en": "Engineering"
+      },
       "x": [
-        { "ar": "الإبداع", "en": "Creativity" },
-        { "ar": "المتعة", "en": "Fun" },
-        { "ar": "الأخلاق", "en": "Manners" }
+        {
+          "ar": "الإبداع",
+          "en": "Creativity"
+        },
+        {
+          "ar": "المتعة",
+          "en": "Fun"
+        },
+        {
+          "ar": "الأخلاق",
+          "en": "Manners"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Zamalek SC", "ev": ["مدرسة الفن والهندسة", "School of Art and Engineering"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zamalek SC",
+          "ev": [
+            "مدرسة الفن والهندسة",
+            "School of Art and Engineering"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-041",
       "cat": "a-football",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "من 1941 لحد ثورة 1952، الزمالك كان اسمه الرسمي «نادي ___ الأول».", "en": "From 1941 until the 1952 revolution, Zamalek's official name was \"___ I Club\", after the king." },
-      "a": { "ar": "فاروق", "en": "Farouk" },
+      "q": {
+        "ar": "من 1941 لحد ثورة 1952، الزمالك كان اسمه الرسمي «نادي ___ الأول».",
+        "en": "From 1941 until the 1952 revolution, Zamalek's official name was \"___ I Club\", after the king."
+      },
+      "a": {
+        "ar": "فاروق",
+        "en": "Farouk"
+      },
       "x": [
-        { "ar": "فؤاد", "en": "Fuad" },
-        { "ar": "إسماعيل", "en": "Ismail" },
-        { "ar": "عباس", "en": "Abbas" }
+        {
+          "ar": "فؤاد",
+          "en": "Fuad"
+        },
+        {
+          "ar": "إسماعيل",
+          "en": "Ismail"
+        },
+        {
+          "ar": "عباس",
+          "en": "Abbas"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Zamalek SC", "ev": ["In 1941", "Farouk I", "Farouk El Awal Club", "1952 Egyptian revolution"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zamalek SC",
+          "ev": [
+            "In 1941",
+            "Farouk I",
+            "Farouk El Awal Club",
+            "1952 Egyptian revolution"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-042",
       "cat": "a-football",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "حارس المرمى عصام الحضري لقبه «السد ___».", "en": "Goalkeeper Essam El Hadary's nickname is \"The ___ Dam\"." },
-      "a": { "ar": "العالي", "en": "High" },
+      "q": {
+        "ar": "حارس المرمى عصام الحضري لقبه «السد ___».",
+        "en": "Goalkeeper Essam El Hadary's nickname is \"The ___ Dam\"."
+      },
+      "a": {
+        "ar": "العالي",
+        "en": "High"
+      },
       "x": [
-        { "ar": "الكبير", "en": "Great" },
-        { "ar": "الحديدي", "en": "Iron" },
-        { "ar": "المنيع", "en": "Mighty" }
+        {
+          "ar": "الكبير",
+          "en": "Great"
+        },
+        {
+          "ar": "الحديدي",
+          "en": "Iron"
+        },
+        {
+          "ar": "المنيع",
+          "en": "Mighty"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Essam El Hadary", "ev": ["goalkeeper", "nicknamed", "the High Dam", "El Hadary"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Essam El Hadary",
+          "ev": [
+            "goalkeeper",
+            "nicknamed",
+            "the High Dam",
+            "El Hadary"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-043",
@@ -670,15 +1904,43 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🔴😈",
-      "q": { "ar": "الإيموجي دي لقب أنهي نادي مصري؟", "en": "These emoji spell the nickname of which Egyptian club?" },
-      "a": { "ar": "الأهلي", "en": "Al Ahly" },
+      "q": {
+        "ar": "الإيموجي دي لقب أنهي نادي مصري؟",
+        "en": "These emoji spell the nickname of which Egyptian club?"
+      },
+      "a": {
+        "ar": "الأهلي",
+        "en": "Al Ahly"
+      },
       "x": [
-        { "ar": "الزمالك", "en": "Zamalek" },
-        { "ar": "الإسماعيلي", "en": "Ismaily" },
-        { "ar": "المصري البورسعيدي", "en": "Al Masry" }
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek"
+        },
+        {
+          "ar": "الإسماعيلي",
+          "en": "Ismaily"
+        },
+        {
+          "ar": "المصري البورسعيدي",
+          "en": "Al Masry"
+        }
       ],
-      "note": { "ar": "الشياطين الحمر.", "en": "The Red Devils." },
-      "src": [{ "wiki": "en", "title": "Al Ahly SC", "ev": ["Al Ahly", "الشياطين الحمر", "The Red Devils"] }]
+      "note": {
+        "ar": "الشياطين الحمر.",
+        "en": "The Red Devils."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Ahly SC",
+          "ev": [
+            "Al Ahly",
+            "الشياطين الحمر",
+            "The Red Devils"
+          ]
+        }
+      ]
     },
     {
       "id": "a-football-1-044",
@@ -686,17 +1948,49 @@
       "d": 2,
       "type": "emoji",
       "emoji": "🦅💚",
-      "q": { "ar": "أنهي نادي مصري جمهوره بيسميه باللقب ده؟", "en": "Which Egyptian club do its fans call by this nickname?" },
-      "a": { "ar": "المصري البورسعيدي", "en": "Al Masry" },
+      "q": {
+        "ar": "أنهي نادي مصري جمهوره بيسميه باللقب ده؟",
+        "en": "Which Egyptian club do its fans call by this nickname?"
+      },
+      "a": {
+        "ar": "المصري البورسعيدي",
+        "en": "Al Masry"
+      },
       "x": [
-        { "ar": "الاتحاد السكندري", "en": "Al Ittihad Alexandria" },
-        { "ar": "الإسماعيلي", "en": "Ismaily" },
-        { "ar": "المقاولون العرب", "en": "Al Mokawloon" }
+        {
+          "ar": "الاتحاد السكندري",
+          "en": "Al Ittihad Alexandria"
+        },
+        {
+          "ar": "الإسماعيلي",
+          "en": "Ismaily"
+        },
+        {
+          "ar": "المقاولون العرب",
+          "en": "Al Mokawloon"
+        }
       ],
-      "note": { "ar": "النسور الخضر، على لون فانلة الفريق.", "en": "The Green Eagles, after the colour of the team's shirt." },
+      "note": {
+        "ar": "النسور الخضر، على لون فانلة الفريق.",
+        "en": "The Green Eagles, after the colour of the team's shirt."
+      },
       "src": [
-        { "wiki": "en", "title": "Al Masry SC", "ev": ["Al Masry", "The Green Eagles"] },
-        { "wiki": "ar", "title": "النادي المصري", "ev": ["النسور الخضر", "اللون الأخضر"] }
+        {
+          "wiki": "en",
+          "title": "Al Masry SC",
+          "ev": [
+            "Al Masry",
+            "The Green Eagles"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "النادي المصري",
+          "ev": [
+            "النسور الخضر",
+            "اللون الأخضر"
+          ]
+        }
       ]
     }
   ]

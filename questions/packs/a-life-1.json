@@ -1,0 +1,1871 @@
+{
+  "pack": "a-life-1",
+  "about": "Everyday Egyptian life: holidays and customs, money, the flag and anthem, transport, streets, newspapers, universities, brands, the ahwa and borrowed words.",
+  "questions": [
+    {
+      "id": "a-life-1-001",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شم النسيم دايماً بييجي يوم اتنين.",
+        "en": "The Egyptian spring festival Sham El-Nessim always falls on a Monday."
+      },
+      "a": true,
+      "note": {
+        "ar": "بييجي تاني يوم عيد القيامة عند الكنيسة القبطية.",
+        "en": "It is the day after Easter as the Coptic Orthodox Church dates it."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sham Ennessim",
+          "ev": [
+            "always falls on Easter Monday",
+            "day after Easter",
+            "Coptic Orthodox Church"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-002",
+      "cat": "a-life",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐟🥚🧅🌸",
+      "q": {
+        "ar": "أنهي مناسبة مصرية دي؟",
+        "en": "Which Egyptian holiday is this?"
+      },
+      "a": {
+        "ar": "شم النسيم",
+        "en": "Sham El-Nessim (the spring festival)"
+      },
+      "x": [
+        {
+          "ar": "عيد الفطر",
+          "en": "Eid al-Fitr"
+        },
+        {
+          "ar": "المولد النبوي",
+          "en": "The Prophet's birthday (Mawlid)"
+        },
+        {
+          "ar": "عيد الأضحى",
+          "en": "Eid al-Adha"
+        }
+      ],
+      "note": {
+        "ar": "فسيخ وبصل أخضر وبيض ملوّن.",
+        "en": "Salted fish (fesikh), green onions and coloured eggs."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sham Ennessim",
+          "ev": [
+            "fesikh",
+            "green onions",
+            "coloring of boiled"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sham Ennessim",
+          "ev": [
+            "شم النسيم",
+            "festival marking the beginning of spring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-003",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «فانوس» أصلها من أنهي لغة؟",
+        "en": "The word \"fanous\" (the Ramadan lantern) comes from which language?"
+      },
+      "a": {
+        "ar": "اليونانية",
+        "en": "Greek"
+      },
+      "x": [
+        {
+          "ar": "التركية",
+          "en": "Turkish"
+        },
+        {
+          "ar": "الفارسية",
+          "en": "Persian"
+        },
+        {
+          "ar": "الإيطالية",
+          "en": "Italian"
+        }
+      ],
+      "note": {
+        "ar": "من كلمة يونانية معناها نور أو مصباح.",
+        "en": "From a Greek word meaning light or lantern."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fanous",
+          "ev": [
+            "word fanous",
+            "originating from Greek",
+            "light or lantern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-004",
+      "cat": "a-life",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بيقولوا المصريين شالوني وهم خارجين يستقبلوا الخليفة الفاطمي المعز.",
+          "en": "They say Egyptians carried me when they went out to welcome the Fatimid caliph al-Muizz."
+        },
+        {
+          "ar": "أصلي من مصر، وبعدها انتشرت في العالم الإسلامي.",
+          "en": "I began in Egypt and then spread across the Muslim world."
+        },
+        {
+          "ar": "بتزيّنوا بيّا الشوارع والبيوت شهر واحد في السنة.",
+          "en": "You decorate streets and homes with me for one month a year."
+        },
+        {
+          "ar": "أنا مصباح رمضان.",
+          "en": "I am the lantern of Ramadan."
+        }
+      ],
+      "a": {
+        "ar": "فانوس رمضان",
+        "en": "The Ramadan lantern (fanous)"
+      },
+      "x": [
+        {
+          "ar": "الشمعدان",
+          "en": "The candelabrum"
+        },
+        {
+          "ar": "القنديل",
+          "en": "The oil lamp"
+        },
+        {
+          "ar": "لمبة الجاز",
+          "en": "The kerosene lamp"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fanous",
+          "ev": [
+            "decorate streets and homes",
+            "month of Ramadan",
+            "origins in Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fanous",
+          "ev": [
+            "holding lanterns",
+            "Fatimid caliph",
+            "Ramadan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-005",
+      "cat": "a-life",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🥁🌙😴",
+      "q": {
+        "ar": "مين ده من شخصيات رمضان؟",
+        "en": "Which Ramadan character is this?"
+      },
+      "a": {
+        "ar": "المسحراتي",
+        "en": "The mesaharaty (the Ramadan drummer)"
+      },
+      "x": [
+        {
+          "ar": "المؤذن",
+          "en": "The muezzin"
+        },
+        {
+          "ar": "بتاع الكنافة",
+          "en": "The konafa maker"
+        },
+        {
+          "ar": "الحكواتي",
+          "en": "The storyteller"
+        }
+      ],
+      "note": {
+        "ar": "بيصحّي الناس للسحور.",
+        "en": "He wakes people for suhur, the meal before dawn."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suhur",
+          "ev": [
+            "musahharati",
+            "Ramadan drummer",
+            "public waker for suhur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-007",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "عيد الميلاد المجيد إجازة رسمية في مصر يوم 25 ديسمبر.",
+        "en": "Christmas Day is a public holiday in Egypt on 25 December."
+      },
+      "a": false,
+      "note": {
+        "ar": "الإجازة يوم 7 يناير، حسب التقويم القبطي (29 كيهك).",
+        "en": "The holiday is 7 January, following the Coptic calendar (29 Koiak)."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Public holidays in Egypt",
+          "ev": [
+            "January 7",
+            "Christmas Day",
+            "Coptic calendar",
+            "29 Koiak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-008",
+      "cat": "a-life",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "السنة القبطية فيها كام شهر؟",
+        "en": "How many months are there in the Coptic year?"
+      },
+      "a": 13,
+      "unit": {
+        "ar": "شهر",
+        "en": "months"
+      },
+      "note": {
+        "ar": "12 شهر كل واحد 30 يوم، وشهر صغير في الآخر.",
+        "en": "Twelve months of 30 days each, and one short month at the end."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coptic calendar",
+          "ev": [
+            "Coptic calendar has 13 months",
+            "12 of 30 days each"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-009",
+      "cat": "a-life",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد من دول مش شهر من الشهور القبطية؟",
+        "en": "Which of these is not a month of the Coptic calendar?"
+      },
+      "a": {
+        "ar": "النيروز",
+        "en": "Neyrouz"
+      },
+      "x": [
+        {
+          "ar": "طوبة",
+          "en": "Tobi (Touba)"
+        },
+        {
+          "ar": "أمشير",
+          "en": "Meshir (Amshir)"
+        },
+        {
+          "ar": "برمهات",
+          "en": "Paremhat (Baramhat)"
+        }
+      ],
+      "why": {
+        "ar": "النيروز عيد راس السنة القبطية (أول توت)، مش شهر.",
+        "en": "Neyrouz is the Coptic New Year feast (1 Thout), not a month."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coptic calendar",
+          "ev": [
+            "year starts on the Feast of Neyrouz",
+            "first day of the month of Thout"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Coptic calendar",
+          "ev": [
+            "Tobi",
+            "طوبه",
+            "Meshir",
+            "امشير"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Coptic calendar",
+          "ev": [
+            "Meshir",
+            "امشير",
+            "Paremhat",
+            "برمهات"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-010",
+      "cat": "a-life",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الإجازات الرسمية دي حسب ترتيبها في السنة، من يناير.",
+        "en": "Put these Egyptian public holidays in the order they come in the year, from January."
+      },
+      "items": [
+        {
+          "ar": "عيد الميلاد المجيد",
+          "en": "Christmas Day",
+          "v": "7 Jan"
+        },
+        {
+          "ar": "عيد تحرير سيناء",
+          "en": "Sinai Liberation Day",
+          "v": "25 Apr"
+        },
+        {
+          "ar": "عيد ثورة 1952",
+          "en": "Revolution Day (1952)",
+          "v": "23 Jul"
+        },
+        {
+          "ar": "عيد القوات المسلحة",
+          "en": "Armed Forces Day",
+          "v": "6 Oct"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Public holidays in Egypt",
+          "ev": [
+            "January 7",
+            "Christmas Day"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Public holidays in Egypt",
+          "ev": [
+            "April 25",
+            "Sinai Liberation Day"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Public holidays in Egypt",
+          "ev": [
+            "July 23",
+            "Revolution Day",
+            "Egyptian Revolution of 1952"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Public holidays in Egypt",
+          "ev": [
+            "October 6",
+            "Armed Forces Day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-011",
+      "cat": "a-life",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الحلاوة المصرية اللي على شكل عروسة: «عروسة ___»",
+        "en": "Finish the name of the Egyptian sweet shaped like a doll: \"The ___ doll\""
+      },
+      "a": {
+        "ar": "المولد",
+        "en": "Mawlid (the Prophet's birthday)"
+      },
+      "x": [
+        {
+          "ar": "النيل",
+          "en": "Nile"
+        },
+        {
+          "ar": "العيد",
+          "en": "Eid"
+        },
+        {
+          "ar": "البحر",
+          "en": "sea"
+        }
+      ],
+      "note": {
+        "ar": "حلاوة من السكر بتتعمل في المولد النبوي.",
+        "en": "A sugar sweet made for the Prophet's birthday."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "عروسة المولد",
+          "ev": [
+            "عروسة المولد",
+            "حلوى على شكل",
+            "المولد النبوي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-012",
+      "cat": "a-life",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية محمد عبد المطلب بتاعة رمضان: «رمضان ___»",
+        "en": "Finish the title of Mohamed Abdel Muttalib's Ramadan song: \"Ramadan ___\""
+      },
+      "a": {
+        "ar": "جانا",
+        "en": "has come to us (gana)"
+      },
+      "x": [
+        {
+          "ar": "كريم",
+          "en": "is generous (kareem)"
+        },
+        {
+          "ar": "قرّب",
+          "en": "is near (arrab)"
+        },
+        {
+          "ar": "هلّ",
+          "en": "has appeared (hall)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "رمضان جانا",
+          "ev": [
+            "رمضان جانا",
+            "محمد عبد المطلب",
+            "أغنية"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-013",
+      "cat": "a-life",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بطلع بصوت عالي وحاد مع حركة سريعة للّسان رايح جاي.",
+          "en": "I am a loud, high-pitched voice made with the tongue moving quickly back and forth."
+        },
+        {
+          "ar": "موجودة في أفريقيا والشرق الأوسط ولحد وسط وجنوب آسيا.",
+          "en": "I am found in Africa, the Middle East and as far as Central and South Asia."
+        },
+        {
+          "ar": "هتسمعني في مشاهد الأفراح في الأفلام المصرية من الأربعينات.",
+          "en": "You hear me in the wedding scenes of Egyptian films since the 1940s."
+        },
+        {
+          "ar": "الستات بيطلقوني في الفرح عشان يحيّوا العريس والعروسة.",
+          "en": "Women let me out at weddings to cheer the bride and groom."
+        }
+      ],
+      "a": {
+        "ar": "الزغروطة",
+        "en": "The zaghrouta (ululation)"
+      },
+      "x": [
+        {
+          "ar": "الزفّة",
+          "en": "The zaffa (wedding procession)"
+        },
+        {
+          "ar": "الموّال",
+          "en": "The mawwal (sung lament)"
+        },
+        {
+          "ar": "التصفيق",
+          "en": "Clapping"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ululation",
+          "ev": [
+            "zaghrouta",
+            "weddings",
+            "Egyptian movies",
+            "1940s"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ululation",
+          "ev": [
+            "high-pitched",
+            "movement of the tongue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-014",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كلمة «جنيه» أصلها اسم عملة إنجليزية.",
+        "en": "The Egyptian word for the pound, \"geneih\", comes from the name of an English coin."
+      },
+      "a": true,
+      "note": {
+        "ar": "من كلمة guinea الإنجليزية.",
+        "en": "It comes from the English \"guinea\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian pound",
+          "ev": [
+            "جنيه مصري",
+            "from English",
+            "guinea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-015",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ورقة الجنيه المصري على ضهرها رسمة أنهي معبد؟",
+        "en": "Which temple is pictured on the back of the Egyptian one-pound note?"
+      },
+      "a": {
+        "ar": "أبو سمبل",
+        "en": "Abu Simbel"
+      },
+      "x": [
+        {
+          "ar": "الكرنك",
+          "en": "Karnak"
+        },
+        {
+          "ar": "فيلة",
+          "en": "Philae"
+        },
+        {
+          "ar": "كوم أمبو",
+          "en": "Kom Ombo"
+        }
+      ],
+      "note": {
+        "ar": "ووشّها عليه مسجد السلطان قايتباي.",
+        "en": "The front shows the mosque of Sultan Qaitbay."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian pound",
+          "ev": [
+            "1 Egyptian pound backside",
+            "Qaitbay",
+            "Abu Simbel temples"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-016",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "النسر اللي في نص علم مصر منسوب لمين؟",
+        "en": "The eagle in the middle of Egypt's flag is named after whom?"
+      },
+      "a": {
+        "ar": "صلاح الدين الأيوبي",
+        "en": "Saladin"
+      },
+      "x": [
+        {
+          "ar": "محمد علي باشا",
+          "en": "Muhammad Ali Pasha"
+        },
+        {
+          "ar": "الظاهر بيبرس",
+          "en": "Baibars"
+        },
+        {
+          "ar": "أحمد عرابي",
+          "en": "Ahmed Urabi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Flag of Egypt",
+          "ev": [
+            "national emblem",
+            "Eagle of Saladin",
+            "red, white, and black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-017",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "علم مصر أيام الملك فؤاد كان هلال وتلات نجوم بيض على أرضية لونها إيه؟",
+        "en": "Egypt's flag under King Fuad was a white crescent and three white stars on what colour?"
+      },
+      "a": {
+        "ar": "أخضر",
+        "en": "Green"
+      },
+      "x": [
+        {
+          "ar": "أحمر",
+          "en": "Red"
+        },
+        {
+          "ar": "أزرق",
+          "en": "Blue"
+        },
+        {
+          "ar": "أسود",
+          "en": "Black"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Flag of Egypt",
+          "ev": [
+            "King Fuad",
+            "white crescent with three white stars on a green background"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-018",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كلمات النشيد الوطني «بلادي بلادي» مستوحاة من خطبة مشهورة لأنهي زعيم؟",
+        "en": "The words of Egypt's national anthem \"Bilady, Bilady\" were inspired by a famous speech by which leader?"
+      },
+      "a": {
+        "ar": "مصطفى كامل",
+        "en": "Mustafa Kamil"
+      },
+      "x": [
+        {
+          "ar": "سعد زغلول",
+          "en": "Saad Zaghloul"
+        },
+        {
+          "ar": "أحمد عرابي",
+          "en": "Ahmed Urabi"
+        },
+        {
+          "ar": "محمد فريد",
+          "en": "Mohammad Farid"
+        }
+      ],
+      "note": {
+        "ar": "من خطبة ليه سنة 1907.",
+        "en": "From a speech he gave in 1907."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Biladi, Biladi, Biladi",
+          "ev": [
+            "national anthem",
+            "derived from the words of",
+            "Mustafa Kamil",
+            "1907"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-019",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "العربيتين اللي في نص قطر مترو القاهرة مخصصين لمين؟",
+        "en": "The two middle cars of every Cairo Metro train are reserved for whom?"
+      },
+      "a": {
+        "ar": "السيدات",
+        "en": "Women"
+      },
+      "x": [
+        {
+          "ar": "كبار السن",
+          "en": "The elderly"
+        },
+        {
+          "ar": "الطلبة",
+          "en": "Students"
+        },
+        {
+          "ar": "موظفين المترو",
+          "en": "Metro staff"
+        }
+      ],
+      "note": {
+        "ar": "العربية الرابعة والخامسة، من سنة 1989.",
+        "en": "The 4th and 5th cars, since 1989."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Metro",
+          "ev": [
+            "middle two cars",
+            "reserved for women",
+            "1989"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-020",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مترو القاهرة كان تاني مترو أنفاق يتعمل في أفريقيا.",
+        "en": "The Cairo Metro was the second metro system to be built in Africa."
+      },
+      "a": false,
+      "note": {
+        "ar": "ده أول مترو في أفريقيا والشرق الأوسط، واتفتح سنة 1987.",
+        "en": "It was the first in Africa and the Middle East, opened in 1987."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Metro",
+          "ev": [
+            "first of the three full-fledged metro systems in Africa",
+            "first in the Middle East",
+            "opened in 1987"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-022",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "محطة مصر في ميدان رمسيس معروفة بأنهي اسم تاني؟",
+        "en": "Cairo's main railway station in Ramses Square is popularly known by which other name?"
+      },
+      "a": {
+        "ar": "باب الحديد",
+        "en": "Bab al-Hadid (the Iron Gate)"
+      },
+      "x": [
+        {
+          "ar": "باب اللوق",
+          "en": "Bab al-Louq"
+        },
+        {
+          "ar": "باب الشعرية",
+          "en": "Bab al-Sha'riya"
+        },
+        {
+          "ar": "باب الخلق",
+          "en": "Bab al-Khalq"
+        }
+      ],
+      "note": {
+        "ar": "وده كمان اسم فيلم اتصوّر فيها سنة 1958.",
+        "en": "It is also the title of a classic 1958 film shot there."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ramses Station",
+          "ev": [
+            "1958",
+            "باب الحديد",
+            "name by which the station is popularly known"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-023",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "تمثال رمسيس التاني كان واقف قدام محطة مصر لحد ما اتنقل للجيزة سنة 2006.",
+        "en": "A statue of Ramses II stood outside Cairo's main station until it was moved to Giza in 2006."
+      },
+      "a": true,
+      "note": {
+        "ar": "اتنقل عشان يتحط في المتحف المصري الكبير.",
+        "en": "It was moved to be installed in the Grand Egyptian Museum."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ramses Station",
+          "ev": [
+            "statue of Ramses II",
+            "relocated to Giza",
+            "2006",
+            "Grand Egyptian Museum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-024",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مبنى التليفزيون «ماسبيرو» متسمّي على اسم واحد فرنساوي كان شغله إيه؟",
+        "en": "Maspero, Egypt's state television building, is named after a Frenchman of which profession?"
+      },
+      "a": {
+        "ar": "عالم آثار",
+        "en": "Archaeologist"
+      },
+      "x": [
+        {
+          "ar": "مهندس معماري",
+          "en": "Architect"
+        },
+        {
+          "ar": "مخرج سينما",
+          "en": "Film director"
+        },
+        {
+          "ar": "دكتور",
+          "en": "Physician"
+        }
+      ],
+      "note": {
+        "ar": "جاستون ماسبيرو، كان رئيس هيئة الآثار المصرية.",
+        "en": "Gaston Maspero, who headed the Egyptian antiquities authority."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maspero Television Building",
+          "ev": [
+            "named after the French archaeologist",
+            "Gaston Maspero",
+            "antiquities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-025",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "شارع طلعت حرب في وسط البلد كان اسمه إيه قبل 1954؟",
+        "en": "What was Talaat Harb Street in downtown Cairo called before 1954?"
+      },
+      "a": {
+        "ar": "شارع سليمان باشا",
+        "en": "Soliman Pasha Street"
+      },
+      "x": [
+        {
+          "ar": "شارع فؤاد",
+          "en": "Fuad Street"
+        },
+        {
+          "ar": "شارع عماد الدين",
+          "en": "Emad El-Din Street"
+        },
+        {
+          "ar": "شارع إبراهيم باشا",
+          "en": "Ibrahim Pasha Street"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Talaat Harb Street",
+          "ev": [
+            "Soliman Pasha Street",
+            "renamed in 1954",
+            "Talaat Harb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-026",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1867 ومت سنة 1941.",
+          "en": "I was born in 1867 and died in 1941."
+        },
+        {
+          "ar": "سنة 1925 عملت شركة مصر للتمثيل والسينما، قبل ستوديو مصر.",
+          "en": "In 1925 I set up the Misr Company for Acting and Cinema, ahead of Studio Misr."
+        },
+        {
+          "ar": "ليّا شارع وميدان باسمي في وسط البلد في القاهرة.",
+          "en": "A street and a square in downtown Cairo carry my name."
+        },
+        {
+          "ar": "أنا اللي أسست بنك مصر سنة 1920.",
+          "en": "I founded Banque Misr in 1920."
+        }
+      ],
+      "a": {
+        "ar": "طلعت حرب",
+        "en": "Talaat Harb"
+      },
+      "x": [
+        {
+          "ar": "مصطفى كامل",
+          "en": "Mustafa Kamil"
+        },
+        {
+          "ar": "سعد زغلول",
+          "en": "Saad Zaghloul"
+        },
+        {
+          "ar": "أحمد عبود باشا",
+          "en": "Ahmed Abboud Pasha"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Talaat Harb",
+          "ev": [
+            "1867",
+            "1941",
+            "founder of Banque Misr",
+            "1920"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Talaat Harb",
+          "ev": [
+            "1925",
+            "Misr Company for Acting and Cinema",
+            "Studio Misr"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Talaat Harb Street",
+          "ev": [
+            "downtown Cairo",
+            "Tahrir Square",
+            "Talaat Harb Square"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-027",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي كوبري في القاهرة على مداخله أربع تماثيل أسود برونز؟",
+        "en": "Which Cairo bridge has four bronze lion statues at its entrances?"
+      },
+      "a": {
+        "ar": "كوبري قصر النيل",
+        "en": "Qasr El Nil Bridge"
+      },
+      "x": [
+        {
+          "ar": "كوبري 6 أكتوبر",
+          "en": "6th October Bridge"
+        },
+        {
+          "ar": "كوبري الجلاء",
+          "en": "El Galaa Bridge"
+        },
+        {
+          "ar": "كوبري عباس",
+          "en": "Abbas Bridge"
+        }
+      ],
+      "note": {
+        "ar": "الأسود من شغل النحّات الفرنسي جاكمار.",
+        "en": "The lions are by the French sculptor Jacquemart."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Qasr El Nil Bridge",
+          "ev": [
+            "Qasr El Nil Bridge",
+            "four large bronze lion statues",
+            "Jacquemart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-028",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«الخيامية» اللي ليها شارع مشهور في القاهرة هي فن إيه؟",
+        "en": "Khayamiya, which has a famous street of its own in Cairo, is what kind of craft?"
+      },
+      "a": {
+        "ar": "قماش مزخرف بالأبليك",
+        "en": "Decorative appliqué textiles"
+      },
+      "x": [
+        {
+          "ar": "النقش على النحاس",
+          "en": "Engraved copperware"
+        },
+        {
+          "ar": "نفخ الزجاج",
+          "en": "Blown glass"
+        },
+        {
+          "ar": "السجاد اليدوي",
+          "en": "Hand-knotted carpets"
+        }
+      ],
+      "note": {
+        "ar": "أصلها زينة الخيام من جوّه.",
+        "en": "It began as decoration for the inside of tents."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khayamiya",
+          "ev": [
+            "applique textile",
+            "Street of the Tentmakers",
+            "Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Khayamiya",
+          "ev": [
+            "appliques",
+            "interior of tents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-029",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين من رؤساء مصر كان رئيس تحرير جريدة «الجمهورية» في بداياتها؟",
+        "en": "Which Egyptian president was an early editor of the daily newspaper Al Gomhuria?"
+      },
+      "a": {
+        "ar": "أنور السادات",
+        "en": "Anwar Sadat"
+      },
+      "x": [
+        {
+          "ar": "جمال عبد الناصر",
+          "en": "Gamal Abdel Nasser"
+        },
+        {
+          "ar": "محمد نجيب",
+          "en": "Mohamed Naguib"
+        },
+        {
+          "ar": "حسني مبارك",
+          "en": "Hosni Mubarak"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Gomhuria",
+          "ev": [
+            "established in 1954",
+            "Anwar Sadat became the editor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-030",
+      "cat": "a-life",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الجرايد المصرية دي من الأقدم للأحدث.",
+        "en": "Put these Egyptian newspapers in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الأهرام",
+          "en": "Al-Ahram",
+          "v": "1876"
+        },
+        {
+          "ar": "أخبار اليوم",
+          "en": "Akhbar el-Yom",
+          "v": "1944"
+        },
+        {
+          "ar": "الجمهورية",
+          "en": "Al Gomhuria",
+          "v": "1954"
+        },
+        {
+          "ar": "المصري اليوم",
+          "en": "Al-Masry Al-Youm",
+          "v": "2004"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Ahram",
+          "ev": [
+            "founded in Alexandria in 1876",
+            "Takla"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Akhbar el-Yom",
+          "ev": [
+            "founded by the Amin brothers",
+            "1944"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al Gomhuria",
+          "ev": [
+            "Al Gomhuria was established in 1954",
+            "daily newspaper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al-Masry Al-Youm",
+          "ev": [
+            "first published in June 2004",
+            "privately owned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-031",
+      "cat": "a-life",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي جريدة من دول بتطلع أسبوعي مش يومي؟",
+        "en": "Which of these Egyptian newspapers comes out weekly, not daily?"
+      },
+      "a": {
+        "ar": "أخبار اليوم",
+        "en": "Akhbar el-Yom"
+      },
+      "x": [
+        {
+          "ar": "الأهرام",
+          "en": "Al-Ahram"
+        },
+        {
+          "ar": "الأخبار",
+          "en": "Al-Akhbar"
+        },
+        {
+          "ar": "الجمهورية",
+          "en": "Al Gomhuria"
+        }
+      ],
+      "why": {
+        "ar": "أخبار اليوم بتطلع كل سبت؛ التلاتة التانيين يوميين.",
+        "en": "Akhbar el-Yom comes out on Saturdays; the other three are dailies."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Akhbar el-Yom",
+          "ev": [
+            "weekly newspaper",
+            "released weekly on Saturdays"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al-Ahram",
+          "ev": [
+            "Al-Ahram",
+            "most widely circulating Egyptian daily newspaper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al-Akhbar (Egypt)",
+          "ev": [
+            "Al Akhbar",
+            "Egyptian daily morning newspaper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al Gomhuria",
+          "ev": [
+            "Al Gomhuria",
+            "state-owned daily newspaper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-032",
+      "cat": "a-life",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "التليفزيون المصري بدأ إرساله سنة كام؟",
+        "en": "In which year did Egyptian television start broadcasting?"
+      },
+      "a": 1960,
+      "note": {
+        "ar": "أول بث طلع من مبنى ماسبيرو يوم 21 يوليو.",
+        "en": "The first broadcast went out from the Maspero building on 21 July."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maspero Television Building",
+          "ev": [
+            "first broadcast from Maspero",
+            "July 21, 1960",
+            "introduction of television"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-033",
+      "cat": "a-life",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الجامعات دي من الأقدم للأحدث.",
+        "en": "Put these universities in Egypt in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "جامعة الأزهر",
+          "en": "Al-Azhar University",
+          "v": "970"
+        },
+        {
+          "ar": "جامعة القاهرة",
+          "en": "Cairo University",
+          "v": "1908"
+        },
+        {
+          "ar": "الجامعة الأمريكية بالقاهرة",
+          "en": "The American University in Cairo",
+          "v": "1919"
+        },
+        {
+          "ar": "جامعة عين شمس",
+          "en": "Ain Shams University",
+          "v": "1950"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Azhar University",
+          "ev": [
+            "founded in 970 or 972",
+            "Fatimid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo University",
+          "ev": [
+            "Cairo University",
+            "founded on 21 December 1908"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "American University in Cairo",
+          "ev": [
+            "American University in Cairo was founded in 1919",
+            "American Mission in Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ain Shams University",
+          "ev": [
+            "Ain Shams University was founded in July 1950",
+            "public"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-034",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الحرم الرئيسي لجامعة القاهرة موجود في محافظة القاهرة.",
+        "en": "Cairo University's main campus is in the city of Cairo itself."
+      },
+      "a": false,
+      "note": {
+        "ar": "الحرم الرئيسي في الجيزة، على الناحية التانية من النيل.",
+        "en": "The main campus is in Giza, across the Nile from Cairo."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo University",
+          "ev": [
+            "main campus is in Giza",
+            "across the Nile from Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-035",
+      "cat": "a-life",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي جامعة من دول مش جامعة حكومية؟",
+        "en": "Which of these is not a public (state) university?"
+      },
+      "a": {
+        "ar": "الجامعة الأمريكية بالقاهرة",
+        "en": "The American University in Cairo"
+      },
+      "x": [
+        {
+          "ar": "جامعة القاهرة",
+          "en": "Cairo University"
+        },
+        {
+          "ar": "جامعة عين شمس",
+          "en": "Ain Shams University"
+        },
+        {
+          "ar": "جامعة الإسكندرية",
+          "en": "Alexandria University"
+        }
+      ],
+      "why": {
+        "ar": "الجامعة الأمريكية جامعة خاصة؛ التلاتة التانيين حكوميين.",
+        "en": "AUC is a private university; the other three are public."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "American University in Cairo",
+          "ev": [
+            "is a private",
+            "liberal arts university",
+            "New Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo University",
+          "ev": [
+            "Cairo University",
+            "is a public university in Giza"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ain Shams University",
+          "ev": [
+            "Ain Shams University",
+            "public university located in Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexandria University",
+          "ev": [
+            "Alexandria University",
+            "public university in Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-036",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شعار «مصر للطيران» هو أنهي إله فرعوني؟",
+        "en": "EgyptAir's logo is which ancient Egyptian god?"
+      },
+      "a": {
+        "ar": "حورس",
+        "en": "Horus"
+      },
+      "x": [
+        {
+          "ar": "رع",
+          "en": "Ra"
+        },
+        {
+          "ar": "أنوبيس",
+          "en": "Anubis"
+        },
+        {
+          "ar": "أوزوريس",
+          "en": "Osiris"
+        }
+      ],
+      "note": {
+        "ar": "إله السما اللي بيترسم على شكل صقر.",
+        "en": "The sky god, usually shown as a falcon."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "EgyptAir",
+          "ev": [
+            "logo is Horus",
+            "sky deity",
+            "falcon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-037",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "محلات «عمر أفندي» كان اسمها إيه لما اتأسست سنة 1856؟",
+        "en": "What was the Egyptian department store chain Omar Effendi called when it was founded in 1856?"
+      },
+      "a": {
+        "ar": "أوروزدي باك",
+        "en": "Orosdi-Back"
+      },
+      "x": [
+        {
+          "ar": "شيكوريل",
+          "en": "Cicurel"
+        },
+        {
+          "ar": "صيدناوي",
+          "en": "Sednaoui"
+        },
+        {
+          "ar": "هانو",
+          "en": "Hannaux"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Omar Effendi",
+          "ev": [
+            "department stores",
+            "founded in 1856",
+            "Orosdi-Back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-038",
+      "cat": "a-life",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اسمي جاي من كلمة معناها «غطا الراس».",
+          "en": "My name comes from a word meaning \"headgear\"."
+        },
+        {
+          "ar": "اتمنعت في تركيا سنة 1925.",
+          "en": "I was outlawed in Turkey in 1925."
+        },
+        {
+          "ar": "القاهرة كانت من أهم مراكز صناعتي لحد ما اتمنعت في مصر سنة 1958.",
+          "en": "Cairo was one of my main centres of production until Egypt banned me in 1958."
+        },
+        {
+          "ar": "أنا غطا راس أحمر أسطواني وليّا زر أسود.",
+          "en": "I am a red cylindrical hat with a black tassel."
+        }
+      ],
+      "a": {
+        "ar": "الطربوش",
+        "en": "The tarboush (fez)"
+      },
+      "x": [
+        {
+          "ar": "العمّة",
+          "en": "The turban"
+        },
+        {
+          "ar": "الطاقية",
+          "en": "The skullcap"
+        },
+        {
+          "ar": "البرنيطة",
+          "en": "The brimmed hat"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fez (hat)",
+          "ev": [
+            "tarboush",
+            "short cylindrical",
+            "usually red",
+            "black tassel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fez (hat)",
+          "ev": [
+            "tarboosh",
+            "loanword",
+            "meaning headgear"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fez (hat)",
+          "ev": [
+            "1925",
+            "outlawed in Turkey"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fez (hat)",
+          "ev": [
+            "1958 in Egypt",
+            "Cairo",
+            "centers of production of the fez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-039",
+      "cat": "a-life",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "طقم الدومينو العادي (لحد الدُش 6/6) فيه كام قطعة؟",
+        "en": "How many tiles are there in a standard double-six domino set?"
+      },
+      "a": 28,
+      "unit": {
+        "ar": "قطعة",
+        "en": "tiles"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dominoes",
+          "ev": [
+            "28 unique pieces",
+            "double-six set"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-040",
+      "cat": "a-life",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "في الطاولة، كل لاعب بيلعب بكام قشاط؟",
+        "en": "In backgammon (tawla), how many pieces does each player have?"
+      },
+      "a": 15,
+      "unit": {
+        "ar": "قشاط",
+        "en": "pieces"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Backgammon",
+          "ev": [
+            "two-player game",
+            "each player has 15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-041",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «شيشة» جاية من كلمة فارسية معناها إيه؟",
+        "en": "The word \"shisha\" (the water pipe) comes from a Persian word meaning what?"
+      },
+      "a": {
+        "ar": "إزاز",
+        "en": "Glass"
+      },
+      "x": [
+        {
+          "ar": "دخان",
+          "en": "Smoke"
+        },
+        {
+          "ar": "فحم",
+          "en": "Charcoal"
+        },
+        {
+          "ar": "ميّة",
+          "en": "Water"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hookah",
+          "ev": [
+            "loanword from Persian",
+            "meaning glass",
+            "common term for the hookah in Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-042",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «جمبري» دخلت العامية المصرية من أنهي لغة؟",
+        "en": "The Egyptian Arabic word for shrimp, \"gambari\", was borrowed from which language?"
+      },
+      "a": {
+        "ar": "الإيطالية",
+        "en": "Italian"
+      },
+      "x": [
+        {
+          "ar": "التركية",
+          "en": "Turkish"
+        },
+        {
+          "ar": "الفرنسية",
+          "en": "French"
+        },
+        {
+          "ar": "اليونانية",
+          "en": "Greek"
+        }
+      ],
+      "note": {
+        "ar": "من الكلمة الإيطالية gamberi.",
+        "en": "From the Italian \"gamberi\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian Arabic",
+          "ev": [
+            "جمبري",
+            "shrimp",
+            "Italian",
+            "gamberi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-043",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «أسطى» اللي بنقولها للسواق والصنايعي جاية من أنهي لغة؟",
+        "en": "\"Usta\", the Egyptian word for addressing drivers and skilled workers, comes from which language?"
+      },
+      "a": {
+        "ar": "التركية",
+        "en": "Turkish"
+      },
+      "x": [
+        {
+          "ar": "الإيطالية",
+          "en": "Italian"
+        },
+        {
+          "ar": "الفرنسية",
+          "en": "French"
+        },
+        {
+          "ar": "الإنجليزية",
+          "en": "English"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian Arabic",
+          "ev": [
+            "usta",
+            "Turkish",
+            "drivers",
+            "skilled laborers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-1-044",
+      "cat": "a-life",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم السوق القديم المشهور في القاهرة: «خان ___»",
+        "en": "Finish the name of Cairo's famous old bazaar: \"Khan el-___\""
+      },
+      "a": {
+        "ar": "الخليلي",
+        "en": "Khalili"
+      },
+      "x": [
+        {
+          "ar": "الحرير",
+          "en": "Harir"
+        },
+        {
+          "ar": "السلطان",
+          "en": "Sultan"
+        },
+        {
+          "ar": "الوزير",
+          "en": "Wazir"
+        }
+      ],
+      "note": {
+        "ar": "سوق من أيام المماليك.",
+        "en": "A bazaar that dates from the Mamluk era."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khan el-Khalili",
+          "ev": [
+            "خان الخليلي",
+            "famous bazaar",
+            "Mamluk"
+          ]
+        }
+      ]
+    }
+  ]
+}

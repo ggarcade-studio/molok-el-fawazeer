@@ -17,11 +17,13 @@ let total = 0;
 const ids = new Map();
 for (const pack of all) for (const q of pack.questions) ids.set(q?.id, (ids.get(q?.id) ?? 0) + 1);
 
-// The same question asked twice, in this pack or another one.
+// The same question asked twice, in this pack or another one. Picture
+// questions all ask "who is this?", so they are told apart by their photo.
+const askedKey = (q) => (q?.type === "pic" ? String(q.img) : loose(headline(q)));
 const asked = new Map();
 for (const pack of all) {
   for (const q of pack.questions) {
-    const key = loose(headline(q));
+    const key = askedKey(q);
     if (!key) continue;
     if (!asked.has(key)) asked.set(key, []);
     asked.get(key).push(q.id);
@@ -41,7 +43,7 @@ for (const pack of packs) {
     total++;
     const errors = validateQuestion(q, pack.name);
     if (ids.get(q?.id) > 1) errors.push("id: used by more than one question");
-    const twins = (asked.get(loose(headline(q))) ?? []).filter((id) => id !== q.id);
+    const twins = (asked.get(askedKey(q)) ?? []).filter((id) => id !== q.id);
     if (twins.length) errors.push(`repeat: the same question as ${twins.join(", ")}`);
     if (errors.length) {
       packBad++;

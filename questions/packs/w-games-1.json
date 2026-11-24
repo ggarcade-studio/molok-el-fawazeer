@@ -1,0 +1,1899 @@
+{
+ "pack": "w-games-1",
+ "about": "Video games, consoles, studios and the tech companies everyone uses.",
+ "questions": [
+  {
+   "id": "w-games-1-001",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي ابتكر شخصية سوبر ماريو؟",
+    "en": "Who created the character Super Mario?"
+   },
+   "a": {
+    "ar": "شيجيرو مياموتو",
+    "en": "Shigeru Miyamoto"
+   },
+   "x": [
+    {
+     "ar": "ساتورو إيواتا",
+     "en": "Satoru Iwata"
+    },
+    {
+     "ar": "هيديو كوجيما",
+     "en": "Hideo Kojima"
+    },
+    {
+     "ar": "توهرو إيواتاني",
+     "en": "Toru Iwatani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shigeru Miyamoto",
+     "ev": [
+      "name shigeru miyamoto",
+      "known for",
+      "Mario franchise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-002",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شركة يابانية عملت لعبة Street Fighter؟",
+    "en": "Which Japanese company made the fighting game Street Fighter?"
+   },
+   "a": {
+    "ar": "كابكوم",
+    "en": "Capcom"
+   },
+   "x": [
+    {
+     "ar": "ناموكو",
+     "en": "Namco"
+    },
+    {
+     "ar": "سيجا",
+     "en": "Sega"
+    },
+    {
+     "ar": "كونامي",
+     "en": "Konami"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Street Fighter",
+     "ev": [
+      "Street Fighter",
+      "fighting game franchise",
+      "Capcom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-003",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Fortnite من إنتاج أنهي شركة؟",
+    "en": "Which company developed Fortnite?"
+   },
+   "a": {
+    "ar": "إيبك جيمز",
+    "en": "Epic Games"
+   },
+   "x": [
+    {
+     "ar": "أكتيفيجن",
+     "en": "Activision"
+    },
+    {
+     "ar": "يوبيسوفت",
+     "en": "Ubisoft"
+    },
+    {
+     "ar": "فالف",
+     "en": "Valve"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fortnite",
+     "ev": [
+      "Epic Games",
+      "2017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-004",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شركة بتعمل سلسلة Grand Theft Auto؟",
+    "en": "Which studio makes the Grand Theft Auto series?"
+   },
+   "a": {
+    "ar": "روكستار جيمز",
+    "en": "Rockstar Games"
+   },
+   "x": [
+    {
+     "ar": "إلكترونيك آرتس",
+     "en": "Electronic Arts"
+    },
+    {
+     "ar": "نوتي دوج",
+     "en": "Naughty Dog"
+    },
+    {
+     "ar": "بيثيسدا",
+     "en": "Bethesda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grand Theft Auto",
+     "ev": [
+      "Rockstar Games",
+      "action-adventure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-005",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شركة بتصنع جهاز Xbox؟",
+    "en": "Which company makes the Xbox console?"
+   },
+   "a": {
+    "ar": "مايكروسوفت",
+    "en": "Microsoft"
+   },
+   "x": [
+    {
+     "ar": "سوني",
+     "en": "Sony"
+    },
+    {
+     "ar": "نينتندو",
+     "en": "Nintendo"
+    },
+    {
+     "ar": "جوجل",
+     "en": "Google"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Xbox (console)",
+     "ev": [
+      "Microsoft",
+      "2001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-006",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شركة اشترت Android سنة 2005؟",
+    "en": "Which company bought Android in 2005?"
+   },
+   "a": {
+    "ar": "جوجل",
+    "en": "Google"
+   },
+   "x": [
+    {
+     "ar": "آبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "سامسونج",
+     "en": "Samsung"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Android (operating system)",
+     "ev": [
+      "Google",
+      "2005",
+      "Android Inc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-007",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "آبل اتأسست على إيد ستيف جوبز وستيف وزنياك ومين تالت؟",
+    "en": "Apple was founded by Steve Jobs, Steve Wozniak and which third man?"
+   },
+   "a": {
+    "ar": "رونالد واين",
+    "en": "Ronald Wayne"
+   },
+   "x": [
+    {
+     "ar": "بول ألين",
+     "en": "Paul Allen"
+    },
+    {
+     "ar": "مايك ماركولا",
+     "en": "Mike Markkula"
+    },
+    {
+     "ar": "جون سكالي",
+     "en": "John Sculley"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apple Inc.",
+     "ev": [
+      "Steve Jobs",
+      "Steve Wozniak",
+      "Ronald Wayne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-008",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي أسس فيسبوك وهو طالب في جامعة هارفارد؟",
+    "en": "Who founded Facebook while a student at Harvard?"
+   },
+   "a": {
+    "ar": "مارك زوكربيرج",
+    "en": "Mark Zuckerberg"
+   },
+   "x": [
+    {
+     "ar": "إيلون ماسك",
+     "en": "Elon Musk"
+    },
+    {
+     "ar": "جاك دورسي",
+     "en": "Jack Dorsey"
+    },
+    {
+     "ar": "بيل جيتس",
+     "en": "Bill Gates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Facebook",
+     "ev": [
+      "Mark Zuckerberg",
+      "Harvard",
+      "2004"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-009",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين العالم اللي اخترع الويب (World Wide Web)؟",
+    "en": "Which scientist invented the World Wide Web?"
+   },
+   "a": {
+    "ar": "تيم بيرنرز لي",
+    "en": "Tim Berners-Lee"
+   },
+   "x": [
+    {
+     "ar": "فينت سيرف",
+     "en": "Vint Cerf"
+    },
+    {
+     "ar": "ستيف جوبز",
+     "en": "Steve Jobs"
+    },
+    {
+     "ar": "آلان تورينج",
+     "en": "Alan Turing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "World Wide Web",
+     "ev": [
+      "Tim Berners-Lee",
+      "1989",
+      "CERN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-010",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول فيديو اترفع على يوتيوب اسمه إيه؟",
+    "en": "What is the title of the first video ever uploaded to YouTube?"
+   },
+   "a": {
+    "ar": "Me at the zoo",
+    "en": "Me at the zoo"
+   },
+   "x": [
+    {
+     "ar": "Charlie bit my finger",
+     "en": "Charlie bit my finger"
+    },
+    {
+     "ar": "Evolution of Dance",
+     "en": "Evolution of Dance"
+    },
+    {
+     "ar": "Gangnam Style",
+     "en": "Gangnam Style"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "Me at the zoo",
+      "first video"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-011",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي شارك في تأسيس ويكيبيديا سنة 2001 مع لاري سانجر؟",
+    "en": "Who co-founded Wikipedia in 2001 with Larry Sanger?"
+   },
+   "a": {
+    "ar": "جيمي ويلز",
+    "en": "Jimmy Wales"
+   },
+   "x": [
+    {
+     "ar": "تيم بيرنرز لي",
+     "en": "Tim Berners-Lee"
+    },
+    {
+     "ar": "مارك زوكربيرج",
+     "en": "Mark Zuckerberg"
+    },
+    {
+     "ar": "لاري بيج",
+     "en": "Larry Page"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wikipedia",
+     "ev": [
+      "Jimmy Wales",
+      "Larry Sanger",
+      "2001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-012",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Resident Evil هي من أنهي نوع ألعاب؟",
+    "en": "Resident Evil is credited with naming which genre of game?"
+   },
+   "a": {
+    "ar": "رعب البقاء",
+    "en": "Survival horror"
+   },
+   "x": [
+    {
+     "ar": "ألعاب القتال",
+     "en": "Fighting"
+    },
+    {
+     "ar": "التصويب من منظور الشخص الأول",
+     "en": "First-person shooter"
+    },
+    {
+     "ar": "ألعاب سباق",
+     "en": "Racing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Resident Evil",
+     "ev": [
+      "survival horror",
+      "Capcom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-013",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كريتوس هو البطل في أنهي لعبة؟",
+    "en": "Kratos is the hero of which game series?"
+   },
+   "a": {
+    "ar": "God of War",
+    "en": "God of War"
+   },
+   "x": [
+    {
+     "ar": "Assassin's Creed",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "Devil May Cry",
+     "en": "Devil May Cry"
+    },
+    {
+     "ar": "Uncharted",
+     "en": "Uncharted"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kratos (God of War)",
+     "ev": [
+      "God of War",
+      "protagonist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-014",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي استوديو عمل لعبة The Last of Us؟",
+    "en": "Which studio developed The Last of Us?"
+   },
+   "a": {
+    "ar": "نوتي دوج",
+    "en": "Naughty Dog"
+   },
+   "x": [
+    {
+     "ar": "سانتا مونيكا ستوديو",
+     "en": "Santa Monica Studio"
+    },
+    {
+     "ar": "إنسومنياك",
+     "en": "Insomniac Games"
+    },
+    {
+     "ar": "بانجي",
+     "en": "Bungie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Last of Us",
+     "ev": [
+      "Naughty Dog",
+      "2013"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-015",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Counter-Strike بدأت كتعديل (mod) على أنهي لعبة؟",
+    "en": "Counter-Strike began as a mod of which game?"
+   },
+   "a": {
+    "ar": "Half-Life",
+    "en": "Half-Life"
+   },
+   "x": [
+    {
+     "ar": "Quake",
+     "en": "Quake"
+    },
+    {
+     "ar": "Doom",
+     "en": "Doom"
+    },
+    {
+     "ar": "Unreal Tournament",
+     "en": "Unreal Tournament"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Counter-Strike",
+     "ev": [
+      "Half-Life",
+      "modification"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-016",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي استوديو صغير عمل لعبة Among Us؟",
+    "en": "Which small studio made Among Us?"
+   },
+   "a": {
+    "ar": "إنرسلوث",
+    "en": "Innersloth"
+   },
+   "x": [
+    {
+     "ar": "مويانج",
+     "en": "Mojang"
+    },
+    {
+     "ar": "سوبرسل",
+     "en": "Supercell"
+    },
+    {
+     "ar": "ريوت جيمز",
+     "en": "Riot Games"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Among Us",
+     "ev": [
+      "Innersloth",
+      "2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-017",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شركة نشرت أول لعبة Call of Duty سنة 2003؟",
+    "en": "Which company published the first Call of Duty in 2003?"
+   },
+   "a": {
+    "ar": "أكتيفيجن",
+    "en": "Activision"
+   },
+   "x": [
+    {
+     "ar": "إلكترونيك آرتس",
+     "en": "Electronic Arts"
+    },
+    {
+     "ar": "يوبيسوفت",
+     "en": "Ubisoft"
+    },
+    {
+     "ar": "كابكوم",
+     "en": "Capcom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Call of Duty (video game)",
+     "ev": [
+      "published by Activision",
+      "first installment",
+      "2003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-018",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة Tetris اتعملت على إيد مهندس سوفيتي.",
+    "en": "Tetris was created by a Soviet engineer."
+   },
+   "a": true,
+   "note": {
+    "ar": "اسمه أليكسي باجيتنوف وعملها سنة 1985.",
+    "en": "His name is Alexey Pajitnov and he made it in 1985."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tetris",
+     "ev": [
+      "created by Alexey Pajitnov",
+      "Soviet software engineer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-019",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة Pac-Man في اليابان كان اسمها الأول Puck-Man.",
+    "en": "In Japan, Pac-Man was originally called Puck-Man."
+   },
+   "a": true,
+   "note": {
+    "ar": "اتغير الاسم في أمريكا عشان ما يتحولش لشتيمة بسهولة.",
+    "en": "The name was changed for the US so it could not easily be vandalised into a rude word."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pac-Man",
+     "ev": [
+      "Puck-Man",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-020",
+   "cat": "w-games",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "واتساب اتعمل على إيد شركة جوجل.",
+    "en": "WhatsApp was created by Google."
+   },
+   "a": false,
+   "note": {
+    "ar": "واتساب شركة مستقلة واشترتها فيسبوك سنة 2014.",
+    "en": "WhatsApp was an independent company that Facebook bought in 2014."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WhatsApp",
+     "ev": [
+      "created by WhatsApp Inc",
+      "acquired by Facebook",
+      "February 2014"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-021",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "يوتيوب اتأسس على إيد مهندسين من جوجل.",
+    "en": "YouTube was founded by Google engineers."
+   },
+   "a": false,
+   "note": {
+    "ar": "أسسوه موظفين سابقين في PayPal، وجوجل اشترته سنة 2006.",
+    "en": "Former PayPal employees founded it, and Google bought it in 2006."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "founded on February 14, 2005",
+      "Chad Hurley",
+      "PayPal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "purchased by Google",
+      "2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-022",
+   "cat": "w-games",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "ويكيبيديا بتديرها مؤسسة ويكيميديا غير الربحية.",
+    "en": "Wikipedia is run by the non-profit Wikimedia Foundation."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wikipedia",
+     "ev": [
+      "Wikimedia Foundation",
+      "non-profit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-023",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "أول iPhone نزل في أنهي سنة؟",
+    "en": "In which year did the first iPhone go on sale?"
+   },
+   "a": 2007,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IPhone (1st generation)",
+     "ev": [
+      "2007",
+      "June 29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-024",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "ألعاب Pokémon الأولى نزلت في اليابان سنة كام؟",
+    "en": "In which year did the first Pokémon games come out in Japan?"
+   },
+   "a": 1996,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pokémon",
+     "ev": [
+      "1996",
+      "Game Boy",
+      "Game Freak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-025",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "لعبة Minecraft اتطلقت رسمياً (النسخة الكاملة) سنة كام؟",
+    "en": "In which year was Minecraft officially released in full?"
+   },
+   "a": 2011,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minecraft",
+     "ev": [
+      "fully released on 18 November 2011",
+      "Minecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-026",
+   "cat": "w-games",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "جهاز Nintendo Switch نزل الأسواق سنة كام؟",
+    "en": "In which year was the Nintendo Switch released?"
+   },
+   "a": 2017,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo Switch",
+     "ev": [
+      "released worldwide",
+      "March 3, 2017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-027",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتّب الأجهزة دي من الأقدم للأحدث.",
+    "en": "Put these consoles in order of release, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Atari 2600",
+     "en": "Atari 2600",
+     "v": "1977"
+    },
+    {
+     "ar": "Game Boy",
+     "en": "Game Boy",
+     "v": "1989"
+    },
+    {
+     "ar": "Xbox",
+     "en": "Xbox",
+     "v": "2001"
+    },
+    {
+     "ar": "Wii",
+     "en": "Wii",
+     "v": "2006"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atari 2600",
+     "ev": [
+      "1977",
+      "Atari"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Game Boy",
+     "ev": [
+      "1989",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Xbox (console)",
+     "ev": [
+      "2001",
+      "Microsoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wii",
+     "ev": [
+      "Wii",
+      "November 19, 2006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-028",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتّب الشركات دي حسب سنة التأسيس، من الأقدم للأحدث.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "نينتندو",
+     "en": "Nintendo",
+     "v": "1889"
+    },
+    {
+     "ar": "سوني",
+     "en": "Sony",
+     "v": "1946"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft",
+     "v": "1975"
+    },
+    {
+     "ar": "فيسبوك",
+     "en": "Facebook",
+     "v": "2004"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo",
+     "ev": [
+      "1889",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sony",
+     "ev": [
+      "1946",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Microsoft",
+     "ev": [
+      "1975",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Facebook",
+     "ev": [
+      "2004",
+      "Mark Zuckerberg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-029",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتّب الألعاب دي من الأقدم للأحدث.",
+    "en": "Put these games in order of release, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Pac-Man",
+     "en": "Pac-Man",
+     "v": "1980"
+    },
+    {
+     "ar": "Super Mario Bros.",
+     "en": "Super Mario Bros.",
+     "v": "1985"
+    },
+    {
+     "ar": "Sonic the Hedgehog",
+     "en": "Sonic the Hedgehog",
+     "v": "1991"
+    },
+    {
+     "ar": "Fortnite",
+     "en": "Fortnite",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pac-Man",
+     "ev": [
+      "1980",
+      "Namco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Super Mario Bros.",
+     "ev": [
+      "1985",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sonic the Hedgehog (1991 video game)",
+     "ev": [
+      "1991",
+      "Sega"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fortnite",
+     "ev": [
+      "2017",
+      "Epic Games"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-030",
+   "cat": "w-games",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "رتّب أجهزة بلايستيشن دي من الأقدم للأحدث.",
+    "en": "Put these PlayStation consoles in order of release, oldest first."
+   },
+   "items": [
+    {
+     "ar": "PlayStation",
+     "en": "PlayStation",
+     "v": "1994"
+    },
+    {
+     "ar": "PlayStation 2",
+     "en": "PlayStation 2",
+     "v": "2000"
+    },
+    {
+     "ar": "PlayStation 3",
+     "en": "PlayStation 3",
+     "v": "2006"
+    },
+    {
+     "ar": "PlayStation 4",
+     "en": "PlayStation 4",
+     "v": "2013"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PlayStation (console)",
+     "ev": [
+      "1994",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PlayStation 2",
+     "ev": [
+      "2000",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PlayStation 3",
+     "ev": [
+      "2006",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PlayStation 4",
+     "ev": [
+      "2013",
+      "Sony"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-031",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات نينتندو؟",
+    "en": "Which of these is not a Nintendo character?"
+   },
+   "a": {
+    "ar": "سونيك",
+    "en": "Sonic"
+   },
+   "x": [
+    {
+     "ar": "كيربي",
+     "en": "Kirby"
+    },
+    {
+     "ar": "دونكي كونج",
+     "en": "Donkey Kong"
+    },
+    {
+     "ar": "يوشي",
+     "en": "Yoshi"
+    }
+   ],
+   "why": {
+    "ar": "سونيك بتاع سيجا، والباقي بتوع نينتندو.",
+    "en": "Sonic is Sega's; the others are Nintendo's."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sonic the Hedgehog",
+     "ev": [
+      "Sega",
+      "mascot"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kirby (character)",
+     "ev": [
+      "Nintendo",
+      "Kirby"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Donkey Kong (character)",
+     "ev": [
+      "Nintendo",
+      "Donkey Kong"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yoshi",
+     "ev": [
+      "Nintendo",
+      "Yoshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-032",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من إنتاج روكستار؟",
+    "en": "Which of these was not made by Rockstar?"
+   },
+   "a": {
+    "ar": "Resident Evil",
+    "en": "Resident Evil"
+   },
+   "x": [
+    {
+     "ar": "Red Dead Redemption",
+     "en": "Red Dead Redemption"
+    },
+    {
+     "ar": "Bully",
+     "en": "Bully"
+    },
+    {
+     "ar": "Max Payne 3",
+     "en": "Max Payne 3"
+    }
+   ],
+   "why": {
+    "ar": "Resident Evil من كابكوم.",
+    "en": "Resident Evil is by Capcom."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Resident Evil",
+     "ev": [
+      "Capcom",
+      "Resident Evil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red Dead Redemption",
+     "ev": [
+      "Rockstar",
+      "Red Dead Redemption"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bully (video game)",
+     "ev": [
+      "Rockstar",
+      "Bully"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Max Payne 3",
+     "ev": [
+      "Rockstar",
+      "Max Payne 3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-033",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من منتجات آبل؟",
+    "en": "Which of these is not an Apple product?"
+   },
+   "a": {
+    "ar": "Galaxy",
+    "en": "Galaxy"
+   },
+   "x": [
+    {
+     "ar": "iPad",
+     "en": "iPad"
+    },
+    {
+     "ar": "MacBook",
+     "en": "MacBook"
+    },
+    {
+     "ar": "Apple Watch",
+     "en": "Apple Watch"
+    }
+   ],
+   "why": {
+    "ar": "Galaxy من سامسونج.",
+    "en": "Galaxy is Samsung's line."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samsung Galaxy",
+     "ev": [
+      "Samsung",
+      "Galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "IPad",
+     "ev": [
+      "Apple",
+      "iPad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "MacBook",
+     "ev": [
+      "Apple",
+      "MacBook"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apple Watch",
+     "ev": [
+      "Apple",
+      "Apple Watch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-034",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش شخصية في Street Fighter؟",
+    "en": "Which of these is not a Street Fighter character?"
+   },
+   "a": {
+    "ar": "Sub-Zero",
+    "en": "Sub-Zero"
+   },
+   "x": [
+    {
+     "ar": "Ryu",
+     "en": "Ryu"
+    },
+    {
+     "ar": "Ken",
+     "en": "Ken"
+    },
+    {
+     "ar": "Chun-Li",
+     "en": "Chun-Li"
+    }
+   ],
+   "why": {
+    "ar": "Sub-Zero من Mortal Kombat.",
+    "en": "Sub-Zero is from Mortal Kombat."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sub-Zero (Mortal Kombat)",
+     "ev": [
+      "Mortal Kombat",
+      "Sub-Zero"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ryu (Street Fighter)",
+     "ev": [
+      "Street Fighter",
+      "Ryu"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ken Masters",
+     "ev": [
+      "Street Fighter",
+      "Ken"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chun-Li",
+     "ev": [
+      "Street Fighter",
+      "Chun-Li"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-035",
+   "cat": "w-games",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اتعملت علشان بلايستيشن يبقى ليه شخصية رمز.",
+     "en": "I was made so the PlayStation would have a mascot."
+    },
+    {
+     "ar": "ظهرت أول مرة سنة 1996.",
+     "en": "I first appeared in 1996."
+    },
+    {
+     "ar": "أنا باندكوت لونه برتقالي.",
+     "en": "I am an orange bandicoot."
+    },
+    {
+     "ar": "استوديو نوتي دوج هو اللي عملني.",
+     "en": "Naughty Dog made me."
+    }
+   ],
+   "a": {
+    "ar": "كراش بانديكوت",
+    "en": "Crash Bandicoot"
+   },
+   "x": [
+    {
+     "ar": "سبايرو",
+     "en": "Spyro"
+    },
+    {
+     "ar": "راتشت",
+     "en": "Ratchet"
+    },
+    {
+     "ar": "سونيك",
+     "en": "Sonic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crash Bandicoot (character)",
+     "ev": [
+      "Naughty Dog",
+      "mascot",
+      "PlayStation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crash Bandicoot (character)",
+     "ev": [
+      "first game",
+      "1996"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crash Bandicoot (character)",
+     "ev": [
+      "orange was selected",
+      "Crash"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crash Bandicoot (character)",
+     "ev": [
+      "bandicoot",
+      "title character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-036",
+   "cat": "w-games",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اسمي جاي من كلمة معناها رقم كبير جداً.",
+     "en": "My name comes from a word for a huge number."
+    },
+    {
+     "ar": "اتأسست سنة 1998 على إيد اتنين طلبة دكتوراه في ستانفورد.",
+     "en": "I was founded in 1998 by two PhD students at Stanford."
+    },
+    {
+     "ar": "عندي متصفح اسمه Chrome ونظام اسمه Android.",
+     "en": "I make a browser called Chrome and an OS called Android."
+    },
+    {
+     "ar": "اسمي بقى فعل عند الناس: «اتجوجل».",
+     "en": "People use my name as a verb: to \"google\"."
+    }
+   ],
+   "a": {
+    "ar": "جوجل",
+    "en": "Google"
+   },
+   "x": [
+    {
+     "ar": "ياهو",
+     "en": "Yahoo"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "آبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Google",
+     "ev": [
+      "googol",
+      "1998",
+      "Stanford"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Google",
+     "ev": [
+      "Chrome",
+      "Android"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-037",
+   "cat": "w-games",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "نزلت سنة 2017.",
+     "en": "I was released in 2017."
+    },
+    {
+     "ar": "ممكن تلعب عليا في البيت أو تفصلني وتاخدني معاك.",
+     "en": "You can play on me at home or take me with you."
+    },
+    {
+     "ar": "الدراعات اللي بتتفك من جنبي اسمها Joy-Con.",
+     "en": "My detachable controllers are called Joy-Con."
+    },
+    {
+     "ar": "شركة نينتندو هي اللي عملتني.",
+     "en": "Nintendo made me."
+    }
+   ],
+   "a": {
+    "ar": "Nintendo Switch",
+    "en": "Nintendo Switch"
+   },
+   "x": [
+    {
+     "ar": "PlayStation 4",
+     "en": "PlayStation 4"
+    },
+    {
+     "ar": "Xbox One",
+     "en": "Xbox One"
+    },
+    {
+     "ar": "Steam Deck",
+     "en": "Steam Deck"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo Switch",
+     "ev": [
+      "2017",
+      "hybrid",
+      "Joy-Con"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nintendo Switch",
+     "ev": [
+      "Joy-Con",
+      "Nintendo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-038",
+   "cat": "w-games",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا من نوع كهربا.",
+     "en": "I am an Electric-type."
+    },
+    {
+     "ar": "عندي خدود حمرا وديل زي البرق.",
+     "en": "I have red cheeks and a lightning-bolt tail."
+    },
+    {
+     "ar": "صاحبي أش كيتشوم.",
+     "en": "My trainer is Ash Ketchum."
+    },
+    {
+     "ar": "أنا أشهر بوكيمون في العالم.",
+     "en": "I am the most famous Pokémon."
+    }
+   ],
+   "a": {
+    "ar": "بيكاتشو",
+    "en": "Pikachu"
+   },
+   "x": [
+    {
+     "ar": "تشارماندر",
+     "en": "Charmander"
+    },
+    {
+     "ar": "إيفي",
+     "en": "Eevee"
+    },
+    {
+     "ar": "ميوث",
+     "en": "Meowth"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pikachu",
+     "ev": [
+      "Electric",
+      "Ash Ketchum"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pikachu",
+     "ev": [
+      "Pokémon",
+      "mascot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-039",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "كمّل اسم اللعبة: The Legend of ___",
+    "en": "Complete the game title: The Legend of ___"
+   },
+   "a": {
+    "ar": "Zelda",
+    "en": "Zelda"
+   },
+   "x": [
+    {
+     "ar": "Link",
+     "en": "Link"
+    },
+    {
+     "ar": "Ganon",
+     "en": "Ganon"
+    },
+    {
+     "ar": "Hyrule",
+     "en": "Hyrule"
+    }
+   ],
+   "note": {
+    "ar": "واللي بتلعب بيه اسمه لينك، مش زيلدا.",
+    "en": "And the hero you play is Link, not Zelda."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Legend of Zelda",
+     "ev": [
+      "The Legend of Zelda",
+      "Link"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-040",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "كمّل اسم اللعبة: Call of ___",
+    "en": "Complete the game title: Call of ___"
+   },
+   "a": {
+    "ar": "Duty",
+    "en": "Duty"
+   },
+   "x": [
+    {
+     "ar": "Honor",
+     "en": "Honor"
+    },
+    {
+     "ar": "Valor",
+     "en": "Valor"
+    },
+    {
+     "ar": "Glory",
+     "en": "Glory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Call of Duty",
+     "ev": [
+      "Call of Duty",
+      "Activision"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-041",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "كمّل اسم اللعبة: God of ___",
+    "en": "Complete the game title: God of ___"
+   },
+   "a": {
+    "ar": "War",
+    "en": "War"
+   },
+   "x": [
+    {
+     "ar": "Fire",
+     "en": "Fire"
+    },
+    {
+     "ar": "Thunder",
+     "en": "Thunder"
+    },
+    {
+     "ar": "Light",
+     "en": "Light"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "God of War (franchise)",
+     "ev": [
+      "God of War",
+      "Kratos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-042",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "⛏️🧱",
+   "q": {
+    "ar": "إيه اللعبة اللي الرموز دي بتوصفها؟",
+    "en": "Which game do these emoji describe?"
+   },
+   "a": {
+    "ar": "Minecraft",
+    "en": "Minecraft"
+   },
+   "x": [
+    {
+     "ar": "Roblox",
+     "en": "Roblox"
+    },
+    {
+     "ar": "Terraria",
+     "en": "Terraria"
+    },
+    {
+     "ar": "Lego Star Wars",
+     "en": "Lego Star Wars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minecraft",
+     "ev": [
+      "Minecraft is a sandbox",
+      "Mojang Studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-043",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧑‍🚀🔪",
+   "q": {
+    "ar": "خمّن اللعبة من الرموز دي.",
+    "en": "Guess the game from these emoji."
+   },
+   "a": {
+    "ar": "Among Us",
+    "en": "Among Us"
+   },
+   "x": [
+    {
+     "ar": "Fall Guys",
+     "en": "Fall Guys"
+    },
+    {
+     "ar": "Stardew Valley",
+     "en": "Stardew Valley"
+    },
+    {
+     "ar": "Subnautica",
+     "en": "Subnautica"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Among Us",
+     "ev": [
+      "Among Us",
+      "impostor",
+      "spaceship"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-1-044",
+   "cat": "w-games",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🍗🔫",
+   "q": {
+    "ar": "لعبة إيه دي؟ (اللي بيكسب بياكل فراخ)",
+    "en": "Which game is this? (The winner gets a chicken dinner)"
+   },
+   "a": {
+    "ar": "PUBG",
+    "en": "PUBG"
+   },
+   "x": [
+    {
+     "ar": "Fortnite",
+     "en": "Fortnite"
+    },
+    {
+     "ar": "Apex Legends",
+     "en": "Apex Legends"
+    },
+    {
+     "ar": "Free Fire",
+     "en": "Free Fire"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PUBG: Battlegrounds",
+     "ev": [
+      "kept in pubg",
+      "winner winner chicken dinner"
+     ]
+    }
+   ]
+  }
+ ]
+}

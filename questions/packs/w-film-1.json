@@ -1,0 +1,1826 @@
+{
+  "pack": "w-film-1",
+  "about": "World cinema: famous Hollywood films, directors, actors, the Oscars and a few great non-English films.",
+  "questions": [
+    {
+      "id": "w-film-1-001",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المخرج بتاع فيلم Psycho (1960)؟",
+        "en": "Who directed the 1960 film Psycho?"
+      },
+      "a": {
+        "ar": "ألفريد هيتشكوك",
+        "en": "Alfred Hitchcock"
+      },
+      "x": [
+        {
+          "ar": "ستيفن سبيلبرغ",
+          "en": "Steven Spielberg"
+        },
+        {
+          "ar": "ستانلي كوبريك",
+          "en": "Stanley Kubrick"
+        },
+        {
+          "ar": "أورسون ويلز",
+          "en": "Orson Welles"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Psycho (1960 film)",
+          "ev": [
+            "Alfred Hitchcock",
+            "1960"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-002",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور فورست غامب في الفيلم؟",
+        "en": "Who played the title role in Forrest Gump?"
+      },
+      "a": {
+        "ar": "توم هانكس",
+        "en": "Tom Hanks"
+      },
+      "x": [
+        {
+          "ar": "كيفن كوستنر",
+          "en": "Kevin Costner"
+        },
+        {
+          "ar": "بروس ويليس",
+          "en": "Bruce Willis"
+        },
+        {
+          "ar": "ميل غيبسون",
+          "en": "Mel Gibson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Forrest Gump",
+          "ev": [
+            "Tom Hanks",
+            "Forrest Gump"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-003",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المخرج الكوري بتاع فيلم Parasite؟",
+        "en": "Which Korean director made Parasite?"
+      },
+      "a": {
+        "ar": "بونغ جون هو",
+        "en": "Bong Joon-ho"
+      },
+      "x": [
+        {
+          "ar": "بارك تشان ووك",
+          "en": "Park Chan-wook"
+        },
+        {
+          "ar": "كيم كي دوك",
+          "en": "Kim Ki-duk"
+        },
+        {
+          "ar": "لي تشانغ دونغ",
+          "en": "Lee Chang-dong"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Parasite (2019 film)",
+          "ev": [
+            "Bong Joon-ho",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-004",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور ريك في فيلم Casablanca؟",
+        "en": "Who played Rick Blaine in Casablanca?"
+      },
+      "a": {
+        "ar": "همفري بوغارت",
+        "en": "Humphrey Bogart"
+      },
+      "x": [
+        {
+          "ar": "كاري غرانت",
+          "en": "Cary Grant"
+        },
+        {
+          "ar": "جيمس ستيوارت",
+          "en": "James Stewart"
+        },
+        {
+          "ar": "كلارك غيبل",
+          "en": "Clark Gable"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casablanca (film)",
+          "ev": [
+            "Humphrey Bogart",
+            "Rick Blaine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-005",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور ماكسيموس في Gladiator؟",
+        "en": "Who played Maximus in Gladiator?"
+      },
+      "a": {
+        "ar": "راسل كرو",
+        "en": "Russell Crowe"
+      },
+      "x": [
+        {
+          "ar": "براد بيت",
+          "en": "Brad Pitt"
+        },
+        {
+          "ar": "ميل غيبسون",
+          "en": "Mel Gibson"
+        },
+        {
+          "ar": "ليام نيسون",
+          "en": "Liam Neeson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gladiator (2000 film)",
+          "ev": [
+            "Russell Crowe",
+            "Maximus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-006",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المخرج بتاع فيلم Inception؟",
+        "en": "Who directed Inception?"
+      },
+      "a": {
+        "ar": "كريستوفر نولان",
+        "en": "Christopher Nolan"
+      },
+      "x": [
+        {
+          "ar": "ريدلي سكوت",
+          "en": "Ridley Scott"
+        },
+        {
+          "ar": "ديفيد فينشر",
+          "en": "David Fincher"
+        },
+        {
+          "ar": "جيمس كاميرون",
+          "en": "James Cameron"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Inception",
+          "ev": [
+            "Christopher Nolan",
+            "Inception"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-007",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور آرثر فليك في Joker (2019)؟",
+        "en": "Who played Arthur Fleck in Joker (2019)?"
+      },
+      "a": {
+        "ar": "واكين فينيكس",
+        "en": "Joaquin Phoenix"
+      },
+      "x": [
+        {
+          "ar": "آدم درايفر",
+          "en": "Adam Driver"
+        },
+        {
+          "ar": "ليوناردو دي كابريو",
+          "en": "Leonardo DiCaprio"
+        },
+        {
+          "ar": "أنتوني هوبكنز",
+          "en": "Anthony Hopkins"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Joker (2019 film)",
+          "ev": [
+            "Joaquin Phoenix",
+            "Arthur Fleck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-008",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم The Shawshank Redemption متاخد عن قصة لأنهي كاتب؟",
+        "en": "The Shawshank Redemption is based on a story by which author?"
+      },
+      "a": {
+        "ar": "ستيفن كينغ",
+        "en": "Stephen King"
+      },
+      "x": [
+        {
+          "ar": "دان براون",
+          "en": "Dan Brown"
+        },
+        {
+          "ar": "جون غريشام",
+          "en": "John Grisham"
+        },
+        {
+          "ar": "مايكل كرايتون",
+          "en": "Michael Crichton"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Shawshank Redemption",
+          "ev": [
+            "Stephen King",
+            "Rita Hayworth and Shawshank Redemption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-009",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور نيو في The Matrix؟",
+        "en": "Who played Neo in The Matrix?"
+      },
+      "a": {
+        "ar": "كيانو ريفز",
+        "en": "Keanu Reeves"
+      },
+      "x": [
+        {
+          "ar": "ويل سميث",
+          "en": "Will Smith"
+        },
+        {
+          "ar": "نيكولاس كيج",
+          "en": "Nicolas Cage"
+        },
+        {
+          "ar": "توم كروز",
+          "en": "Tom Cruise"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Matrix",
+          "ev": [
+            "Keanu Reeves",
+            "Neo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-010",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد السعفة الذهبية في مهرجان كان سنة 1994؟",
+        "en": "Which film won the Palme d'Or at Cannes in 1994?"
+      },
+      "a": {
+        "ar": "Pulp Fiction",
+        "en": "Pulp Fiction"
+      },
+      "x": [
+        {
+          "ar": "Forrest Gump",
+          "en": "Forrest Gump"
+        },
+        {
+          "ar": "Léon: The Professional",
+          "en": "Léon: The Professional"
+        },
+        {
+          "ar": "The Lion King",
+          "en": "The Lion King"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pulp Fiction",
+          "ev": [
+            "Pulp Fiction",
+            "Palme d'Or",
+            "Cannes",
+            "1994"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-011",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم لستانلي كوبريك فيه الكمبيوتر HAL 9000؟",
+        "en": "In which Stanley Kubrick film does the computer HAL 9000 appear?"
+      },
+      "a": {
+        "ar": "2001: A Space Odyssey",
+        "en": "2001: A Space Odyssey"
+      },
+      "x": [
+        {
+          "ar": "A Clockwork Orange",
+          "en": "A Clockwork Orange"
+        },
+        {
+          "ar": "The Shining",
+          "en": "The Shining"
+        },
+        {
+          "ar": "Full Metal Jacket",
+          "en": "Full Metal Jacket"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2001: A Space Odyssey (film)",
+          "ev": [
+            "2001: A Space Odyssey",
+            "HAL 9000",
+            "Stanley Kubrick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-012",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج وبطل فيلم الإيطالي Life Is Beautiful؟",
+        "en": "Who directed and starred in the Italian film Life Is Beautiful?"
+      },
+      "a": {
+        "ar": "روبرتو بينيني",
+        "en": "Roberto Benigni"
+      },
+      "x": [
+        {
+          "ar": "مارسيلو ماستروياني",
+          "en": "Marcello Mastroianni"
+        },
+        {
+          "ar": "فيدريكو فيليني",
+          "en": "Federico Fellini"
+        },
+        {
+          "ar": "جوزيبي تورناتوري",
+          "en": "Giuseppe Tornatore"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Life Is Beautiful",
+          "ev": [
+            "Roberto Benigni",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-013",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعبت دور سكارليت أوهارا في Gone with the Wind؟",
+        "en": "Who played Scarlett O'Hara in Gone with the Wind?"
+      },
+      "a": {
+        "ar": "فيفيان لي",
+        "en": "Vivien Leigh"
+      },
+      "x": [
+        {
+          "ar": "بيتي ديفيس",
+          "en": "Bette Davis"
+        },
+        {
+          "ar": "إنغريد بيرغمان",
+          "en": "Ingrid Bergman"
+        },
+        {
+          "ar": "أودري هيبورن",
+          "en": "Audrey Hepburn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gone with the Wind (film)",
+          "ev": [
+            "Vivien Leigh",
+            "Scarlett O'Hara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-014",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ليوناردو دي كابريو خد أول أوسكار أحسن ممثل عن أنهي فيلم؟",
+        "en": "Leonardo DiCaprio won his first Best Actor Oscar for which film?"
+      },
+      "a": {
+        "ar": "The Revenant",
+        "en": "The Revenant"
+      },
+      "x": [
+        {
+          "ar": "The Wolf of Wall Street",
+          "en": "The Wolf of Wall Street"
+        },
+        {
+          "ar": "Inception",
+          "en": "Inception"
+        },
+        {
+          "ar": "Titanic",
+          "en": "Titanic"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Revenant (2015 film)",
+          "ev": [
+            "The Revenant",
+            "Leonardo DiCaprio",
+            "Best Actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-015",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور هانيبال ليكتر في The Silence of the Lambs؟",
+        "en": "Who played Hannibal Lecter in The Silence of the Lambs?"
+      },
+      "a": {
+        "ar": "أنتوني هوبكنز",
+        "en": "Anthony Hopkins"
+      },
+      "x": [
+        {
+          "ar": "جاك نيكلسون",
+          "en": "Jack Nicholson"
+        },
+        {
+          "ar": "روبرت دي نيرو",
+          "en": "Robert De Niro"
+        },
+        {
+          "ar": "غاري أولدمان",
+          "en": "Gary Oldman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Silence of the Lambs (film)",
+          "ev": [
+            "Anthony Hopkins",
+            "Hannibal Lecter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-016",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج وبطل فيلم Citizen Kane سنة 1941؟",
+        "en": "Who directed and starred in Citizen Kane (1941)?"
+      },
+      "a": {
+        "ar": "أورسون ويلز",
+        "en": "Orson Welles"
+      },
+      "x": [
+        {
+          "ar": "ألفريد هيتشكوك",
+          "en": "Alfred Hitchcock"
+        },
+        {
+          "ar": "جون فورد",
+          "en": "John Ford"
+        },
+        {
+          "ar": "تشارلي شابلن",
+          "en": "Charlie Chaplin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Citizen Kane",
+          "ev": [
+            "Orson Welles",
+            "1941"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-017",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين قال «You talkin' to me?» في Taxi Driver؟",
+        "en": "Who delivers the line \"You talkin' to me?\" in Taxi Driver?"
+      },
+      "a": {
+        "ar": "روبرت دي نيرو",
+        "en": "Robert De Niro"
+      },
+      "x": [
+        {
+          "ar": "آل باتشينو",
+          "en": "Al Pacino"
+        },
+        {
+          "ar": "داستن هوفمان",
+          "en": "Dustin Hoffman"
+        },
+        {
+          "ar": "جاك نيكلسون",
+          "en": "Jack Nicholson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Taxi Driver",
+          "ev": [
+            "Robert De Niro",
+            "You talkin' to me"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-018",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "Parasite كان أول فيلم بلغة غير الإنجليزي ياخد أوسكار أحسن فيلم.",
+        "en": "Parasite was the first non-English-language film to win Best Picture."
+      },
+      "a": true,
+      "note": {
+        "ar": "ده حصل في حفل أوسكار 2020.",
+        "en": "This happened at the 2020 ceremony."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Parasite (2019 film)",
+          "ev": [
+            "first non-English",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-019",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Titanic أخرجه ستيفن سبيلبرغ.",
+        "en": "Titanic was directed by Steven Spielberg."
+      },
+      "a": false,
+      "note": {
+        "ar": "مخرجه جيمس كاميرون.",
+        "en": "It was directed by James Cameron."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Titanic (1997 film)",
+          "ev": [
+            "James Cameron",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-020",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Gladiator خد أوسكار أحسن فيلم عن أفلام سنة 2000.",
+        "en": "Gladiator won the Best Picture Oscar for 2000's films."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gladiator (2000 film)",
+          "ev": [
+            "Best Picture",
+            "Academy Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-021",
+      "cat": "w-film",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم The Shawshank Redemption اترشح لسبع جوايز أوسكار.",
+        "en": "The Shawshank Redemption was nominated for seven Academy Awards."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Shawshank Redemption",
+          "ev": [
+            "nominated for seven",
+            "Academy Awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-022",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم The Shining لكوبريك متاخد عن رواية لستيفن كينغ.",
+        "en": "Kubrick's The Shining is based on a novel by Stephen King."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Shining (film)",
+          "ev": [
+            "Stephen King",
+            "Stanley Kubrick",
+            "novel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-023",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Titanic خد كام جايزة أوسكار؟",
+        "en": "How many Academy Awards did Titanic win?"
+      },
+      "a": 11,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "70th Academy Awards",
+          "ev": [
+            "Titanic won 11 awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-024",
+      "cat": "w-film",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Casablanca نزل في أنهي سنة؟",
+        "en": "In what year was Casablanca released?"
+      },
+      "a": 1942,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casablanca (film)",
+          "ev": [
+            "1942",
+            "Michael Curtiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-025",
+      "cat": "w-film",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Jaws نزل في أنهي سنة؟",
+        "en": "In what year was Jaws released?"
+      },
+      "a": 1975,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jaws (film)",
+          "ev": [
+            "1975",
+            "Steven Spielberg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-026",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Gone with the Wind نزل في أنهي سنة؟",
+        "en": "In what year was Gone with the Wind released?"
+      },
+      "a": 1939,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gone with the Wind (film)",
+          "ev": [
+            "1939",
+            "Victor Fleming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-027",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأفلام دي من الأقدم للأحدث: من 1941 لحد 2001.",
+        "en": "Put these films in order, oldest first, from 1941 to 2001."
+      },
+      "items": [
+        {
+          "ar": "Citizen Kane",
+          "en": "Citizen Kane",
+          "v": "1941"
+        },
+        {
+          "ar": "Rocky",
+          "en": "Rocky",
+          "v": "1976"
+        },
+        {
+          "ar": "Back to the Future",
+          "en": "Back to the Future",
+          "v": "1985"
+        },
+        {
+          "ar": "The Fellowship of the Ring",
+          "en": "The Fellowship of the Ring",
+          "v": "2001"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Citizen Kane",
+          "ev": [
+            "1941",
+            "Orson Welles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rocky (film)",
+          "ev": [
+            "1976",
+            "Sylvester Stallone"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Back to the Future",
+          "ev": [
+            "1985",
+            "Robert Zemeckis"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "ev": [
+            "2001",
+            "Peter Jackson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-028",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام توم هانكس دي من الأقدم للأحدث.",
+        "en": "Put these Tom Hanks films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Big",
+          "en": "Big",
+          "v": "1988"
+        },
+        {
+          "ar": "Philadelphia",
+          "en": "Philadelphia",
+          "v": "1993"
+        },
+        {
+          "ar": "Cast Away",
+          "en": "Cast Away",
+          "v": "2000"
+        },
+        {
+          "ar": "Captain Phillips",
+          "en": "Captain Phillips",
+          "v": "2013"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Big (film)",
+          "ev": [
+            "1988",
+            "Penny Marshall"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Philadelphia (film)",
+          "ev": [
+            "1993",
+            "Jonathan Demme"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cast Away",
+          "ev": [
+            "2000",
+            "Robert Zemeckis"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Captain Phillips (film)",
+          "ev": [
+            "2013",
+            "Paul Greengrass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-029",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام مارتن سكورسيزي دي من الأقدم للأحدث.",
+        "en": "Put these Martin Scorsese films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Taxi Driver",
+          "en": "Taxi Driver",
+          "v": "1976"
+        },
+        {
+          "ar": "Goodfellas",
+          "en": "Goodfellas",
+          "v": "1990"
+        },
+        {
+          "ar": "Gangs of New York",
+          "en": "Gangs of New York",
+          "v": "2002"
+        },
+        {
+          "ar": "The Wolf of Wall Street",
+          "en": "The Wolf of Wall Street",
+          "v": "2013"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Taxi Driver",
+          "ev": [
+            "1976",
+            "Martin Scorsese"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Goodfellas",
+          "ev": [
+            "1990",
+            "Martin Scorsese"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gangs of New York",
+          "ev": [
+            "2002",
+            "Martin Scorsese"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Wolf of Wall Street (2013 film)",
+          "ev": [
+            "2013",
+            "Martin Scorsese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-030",
+      "cat": "w-film",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام هيتشكوك دي من الأقدم للأحدث.",
+        "en": "Put these Hitchcock films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Rebecca",
+          "en": "Rebecca",
+          "v": "1940"
+        },
+        {
+          "ar": "Rear Window",
+          "en": "Rear Window",
+          "v": "1954"
+        },
+        {
+          "ar": "Vertigo",
+          "en": "Vertigo",
+          "v": "1958"
+        },
+        {
+          "ar": "The Birds",
+          "en": "The Birds",
+          "v": "1963"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rebecca (1940 film)",
+          "ev": [
+            "1940",
+            "Alfred Hitchcock"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rear Window",
+          "ev": [
+            "1954",
+            "Alfred Hitchcock"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vertigo (film)",
+          "ev": [
+            "1958",
+            "Alfred Hitchcock"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Birds (film)",
+          "ev": [
+            "1963",
+            "Alfred Hitchcock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-031",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من إخراج كريستوفر نولان؟",
+        "en": "Which of these was not directed by Christopher Nolan?"
+      },
+      "a": {
+        "ar": "Gravity",
+        "en": "Gravity"
+      },
+      "x": [
+        {
+          "ar": "Interstellar",
+          "en": "Interstellar"
+        },
+        {
+          "ar": "Dunkirk",
+          "en": "Dunkirk"
+        },
+        {
+          "ar": "The Prestige",
+          "en": "The Prestige"
+        }
+      ],
+      "why": {
+        "ar": "Gravity أخرجه ألفونسو كوارون.",
+        "en": "Gravity was directed by Alfonso Cuarón."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gravity (2013 film)",
+          "ev": [
+            "Alfonso Cuarón",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Interstellar (film)",
+          "ev": [
+            "Christopher Nolan",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dunkirk (2017 film)",
+          "ev": [
+            "Christopher Nolan",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Prestige (film)",
+          "ev": [
+            "Christopher Nolan",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-032",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من أفلام كوينتن تارانتينو؟",
+        "en": "Which of these is not a Quentin Tarantino film?"
+      },
+      "a": {
+        "ar": "Casino",
+        "en": "Casino"
+      },
+      "x": [
+        {
+          "ar": "Reservoir Dogs",
+          "en": "Reservoir Dogs"
+        },
+        {
+          "ar": "Jackie Brown",
+          "en": "Jackie Brown"
+        },
+        {
+          "ar": "Django Unchained",
+          "en": "Django Unchained"
+        }
+      ],
+      "why": {
+        "ar": "Casino أخرجه مارتن سكورسيزي.",
+        "en": "Casino was directed by Martin Scorsese."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casino (1995 film)",
+          "ev": [
+            "Martin Scorsese",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Reservoir Dogs",
+          "ev": [
+            "Quentin Tarantino",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jackie Brown",
+          "ev": [
+            "Quentin Tarantino",
+            "directed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Django Unchained",
+          "ev": [
+            "Quentin Tarantino",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-033",
+      "cat": "w-film",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مخدش أوسكار أحسن فيلم؟",
+        "en": "Which of these did not win the Best Picture Oscar?"
+      },
+      "a": {
+        "ar": "Goodfellas",
+        "en": "Goodfellas"
+      },
+      "x": [
+        {
+          "ar": "Rocky",
+          "en": "Rocky"
+        },
+        {
+          "ar": "Platoon",
+          "en": "Platoon"
+        },
+        {
+          "ar": "Braveheart",
+          "en": "Braveheart"
+        }
+      ],
+      "why": {
+        "ar": "Goodfellas اترشح بس وخسر.",
+        "en": "Goodfellas was nominated for Best Picture but lost."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Goodfellas",
+          "ev": [
+            "lost Best Picture",
+            "Goodfellas"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rocky (film)",
+          "ev": [
+            "Best Picture",
+            "Academy Awards"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Platoon (film)",
+          "ev": [
+            "Best Picture",
+            "Academy Awards"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Braveheart",
+          "ev": [
+            "Best Picture",
+            "Academy Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-035",
+      "cat": "w-film",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في أوماها سنة 1924.",
+          "en": "I was born in Omaha in 1924."
+        },
+        {
+          "ar": "خدت أوسكار أحسن ممثل عن فيلم On the Waterfront.",
+          "en": "I won Best Actor for On the Waterfront."
+        },
+        {
+          "ar": "لعبت دور فيتو كورليوني.",
+          "en": "I played Vito Corleone."
+        },
+        {
+          "ar": "أشهر أدواري «الأب الروحي».",
+          "en": "My most famous role is in The Godfather."
+        }
+      ],
+      "a": {
+        "ar": "مارلون براندو",
+        "en": "Marlon Brando"
+      },
+      "x": [
+        {
+          "ar": "آل باتشينو",
+          "en": "Al Pacino"
+        },
+        {
+          "ar": "روبرت دي نيرو",
+          "en": "Robert De Niro"
+        },
+        {
+          "ar": "جاك نيكلسون",
+          "en": "Jack Nicholson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Marlon Brando",
+          "ev": [
+            "Omaha",
+            "1924"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marlon Brando",
+          "ev": [
+            "On the Waterfront",
+            "Best Actor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marlon Brando",
+          "ev": [
+            "Vito Corleone",
+            "The Godfather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-036",
+      "cat": "w-film",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في سمّيت، نيو جيرسي سنة 1949.",
+          "en": "I was born in Summit, New Jersey, in 1949."
+        },
+        {
+          "ar": "لعبت في Sophie's Choice.",
+          "en": "I starred in Sophie's Choice."
+        },
+        {
+          "ar": "لعبت دور مارغريت تاتشر في The Iron Lady.",
+          "en": "I played Margaret Thatcher in The Iron Lady."
+        },
+        {
+          "ar": "كنت المديرة الشرسة في The Devil Wears Prada.",
+          "en": "I was the fierce editor in The Devil Wears Prada."
+        }
+      ],
+      "a": {
+        "ar": "ميريل ستريب",
+        "en": "Meryl Streep"
+      },
+      "x": [
+        {
+          "ar": "جوليا روبرتس",
+          "en": "Julia Roberts"
+        },
+        {
+          "ar": "سيغورني ويفر",
+          "en": "Sigourney Weaver"
+        },
+        {
+          "ar": "غلين كلوز",
+          "en": "Glenn Close"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Meryl Streep",
+          "ev": [
+            "Summit, New Jersey",
+            "1949"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Meryl Streep",
+          "ev": [
+            "starred in the drama",
+            "Sophie's Choice"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Meryl Streep",
+          "ev": [
+            "The Iron Lady",
+            "Thatcher"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Meryl Streep",
+          "ev": [
+            "Miranda Priestly",
+            "Devil Wears Prada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-037",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في لندن سنة 1889.",
+          "en": "I was born in London in 1889."
+        },
+        {
+          "ar": "الأفلام اللي عملتها كانت صامتة في الأول.",
+          "en": "My early films were silent."
+        },
+        {
+          "ar": "عملت فيلمي The Great Dictator وCity Lights.",
+          "en": "I made The Great Dictator and City Lights."
+        },
+        {
+          "ar": "شخصيتي المشهورة «المتشرد الصغير» بالشنب والعصاية.",
+          "en": "My famous character is the Little Tramp, with a toothbrush moustache and a cane."
+        }
+      ],
+      "a": {
+        "ar": "تشارلي شابلن",
+        "en": "Charlie Chaplin"
+      },
+      "x": [
+        {
+          "ar": "باستر كيتون",
+          "en": "Buster Keaton"
+        },
+        {
+          "ar": "هارولد لويد",
+          "en": "Harold Lloyd"
+        },
+        {
+          "ar": "ستان لوريل",
+          "en": "Stan Laurel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Charlie Chaplin",
+          "ev": [
+            "London",
+            "1889",
+            "Tramp"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Charlie Chaplin",
+          "ev": [
+            "The Great Dictator",
+            "City Lights"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-038",
+      "cat": "w-film",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بروكسل سنة 1929.",
+          "en": "I was born in Brussels in 1929."
+        },
+        {
+          "ar": "خدت أوسكار أحسن ممثلة عن Roman Holiday.",
+          "en": "I won Best Actress for Roman Holiday."
+        },
+        {
+          "ar": "كنت هوللي غولايتلي.",
+          "en": "I played Holly Golightly."
+        },
+        {
+          "ar": "فيلمي المشهور اسمه Breakfast at Tiffany's.",
+          "en": "My famous film is Breakfast at Tiffany's."
+        }
+      ],
+      "a": {
+        "ar": "أودري هيبورن",
+        "en": "Audrey Hepburn"
+      },
+      "x": [
+        {
+          "ar": "غريس كيلي",
+          "en": "Grace Kelly"
+        },
+        {
+          "ar": "إليزابيث تايلور",
+          "en": "Elizabeth Taylor"
+        },
+        {
+          "ar": "مارلين مونرو",
+          "en": "Marilyn Monroe"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Audrey Hepburn",
+          "ev": [
+            "Brussels",
+            "1929"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Audrey Hepburn",
+          "ev": [
+            "Roman Holiday",
+            "Academy Award for Best Actress"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Audrey Hepburn",
+          "ev": [
+            "Holly Golightly",
+            "Breakfast at Tiffany's"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-039",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: The Silence of the ___",
+        "en": "Complete the film title: The Silence of the ___"
+      },
+      "a": {
+        "ar": "Lambs",
+        "en": "Lambs"
+      },
+      "x": [
+        {
+          "ar": "Wolves",
+          "en": "Wolves"
+        },
+        {
+          "ar": "Sheep",
+          "en": "Sheep"
+        },
+        {
+          "ar": "Hounds",
+          "en": "Hounds"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Silence of the Lambs (film)",
+          "ev": [
+            "The Silence of the Lambs",
+            "Jonathan Demme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-040",
+      "cat": "w-film",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Singin' in the ___",
+        "en": "Complete the film title: Singin' in the ___"
+      },
+      "a": {
+        "ar": "Rain",
+        "en": "Rain"
+      },
+      "x": [
+        {
+          "ar": "Snow",
+          "en": "Snow"
+        },
+        {
+          "ar": "Storm",
+          "en": "Storm"
+        },
+        {
+          "ar": "Sun",
+          "en": "Sun"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Singin' in the Rain",
+          "ev": [
+            "Singin' in the Rain",
+            "1952",
+            "Gene Kelly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-041",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Dances with ___",
+        "en": "Complete the film title: Dances with ___"
+      },
+      "a": {
+        "ar": "Wolves",
+        "en": "Wolves"
+      },
+      "x": [
+        {
+          "ar": "Horses",
+          "en": "Horses"
+        },
+        {
+          "ar": "Eagles",
+          "en": "Eagles"
+        },
+        {
+          "ar": "Bears",
+          "en": "Bears"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dances with Wolves",
+          "ev": [
+            "Dances with Wolves",
+            "Kevin Costner",
+            "1990"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-042",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦈🌊",
+      "q": {
+        "ar": "فيلم إيه ده؟",
+        "en": "Which film is this?"
+      },
+      "a": {
+        "ar": "Jaws",
+        "en": "Jaws"
+      },
+      "x": [
+        {
+          "ar": "Open Water",
+          "en": "Open Water"
+        },
+        {
+          "ar": "Deep Blue Sea",
+          "en": "Deep Blue Sea"
+        },
+        {
+          "ar": "The Meg",
+          "en": "The Meg"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jaws (film)",
+          "ev": [
+            "Jaws",
+            "1975",
+            "shark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-043",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦖🌴",
+      "q": {
+        "ar": "اسم الفيلم الشهير ده إيه؟",
+        "en": "Name this famous film."
+      },
+      "a": {
+        "ar": "Jurassic Park",
+        "en": "Jurassic Park"
+      },
+      "x": [
+        {
+          "ar": "King Kong",
+          "en": "King Kong"
+        },
+        {
+          "ar": "Godzilla",
+          "en": "Godzilla"
+        },
+        {
+          "ar": "The Lost World",
+          "en": "The Lost World"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jurassic Park (film)",
+          "ev": [
+            "Jurassic Park",
+            "1993",
+            "dinosaurs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-1-044",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "💊🕶️",
+      "q": {
+        "ar": "الإيموجي دي بتقول أنهي فيلم؟",
+        "en": "Which film do these emoji spell out?"
+      },
+      "a": {
+        "ar": "The Matrix",
+        "en": "The Matrix"
+      },
+      "x": [
+        {
+          "ar": "Inception",
+          "en": "Inception"
+        },
+        {
+          "ar": "Blade Runner",
+          "en": "Blade Runner"
+        },
+        {
+          "ar": "The Terminator",
+          "en": "The Terminator"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Matrix",
+          "ev": [
+            "The Matrix",
+            "1999",
+            "Keanu Reeves"
+          ]
+        }
+      ]
+    }
+  ]
+}
