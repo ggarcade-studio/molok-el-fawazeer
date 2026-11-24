@@ -1,13 +1,16 @@
 // Every piece of text in the game, in Egyptian Arabic and English.
 // Arabic lines avoid gendered verbs so they read right for every player.
 
-import type { Format, GameLength, Lang, Mix, QType } from "./types";
+import type { Format, Lang, Mix, QType } from "./types";
 
 const ar = {
   title: "ملوك الفوازير",
   tagline: "سهرة فوازير مع الصحاب",
   langSwitch: "English",
   sound: "الصوت",
+  qlang: "لغة الأسئلة",
+  qlangTitle: "لغة الأسئلة على الموبايل ده",
+  qlangHint: "كل واحد يختار لنفسه، ويقدر يغيّرها في نص اللعبة من الزرار اللي فوق.",
   home: "الرئيسية",
   close: "قفل",
   loading: "ثواني…",
@@ -79,14 +82,17 @@ const ar = {
   waitingHost: "مستنيين {host} يبدأ اللعبة…",
   leave: "اخرج",
   settingsTitle: "ظبط اللعبة",
+  summaryTitle: "اللعبة دي",
+  summaryTopics: "المواضيع: {n}",
+  summaryTypes: "أشكال الأسئلة: {n}",
   teamsTitle: "فرق ولا كل واحد لنفسه؟",
   teamsNone: "كل واحد لنفسه",
   teamsN: "{n} فرق",
   teamName: "الفريق {name}",
   shuffleTeams: "لخبط الفرق",
   joinTeam: "انضم",
-  lengthTitle: "طول اللعبة",
-  lengthHint: "{rounds} جولات · {n} سؤال · حوالي {m} دقيقة",
+  lengthTitle: "كام سؤال",
+  lengthHint: "حوالي {m} دقيقة",
   secondsTitle: "وقت السؤال",
   secondsValue: "{n} ثانية",
   mixTitle: "الصعوبة",
@@ -217,6 +223,9 @@ const en: typeof ar = {
   tagline: "Trivia night with friends",
   langSwitch: "عربي",
   sound: "Sound",
+  qlang: "Question language",
+  qlangTitle: "Questions on this phone in",
+  qlangHint: "Everyone picks their own, and can switch mid-game with the button at the top.",
   home: "Home",
   close: "Close",
   loading: "One moment…",
@@ -285,14 +294,17 @@ const en: typeof ar = {
   waitingHost: "Waiting for {host} to start…",
   leave: "Leave",
   settingsTitle: "Game setup",
+  summaryTitle: "This game",
+  summaryTopics: "Topics: {n}",
+  summaryTypes: "Kinds of question: {n}",
   teamsTitle: "Teams or everyone for themselves?",
   teamsNone: "Everyone for themselves",
   teamsN: "{n} teams",
   teamName: "Team {name}",
   shuffleTeams: "Shuffle teams",
   joinTeam: "Join",
-  lengthTitle: "Game length",
-  lengthHint: "{rounds} rounds · {n} questions · about {m} minutes",
+  lengthTitle: "How many questions",
+  lengthHint: "about {m} minutes",
   secondsTitle: "Time per question",
   secondsValue: "{n} seconds",
   mixTitle: "Difficulty",
@@ -434,10 +446,11 @@ export const FORMAT_TEXT: Record<Lang, Record<Format, { name: string; hint: stri
   },
 };
 
-export const LENGTH_TEXT: Record<Lang, Record<GameLength, string>> = {
-  ar: { quick: "سريعة", standard: "عادية", long: "طويلة" },
-  en: { quick: "Quick", standard: "Standard", long: "Long" },
-};
+/** "10 أسئلة", "20 سؤال", "20 questions": Arabic counts take the plural only from 3 to 10. */
+export function questionsLabel(n: number, lang: Lang): string {
+  if (lang === "en") return `${n} questions`;
+  return n >= 3 && n <= 10 ? `${n} أسئلة` : `${n} سؤال`;
+}
 
 export const MIX_TEXT: Record<Lang, Record<Mix, { name: string; hint: string }>> = {
   ar: {

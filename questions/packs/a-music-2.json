@@ -1,0 +1,1847 @@
+{
+  "pack": "a-music-2",
+  "about": "Arab music from the 1980s to today: pop stars, raï, Arab Idol, mahraganat and bands.",
+  "questions": [
+    {
+      "id": "a-music-2-001",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اللقب اللي الجمهور بيدّيه لعمرو دياب؟",
+        "en": "Which nickname do fans give Amr Diab?"
+      },
+      "a": {
+        "ar": "الهضبة",
+        "en": "El Hadaba (the Plateau)"
+      },
+      "x": [
+        {
+          "ar": "قيصر الأغنية العربية",
+          "en": "Caesar of Arabic song"
+        },
+        {
+          "ar": "فنان العرب",
+          "en": "Artist of the Arabs"
+        },
+        {
+          "ar": "الزعيم",
+          "en": "The Boss (El Zaeem)"
+        }
+      ],
+      "note": {
+        "ar": "اللقب معناه الهضبة أو التل.",
+        "en": "The name means the plateau, or the hill."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "El Hadaba",
+            "the Plateau",
+            "the Hill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-002",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المطرب اللي جمهوره بيقوله «الكينج»؟",
+        "en": "Which singer do his fans call \"El King\"?"
+      },
+      "a": {
+        "ar": "محمد منير",
+        "en": "Mohamed Mounir"
+      },
+      "x": [
+        {
+          "ar": "عمرو دياب",
+          "en": "Amr Diab"
+        },
+        {
+          "ar": "تامر حسني",
+          "en": "Tamer Hosny"
+        },
+        {
+          "ar": "محمد حماقي",
+          "en": "Mohamed Hamaki"
+        }
+      ],
+      "note": {
+        "ar": "اللقب جاي من ألبوم ومسرحية «الملك هو الملك».",
+        "en": "The name comes from his album and play \"The King Is the King\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "Mohamed Mounir",
+            "El King",
+            "El Malek Howwa El Malek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-003",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "حكيم، مطرب الشعبي، اتولد في مغاغة. هي تابعة لأنهي محافظة؟",
+        "en": "The shaabi singer Hakim was born in Maghagha. Which governorate is it in?"
+      },
+      "a": {
+        "ar": "المنيا",
+        "en": "Minya"
+      },
+      "x": [
+        {
+          "ar": "سوهاج",
+          "en": "Sohag"
+        },
+        {
+          "ar": "أسيوط",
+          "en": "Assiut"
+        },
+        {
+          "ar": "بني سويف",
+          "en": "Beni Suef"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hakim (singer)",
+          "ev": [
+            "Hakim",
+            "Maghagha",
+            "Minya Governorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-004",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد عدوية اشتغل في إيه قبل ما يشتهر؟",
+        "en": "What job did Ahmed Adaweyah do before he became famous?"
+      },
+      "a": {
+        "ar": "جرسون في قهوة",
+        "en": "Café waiter"
+      },
+      "x": [
+        {
+          "ar": "سواق تاكسي",
+          "en": "Taxi driver"
+        },
+        {
+          "ar": "حلاق",
+          "en": "Barber"
+        },
+        {
+          "ar": "ميكانيكي",
+          "en": "Mechanic"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Adaweyah",
+          "ev": [
+            "started his career as a cafe waiter",
+            "performed songs in Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-005",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "هشام عباس درس هندسة ميكانيكا في أنهي جامعة؟",
+        "en": "At which university did Hisham Abbas study mechanical engineering?"
+      },
+      "a": {
+        "ar": "الجامعة الأمريكية بالقاهرة",
+        "en": "The American University in Cairo"
+      },
+      "x": [
+        {
+          "ar": "جامعة القاهرة",
+          "en": "Cairo University"
+        },
+        {
+          "ar": "جامعة عين شمس",
+          "en": "Ain Shams University"
+        },
+        {
+          "ar": "جامعة الإسكندرية",
+          "en": "Alexandria University"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hisham Abbas",
+          "ev": [
+            "American University in Cairo",
+            "mechanical engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-006",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «أخاصمك آه» كانت في أنهي ألبوم لنانسي عجرم؟",
+        "en": "Nancy Ajram's hit \"Akhasmak Ah\" came from which album?"
+      },
+      "a": {
+        "ar": "يا سلام",
+        "en": "Ya Salam"
+      },
+      "x": [
+        {
+          "ar": "آه و نص",
+          "en": "Ah W Noss"
+        },
+        {
+          "ar": "محتاجالك",
+          "en": "Mihtagalak"
+        },
+        {
+          "ar": "بتفكر في إيه",
+          "en": "Betfakkar Fi Eih"
+        }
+      ],
+      "note": {
+        "ar": "الألبوم نزل سنة 2003.",
+        "en": "The album came out in 2003."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "Akhasmak Ah",
+            "Ya Salam",
+            "2003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-007",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "هيفاء وهبي كانت بطلة أنهي فيلم من إخراج خالد يوسف سنة 2009؟",
+        "en": "Haifa Wehbe starred in which 2009 film directed by Khaled Youssef?"
+      },
+      "a": {
+        "ar": "دكان شحاتة",
+        "en": "Dokan Shehata"
+      },
+      "x": [
+        {
+          "ar": "عسل أسود",
+          "en": "Asal Eswed"
+        },
+        {
+          "ar": "ولاد العم",
+          "en": "Awlad El Amm"
+        },
+        {
+          "ar": "الجزيرة",
+          "en": "El Gezira"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Haifa Wehbe",
+          "ev": [
+            "2009",
+            "Dokan Shehata",
+            "Khaled Youssef"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-008",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اللقب «قيصر الأغنية العربية» اتقال على مين؟",
+        "en": "Who is nicknamed \"the Caesar of Arabic song\"?"
+      },
+      "a": {
+        "ar": "كاظم الساهر",
+        "en": "Kadim Al Sahir"
+      },
+      "x": [
+        {
+          "ar": "راغب علامة",
+          "en": "Ragheb Alama"
+        },
+        {
+          "ar": "وائل كفوري",
+          "en": "Wael Kfoury"
+        },
+        {
+          "ar": "محمد عبده",
+          "en": "Mohammed Abdu"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kadim Al Sahir",
+          "ev": [
+            "Kadim Al Sahir",
+            "dubbed the Caesar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-009",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شاعر سوري اتعاون كتير مع كاظم الساهر في أغانيه؟",
+        "en": "Which Syrian poet often worked with Kadim Al Sahir on his songs?"
+      },
+      "a": {
+        "ar": "نزار قباني",
+        "en": "Nizar Qabbani"
+      },
+      "x": [
+        {
+          "ar": "محمود درويش",
+          "en": "Mahmoud Darwish"
+        },
+        {
+          "ar": "أمل دنقل",
+          "en": "Amal Dunqul"
+        },
+        {
+          "ar": "أحمد شوقي",
+          "en": "Ahmed Shawqi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kadim Al Sahir",
+          "ev": [
+            "frequent partnerships",
+            "revered Syrian poet Nizar Qabbani"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-010",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اللقب «فنان العرب» اتقال على أنهي مطرب سعودي؟",
+        "en": "Which Saudi singer is called \"the Artist of the Arabs\"?"
+      },
+      "a": {
+        "ar": "محمد عبده",
+        "en": "Mohammed Abdu"
+      },
+      "x": [
+        {
+          "ar": "راشد الماجد",
+          "en": "Rashed Al-Majed"
+        },
+        {
+          "ar": "عبد المجيد عبد الله",
+          "en": "Abdul Majeed Abdullah"
+        },
+        {
+          "ar": "رابح صقر",
+          "en": "Rabeh Saqer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohammed Abdu",
+          "ev": [
+            "Mohammed Abdu",
+            "Saudi singer",
+            "Artist of the Arabs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-011",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "راشد الماجد مطرب سعودي. اتولد في أنهي بلد؟",
+        "en": "Rashed Al-Majed is a Saudi singer. In which country was he born?"
+      },
+      "a": {
+        "ar": "البحرين",
+        "en": "Bahrain"
+      },
+      "x": [
+        {
+          "ar": "السعودية",
+          "en": "Saudi Arabia"
+        },
+        {
+          "ar": "الكويت",
+          "en": "Kuwait"
+        },
+        {
+          "ar": "قطر",
+          "en": "Qatar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rashed Al-Majed",
+          "ev": [
+            "Saudi father and Bahraini mother",
+            "Manama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-012",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الشاب خالد، «ملك الراي»، اتولد في أنهي مدينة جزائرية؟",
+        "en": "Cheb Khaled, the \"King of Rai\", was born in which Algerian city?"
+      },
+      "a": {
+        "ar": "وهران",
+        "en": "Oran"
+      },
+      "x": [
+        {
+          "ar": "الجزائر العاصمة",
+          "en": "Algiers"
+        },
+        {
+          "ar": "قسنطينة",
+          "en": "Constantine"
+        },
+        {
+          "ar": "عنابة",
+          "en": "Annaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khaled (musician)",
+          "ev": [
+            "Khaled",
+            "29 February 1960",
+            "Oran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-013",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "محمد عساف من غزة فاز بـ«عرب أيدول» سنة كام؟",
+        "en": "Mohammed Assaf from Gaza won Arab Idol in which year?"
+      },
+      "a": {
+        "ar": "2013",
+        "en": "2013"
+      },
+      "x": [
+        {
+          "ar": "2011",
+          "en": "2011"
+        },
+        {
+          "ar": "2014",
+          "en": "2014"
+        },
+        {
+          "ar": "2016",
+          "en": "2016"
+        }
+      ],
+      "note": {
+        "ar": "فاز في الموسم التاني من البرنامج.",
+        "en": "He won the programme's second season."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohammed Assaf",
+          "ev": [
+            "winner of the second season",
+            "Arab Idol"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Arab Idol season 2",
+            "8 March 2013",
+            "22 June 2013",
+            "Mohammed Assaf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-014",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة «مشروع ليلى» بدأت سنة 2008 كورشة موسيقى في أنهي جامعة؟",
+        "en": "Mashrou' Leila began in 2008 as a music workshop at which university?"
+      },
+      "a": {
+        "ar": "الجامعة الأمريكية في بيروت",
+        "en": "The American University of Beirut"
+      },
+      "x": [
+        {
+          "ar": "جامعة القاهرة",
+          "en": "Cairo University"
+        },
+        {
+          "ar": "الجامعة الأمريكية بالقاهرة",
+          "en": "The American University in Cairo"
+        },
+        {
+          "ar": "الجامعة اللبنانية",
+          "en": "The Lebanese University"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "formed in 2008",
+            "music workshop",
+            "American University of Beirut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-015",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي فازت بالموسم الأول من «عرب أيدول» سنة 2012؟",
+        "en": "Who won the first season of Arab Idol, in 2012?"
+      },
+      "a": {
+        "ar": "كارمن سليمان",
+        "en": "Carmen Suleiman"
+      },
+      "x": [
+        {
+          "ar": "حازم شريف",
+          "en": "Hazem Shareef"
+        },
+        {
+          "ar": "محمد عساف",
+          "en": "Mohammed Assaf"
+        },
+        {
+          "ar": "يعقوب شاهين",
+          "en": "Yacoub Shaheen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Carmen Suleiman",
+            "crowned the winner of the first season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-016",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة عربية شاركت في مسابقة «يوروفيجن» مرة واحدة بس، سنة 1980؟",
+        "en": "Which Arab country took part in the Eurovision Song Contest just once, in 1980?"
+      },
+      "a": {
+        "ar": "المغرب",
+        "en": "Morocco"
+      },
+      "x": [
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        },
+        {
+          "ar": "لبنان",
+          "en": "Lebanon"
+        },
+        {
+          "ar": "الجزائر",
+          "en": "Algeria"
+        }
+      ],
+      "note": {
+        "ar": "غنّت سميرة سعيد «بطاقة حب».",
+        "en": "Samira Said sang \"Bitakat Hob\" (Love Card)."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Morocco in the Eurovision Song Contest",
+          "ev": [
+            "first and only time",
+            "1980",
+            "Morocco"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Morocco in the Eurovision Song Contest",
+          "ev": [
+            "Samira Said",
+            "Bitakat Hob"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-017",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ماجدة الرومي لفتت نظر مخرج مصري كبير بعد ألبومها الأول، وبعدها مثلت فيلمها الوحيد. مين هو؟",
+        "en": "After her first album, Majida El Roumi caught the eye of an Egyptian filmmaker and then made her only film. Who?"
+      },
+      "a": {
+        "ar": "يوسف شاهين",
+        "en": "Youssef Chahine"
+      },
+      "x": [
+        {
+          "ar": "صلاح أبو سيف",
+          "en": "Salah Abu Seif"
+        },
+        {
+          "ar": "هنري بركات",
+          "en": "Henry Barakat"
+        },
+        {
+          "ar": "شادي عبد السلام",
+          "en": "Shadi Abdel Salam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "Youssef Chahine",
+            "first and only movie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-018",
+      "cat": "a-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "محمد منير درس موسيقى في معهد الكونسرفتوار.",
+        "en": "Mohamed Mounir studied music at the conservatoire."
+      },
+      "a": false,
+      "note": {
+        "ar": "درس التصوير في كلية الفنون التطبيقية بجامعة حلوان.",
+        "en": "He studied photography at the Faculty of Applied Arts at Helwan University."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "studied photography",
+            "Faculty of Applied Arts",
+            "Helwan University"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-019",
+      "cat": "a-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "هيفاء وهبي اتولدت في بيروت.",
+        "en": "Haifa Wehbe was born in Beirut."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولدت في المحرونة جنوب لبنان، وكبرت في بيروت.",
+        "en": "She was born in Mahrouna in south Lebanon and raised in Beirut."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Haifa Wehbe",
+          "ev": [
+            "born on March 10, 1976 in Mahrouna",
+            "raised in the capital",
+            "Beirut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-020",
+      "cat": "a-music",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "اليسا كانت سنة 2005 أول فنانة لبنانية تكسب «ورلد ميوزيك أووردز» عن أحسن مبيعات في الشرق الأوسط.",
+        "en": "In 2005 Elissa became the first Lebanese artist to win the World Music Award for best-selling Middle Eastern artist."
+      },
+      "a": true,
+      "note": {
+        "ar": "كسبتها كمان في 2006 و2010.",
+        "en": "She won it again in 2006 and 2010."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "In 2005",
+            "first Lebanese artist",
+            "World Music Award",
+            "best selling Middle Eastern artist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-021",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أول ألبوم لتامر حسني كان مشترك مع شيرين عبد الوهاب سنة 2002.",
+        "en": "Tamer Hosny's first album, in 2002, was a joint album with Sherine Abdel Wahab."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tamer Hosny",
+          "ev": [
+            "debut album",
+            "in collaboration with Sherine Abdel Wahab",
+            "2002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-022",
+      "cat": "a-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شيرين عبد الوهاب كانت عضو لجنة تحكيم في «ذا فويس أحلى صوت».",
+        "en": "Sherine Abdel Wahab was a judge on \"The Voice Ahla Sawt\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherine",
+          "ev": [
+            "judge on MBC",
+            "The Voice Ahla Sawt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-023",
+      "cat": "a-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فرقة كايروكي اتأسست رسمي في أنهي سنة؟",
+        "en": "In which year was the band Cairokee officially launched?"
+      },
+      "a": 2003,
+      "note": {
+        "ar": "بس شهرتها الكبيرة جت بعد ثورة 2011.",
+        "en": "But it only became famous after the 2011 revolution."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "officially launched in 2003",
+            "Cairokee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-024",
+      "cat": "a-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "أنغام بدأت مشوارها الفني سنة كام؟",
+        "en": "In which year did Angham make her debut?"
+      },
+      "a": 1987,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Angham",
+          "ev": [
+            "debut was in 1987",
+            "under the guidance of her father"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-025",
+      "cat": "a-music",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الموسم الأول من «عرب أيدول» ابتدا سنة كام؟",
+        "en": "In which year did the first season of Arab Idol premiere?"
+      },
+      "a": 2011,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "first season",
+            "premiered on 9 December 2011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-026",
+      "cat": "a-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "في أنهي سنة محمد حماقي خد جايزة أحسن فنان عربي (Best Arabia Act) من MTV Europe Music Awards؟",
+        "en": "In which year did Mohamed Hamaki win the MTV Europe Music Award for Best Arabia Act?"
+      },
+      "a": 2010,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Hamaki",
+          "ev": [
+            "In 2010 he won",
+            "Best Arabia Act",
+            "MTV Europe Music Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-027",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المطربين دول حسب تاريخ الميلاد، من الأقدم للأحدث.",
+        "en": "Put these singers in order of birth, earliest first."
+      },
+      "items": [
+        {
+          "ar": "محمد عبده",
+          "en": "Mohammed Abdu",
+          "v": "1949"
+        },
+        {
+          "ar": "راغب علامة",
+          "en": "Ragheb Alama",
+          "v": "1962"
+        },
+        {
+          "ar": "وائل كفوري",
+          "en": "Wael Kfoury",
+          "v": "1974"
+        },
+        {
+          "ar": "تامر حسني",
+          "en": "Tamer Hosny",
+          "v": "1977"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohammed Abdu",
+          "ev": [
+            "June 12, 1949",
+            "Saudi singer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ragheb Alama",
+          "ev": [
+            "7 June 1962",
+            "Lebanese"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wael Kfoury",
+          "ev": [
+            "14 September 1974",
+            "Wael Kfoury"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tamer Hosny",
+          "ev": [
+            "16 August 1977",
+            "Tamer Hosny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-030",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب ألبومات نانسي عجرم دي من الأقدم للأحدث.",
+        "en": "Put these Nancy Ajram albums in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "محتاجالك",
+          "en": "Mihtagalak",
+          "v": "1998"
+        },
+        {
+          "ar": "شيل عيونك عني",
+          "en": "Sheel Oyoonak Anni",
+          "v": "2001"
+        },
+        {
+          "ar": "يا سلام",
+          "en": "Ya Salam",
+          "v": "2003"
+        },
+        {
+          "ar": "بتفكر في إيه",
+          "en": "Betfakkar Fi Eih",
+          "v": "2008"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "Mihtagalak",
+            "1998"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "Sheel Oyoonak Anni",
+            "2001"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "Ya Salam",
+            "2003"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "Betfakkar Fi Eih",
+            "2008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-031",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش لبناني؟",
+        "en": "Which of these singers is not Lebanese?"
+      },
+      "a": {
+        "ar": "أصالة",
+        "en": "Assala"
+      },
+      "x": [
+        {
+          "ar": "ماجدة الرومي",
+          "en": "Majida El Roumi"
+        },
+        {
+          "ar": "وائل كفوري",
+          "en": "Wael Kfoury"
+        },
+        {
+          "ar": "اليسا",
+          "en": "Elissa"
+        }
+      ],
+      "why": {
+        "ar": "أصالة سورية من دمشق، والباقيين لبنانيين.",
+        "en": "Assala is a Syrian from Damascus; the others are Lebanese."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Assala",
+          "ev": [
+            "Syrian singer",
+            "Damascus"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "Lebanese",
+            "Majida"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wael Kfoury",
+          "ev": [
+            "Lebanese singer",
+            "Wael Kfoury"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "Lebanese singer",
+            "Elissa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-032",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مصري؟",
+        "en": "Which of these singers is not Egyptian?"
+      },
+      "a": {
+        "ar": "راشد الماجد",
+        "en": "Rashed Al-Majed"
+      },
+      "x": [
+        {
+          "ar": "حكيم",
+          "en": "Hakim"
+        },
+        {
+          "ar": "أنغام",
+          "en": "Angham"
+        },
+        {
+          "ar": "محمد حماقي",
+          "en": "Mohamed Hamaki"
+        }
+      ],
+      "why": {
+        "ar": "راشد الماجد سعودي، والباقيين مصريين.",
+        "en": "Rashed Al-Majed is Saudi; the others are Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rashed Al-Majed",
+          "ev": [
+            "Saudi singer",
+            "Rashed Al-Majed"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hakim (singer)",
+          "ev": [
+            "Egyptian shaabi singer",
+            "Hakim"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Angham",
+          "ev": [
+            "Egyptian singer",
+            "Angham"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Hamaki",
+          "ev": [
+            "Egyptian singer",
+            "Mohamed Hamaki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-033",
+      "cat": "a-music",
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما فازش بـ«عرب أيدول»؟",
+        "en": "Which of these did not win Arab Idol?"
+      },
+      "a": {
+        "ar": "دنيا بطمة",
+        "en": "Dounia Batma"
+      },
+      "x": [
+        {
+          "ar": "محمد عساف",
+          "en": "Mohammed Assaf"
+        },
+        {
+          "ar": "حازم شريف",
+          "en": "Hazem Shareef"
+        },
+        {
+          "ar": "كارمن سليمان",
+          "en": "Carmen Suleiman"
+        }
+      ],
+      "why": {
+        "ar": "دنيا بطمة جت تانية في الموسم الأول؛ كارمن سليمان هي اللي فازت.",
+        "en": "Dounia Batma was runner-up in season one; Carmen Suleiman won."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Carmen Suleiman",
+            "crowned the winner of the first season",
+            "Dounia Batma"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohammed Assaf",
+          "ev": [
+            "winner of the second season",
+            "Arab Idol"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Hazem Shareef",
+            "crowned the winner of the third season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-034",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من نجوم المهرجانات؟",
+        "en": "Which of these is not a mahraganat performer?"
+      },
+      "a": {
+        "ar": "أنغام",
+        "en": "Angham"
+      },
+      "x": [
+        {
+          "ar": "حمو بيكا",
+          "en": "Hamo Bika"
+        },
+        {
+          "ar": "أوكا وأورتيجا",
+          "en": "Oka wi Ortega"
+        },
+        {
+          "ar": "علاء فيفتي سنت",
+          "en": "Alaa Fifty Cent"
+        }
+      ],
+      "why": {
+        "ar": "أنغام مطربة بوب، والباقيين من فناني المهرجانات.",
+        "en": "Angham is a pop singer; the others are mahraganat acts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Angham",
+          "ev": [
+            "Angham",
+            "Arabic pop"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Oka wi Ortega",
+            "Mahraganat"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Hamo Bika",
+            "Fares",
+            "Sokar",
+            "Sadat"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Sadat",
+            "Figo",
+            "Alaa 50 Cent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-035",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في كفرشيما سنة 1956.",
+          "en": "I was born in Kfarshima in 1956."
+        },
+        {
+          "ar": "اشتركت في «استوديو الفن» سنة 1974 وخدت الميدالية الذهبية للغناء الشرقي.",
+          "en": "In 1974 I entered Studio El Fan and won the gold medal for oriental singing."
+        },
+        {
+          "ar": "اتخرجت من الجامعة اللبنانية، وعندي بكالوريوس في الأدب العربي.",
+          "en": "I graduated from the Lebanese University with a BA in Arabic literature."
+        },
+        {
+          "ar": "مغنية سوبرانو لبنانية، وكنت سفيرة نوايا حسنة للأمم المتحدة.",
+          "en": "I am a Lebanese soprano and a former UN goodwill ambassador."
+        }
+      ],
+      "a": {
+        "ar": "ماجدة الرومي",
+        "en": "Majida El Roumi"
+      },
+      "x": [
+        {
+          "ar": "نجوى كرم",
+          "en": "Najwa Karam"
+        },
+        {
+          "ar": "كارول سماحة",
+          "en": "Carole Samaha"
+        },
+        {
+          "ar": "ديانا حداد",
+          "en": "Diana Haddad"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "13 December 1956",
+            "Kfarshima"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "1974",
+            "Studio El Fan",
+            "gold medal for oriental singing"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "graduated from the Lebanese University",
+            "BA in Arabic literature"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Majida El Roumi",
+          "ev": [
+            "soprano singer",
+            "Goodwill Ambassador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-036",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في الغبيري جنب بيروت سنة 1962.",
+          "en": "I was born in Ghobeiry near Beirut in 1962."
+        },
+        {
+          "ar": "بعد ما فزت في «استوديو الفن» بقيت أنزّل ألبوم كل سنة.",
+          "en": "After winning Studio El Fan I released an album every year."
+        },
+        {
+          "ar": "سنة 2009 اتعيّنت سفير الأمم المتحدة للتغير المناخي.",
+          "en": "In 2009 I was appointed the UN ambassador for climate change."
+        },
+        {
+          "ar": "كنت في لجنة تحكيم الموسم الأول من «عرب أيدول».",
+          "en": "I sat on the judging panel of the first season of Arab Idol."
+        }
+      ],
+      "a": {
+        "ar": "راغب علامة",
+        "en": "Ragheb Alama"
+      },
+      "x": [
+        {
+          "ar": "وائل كفوري",
+          "en": "Wael Kfoury"
+        },
+        {
+          "ar": "عاصي الحلاني",
+          "en": "Assi El Hellani"
+        },
+        {
+          "ar": "فضل شاكر",
+          "en": "Fadel Shaker"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ragheb Alama",
+          "ev": [
+            "born in Ghobeiry",
+            "near Beirut"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ragheb Alama",
+          "ev": [
+            "born 7 June 1962",
+            "winning Studio El Fan",
+            "yearly albums"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ragheb Alama",
+          "ev": [
+            "In 2009",
+            "United Nations",
+            "climate change"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "judging panel consisted of Ragheb Alama",
+            "Ahlam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-037",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتكونّا سنة 2008 كورشة موسيقى.",
+          "en": "We started in 2008 as a music workshop."
+        },
+        {
+          "ar": "أصدرنا أربع ألبومات، منها «راسك» و«ابن الليل».",
+          "en": "We released four studio albums, among them Raasuk and Ibn El Leil."
+        },
+        {
+          "ar": "أعضاؤنا هامد سنو وهايج بابازيان وكارل جرجس وفراس أبو فخر.",
+          "en": "Our members are Hamed Sinno, Haig Papazian, Carl Gerges and Firas Abou Fakher."
+        },
+        {
+          "ar": "فرقة روك لبنانية من بيروت، واسمنا معناه «مشروع ليلة».",
+          "en": "We are a Lebanese rock band from Beirut, and our name means \"project of one night\"."
+        }
+      ],
+      "a": {
+        "ar": "مشروع ليلى",
+        "en": "Mashrou' Leila"
+      },
+      "x": [
+        {
+          "ar": "كايروكي",
+          "en": "Cairokee"
+        },
+        {
+          "ar": "وسط البلد",
+          "en": "Wust El Balad"
+        },
+        {
+          "ar": "مسار إجباري",
+          "en": "Massar Egbari"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "formed in 2008",
+            "music workshop"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "four studio albums",
+            "Raasuk",
+            "Ibn el Leil"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "Hamed Sinno",
+            "Haig Papazian",
+            "Carl Gerges",
+            "Firas Abou Fakher"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "project of one night",
+            "indie rock band from Beirut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-038",
+      "cat": "a-music",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في القاهرة سنة 1980.",
+          "en": "I was born in Cairo in 1980."
+        },
+        {
+          "ar": "غنيت في كورال دار الأوبرا من سن 9 لـ12 سنة.",
+          "en": "I sang in the Cairo Opera House choir from age nine to twelve."
+        },
+        {
+          "ar": "أول ألبوم ليا كان مشترك مع تامر حسني سنة 2002.",
+          "en": "My first album, in 2002, was a joint one with Tamer Hosny."
+        },
+        {
+          "ar": "بيقولوا عليا «صوت مصر».",
+          "en": "I am dubbed \"the Voice of Egypt\"."
+        }
+      ],
+      "a": {
+        "ar": "شيرين عبد الوهاب",
+        "en": "Sherine Abdel Wahab"
+      },
+      "x": [
+        {
+          "ar": "أنغام",
+          "en": "Angham"
+        },
+        {
+          "ar": "روبي",
+          "en": "Ruby"
+        },
+        {
+          "ar": "آمال ماهر",
+          "en": "Amal Maher"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sherine",
+          "ev": [
+            "born on October 8, 1980",
+            "Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherine",
+          "ev": [
+            "From the age of nine to the age of 12",
+            "Cairo Opera House"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherine",
+          "ev": [
+            "debut as a joint album for both Tamer Hosny and Sherine",
+            "2002"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sherine",
+          "ev": [
+            "Voice of Egypt",
+            "judge on MBC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-039",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية أحمد عدوية: «زحمة يا ___ زحمة»",
+        "en": "Finish the title of Ahmed Adaweyah's song: \"Zahma Ya ___ Zahma\" (\"Crowded, oh ___, crowded\")"
+      },
+      "a": {
+        "ar": "دنيا",
+        "en": "Dunia"
+      },
+      "x": [
+        {
+          "ar": "بلد",
+          "en": "country"
+        },
+        {
+          "ar": "ناس",
+          "en": "people"
+        },
+        {
+          "ar": "قاهرة",
+          "en": "Cairo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Adaweyah",
+          "ev": [
+            "Zahma Ya Dunia Zahma",
+            "Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-040",
+      "cat": "a-music",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم ألبوم وائل كفوري سنة 2012: «يا ضلي يا ___»",
+        "en": "Finish the title of Wael Kfoury's 2012 album: \"Ya Dalli Ya ___\""
+      },
+      "a": {
+        "ar": "روحي",
+        "en": "Rouhi"
+      },
+      "x": [
+        {
+          "ar": "قلبي",
+          "en": "my heart"
+        },
+        {
+          "ar": "عمري",
+          "en": "my life"
+        },
+        {
+          "ar": "حياتي",
+          "en": "my world"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wael Kfoury",
+          "ev": [
+            "Ya Dalli Ya Rouhi",
+            "2012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-041",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية اليسا وراغب علامة: «بتغيب ___»",
+        "en": "Finish the title of the Elissa and Ragheb Alama duet: \"Betghib ___\" (\"You Leave, You ___\")"
+      },
+      "a": {
+        "ar": "بتروح",
+        "en": "Betrouh"
+      },
+      "x": [
+        {
+          "ar": "بترجع",
+          "en": "you return"
+        },
+        {
+          "ar": "بتسيب",
+          "en": "you leave"
+        },
+        {
+          "ar": "بتنسى",
+          "en": "you forget"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "Betghib Betrouh",
+            "Ragheb Alama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-042",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية كايروكي بعد ثورة 2011: «يا ___»",
+        "en": "Finish the title of Cairokee's song after the 2011 revolution: \"Ya El ___\" (\"Oh, the ___\")"
+      },
+      "a": {
+        "ar": "الميدان",
+        "en": "Midan"
+      },
+      "x": [
+        {
+          "ar": "الشارع",
+          "en": "the street"
+        },
+        {
+          "ar": "النيل",
+          "en": "the Nile"
+        },
+        {
+          "ar": "البلد",
+          "en": "the country"
+        }
+      ],
+      "note": {
+        "ar": "ظهرت فيها عايدة الأيوبي بعد غياب 20 سنة.",
+        "en": "It brought back Aida El Ayoubi after a 20-year break."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Ya El Midan",
+            "Aida El Ayoubi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-043",
+      "cat": "a-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "💡👁️",
+      "q": {
+        "ar": "أغنية عمرو دياب دي إيه؟",
+        "en": "Which Amr Diab song is this?"
+      },
+      "a": {
+        "ar": "نور العين",
+        "en": "Nour El Ain"
+      },
+      "x": [
+        {
+          "ar": "تملّي معاك",
+          "en": "Tamally Maak"
+        },
+        {
+          "ar": "ميّال",
+          "en": "Mayyal"
+        },
+        {
+          "ar": "أيامنا",
+          "en": "Ayyamna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Nour El Ain",
+            "1996",
+            "World Music Award"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-2-044",
+      "cat": "a-music",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "❤️🔥🔥",
+      "q": {
+        "ar": "أغنية هشام عباس دي إيه؟",
+        "en": "Which Hisham Abbas song is this?"
+      },
+      "a": {
+        "ar": "حبيبي ده",
+        "en": "Habibi Dah (Nari Narain)"
+      },
+      "x": [
+        {
+          "ar": "أخاصمك آه",
+          "en": "Akhasmak Ah"
+        },
+        {
+          "ar": "آه و نص",
+          "en": "Ah W Noss"
+        },
+        {
+          "ar": "أيامنا",
+          "en": "Ayyamna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hisham Abbas",
+          "ev": [
+            "Habibi Dah",
+            "Nari Narain"
+          ]
+        }
+      ]
+    }
+  ]
+}

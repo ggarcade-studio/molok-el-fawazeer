@@ -46,7 +46,7 @@ const sit = (code: string, name: string) => {
 };
 
 // Twists off unless a test asks: plain scores are easier to reason about.
-const PLAIN: Partial<GameSettings> = { speed: false, joker: false, pick: false, wager: false, length: "quick" };
+const PLAIN: Partial<GameSettings> = { speed: false, joker: false, pick: false, wager: false, questions: 10 };
 
 function room(names: string[], settings: Partial<GameSettings> = {}, format: Format = "all") {
   const code = createRoom({ format });
@@ -129,16 +129,26 @@ describe("creating and joining", () => {
 
   it("lets only the host change settings, and only valid ones stick", () => {
     const { seats, host } = room(["Hamada", "Mokhtar"]);
-    expect(errorCode(() => seats[1].send("settings", { length: "long" }))).toBe("forbidden");
-    host.send("settings", { length: "long", seconds: 30, mix: "hard", cats: ["a-film", "made-up"], types: ["mc", "tf", "nope"], teams: 7, speed: true });
+    expect(errorCode(() => seats[1].send("settings", { questions: 40 }))).toBe("forbidden");
+    host.send("settings", { questions: 40, seconds: 30, mix: "hard", cats: ["a-film", "made-up"], types: ["mc", "tf", "nope"], teams: 7, speed: true });
     const s = seats[1].view.settings;
-    expect(s).toMatchObject({ length: "long", seconds: 30, mix: "hard", cats: ["a-film"], types: ["mc", "tf"], teams: 0, speed: true });
+    expect(s).toMatchObject({ questions: 40, seconds: 30, mix: "hard", cats: ["a-film"], types: ["mc", "tf"], teams: 0, speed: true });
     expect(seats[1].view.stock).toEqual({ total: 12, fresh: 12 });
+  });
+
+  it("asks 10, 20, 30 or 40 questions, five to a round, and nothing in between", () => {
+    const { host } = room(["Hamada"]);
+    expect(host.view).toMatchObject({ rounds: 2, perRound: 5 });
+    host.send("settings", { questions: 40 });
+    expect(host.view.rounds).toBe(8);
+    host.send("settings", { questions: 25 });
+    host.send("settings", { questions: "30" });
+    expect(host.view.settings.questions).toBe(40);
   });
 
   it("starts from the defaults the README promises", () => {
     expect(createRoom()).toBeTruthy();
-    expect(DEFAULT_SETTINGS).toMatchObject({ length: "standard", seconds: 20, speed: true, joker: true, pick: true, wager: true, teams: 0 });
+    expect(DEFAULT_SETTINGS).toMatchObject({ questions: 20, seconds: 20, speed: true, joker: true, pick: true, wager: true, teams: 0 });
   });
 });
 
@@ -351,21 +361,21 @@ describe("everyone answers", () => {
 });
 
 describe("a whole game", () => {
-  it("plays three rounds of five, shows standings between rounds, and ends", async () => {
+  it("plays two rounds of five, shows standings between rounds, and ends", async () => {
     const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf", "fill"] });
     await begin(r);
     const asked: string[] = [];
     const cats: string[] = [];
-    for (let round = 0; round < 3; round++) {
+    for (let round = 0; round < 2; round++) {
       cats.push(r.host.view.cat!);
       for (let i = 0; i < 5; i++) {
-        expect(r.host.view).toMatchObject({ phase: "question", round, qIndex: i, rounds: 3, perRound: 5 });
+        expect(r.host.view).toMatchObject({ phase: "question", round, qIndex: i, rounds: 2, perRound: 5 });
         asked.push(r.host.view.q!.id);
         r.host.send("answer", { answer: truth(r.code) });
         r.seats[1].send("answer", { answer: wrong(r.code) });
         await tick(REVEAL_MS + 50);
       }
-      if (round < 2) {
+      if (round < 1) {
         expect(r.host.view.phase).toBe("scores");
         await tick(SCORES_MS + 50);
         expect(r.host.view.phase).toBe("intro");
@@ -373,8 +383,8 @@ describe("a whole game", () => {
       }
     }
     expect(r.host.view.phase).toBe("done");
-    expect(new Set(asked).size).toBe(15);
-    expect(new Set(cats).size).toBe(3); // a different category each round
+    expect(new Set(asked).size).toBe(10);
+    expect(new Set(cats).size).toBe(2); // a different category each round
     expect(me(r.host).score).toBeGreaterThan(me(r.seats[1]).score);
     expect(r.host.view.q).toBeNull();
   });
@@ -394,15 +404,15 @@ describe("a whole game", () => {
     };
     const settings = { types: ["mc" as const] };
     const first = await play(room(["Hamada", "Mokhtar"], settings));
-    expect(first).toHaveLength(15);
-    expect(getCrew("main").seen.size).toBe(15);
+    expect(first).toHaveLength(10);
+    expect(getCrew("main").seen.size).toBe(10);
 
-    // A new room, the same crew: the three left unseen come first, then old ones return.
+    // A new room, the same crew: the eight left unseen come first, then old ones return.
     const again = room(["Hamada", "Mokhtar"], settings);
-    expect(again.host.view.stock).toEqual({ total: 18, fresh: 3 });
+    expect(again.host.view.stock).toEqual({ total: 18, fresh: 8 });
     const second = await play(again);
     const fresh = second.filter((id) => !first.includes(id));
-    expect(fresh).toHaveLength(3);
+    expect(fresh).toHaveLength(8);
     expect(getCrew("main").seen.size).toBe(18);
     expect(again.host.view.stock.fresh).toBe(0);
   });
@@ -449,6 +459,25 @@ describe("a whole game", () => {
     late.send("answer", { answer: truth(r.code) });
     r.seats.forEach((s) => s.send("answer", { answer: wrong(r.code) }));
     expect(me(late).score).toBe(100);
+  });
+});
+
+describe("an empty room", () => {
+  it("waits for someone to come back instead of using up the crew's questions", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    // A big screen watches; it is not a player, so the room still counts as empty.
+    const seat = joinScreen(r.code);
+    const screen = watch(r.code, seat.pid, seat.token);
+    await begin(r);
+    r.seats.forEach((s) => s.leaveFeed());
+    await tick(60_000);
+    // The question on the table ran out, and the room stopped there.
+    expect(screen.view).toMatchObject({ phase: "reveal", qIndex: 0, hold: true });
+    expect(getCrew("main").seen.size).toBe(0);
+    const back = watch(r.code, r.host.pid, r.host.token);
+    expect(back.view.hold).toBe(false);
+    await tick(1600);
+    expect(back.view).toMatchObject({ phase: "question", qIndex: 1 });
   });
 });
 
@@ -543,7 +572,7 @@ describe("last place picks the category", () => {
 describe("the final wager", () => {
   async function toWager(r: ReturnType<typeof room>) {
     await begin(r);
-    for (let n = 0; n < 14; n++) {
+    for (let n = 0; n < 9; n++) {
       if (r.host.view.phase !== "question") await tick(SCORES_MS + INTRO_MS + 100);
       r.host.send("answer", { answer: truth(r.code) });
       r.seats[1].send("answer", { answer: wrong(r.code) });

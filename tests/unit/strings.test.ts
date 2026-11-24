@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { DIFFICULTY_TEXT, fill, FORMAT_TEXT, LENGTH_TEXT, MIX_TEXT, STRINGS, TYPE_TEXT } from "@/lib/strings";
-import { CATEGORIES, FORMATS, LENGTH_IDS, MIX_IDS, QTYPES, REACTIONS, TEAMS } from "@/lib/types";
+import { DIFFICULTY_TEXT, fill, FORMAT_TEXT, MIX_TEXT, questionsLabel, STRINGS, TYPE_TEXT } from "@/lib/strings";
+import { CATEGORIES, FORMATS, MIX_IDS, QTYPES, QUESTION_CHOICES, REACTIONS, TEAMS } from "@/lib/types";
 
 const placeholders = (text: string) => (text.match(/\{\w+\}/g) ?? []).sort();
 
@@ -29,6 +29,12 @@ describe("the game's text", () => {
     }
   });
 
+  it("counts questions the way each language does", () => {
+    expect(questionsLabel(10, "ar")).toBe("10 أسئلة");
+    expect(questionsLabel(20, "ar")).toBe("20 سؤال");
+    expect(questionsLabel(40, "en")).toBe("40 questions");
+  });
+
   it("fills placeholders", () => {
     expect(fill("Round {r}/{n}", { r: 2, n: 5 })).toBe("Round 2/5");
     expect(fill("{name} wins", {})).toBe(" wins");
@@ -40,7 +46,7 @@ describe("the game's text", () => {
         expect(FORMAT_TEXT[lang][format].name).toBeTruthy();
         expect(FORMAT_TEXT[lang][format].hint.length).toBeGreaterThan(30);
       }
-      for (const id of LENGTH_IDS) expect(LENGTH_TEXT[lang][id]).toBeTruthy();
+      for (const n of QUESTION_CHOICES) expect(questionsLabel(n, lang)).toContain(String(n));
       for (const id of MIX_IDS) expect(MIX_TEXT[lang][id].name).toBeTruthy();
       for (const d of [1, 2, 3] as const) expect(DIFFICULTY_TEXT[lang][d]).toBeTruthy();
       for (const type of QTYPES) {

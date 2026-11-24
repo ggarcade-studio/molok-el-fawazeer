@@ -31,6 +31,19 @@ function placeholder(url: string): Stored {
   return { type: "image/svg+xml", body: Buffer.from(svg) };
 }
 
+let active = 0;
+const queue: (() => void)[] = [];
+async function politely<T>(fetchIt: () => Promise<T>): Promise<T> {
+  if (active >= 6) await new Promise<void>((go) => queue.push(go));
+  active++;
+  try {
+    return await fetchIt();
+  } finally {
+    active--;
+    queue.shift()?.();
+  }
+}
+
 async function load(url: string): Promise<Stored | null> {
   if (process.env.MOLOK_FAKE_IMAGES) return placeholder(url);
   const file = fileFor(url);
@@ -40,7 +53,7 @@ async function load(url: string): Promise<Stored | null> {
     // not kept yet
   }
   try {
-    const res = await fetch(url, { headers: { "User-Agent": "MolokTriviaGame/1.0 (party game photo cache)" }, signal: AbortSignal.timeout(8000) });
+    const res = await politely(() => fetch(url, { headers: { "User-Agent": "MolokTriviaGame/1.0 (party game photo cache)" }, signal: AbortSignal.timeout(10_000) }));
     const type = res.headers.get("content-type") ?? "";
     if (!res.ok || !type.startsWith("image/")) return null;
     const body = Buffer.from(await res.arrayBuffer());

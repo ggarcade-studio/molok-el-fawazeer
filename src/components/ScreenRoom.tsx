@@ -15,7 +15,7 @@ import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
 import { Avatar, Confetti, FloatingReactions, NextIn, Standings } from "./Parts";
 import { useLang } from "./Providers";
 import { Invite } from "./ShareQr";
-import { Brand, LangSwitch, SoundToggle } from "./TopBar";
+import { Brand, LangSwitch, QuestionLangToggle, SoundToggle } from "./TopBar";
 import { useRoom, type Seat } from "./useRoom";
 
 export function ScreenRoom({ code }: { code: string }) {
@@ -95,6 +95,7 @@ export function ScreenRoom({ code }: { code: string }) {
             {code}
           </span>
           <LangSwitch />
+          <QuestionLangToggle />
           <SoundToggle />
         </div>
       </header>

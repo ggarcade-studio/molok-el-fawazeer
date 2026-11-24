@@ -178,7 +178,7 @@ async function bot(code, name) {
 }
 
 // Twists off unless a test asks for them, and a short game.
-const PLAIN = { speed: false, joker: false, pick: false, wager: false, length: "quick", seconds: 30 };
+const PLAIN = { speed: false, joker: false, pick: false, wager: false, questions: 10, seconds: 30 };
 
 // ---------- answers ----------
 
@@ -294,7 +294,7 @@ test("api: actions need the player's own token", async () => {
   equal((await act(code, seat, "dance")).status, 400, "unknown action");
   const guest = await joinApi(code, "Mokhtar");
   equal((await act(code, guest, "start")).status, 403, "a guest starting the game");
-  equal((await act(code, guest, "settings", { length: "long" })).status, 403, "a guest changing settings");
+  equal((await act(code, guest, "settings", { questions: 40 })).status, 403, "a guest changing settings");
 });
 
 test("api: the live feed refuses a wrong token", async () => {
@@ -541,10 +541,14 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   await until(async () => (await lobbyNames(host)).length === 2, "both players in the host's list");
   equal(await lobbyNames(guest), ["Hamada", "Mokhtar"], "the guest's list");
   await guest.getByText("Waiting for Hamada to start…").waitFor();
-  assert(await guest.getByRole("radio", { name: /Long/ }).isDisabled(), "a guest's settings are locked");
+  // A guest reads what the host chose instead of a form they cannot touch.
+  await guest.locator("[data-summary]").getByText("10 questions").waitFor();
+  equal(await guest.locator("fieldset").count(), 0, "a guest's lobby has no settings form");
   equal(await guest.getByRole("button", { name: "Start the game" }).count(), 0, "a guest has no start button");
-  await host.getByRole("radio", { name: /Long/ }).click();
-  await until(async () => (await guest.getByRole("radio", { name: /Long/ }).getAttribute("aria-checked")) === "true", "the guest to see the new length");
+  equal(await host.getByRole("radiogroup", { name: "How many questions" }).getByRole("radio").allTextContents().then((all) => all.map((s) => s.match(/^\d+/)[0])), ["10", "20", "30", "40"], "question counts on offer");
+  await host.getByRole("radio", { name: "40 questions" }).click();
+  await guest.locator("[data-summary]").getByText("40 questions").waitFor();
+  equal(guest.feed.view.rounds, 8, "forty questions is eight rounds");
   // Narrowing the topics changes how many questions are on offer.
   const everything = await host.locator("p[data-stock]").getAttribute("data-stock");
   await host.locator('[data-cat="a-proverbs"]').click();
@@ -567,7 +571,7 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   await host.locator(".interlude").getByText("Round 1").waitFor();
   let q = await question(host);
   await host.locator(".qcard").waitFor();
-  await host.getByText("Round 1/3").waitFor();
+  await host.getByText("Round 1/2").waitFor();
   assert(await fits(host), "the question should fit one phone screen");
   equal(await host.locator(".clock").count(), 1, "a clock on the card");
 
@@ -609,12 +613,12 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   await host.getByRole("dialog").getByRole("button", { name: "Close" }).click();
 
   // Play the rest: Hamada always right, Mokhtar always wrong.
-  for (let asked = 1; asked < 15; asked++) {
+  for (let asked = 1; asked < 10; asked++) {
     await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
     await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
     await phase(host, "reveal");
     await skip(code, host);
-    if (asked % 5 === 4 && asked < 14) {
+    if (asked % 5 === 4 && asked < 9) {
       // Between rounds: the standings, then the next round's card.
       await phase(host, "scores");
       await host.getByRole("heading", { name: "Standings" }).waitFor();
@@ -623,7 +627,7 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
       await phase(host, "intro");
       await skip(code, host);
     }
-    if (asked < 14) q = await question(host, q.key);
+    if (asked < 9) q = await question(host, q.key);
   }
 
   await host.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
@@ -675,6 +679,48 @@ for (const type of ["num", "order", "who", "pic", "emoji", "odd", "fill", "tf", 
   });
 }
 
+test("online: each player picks the question language, and can switch it mid-game", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  // The guest's page is in English, but the questions on their phone in Arabic.
+  await guest.getByRole("radio", { name: "عربي" }).click();
+  const q = await start(code, host);
+  const full = byId.get(q.id);
+  await host.locator(".qcard").getByText(full.q.en).waitFor();
+  await guest.locator(".qcard").getByText(full.q.ar).waitFor();
+  await guest.locator("footer .opts").getByText(full.a.ar, { exact: true }).waitFor();
+  equal(await guest.locator(".qcard h2").last().getAttribute("dir"), "rtl", "Arabic question text runs right to left");
+  await guest.getByText("Round 1/2").waitFor(); // the rest of the page stays in English
+  // Mid-game, one tap switches only this phone.
+  await guest.getByRole("button", { name: "Question language" }).click();
+  await guest.locator(".qcard").getByText(full.q.en).waitFor();
+  await host.locator(".qcard").getByText(full.q.en).waitFor();
+  await guest.getByRole("button", { name: "Question language" }).click();
+  await guest.locator(".qcard").getByText(full.q.ar).waitFor();
+  // The answer still counts, whatever language it was read in.
+  await guest.locator("footer .opts").getByRole("button", { name: full.a.ar, exact: true }).click();
+  await act(code, host.seat, "answer", { answer: answerFor(q, "wrong") });
+  await guest.locator(".stamp").waitFor();
+  equal(await stampText(guest), "Right!", "the stamp");
+  await guest.locator(".answer-band .answer-text").getByText(full.a.ar).waitFor();
+  // The choice is remembered on this phone.
+  await guest.reload({ waitUntil: "networkidle" });
+  await guest.locator(".qcard").waitFor();
+  equal(await guest.getByRole("button", { name: "Question language" }).getAttribute("data-qlang"), "ar", "the remembered choice");
+  equal(guest.problems, [], "errors on screen");
+});
+
+test("online: a flag round shows each flag whole", async () => {
+  const { code, host } = await hostRoom({ settings: { cats: ["w-flags"] }, viewport: SMALL_PHONE });
+  const q = await start(code, host);
+  equal([q.type, q.whole], ["pic", true], "a flag question");
+  await host.locator(".pic-whole img").waitFor();
+  await host.locator(".qcard").getByText("Which country's flag is this?").waitFor();
+  assert(await fits(host), "a flag question should fit a small phone");
+  await tapAnswer(host, q, "right");
+  equal(await stampText(host), "Right!", "the stamp");
+});
+
 test("online: a question nobody answers ends with the time, and says so", async () => {
   if (!TYPES.includes("tf")) return;
   const { code, host } = await hostRoom({ settings: { types: ["tf"], seconds: 15 } });
@@ -715,7 +761,7 @@ test("online: the last question takes a secret bet from everyone", async () => {
   const { code, host } = await hostRoom({ settings: { types: ["mc"], wager: true }, viewport: PHONE });
   const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
   let q = await start(code, host);
-  for (let asked = 0; asked < 14; asked++) {
+  for (let asked = 0; asked < 9; asked++) {
     await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
     await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
     await phase(host, "reveal");
@@ -726,16 +772,16 @@ test("online: the last question takes a secret bet from everyone", async () => {
       await phase(host, "intro");
       await skip(code, host);
     }
-    if (asked < 13) q = await question(host, q.key);
+    if (asked < 8) q = await question(host, q.key);
   }
   const view = await phase(host, "wager");
   equal(view.q, null, "the question stays hidden while bets are made");
   await host.getByRole("heading", { name: "Last question!" }).waitFor();
   assert(await fits(host), "the bet should fit one phone screen");
   const before = await myScore(host);
-  equal(before, 1400, "fourteen right answers");
+  equal(before, 900, "nine right answers");
   const max = view.yours.maxBet;
-  equal(max, 700, "the most the leader may bet");
+  equal(max, 450, "the most the leader may bet");
   await host.locator(`[data-bet="${max}"]`).click();
   await host.getByText(`You bet ${max}`).waitFor();
   equal(await guest.locator("[data-bet]").evaluateAll((els) => els.map((el) => el.dataset.bet)), ["0", "50", "100"], "with nothing to lose you may still bet 100");
@@ -909,7 +955,7 @@ test("big screen: shows the invite, then the question and the answer, and takes 
   equal(await screen.locator(".answer-band").count(), 0, "no answer before the reveal");
 
   await tapAnswer(host, q, "right");
-  await screen.locator(".answer-band").getByText(byId.get(q.id).a.en).waitFor();
+  await screen.locator(".answer-band .answer-text").getByText(byId.get(q.id).a.en).waitFor();
   equal(await screen.locator(".opt-right").count(), 1, "the right choice marked");
   equal(await screen.locator(".stamp").count(), 0, "no personal verdict on the screen");
   await screen.locator("aside").getByText("100").first().waitFor();
@@ -979,14 +1025,14 @@ test("online: plays in Arabic on a phone, right to left, on one screen", async (
   await act(code, host.seat, "settings", { ...PLAIN, types: ["mc"] });
   await host.getByRole("button", { name: "يلا نبدأ" }).click();
   const q = await question(host);
-  await host.getByText("جولة 1/3").waitFor();
+  await host.getByText("جولة 1/2").waitFor();
   const full = byId.get(q.id);
   await host.locator(".qcard").getByText(full.q.ar).waitFor();
   assert(await fits(host), "the game should fit one phone screen");
   await host.locator("footer .dock").getByRole("button", { name: full.a.ar, exact: true }).click();
   await host.locator(".stamp").waitFor();
   equal(await stampText(host), "صح!", "the verdict");
-  await host.locator(".answer-band").getByText(full.a.ar).waitFor();
+  await host.locator(".answer-band .answer-text").getByText(full.a.ar).waitFor();
   assert(await fits(host), "the reveal should fit one phone screen");
   equal(host.problems, [], "errors on screen");
 });
@@ -1006,7 +1052,7 @@ test("one phone: players can be added up to ten, removed down to two, and are re
   await page.getByRole("textbox", { name: "Player 1", exact: true }).fill("Hamada");
   await page.getByRole("textbox", { name: "Player 2", exact: true }).fill("Mokhtar");
   equal(await page.locator('[data-type="num"]').count(), 0, "no closest-number choice on one phone");
-  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("radio", { name: "10", exact: true }).click();
   await page.getByRole("button", { name: "Start the game" }).click();
   await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
   await page.goto(`${BASE}/en/party`, { waitUntil: "networkidle" });
@@ -1023,23 +1069,23 @@ test("one phone: turns go round, right answers score, and the crew remembers the
   });
   await page.getByLabel("Player 1").fill("Hamada");
   await page.getByLabel("Player 2").fill("Mokhtar");
-  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("radio", { name: "10", exact: true }).click();
   await page.locator('[data-type="mc"]').click();
   await page.locator('[data-type="tf"]').click();
   await page.locator('[data-type="order"]').click();
   const before = (await api("GET", "/api/crews")).json.crews[0].seen;
   await page.getByRole("button", { name: "Start the game" }).click();
-  await until(() => dealt.length === 6, "six questions to be dealt");
+  await until(() => dealt.length === 20, "twenty questions to be dealt");
 
   const scores = [0, 0];
-  for (let turn = 0; turn < 6; turn++) {
+  for (let turn = 0; turn < 20; turn++) {
     const seat = turn % 2;
     await page.getByRole("heading", { name: `Hand the phone to ${["Hamada", "Mokhtar"][seat]}` }).waitFor();
     assert(await fits(page), "the hand-over should fit one phone screen");
     equal(await page.locator(".qcard").count(), 0, "the question stays hidden until the player is ready");
     await page.getByRole("button", { name: "Ready" }).click();
     await page.locator(".qcard").waitFor();
-    await page.getByText(`Turn ${Math.floor(turn / 2) + 1} of 3`).waitFor();
+    await page.getByText(`Turn ${Math.floor(turn / 2) + 1} of 10`).waitFor();
     assert(await fits(page), "the question should fit one phone screen");
     const q = dealt[turn];
     // Hamada knows everything, Mokhtar nothing.
@@ -1052,11 +1098,11 @@ test("one phone: turns go round, right answers score, and the crew remembers the
     equal(Number(await page.locator(`[data-player="Hamada"] [data-score]`).textContent()), scores[0], "Hamada's score");
     equal(Number(await page.locator(`[data-player="Mokhtar"] [data-score]`).textContent()), 0, "Mokhtar's score");
     assert(await fits(page), "the reveal should fit one phone screen");
-    await page.getByRole("button", { name: turn === 5 ? "Results" : "Next player" }).click();
+    await page.getByRole("button", { name: turn === 19 ? "Results" : "Next player" }).click();
   }
   await page.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
   equal(await page.locator(".confetti").count(), 1, "confetti");
-  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + 6, "the six questions to be remembered");
+  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + 20, "the twenty questions to be remembered");
   await page.getByRole("button", { name: "Play again" }).click();
   await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
   equal(page.problems, [], "errors on screen");
@@ -1070,7 +1116,7 @@ test("one phone: 'who am I?' gives clues on request, each for fewer points", asy
     if (res.url().includes("/api/deal")) dealt = (await res.json()).questions;
   });
   await page.locator('[data-type="who"]').click();
-  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("radio", { name: "10", exact: true }).click();
   await page.getByRole("button", { name: "Start the game" }).click();
   await page.getByRole("button", { name: "Ready" }).click();
   await page.getByRole("heading", { name: "Who am I?" }).waitFor();
@@ -1094,7 +1140,7 @@ test("one phone: plays in Arabic", async () => {
     if (res.url().includes("/api/deal")) dealt = (await res.json()).questions;
   });
   await page.locator('[data-type="mc"]').click();
-  await page.getByRole("radio", { name: "3", exact: true }).click();
+  await page.getByRole("radio", { name: "10", exact: true }).click();
   await page.getByRole("button", { name: "يلا نبدأ" }).click();
   await page.getByRole("heading", { name: "الموبايل مع لاعب 1" }).waitFor();
   await page.getByRole("button", { name: "جاهز" }).click();

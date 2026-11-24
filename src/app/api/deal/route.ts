@@ -16,7 +16,7 @@ export async function POST(request: Request) {
     const wanted = list(body.types, QTYPES) as QType[];
     const types = (wanted.length ? wanted : QTYPES).filter((t) => t !== "num");
     const mix: Mix = MIX_IDS.includes(body.mix as Mix) ? (body.mix as Mix) : "normal";
-    const n = Math.min(100, Math.max(2, Number(body.n) || 20));
+    const n = Math.min(400, Math.max(2, Number(body.n) || 20));
     const seen = getCrew(body.crew).seen;
 
     const used = new Set<string>();
@@ -30,7 +30,8 @@ export async function POST(request: Request) {
         dealt.push(q);
       }
     }
-    const ready = await Promise.all(dealt.map((q) => (q.img ? warm(q.img) : true)));
+    // The first photos must be ready before play starts; the rest load while it goes on.
+    const ready = await Promise.all(dealt.map((q, i) => (!q.img ? true : i < 15 ? warm(q.img) : (void warm(q.img), true))));
     const questions = dealt.filter((_, i) => ready[i]).map((q) => (q.img ? { ...q, img: `/api/img/${imageKey(q.img)}` } : q));
     return { questions };
   });

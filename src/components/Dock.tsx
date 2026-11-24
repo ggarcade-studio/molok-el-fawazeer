@@ -58,7 +58,7 @@ function Picks({ list }: { list?: Pick[] }) {
 }
 
 function Options({ q, sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "q" | "sol" | "mine" | "onAnswer" | "picks" | "readOnly">) {
-  const { say } = useLang();
+  const { sayQ: say, qattrs } = useLang();
   const options = q.options ?? [];
   const done = mine !== null || Boolean(sol) || Boolean(readOnly);
   return (
@@ -71,7 +71,7 @@ function Options({ q, sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "
         const label = say(option);
         return (
           <button key={i} type="button" className={`btn opt ${label.length > 24 ? "opt-long" : ""} ${state}`} disabled={done || gone} aria-pressed={chosen} onClick={() => onAnswer(i)}>
-            {label}
+            <span {...qattrs}>{label}</span>
             {sol && <Picks list={picks?.[String(i)]} />}
           </button>
         );
@@ -107,7 +107,7 @@ function TrueFalse({ sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "s
 }
 
 function NumberPad({ unit, onAnswer }: { unit: Bi | null; onAnswer: (answer: Answer) => void }) {
-  const { t, say } = useLang();
+  const { t, sayQ: say } = useLang();
   const [digits, setDigits] = useState("");
   const press = (d: string) => {
     play("tap");
@@ -140,7 +140,7 @@ function NumberPad({ unit, onAnswer }: { unit: Bi | null; onAnswer: (answer: Ans
 }
 
 function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: Answer) => void }) {
-  const { t, say } = useLang();
+  const { t, sayQ: say, qattrs } = useLang();
   const items = q.items ?? [];
   const [seq, setSeq] = useState<number[]>([]);
   const tap = (i: number) => {
@@ -154,7 +154,9 @@ function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: An
         {items.map((item, i) => (
           <button key={i} type="button" className="btn order-item" aria-pressed={seq.includes(i)} onClick={() => tap(i)}>
             <span className="order-rank">{seq.includes(i) ? seq.indexOf(i) + 1 : ""}</span>
-            <span className="min-w-0 flex-1">{say(item)}</span>
+            <span className="min-w-0 flex-1" {...qattrs}>
+              {say(item)}
+            </span>
           </button>
         ))}
       </div>
@@ -172,14 +174,16 @@ function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: An
 
 /** An order that has been sent: as chosen, and at the reveal which places were right. */
 function OrderGiven({ q, sol, mine }: { q: PublicQuestion; sol: Solution | null; mine: number[] }) {
-  const { say } = useLang();
+  const { sayQ: say, qattrs } = useLang();
   const right = sol ? (sol.right as number[]) : null;
   return (
     <ol className="order-list">
       {mine.map((seat, rank) => (
         <li key={seat} className={`btn order-item ${right ? (right[rank] === seat ? "opt-right" : "opt-wrong") : "opt-mine"}`}>
           <span className="order-rank">{rank + 1}</span>
-          <span className="min-w-0 flex-1">{say(q.items?.[seat])}</span>
+          <span className="min-w-0 flex-1" {...qattrs}>
+            {say(q.items?.[seat])}
+          </span>
         </li>
       ))}
     </ol>
@@ -187,7 +191,7 @@ function OrderGiven({ q, sol, mine }: { q: PublicQuestion; sol: Solution | null;
 }
 
 function Guesses({ guesses, unit }: { guesses: Guess[]; unit: Bi | null }) {
-  const { say } = useLang();
+  const { sayQ: say } = useLang();
   const sorted = [...guesses].sort((a, b) => (a.rank ?? 99) - (b.rank ?? 99));
   // Room for five: the closest, and always your own.
   const top = sorted.slice(0, 5);
@@ -211,7 +215,7 @@ function Guesses({ guesses, unit }: { guesses: Guess[]; unit: Bi | null }) {
 }
 
 export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, readOnly }: DockProps) {
-  const { t, say } = useLang();
+  const { t, sayQ: say } = useLang();
   const options = isOptionType(q.type);
 
   let controls: React.ReactNode = null;

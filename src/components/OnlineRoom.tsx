@@ -17,9 +17,9 @@ import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } fr
 import { Close } from "./Icons";
 import { Avatar, Confetti, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName } from "./Parts";
 import { useLang } from "./Providers";
-import { SettingsForm } from "./SettingsForm";
+import { SettingsForm, SettingsSummary } from "./SettingsForm";
 import { Invite, useShareLink } from "./ShareQr";
-import { SoundToggle, TopBar } from "./TopBar";
+import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
 import { useRoom, type Seat } from "./useRoom";
 
 type Status = "checking" | "missing" | "full" | "name" | "live" | "gone";
@@ -277,7 +277,13 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
             )}
           </section>
 
-          <SettingsForm value={view.settings} onChange={(patch: Partial<GameSettings>) => send("settings", patch)} disabled={!isHost} stock={view.stock} />
+          <QuestionLangPicker />
+
+          {isHost ? (
+            <SettingsForm value={view.settings} onChange={(patch: Partial<GameSettings>) => send("settings", patch)} stock={view.stock} />
+          ) : (
+            <SettingsSummary value={view.settings} stock={view.stock} />
+          )}
 
           {isHost ? (
             <button type="button" className="btn btn-mango btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={view.stock.total === 0} onClick={() => send("start")}>
@@ -492,7 +498,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   let status: React.ReactNode = null;
   if (revealed && me) {
     status = (
-      <p className="display text-2xl" aria-live="polite" data-mine>
+      <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
         <span className={me.delta > 0 ? "text-mint" : me.delta < 0 ? "text-tomato" : "opacity-70"} dir="ltr">
           {me.delta > 0 ? `+${me.delta}` : me.delta < 0 ? me.delta : me.correct === null && q?.mode === "all" ? t.noAnswer : ""}
         </span>
@@ -556,6 +562,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
           <button type="button" className="btn btn-ghost btn-small display tracking-widest" dir="ltr" aria-label={`${t.invite} ${code}`} onClick={() => setMenu(true)}>
             {code}
           </button>
+          <QuestionLangToggle />
           <SoundToggle />
         </div>
       </header>

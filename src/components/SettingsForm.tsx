@@ -1,7 +1,7 @@
 "use client";
 
-import { fill, LENGTH_TEXT, MIX_TEXT, TYPE_TEXT } from "@/lib/strings";
-import { CATEGORIES, LENGTH_IDS, LENGTHS, MIX_IDS, QTYPES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
+import { fill, MIX_TEXT, questionsLabel, TYPE_TEXT } from "@/lib/strings";
+import { CATEGORIES, categoryOf, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
 import { useLang } from "./Providers";
 
 interface Props {
@@ -59,16 +59,21 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
       {!local && (
         <fieldset disabled={disabled}>
           <legend className="display mb-2 text-xl">{t.lengthTitle}</legend>
-          <div className="grid gap-2 sm:grid-cols-3" role="radiogroup" aria-label={t.lengthTitle}>
-            {LENGTH_IDS.map((id) => {
-              const length = LENGTHS[id];
-              return (
-                <button key={id} type="button" role="radio" aria-checked={value.length === id} className="choice" onClick={() => onChange({ length: id })}>
-                  <span className="display block text-2xl">{LENGTH_TEXT[lang][id]}</span>
-                  <span className="block text-xs opacity-80">{fill(t.lengthHint, { rounds: length.rounds, n: length.rounds * length.per, m: length.minutes })}</span>
-                </button>
-              );
-            })}
+          <div className="grid grid-cols-4 gap-2" role="radiogroup" aria-label={t.lengthTitle}>
+            {QUESTION_CHOICES.map((n) => (
+              <button
+                key={n}
+                type="button"
+                role="radio"
+                aria-checked={value.questions === n}
+                aria-label={questionsLabel(n, lang)}
+                className="choice !px-2 text-center"
+                onClick={() => onChange({ questions: n })}
+              >
+                <span className="display block text-3xl">{n}</span>
+                <span className="block text-xs leading-tight opacity-80">{fill(t.lengthHint, { m: minutesFor(n) })}</span>
+              </button>
+            ))}
           </div>
         </fieldset>
       )}
@@ -154,12 +159,61 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
         </fieldset>
       )}
 
-      {stock && (
-        <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${stock.total === 0 ? "bg-tomato text-ink" : "bg-plum"}`} role="status" data-stock={`${stock.fresh}/${stock.total}`}>
-          {stock.total === 0 ? t.stockNone : fill(t.stockLine, { fresh: stock.fresh.toLocaleString("en-US"), total: stock.total.toLocaleString("en-US") })}
-          {stock.total > 0 && stock.fresh === 0 && <span className="block opacity-80">{t.stockDry}</span>}
-        </p>
-      )}
+      {stock && <StockLine stock={stock} />}
     </div>
+  );
+}
+
+/** How many questions fit the settings, and how many of them this crew has not seen. */
+function StockLine({ stock }: { stock: { total: number; fresh: number } }) {
+  const { t } = useLang();
+  return (
+    <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${stock.total === 0 ? "bg-tomato text-ink" : "bg-plum"}`} role="status" data-stock={`${stock.fresh}/${stock.total}`}>
+      {stock.total === 0 ? t.stockNone : fill(t.stockLine, { fresh: stock.fresh.toLocaleString("en-US"), total: stock.total.toLocaleString("en-US") })}
+      {stock.total > 0 && stock.fresh === 0 && <span className="block opacity-80">{t.stockDry}</span>}
+    </p>
+  );
+}
+
+/** What the host has chosen, for everyone else: a few lines instead of a form they cannot touch. */
+export function SettingsSummary({ value, stock }: { value: GameSettings; stock?: { total: number; fresh: number } | null }) {
+  const { lang, t, say } = useLang();
+  const names = (list: string[]) => (list.length <= 3 ? list.join(lang === "ar" ? "، " : ", ") : null);
+  const topics = value.cats.length === 0 ? `${t.catsTitle}: ${t.allCats}` : (names(value.cats.map((c) => say(categoryOf(c)))) ?? fill(t.summaryTopics, { n: value.cats.length }));
+  const kinds = value.types.length === 0 ? null : (names(value.types.map((k) => TYPE_TEXT[lang][k].name)) ?? fill(t.summaryTypes, { n: value.types.length }));
+  const lines = [
+    questionsLabel(value.questions, lang),
+    value.teams ? fill(t.teamsN, { n: value.teams }) : t.teamsNone,
+    MIX_TEXT[lang][value.mix].name,
+    fill(t.secondsValue, { n: value.seconds }),
+    topics,
+    ...(kinds ? [kinds] : []),
+  ];
+  const twists = [
+    [value.speed, t.twistSpeed],
+    [value.joker, t.twistJoker],
+    [value.pick, t.twistPick],
+    [value.wager, t.twistWager],
+  ] as const;
+  return (
+    <section className="flex flex-col gap-3" aria-label={t.summaryTitle} data-summary>
+      <h2 className="display text-xl">{t.summaryTitle}</h2>
+      <ul className="flex flex-wrap gap-2">
+        {lines.map((line) => (
+          <li key={line} className="chip !min-h-9 !text-sm">
+            {line}
+          </li>
+        ))}
+      </ul>
+      <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
+        {twists.map(([on, name]) => (
+          <li key={name} className={on ? "" : "line-through opacity-45"}>
+            {on ? "✓ " : ""}
+            {name}
+          </li>
+        ))}
+      </ul>
+      {stock && <StockLine stock={stock} />}
+    </section>
   );
 }

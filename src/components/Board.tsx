@@ -5,6 +5,7 @@
 // games all draw it the same way. The controls live below it, in <Dock>.
 
 import { useState } from "react";
+import { localValue } from "@/lib/engine";
 import { TYPE_TEXT } from "@/lib/strings";
 import type { PublicQuestion, Solution } from "@/lib/types";
 import { CategoryTag, Clock } from "./Parts";
@@ -39,7 +40,7 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
   }
   const fx = !clear && timing && q.fx ? `fx-${q.fx} ${clock?.frozen ? "fx-frozen" : ""}` : "";
   return (
-    <div className="pic">
+    <div className={`pic ${q.whole ? "pic-whole" : ""}`}>
       <img
         className={fx}
         style={timing ? ({ "--dur": `${timing.dur}ms`, "--skip": `-${timing.skip}ms` } as React.CSSProperties) : undefined}
@@ -54,8 +55,8 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
 }
 
 export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
-  const { lang, t, say } = useLang();
-  const text = say(q.text);
+  const { lang, t, ql, sayQ, qattrs } = useLang();
+  const text = sayQ(q.text);
   const size = text.length > 105 ? "qtext-small" : text.length > 60 ? "qtext-long" : "";
   const stampText = { right: t.right, wrong: t.wrong, none: t.timeUp, closest: t.closest, far: t.notClosest, almost: t.almost };
 
@@ -65,11 +66,11 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
     body = (
       <>
         <h2 className="qtext text-mango">{t.whoTitle}</h2>
-        <ol className="clues">
+        <ol className="clues" {...qattrs}>
           {Array.from({ length: q.clueCount }, (_, i) => (
             <li key={i} className={`clue ${i < shown.length ? "" : "clue-wait"}`}>
               <span className="clue-num">{i + 1}</span>
-              <span>{i < shown.length ? say(shown[i]) : "…"}</span>
+              <span>{i < shown.length ? sayQ(shown[i]) : "…"}</span>
             </li>
           ))}
         </ol>
@@ -80,15 +81,15 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
     const order = sol.right as number[];
     body = (
       <>
-        <p className={`qtext qtext-small`}>{text}</p>
-        <ol className="ranked">
+        <p className="qtext qtext-small" {...qattrs}>
+          {text}
+        </p>
+        <ol className="ranked" {...qattrs}>
           {order.map((seat, rank) => (
             <li key={seat}>
               <span className="clue-num">{rank + 1}</span>
-              <span className="min-w-0 flex-1">{say(q.items?.[seat])}</span>
-              <span className="display text-xl text-mint" dir="ltr">
-                {sol.values?.[seat]}
-              </span>
+              <span className="min-w-0 flex-1">{sayQ(q.items?.[seat])}</span>
+              <span className="display text-xl whitespace-nowrap text-mint">{localValue(sol.values?.[seat] ?? "", ql)}</span>
             </li>
           ))}
         </ol>
@@ -106,20 +107,24 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
           </p>
         )}
         {q.type !== "pic" && q.type !== "emoji" && <p className="qask">{TYPE_TEXT[lang][q.type].ask}</p>}
-        <h2 className={`qtext ${q.type === "pic" || q.type === "emoji" ? "qtext-small" : size}`}>
+        <h2 className={`qtext ${q.type === "pic" || q.type === "emoji" ? "qtext-small" : size}`} {...qattrs}>
           {parts.map((part, i) => (
             <span key={i}>
-              {i > 0 && (sol ? <span className="text-mint"> {say(sol.text)} </span> : <span className="text-mango"> ــــــ </span>)}
+              {i > 0 && (sol ? <span className="text-mint"> {sayQ(sol.text)} </span> : <span className="text-mango"> ــــــ </span>)}
               {part}
             </span>
           ))}
         </h2>
-        {q.type === "num" && q.unit && !sol && <p className="tag">{say(q.unit)}</p>}
+        {q.type === "num" && q.unit && !sol && (
+          <p className="tag" {...qattrs}>
+            {sayQ(q.unit)}
+          </p>
+        )}
         {q.type === "order" && big && (
-          <ul className="ranked">
+          <ul className="ranked" {...qattrs}>
             {q.items?.map((item, i) => (
               <li key={i}>
-                <span className="min-w-0 flex-1 text-center">{say(item)}</span>
+                <span className="min-w-0 flex-1 text-center">{sayQ(item)}</span>
               </li>
             ))}
           </ul>
@@ -160,10 +165,16 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
           {q.type !== "order" && (
             <>
               <small>{t.theAnswer}</small>
-              <b className="answer-text">{say(sol.text)}</b>
+              <b className="answer-text" {...qattrs}>
+                {sayQ(sol.text)}
+              </b>
             </>
           )}
-          {sol.note && <p className="answer-note">{say(sol.note)}</p>}
+          {sol.note && (
+            <p className="answer-note" {...qattrs}>
+              {sayQ(sol.note)}
+            </p>
+          )}
         </div>
       )}
 

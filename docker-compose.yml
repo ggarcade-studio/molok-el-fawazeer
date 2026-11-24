@@ -1,0 +1,21 @@
+# docker compose up -d --build
+#
+# Then open http://<server>:3000. For a public server, put it behind HTTPS
+# (see "Put it on a server" in the README) and set a password:
+#   MOLOK_PASSWORD=something docker compose up -d --build
+
+services:
+  fawazeer:
+    build: .
+    image: molok-el-fawazeer
+    ports:
+      - "3000:3000"
+    environment:
+      # Empty means no password. Anyone who has the address can then play.
+      MOLOK_PASSWORD: ${MOLOK_PASSWORD:-}
+    volumes:
+      - fawazeer-data:/data
+    restart: unless-stopped
+
+volumes:
+  fawazeer-data:

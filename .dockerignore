@@ -1,0 +1,14 @@
+# Built inside the image, or not needed to run the game.
+node_modules
+.next
+.git
+data
+demo
+dev
+tests
+questions
+scripts/.cache
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.claude

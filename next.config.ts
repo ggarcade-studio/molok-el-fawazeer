@@ -9,6 +9,10 @@ const lanAddresses = Object.values(networkInterfaces())
   .map((net) => net!.address);
 
 const nextConfig: NextConfig = {
+  // The Docker image runs Next's minimal standalone server (see Dockerfile).
+  output: process.env.MOLOK_STANDALONE ? "standalone" : undefined,
+  // What the server remembers lives in data/ at run time; it is never part of a build.
+  outputFileTracingExcludes: { "*": ["./data/**/*"] },
   cacheComponents: true,
   partialPrefetching: true,
   // The dev badge would sit on top of the game's own buttons on a phone.

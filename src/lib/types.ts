@@ -55,6 +55,8 @@ export interface Question {
   clues?: Bi[];
   emoji?: string;
   img?: string;
+  /** Picture questions: what is in the photo (singer, city, flag…). */
+  kind?: string;
   src: { wiki: string; title: string; rev?: number }[];
   at?: string;
 }
@@ -68,13 +70,13 @@ export type Answer = number | boolean | number[];
 export type Format = "all" | "buzz";
 export const FORMATS: Format[] = ["all", "buzz"];
 
-export type GameLength = "quick" | "standard" | "long";
-export const LENGTHS: Record<GameLength, { rounds: number; per: number; minutes: number }> = {
-  quick: { rounds: 3, per: 5, minutes: 15 },
-  standard: { rounds: 5, per: 5, minutes: 25 },
-  long: { rounds: 7, per: 5, minutes: 40 },
-};
-export const LENGTH_IDS: GameLength[] = ["quick", "standard", "long"];
+/** Every round is five questions on one topic. */
+export const ROUND_SIZE = 5;
+/** How many questions a game asks: two to eight rounds. */
+export const QUESTION_CHOICES = [10, 20, 30, 40];
+export const roundsOf = (questions: number) => Math.max(1, Math.round(questions / ROUND_SIZE));
+/** About how long a game of this many questions takes, in minutes. */
+export const minutesFor = (questions: number) => Math.round((questions * 1.15) / 5) * 5;
 
 /** How hard the questions run. Each is the difficulty of the five questions in a round, in order. */
 export type Mix = "easy" | "normal" | "hard";
@@ -87,7 +89,7 @@ export const MIX_IDS: Mix[] = ["easy", "normal", "hard"];
 
 export interface GameSettings {
   teams: number; // 0 = everyone for themselves, otherwise 2 to 4 teams
-  length: GameLength;
+  questions: number; // 10, 20, 30 or 40
   seconds: number; // for a four-option question; other types scale from it
   mix: Mix;
   cats: string[]; // empty = every category
@@ -100,7 +102,7 @@ export interface GameSettings {
 
 export const DEFAULT_SETTINGS: GameSettings = {
   teams: 0,
-  length: "standard",
+  questions: 20,
   seconds: 20,
   mix: "normal",
   cats: [],
@@ -147,6 +149,8 @@ export interface PublicQuestion {
   emoji: string | null;
   img: string | null;
   fx: "zoom" | "blur" | null;
+  /** Show the picture whole (a flag), not cropped to fill the frame. */
+  whole: boolean;
   unit: Bi | null;
   /** Points on offer right now. */
   points: number;

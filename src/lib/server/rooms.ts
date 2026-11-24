@@ -24,8 +24,9 @@ import {
   DEFAULT_SETTINGS,
   FORMATS,
   JOKERS_PER_GAME,
-  LENGTH_IDS,
-  LENGTHS,
+  QUESTION_CHOICES,
+  ROUND_SIZE,
+  roundsOf,
   MAX_PLAYERS,
   MIX_IDS,
   QTYPES,
@@ -34,7 +35,6 @@ import {
   TEAM_CHOICES,
   type Answer,
   type Format,
-  type GameLength,
   type GameSettings,
   type Mix,
   type Question,
@@ -145,6 +145,8 @@ interface Room {
   span: number;
   nextAt: number;
   hold: boolean;
+  /** Held because everyone left; lifts itself when someone comes back. */
+  emptyHold: boolean;
   pending: (() => void) | null; // what happens when the current pause ends
   timer: ReturnType<typeof setTimeout> | null;
   listeners: Map<Listener, string>; // listener → player or screen id
@@ -235,6 +237,7 @@ export function createRoom(input: { format?: unknown; crew?: unknown } = {}): st
     span: 0,
     nextAt: 0,
     hold: false,
+    emptyHold: false,
     pending: null,
     timer: null,
     listeners: new Map(),
@@ -357,9 +360,9 @@ function viewFor(room: Room, pid: string): RoomView {
     settings: room.settings,
     stock: room.stock,
     round: room.round,
-    rounds: LENGTHS[room.settings.length].rounds,
+    rounds: roundsOf(room.settings.questions),
     qIndex: Math.max(0, room.qIndex),
-    perRound: room.roundQs.length || LENGTHS[room.settings.length].per,
+    perRound: room.roundQs.length || ROUND_SIZE,
     cat: room.cat,
     pick: room.phase === "pick" ? room.pick : null,
     q,
@@ -412,6 +415,13 @@ export function subscribe(code: string, pid: string, token: string, listener: Li
   room.listeners.set(listener, pid);
   room.touchedAt = Date.now();
   if (player) player.streams++;
+  // Someone is back in a room that stopped because everyone had gone.
+  if (player && room.emptyHold && room.pending) {
+    room.emptyHold = false;
+    room.hold = false;
+    room.nextAt = Date.now() + 1500;
+    setTimer(room, 1500, () => goOn(room));
+  }
   listener({ type: "state", state: viewFor(room, pid) });
   if (player) broadcast(room);
 
@@ -464,12 +474,28 @@ function pause(room: Room, ms: number, then: () => void) {
   };
   room.nextAt = Date.now() + ms;
   if (room.hold) clearTimer(room);
-  else setTimer(room, ms, () => room.pending?.());
+  else setTimer(room, ms, () => goOn(room));
+}
+
+/**
+ * The end of a pause: carry on, unless everyone has gone. A room nobody is
+ * in waits, rather than asking questions to an empty table and using up the
+ * crew's unseen ones; it picks up again when someone comes back.
+ */
+function goOn(room: Room) {
+  if (!room.pending) return;
+  if (!present_(room).length) {
+    room.hold = true;
+    room.emptyHold = true;
+    broadcast(room);
+    return;
+  }
+  room.pending();
 }
 
 // ---- the game loop ----
 
-const lastRound = (room: Room) => room.round >= LENGTHS[room.settings.length].rounds - 1;
+const lastRound = (room: Room) => room.round >= roundsOf(room.settings.questions) - 1;
 
 function startGame(room: Room) {
   room.game++;
@@ -516,7 +542,7 @@ function lastPlace(room: Room): Player | null {
 }
 
 function beginRound(room: Room) {
-  const per = LENGTHS[room.settings.length].per;
+  const per = ROUND_SIZE;
   const choices = offerCategories(library(), { cats: room.settings.cats, types: room.settings.types, played: room.played, seen: seenBy(room), used: room.used, count: 3, per });
   if (!choices.length) return finish(room);
   const picker = room.settings.pick && room.round > 0 && choices.length > 1 && room.players.size > 1 ? lastPlace(room) : null;
@@ -533,7 +559,7 @@ function beginRound(room: Room) {
 }
 
 function openRound(room: Room, cat: string) {
-  const per = LENGTHS[room.settings.length].per;
+  const per = ROUND_SIZE;
   room.pick = null;
   room.roundQs = pickRound(library(), {
     cat,
@@ -706,7 +732,8 @@ function reveal(room: Room) {
     }
   }
 
-  markSeen(room.crew, [q.id]);
+  // A question nobody was there for has not been seen.
+  if (present_(room).length || [...room.players.values()].some((p) => p.answer !== null)) markSeen(room.crew, [q.id]);
   room.sol = solve(live.s);
   room.phase = "reveal";
   pause(room, REVEAL_MS, () => nextQuestion(room));
@@ -795,7 +822,7 @@ function buzzAnswered(room: Room, player: Player, answer: Answer) {
 function applySettings(room: Room, input: Record<string, unknown>) {
   const next = { ...room.settings };
   if (TEAM_CHOICES.includes(input.teams as number)) next.teams = input.teams as number;
-  if (LENGTH_IDS.includes(input.length as GameLength)) next.length = input.length as GameLength;
+  if (QUESTION_CHOICES.includes(input.questions as number)) next.questions = input.questions as number;
   if (SECOND_CHOICES.includes(input.seconds as number)) next.seconds = input.seconds as number;
   if (MIX_IDS.includes(input.mix as Mix)) next.mix = input.mix as Mix;
   if (Array.isArray(input.cats)) {
@@ -899,10 +926,11 @@ export function act(code: string, body: Record<string, unknown>) {
       if (!isHost) throw new RoomError("forbidden", 403);
       if (!room.pending) return;
       room.hold = !room.hold;
+      room.emptyHold = false;
       if (room.hold) clearTimer(room);
       else {
         room.nextAt = now + 1500;
-        setTimer(room, 1500, () => room.pending?.());
+        setTimer(room, 1500, () => goOn(room));
       }
       break;
     }

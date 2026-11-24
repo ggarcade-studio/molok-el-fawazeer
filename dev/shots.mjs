@@ -97,7 +97,7 @@ try {
     await page.locator("[data-format]").waitFor();
     const others = await bots(code, lang === "ar" ? ["مختار", "سلمى", "كريم"] : ["Mokhtar", "Salma", "Karim"]);
     const seat = JSON.parse(await page.evaluate((c) => localStorage.getItem(`molok-fawazeer:room:${c}`), code));
-    await act(code, seat, "settings", { types, pick: false, wager: false, length: "quick", seconds: 30, ...settings });
+    await act(code, seat, "settings", { types, pick: false, wager: false, questions: 10, seconds: 30, ...settings });
     return { code, page, others, seat };
   }
   const start = async (g) => {

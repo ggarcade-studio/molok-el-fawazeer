@@ -314,6 +314,101 @@ for (const [group, members] of groups) {
   });
 }
 
+// ---- 6. flags: every UN member state, and Palestine, straight from Wikidata ----
+
+const flagData = load("flags.json");
+if (!flagData.rows) {
+  console.log("  Wikidata: the flags of the world");
+  flagData.rows = await sparql(`
+    SELECT ?c ?flag ?en ?ar ?links (GROUP_CONCAT(DISTINCT ?cont; separator=" ") AS ?conts) ?arab WHERE {
+      { ?c wdt:P463 wd:Q1065 } UNION { VALUES ?c { wd:Q219060 } }
+      FILTER NOT EXISTS { ?c wdt:P576 ?gone }
+      ?c wdt:P41 ?flag; wikibase:sitelinks ?links.
+      ?enArticle schema:about ?c; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?en.
+      ?arArticle schema:about ?c; schema:isPartOf <https://ar.wikipedia.org/>; schema:name ?ar.
+      OPTIONAL { ?c wdt:P30 ?cont }
+      BIND(EXISTS { ?c wdt:P463 wd:Q7172 } AS ?arab)
+    } GROUP BY ?c ?flag ?en ?ar ?links ?arab`);
+  save("flags.json", flagData);
+}
+
+// Article titles that read oddly as an answer.
+const COUNTRY_NAMES = {
+  "Kingdom of the Netherlands": { en: "Netherlands", ar: "هولندا" },
+  "Republic of Ireland": { en: "Ireland", ar: "أيرلندا" },
+  "Danish Realm": { en: "Denmark", ar: "الدنمارك" },
+  "State of Palestine": { en: "Palestine", ar: "فلسطين" },
+  Palestine: { en: "Palestine", ar: "فلسطين" },
+};
+// Wikidata still lists the seat Taiwan held until 1971; the rule here is today's members.
+const NOT_MEMBERS = new Set(["Q865"]);
+const countries = new Map();
+for (const row of flagData.rows) {
+  const qid = row.c.value.split("/").pop();
+  if (NOT_MEMBERS.has(qid)) continue;
+  const file = decodeURIComponent(row.flag.value.split("/Special:FilePath/")[1] ?? "").replace(/_/g, " ");
+  const bare = (title) => title.replace(/\s*\([^)]*\)$/, "");
+  const named = COUNTRY_NAMES[row.en.value] ?? { en: bare(row.en.value), ar: bare(row.ar.value) };
+  const entry = countries.get(qid) ?? { qid, files: new Set(), ...named, links: Number(row.links.value), conts: new Set((row.conts?.value ?? "").split(" ").filter(Boolean).map((u) => u.split("/").pop())), arab: row.arab.value === "true" };
+  entry.files.add(file);
+  countries.set(qid, entry);
+}
+// A country with two current flags on Wikidata is left out: which one would be "it"?
+const oneFlag = [...countries.values()].filter((c) => {
+  if (c.files.size === 1) return c.en.length <= LIMITS.option && c.ar.length <= LIMITS.option;
+  console.log(`  no flag question for ${c.en}: Wikidata lists ${c.files.size} flags`);
+  return false;
+});
+// Two entries sharing a flag (a kingdom and its main country): keep the better known.
+const byFlag = new Map();
+for (const c of oneFlag) {
+  c.file = [...c.files][0];
+  const other = byFlag.get(c.file);
+  if (!other || c.links > other.links) byFlag.set(c.file, c);
+}
+const flags = [...byFlag.values()].sort((a, b) => b.links - a.links);
+// Near copies are never offered side by side: that would be a trick, not a question.
+const TWINS = [
+  ["Chad", "Romania"],
+  ["Indonesia", "Monaco"],
+  ["Luxembourg", "Netherlands"],
+  ["Ireland", "Ivory Coast"],
+  ["Jordan", "Palestine"],
+  ["Australia", "New Zealand"],
+];
+const twins = (a, b) => TWINS.some(([x, y]) => (a.en === x && b.en === y) || (a.en === y && b.en === x));
+const neighbours = (a, b) => (a.arab && b.arab) || (!a.arab && !b.arab && [...a.conts].some((c) => b.conts.has(c)));
+
+flags.forEach((country, rank) => {
+  const share = rank / flags.length;
+  const d = share < 0.35 ? 1 : share < 0.7 ? 2 : 3;
+  // Wrong answers: from the same part of the world (Arab flags against Arab flags), close in fame.
+  const near = flags
+    .map((other, at) => ({ other, gap: Math.abs(at - rank) }))
+    .filter(({ other }) => other !== country && neighbours(country, other) && !twins(country, other))
+    .sort((a, b) => a.gap - b.gap)
+    .slice(0, 12)
+    .sort((a, b) => dice(country.qid + a.other.qid) - dice(country.qid + b.other.qid));
+  if (near.length < 3) return console.log(`  no flag question for ${country.en}: too few neighbours to choose from`);
+  const q = {
+    id: `pictures-flag-${country.en.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`,
+    cat: "w-flags",
+    d,
+    type: "pic",
+    kind: "flag",
+    img: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(country.file.replace(/ /g, "_"))}?width=500`,
+    q: { ar: "علم أنهي دولة ده؟", en: "Which country's flag is this?" },
+    a: { ar: country.ar, en: country.en },
+    x: near.slice(0, 3).map(({ other }) => ({ ar: other.ar, en: other.en })),
+    src: [{ wiki: "wd", title: country.qid }],
+  };
+  const problems = validateQuestion(q, "pictures");
+  if (problems.length) return console.log(`  left out ${q.id}: ${problems[0]}`);
+  questions.push(q);
+  checked[q.id] = { h: hashQuestion(q), at: today, src: [{ wiki: "wd", title: country.qid, rev: 0, snip: `flag image (P41) = ${country.file}` }] };
+  table["flag"] = (table["flag"] ?? 0) + 1;
+});
+
 questions.sort((a, b) => (a.id < b.id ? -1 : 1));
 writeFileSync(path.join(PACKS_DIR, "pictures.json"), JSON.stringify({ pack: "pictures", about: "Built by scripts/build-pictures.mjs from scripts/data/topics.json and Wikidata. Do not edit by hand.", questions }, null, 1) + "\n");
 mkdirSync(CHECKED_DIR, { recursive: true });

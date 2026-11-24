@@ -40,6 +40,23 @@ export function seeded(seed: number): Rand {
 
 export const formatNumber = (n: number) => Math.round(n).toLocaleString("en-US");
 
+const MONTHS_AR: Record<string, string> = { jan: "يناير", feb: "فبراير", mar: "مارس", apr: "أبريل", may: "مايو", jun: "يونيو", jul: "يوليو", aug: "أغسطس", sep: "سبتمبر", oct: "أكتوبر", nov: "نوفمبر", dec: "ديسمبر" };
+
+/** A value from a "put in order" reveal ("~2686 BC", "7 Jan", "4,806 m") for an Arabic reader. */
+export function localValue(value: string, lang: "ar" | "en"): string {
+  if (lang === "en") return value;
+  return value
+    .replace(/\bc\.\s*/g, "حوالي ")
+    .replace(/~\s*/g, "حوالي ")
+    .replace(/\bAD\s*(\d[\d,]*)/g, "$1 م")
+    .replace(/\bBC\b/g, "ق.م")
+    .replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\b/g, (month) => MONTHS_AR[month.slice(0, 3).toLowerCase()])
+    .replace(/km²/g, "كم²")
+    .replace(/(\d)\s*kg\b/g, "$1 كجم")
+    .replace(/(\d)\s*g\b/g, "$1 جم")
+    .replace(/(\d)\s*m\b/g, "$1 متر");
+}
+
 // ---------- laying a question out ----------
 
 /** A question with its options (or items) shuffled and the right answer's place remembered. */
@@ -129,6 +146,7 @@ export function present(
     emoji: q.emoji ?? null,
     img: o.img ?? null,
     fx: o.fx ?? null,
+    whole: q.kind === "flag",
     unit: q.unit ?? null,
     points: q.type === "who" ? WHO_POINTS[Math.min(clue, WHO_POINTS.length - 1)] : basePoints(q.type),
     wager: o.wager ?? false,
@@ -302,7 +320,11 @@ export function pickRound(pool: readonly Question[], o: PickOptions): Question[]
     // Nearest first: the round's category, then any allowed category, then anything at all.
     const scopes = [pool.filter((q) => fits(q) && (o.cat === null ? inCats(q) : q.cat === o.cat)), pool.filter((q) => fits(q) && inCats(q)), pool.filter(fits), pool.filter(allowed)];
     let choice: Question | null = null;
-    for (const scope of scopes) {
+    // An unseen question from another allowed topic beats a repeat from the
+    // round's own: nothing comes back while anything that fits is unseen. (The
+    // last two scopes ignore the chosen topics, so they are only a last resort.)
+    const freshScope = scopes.slice(0, 2).findIndex((scope) => scope.some((q) => !o.seen.has(q.id)));
+    for (const scope of freshScope >= 0 ? [scopes[freshScope]] : scopes) {
       if (!scope.length) continue;
       const fresh = scope.filter((q) => !o.seen.has(q.id));
       const tiers = [fresh.filter((q) => q.d === want), fresh.filter((q) => Math.abs(q.d - want) === 1), fresh];

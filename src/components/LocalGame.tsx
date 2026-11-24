@@ -17,9 +17,9 @@ import { Close } from "./Icons";
 import { Avatar, Confetti, Standings } from "./Parts";
 import { useLang } from "./Providers";
 import { SettingsForm } from "./SettingsForm";
-import { SoundToggle, TopBar } from "./TopBar";
+import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
 
-const TURN_CHOICES = [3, 5, 7, 10];
+const TURN_CHOICES = [10, 20, 30, 40];
 
 interface LocalPlayer {
   name: string;
@@ -45,7 +45,7 @@ export function LocalGame() {
   const { lang, t } = useLang();
   const [stage_, setStage] = useState<"setup" | "dealing" | "play" | "over">("setup");
   const [settings, setSettings] = useState<GameSettings>(DEFAULT_SETTINGS);
-  const [turns, setTurns] = useState(5);
+  const [turns, setTurns] = useState(10);
   const [names, setNames] = useState<string[]>(() => {
     try {
       const saved = JSON.parse(readStored("party-names") ?? "null");
@@ -152,6 +152,7 @@ export function LocalGame() {
             </div>
           </fieldset>
 
+          <QuestionLangPicker />
           <SettingsForm value={settings} onChange={(patch) => setSettings({ ...settings, ...patch })} local />
           <CrewPicker {...crew} />
 
@@ -231,7 +232,10 @@ export function LocalGame() {
         <p className="text-sm font-bold" data-progress>
           {fill(t.turnOf, { i: Math.floor(game.index / game.players.length) + 1, n: game.questions.length / game.players.length })}
         </p>
-        <SoundToggle />
+        <div className="flex items-center gap-2">
+          <QuestionLangToggle />
+          <SoundToggle />
+        </div>
       </header>
 
       <ul className="flex gap-2 overflow-x-auto pb-1">
@@ -260,7 +264,7 @@ export function LocalGame() {
       <footer className="flex flex-col gap-1 pb-1.5">
         <div className="flex min-h-11 items-center justify-between gap-3">
           {revealed && (
-            <p className="display text-2xl" aria-live="polite" data-mine>
+            <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
               <span className={game.delta > 0 ? "text-mint" : "opacity-70"} dir="ltr">
                 {game.delta > 0 ? `+${game.delta}` : "0"}
               </span>

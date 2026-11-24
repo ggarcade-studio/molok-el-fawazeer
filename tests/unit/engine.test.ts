@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   answerText,
+  localValue,
   basePoints,
   judge,
   maxBet,
@@ -295,6 +296,31 @@ describe("choosing what to ask", () => {
     expect(stockOf(pool(), [], [], new Map())).toEqual({ total, fresh: total });
     const film = stockOf(pool(), ["a-film"], ["mc"], new Map([[one("mc").id, 1]]));
     expect(film).toEqual({ total: 6, fresh: 5 });
+  });
+});
+
+describe("the values shown at an ordering reveal", () => {
+  it("read naturally in Arabic and stay as written in English", () => {
+    expect(localValue("~2686 BC", "ar")).toBe("حوالي 2686 ق.م");
+    expect(localValue("AD 80", "ar")).toBe("80 م");
+    expect(localValue("c. 1455", "ar")).toBe("حوالي 1455");
+    expect(localValue("7 Jan", "ar")).toBe("7 يناير");
+    expect(localValue("Aug–Sept", "ar")).toBe("أغسطس–سبتمبر");
+    expect(localValue("May–June", "ar")).toBe("مايو–يونيو");
+    expect(localValue("4,806 m", "ar")).toBe("4,806 متر");
+    expect(localValue("7.26 kg", "ar")).toBe("7.26 كجم");
+    expect(localValue("800 g", "ar")).toBe("800 جم");
+    expect(localValue("119,099 km²", "ar")).toBe("119,099 كم²");
+    expect(localValue("1998", "ar")).toBe("1998");
+    expect(localValue("~2686 BC", "en")).toBe("~2686 BC");
+  });
+});
+
+describe("flags", () => {
+  it("are shown whole, and photos fill the frame", () => {
+    const flag = present(stage({ ...one("pic"), kind: "flag" }), { key: "k", mode: "all", showOptions: true, img: "/api/img/x" });
+    const photo = present(stage({ ...one("pic"), kind: "singer" }), { key: "k", mode: "all", showOptions: true, img: "/api/img/x" });
+    expect([flag.whole, photo.whole]).toEqual([true, false]);
   });
 });
 
