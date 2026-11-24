@@ -99,3 +99,29 @@ Wikipedia allows anonymous scripts about 10 requests a minute, so the scripts ma
 5. `npm run questions:build`, then `npm test` (the library tests read the built file).
 
 A new category is one more line in `src/data/categories.json`.
+
+## Packs still to write
+
+Each category has one pack so far. A second pack on a different theme avoids repeating the first:
+
+| Pack | Theme |
+|---|---|
+| `a-football-2` | Egypt's national team, the Africa Cup of Nations, Arab players abroad, Arab national teams |
+| `a-film-2` | Egyptian cinema from the 1990s to today, the comedies, cinema from other Arab countries |
+| `a-tv-2` | Stage plays, TV shows, cartoons, Ramadan fawazeer, Syrian and Gulf series |
+| `a-music-2` | The 1980s to today: Amr Diab, Mohamed Mounir, Nancy Ajram, Kadim Al Sahir, mahraganat |
+| `a-food-2` | The cuisines of the Levant, the Gulf and the Maghreb |
+| `a-history-2` | Islamic and modern Egyptian and Arab history: Muhammad Ali, the Suez Canal, 1919, 1952, 1973 |
+| `a-geo-2` | The Arab world: capitals, rivers, landmarks, currencies |
+| `a-proverbs-2` | Classical Arabic sayings, idioms, where Egyptian words come from |
+| `a-life-2` | Arab literature and language, Nobel winners, universities and institutions |
+| `w-football-2` | Clubs and leagues, the Champions League, the Ballon d'Or, famous transfers |
+| `w-sport-2` | Basketball, Formula One, boxing and martial arts, cricket, golf |
+| `w-film-2` | Franchises and animation: Marvel, Star Wars, Harry Potter, Disney, Pixar, James Bond |
+| `w-tv-2` | Cartoons, anime, game shows and reality TV |
+| `w-music-2` | Instruments, genres, musicals, film music |
+| `w-games-2` | Board and card games, chess, the internet, phones |
+| `w-science-2` | Medicine, the weather, maths, famous experiments |
+| `w-history-2` | The twentieth century in detail |
+| `w-geo-2` | Rivers, mountains, seas, deserts and landmarks |
+| `w-general-2` | Literature, art, mythology, world brands |

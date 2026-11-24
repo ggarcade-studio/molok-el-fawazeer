@@ -13,10 +13,11 @@
     "questions:build": "node scripts/build-library.mjs",
     "bots": "node dev/bot.mjs",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "node tests/e2e/run.mjs",
-    "test:all": "vitest run && node tests/e2e/run.mjs"
+    "test:all": "vitest run && node tests/e2e/run.mjs",
+    "shots": "node dev/shots.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
