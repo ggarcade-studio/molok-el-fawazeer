@@ -1,0 +1,40 @@
+{
+  "name": "molok-el-fawazeer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0",
+    "party": "next build && next start -H 0.0.0.0",
+    "questions:check": "node scripts/check-packs.mjs",
+    "questions:verify": "node scripts/verify-sources.mjs",
+    "questions:pictures": "node scripts/build-pictures.mjs",
+    "questions:build": "node scripts/build-library.mjs",
+    "bots": "node dev/bot.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "test:all": "vitest run && node tests/e2e/run.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "playwright-core": "^1.65.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.1"
+  }
+}

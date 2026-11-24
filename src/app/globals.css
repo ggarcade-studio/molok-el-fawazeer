@@ -1,0 +1,796 @@
+@import "tailwindcss";
+
+/*
+  ملوك التريند — look and feel
+
+  The game borrows from hand-painted Egyptian cinema posters: flat saturated
+  colour, heavy poster lettering (Lalezar), a sunburst behind the title and a
+  rubber stamp for the verdict. Royal purple is the house colour (ملوك = kings).
+
+  Colour has jobs, and each colour keeps to its own:
+    mango  = "higher", the main action, your own highlights
+    sky    = "lower"
+    mint   = a right answer        (only appears at the reveal)
+    tomato = a wrong answer, hearts (only appears at the reveal)
+*/
+
+@theme {
+  --color-night: #1c0f45;
+  --color-plum: #2a1670;
+  --color-royal: #3a21a3;
+  --color-iris: #6d54d9;
+  --color-mango: #ffc42e;
+  --color-mango-deep: #c98a00;
+  --color-sky: #62ccf2;
+  --color-sky-deep: #1f8fbd;
+  --color-mint: #45e0a0;
+  --color-tomato: #ff5646;
+  --color-milk: #fff6e0;
+  --color-milk-deep: #cdbf9c;
+  --color-ink: #170b38;
+
+  --font-display: var(--font-lalezar), "Arial Black", system-ui, sans-serif;
+  --font-sans: var(--font-alexandria), system-ui, "Segoe UI", Tahoma, sans-serif;
+
+  --animate-stamp: stamp-in 0.34s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+  --animate-rise: rise 0.4s ease-out both;
+  --animate-float: float-up 2.6s ease-out forwards;
+  --animate-pop: pop 0.28s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  --animate-shake: shake 0.4s ease-in-out;
+}
+
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: rotate(var(--tilt, -9deg)) scale(2.6);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(var(--tilt, -9deg)) scale(1);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.7);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1.1);
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-46vh) scale(1);
+  }
+}
+/* The film strip advances: cards come in from where the next card waits. */
+@keyframes advance-up {
+  from {
+    transform: translateY(104%);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes advance-side {
+  from {
+    transform: translateX(calc(104% * var(--dir, 1)));
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-7px);
+  }
+  40%,
+  80% {
+    transform: translateX(7px);
+  }
+}
+@keyframes confetti-fall {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--drift, 0), 108vh, 0) rotate(var(--spin, 540deg));
+    opacity: 1;
+  }
+}
+@keyframes pulse-ring {
+  50% {
+    box-shadow: 0 0 0 7px rgb(255 196 46 / 0.28);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    /* the title's sunburst is wider than the page; never let it scroll sideways */
+    overflow-x: clip;
+  }
+  html {
+    background: var(--color-night);
+    color: var(--color-milk);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+    line-height: 1.6;
+  }
+  main {
+    overflow-x: clip;
+  }
+  button,
+  a,
+  input {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+  main {
+    overflow-x: clip;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-milk);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--color-mango);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  /* Poster lettering. Lalezar sits tall, so it needs room above and below. */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: 0;
+  }
+
+  /* The sunburst behind the title, as on a film poster. */
+  .rays {
+    position: relative;
+    isolation: isolate;
+  }
+  .rays::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -30% -40%;
+    background: repeating-conic-gradient(from 4deg at 50% 46%, rgb(109 84 217 / 0.2) 0 5deg, transparent 5deg 10deg);
+    -webkit-mask-image: radial-gradient(closest-side, #000 10%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 10%, transparent 100%);
+    pointer-events: none;
+  }
+
+  /* Buzzer buttons: a solid face on a darker lip that sinks when pressed. */
+  .btn {
+    --face: var(--color-milk);
+    --lip: var(--color-milk-deep);
+    --text: var(--color-ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.55rem 1.3rem;
+    border-radius: 0.95rem;
+    background: var(--face);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.3;
+    text-align: center;
+    box-shadow: 0 5px 0 var(--lip);
+    transform: translateY(0);
+    transition:
+      transform 0.07s ease-out,
+      box-shadow 0.07s ease-out,
+      filter 0.15s;
+  }
+  .btn:hover:not(:disabled) {
+    filter: brightness(1.06);
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 var(--lip);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+  }
+  .btn-mango {
+    --face: var(--color-mango);
+    --lip: var(--color-mango-deep);
+  }
+  .btn-sky {
+    --face: var(--color-sky);
+    --lip: var(--color-sky-deep);
+  }
+  .btn-royal {
+    --face: var(--color-royal);
+    --lip: #1f1163;
+    --text: var(--color-milk);
+  }
+  .btn-ghost {
+    --face: transparent;
+    --lip: transparent;
+    --text: var(--color-milk);
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.35);
+    min-height: 2.75rem;
+  }
+  .btn-ghost,
+  .btn-ghost.btn-small {
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.35);
+  }
+  .btn-ghost:active:not(:disabled),
+  .btn-ghost.btn-small:active:not(:disabled) {
+    transform: none;
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.7);
+  }
+  .btn-ink {
+    --face: var(--color-ink);
+    --lip: #000;
+    --text: var(--color-milk);
+  }
+  .btn-big {
+    min-height: 3.5rem;
+    padding-inline: 1.6rem;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.45rem;
+  }
+  .btn-small {
+    min-height: 2.5rem;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.9rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 3px 0 var(--lip);
+  }
+  .btn-small:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--lip);
+  }
+
+  .icon-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 999px;
+    background: rgb(255 246 224 / 0.1);
+    color: var(--color-milk);
+    transition: background 0.15s;
+  }
+  .icon-btn:hover {
+    background: rgb(255 246 224 / 0.2);
+  }
+
+  /* A cinema ticket: one notched edge and a perforated stub. */
+  .ticket {
+    position: relative;
+    border-radius: 1.4rem;
+    background: var(--color-plum);
+    padding: 1.25rem 1.35rem;
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.08);
+  }
+  .ticket-mango {
+    background: var(--color-mango);
+    color: var(--color-ink);
+    box-shadow: none;
+  }
+  .ticket-tear {
+    border-top: 3px dashed rgb(23 11 56 / 0.3);
+    margin: 1rem -1.35rem 0;
+    padding: 1rem 1.35rem 0;
+    position: relative;
+  }
+  .ticket-tear::before,
+  .ticket-tear::after {
+    content: "";
+    position: absolute;
+    top: -0.7rem;
+    width: 1.3rem;
+    height: 1.3rem;
+    border-radius: 999px;
+    background: var(--color-night);
+  }
+  .ticket-tear::before {
+    inset-inline-start: -0.65rem;
+  }
+  .ticket-tear::after {
+    inset-inline-end: -0.65rem;
+  }
+
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    border-radius: 0.9rem;
+    padding: 0.5rem 1rem;
+    background: rgb(23 11 56 / 0.55);
+    color: var(--color-milk);
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.18);
+    font-size: 1rem;
+  }
+  .field::placeholder {
+    color: rgb(255 246 224 / 0.45);
+  }
+  .field:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 3px var(--color-mango);
+  }
+  .field-on-mango {
+    background: rgb(255 246 224 / 0.75);
+    color: var(--color-ink);
+    box-shadow: inset 0 0 0 2px rgb(23 11 56 / 0.25);
+  }
+  .field-on-mango::placeholder {
+    color: rgb(23 11 56 / 0.5);
+  }
+  .field-on-mango:focus-visible {
+    box-shadow: inset 0 0 0 3px var(--color-ink);
+  }
+
+  /* Choice chips (topics, round counts) and choice cards (decks). */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.6rem;
+    padding: 0.3rem 1rem;
+    border-radius: 999px;
+    background: rgb(255 246 224 / 0.08);
+    color: var(--color-milk);
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.14);
+    transition:
+      background 0.15s,
+      color 0.15s;
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-checked="true"] {
+    background: var(--color-mango);
+    color: var(--color-ink);
+    box-shadow: none;
+  }
+  .chip:disabled {
+    opacity: 0.6;
+  }
+  .choice {
+    text-align: start;
+    border-radius: 1.1rem;
+    padding: 0.8rem 1rem;
+    background: rgb(255 246 224 / 0.07);
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.14);
+    transition:
+      background 0.15s,
+      color 0.15s;
+  }
+  .choice[aria-checked="true"] {
+    background: var(--color-mango);
+    color: var(--color-ink);
+    box-shadow: none;
+  }
+  .choice:disabled {
+    opacity: 0.6;
+  }
+
+  /* ---- the duel: two cards, a seam, a verdict ---- */
+
+  .duel {
+    position: relative;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.4rem;
+    height: 100%;
+    min-height: 0;
+  }
+  @media (min-width: 760px) and (min-aspect-ratio: 11/10) {
+    .duel {
+      grid-template-rows: minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 0.6rem;
+    }
+  }
+
+  /* A round that carries the last card over slides both cards along. */
+  .duel-advance {
+    overflow: clip;
+    border-radius: 1.5rem;
+  }
+  .duel-advance > .panel {
+    animation: advance-up 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .duel-fresh > .panel {
+    animation: var(--animate-rise);
+  }
+  @media (min-width: 760px) and (min-aspect-ratio: 11/10) {
+    .duel-advance > .panel {
+      animation-name: advance-side;
+    }
+  }
+  [dir="rtl"] .duel-advance {
+    --dir: -1;
+  }
+
+  .panel {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 1.5rem;
+    background: var(--color-royal);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 0;
+  }
+  .panel-photo {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 24%;
+  }
+  /* Crests, logos and flags: shown whole in the upper half, on a light plate. */
+  .panel-drawing {
+    background: var(--color-milk);
+  }
+  .panel-photo-drawing {
+    object-fit: contain;
+    object-position: 50% 50%;
+    height: 56%;
+    padding: 7% 12% 0;
+  }
+  /* Keeps the lettering readable over any photo. */
+  .panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top, rgb(23 11 56 / 0.96) 0%, rgb(23 11 56 / 0.86) 30%, rgb(23 11 56 / 0.3) 62%, rgb(23 11 56 / 0.18) 100%);
+    pointer-events: none;
+  }
+  /* A card with no photo gets poster rays and its own initial instead. */
+  .panel-blank {
+    background:
+      repeating-conic-gradient(from 0deg at 50% 30%, rgb(255 246 224 / 0.05) 0 6deg, transparent 6deg 12deg),
+      var(--color-royal);
+  }
+  .panel-initial {
+    position: absolute;
+    z-index: -2;
+    inset: 0 0 38% 0;
+    display: grid;
+    place-items: center;
+    font-family: var(--font-display);
+    font-size: clamp(6rem, 30vmin, 13rem);
+    line-height: 1;
+    color: rgb(255 246 224 / 0.16);
+    user-select: none;
+  }
+  .panel-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.1rem;
+    padding: 0.75rem 1rem 1rem;
+  }
+  /* Stacked cards: keep the top card's last line clear of the seam badge. */
+  .duel > .panel:first-of-type .panel-body {
+    padding-bottom: 2.5rem;
+  }
+  @media (min-width: 760px) and (min-aspect-ratio: 11/10) {
+    .duel > .panel:first-of-type .panel-body {
+      padding-bottom: 1rem;
+    }
+  }
+  .panel-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 4.2vmin + 0.8rem, 3.2rem);
+    line-height: 1.15;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .panel-alt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgb(255 246 224 / 0.75);
+  }
+  .panel-desc {
+    font-size: 0.8rem;
+    color: rgb(255 246 224 / 0.62);
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .panel-number {
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 6vmin + 1rem, 4.6rem);
+    line-height: 1.05;
+    color: var(--color-mango);
+    font-variant-numeric: tabular-nums;
+    direction: ltr;
+    margin-top: 0.3rem;
+  }
+  .panel-number-hidden {
+    color: rgb(255 246 224 / 0.5);
+  }
+  .panel-metric {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: rgb(255 246 224 / 0.75);
+  }
+  .panel-picked {
+    box-shadow: inset 0 0 0 4px var(--color-mango);
+  }
+
+  /* ---- the answer dock: one fixed place for the buttons, under the board ---- */
+
+  .dock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 5.6rem;
+  }
+  .dock-ask {
+    max-width: 44rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+    color: rgb(255 246 224 / 0.85);
+  }
+  .dock-buttons {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 34rem;
+  }
+  /* Blind rounds: each button sits under its own card on a wide screen. */
+  .dock-buttons-wide {
+    max-width: none;
+  }
+  .dock-buttons .btn {
+    min-width: 0;
+  }
+  .dock-picked {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+  .dock-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 5.6rem;
+  }
+
+  /* Short screens (a phone held sideways, a small laptop): drop the extras. */
+  @media (max-height: 640px) {
+    .panel-desc {
+      display: none;
+    }
+    .panel-body {
+      padding-top: 0.5rem;
+      padding-inline: 0.75rem;
+    }
+  }
+
+  .seam {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    left: 50%;
+    width: 4rem;
+    height: 4rem;
+    margin: -2rem 0 0 -2rem;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    background: var(--color-mango);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    line-height: 1;
+    box-shadow:
+      0 0 0 0.4rem var(--color-night),
+      0 6px 18px rgb(0 0 0 / 0.35);
+  }
+  .seam-clock {
+    font-size: 1.7rem;
+    font-variant-numeric: tabular-nums;
+    background:
+      radial-gradient(closest-side, var(--color-mango) 78%, transparent 80%),
+      conic-gradient(var(--color-ink) calc(var(--left, 1) * 360deg), rgb(23 11 56 / 0.2) 0);
+  }
+  .seam-urgent {
+    animation: pulse-ring 0.6s ease-in-out infinite;
+  }
+
+  .stamp {
+    --tilt: -9deg;
+    position: absolute;
+    z-index: 4;
+    top: 14%;
+    left: 50%;
+    translate: -50% 0;
+    padding: 0.1rem 1.2rem 0.25rem;
+    border: 0.3rem solid currentColor;
+    border-radius: 0.9rem;
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 9vmin, 4.2rem);
+    line-height: 1.2;
+    white-space: nowrap;
+    background: rgb(23 11 56 / 0.72);
+    animation: var(--animate-stamp);
+    pointer-events: none;
+  }
+  .stamp-right {
+    color: var(--color-mint);
+  }
+  .stamp-wrong {
+    color: var(--color-tomato);
+    --tilt: 7deg;
+  }
+
+  .blind-badge {
+    position: absolute;
+    z-index: 5;
+    top: 0.6rem;
+    left: 50%;
+    translate: -50% 0;
+    padding: 0.2rem 0.9rem;
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: var(--color-mango);
+    font-weight: 700;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    box-shadow: 0 0 0 2px var(--color-mango);
+  }
+
+  /* ---- players ---- */
+
+  .player-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex: none;
+    padding: 0.25rem 0.7rem 0.25rem 0.3rem;
+    border-radius: 999px;
+    background: rgb(255 246 224 / 0.08);
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  [dir="rtl"] .player-chip {
+    padding: 0.25rem 0.3rem 0.25rem 0.7rem;
+  }
+  .player-chip-turn {
+    background: var(--color-milk);
+    color: var(--color-ink);
+  }
+  .player-chip-out {
+    opacity: 0.45;
+  }
+  .avatar {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 1.9rem;
+    height: 1.9rem;
+    border-radius: 999px;
+    background: var(--c, var(--color-mango));
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    line-height: 1;
+  }
+  .avatar-lg {
+    width: 2.6rem;
+    height: 2.6rem;
+    font-size: 1.4rem;
+  }
+
+  .reaction {
+    position: fixed;
+    z-index: 40;
+    bottom: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    font-weight: 800;
+    animation: var(--animate-float);
+    pointer-events: none;
+    text-shadow: 0 2px 10px rgb(0 0 0 / 0.5);
+  }
+  .reaction small {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.05rem 0.5rem;
+    border-radius: 999px;
+    background: var(--color-ink);
+  }
+
+  .confetti {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .confetti i {
+    position: absolute;
+    top: 0;
+    width: 0.6rem;
+    height: 1rem;
+    border-radius: 2px;
+    animation: confetti-fall var(--dur, 3s) linear var(--delay, 0s) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reaction {
+    animation-duration: 2.6s !important;
+  }
+  .confetti {
+    display: none;
+  }
+}
