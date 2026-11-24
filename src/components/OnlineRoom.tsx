@@ -579,7 +579,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         )}
       </div>
 
-      <footer className="flex flex-col gap-1">
+      <footer className="flex flex-col gap-1 pb-1.5">
         <div className="flex min-h-11 items-center justify-between gap-3">
           <div className="min-w-0">{status}</div>
           <ReactionButton send={send} />

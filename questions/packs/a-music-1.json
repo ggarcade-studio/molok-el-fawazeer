@@ -1,0 +1,696 @@
+{
+  "pack": "a-music-1",
+  "about": "Classics of Arab music: Umm Kulthum, Abdel Halim, Abdel Wahab, Fairuz, the great composers and poets, famous songs, instruments and the Egyptian anthem.",
+  "questions": [
+    {
+      "id": "a-music-1-001",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "أنهي أغنية لأم كلثوم اتسمّت «لقاء السحاب» عشان كانت أول تعاون بينها وبين محمد عبد الوهاب؟", "en": "Which Umm Kulthum song was called \"the meeting of the clouds\" because it was her first work with Mohamed Abdel Wahab?" },
+      "a": { "ar": "إنت عمري", "en": "Enta Omri (You Are My Life)" },
+      "x": [
+        { "ar": "ألف ليلة وليلة", "en": "Alf Leila wa Leila" },
+        { "ar": "الأطلال", "en": "Al-Atlal (The Ruins)" },
+        { "ar": "أمل حياتي", "en": "Amal Hayati (Hope of My Life)" }
+      ],
+      "note": { "ar": "اتغنت سنة 1964، والكلمات لأحمد شفيق كامل.", "en": "It came out in 1964, with lyrics by Ahmed Shafik Kamel." },
+      "src": [
+        { "wiki": "ar", "title": "إنت عمري (أغنية)", "ev": ["إنت عمري", "لقاء السحاب", "أول تعاون فني", "محمد عبد الوهاب"] },
+        { "wiki": "ar", "title": "إنت عمري (أغنية)", "ev": ["سنة 1964", "الشاعر أحمد شفيق كامل"] }
+      ]
+    },
+    {
+      "id": "a-music-1-002",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "مين اللي لحّن النشيد الوطني المصري «بلادي بلادي بلادي»؟", "en": "Who composed Egypt's national anthem, \"Bilady, Bilady, Bilady\"?" },
+      "a": { "ar": "سيد درويش", "en": "Sayed Darwish" },
+      "x": [
+        { "ar": "رياض السنباطي", "en": "Riad Al Sunbati" },
+        { "ar": "زكريا أحمد", "en": "Zakariyya Ahmad" },
+        { "ar": "كمال الطويل", "en": "Kamal Al Taweel" }
+      ],
+      "src": [{ "wiki": "en", "title": "Biladi, Biladi, Biladi", "ev": ["national anthem of Egypt", "composed by Sayed Darwish"] }]
+    },
+    {
+      "id": "a-music-1-003",
+      "cat": "a-music",
+      "d": 2,
+      "type": "num",
+      "q": { "ar": "«بلادي بلادي بلادي» بقى النشيد الوطني الرسمي لمصر سنة كام؟", "en": "In what year did \"Bilady, Bilady, Bilady\" become Egypt's official national anthem?" },
+      "a": 1979,
+      "note": { "ar": "قبله كان النشيد «والله زمان يا سلاحي».", "en": "The anthem before it was \"Wallah Zaman Ya Silahi\"." },
+      "src": [
+        { "wiki": "en", "title": "Biladi, Biladi, Biladi", "ev": ["national anthem of Egypt", "It was adopted in 1979"] },
+        { "wiki": "en", "title": "Biladi, Biladi, Biladi", "ev": ["predecessor", "Wallah Zaman Ya Silahi", "1979"] }
+      ]
+    },
+    {
+      "id": "a-music-1-004",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "مين المطرب اللي لقبه «العندليب الأسمر»؟", "en": "Which singer was nicknamed \"El Andaleeb El Asmar\", the brown nightingale?" },
+      "a": { "ar": "عبد الحليم حافظ", "en": "Abdel Halim Hafez" },
+      "x": [
+        { "ar": "فريد الأطرش", "en": "Farid al-Atrash" },
+        { "ar": "محمد فوزي", "en": "Mohamed Fawzi" },
+        { "ar": "محرم فؤاد", "en": "Moharam Fouad" }
+      ],
+      "src": [{ "wiki": "en", "title": "Abdel Halim Hafez", "ev": ["Abdel Halim", "nickname El Andaleeb El Asmar", "nightingale"] }]
+    },
+    {
+      "id": "a-music-1-005",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "المطربة أسمهان تبقى أخت أنهي فنان؟", "en": "The singer Asmahan was the sister of which artist?" },
+      "a": { "ar": "فريد الأطرش", "en": "Farid al-Atrash" },
+      "x": [
+        { "ar": "محمد فوزي", "en": "Mohamed Fawzi" },
+        { "ar": "عبد الحليم حافظ", "en": "Abdel Halim Hafez" },
+        { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab" }
+      ],
+      "src": [{ "wiki": "en", "title": "Asmahan", "ev": ["Asmahan", "her brother Farid al-Atrash"] }]
+    },
+    {
+      "id": "a-music-1-006",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "مين اللي لحّن أغنية أم كلثوم «ألف ليلة وليلة»؟", "en": "Who composed Umm Kulthum's song \"Alf Leila wa Leila\" (A Thousand and One Nights)?" },
+      "a": { "ar": "بليغ حمدي", "en": "Baligh Hamdi" },
+      "x": [
+        { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab" },
+        { "ar": "رياض السنباطي", "en": "Riad Al Sunbati" },
+        { "ar": "محمد الموجي", "en": "Mohamed El-Mougy" }
+      ],
+      "note": { "ar": "غنتها سنة 1969، والكلمات لمرسي جميل عزيز.", "en": "She sang it in 1969; the lyrics are by Morsi Gamil Aziz." },
+      "src": [{ "wiki": "ar", "title": "ألف ليلة وليلة (أغنية)", "ev": ["ألف ليلة وليلة", "عام 1969", "كلمات مرسي جميل عزيز", "ألحان بليغ حمدي"] }]
+    },
+    {
+      "id": "a-music-1-007",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "النشيد الوطني الجزائري «قسمًا» لحّنه فنان مصري. مين هو؟", "en": "Algeria's national anthem, \"Kassaman\", was composed by an Egyptian. Who?" },
+      "a": { "ar": "محمد فوزي", "en": "Mohamed Fawzi" },
+      "x": [
+        { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab" },
+        { "ar": "بليغ حمدي", "en": "Baligh Hamdi" },
+        { "ar": "كمال الطويل", "en": "Kamal Al Taweel" }
+      ],
+      "src": [{ "wiki": "en", "title": "Kassaman", "ev": ["national anthem of Algeria", "Egyptian composer", "Mohamed Fawzi"] }]
+    },
+    {
+      "id": "a-music-1-008",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "الناي التقليدي بيتعمل من إيه؟", "en": "What is a traditional ney (the Arabic flute) made of?" },
+      "a": { "ar": "قصب (غاب)", "en": "Cane (reed)" },
+      "x": [
+        { "ar": "خشب الأبنوس", "en": "Ebony wood" },
+        { "ar": "نحاس", "en": "Brass" },
+        { "ar": "عاج", "en": "Ivory" }
+      ],
+      "src": [{ "wiki": "en", "title": "Ney", "ev": ["ney consists of a piece of hollow cane", "reed"] }]
+    },
+    {
+      "id": "a-music-1-009",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "إيه الاسم الحقيقي للمطربة فيروز؟", "en": "What is the real name of the singer Fairuz?" },
+      "a": { "ar": "نهاد وديع حداد", "en": "Nouhad Wadie Haddad" },
+      "x": [
+        { "ar": "جانيت جرجس فغالي", "en": "Jeanette Georges Feghali" },
+        { "ar": "فاطمة أحمد شاكر", "en": "Fatma Ahmad Shaker" },
+        { "ar": "آمال فهد الأطرش", "en": "Amal Fahd al-Atrash" }
+      ],
+      "src": [{ "wiki": "en", "title": "Fairuz", "ev": ["Nouhad Wadie Haddad", "known professionally as Fairuz"] }]
+    },
+    {
+      "id": "a-music-1-010",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "مين المطربة اللبنانية اللي اشتهرت بلقب «الشحرورة»؟", "en": "Which Lebanese singer was known as \"Al-Shahroura\" (the songbird)?" },
+      "a": { "ar": "صباح", "en": "Sabah" },
+      "x": [
+        { "ar": "فيروز", "en": "Fairuz" },
+        { "ar": "نجاح سلام", "en": "Najah Salam" },
+        { "ar": "سميرة توفيق", "en": "Samira Tewfik" }
+      ],
+      "src": [{ "wiki": "ar", "title": "صباح (مغنية)", "ev": ["جانيت جرجس فغالي", "صباح", "الشحرورة"] }]
+    },
+    {
+      "id": "a-music-1-011",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "وردة الجزائرية اتجوزت أنهي ملحن مصري؟", "en": "Which Egyptian composer did the singer Warda Al-Jazairia marry?" },
+      "a": { "ar": "بليغ حمدي", "en": "Baligh Hamdi" },
+      "x": [
+        { "ar": "محمد الموجي", "en": "Mohamed El-Mougy" },
+        { "ar": "كمال الطويل", "en": "Kamal Al Taweel" },
+        { "ar": "سيد مكاوي", "en": "Sayed Mekawy" }
+      ],
+      "src": [{ "wiki": "en", "title": "Warda Al-Jazairia", "ev": ["returned permanently to Egypt", "married the composer Baligh Hamdi"] }]
+    },
+    {
+      "id": "a-music-1-012",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "قصيدة «الأطلال» اللي غنتها أم كلثوم كتبها أنهي شاعر؟", "en": "Which poet wrote \"Al-Atlal\" (The Ruins), the poem sung by Umm Kulthum?" },
+      "a": { "ar": "إبراهيم ناجي", "en": "Ibrahim Nagi" },
+      "x": [
+        { "ar": "أحمد رامي", "en": "Ahmed Rami" },
+        { "ar": "أحمد شوقي", "en": "Ahmed Shawqi" },
+        { "ar": "بيرم التونسي", "en": "Bayram al-Tunisi" }
+      ],
+      "note": { "ar": "لحّنها رياض السنباطي، وأم كلثوم غنتها لأول مرة سنة 1966.", "en": "Riad Al Sunbati set it to music and Umm Kulthum first sang it in 1966." },
+      "src": [{ "wiki": "ar", "title": "قصيدة الأطلال", "ev": ["للشاعر المصري إبراهيم ناجي", "أم كلثوم", "رياض السنباطي", "1966"] }]
+    },
+    {
+      "id": "a-music-1-013",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "أغنية عبد الحليم «قارئة الفنجان» من كلمات أنهي شاعر؟", "en": "Which poet wrote the words of Abdel Halim Hafez's \"Qariat al-Fingan\" (The Coffee Cup Reader)?" },
+      "a": { "ar": "نزار قباني", "en": "Nizar Qabbani" },
+      "x": [
+        { "ar": "عبد الرحمن الأبنودي", "en": "Abdel Rahman el-Abnudi" },
+        { "ar": "محمد حمزة", "en": "Mohamed Hamza" },
+        { "ar": "مرسي جميل عزيز", "en": "Morsi Gamil Aziz" }
+      ],
+      "note": { "ar": "لحّنها محمد الموجي، وعبد الحليم قدّمها لأول مرة في أبريل 1976.", "en": "Mohamed El-Mougy composed it, and Abdel Halim first performed it in April 1976." },
+      "src": [{ "wiki": "ar", "title": "قارئة الفنجان", "ev": ["عبد الحليم حافظ", "الشاعر السوري نزار قباني", "ألحان محمد الموجي", "أبريل 1976"] }]
+    },
+    {
+      "id": "a-music-1-014",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "حفلة أم كلثوم الشهرية كانت بتتعمل في أول يوم إيه من كل شهر؟", "en": "Umm Kulthum's monthly concert was held on the first what of every month?" },
+      "a": { "ar": "الخميس", "en": "Thursday" },
+      "x": [
+        { "ar": "الجمعة", "en": "Friday" },
+        { "ar": "السبت", "en": "Saturday" },
+        { "ar": "الأحد", "en": "Sunday" }
+      ],
+      "src": [{ "wiki": "en", "title": "Umm Kulthum", "ev": ["concert", "first Thursday of every month"] }]
+    },
+    {
+      "id": "a-music-1-015",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "عبد الحليم حافظ اتوفى سنة 1977 في أنهي مدينة؟", "en": "In which city did Abdel Halim Hafez die in 1977?" },
+      "a": { "ar": "لندن", "en": "London" },
+      "x": [
+        { "ar": "القاهرة", "en": "Cairo" },
+        { "ar": "باريس", "en": "Paris" },
+        { "ar": "جنيف", "en": "Geneva" }
+      ],
+      "note": { "ar": "كان بيتعالج من البلهارسيا في مستشفى كينجز كوليدج.", "en": "He was being treated for bilharzia at King's College Hospital." },
+      "src": [{ "wiki": "en", "title": "Abdel Halim Hafez", "ev": ["30 March 1977", "bilharzia", "King's College Hospital", "London"] }]
+    },
+    {
+      "id": "a-music-1-016",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": { "ar": "«صافيني مرة» هي الأغنية اللي شهرت عبد الحليم حافظ في أول مشواره. مين لحّنها؟", "en": "\"Safini Marra\" was the song that made Abdel Halim Hafez famous early on. Who composed it?" },
+      "a": { "ar": "محمد الموجي", "en": "Mohamed El-Mougy" },
+      "x": [
+        { "ar": "كمال الطويل", "en": "Kamal Al Taweel" },
+        { "ar": "بليغ حمدي", "en": "Baligh Hamdi" },
+        { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab" }
+      ],
+      "src": [{ "wiki": "ar", "title": "صافيني مرة", "ev": ["صافيني مرة", "عبد الحليم حافظ", "من ألحان محمد الموجي", "شهرته"] }]
+    },
+    {
+      "id": "a-music-1-017",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": { "ar": "في الموسيقى العربية، «التخت» يعني إيه؟", "en": "In Arabic music, what is a \"takht\"?" },
+      "a": { "ar": "فرقة موسيقية صغيرة", "en": "A small musical ensemble" },
+      "x": [
+        { "ar": "آلة وترية قديمة", "en": "An old string instrument" },
+        { "ar": "مقام موسيقي", "en": "A musical mode (maqam)" },
+        { "ar": "إيقاع راقص", "en": "A dance rhythm" }
+      ],
+      "note": { "ar": "من آلاته العود والقانون والكمان والناي والرق.", "en": "Its instruments include the oud, the qanun, the violin, the ney and the riq." },
+      "src": [{ "wiki": "en", "title": "Takht (music)", "ev": ["Takht", "musical ensemble", "oud", "qanun", "riq"] }]
+    },
+    {
+      "id": "a-music-1-018",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": { "ar": "مين الفنان اللي اتلقب بـ«ملك العود»؟", "en": "Which artist was called \"the King of the Oud\"?" },
+      "a": { "ar": "فريد الأطرش", "en": "Farid al-Atrash" },
+      "x": [
+        { "ar": "محمد فوزي", "en": "Mohamed Fawzi" },
+        { "ar": "عبد الحليم حافظ", "en": "Abdel Halim Hafez" },
+        { "ar": "محمد عبد المطلب", "en": "Mohamed Abdel Mottaleb" }
+      ],
+      "src": [{ "wiki": "en", "title": "Farid al-Atrash", "ev": ["Al-Atrash", "virtuosity on the Arabic oud", "King of the Oud"] }]
+    },
+    {
+      "id": "a-music-1-019",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": { "ar": "أغنية فيروز «سألوني الناس» اللي طلعت سنة 1973، مين اللي لحّنها؟", "en": "Who composed Fairuz's 1973 song \"Sa'alouni El Nas\" (People Asked Me)?" },
+      "a": { "ar": "زياد الرحباني", "en": "Ziad Rahbani" },
+      "x": [
+        { "ar": "عاصي الرحباني", "en": "Assi Rahbani" },
+        { "ar": "منصور الرحباني", "en": "Mansour Rahbani" },
+        { "ar": "إلياس الرحباني", "en": "Elias Rahbani" }
+      ],
+      "note": { "ar": "منصور الرحباني كتب كلماتها وأخوه عاصي، جوز فيروز، في المستشفى.", "en": "Mansour Rahbani wrote the words while his brother Assi, Fairuz's husband, was in hospital." },
+      "src": [
+        { "wiki": "ar", "title": "سألوني الناس", "ev": ["سألوني الناس", "ألفها منصور الرحباني", "لحنها زياد الرحباني", "1973"] },
+        { "wiki": "ar", "title": "سألوني الناس", "ev": ["عاصي", "المستشفى", "منصور الرحباني", "زوجها المريض"] }
+      ]
+    },
+    {
+      "id": "a-music-1-020",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": { "ar": "رقبة العود عليها دساتين (فواصل معدنية) زي الجيتار.", "en": "The neck of the oud has frets, like a guitar." },
+      "a": false,
+      "note": { "ar": "العود رقبته قصيرة ومن غير دساتين خالص.", "en": "The oud is a short-necked lute with no frets at all." },
+      "src": [{ "wiki": "en", "title": "Oud", "ev": ["oud", "short-neck lute", "fretless"] }]
+    },
+    {
+      "id": "a-music-1-021",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": { "ar": "وردة الجزائرية اتولدت في الجزائر.", "en": "The singer Warda Al-Jazairia (\"Warda the Algerian\") was born in Algeria." },
+      "a": false,
+      "note": { "ar": "اتولدت في باريس سنة 1939 لأب جزائري وأم لبنانية.", "en": "She was born in Paris in 1939 to an Algerian father and a Lebanese mother." },
+      "src": [{ "wiki": "en", "title": "Warda Al-Jazairia", "ev": ["Warda Ftouki was born in Paris", "1939", "Algerian", "her mother was Lebanese"] }]
+    },
+    {
+      "id": "a-music-1-022",
+      "cat": "a-music",
+      "d": 3,
+      "type": "tf",
+      "q": { "ar": "محمد عبد الوهاب هو اللي لحّن النشيد الوطني الليبي.", "en": "Mohamed Abdel Wahab composed the national anthem of Libya." },
+      "a": true,
+      "note": { "ar": "لحّنه سنة 1951 أيام المملكة الليبية.", "en": "He composed it in 1951, in the days of the Kingdom of Libya." },
+      "src": [
+        { "wiki": "en", "title": "Mohammed Abdel Wahab", "ev": ["He also composed", "national anthem of Libya"] },
+        { "wiki": "en", "title": "Libya, Libya, Libya", "ev": ["national anthem of the Kingdom of Libya", "composed by Mohammed Abdel Wahab in 1951"] }
+      ]
+    },
+    {
+      "id": "a-music-1-023",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": { "ar": "المطربة نجاة الصغيرة والممثلة سعاد حسني أخوات من الأب.", "en": "The singer Nagat El-Sagheera and the actress Soad Hosny were half-sisters with the same father." },
+      "a": true,
+      "src": [{ "wiki": "en", "title": "Nagat El-Sagheera", "ev": ["half-sisters from her father's second marriage", "Soad Hosny"] }]
+    },
+    {
+      "id": "a-music-1-024",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": { "ar": "أغنية أم كلثوم «والله زمان يا سلاحي» كانت النشيد الوطني لمصر قبل «بلادي بلادي بلادي».", "en": "Umm Kulthum's song \"Wallah Zaman Ya Silahi\" was Egypt's national anthem before \"Bilady, Bilady, Bilady\"." },
+      "a": true,
+      "note": { "ar": "كتبها صلاح جاهين ولحّنها كمال الطويل سنة 1956.", "en": "Salah Jahin wrote it and Kamal Al Taweel composed it in 1956." },
+      "src": [
+        { "wiki": "ar", "title": "والله زمان يا سلاحي", "ev": ["نشيد وطني لمصر", "كتبه صلاح جاهين", "لحنه كمال الطويل", "غنته أم كلثوم", "1956"] },
+        { "wiki": "ar", "title": "والله زمان يا سلاحي", "ev": ["تبعه", "النشيد الوطني المصري", "بلادي بلادي بلادي"] }
+      ]
+    },
+    {
+      "id": "a-music-1-025",
+      "cat": "a-music",
+      "d": 3,
+      "type": "num",
+      "q": { "ar": "سنة 2023 مجلة Rolling Stone حطّت أم كلثوم في المركز الكام في قايمة أعظم 200 مطرب في التاريخ؟", "en": "In 2023, where did Rolling Stone rank Umm Kulthum on its list of the 200 greatest singers of all time?" },
+      "a": 61,
+      "src": [{ "wiki": "en", "title": "Umm Kulthum", "ev": ["2023", "Rolling Stone", "number 61", "200 Greatest Singers of All Time"] }]
+    },
+    {
+      "id": "a-music-1-026",
+      "cat": "a-music",
+      "d": 3,
+      "type": "num",
+      "q": { "ar": "أول مؤتمر للموسيقى العربية اتعقد في القاهرة سنة كام؟", "en": "In what year was the first Congress of Arab Music held in Cairo?" },
+      "a": 1932,
+      "src": [{ "wiki": "en", "title": "Cairo Congress of Arab Music", "ev": ["Cairo Congress of Music", "1932", "First Congress of Arab Music"] }]
+    },
+    {
+      "id": "a-music-1-027",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": { "ar": "رتّب الفنانين دول حسب سنة الميلاد، من الأقدم للأحدث.", "en": "Put these artists in order of birth, earliest first." },
+      "items": [
+        { "ar": "سيد درويش", "en": "Sayed Darwish", "v": "1892" },
+        { "ar": "رياض السنباطي", "en": "Riad Al Sunbati", "v": "1906" },
+        { "ar": "عبد الحليم حافظ", "en": "Abdel Halim Hafez", "v": "1929" },
+        { "ar": "نجاة الصغيرة", "en": "Nagat El-Sagheera", "v": "1938" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Sayed Darwish", "ev": ["Sayed Darwish was born in Alexandria", "17 March 1892"] },
+        { "wiki": "en", "title": "Riad Al Sunbati", "ev": ["Riad Mohamed El Sunbati", "30 November 1906"] },
+        { "wiki": "en", "title": "Abdel Halim Hafez", "ev": ["21 June 1929", "commonly known as Abdel Halim Hafez"] },
+        { "wiki": "en", "title": "Nagat El-Sagheera", "ev": ["Nagat El-Sagheera was born in Cairo", "11 August 1938"] }
+      ]
+    },
+    {
+      "id": "a-music-1-028",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": { "ar": "مين فيهم رحل الأول؟ رتّب حسب سنة الوفاة، من الأقدم للأحدث.", "en": "Who left us first? Put them in order of the year they died, earliest first." },
+      "items": [
+        { "ar": "أسمهان", "en": "Asmahan", "v": "1944" },
+        { "ar": "أم كلثوم", "en": "Umm Kulthum", "v": "1975" },
+        { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab", "v": "1991" },
+        { "ar": "وردة الجزائرية", "en": "Warda Al-Jazairia", "v": "2012" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Asmahan", "ev": ["July 14, 1944", "known professionally as Asmahan"] },
+        { "wiki": "en", "title": "Umm Kulthum", "ev": ["3 February 1975", "known by her stage name Umm Kulthum"] },
+        { "wiki": "en", "title": "Mohammed Abdel Wahab", "ev": ["4 May 1991", "was an Egyptian singer"] },
+        { "wiki": "en", "title": "Warda Al-Jazairia", "ev": ["17 May 2012", "known professionally as Warda Al-Jazairia"] }
+      ]
+    },
+    {
+      "id": "a-music-1-029",
+      "cat": "a-music",
+      "d": 3,
+      "type": "order",
+      "q": { "ar": "رتّب أغاني عبد الحليم حافظ دي من الأقدم للأحدث.", "en": "Put these Abdel Halim Hafez songs in order, oldest first." },
+      "items": [
+        { "ar": "صافيني مرة", "en": "Safini Marra", "v": "1953" },
+        { "ar": "سواح", "en": "Sawah", "v": "1966" },
+        { "ar": "موعود", "en": "Maw'oud", "v": "1971" },
+        { "ar": "قارئة الفنجان", "en": "Qariat al-Fingan", "v": "1976" }
+      ],
+      "src": [
+        { "wiki": "ar", "title": "صافيني مرة", "ev": ["صافيني مرة", "عبد الحليم حافظ", "حديقة الأندلس عام 1953"] },
+        { "wiki": "ar", "title": "سواح (أغنية)", "ev": ["سواح", "عبد الحليم حافظ", "صدرت عام 1966"] },
+        { "wiki": "ar", "title": "موعود", "ev": ["موعود", "عبد الحليم حافظ", "عام 1971"] },
+        { "wiki": "ar", "title": "قارئة الفنجان", "ev": ["عبد الحليم", "للمرة الأولى", "25 أبريل 1976"] }
+      ]
+    },
+    {
+      "id": "a-music-1-030",
+      "cat": "a-music",
+      "d": 3,
+      "type": "order",
+      "q": { "ar": "رتّب أغاني أم كلثوم دي من الأقدم للأحدث.", "en": "Put these Umm Kulthum songs in order, oldest first." },
+      "items": [
+        { "ar": "حب إيه", "en": "Hob Eih", "v": "1960" },
+        { "ar": "إنت عمري", "en": "Enta Omri", "v": "1964" },
+        { "ar": "هذه ليلتي", "en": "Hathihi Laylati", "v": "1968" },
+        { "ar": "الحب كله", "en": "El Hob Kollo", "v": "1971" }
+      ],
+      "src": [
+        { "wiki": "ar", "title": "حب إيه (أغنية)", "ev": ["حب إيه", "بليغ حمدي", "أنتجت عام 1960"] },
+        { "wiki": "ar", "title": "إنت عمري (أغنية)", "ev": ["إنت عمري", "أم كلثوم", "سنة 1964"] },
+        { "wiki": "ar", "title": "هذه ليلتي", "ev": ["هذه ليلتي", "أم كلثوم", "عام 1968"] },
+        { "wiki": "ar", "title": "الحب كله", "ev": ["الحب كله", "أم كلثوم", "عام 1971"] }
+      ]
+    },
+    {
+      "id": "a-music-1-031",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": { "ar": "أنهي آلة فيهم مش آلة وترية؟", "en": "Which of these is not a string instrument?" },
+      "a": { "ar": "الناي", "en": "The ney" },
+      "x": [
+        { "ar": "العود", "en": "The oud" },
+        { "ar": "القانون", "en": "The qanun" },
+        { "ar": "الكمان", "en": "The violin" }
+      ],
+      "why": { "ar": "الناي آلة نفخ، والتلاتة التانيين آلات وترية.", "en": "The ney is a flute you blow into; the other three are string instruments." },
+      "src": [
+        { "wiki": "en", "title": "Ney", "ev": ["ney", "is an end-blown flute"] },
+        { "wiki": "en", "title": "Oud", "ev": ["fretless", "stringed instrument", "chordophone"] },
+        { "wiki": "en", "title": "Qanun (instrument)", "ev": ["qanun", "Middle Eastern string instrument"] },
+        { "wiki": "en", "title": "Violin", "ev": ["violin", "bowed string instrument"] }
+      ]
+    },
+    {
+      "id": "a-music-1-032",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": { "ar": "مين فيهم ما اتولدتش في مصر؟", "en": "Which of these singers was not born in Egypt?" },
+      "a": { "ar": "صباح", "en": "Sabah" },
+      "x": [
+        { "ar": "شادية", "en": "Shadia" },
+        { "ar": "نجاة الصغيرة", "en": "Nagat El-Sagheera" },
+        { "ar": "ليلى مراد", "en": "Leila Mourad" }
+      ],
+      "why": { "ar": "صباح اتولدت في جبل لبنان، والتلاتة التانيين اتولدوا في القاهرة.", "en": "Sabah was born in Mount Lebanon; the other three were born in Cairo." },
+      "src": [
+        { "wiki": "en", "title": "Sabah (singer)", "ev": ["Sabah", "birth place", "Wadi Chahrour", "Mount Lebanon"] },
+        { "wiki": "en", "title": "Shadia", "ev": ["Shadia", "birth place", "Cairo, Kingdom of Egypt"] },
+        { "wiki": "en", "title": "Nagat El-Sagheera", "ev": ["Nagat El-Sagheera was born in Cairo", "11 August 1938"] },
+        { "wiki": "en", "title": "Leila Mourad", "ev": ["born Lilian Zaki Ibrahim Mourad", "district in Cairo"] }
+      ]
+    },
+    {
+      "id": "a-music-1-033",
+      "cat": "a-music",
+      "d": 2,
+      "type": "odd",
+      "q": { "ar": "مين فيهم شاعر مش ملحن؟", "en": "Which of these was a poet, not a composer?" },
+      "a": { "ar": "أحمد رامي", "en": "Ahmed Rami" },
+      "x": [
+        { "ar": "رياض السنباطي", "en": "Riad Al Sunbati" },
+        { "ar": "زكريا أحمد", "en": "Zakariyya Ahmad" },
+        { "ar": "محمد القصبجي", "en": "Mohamed El Qasabgi" }
+      ],
+      "why": { "ar": "أحمد رامي شاعر، والتلاتة التانيين ملحنين.", "en": "Ahmed Rami was a poet; the other three were composers." },
+      "src": [
+        { "wiki": "en", "title": "Ahmed Rami (poet)", "ev": ["Ahmed Ramy", "Egyptian poet"] },
+        { "wiki": "en", "title": "Riad Al Sunbati", "ev": ["Riad Mohamed El Sunbati", "Egyptian composer and musician"] },
+        { "wiki": "en", "title": "Zakariyya Ahmad", "ev": ["Zakariyya Ahmad", "Egyptian musician and composer"] },
+        { "wiki": "en", "title": "Mohamed El Qasabgi", "ev": ["Mohamed El Qasabgi", "Egyptian musician and composer"] }
+      ]
+    },
+    {
+      "id": "a-music-1-034",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": { "ar": "أنهي أغنية فيهم مش لعبد الحليم حافظ؟", "en": "Which of these songs is not by Abdel Halim Hafez?" },
+      "a": { "ar": "أمل حياتي", "en": "Amal Hayati" },
+      "x": [
+        { "ar": "جانا الهوى", "en": "Gana El Hawa" },
+        { "ar": "حاول تفتكرني", "en": "Hawel Teftekerni" },
+        { "ar": "مداح القمر", "en": "Maddah El Amar" }
+      ],
+      "why": { "ar": "«أمل حياتي» لأم كلثوم، والتلاتة التانيين غنّاهم عبد الحليم.", "en": "\"Amal Hayati\" is an Umm Kulthum song; Abdel Halim sang the other three." },
+      "src": [
+        { "wiki": "ar", "title": "أمل حياتي", "ev": ["أمل حياتي", "أم كلثوم", "غنتها عام 1965"] },
+        { "wiki": "ar", "title": "جانا الهوى (أغنية)", "ev": ["جانا الهوى", "غناها عبد الحليم حافظ"] },
+        { "wiki": "ar", "title": "حاول تفتكرني", "ev": ["حاول تفتكرني", "غناها عبد الحليم حافظ"] },
+        { "wiki": "ar", "title": "مداح القمر", "ev": ["مداح القمر", "غناها عبد الحليم حافظ"] }
+      ]
+    },
+    {
+      "id": "a-music-1-035",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        { "ar": "اتولدت على مركب في البحر المتوسط سنة 1912.", "en": "I was born on board a ship in the Mediterranean in 1912." },
+        { "ar": "اسمي الحقيقي آمال، وأبويا أمير درزي من السويداء في سوريا.", "en": "My real name is Amal, and my father was a Druze prince from Suwayda in Syria." },
+        { "ar": "صوتي كان من الأصوات القليلة اللي نافست أم كلثوم.", "en": "My voice was one of the few that seriously competed with Umm Kulthum's." },
+        { "ar": "مُت في حادثة عربية سنة 1944، وأخويا هو فريد الأطرش.", "en": "I died in a car accident in 1944, and my brother is Farid al-Atrash." }
+      ],
+      "a": { "ar": "أسمهان", "en": "Asmahan" },
+      "x": [
+        { "ar": "ليلى مراد", "en": "Leila Mourad" },
+        { "ar": "منيرة المهدية", "en": "Mounira El Mahdeya" },
+        { "ar": "نور الهدى", "en": "Nour El Houda" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Asmahan", "ev": ["Amal", "1912", "on board ship", "Mediterranean Sea", "1944"] },
+        { "wiki": "en", "title": "Asmahan", "ev": ["Prince Fahd al-Atrash", "Druze", "Suwayda"] },
+        { "wiki": "en", "title": "Asmahan", "ev": ["her brother Farid al-Atrash", "serious competition", "Umm Kulthum", "automobile accident"] }
+      ]
+    },
+    {
+      "id": "a-music-1-036",
+      "cat": "a-music",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        { "ar": "اشتغلت عامل بنا عشان أصرف على أهلي، لحد ما مدير فرقة مسرحية سمعني بغني.", "en": "I worked as a bricklayer to support my family until a theatre troupe manager overheard me singing." },
+        { "ar": "اتولدت في إسكندرية سنة 1892 ومُت سنة 1923.", "en": "I was born in Alexandria in 1892 and died in 1923." },
+        { "ar": "بيعتبروني أبو الموسيقى الشعبية المصرية.", "en": "I am considered the father of Egyptian popular music." },
+        { "ar": "أنا اللي لحّنت النشيد الوطني المصري «بلادي بلادي بلادي».", "en": "I composed Egypt's national anthem, \"Bilady, Bilady, Bilady\"." }
+      ],
+      "a": { "ar": "سيد درويش", "en": "Sayed Darwish" },
+      "x": [
+        { "ar": "زكريا أحمد", "en": "Zakariyya Ahmad" },
+        { "ar": "داود حسني", "en": "Dawood Hosni" },
+        { "ar": "سلامة حجازي", "en": "Salama Hegazi" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Sayed Darwish", "ev": ["bricklayer", "support his family", "overheard him singing"] },
+        { "wiki": "en", "title": "Sayed Darwish", "ev": ["Sayed Darwish was born in Alexandria", "17 March 1892"] },
+        { "wiki": "en", "title": "Sayed Darwish", "ev": ["14 September 1923", "father of", "Egyptian popular music"] },
+        { "wiki": "en", "title": "Biladi, Biladi, Biladi", "ev": ["national anthem of Egypt", "composed by Sayed Darwish"] }
+      ]
+    },
+    {
+      "id": "a-music-1-037",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        { "ar": "اتولدت في حي باب الشعرية في القاهرة، وفيه هناك دلوقتي تمثال ليّا.", "en": "I was born in Cairo's Bab El-Sheriyah district, where a statue of me now stands." },
+        { "ar": "سجّلت أول أسطوانة ليّا وأنا عندي 13 سنة.", "en": "I made my first recording when I was 13." },
+        { "ar": "لحّنت لأم كلثوم عشر أغاني.", "en": "I composed ten songs for Umm Kulthum." },
+        { "ar": "لقبي «موسيقار الأجيال».", "en": "My title is \"Musician of the Generations\"." }
+      ],
+      "a": { "ar": "محمد عبد الوهاب", "en": "Mohamed Abdel Wahab" },
+      "x": [
+        { "ar": "رياض السنباطي", "en": "Riad Al Sunbati" },
+        { "ar": "فريد الأطرش", "en": "Farid al-Atrash" },
+        { "ar": "محمد القصبجي", "en": "Mohamed El Qasabgi" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Mohammed Abdel Wahab", "ev": ["Bab El-Sheriyah", "statue of him", "13 when he made his first recording"] },
+        { "wiki": "en", "title": "Mohammed Abdel Wahab", "ev": ["Abdel Wahab", "He composed ten songs for Umm Kulthum"] },
+        { "wiki": "ar", "title": "محمد عبد الوهاب", "ev": ["محمد عبد الوهاب", "لقب بموسيقار الأجيال"] }
+      ]
+    },
+    {
+      "id": "a-music-1-038",
+      "cat": "a-music",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        { "ar": "سنة 1955 اتجوزت واحد من الأخوين رحباني.", "en": "In 1955 I married one of the Rahbani brothers." },
+        { "ar": "عندي أربع أولاد، منهم زياد.", "en": "I have four children, one of them named Ziad." },
+        { "ar": "غنّيت «نسّم علينا الهوى» في فيلم «بنت الحارس».", "en": "I sang \"Nassam Alayna El Hawa\" in the film \"Bint El Hares\"." },
+        { "ar": "مطربة لبنانية، ومن ألقابي «جارة القمر».", "en": "I am a Lebanese singer, and one of my titles is \"the Moon's Neighbour\"." }
+      ],
+      "a": { "ar": "فيروز", "en": "Fairuz" },
+      "x": [
+        { "ar": "صباح", "en": "Sabah" },
+        { "ar": "ماجدة الرومي", "en": "Majida El Roumi" },
+        { "ar": "نور الهدى", "en": "Nour El Houda" }
+      ],
+      "src": [
+        { "wiki": "en", "title": "Fairuz", "ev": ["spouse", "Assi Rahbani", "1955", "children 4 including Ziad Rahbani"] },
+        { "wiki": "en", "title": "Fairuz", "ev": ["is a Lebanese singer", "the moon's neighbor"] },
+        { "wiki": "en", "title": "Rahbani brothers", "ev": ["known as the Rahbani brothers", "Fairuz", "Assi's wife"] },
+        { "wiki": "ar", "title": "نسم علينا الهوى", "ev": ["نسم علينا الهوى", "فيروز", "بنت الحارس"] }
+      ]
+    },
+    {
+      "id": "a-music-1-039",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": { "ar": "كمّل اسم أغنية شادية الوطنية: «يا حبيبتي يا ___»", "en": "Finish the title of Shadia's patriotic song: \"Ya Habibti Ya ___\" (\"O my beloved, O ___\")" },
+      "a": { "ar": "مصر", "en": "Egypt" },
+      "x": [
+        { "ar": "بلدي", "en": "my country" },
+        { "ar": "أمي", "en": "my mother" },
+        { "ar": "إسكندرية", "en": "Alexandria" }
+      ],
+      "note": { "ar": "كلمات محمد حمزة وألحان بليغ حمدي.", "en": "Words by Mohamed Hamza, music by Baligh Hamdi." },
+      "src": [{ "wiki": "ar", "title": "يا حبيبتي يا مصر", "ev": ["يا حبيبتي يا مصر", "أغنية وطنية", "كلمات محمد حمزة", "ألحان بليغ حمدي", "غناء شادية"] }]
+    },
+    {
+      "id": "a-music-1-040",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": { "ar": "كمّل اسم أغنية فيروز عن القدس: «زهرة ___»", "en": "Finish the title of Fairuz's song about Jerusalem: \"The Flower of ___\"" },
+      "a": { "ar": "المدائن", "en": "Cities" },
+      "x": [
+        { "ar": "الشرق", "en": "the East" },
+        { "ar": "السلام", "en": "Peace" },
+        { "ar": "الوادي", "en": "the Valley" }
+      ],
+      "src": [{ "wiki": "ar", "title": "زهرة المدائن", "ev": ["زهرة المدائن", "أغنية عن مدينة القدس", "فيروز"] }]
+    },
+    {
+      "id": "a-music-1-041",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": { "ar": "كمّل اسم أغنية أم كلثوم: «أغدًا ___»", "en": "Finish the title of this Umm Kulthum song: \"Tomorrow, will I ___?\"" },
+      "a": { "ar": "ألقاك", "en": "meet you" },
+      "x": [
+        { "ar": "أنساك", "en": "forget you" },
+        { "ar": "أراك", "en": "see you" },
+        { "ar": "أهواك", "en": "love you" }
+      ],
+      "note": { "ar": "كتبها الشاعر السوداني الهادي آدم ولحّنها محمد عبد الوهاب.", "en": "Written by the Sudanese poet Al-Hadi Adam and composed by Mohamed Abdel Wahab." },
+      "src": [{ "wiki": "ar", "title": "أغدا ألقاك", "ev": ["أغدا ألقاك", "الشاعر السوداني الهادي آدم", "لحنها محمد عبد الوهاب", "أم كلثوم"] }]
+    },
+    {
+      "id": "a-music-1-042",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": { "ar": "كمّل اسم أغنية عبد الحليم حافظ: «نبتدي منين ___»", "en": "Finish the title of this Abdel Halim Hafez song: \"Where Do We Begin ___?\"" },
+      "a": { "ar": "الحكاية", "en": "the Story" },
+      "x": [
+        { "ar": "الكلام", "en": "the Talk" },
+        { "ar": "الطريق", "en": "the Road" },
+        { "ar": "الغرام", "en": "the Romance" }
+      ],
+      "note": { "ar": "كلمات محمد حمزة وألحان محمد عبد الوهاب.", "en": "Words by Mohamed Hamza, music by Mohamed Abdel Wahab." },
+      "src": [{ "wiki": "ar", "title": "نبتدي منين الحكاية", "ev": ["نبتدي منين الحكاية", "عبد الحليم حافظ", "كلمات محمد حمزة", "ألحان محمد عبد الوهاب"] }]
+    },
+    {
+      "id": "a-music-1-043",
+      "cat": "a-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "✉️⬇️🌊",
+      "q": { "ar": "أغنية إيه لعبد الحليم حافظ دي؟", "en": "Which Abdel Halim Hafez song is this?" },
+      "a": { "ar": "رسالة من تحت الماء", "en": "A Letter from Under the Water" },
+      "x": [
+        { "ar": "قارئة الفنجان", "en": "The Coffee Cup Reader" },
+        { "ar": "زي الهوا", "en": "Like the Wind" },
+        { "ar": "سواح", "en": "The Wanderer" }
+      ],
+      "src": [{ "wiki": "ar", "title": "رسالة من تحت الماء", "ev": ["رسالة من تحت الماء", "الفنان المصري عبد الحليم حافظ", "الشاعر السوري نزار قباني"] }]
+    },
+    {
+      "id": "a-music-1-044",
+      "cat": "a-music",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "❤️☀️🏖️",
+      "q": { "ar": "أغنية إيه لفيروز دي؟", "en": "Which Fairuz song is this?" },
+      "a": { "ar": "حبيتك بالصيف", "en": "I Loved You in Summer" },
+      "x": [
+        { "ar": "نسّم علينا الهوى", "en": "The Breeze Blew over Us" },
+        { "ar": "سألوني الناس", "en": "People Asked Me" },
+        { "ar": "زهرة المدائن", "en": "The Flower of Cities" }
+      ],
+      "src": [{ "wiki": "ar", "title": "حبيتك بالصيف", "ev": ["حبيتك بالصيف", "غنتها المطربة اللبنانية فيروز", "الأخوان رحباني"] }]
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { getCrew, resetCrew } from "@/lib/server/crews";
+import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
+import { DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
+
+// Online rooms, driven the way browsers drive them: join, open the live feed,
+// send actions. The clock is faked so a whole game runs in milliseconds, and
+// the questions come from the small test library (tests/setup.ts).
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date("2026-11-24T20:00:00Z"));
+  resetCrew("main");
+});
+afterEach(() => {
+  vi.useRealTimers();
+});
+
+interface Seat {
+  pid: string;
+  token: string;
+  events: RoomEvent[];
+  view: RoomView;
+  send: (type: string, extra?: Record<string, unknown>) => void;
+  leaveFeed: () => void;
+}
+
+function watch(code: string, pid: string, token: string): Seat {
+  const events: RoomEvent[] = [];
+  const leaveFeed = subscribe(code, pid, token, (e) => events.push(e));
+  return {
+    pid,
+    token,
+    events,
+    get view() {
+      const states = events.filter((e) => e.type === "state");
+      return (states[states.length - 1] as { state: RoomView }).state;
+    },
+    send: (type, extra = {}) => act(code, { pid, token, type, ...extra }),
+    leaveFeed,
+  };
+}
+const sit = (code: string, name: string) => {
+  const { pid, token } = joinRoom(code, name);
+  return watch(code, pid, token);
+};
+
+// Twists off unless a test asks: plain scores are easier to reason about.
+const PLAIN: Partial<GameSettings> = { speed: false, joker: false, pick: false, wager: false, length: "quick" };
+
+function room(names: string[], settings: Partial<GameSettings> = {}, format: Format = "all") {
+  const code = createRoom({ format });
+  const seats = names.map((n) => sit(code, n));
+  seats[0].send("settings", { ...PLAIN, ...settings });
+  return { code, seats, host: seats[0] };
+}
+
+const tick = (ms: number) => vi.advanceTimersByTimeAsync(ms);
+const me = (seat: Seat) => seat.view.players.find((p) => p.id === seat.pid)!;
+
+/** Starts the game and runs the clock to the first question. */
+async function begin(r: ReturnType<typeof room>) {
+  r.host.send("start");
+  await tick(INTRO_MS);
+  expect(r.host.view.phase).toBe("question");
+}
+
+/** The right answer to the question on the table, straight from the server's memory. */
+function truth(code: string): Answer {
+  const { question, staged } = peek(code)!;
+  if (question.type === "tf") return question.a as boolean;
+  if (question.type === "num") return question.a as number;
+  if (question.type === "order") return staged.order;
+  return staged.right;
+}
+function wrong(code: string): Answer {
+  const { question, staged } = peek(code)!;
+  if (question.type === "tf") return !question.a;
+  if (question.type === "num") return (question.a as number) + 5000;
+  if (question.type === "order") return [...staged.order].reverse();
+  return (staged.right + 1) % 4;
+}
+
+const errorCode = (fn: () => unknown) => {
+  try {
+    fn();
+  } catch (err) {
+    return err instanceof RoomError ? err.code : `not a RoomError: ${err}`;
+  }
+  return "no error";
+};
+
+describe("creating and joining", () => {
+  it("makes a four-letter code without I or O, for the chosen format", () => {
+    for (let i = 0; i < 30; i++) expect(createRoom()).toMatch(/^[A-HJ-NP-Z]{4}$/);
+    expect(roomSummary(createRoom({ format: "buzz" })).format).toBe("buzz");
+    expect(roomSummary(createRoom({ format: "nonsense" })).format).toBe("all");
+    expect(errorCode(() => roomSummary("QQQQ"))).toBe("not-found");
+  });
+
+  it("seats the first player as host and gives everyone a colour of their own", () => {
+    const { seats, host } = room(["Hamada", "Mokhtar", "Salma"]);
+    expect(host.view.hostId).toBe(host.pid);
+    expect(new Set(host.view.players.map((p) => p.color)).size).toBe(3);
+    expect(seats[1].view.you).toBe(seats[1].pid);
+    expect(seats[1].view.role).toBe("player");
+  });
+
+  it("tidies names and refuses empty ones", () => {
+    expect(cleanName("  Hamada   Emad  ")).toBe("Hamada Emad");
+    expect(cleanName("x".repeat(40))).toHaveLength(16);
+    expect(errorCode(() => cleanName("   "))).toBe("bad-name");
+    expect(errorCode(() => cleanName(7))).toBe("bad-name");
+  });
+
+  it("stops at ten players", () => {
+    const code = createRoom();
+    for (let i = 0; i < MAX_PLAYERS; i++) joinRoom(code, `P${i}`);
+    expect(roomSummary(code).full).toBe(true);
+    expect(errorCode(() => joinRoom(code, "Late"))).toBe("full");
+  });
+
+  it("refuses actions and feeds without the player's own token", () => {
+    const { code, host } = room(["Hamada", "Mokhtar"]);
+    expect(errorCode(() => act(code, { pid: host.pid, token: "nope", type: "start" }))).toBe("forbidden");
+    expect(errorCode(() => subscribe(code, host.pid, "nope", () => {}))).toBe("forbidden");
+    expect(errorCode(() => act(code, { pid: host.pid, token: host.token, type: "dance" }))).toBe("bad-request");
+  });
+
+  it("lets only the host change settings, and only valid ones stick", () => {
+    const { seats, host } = room(["Hamada", "Mokhtar"]);
+    expect(errorCode(() => seats[1].send("settings", { length: "long" }))).toBe("forbidden");
+    host.send("settings", { length: "long", seconds: 30, mix: "hard", cats: ["a-film", "made-up"], types: ["mc", "tf", "nope"], teams: 7, speed: true });
+    const s = seats[1].view.settings;
+    expect(s).toMatchObject({ length: "long", seconds: 30, mix: "hard", cats: ["a-film"], types: ["mc", "tf"], teams: 0, speed: true });
+    expect(seats[1].view.stock).toEqual({ total: 12, fresh: 12 });
+  });
+
+  it("starts from the defaults the README promises", () => {
+    expect(createRoom()).toBeTruthy();
+    expect(DEFAULT_SETTINGS).toMatchObject({ length: "standard", seconds: 20, speed: true, joker: true, pick: true, wager: true, teams: 0 });
+  });
+});
+
+describe("keeping secrets", () => {
+  it("never sends the answer before the reveal", async () => {
+    for (const type of ["mc", "tf", "num", "order", "odd", "fill", "emoji", "pic"]) {
+      const r = room(["Hamada", "Mokhtar"], { types: [type as never] });
+      await begin(r);
+      const view = r.seats[1].view;
+      const sent = JSON.stringify(view);
+      expect(view.sol).toBeNull();
+      expect(view.q!.type).toBe(type);
+      expect(sent).not.toContain('"right"');
+      expect(sent).not.toContain("secret-name");
+      const { question } = peek(r.code)!;
+      if (type === "num") expect(sent).not.toContain(String(question.a));
+      if (type === "pic") expect(view.q!.img).toMatch(/^\/api\/img\/[\w-]{10,}$/);
+      // Other players' answers stay private too.
+      r.host.send("answer", { answer: truth(r.code) });
+      expect(r.seats[1].view.players.find((p) => p.id === r.host.pid)).toMatchObject({ answered: true, answer: null, correct: null, delta: 0 });
+      r.seats[1].send("answer", { answer: wrong(r.code) });
+      expect(r.seats[1].view.phase).toBe("reveal");
+      expect(r.seats[1].view.sol!.right).toEqual(truth(r.code));
+    }
+  });
+
+  it("shows a 'who am I?' clue by clue, and the options only to a player who commits", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["who"], seconds: 20 });
+    await begin(r);
+    const [a, b] = r.seats;
+    expect(a.view.q).toMatchObject({ clueCount: 4, options: null, points: 150 });
+    expect(a.view.q!.clues).toHaveLength(1);
+    await tick(8000 + 450);
+    expect(a.view.q!.clues).toHaveLength(2);
+    expect(a.view.q!.points).toBe(120);
+    a.send("lock");
+    expect(a.view.q!.options).toHaveLength(4);
+    expect(a.view.yours.locked).toBe(true);
+    expect(b.view.q!.options).toBeNull();
+    expect(JSON.stringify(b.view)).not.toContain("Right fx-");
+  });
+});
+
+describe("everyone answers", () => {
+  it("scores a right answer, a wrong one and a missed one", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"] });
+    await begin(r);
+    const [a, b, c] = r.seats;
+    a.send("answer", { answer: truth(r.code) });
+    b.send("answer", { answer: wrong(r.code) });
+    expect(a.view.phase).toBe("question");
+    await tick(20_000 + 450);
+    expect(a.view.phase).toBe("reveal");
+    expect(me(a)).toMatchObject({ correct: true, delta: 100, score: 100, streak: 1 });
+    expect(me(b)).toMatchObject({ correct: false, delta: 0, score: 0, streak: 0 });
+    expect(me(c)).toMatchObject({ correct: null, delta: 0, answer: null });
+  });
+
+  it("reveals as soon as everyone present has answered, and moves on by itself", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    const first = r.host.view.q!.key;
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    expect(r.host.view.phase).toBe("reveal");
+    expect(r.host.view.nextAt - r.host.view.now).toBe(REVEAL_MS);
+    await tick(REVEAL_MS + 50);
+    expect(r.host.view.phase).toBe("question");
+    expect(r.host.view.q!.key).not.toBe(first);
+    expect(r.host.view.qIndex).toBe(1);
+  });
+
+  it("ignores a second answer and an answer after the bell", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    const right = truth(r.code);
+    r.host.send("answer", { answer: wrong(r.code) });
+    r.host.send("answer", { answer: right });
+    expect(r.host.view.yours.answer).not.toEqual(right);
+    await tick(20_000 + 450);
+    r.seats[1].send("answer", { answer: right });
+    expect(me(r.seats[1]).correct).toBeNull();
+    expect(errorCode(() => r.host.send("answer", { answer: 9 }))).toBe("no error"); // too late to matter
+  });
+
+  it("refuses an answer of the wrong shape", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    expect(errorCode(() => r.host.send("answer", { answer: 7 }))).toBe("bad-request");
+    expect(errorCode(() => r.host.send("answer", { answer: true }))).toBe("bad-request");
+    expect(r.host.view.yours.answer).toBeNull();
+  });
+
+  it("pays more for a fast answer and for answers in a row", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], speed: true });
+    await begin(r);
+    r.host.send("answer", { answer: truth(r.code) }); // at once: full speed bonus
+    await tick(10_000);
+    r.seats[1].send("answer", { answer: truth(r.code) }); // halfway
+    expect(me(r.host).delta).toBe(150);
+    expect(me(r.seats[1]).delta).toBe(125);
+    await tick(REVEAL_MS + 50);
+    r.host.send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: wrong(r.code) });
+    expect(me(r.host)).toMatchObject({ delta: 160, streak: 2 }); // 100 + 50 speed + 10 streak
+    expect(me(r.seats[1]).streak).toBe(0);
+  });
+
+  it("doubles with the joker, charges 100 for a miss, and gives two per game", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], joker: true });
+    await begin(r);
+    expect(r.host.view.yours.jokers).toBe(2);
+    r.host.send("answer", { answer: truth(r.code), joker: true });
+    r.seats[1].send("answer", { answer: wrong(r.code), joker: true });
+    expect(me(r.host)).toMatchObject({ delta: 200, joker: true });
+    expect(me(r.seats[1])).toMatchObject({ delta: 0, score: 0, joker: true }); // never below zero
+    await tick(REVEAL_MS + 50);
+    r.host.send("answer", { answer: wrong(r.code), joker: true });
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(me(r.host)).toMatchObject({ delta: -100, score: 100 });
+    expect(r.host.view.yours.jokers).toBe(0);
+    await tick(REVEAL_MS + 50);
+    r.host.send("answer", { answer: truth(r.code), joker: true }); // none left: a plain answer
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(me(r.host)).toMatchObject({ delta: 100, joker: false });
+  });
+
+  it("true or false is worth 60 on a shorter clock", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["tf"] });
+    await begin(r);
+    expect(r.host.view.span).toBe(12_000);
+    expect(r.host.view.q!.points).toBe(60);
+    r.host.send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: wrong(r.code) });
+    expect(me(r.host).delta).toBe(60);
+  });
+
+  it("closest number: the nearest guess wins, spot on earns a bonus", async () => {
+    const r = room(["A", "B", "C", "D"], { types: ["num"] });
+    await begin(r);
+    const answer = truth(r.code) as number;
+    const [a, b, c, d] = r.seats;
+    a.send("answer", { answer });
+    b.send("answer", { answer: answer + 3 });
+    c.send("answer", { answer: answer - 40 });
+    d.send("answer", { answer: answer + 900 });
+    expect(me(a)).toMatchObject({ rank: 1, correct: true, delta: 150 });
+    expect(me(b)).toMatchObject({ rank: 2, correct: false, delta: 60 });
+    expect(me(c)).toMatchObject({ rank: 3, delta: 0 }); // four players: two places pay
+    expect(me(d)).toMatchObject({ rank: 4, delta: 0 });
+    expect(a.view.sol!.right).toBe(answer);
+  });
+
+  it("put in order: all four right is 100, otherwise 20 for each one in place", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["order"] });
+    await begin(r);
+    const order = truth(r.code) as number[];
+    expect(r.host.view.span).toBe(30_000);
+    r.seats[0].send("answer", { answer: order });
+    r.seats[1].send("answer", { answer: [order[1], order[0], order[2], order[3]] });
+    r.seats[2].send("answer", { answer: [...order].reverse() });
+    expect(me(r.seats[0])).toMatchObject({ correct: true, delta: 100 });
+    expect(me(r.seats[1])).toMatchObject({ correct: false, delta: 40 });
+    expect(me(r.seats[2])).toMatchObject({ correct: false, delta: 0 });
+    expect(r.host.view.sol!.values).toHaveLength(4);
+  });
+
+  it("who am I: commit early for more points, and a late commit still gets its ten seconds", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["who"], seconds: 20 });
+    await begin(r);
+    const [a, b, c] = r.seats;
+    a.send("lock"); // first clue: 150
+    a.send("answer", { answer: truth(r.code) });
+    await tick(8450 * 3); // now on the last clue
+    expect(b.view.q!.clues).toHaveLength(4);
+    b.send("lock");
+    await tick(8500); // the question's own clock has run out, but b is still choosing
+    expect(b.view.phase).toBe("question");
+    b.send("answer", { answer: truth(r.code) });
+    await tick(2000);
+    expect(a.view.phase).toBe("reveal");
+    expect(me(a)).toMatchObject({ correct: true, delta: 150 });
+    expect(me(b)).toMatchObject({ correct: true, delta: 60 });
+    expect(me(c)).toMatchObject({ correct: null, delta: 0 });
+    expect(a.view.sol!.clues).toHaveLength(4);
+  });
+
+  it("who am I: answering without committing is ignored, and committing then freezing is a miss", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["who"], seconds: 20 });
+    await begin(r);
+    r.host.send("answer", { answer: truth(r.code) });
+    expect(r.host.view.yours.answer).toBeNull();
+    r.seats[1].send("lock");
+    await tick(ANSWER_MS + 500);
+    r.seats[1].send("answer", { answer: truth(r.code) }); // too slow
+    expect(r.seats[1].view.yours.answer).toBeNull();
+    await tick(24_000); // past the last clue
+    expect(r.host.view.phase).toBe("reveal");
+    expect(me(r.seats[1])).toMatchObject({ correct: false, delta: 0 });
+  });
+
+  it("does not wait for a player who has gone offline", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"] });
+    await begin(r);
+    r.seats[2].leaveFeed();
+    r.seats[0].send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(r.host.view.phase).toBe("reveal");
+    expect(r.host.view.players.find((p) => p.id === r.seats[2].pid)!.online).toBe(false);
+  });
+});
+
+describe("a whole game", () => {
+  it("plays three rounds of five, shows standings between rounds, and ends", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf", "fill"] });
+    await begin(r);
+    const asked: string[] = [];
+    const cats: string[] = [];
+    for (let round = 0; round < 3; round++) {
+      cats.push(r.host.view.cat!);
+      for (let i = 0; i < 5; i++) {
+        expect(r.host.view).toMatchObject({ phase: "question", round, qIndex: i, rounds: 3, perRound: 5 });
+        asked.push(r.host.view.q!.id);
+        r.host.send("answer", { answer: truth(r.code) });
+        r.seats[1].send("answer", { answer: wrong(r.code) });
+        await tick(REVEAL_MS + 50);
+      }
+      if (round < 2) {
+        expect(r.host.view.phase).toBe("scores");
+        await tick(SCORES_MS + 50);
+        expect(r.host.view.phase).toBe("intro");
+        await tick(INTRO_MS + 50);
+      }
+    }
+    expect(r.host.view.phase).toBe("done");
+    expect(new Set(asked).size).toBe(15);
+    expect(new Set(cats).size).toBe(3); // a different category each round
+    expect(me(r.host).score).toBeGreaterThan(me(r.seats[1]).score);
+    expect(r.host.view.q).toBeNull();
+  });
+
+  it("remembers what the crew has seen, across games and across rooms", async () => {
+    const play = async (r: ReturnType<typeof room>) => {
+      await begin(r);
+      const ids: string[] = [];
+      while (r.host.view.phase !== "done") {
+        if (r.host.view.phase === "question") {
+          ids.push(r.host.view.q!.id);
+          r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+        }
+        await tick(REVEAL_MS + 50);
+      }
+      return ids;
+    };
+    const settings = { types: ["mc" as const] };
+    const first = await play(room(["Hamada", "Mokhtar"], settings));
+    expect(first).toHaveLength(15);
+    expect(getCrew("main").seen.size).toBe(15);
+
+    // A new room, the same crew: the three left unseen come first, then old ones return.
+    const again = room(["Hamada", "Mokhtar"], settings);
+    expect(again.host.view.stock).toEqual({ total: 18, fresh: 3 });
+    const second = await play(again);
+    const fresh = second.filter((id) => !first.includes(id));
+    expect(fresh).toHaveLength(3);
+    expect(getCrew("main").seen.size).toBe(18);
+    expect(again.host.view.stock.fresh).toBe(0);
+  });
+
+  it("lets the host skip a pause, freeze the game and end it early", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    expect(errorCode(() => r.seats[1].send("next"))).toBe("forbidden");
+    r.host.send("hold");
+    expect(r.host.view.hold).toBe(true);
+    await tick(60_000);
+    expect(r.host.view.phase).toBe("reveal"); // still frozen
+    r.host.send("hold");
+    await tick(1600);
+    expect(r.host.view).toMatchObject({ phase: "question", qIndex: 1, hold: false });
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    r.host.send("next");
+    expect(r.host.view).toMatchObject({ phase: "question", qIndex: 2 });
+    expect(errorCode(() => r.seats[1].send("stop"))).toBe("forbidden");
+    r.host.send("stop");
+    expect(r.host.view.phase).toBe("done");
+    r.host.send("lobby");
+    expect(r.host.view.phase).toBe("lobby");
+  });
+
+  it("can start again from the final standings with clean scores", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    r.host.send("stop");
+    expect(me(r.host).score).toBe(100);
+    r.host.send("start");
+    expect(r.host.view).toMatchObject({ phase: "intro", round: 0 });
+    expect(me(r.host).score).toBe(0);
+  });
+
+  it("welcomes a latecomer mid-game", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    const late = sit(r.code, "Salma");
+    expect(late.view.phase).toBe("question");
+    expect(late.view.q!.options).toHaveLength(4);
+    late.send("answer", { answer: truth(r.code) });
+    r.seats.forEach((s) => s.send("answer", { answer: wrong(r.code) }));
+    expect(me(late).score).toBe(100);
+  });
+});
+
+describe("last place picks the category", () => {
+  it("asks whoever is last, and plays what they choose", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], pick: true });
+    await begin(r);
+    for (let i = 0; i < 5; i++) {
+      r.host.send("answer", { answer: truth(r.code) });
+      r.seats[1].send("answer", { answer: wrong(r.code) });
+      await tick(REVEAL_MS + 50);
+    }
+    await tick(SCORES_MS + 50);
+    const view = r.host.view;
+    expect(view.phase).toBe("pick");
+    expect(view.pick!.by).toBe(r.seats[1].pid);
+    expect(view.pick!.choices).toHaveLength(2); // three categories, one already played
+    expect(view.pick!.choices).not.toContain(view.cat);
+    expect(errorCode(() => r.host.send("pick", { cat: view.pick!.choices[0] }))).toBe("forbidden");
+    expect(errorCode(() => r.seats[1].send("pick", { cat: "w-nowhere" }))).toBe("bad-request");
+    r.seats[1].send("pick", { cat: view.pick!.choices[1] });
+    expect(r.host.view).toMatchObject({ phase: "intro", cat: view.pick!.choices[1], round: 1 });
+  });
+
+  it("picks for them when they take too long, or leave", async () => {
+    const toPick = async () => {
+      const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], pick: true });
+      await begin(r);
+      for (let i = 0; i < 5; i++) {
+        r.host.send("answer", { answer: truth(r.code) });
+        r.seats[1].send("answer", { answer: truth(r.code) });
+        r.seats[2].send("answer", { answer: wrong(r.code) });
+        await tick(REVEAL_MS + 50);
+      }
+      await tick(SCORES_MS + 50);
+      expect(r.host.view.phase).toBe("pick");
+      expect(r.host.view.pick!.by).toBe(r.seats[2].pid);
+      return r;
+    };
+    const slow = await toPick();
+    const offered = slow.host.view.pick!.choices;
+    await tick(PICK_MS + 450);
+    expect(slow.host.view.phase).toBe("intro");
+    expect(offered).toContain(slow.host.view.cat);
+
+    const gone = await toPick();
+    gone.seats[2].send("leave");
+    expect(gone.host.view.phase).toBe("intro");
+  });
+
+  it("skips the pick when only one category is left", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], pick: true, cats: ["a-film", "w-geo"] });
+    await begin(r);
+    for (let i = 0; i < 5; i++) {
+      r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+      await tick(REVEAL_MS + 50);
+    }
+    await tick(SCORES_MS + 50);
+    expect(r.host.view.phase).toBe("intro");
+    expect(r.host.view.round).toBe(1);
+  });
+});
+
+describe("the final wager", () => {
+  async function toWager(r: ReturnType<typeof room>) {
+    await begin(r);
+    for (let n = 0; n < 14; n++) {
+      if (r.host.view.phase !== "question") await tick(SCORES_MS + INTRO_MS + 100);
+      r.host.send("answer", { answer: truth(r.code) });
+      r.seats[1].send("answer", { answer: wrong(r.code) });
+      await tick(REVEAL_MS + 50);
+    }
+    expect(r.host.view.phase).toBe("wager");
+  }
+
+  it("takes secret bets before the last question, then pays or charges them", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf"], wager: true });
+    await toWager(r);
+    const [a, b] = r.seats;
+    const before = me(a).score;
+    expect(a.view.q).toBeNull(); // the question is not shown yet
+    expect(a.view.yours.maxBet).toBe(Math.max(100, Math.floor(before / 20) * 10));
+    expect(b.view.yours.maxBet).toBe(100); // even with nothing, you may bet 100
+    expect(errorCode(() => a.send("bet", { amount: a.view.yours.maxBet + 10 }))).toBe("bad-request");
+    expect(errorCode(() => a.send("bet", { amount: -5 }))).toBe("bad-request");
+    a.send("bet", { amount: a.view.yours.maxBet });
+    expect(b.view.players.find((p) => p.id === a.pid)!.answered).toBe(true);
+    expect(JSON.stringify(b.view)).not.toContain('"bet":' + a.view.yours.maxBet);
+    b.send("bet", { amount: 100 });
+    expect(a.view.phase).toBe("question");
+    expect(a.view.q!.wager).toBe(true);
+    const bet = a.view.yours.bet!;
+    const base = a.view.q!.points;
+    a.send("answer", { answer: truth(r.code) });
+    b.send("answer", { answer: truth(r.code) });
+    expect(me(a).score).toBe(before + base + bet);
+    expect(me(b).score).toBe(base + 100);
+    await tick(REVEAL_MS + 50);
+    expect(a.view.phase).toBe("done");
+  });
+
+  it("starts the question when the betting time runs out, and a wrong answer loses the bet", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], wager: true });
+    await toWager(r);
+    const before = me(r.host).score;
+    r.host.send("bet", { amount: 200 });
+    await tick(WAGER_MS + 450);
+    expect(r.host.view.phase).toBe("question");
+    r.host.send("answer", { answer: wrong(r.code) });
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(me(r.host).score).toBe(before - 200);
+    expect(me(r.seats[1]).delta).toBe(100); // no bet, plain points
+  });
+});
+
+describe("the buzzer", () => {
+  const buzzRoom = (names: string[], settings: Partial<GameSettings> = {}) => room(names, { types: ["mc"], ...settings }, "buzz");
+
+  it("hides the options until someone buzzes, and shows them only to that player", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar", "Salma"]);
+    await begin(r);
+    const [a, b] = r.seats;
+    expect(a.view.q).toMatchObject({ mode: "buzz", options: null });
+    b.send("buzz");
+    expect(a.view.buzz).toMatchObject({ by: b.pid });
+    expect(a.view.buzz!.until - a.view.now).toBe(ANSWER_MS);
+    expect(b.view.q!.options).toHaveLength(4);
+    expect(a.view.q!.options).toBeNull();
+    a.send("buzz"); // too late
+    expect(a.view.buzz!.by).toBe(b.pid);
+    a.send("answer", { answer: truth(r.code) }); // not yours to answer
+    expect(a.view.phase).toBe("question");
+  });
+
+  it("gives a right answer its points and ends the question", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    await begin(r);
+    r.seats[1].send("buzz");
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(r.host.view.phase).toBe("reveal");
+    expect(me(r.seats[1])).toMatchObject({ correct: true, delta: 100, streak: 1 });
+    expect(me(r.host)).toMatchObject({ correct: null, delta: 0 });
+  });
+
+  it("costs 50 for a wrong answer, rules that option out and opens the question to the others", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar", "Salma"]);
+    await begin(r);
+    const [a, b, c] = r.seats;
+    r.seats.forEach((s) => s.send("answer", { answer: 0 })); // nobody has buzzed: ignored
+    await tick(5000);
+    a.send("buzz");
+    const miss = wrong(r.code) as number;
+    a.send("answer", { answer: miss });
+    expect(a.view.phase).toBe("question");
+    expect(a.view.buzz).toBeNull();
+    expect(me(a)).toMatchObject({ out: true, score: 0 });
+    expect(b.view.q!.gone).toEqual([miss]);
+    expect(b.view.deadline - b.view.now).toBe(15_000); // the clock picks up where it stopped
+    a.send("buzz"); // out for this question
+    expect(a.view.buzz).toBeNull();
+    b.send("buzz");
+    expect(errorCode(() => b.send("answer", { answer: miss }))).toBe("bad-request");
+    b.send("answer", { answer: truth(r.code) });
+    expect(me(b)).toMatchObject({ correct: true, delta: 100 });
+    expect(me(c).delta).toBe(0);
+    expect(a.view.phase).toBe("reveal");
+  });
+
+  it("really takes the 50 from someone who has points", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    await begin(r);
+    r.host.send("buzz");
+    r.host.send("answer", { answer: truth(r.code) });
+    await tick(REVEAL_MS + 50);
+    r.host.send("buzz");
+    r.host.send("answer", { answer: wrong(r.code) });
+    expect(me(r.host)).toMatchObject({ score: 50, streak: 0 });
+    r.seats[1].send("buzz");
+    const left = [0, 1, 2, 3].filter((i) => i !== truth(r.code) && !r.host.view.q!.gone.includes(i));
+    r.seats[1].send("answer", { answer: left[0] });
+    expect(r.host.view.phase).toBe("reveal"); // everyone is out
+    expect(me(r.host).delta).toBe(-50);
+    expect(r.host.view.players.every((p) => p.correct === false)).toBe(true);
+  });
+
+  it("counts running out of time after buzzing as a wrong answer", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    await begin(r);
+    r.host.send("buzz");
+    await tick(ANSWER_MS + 450);
+    expect(r.host.view.buzz).toBeNull();
+    expect(me(r.host)).toMatchObject({ out: true });
+    expect(r.host.view.phase).toBe("question");
+  });
+
+  it("ends with no winner when nobody buzzes", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    await begin(r);
+    await tick(20_000 + 450);
+    expect(r.host.view.phase).toBe("reveal");
+    expect(r.host.view.players.every((p) => p.correct === null && p.delta === 0)).toBe(true);
+  });
+
+  it("ends a true-or-false after one wrong answer, since that gives it away", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar", "Salma"], { types: ["tf"] });
+    await begin(r);
+    r.host.send("buzz");
+    expect(r.host.view.buzz!.until - r.host.view.now).toBe(6000);
+    r.host.send("answer", { answer: wrong(r.code) });
+    expect(r.host.view.phase).toBe("reveal");
+  });
+
+  it("stops after three wrong answers, when one option is left", async () => {
+    const r = buzzRoom(["A", "B", "C", "D", "E"]);
+    await begin(r);
+    const { staged } = peek(r.code)!;
+    const misses = [0, 1, 2, 3].filter((i) => i !== staged.right);
+    for (let i = 0; i < 3; i++) {
+      r.seats[i].send("buzz");
+      r.seats[i].send("answer", { answer: misses[i] });
+    }
+    expect(r.host.view.phase).toBe("reveal");
+  });
+
+  it("plays 'who am I?' on the buzzer: the clues stop while someone answers", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"], { types: ["who"], seconds: 20 });
+    await begin(r);
+    await tick(8450); // second clue
+    expect(r.host.view.q!.clues).toHaveLength(2);
+    r.host.send("buzz");
+    await tick(5000);
+    expect(r.host.view.q!.clues).toHaveLength(2); // frozen
+    r.host.send("answer", { answer: truth(r.code) });
+    expect(me(r.host)).toMatchObject({ correct: true, delta: 120 });
+  });
+
+  it("plays 'closest number' and 'put in order' with everyone answering", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"], { types: ["num"] });
+    await begin(r);
+    expect(r.host.view.q!.mode).toBe("all");
+    r.host.send("buzz");
+    expect(r.host.view.buzz).toBeNull();
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    expect(r.host.view.phase).toBe("reveal");
+  });
+
+  it("uses the joker on a buzz: double if right, minus 100 if wrong", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"], { joker: true });
+    await begin(r);
+    r.host.send("buzz", { joker: true });
+    r.host.send("answer", { answer: truth(r.code) });
+    expect(me(r.host)).toMatchObject({ delta: 200, joker: true });
+    await tick(REVEAL_MS + 50);
+    r.host.send("buzz", { joker: true });
+    r.host.send("answer", { answer: wrong(r.code) });
+    expect(me(r.host).score).toBe(100);
+  });
+
+  it("moves on if the player who buzzed disappears", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar", "Salma"]);
+    await begin(r);
+    r.seats[1].send("buzz");
+    r.seats[1].send("leave");
+    expect(r.host.view.buzz).toBeNull();
+    expect(r.host.view.phase).toBe("question");
+    r.host.send("buzz");
+    expect(r.host.view.buzz!.by).toBe(r.host.pid);
+  });
+});
+
+describe("teams", () => {
+  it("spreads players over the teams and lets them switch in the lobby", () => {
+    const r = room(["A", "B", "C", "D", "E"], { teams: 2 });
+    expect(r.host.view.players.map((p) => p.team)).toEqual([0, 1, 0, 1, 0]);
+    const late = sit(r.code, "F");
+    expect(me(late).team).toBe(1); // the smaller team
+    late.send("team", { team: 0 });
+    expect(me(late).team).toBe(0);
+    expect(errorCode(() => late.send("team", { team: 5 }))).toBe("bad-request");
+    expect(errorCode(() => late.send("shuffle"))).toBe("forbidden");
+    r.host.send("shuffle");
+    const sizes = [0, 1].map((t) => r.host.view.players.filter((p) => p.team === t).length);
+    expect(sizes).toEqual([3, 3]);
+    r.host.send("settings", { teams: 0 });
+    expect(r.host.view.players.every((p) => p.team === -1)).toBe(true);
+    expect(r.host.view.teamScores).toBeNull();
+  });
+
+  it("everyone answers: a team earns the average of its members", async () => {
+    const r = room(["A", "B", "C"], { teams: 2, types: ["mc"] }); // teams: A+C against B
+    await begin(r);
+    r.seats[0].send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    r.seats[2].send("answer", { answer: wrong(r.code) });
+    expect(r.host.view.teamScores).toEqual([50, 100]);
+    expect(me(r.seats[0]).score).toBe(100); // personal scores are still kept
+  });
+
+  it("buzzer: one member answers for the team, and a miss shuts the whole team out", async () => {
+    const r = room(["A", "B", "C", "D"], { teams: 2, types: ["mc"] }, "buzz"); // A+C against B+D
+    await begin(r);
+    const [a, b, c, d] = r.seats;
+    a.send("buzz");
+    a.send("answer", { answer: wrong(r.code) });
+    expect(me(c).out).toBe(true);
+    c.send("buzz");
+    expect(a.view.buzz).toBeNull();
+    d.send("buzz");
+    d.send("answer", { answer: truth(r.code) });
+    expect(a.view.teamScores).toEqual([0, 100]);
+    expect(me(b).delta).toBe(0);
+  });
+});
+
+describe("people coming and going", () => {
+  it("lets the host remove a player, who is told", () => {
+    const r = room(["Hamada", "Mokhtar"]);
+    expect(errorCode(() => r.seats[1].send("kick", { target: r.host.pid }))).toBe("forbidden");
+    r.host.send("kick", { target: r.seats[1].pid });
+    expect(r.seats[1].events.at(-1)).toEqual({ type: "gone" });
+    expect(r.host.view.players).toHaveLength(1);
+  });
+
+  it("passes the room on when the host leaves, at once or after a dropped connection", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"]);
+    r.host.send("leave");
+    expect(r.seats[1].view.hostId).toBe(r.seats[1].pid);
+    r.seats[1].leaveFeed();
+    await tick(5000);
+    expect(r.seats[2].view.hostId).toBe(r.seats[1].pid); // a refresh would be back by now
+    await tick(11_000);
+    expect(r.seats[2].view.hostId).toBe(r.seats[2].pid);
+  });
+
+  it("puts a returning player back in their seat with their score", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    r.seats[1].leaveFeed();
+    const back = watch(r.code, r.seats[1].pid, r.seats[1].token);
+    expect(me(back)).toMatchObject({ score: 100, online: true });
+    expect(back.view.phase).toBe("reveal");
+  });
+
+  it("carries reactions to everyone, and only the known ones", () => {
+    const r = room(["Hamada", "Mokhtar"]);
+    r.seats[1].send("react", { emoji: REACTIONS[0] });
+    expect(r.host.events.at(-1)).toEqual({ type: "react", from: r.seats[1].pid, emoji: REACTIONS[0] });
+    expect(errorCode(() => r.seats[1].send("react", { emoji: "<script>" }))).toBe("bad-request");
+  });
+
+  it("lets a player rename themselves", () => {
+    const r = room(["Hamada", "Mokhtar"]);
+    r.seats[1].send("rename", { name: "  Mokhtar the Great, king of trivia " });
+    expect(me(r.seats[1]).name).toBe("Mokhtar the Grea");
+  });
+});
+
+describe("the big screen", () => {
+  it("watches without playing, and sees no more than a player would", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] }, "buzz");
+    const seat = joinScreen(r.code);
+    const screen = watch(r.code, seat.pid, seat.token);
+    expect(screen.view).toMatchObject({ role: "screen", you: "" });
+    expect(screen.view.players).toHaveLength(2); // a screen is not a player
+    expect(errorCode(() => screen.send("start"))).toBe("forbidden");
+    await begin(r);
+    expect(screen.view.q!.options).toBeNull();
+    expect(screen.view.sol).toBeNull();
+    r.host.send("buzz");
+    expect(screen.view.buzz!.by).toBe(r.host.pid);
+    expect(screen.view.q!.options).toBeNull(); // only the buzzer sees them
+    r.host.send("answer", { answer: truth(r.code) });
+    expect(screen.view.sol).not.toBeNull();
+    expect(screen.view.q!.options).toHaveLength(4);
+  });
+
+  it("does not hold up a question that everyone has answered", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    const seat = joinScreen(r.code);
+    const screen = watch(r.code, seat.pid, seat.token);
+    await begin(r);
+    expect(screen.view.q!.options).toHaveLength(4);
+    r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+    expect(screen.view.phase).toBe("reveal");
+    expect(errorCode(() => subscribe(r.code, seat.pid, "wrong", () => {}))).toBe("forbidden");
+  });
+});

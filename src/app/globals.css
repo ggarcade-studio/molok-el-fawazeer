@@ -892,7 +892,7 @@
     --tilt: -9deg;
     position: absolute;
     z-index: 4;
-    top: 34%;
+    top: 3.7rem;
     left: 50%;
     translate: -50% 0;
     padding: 0.1rem 1.2rem 0.25rem;

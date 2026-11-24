@@ -257,7 +257,7 @@ export function LocalGame() {
         )}
       </div>
 
-      <footer className="flex flex-col gap-1">
+      <footer className="flex flex-col gap-1 pb-1.5">
         <div className="flex min-h-11 items-center justify-between gap-3">
           {revealed && (
             <p className="display text-2xl" aria-live="polite" data-mine>

@@ -346,8 +346,10 @@ export function offerCategories(
     any.add(q.cat);
     if (!o.seen.has(q.id)) fresh.set(q.cat, (fresh.get(q.cat) ?? 0) + 1);
   }
-  const rank = (cat: string) => (o.played.includes(cat) ? 2 : 0) + ((fresh.get(cat) ?? 0) >= o.per ? 0 : 1);
-  return shuffled([...any], rand)
+  // A category already played this game comes back only when nothing else is left.
+  const unplayed = [...any].filter((cat) => !o.played.includes(cat));
+  const rank = (cat: string) => ((fresh.get(cat) ?? 0) >= o.per ? 0 : 1);
+  return shuffled(unplayed.length ? unplayed : [...any], rand)
     .sort((a, b) => rank(a) - rank(b))
     .slice(0, o.count);
 }
