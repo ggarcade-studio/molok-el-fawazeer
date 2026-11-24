@@ -31,7 +31,6 @@ export const WIKIS = {
 export const LIMITS = { q: 150, option: 42, note: 150, clue: 120, item: 38, unit: 16, value: 14 };
 
 const ARABIC = /[؀-ۿ]/;
-const LATIN = /[A-Za-z]/;
 
 /** Loose form used to compare two answers: case, accents, tashkeel and punctuation ignored. */
 export function loose(text) {

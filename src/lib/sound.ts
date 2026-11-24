@@ -4,7 +4,7 @@
 
 import { useSyncExternalStore } from "react";
 
-const KEY = "molok-trend:muted";
+const KEY = "molok-fawazeer:muted";
 let ctx: AudioContext | null = null;
 let muted: boolean | null = null;
 const listeners = new Set<() => void>();
@@ -69,7 +69,7 @@ function tone(freq: number, start: number, length: number, type: OscillatorType 
   osc.stop(t0 + length + 0.02);
 }
 
-export type Sound = "tap" | "right" | "wrong" | "tick" | "reveal" | "win" | "double" | "blind";
+export type Sound = "tap" | "right" | "wrong" | "tick" | "reveal" | "win" | "double" | "buzz" | "clue" | "round" | "ask";
 
 export function play(sound: Sound) {
   if (readMuted()) return;
@@ -81,7 +81,7 @@ export function play(sound: Sound) {
       tone(880, 0, 0.05, "square", 0.05);
       break;
     case "reveal":
-      // a quick drum roll under the counting number
+      // a quick drum roll before the answer
       for (let i = 0; i < 9; i++) tone(180 + i * 22, i * 0.085, 0.07, "triangle", 0.08);
       break;
     case "right":
@@ -97,9 +97,21 @@ export function play(sound: Sound) {
       tone(660, 0, 0.08, "square", 0.07);
       tone(990, 0.07, 0.12, "square", 0.07);
       break;
-    case "blind":
-      tone(392, 0, 0.14, "triangle", 0.12);
-      tone(311, 0.13, 0.3, "triangle", 0.12);
+    case "buzz":
+      // the bell on the table
+      tone(1320, 0, 0.5, "sine", 0.2);
+      tone(1980, 0, 0.35, "sine", 0.08);
+      break;
+    case "clue":
+      tone(740, 0, 0.09, "triangle", 0.1);
+      tone(988, 0.08, 0.14, "triangle", 0.1);
+      break;
+    case "ask":
+      tone(440, 0, 0.08, "triangle", 0.1);
+      tone(660, 0.07, 0.12, "triangle", 0.1);
+      break;
+    case "round":
+      [392, 523, 659, 784].forEach((f, i) => tone(f, i * 0.1, i === 3 ? 0.4 : 0.12, "triangle", 0.13));
       break;
     case "win":
       [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, i * 0.13, i === 5 ? 0.5 : 0.14, "triangle", 0.15));

@@ -5,7 +5,7 @@
 
 import { useSyncExternalStore } from "react";
 
-const PREFIX = "molok-trend:";
+const PREFIX = "molok-fawazeer:";
 const listeners = new Set<() => void>();
 
 export function readStored(key: string): string | null {

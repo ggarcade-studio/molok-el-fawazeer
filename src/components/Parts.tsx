@@ -1,0 +1,199 @@
+"use client";
+
+// Small pieces shared by every screen: avatars, the countdown, confetti,
+// standings, and the floating reactions.
+
+import { useEffect, useRef, useState } from "react";
+import { formatNumber } from "@/lib/engine";
+import { play } from "@/lib/sound";
+import { fill } from "@/lib/strings";
+import { categoryOf, REACTIONS, TEAMS } from "@/lib/types";
+import { Crown } from "./Icons";
+import { useLang } from "./Providers";
+
+/** Ten player colours that hold their own on the purple background. */
+export const PLAYER_COLORS = ["#ffc42e", "#62ccf2", "#ff8a7a", "#45e0a0", "#c9a3ff", "#ff9f43", "#ff86cf", "#a5e86a", "#8fb2ff", "#f2e6c4"];
+
+export function Avatar({ name, color, large }: { name: string; color: number | string; large?: boolean }) {
+  const fill_ = typeof color === "string" ? color : PLAYER_COLORS[color % PLAYER_COLORS.length];
+  return (
+    <span className={`avatar ${large ? "avatar-lg" : ""}`} style={{ "--c": fill_ } as React.CSSProperties} aria-hidden>
+      {name.trim().charAt(0).toUpperCase()}
+    </span>
+  );
+}
+
+/** A burst of paper for the winner. */
+export function Confetti() {
+  const pieces = Array.from({ length: 70 }, (_, i) => i);
+  return (
+    <div className="confetti" aria-hidden>
+      {pieces.map((i) => (
+        <i
+          key={i}
+          style={
+            {
+              left: `${(i * 37) % 100}%`,
+              background: PLAYER_COLORS[i % PLAYER_COLORS.length],
+              "--dur": `${2.4 + ((i * 13) % 20) / 10}s`,
+              "--delay": `${((i * 7) % 15) / 10}s`,
+              "--drift": `${((i * 29) % 30) - 15}vw`,
+              "--spin": `${360 + ((i * 53) % 720)}deg`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
+    </div>
+  );
+}
+
+/** Milliseconds left until `deadline` (on this device's clock), refreshed ten times a second. */
+export function useCountdown(deadline: number, frozen = false): number {
+  const [left, setLeft] = useState(() => Math.max(0, deadline - Date.now()));
+  useEffect(() => {
+    if (frozen) return;
+    const tick = () => setLeft(Math.max(0, deadline - Date.now()));
+    const id = setInterval(tick, 100);
+    const first = setTimeout(tick, 0);
+    return () => {
+      clearInterval(id);
+      clearTimeout(first);
+    };
+  }, [deadline, frozen]);
+  return left;
+}
+
+/** The ring that empties as the time runs out, ticking through the last three seconds. */
+export function Clock({ deadline, span, frozen, silent }: { deadline: number; span: number; frozen?: boolean; silent?: boolean }) {
+  const left = useCountdown(deadline, frozen);
+  const secs = Math.ceil(left / 1000);
+  const lastTick = useRef(0);
+  useEffect(() => {
+    if (silent || frozen || secs > 3 || secs < 1 || secs === lastTick.current) return;
+    lastTick.current = secs;
+    play("tick");
+  }, [secs, silent, frozen]);
+  return (
+    <div
+      className={`clock ${secs <= 3 && !frozen ? "clock-urgent" : ""} ${frozen ? "clock-frozen" : ""}`}
+      style={{ "--left": Math.min(1, left / Math.max(1, span)) } as React.CSSProperties}
+      role="timer"
+      aria-label={String(secs)}
+    >
+      {secs}
+    </div>
+  );
+}
+
+/** The pause between questions, counted down. */
+export function NextIn({ at, last, held }: { at: number; last?: boolean; held?: boolean }) {
+  const { t } = useLang();
+  const left = useCountdown(at, held);
+  return (
+    <p className="dock-note" role="status">
+      {held ? t.held : last ? t.seeResults : fill(t.nextIn, { n: Math.ceil(left / 1000) })}
+    </p>
+  );
+}
+
+export function CategoryTag({ cat, className = "" }: { cat: string | null; className?: string }) {
+  const { say } = useLang();
+  const category = categoryOf(cat);
+  if (!category) return null;
+  return (
+    <span className={`tag ${className}`}>
+      <span aria-hidden>{category.icon}</span>
+      {say(category)}
+    </span>
+  );
+}
+
+export interface StandingRow {
+  key: string;
+  name: string;
+  color: number | string;
+  score: number;
+  note?: string;
+}
+
+export function Standings({ rows, highlight, compact }: { rows: StandingRow[]; highlight?: string; compact?: boolean }) {
+  const { t } = useLang();
+  return (
+    <ol className={`flex w-full flex-col ${compact ? "gap-1.5" : "gap-2"}`}>
+      {rows.map((row, i) => (
+        <li
+          key={row.key}
+          className={`flex items-center gap-3 rounded-2xl px-3 ${compact ? "py-1" : "py-2"} ${i === 0 ? "bg-milk text-ink" : "bg-ink/60"} ${row.key === highlight && i !== 0 ? "shadow-[inset_0_0_0_2px_var(--color-mango)]" : ""}`}
+        >
+          <span className="display w-7 text-center text-2xl">{i === 0 ? <Crown className="mx-auto text-mango-deep" /> : i + 1}</span>
+          <Avatar name={row.name} color={row.color} large={!compact} />
+          <span className="min-w-0 flex-1 truncate text-start font-bold">
+            {row.name}
+            {row.note && <span className="ms-2 text-xs font-semibold opacity-70">{row.note}</span>}
+          </span>
+          <span className="display text-2xl tabular-nums" dir="ltr">
+            {formatNumber(row.score)}
+          </span>
+          <span className="text-xs font-semibold opacity-70">{t.points}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** A team's colour and name in the current language. */
+export function useTeamName() {
+  const { lang, t } = useLang();
+  return (team: number) => fill(t.teamName, { name: TEAMS[team]?.[lang] ?? String(team + 1) });
+}
+
+export interface Floating {
+  id: number;
+  emoji: string;
+  name: string;
+  left: number;
+}
+
+/** Reactions floating up the screen. */
+export function FloatingReactions({ floating }: { floating: Floating[] }) {
+  return (
+    <>
+      {floating.map((f) => (
+        <span key={f.id} className="reaction" style={{ left: `${f.left}%` }}>
+          {f.emoji}
+          <small>{f.name}</small>
+        </span>
+      ))}
+    </>
+  );
+}
+
+/** The button that opens the reactions, and the reactions to send. */
+export function ReactionButton({ send, corner }: { send: (type: string, extra?: Record<string, unknown>) => void; corner?: boolean }) {
+  const { t } = useLang();
+  const [open, setOpen] = useState(false);
+  return (
+    <div className={corner ? "fixed end-4 bottom-4 z-20" : "relative flex-none"}>
+      {open && (
+        <div className="absolute end-0 bottom-14 z-20 flex w-max max-w-[86vw] flex-wrap justify-end gap-2 rounded-2xl bg-ink p-2 shadow-[0_0_0_2px_var(--color-iris)]">
+          {REACTIONS.map((emoji) => (
+            <button
+              key={emoji}
+              type="button"
+              className="rounded-xl bg-plum px-3 py-2 text-lg font-bold"
+              onClick={() => {
+                send("react", { emoji });
+                setOpen(false);
+              }}
+            >
+              {emoji}
+            </button>
+          ))}
+        </div>
+      )}
+      <button type="button" className="icon-btn text-xl" aria-expanded={open} aria-label={t.react} onClick={() => setOpen(!open)}>
+        😂
+      </button>
+    </div>
+  );
+}

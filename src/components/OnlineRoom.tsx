@@ -1,0 +1,591 @@
+"use client";
+
+// An online room: everyone on their own phone, the server keeping the clock,
+// the buzzer order and the answers. This screen is the name form, the lobby,
+// the game and the final standings, driven by the room's live feed.
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import { play } from "@/lib/sound";
+import { readStored, writeStored } from "@/lib/storage";
+import { fill, FORMAT_TEXT } from "@/lib/strings";
+import { categoryOf, MAX_PLAYERS, TEAMS, type Answer, type GameSettings, type RoomView } from "@/lib/types";
+import { Board } from "./Board";
+import { Dock } from "./Dock";
+import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } from "./GameParts";
+import { Close } from "./Icons";
+import { Avatar, Confetti, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName } from "./Parts";
+import { useLang } from "./Providers";
+import { SettingsForm } from "./SettingsForm";
+import { Invite, useShareLink } from "./ShareQr";
+import { SoundToggle, TopBar } from "./TopBar";
+import { useRoom, type Seat } from "./useRoom";
+
+type Status = "checking" | "missing" | "full" | "name" | "live" | "gone";
+type Send = (type: string, extra?: Record<string, unknown>) => void;
+
+function readSeat(code: string): Seat | null {
+  try {
+    const seat = JSON.parse(readStored(`room:${code}`) ?? "null");
+    return seat?.pid && seat?.token ? seat : null;
+  } catch {
+    return null;
+  }
+}
+
+export function OnlineRoom({ code }: { code: string }) {
+  const { lang, t } = useLang();
+  const router = useRouter();
+  const [status, setStatus] = useState<Status>("checking");
+  const [seat, setSeat] = useState<Seat | null>(null);
+  const [name, setName] = useState("");
+  const [joining, setJoining] = useState(false);
+  const [nameError, setNameError] = useState(false);
+
+  const { view, setView, offset, lost, floating, send } = useRoom(code, seat, {
+    onGone: () => {
+      writeStored(`room:${code}`, null);
+      setSeat(null);
+      setStatus("gone");
+    },
+    onRefused: (reason) => {
+      writeStored(`room:${code}`, null);
+      setSeat(null);
+      setStatus(reason === "not-found" ? "missing" : "name");
+    },
+  });
+
+  // First visit: is there a seat saved for this room, and does the room exist?
+  useEffect(() => {
+    let cancelled = false;
+    const saved = readSeat(code);
+    (async () => {
+      if (saved) {
+        if (!cancelled) {
+          setSeat(saved);
+          setStatus("live");
+        }
+        return;
+      }
+      try {
+        const res = await fetch(`/api/rooms/${code}`);
+        if (cancelled) return;
+        if (res.status === 404) return setStatus("missing");
+        const info = await res.json();
+        setName(readStored("name") ?? "");
+        setStatus(info.full ? "full" : "name");
+      } catch {
+        if (!cancelled) setStatus("missing");
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [code]);
+
+  async function join(e: React.FormEvent) {
+    e.preventDefault();
+    if (!name.trim()) return setNameError(true);
+    setJoining(true);
+    setNameError(false);
+    try {
+      const res = await fetch(`/api/rooms/${code}/join`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name }),
+      });
+      const data = await res.json();
+      if (res.status === 404) return setStatus("missing");
+      if (res.status === 409) return setStatus("full");
+      if (!res.ok) return setNameError(true);
+      writeStored("name", name.trim());
+      writeStored(`room:${code}`, JSON.stringify(data));
+      setSeat(data);
+      setStatus("live");
+    } catch {
+      setNameError(true);
+    } finally {
+      setJoining(false);
+    }
+  }
+
+  async function leave() {
+    await send("leave");
+    writeStored(`room:${code}`, null);
+    router.push(`/${lang}`);
+  }
+
+  // ---------- before you are seated ----------
+  if (status !== "live" || !view) {
+    const message = status === "missing" ? t.roomMissing : status === "full" ? t.roomFull : status === "gone" ? t.roomGone : null;
+    return (
+      <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 pb-10">
+        <TopBar />
+        {status === "name" ? (
+          <form onSubmit={join} className="mt-10 flex flex-col gap-3">
+            <h1 className="display text-5xl text-mango">{t.nameTitle}</h1>
+            <p className="opacity-80">{fill(t.nameHint, { code })}</p>
+            <input
+              className="field mt-2 text-lg"
+              value={name}
+              maxLength={16}
+              autoFocus
+              autoComplete="nickname"
+              placeholder={t.namePlaceholder}
+              aria-label={t.namePlaceholder}
+              aria-invalid={nameError}
+              onChange={(e) => setName(e.target.value)}
+            />
+            {nameError && (
+              <p className="font-semibold text-tomato" role="alert">
+                {t.badName}
+              </p>
+            )}
+            <button type="submit" className="btn btn-mango btn-big mt-2" disabled={joining}>
+              {joining ? t.joining : t.joinRoom}
+            </button>
+          </form>
+        ) : message ? (
+          <div className="mt-16 flex flex-col items-start gap-5">
+            <p className="display text-3xl leading-snug">{message}</p>
+            <Link href={`/${lang}`} className="btn btn-mango">
+              {t.home}
+            </Link>
+          </div>
+        ) : (
+          <p className="mt-16 text-center opacity-70" role="status">
+            {lost ? t.reconnecting : t.loading}
+          </p>
+        )}
+      </main>
+    );
+  }
+
+  const banner = lost && (
+    <p className="fixed inset-x-0 top-0 z-50 bg-tomato py-1 text-center text-sm font-bold text-ink" role="status">
+      {t.reconnecting}
+    </p>
+  );
+
+  if (view.phase === "lobby") {
+    return (
+      <>
+        {banner}
+        <Lobby view={view} code={code} send={send} leave={leave} />
+      </>
+    );
+  }
+  if (view.phase === "done") {
+    return (
+      <>
+        {banner}
+        <Finale view={view} send={send} leave={leave} />
+        <FloatingReactions floating={floating} />
+      </>
+    );
+  }
+  return (
+    <>
+      {banner}
+      <Game view={view} setView={setView} offset={offset} code={code} send={send} leave={leave} />
+      <FloatingReactions floating={floating} />
+    </>
+  );
+}
+
+// ---------- lobby ----------
+
+function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send: Send; leave: () => void }) {
+  const { lang, t } = useLang();
+  const teamName = useTeamName();
+  const screen = useShareLink(`/room/${code}/screen`);
+  const isHost = view.you === view.hostId;
+  const host = view.players.find((p) => p.id === view.hostId);
+  const me = view.players.find((p) => p.id === view.you);
+  const format = FORMAT_TEXT[lang][view.format];
+
+  const player = (p: RoomView["players"][number]) => (
+    <li key={p.id} className={`flex items-center gap-3 rounded-2xl bg-plum px-3 py-2 ${p.online ? "" : "opacity-50"}`} data-player={p.name}>
+      <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? TEAMS[p.team].color : p.color} large />
+      <span className="min-w-0 flex-1 truncate font-bold">{p.name}</span>
+      <span className="text-xs font-semibold opacity-70">{p.id === view.hostId ? t.hostBadge : p.id === view.you ? t.youBadge : p.online ? "" : t.offline}</span>
+      {isHost && p.id !== view.you && (
+        <button type="button" className="icon-btn h-9 w-9 flex-none" aria-label={`${t.kick} ${p.name}`} onClick={() => send("kick", { target: p.id })}>
+          <Close />
+        </button>
+      )}
+    </li>
+  );
+
+  return (
+    <main className="mx-auto flex min-h-dvh w-full max-w-4xl flex-col px-4 pb-10">
+      <TopBar />
+      <div className="grid gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:items-start">
+        <div className="flex flex-col gap-4">
+          <Invite code={code} />
+          <section className="ticket">
+            <h2 className="display text-2xl">{t.screenTitle}</h2>
+            <p className="mt-1 text-sm opacity-80">{t.screenHint}</p>
+            <p className="mt-2 text-sm font-bold break-all text-mango" dir="ltr">
+              {screen.link.replace(/^https?:\/\//, "")}
+            </p>
+            <a href={`/${lang}/room/${code}/screen`} target="_blank" rel="noreferrer" className="btn btn-royal btn-small mt-3">
+              {t.screenOpen}
+            </a>
+          </section>
+        </div>
+
+        <div className="flex flex-col gap-6">
+          <section className="ticket ticket-mango" data-format={view.format}>
+            <h2 className="display text-3xl">{format.name}</h2>
+            <p className="text-sm font-semibold">{format.hint}</p>
+          </section>
+
+          <section>
+            <h2 className="display mb-2 text-xl">
+              {t.playersTitle}{" "}
+              <span className="opacity-60">
+                {view.players.length}/{MAX_PLAYERS}
+              </span>
+            </h2>
+            {view.settings.teams ? (
+              <div className="grid gap-3 sm:grid-cols-2">
+                {Array.from({ length: view.settings.teams }, (_, team) => (
+                  <div key={team} className="rounded-3xl p-2" style={{ boxShadow: `inset 0 0 0 2px ${TEAMS[team].color}` }} data-team={team}>
+                    <div className="mb-2 flex items-center justify-between gap-2 px-1">
+                      <h3 className="display text-xl" style={{ color: TEAMS[team].color }}>
+                        {teamName(team)}
+                      </h3>
+                      {me?.team !== team && (
+                        <button type="button" className="btn btn-small" onClick={() => send("team", { team })}>
+                          {t.joinTeam}
+                        </button>
+                      )}
+                    </div>
+                    <ul className="flex flex-col gap-2">{view.players.filter((p) => p.team === team).map(player)}</ul>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <ul className="grid gap-2 sm:grid-cols-2">{view.players.map(player)}</ul>
+            )}
+            {isHost && view.settings.teams > 0 && (
+              <button type="button" className="btn btn-ghost btn-small mt-3" onClick={() => send("shuffle")}>
+                {t.shuffleTeams}
+              </button>
+            )}
+          </section>
+
+          <SettingsForm value={view.settings} onChange={(patch: Partial<GameSettings>) => send("settings", patch)} disabled={!isHost} stock={view.stock} />
+
+          {isHost ? (
+            <button type="button" className="btn btn-mango btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={view.stock.total === 0} onClick={() => send("start")}>
+              {t.start}
+            </button>
+          ) : (
+            <p className="rounded-2xl bg-plum px-4 py-3 font-semibold" role="status">
+              {fill(t.waitingHost, { host: host?.name ?? "" })}
+            </p>
+          )}
+          <button type="button" className="btn btn-ghost btn-small self-start" onClick={leave}>
+            {t.leave}
+          </button>
+        </div>
+      </div>
+    </main>
+  );
+}
+
+// ---------- final standings ----------
+
+function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () => void }) {
+  const { t } = useLang();
+  const { players, teams } = useStandings(view);
+  const isHost = view.you === view.hostId;
+  const host = view.players.find((p) => p.id === view.hostId);
+  const top = teams ?? players;
+  const tie = top.length > 1 && top[0].score === top[1].score;
+  return (
+    <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 pb-24">
+      <TopBar />
+      <Confetti />
+      <h1 className="display mt-6 mb-5 text-center text-5xl text-mango">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
+      {teams && (
+        <div className="mb-5">
+          <Standings rows={teams} />
+        </div>
+      )}
+      <Standings rows={players} highlight={view.you} compact={Boolean(teams)} />
+      <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
+        {isHost ? (
+          <>
+            <button type="button" className="btn btn-mango btn-big" onClick={() => send("start")}>
+              {t.anotherGame}
+            </button>
+            <button type="button" className="btn btn-royal" onClick={() => send("lobby")}>
+              {t.backToLobby}
+            </button>
+          </>
+        ) : (
+          <p className="rounded-2xl bg-plum px-4 py-3 text-center font-semibold" role="status">
+            {fill(t.waitingHostAgain, { host: host?.name ?? "" })}
+          </p>
+        )}
+        <button type="button" className="btn btn-ghost" onClick={leave}>
+          {t.leave}
+        </button>
+      </div>
+      <ReactionButton send={send} corner />
+    </main>
+  );
+}
+
+// ---------- a game in play ----------
+
+function Game({ view, setView, offset, code, send, leave }: { view: RoomView; setView: (next: RoomView) => void; offset: number; code: string; send: Send; leave: () => void }) {
+  const { lang, t, say } = useLang();
+  const [armed, setArmed] = useState<string | null>(null); // the question the joker is switched on for
+  const [menu, setMenu] = useState(false);
+
+  const q = view.q;
+  const me = view.players.find((p) => p.id === view.you);
+  const isHost = view.you === view.hostId;
+  const asking = view.phase === "question" && q !== null;
+  const revealed = view.phase === "reveal" && q !== null;
+  const present = view.players.filter((p) => p.online).length;
+  const answered = view.players.filter((p) => p.answered).length;
+  const jokerOn = Boolean(q) && armed === q?.key;
+  const last = view.round === view.rounds - 1 && view.qIndex === view.perRound - 1;
+
+  const answer = (value: Answer) => {
+    if (!q || view.yours.answer !== null) return;
+    play("tap");
+    // Show the choice at once; the server's copy follows a moment later.
+    if (q.mode === "all") setView({ ...view, yours: { ...view.yours, answer: value, armed: view.yours.armed || jokerOn } });
+    send("answer", { answer: value, joker: jokerOn });
+  };
+  const lock = () => {
+    play("double");
+    send("lock", { joker: jokerOn });
+  };
+  const buzz = () => send("buzz", { joker: jokerOn });
+
+  // The controls under the card.
+  let dock: React.ReactNode;
+  const hostBar = isHost && (
+    <span className="flex gap-2">
+      <button type="button" className="btn btn-ghost btn-small" onClick={() => send("hold")}>
+        {view.hold ? t.resume : t.hold}
+      </button>
+      <button type="button" className="btn btn-royal btn-small" onClick={() => send("next")}>
+        {t.next}
+      </button>
+    </span>
+  );
+  const pauseRow = (
+    <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+      <NextIn at={view.nextAt - offset} last={revealed && last} held={view.hold} />
+      {hostBar}
+    </div>
+  );
+
+  if (q && (asking || revealed)) {
+    const buzzing = q.mode === "buzz" && asking;
+    const by = view.players.find((p) => p.id === view.buzz?.by);
+    dock = (
+      <Dock
+        key={q.key}
+        q={q}
+        sol={view.sol}
+        mine={view.yours.answer ?? me?.answer ?? null}
+        onAnswer={answer}
+        locked={view.yours.locked}
+        lockUntil={view.yours.lockUntil - offset}
+        onLock={lock}
+        buzzer={
+          buzzing
+            ? {
+                state: view.buzz ? (view.buzz.by === view.you ? "mine" : "theirs") : me?.out ? "out" : "open",
+                name: by?.name ?? "",
+                until: (view.buzz?.until ?? 0) - offset,
+                span: q.type === "tf" ? 6000 : 10_000,
+                onBuzz: buzz,
+              }
+            : undefined
+        }
+        picks={revealed ? picksOf(view) : undefined}
+        guesses={revealed ? guessesOf(view) : undefined}
+        footer={pauseRow}
+      />
+    );
+  } else if (view.phase === "pick" && view.pick?.by === view.you) {
+    dock = (
+      <div className="dock">
+        {view.pick.choices.map((cat) => (
+          <button key={cat} type="button" className="btn btn-big w-full" data-cat={cat} onClick={() => send("pick", { cat })}>
+            <span aria-hidden>{categoryOf(cat)?.icon}</span>
+            {say(categoryOf(cat))}
+          </button>
+        ))}
+      </div>
+    );
+  } else if (view.phase === "wager") {
+    const max = view.yours.maxBet;
+    const half = Math.round(max / 20) * 10;
+    const amounts = [...new Set([0, half, max])];
+    dock = (
+      <div className="dock">
+        {view.yours.bet === null ? (
+          <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${amounts.length}, minmax(0, 1fr))` }}>
+            {amounts.map((amount, i) => (
+              <button
+                key={amount}
+                type="button"
+                className={`btn btn-big flex-col !gap-0 ${i === amounts.length - 1 ? "btn-mango" : i === 0 ? "btn-royal" : ""}`}
+                data-bet={amount}
+                onClick={() => {
+                  play("double");
+                  send("bet", { amount });
+                }}
+              >
+                <span dir="ltr">{amount}</span>
+                {amount === 0 && <span className="font-sans text-xs font-bold">{t.betNothing}</span>}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <>
+            <p className="display text-center text-3xl text-mango">{fill(t.betPlaced, { n: view.yours.bet })}</p>
+            <p className="dock-note">{t.betWaiting}</p>
+          </>
+        )}
+      </div>
+    );
+  } else {
+    dock = <div className="dock">{view.phase === "pick" ? null : pauseRow}</div>;
+  }
+
+  // The line above the controls: the joker, who has answered, or what you just won.
+  let status: React.ReactNode = null;
+  if (revealed && me) {
+    status = (
+      <p className="display text-2xl" aria-live="polite" data-mine>
+        <span className={me.delta > 0 ? "text-mint" : me.delta < 0 ? "text-tomato" : "opacity-70"} dir="ltr">
+          {me.delta > 0 ? `+${me.delta}` : me.delta < 0 ? me.delta : me.correct === null && q?.mode === "all" ? t.noAnswer : ""}
+        </span>
+        {me.streak > 1 && <span className="ms-3 font-sans text-base font-semibold opacity-80">{fill(t.inARow, { n: me.streak })}</span>}
+      </p>
+    );
+  } else if (asking && q) {
+    const acted = view.yours.answer !== null || view.yours.locked || view.buzz?.by === view.you || me?.out;
+    if (view.yours.armed) status = <p className="text-sm font-bold text-mango">{t.jokerOn}</p>;
+    else if (!acted && view.settings.joker && !q.wager) {
+      status = (
+        <button
+          type="button"
+          className={`btn btn-small ${jokerOn ? "btn-mango" : "btn-royal"}`}
+          aria-pressed={jokerOn}
+          disabled={view.yours.jokers <= 0}
+          title={t.jokerHint}
+          onClick={() => {
+            setArmed(jokerOn ? null : q.key);
+            play("double");
+          }}
+        >
+          {t.joker} ×2
+          <span className="text-xs font-semibold opacity-75">{fill(t.jokersLeft, { n: view.yours.jokers })}</span>
+        </button>
+      );
+    } else if (q.mode === "all" && acted) {
+      status = (
+        <p className="min-w-0 text-sm font-semibold" role="status">
+          {t.waitingOthers} <span className="opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
+        </p>
+      );
+    }
+  }
+
+  // In a buzzer question the card says how it ended.
+  let cardBanner: string | null = null;
+  if (revealed && q?.mode === "buzz") {
+    const winner = view.players.find((p) => p.correct === true);
+    cardBanner = winner ? `👑 ${winner.name}` : t.nobody;
+  } else if (asking && q?.mode === "all" && view.format === "buzz") {
+    cardBanner = t.everyone;
+  }
+
+  return (
+    <main className="mx-auto flex h-dvh w-full max-w-3xl flex-col gap-2 p-2 sm:p-3">
+      <header className="flex items-center justify-between gap-2">
+        <button type="button" className="icon-btn text-xl" aria-label={t.leave} onClick={leave}>
+          <Close />
+        </button>
+        <p className="min-w-0 truncate text-sm font-bold" data-progress>
+          {fill(t.roundOf, { r: view.round + 1, n: view.rounds })}
+          {q && <span className="opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
+        </p>
+        <div className="flex items-center gap-2">
+          {/* The room code: tap it for the QR code, the big-screen link and the host's controls. */}
+          <button type="button" className="btn btn-ghost btn-small display tracking-widest" dir="ltr" aria-label={`${t.invite} ${code}`} onClick={() => setMenu(true)}>
+            {code}
+          </button>
+          <SoundToggle />
+        </div>
+      </header>
+
+      {menu && (
+        <div className="fixed inset-0 z-50 grid place-items-center overflow-y-auto bg-ink/85 p-4" role="dialog" aria-modal="true" aria-label={t.invite} onClick={() => setMenu(false)}>
+          <div className="flex w-full max-w-sm flex-col gap-3" onClick={(e) => e.stopPropagation()}>
+            <Invite code={code} />
+            <a href={`/${lang}/room/${code}/screen`} target="_blank" rel="noreferrer" className="btn btn-royal">
+              {t.screenOpen}
+            </a>
+            {isHost && (
+              <button
+                type="button"
+                className="btn btn-ghost"
+                onClick={() => {
+                  if (window.confirm(t.stopConfirm)) {
+                    send("stop");
+                    setMenu(false);
+                  }
+                }}
+              >
+                {t.stop}
+              </button>
+            )}
+            <button type="button" className="btn btn-big" autoFocus onClick={() => setMenu(false)}>
+              {t.close}
+            </button>
+          </div>
+        </div>
+      )}
+
+      <PlayerStrip view={view} />
+
+      <div className="min-h-0 flex-1">
+        {q && (asking || revealed) ? (
+          <Board
+            key={q.key}
+            q={q}
+            sol={view.sol}
+            clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
+            stamp={stampFor(view)}
+            banner={cardBanner}
+          />
+        ) : (
+          <Interlude view={view} offset={offset} />
+        )}
+      </div>
+
+      <footer className="flex flex-col gap-1">
+        <div className="flex min-h-11 items-center justify-between gap-3">
+          <div className="min-w-0">{status}</div>
+          <ReactionButton send={send} />
+        </div>
+        {dock}
+      </footer>
+    </main>
+  );
+}

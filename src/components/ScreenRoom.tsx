@@ -1,0 +1,210 @@
+"use client";
+
+// The big screen: a TV or laptop that shows the room to everyone in it. It
+// takes no part in the game; phones do the answering. It shows the invite in
+// the lobby, then each question, who buzzed, the answer and the scores.
+
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { readStored, writeStored } from "@/lib/storage";
+import { fill, FORMAT_TEXT } from "@/lib/strings";
+import { MAX_PLAYERS, TEAMS, type RoomView } from "@/lib/types";
+import { Board } from "./Board";
+import { Dock } from "./Dock";
+import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
+import { Avatar, Confetti, FloatingReactions, NextIn, Standings } from "./Parts";
+import { useLang } from "./Providers";
+import { Invite } from "./ShareQr";
+import { Brand, LangSwitch, SoundToggle } from "./TopBar";
+import { useRoom, type Seat } from "./useRoom";
+
+export function ScreenRoom({ code }: { code: string }) {
+  const { lang, t } = useLang();
+  const [seat, setSeat] = useState<Seat | null>(null);
+  const [refused, setRefused] = useState(false);
+  const [retry, setRetry] = useState(0);
+
+  // A screen takes a seat of its own, remembered so a refresh keeps it.
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const saved = JSON.parse(readStored(`screen:${code}`) ?? "null");
+        if (saved?.pid && saved?.token && retry === 0) return setSeat(saved);
+      } catch {
+        // ask for a new one
+      }
+      try {
+        const res = await fetch(`/api/rooms/${code}/screen`, { method: "POST" });
+        if (cancelled) return;
+        if (!res.ok) return setRefused(true);
+        const data = (await res.json()) as Seat;
+        writeStored(`screen:${code}`, JSON.stringify(data));
+        setSeat(data);
+      } catch {
+        if (!cancelled) setRefused(true);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [code, retry]);
+
+  const { view, offset, lost, floating } = useRoom(code, seat, {
+    onGone: () => setRefused(true),
+    onRefused: (reason) => {
+      // A seat from before the server restarted: take a new one, once.
+      writeStored(`screen:${code}`, null);
+      setSeat(null);
+      if (reason === "not-found" || retry > 0) setRefused(true);
+      else setRetry(1);
+    },
+  });
+
+  if (refused || !view) {
+    return (
+      <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center gap-5 px-4 text-center">
+        <p className="display text-3xl">{refused ? t.screenRefused : lost ? t.reconnecting : t.loading}</p>
+        {refused && (
+          <Link href={`/${lang}`} className="btn btn-mango">
+            {t.home}
+          </Link>
+        )}
+      </main>
+    );
+  }
+
+  return (
+    <main className="mx-auto flex h-dvh w-full max-w-[110rem] flex-col gap-3 p-3 lg:p-5">
+      {lost && (
+        <p className="fixed inset-x-0 top-0 z-50 bg-tomato py-1 text-center text-sm font-bold text-ink" role="status">
+          {t.reconnecting}
+        </p>
+      )}
+      <header className="flex items-center justify-between gap-3">
+        <Brand />
+        <p className="tag tag-ink text-sm">{t.screenBadge}</p>
+        <div className="flex items-center gap-2">
+          {view.phase !== "lobby" && view.phase !== "done" && (
+            <p className="font-bold" data-progress>
+              {fill(t.roundOf, { r: view.round + 1, n: view.rounds })}
+              {view.q && <span className="opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
+            </p>
+          )}
+          <span className="display rounded-xl bg-plum px-3 py-1 text-2xl tracking-widest" dir="ltr">
+            {code}
+          </span>
+          <LangSwitch />
+          <SoundToggle />
+        </div>
+      </header>
+      <ScreenBody view={view} offset={offset} code={code} />
+      <FloatingReactions floating={floating} />
+    </main>
+  );
+}
+
+function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; code: string }) {
+  const { lang, t } = useLang();
+  const { players, teams } = useStandings(view);
+  const q = view.q;
+  const asking = view.phase === "question" && q !== null;
+  const revealed = view.phase === "reveal" && q !== null;
+
+  if (view.phase === "lobby") {
+    const format = FORMAT_TEXT[lang][view.format];
+    return (
+      <div className="grid min-h-0 flex-1 items-center gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+        <div className="mx-auto w-full max-w-md">
+          <Invite code={code} />
+        </div>
+        <section className="flex flex-col gap-4">
+          <h1 className="display text-6xl text-mango lg:text-7xl">{t.screenJoin}</h1>
+          <p className="text-xl font-semibold opacity-85">
+            <b className="text-mango">{format.name}:</b> {format.hint}
+          </p>
+          <h2 className="display mt-2 text-2xl">
+            {t.playersTitle}{" "}
+            <span className="opacity-60">
+              {view.players.length}/{MAX_PLAYERS}
+            </span>
+          </h2>
+          {view.players.length === 0 && <p className="opacity-70">{t.screenWaiting}</p>}
+          <ul className="flex flex-wrap gap-3">
+            {view.players.map((p) => (
+              <li key={p.id} className={`flex items-center gap-3 rounded-2xl bg-plum py-2 ps-2 pe-4 text-xl font-bold ${p.online ? "" : "opacity-50"}`}>
+                <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? TEAMS[p.team].color : p.color} large />
+                {p.name}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    );
+  }
+
+  if (view.phase === "done") {
+    const top = teams ?? players;
+    const tie = top.length > 1 && top[0].score === top[1].score;
+    return (
+      <div className="mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col items-center justify-center gap-6 overflow-y-auto">
+        <Confetti />
+        <h1 className="display text-center text-6xl text-mango lg:text-7xl">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
+        {teams && <Standings rows={teams} />}
+        <Standings rows={players} compact={Boolean(teams)} />
+      </div>
+    );
+  }
+
+  // The scoreboard beside the question.
+  const side = (
+    <aside className="hidden min-h-0 flex-col gap-3 overflow-y-auto lg:flex">
+      <h2 className="display text-2xl">{t.standingsTitle}</h2>
+      {teams && <Standings rows={teams} compact />}
+      <Standings rows={players} compact />
+    </aside>
+  );
+
+  let banner: string | null = null;
+  if (asking && view.buzz) banner = fill(t.answering, { name: view.players.find((p) => p.id === view.buzz!.by)?.name ?? "" });
+  else if (asking && q?.mode === "buzz") banner = q.gone.length ? t.stole : t.hiddenOptions;
+  else if (revealed && q?.mode === "buzz") {
+    const winner = view.players.find((p) => p.correct === true);
+    banner = winner ? `👑 ${winner.name}` : t.nobody;
+  }
+
+  return (
+    <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_22rem]">
+      <div className="flex min-h-0 flex-col gap-3">
+        <div className="min-h-0 flex-1">
+          {q && (asking || revealed) ? (
+            <Board key={q.key} q={q} sol={view.sol} clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null} banner={banner} big />
+          ) : (
+            <Interlude view={view} offset={offset} big />
+          )}
+        </div>
+        {q && (asking || revealed) && (q.options || q.type === "tf" || revealed) && (
+          <div className="mx-auto w-full max-w-4xl">
+            <Dock
+              key={q.key}
+              q={q}
+              sol={view.sol}
+              mine={null}
+              onAnswer={() => {}}
+              picks={revealed ? picksOf(view) : undefined}
+              guesses={revealed ? guessesOf(view) : undefined}
+              footer={<NextIn at={view.nextAt - offset} held={view.hold} />}
+              readOnly
+            />
+          </div>
+        )}
+        {asking && q?.mode === "all" && (
+          <p className="text-center font-bold opacity-80" role="status">
+            {fill(t.answeredCount, { n: view.players.filter((p) => p.answered).length, total: view.players.filter((p) => p.online).length })}
+          </p>
+        )}
+      </div>
+      {side}
+    </div>
+  );
+}

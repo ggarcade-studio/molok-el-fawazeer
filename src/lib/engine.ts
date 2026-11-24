@@ -1,0 +1,366 @@
+// The rules of the game as pure functions: laying a question out, judging an
+// answer, scoring, and choosing what to ask next. The room server uses them
+// for online games and the browser uses them for a game on one phone.
+
+import {
+  isOptionType,
+  MIXES,
+  type Answer,
+  type Bi,
+  type Format,
+  type Mix,
+  type PublicQuestion,
+  type QType,
+  type Question,
+  type Solution,
+} from "./types";
+
+export type Rand = () => number;
+
+export function shuffled<T>(list: readonly T[], rand: Rand = Math.random): T[] {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/** A repeatable random source, for tests and for shuffles that must not change on re-render. */
+export function seeded(seed: number): Rand {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export const formatNumber = (n: number) => Math.round(n).toLocaleString("en-US");
+
+// ---------- laying a question out ----------
+
+/** A question with its options (or items) shuffled and the right answer's place remembered. */
+export interface Staged {
+  q: Question;
+  options: Bi[] | null;
+  /** Where the right option landed. */
+  right: number;
+  items: Bi[] | null;
+  /** For "put in order": the shown positions of the items, in the right sequence. */
+  order: number[];
+}
+
+export function stage(q: Question, rand: Rand = Math.random): Staged {
+  if (isOptionType(q.type)) {
+    const all = shuffled([q.a as Bi, ...(q.x ?? [])], rand);
+    return { q, options: all, right: all.indexOf(q.a as Bi), items: null, order: [] };
+  }
+  if (q.type === "order") {
+    const items = q.items ?? [];
+    let seats = items.map((_, i) => i);
+    // Never show them already in the right order.
+    for (let tries = 0; tries < 8; tries++) {
+      seats = shuffled(seats, rand);
+      if (seats.some((from, i) => from !== i)) break;
+    }
+    const shown = seats.map((from) => ({ ar: items[from].ar, en: items[from].en }));
+    const order = items.map((_, rank) => seats.indexOf(rank));
+    return { q, options: null, right: -1, items: shown, order };
+  }
+  return { q, options: null, right: -1, items: null, order: [] };
+}
+
+/** The answer in words. */
+export function answerText(q: Question): Bi {
+  if (q.type === "tf") return q.a ? { ar: "صح", en: "True" } : { ar: "غلط", en: "False" };
+  if (q.type === "num") {
+    const n = formatNumber(q.a as number);
+    // A year reads better without a thousands separator.
+    const plain = !q.unit && (q.a as number) >= 1000 && (q.a as number) <= 2100 ? String(q.a) : n;
+    return { ar: q.unit ? `${plain} ${q.unit.ar}` : plain, en: q.unit ? `${plain} ${q.unit.en}` : plain };
+  }
+  if (q.type === "order") {
+    const items = q.items ?? [];
+    return { ar: items.map((i) => i.ar).join(" ← "), en: items.map((i) => i.en).join(" → ") };
+  }
+  return q.a as Bi;
+}
+
+export function solve(s: Staged): Solution {
+  const q = s.q;
+  let right: Answer;
+  if (q.type === "tf") right = q.a as boolean;
+  else if (q.type === "num") right = q.a as number;
+  else if (q.type === "order") right = s.order;
+  else right = s.right;
+  return {
+    right,
+    text: answerText(q),
+    note: (q.type === "odd" ? q.why : q.note) ?? null,
+    values: q.type === "order" && s.items ? s.items.map((_, shownAt) => q.items![s.order.indexOf(shownAt)].v) : null,
+    clues: q.type === "who" ? (q.clues ?? []) : null,
+    src: q.src.map(({ wiki, title }) => ({ wiki, title })),
+  };
+}
+
+/** What a browser may see of a question while it is being asked. */
+export function present(
+  s: Staged,
+  o: { key: string; mode: Format; showOptions: boolean; gone?: number[]; clue?: number; img?: string | null; fx?: "zoom" | "blur" | null; wager?: boolean },
+): PublicQuestion {
+  const q = s.q;
+  const clue = o.clue ?? 0;
+  return {
+    key: o.key,
+    id: q.id,
+    cat: q.cat,
+    d: q.d,
+    type: q.type,
+    mode: o.mode,
+    text: q.q ?? null,
+    options: o.showOptions ? s.options : null,
+    gone: o.gone ?? [],
+    items: s.items,
+    clues: q.type === "who" ? (q.clues ?? []).slice(0, clue + 1) : [],
+    clueCount: q.type === "who" ? (q.clues ?? []).length : 0,
+    emoji: q.emoji ?? null,
+    img: o.img ?? null,
+    fx: o.fx ?? null,
+    unit: q.unit ?? null,
+    points: q.type === "who" ? WHO_POINTS[Math.min(clue, WHO_POINTS.length - 1)] : basePoints(q.type),
+    wager: o.wager ?? false,
+  };
+}
+
+// ---------- judging ----------
+
+/** Is this a well-formed answer for the question? Guards what arrives from a browser. */
+export function validAnswer(s: Staged, answer: unknown): answer is Answer {
+  const type = s.q.type;
+  if (type === "tf") return typeof answer === "boolean";
+  if (type === "num") return typeof answer === "number" && Number.isInteger(answer) && answer >= 0 && answer <= 9_999_999_999;
+  if (type === "order") {
+    if (!Array.isArray(answer) || answer.length !== s.order.length) return false;
+    return [...answer].sort().every((v, i) => v === i);
+  }
+  return typeof answer === "number" && Number.isInteger(answer) && answer >= 0 && answer < (s.options?.length ?? 0);
+}
+
+/** Right or wrong, and for "put in order" how many items sit in the right place. */
+export function judge(s: Staged, answer: Answer): { correct: boolean; hits: number } {
+  const type = s.q.type;
+  if (type === "tf") return { correct: answer === s.q.a, hits: 0 };
+  if (type === "num") return { correct: answer === s.q.a, hits: 0 };
+  if (type === "order") {
+    const given = answer as number[];
+    const hits = s.order.filter((seat, i) => given[i] === seat).length;
+    return { correct: hits === s.order.length, hits };
+  }
+  return { correct: answer === s.right, hits: 0 };
+}
+
+// ---------- scoring ----------
+
+/** "Who am I?" pays less with every clue you needed. */
+export const WHO_POINTS = [150, 120, 90, 60];
+export const BUZZ_PENALTY = 50;
+export const JOKER_PENALTY = 100;
+const CLOSEST_POINTS = [100, 60, 30];
+const BULLSEYE = 50;
+
+export const basePoints = (type: QType) => (type === "tf" ? 60 : type === "who" ? WHO_POINTS[0] : 100);
+
+/** How long a question lasts, from the room's base time. For "who am I?" this is the time per clue. */
+export function secondsFor(type: QType, base: number): number {
+  if (type === "tf") return Math.round(base * 0.6);
+  if (type === "num") return base + 5;
+  if (type === "order") return base + 10;
+  if (type === "who") return Math.max(6, Math.round(base * 0.4));
+  return base;
+}
+
+export const streakBonus = (streakBefore: number) => Math.min(50, 10 * Math.max(0, streakBefore));
+
+export interface ScoreInput {
+  type: QType;
+  correct: boolean;
+  /** Items in the right place, for "put in order". */
+  hits?: number;
+  /** Which clue was showing when the player committed, for "who am I?". */
+  clue?: number;
+  /** Share of the clock left when they answered, 0 to 1. */
+  timeLeft?: number;
+  /** Right answers in a row before this one. */
+  streak?: number;
+  joker?: boolean;
+  /** Speed and streak bonuses are switched on. */
+  bonuses?: boolean;
+}
+
+/** Points for one answer when everyone answers. A joker doubles a right answer and costs 100 on a wrong one. */
+export function scoreAnswer({ type, correct, hits = 0, clue = 0, timeLeft = 0, streak = 0, joker = false, bonuses = true }: ScoreInput): number {
+  if (!correct) {
+    if (joker) return -JOKER_PENALTY;
+    return type === "order" ? hits * 20 : 0;
+  }
+  let points = type === "who" ? WHO_POINTS[Math.min(clue, WHO_POINTS.length - 1)] : basePoints(type);
+  if (bonuses) {
+    // "Who am I?" already pays for speed through its clues.
+    if (type !== "who") points += Math.round(basePoints(type) * 0.5 * Math.min(1, Math.max(0, timeLeft)));
+    points += streakBonus(streak);
+  }
+  return joker ? points * 2 : points;
+}
+
+/** Points for a right answer after buzzing: no speed bonus, the buzz was the speed. */
+export function scoreBuzz({ type, clue = 0, streak = 0, joker = false, bonuses = true }: Omit<ScoreInput, "correct">): number {
+  const points = (type === "who" ? WHO_POINTS[Math.min(clue, WHO_POINTS.length - 1)] : basePoints(type)) + (bonuses ? streakBonus(streak) : 0);
+  return joker ? points * 2 : points;
+}
+
+/**
+ * Closest number wins: 100 for the closest, then 60 and 30, for the top half
+ * of the table at most. Equal guesses share a place. Spot on earns 50 more.
+ */
+export function rankClosest(guesses: { id: string; value: number }[], truth: number): Map<string, { rank: number; points: number; exact: boolean }> {
+  const out = new Map<string, { rank: number; points: number; exact: boolean }>();
+  const places = Math.min(CLOSEST_POINTS.length, Math.max(1, Math.ceil(guesses.length / 2)));
+  const sorted = [...guesses].sort((a, b) => Math.abs(a.value - truth) - Math.abs(b.value - truth));
+  let rank = 0;
+  sorted.forEach((g, i) => {
+    if (i === 0 || Math.abs(g.value - truth) !== Math.abs(sorted[i - 1].value - truth)) rank = i + 1;
+    const exact = g.value === truth;
+    out.set(g.id, { rank, points: (rank <= places ? CLOSEST_POINTS[rank - 1] : 0) + (exact ? BULLSEYE : 0), exact });
+  });
+  return out;
+}
+
+/** The most a player may bet on the last question: half their points, and never less than 100. */
+export const maxBet = (score: number) => Math.max(100, Math.floor(score / 20) * 10);
+
+// ---------- choosing what to ask ----------
+
+// How often each way of asking comes up, when all are allowed.
+const TYPE_WEIGHT: Record<QType, number> = { mc: 3, pic: 2.2, tf: 1.4, fill: 1.4, odd: 1.3, who: 1.2, num: 1.1, order: 1.1, emoji: 1 };
+/** Types that suit a bet on the last question: one clear pick, no partial credit. */
+const WAGER_TYPES: QType[] = ["mc", "pic", "fill", "odd", "emoji", "tf"];
+
+export interface PickOptions {
+  /** The round's category. Null picks from every allowed category. */
+  cat: string | null;
+  n: number;
+  mix: Mix;
+  /** Allowed categories and types; empty means all. */
+  cats: string[];
+  types: QType[];
+  /** Question id → when this crew last saw it. */
+  seen: Map<string, number>;
+  /** Already asked in this game. */
+  used: Set<string>;
+  /** The last one must suit a wager. */
+  wagerLast?: boolean;
+  rand?: Rand;
+}
+
+function weightedType(byType: Map<QType, Question[]>, usedTypes: QType[], rand: Rand): QType {
+  let total = 0;
+  const weights: [QType, number][] = [];
+  for (const type of byType.keys()) {
+    const again = usedTypes.filter((t) => t === type).length;
+    // A round should feel varied: a type already used is unlikely, except plain multiple choice.
+    const w = TYPE_WEIGHT[type] * (again === 0 ? 1 : type === "mc" && again === 1 ? 0.45 : 0.05);
+    weights.push([type, w]);
+    total += w;
+  }
+  let roll = rand() * total;
+  for (const [type, w] of weights) {
+    roll -= w;
+    if (roll <= 0) return type;
+  }
+  return weights[weights.length - 1][0];
+}
+
+/**
+ * Picks the questions of one round. Unseen questions always come first; when
+ * the crew has seen everything that fits, the ones seen longest ago come back.
+ */
+export function pickRound(pool: readonly Question[], o: PickOptions): Question[] {
+  const rand = o.rand ?? Math.random;
+  const levels = MIXES[o.mix];
+  const picked: Question[] = [];
+  const taken = new Set<string>();
+  const allowed = (q: Question) => !o.used.has(q.id) && !taken.has(q.id) && (o.types.length === 0 || o.types.includes(q.type));
+  const inCats = (q: Question) => o.cats.length === 0 || o.cats.includes(q.cat);
+
+  for (let slot = 0; slot < o.n; slot++) {
+    const want = levels[Math.min(levels.length - 1, Math.floor((slot * levels.length) / o.n))];
+    const wager = Boolean(o.wagerLast) && slot === o.n - 1;
+    const fits = (q: Question) => allowed(q) && (!wager || WAGER_TYPES.includes(q.type));
+    // Nearest first: the round's category, then any allowed category, then anything at all.
+    const scopes = [pool.filter((q) => fits(q) && (o.cat === null ? inCats(q) : q.cat === o.cat)), pool.filter((q) => fits(q) && inCats(q)), pool.filter(fits), pool.filter(allowed)];
+    let choice: Question | null = null;
+    for (const scope of scopes) {
+      if (!scope.length) continue;
+      const fresh = scope.filter((q) => !o.seen.has(q.id));
+      const tiers = [fresh.filter((q) => q.d === want), fresh.filter((q) => Math.abs(q.d - want) === 1), fresh];
+      let tier = tiers.find((t) => t.length > 0);
+      if (!tier) {
+        // Everything here has been seen: bring back what was seen longest ago.
+        const stale = [...scope].sort((a, b) => (o.seen.get(a.id) ?? 0) - (o.seen.get(b.id) ?? 0));
+        const oldest = stale.slice(0, Math.max(8, Math.ceil(stale.length / 4)));
+        tier = oldest.filter((q) => q.d === want);
+        if (!tier.length) tier = oldest;
+      }
+      const byType = new Map<QType, Question[]>();
+      for (const q of tier) {
+        if (!byType.has(q.type)) byType.set(q.type, []);
+        byType.get(q.type)!.push(q);
+      }
+      const type = weightedType(byType, picked.map((p) => p.type), rand);
+      const options = byType.get(type)!;
+      choice = options[Math.floor(rand() * options.length)];
+      break;
+    }
+    if (!choice) break;
+    picked.push(choice);
+    taken.add(choice.id);
+  }
+  return picked;
+}
+
+/** Up to `count` categories to offer for the next round: ones not played yet, with unseen questions, first. */
+export function offerCategories(
+  pool: readonly Question[],
+  o: { cats: string[]; types: QType[]; played: string[]; seen: Map<string, number>; used: Set<string>; count: number; per: number; rand?: Rand },
+): string[] {
+  const rand = o.rand ?? Math.random;
+  const fresh = new Map<string, number>();
+  const any = new Set<string>();
+  for (const q of pool) {
+    if (o.used.has(q.id)) continue;
+    if (o.cats.length && !o.cats.includes(q.cat)) continue;
+    if (o.types.length && !o.types.includes(q.type)) continue;
+    any.add(q.cat);
+    if (!o.seen.has(q.id)) fresh.set(q.cat, (fresh.get(q.cat) ?? 0) + 1);
+  }
+  const rank = (cat: string) => (o.played.includes(cat) ? 2 : 0) + ((fresh.get(cat) ?? 0) >= o.per ? 0 : 1);
+  return shuffled([...any], rand)
+    .sort((a, b) => rank(a) - rank(b))
+    .slice(0, o.count);
+}
+
+/** How many questions fit the settings, and how many of those are still unseen. */
+export function stockOf(pool: readonly Question[], cats: string[], types: QType[], seen: Map<string, number>): { total: number; fresh: number } {
+  let total = 0;
+  let fresh = 0;
+  for (const q of pool) {
+    if (cats.length && !cats.includes(q.cat)) continue;
+    if (types.length && !types.includes(q.type)) continue;
+    total++;
+    if (!seen.has(q.id)) fresh++;
+  }
+  return { total, fresh };
+}

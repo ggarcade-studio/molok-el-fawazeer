@@ -1,0 +1,243 @@
+import categories from "@/data/categories.json";
+
+export type Lang = "ar" | "en";
+export const LANGS: Lang[] = ["ar", "en"];
+export const isLang = (v: string): v is Lang => v === "ar" || v === "en";
+
+/** A piece of text in both languages. */
+export interface Bi {
+  ar: string;
+  en: string;
+}
+
+// ---- the library ----
+
+export interface Category {
+  id: string;
+  group: "arab" | "world";
+  icon: string;
+  ar: string;
+  en: string;
+}
+export const CATEGORIES = categories as Category[];
+export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
+export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? null;
+
+/**
+ * The ways of asking:
+ *  mc     pick one of four            tf     true or false
+ *  num    closest number wins         order  put four things in order
+ *  odd    find the odd one out        who    "who am I?", clues one at a time
+ *  fill   complete the proverb/title  emoji  a title spelled in emoji
+ *  pic    name what is in a photo
+ */
+export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic";
+export const QTYPES: QType[] = ["mc", "pic", "tf", "fill", "odd", "who", "num", "order", "emoji"];
+/** Types answered by picking one of four options. */
+export const OPTION_TYPES: QType[] = ["mc", "odd", "who", "fill", "emoji", "pic"];
+export const isOptionType = (type: QType) => OPTION_TYPES.includes(type);
+
+export type Difficulty = 1 | 2 | 3;
+
+/** One question as the library stores it, answer included. Never sent to a browser mid-question. */
+export interface Question {
+  id: string;
+  cat: string;
+  d: Difficulty;
+  type: QType;
+  q?: Bi;
+  a?: Bi | boolean | number;
+  x?: Bi[];
+  note?: Bi;
+  why?: Bi;
+  unit?: Bi;
+  items?: (Bi & { v: string })[];
+  clues?: Bi[];
+  emoji?: string;
+  img?: string;
+  src: { wiki: string; title: string; rev?: number }[];
+  at?: string;
+}
+
+/** What a player sends back: an option's position, true/false, a number, or an order. */
+export type Answer = number | boolean | number[];
+
+// ---- a game ----
+
+/** all: everyone answers on their own phone against the clock. buzz: first to buzz answers. */
+export type Format = "all" | "buzz";
+export const FORMATS: Format[] = ["all", "buzz"];
+
+export type GameLength = "quick" | "standard" | "long";
+export const LENGTHS: Record<GameLength, { rounds: number; per: number; minutes: number }> = {
+  quick: { rounds: 3, per: 5, minutes: 15 },
+  standard: { rounds: 5, per: 5, minutes: 25 },
+  long: { rounds: 7, per: 5, minutes: 40 },
+};
+export const LENGTH_IDS: GameLength[] = ["quick", "standard", "long"];
+
+/** How hard the questions run. Each is the difficulty of the five questions in a round, in order. */
+export type Mix = "easy" | "normal" | "hard";
+export const MIXES: Record<Mix, Difficulty[]> = {
+  easy: [1, 1, 1, 2, 2],
+  normal: [1, 1, 2, 2, 3],
+  hard: [1, 2, 2, 3, 3],
+};
+export const MIX_IDS: Mix[] = ["easy", "normal", "hard"];
+
+export interface GameSettings {
+  teams: number; // 0 = everyone for themselves, otherwise 2 to 4 teams
+  length: GameLength;
+  seconds: number; // for a four-option question; other types scale from it
+  mix: Mix;
+  cats: string[]; // empty = every category
+  types: QType[]; // empty = every way of asking
+  speed: boolean; // speed and streak bonuses
+  joker: boolean; // two doubles per player
+  pick: boolean; // last place picks the next category
+  wager: boolean; // secret bet on the last question
+}
+
+export const DEFAULT_SETTINGS: GameSettings = {
+  teams: 0,
+  length: "standard",
+  seconds: 20,
+  mix: "normal",
+  cats: [],
+  types: [],
+  speed: true,
+  joker: true,
+  pick: true,
+  wager: true,
+};
+export const SECOND_CHOICES = [15, 20, 30];
+export const TEAM_CHOICES = [0, 2, 3, 4];
+export const MAX_PLAYERS = 10;
+export const JOKERS_PER_GAME = 2;
+
+/** Team colours and names. Mint and tomato are kept for right and wrong. */
+export const TEAMS: { color: string; ar: string; en: string }[] = [
+  { color: "#ffc42e", ar: "الدهبي", en: "Gold" },
+  { color: "#62ccf2", ar: "السماوي", en: "Sky" },
+  { color: "#c9a3ff", ar: "البنفسجي", en: "Violet" },
+  { color: "#ff86cf", ar: "الوردي", en: "Pink" },
+];
+
+// ---- a question on its way to a browser ----
+
+export interface PublicQuestion {
+  /** Changes with every question asked; ties a screen to one question. */
+  key: string;
+  id: string;
+  cat: string;
+  d: Difficulty;
+  type: QType;
+  /** How this question is played: everyone answers, or first to buzz. */
+  mode: Format;
+  text: Bi | null;
+  /** The four options, shuffled. Null while they are hidden from this player. */
+  options: Bi[] | null;
+  /** Options already ruled out by a wrong buzz. */
+  gone: number[];
+  /** Things to put in order, shuffled. */
+  items: Bi[] | null;
+  /** "Who am I?" clues shown so far. */
+  clues: Bi[];
+  clueCount: number;
+  emoji: string | null;
+  img: string | null;
+  fx: "zoom" | "blur" | null;
+  unit: Bi | null;
+  /** Points on offer right now. */
+  points: number;
+  /** The last question, with everyone's secret bet riding on it. */
+  wager: boolean;
+}
+
+/** The answer, sent only once the question is over. */
+export interface Solution {
+  right: Answer;
+  text: Bi;
+  note: Bi | null;
+  /** For "put in order": the value of each item, in the order the items were shown. */
+  values: string[] | null;
+  clues: Bi[] | null;
+  src: { wiki: string; title: string }[];
+}
+
+// ---- an online room, as sent to each player ----
+
+export type RoomPhase = "lobby" | "pick" | "intro" | "wager" | "question" | "reveal" | "scores" | "done";
+
+export interface RoomPlayerView {
+  id: string;
+  name: string;
+  color: number;
+  team: number; // -1 without teams
+  score: number;
+  streak: number;
+  online: boolean;
+  answered: boolean;
+  /** Buzzed wrong on this question and cannot buzz again. */
+  out: boolean;
+  // filled in at the reveal
+  answer: Answer | null;
+  correct: boolean | null;
+  delta: number;
+  joker: boolean;
+  rank: number | null; // closest-number questions
+}
+
+export interface RoomView {
+  code: string;
+  format: Format;
+  phase: RoomPhase;
+  you: string; // empty on a big screen
+  role: "player" | "screen";
+  hostId: string;
+  settings: GameSettings;
+  /** Questions that fit the settings, and how many of them this crew has not seen. */
+  stock: { total: number; fresh: number };
+  round: number; // 0-based
+  rounds: number;
+  qIndex: number; // within the round
+  perRound: number;
+  cat: string | null;
+  pick: { by: string; choices: string[]; until: number } | null;
+  q: PublicQuestion | null;
+  sol: Solution | null;
+  /** When the clock (or the current clue) runs out, and how long it started at. */
+  deadline: number;
+  span: number;
+  /** Buzzer games: who is answering now, and until when. */
+  buzz: { by: string; until: number } | null;
+  nextAt: number;
+  hold: boolean;
+  now: number;
+  players: RoomPlayerView[];
+  teamScores: number[] | null;
+  yours: {
+    answer: Answer | null;
+    /** "Who am I?": committed to answering, the options are open. */
+    locked: boolean;
+    lockUntil: number;
+    armed: boolean;
+    jokers: number;
+    bet: number | null;
+    maxBet: number;
+  };
+}
+
+export type RoomEvent =
+  | { type: "state"; state: RoomView }
+  | { type: "react"; from: string; emoji: string }
+  | { type: "gone" };
+
+export const REACTIONS = ["😂", "🔥", "😱", "👑", "يا حلاوة!", "حرام عليك!", "عاش!", "يا خسارة!"];
+
+/** A crew: the group of friends whose seen questions the server remembers. */
+export interface CrewInfo {
+  id: string;
+  name: string;
+  seen: number;
+}
