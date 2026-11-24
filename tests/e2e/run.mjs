@@ -419,6 +419,15 @@ test("pages: Arabic is right-to-left, English left-to-right, and the switch keep
   equal(page.problems, [], "errors on screen");
 });
 
+test("pages: the game can be added to a phone's home screen", async () => {
+  const res = await fetch(`${BASE}/manifest.webmanifest`);
+  equal(res.status, 200, "the manifest");
+  const manifest = await res.json();
+  equal([manifest.name, manifest.display, manifest.start_url], ["ملوك الفوازير", "standalone", "/"], "what it says");
+  const page = await open("/en");
+  equal(await page.locator('link[rel="manifest"]').count(), 1, "pages point to it");
+});
+
 test("pages: nothing scrolls sideways on a phone, in either language", async () => {
   for (const lang of ["ar", "en"]) {
     for (const where of ["", "/party"]) {

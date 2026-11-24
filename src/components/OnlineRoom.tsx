@@ -15,7 +15,7 @@ import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } from "./GameParts";
 import { Close } from "./Icons";
-import { Avatar, Confetti, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName } from "./Parts";
+import { Avatar, Confetti, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName, useWakeLock } from "./Parts";
 import { useLang } from "./Providers";
 import { SettingsForm, SettingsSummary } from "./SettingsForm";
 import { Invite, useShareLink } from "./ShareQr";
@@ -55,6 +55,8 @@ export function OnlineRoom({ code }: { code: string }) {
       setStatus(reason === "not-found" ? "missing" : "name");
     },
   });
+
+  useWakeLock(status === "live");
 
   // First visit: is there a seat saved for this room, and does the room exist?
   useEffect(() => {

@@ -14,7 +14,7 @@ import { Board, type Stamp } from "./Board";
 import { CrewPicker, useCrew } from "./Crew";
 import { Dock } from "./Dock";
 import { Close } from "./Icons";
-import { Avatar, Confetti, Standings } from "./Parts";
+import { Avatar, Confetti, Standings, useWakeLock } from "./Parts";
 import { useLang } from "./Providers";
 import { SettingsForm } from "./SettingsForm";
 import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
@@ -58,6 +58,7 @@ export function LocalGame() {
   const [game, setGame] = useState<Game | null>(null);
   const [error, setError] = useState(false);
   const crew = useCrew(settings.cats, settings.types);
+  useWakeLock(stage_ === "play");
 
   async function start() {
     setError(false);

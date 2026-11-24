@@ -12,7 +12,7 @@ import { MAX_PLAYERS, TEAMS, type RoomView } from "@/lib/types";
 import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
-import { Avatar, Confetti, FloatingReactions, NextIn, Standings } from "./Parts";
+import { Avatar, Confetti, FloatingReactions, NextIn, Standings, useWakeLock } from "./Parts";
 import { useLang } from "./Providers";
 import { Invite } from "./ShareQr";
 import { Brand, LangSwitch, QuestionLangToggle, SoundToggle } from "./TopBar";
@@ -23,6 +23,7 @@ export function ScreenRoom({ code }: { code: string }) {
   const [seat, setSeat] = useState<Seat | null>(null);
   const [refused, setRefused] = useState(false);
   const [retry, setRetry] = useState(0);
+  useWakeLock(true);
 
   // A screen takes a seat of its own, remembered so a refresh keeps it.
   useEffect(() => {

@@ -71,8 +71,19 @@ function tone(freq: number, start: number, length: number, type: OscillatorType 
 
 export type Sound = "tap" | "right" | "wrong" | "tick" | "reveal" | "win" | "double" | "buzz" | "clue" | "round" | "ask";
 
+// A short buzz in the hand for the moments that matter. Muting silences it too.
+const VIBRATE: Partial<Record<Sound, number | number[]>> = { buzz: 45, right: 25, wrong: [35, 50, 35] };
+
 export function play(sound: Sound) {
   if (readMuted()) return;
+  const pattern = VIBRATE[sound];
+  if (pattern && typeof navigator !== "undefined" && "vibrate" in navigator) {
+    try {
+      navigator.vibrate(pattern);
+    } catch {
+      // not allowed before the first tap; nothing lost
+    }
+  }
   switch (sound) {
     case "tap":
       tone(520, 0, 0.07, "square", 0.06);

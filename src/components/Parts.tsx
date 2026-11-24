@@ -47,6 +47,34 @@ export function Confetti() {
   );
 }
 
+/**
+ * Keeps the screen on while a game is in progress: a phone that dims between
+ * questions drops its live feed and misses the next one. Asked again whenever
+ * the page comes back into view, since the browser lets go when it is hidden.
+ */
+export function useWakeLock(active: boolean) {
+  useEffect(() => {
+    if (!active || typeof navigator === "undefined" || !("wakeLock" in navigator)) return;
+    let lock: WakeLockSentinel | null = null;
+    let stopped = false;
+    const take = async () => {
+      if (stopped || document.visibilityState !== "visible") return;
+      try {
+        lock = await navigator.wakeLock.request("screen");
+      } catch {
+        // battery saver or a browser that says no: the game still works
+      }
+    };
+    void take();
+    document.addEventListener("visibilitychange", take);
+    return () => {
+      stopped = true;
+      document.removeEventListener("visibilitychange", take);
+      void lock?.release().catch(() => {});
+    };
+  }, [active]);
+}
+
 /** Milliseconds left until `deadline` (on this device's clock), refreshed ten times a second. */
 export function useCountdown(deadline: number, frozen = false): number {
   const [left, setLeft] = useState(() => Math.max(0, deadline - Date.now()));

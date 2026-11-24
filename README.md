@@ -20,8 +20,8 @@ A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian c
 - **Online rooms without accounts.** A four-letter code, a QR code and a link. Late arrivals can join mid-game, a refresh puts you back in your seat, and the host can pause, skip ahead, remove players or end the game.
 - **The server keeps the secrets.** The right answer never reaches a browser before the reveal: options stay hidden until they are yours to pick from, clues arrive one at a time, and photos are served under random addresses so a file name cannot give them away. The server runs the clock, the buzzer order and the scoring.
 - **A wrong question can be pulled on the spot.** The host's flag button at the reveal removes the question from play for good.
-- **Game feel.** A rubber stamp for the verdict (صح! or غلط!), synthesized sound effects with a mute button, confetti for the winner, and live reactions that float up on everyone's screen.
-- **Made for phones.** The whole game fits one screen with nothing to scroll, and the answer controls are always in the same place at the bottom.
+- **Game feel.** A rubber stamp for the verdict (صح! or غلط!), synthesized sound effects and a short vibration for a buzz or a verdict (one mute button for both), confetti for the winner, and live reactions that float up on everyone's screen.
+- **Made for phones.** The whole game fits one screen with nothing to scroll, and the answer controls are always in the same place at the bottom. The screen stays on during a game, and the game can be added to the home screen to open full screen like an app.
 
 ## Run it
 

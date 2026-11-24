@@ -1,1922 +1,1856 @@
 {
- "pack": "a-football-2",
- "about": "The Egypt national team, the Africa Cup of Nations, Arab teams at the World Cup and Arab footballers abroad.",
- "questions": [
-  {
-   "id": "a-football-2-001",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "مصر كانت أول فريق أفريقي يلعب في كأس العالم سنة 1934. أنهي منتخب كسبها 4-2 في المباراة؟",
-    "en": "Egypt became the first African team at a World Cup in 1934. Which team beat them 4–2?"
-   },
-   "a": {
-    "ar": "المجر",
-    "en": "Hungary"
-   },
-   "x": [
-    {
-     "ar": "إيطاليا",
-     "en": "Italy"
-    },
-    {
-     "ar": "البرازيل",
-     "en": "Brazil"
-    },
-    {
-     "ar": "إسبانيا",
-     "en": "Spain"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt national football team",
-     "ev": [
-      "1934",
-      "Hungary"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-002",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين المدرب اللي كسّب مصر كأس أمم أفريقيا في 2006 و2008 و2010؟",
-    "en": "Which coach led Egypt to the Africa Cup of Nations titles of 2006, 2008 and 2010?"
-   },
-   "a": {
-    "ar": "حسن شحاتة",
-    "en": "Hassan Shehata"
-   },
-   "x": [
-    {
-     "ar": "هيكتور كوبر",
-     "en": "Héctor Cúper"
-    },
-    {
-     "ar": "بوب برادلي",
-     "en": "Bob Bradley"
-    },
-    {
-     "ar": "خافيير أغيري",
-     "en": "Javier Aguirre"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "Hassan Shehata",
-      "led Egypt",
-      "three consecutive"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "led Egypt",
-      "three consecutive",
-      "2006",
-      "2008",
-      "2010"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-003",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "مصر افتتحت كأس العالم 2018 بخسارة 1-0 قدام أنهي منتخب؟",
-    "en": "Egypt opened the 2018 World Cup with a 1–0 defeat to which team?"
-   },
-   "a": {
-    "ar": "أوروجواي",
-    "en": "Uruguay"
-   },
-   "x": [
-    {
-     "ar": "روسيا",
-     "en": "Russia"
-    },
-    {
-     "ar": "البرتغال",
-     "en": "Portugal"
-    },
-    {
-     "ar": "المغرب",
-     "en": "Morocco"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2018 FIFA World Cup Group A",
-     "ev": [
-      "Egypt vs Uruguay",
-      "0 1",
-      "Gimenez"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-004",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين المدرب الأرجنتيني اللي قاد مصر في كأس العالم 2018؟",
-    "en": "Which Argentine coach led Egypt at the 2018 World Cup?"
-   },
-   "a": {
-    "ar": "هيكتور كوبر",
-    "en": "Héctor Cúper"
-   },
-   "x": [
-    {
-     "ar": "كارلوس كيروش",
-     "en": "Carlos Queiroz"
-    },
-    {
-     "ar": "مارسيلو بيلسا",
-     "en": "Marcelo Bielsa"
-    },
-    {
-     "ar": "بوب برادلي",
-     "en": "Bob Bradley"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Héctor Cúper",
-     "ev": [
-      "Cúper",
-      "Egypt",
-      "2018 FIFA World Cup"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-005",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مصر فازت بكأس أمم أفريقيا 2010 في أنهي دولة؟",
-    "en": "In which country did Egypt win the 2010 Africa Cup of Nations?"
-   },
-   "a": {
-    "ar": "أنجولا",
-    "en": "Angola"
-   },
-   "x": [
-    {
-     "ar": "غانا",
-     "en": "Ghana"
-    },
-    {
-     "ar": "نيجيريا",
-     "en": "Nigeria"
-    },
-    {
-     "ar": "الجابون",
-     "en": "Gabon"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2010 Africa Cup of Nations",
-     "ev": [
-      "Angola",
-      "Egypt"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-006",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين اللي أخرج المغرب من نصف نهائي كأس العالم 2022؟",
-    "en": "Which team knocked Morocco out of the 2022 World Cup semi-finals?"
-   },
-   "a": {
-    "ar": "فرنسا",
-    "en": "France"
-   },
-   "x": [
-    {
-     "ar": "البرتغال",
-     "en": "Portugal"
-    },
-    {
-     "ar": "إسبانيا",
-     "en": "Spain"
-    },
-    {
-     "ar": "الأرجنتين",
-     "en": "Argentina"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2022 FIFA World Cup knockout stage",
-     "ev": [
-      "France vs Morocco",
-      "2–0"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2022 FIFA World Cup knockout stage",
-     "ev": [
-      "Morocco",
-      "first African and first Arab",
-      "semi final"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-007",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "مين اللاعب السعودي اللي سجّل هدف الجري الشهير قدام بلجيكا في كأس العالم 1994؟",
-    "en": "Which Saudi player scored the famous solo goal against Belgium at the 1994 World Cup?"
-   },
-   "a": {
-    "ar": "سعيد العويران",
-    "en": "Saeed Al-Owairan"
-   },
-   "x": [
-    {
-     "ar": "محمد الدعيع",
-     "en": "Mohamed Al-Deayea"
-    },
-    {
-     "ar": "ماجد عبد الله",
-     "en": "Majed Abdullah"
-    },
-    {
-     "ar": "ياسر القحطاني",
-     "en": "Yasser Al-Qahtani"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saeed Al-Owairan",
-     "ev": [
-      "Owairan",
-      "renowned for his goal against Belgium"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-008",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "الجزائر سنة 1982 هزمت أنهي منتخب أوروبي كبير 2-1 في كأس العالم؟",
-    "en": "At the 1982 World Cup, Algeria beat which European giant 2–1?"
-   },
-   "a": {
-    "ar": "ألمانيا الغربية",
-    "en": "West Germany"
-   },
-   "x": [
-    {
-     "ar": "إيطاليا",
-     "en": "Italy"
-    },
-    {
-     "ar": "فرنسا",
-     "en": "France"
-    },
-    {
-     "ar": "إنجلترا",
-     "en": "England"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Algeria national football team",
-     "ev": [
-      "1982",
-      "West Germany"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-009",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "تونس بقت أول منتخب أفريقي يكسب مباراة في كأس العالم سنة 1978. كسبت مين؟",
-    "en": "Tunisia became the first African team to win a World Cup match, in 1978. Whom did they beat?"
-   },
-   "a": {
-    "ar": "المكسيك",
-    "en": "Mexico"
-   },
-   "x": [
-    {
-     "ar": "بولندا",
-     "en": "Poland"
-    },
-    {
-     "ar": "ألمانيا الغربية",
-     "en": "West Germany"
-    },
-    {
-     "ar": "اسكتلندا",
-     "en": "Scotland"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Tunisia national football team",
-     "ev": [
-      "1978",
-      "Mexico"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-010",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "رياض محرز سيب ليستر سيتي سنة 2018 ورجع لأنهي نادي؟",
-    "en": "Riyad Mahrez left Leicester City in 2018 for which club?"
-   },
-   "a": {
-    "ar": "مانشستر سيتي",
-    "en": "Manchester City"
-   },
-   "x": [
-    {
-     "ar": "تشيلسي",
-     "en": "Chelsea"
-    },
-    {
-     "ar": "أرسنال",
-     "en": "Arsenal"
-    },
-    {
-     "ar": "ليفربول",
-     "en": "Liverpool"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Riyad Mahrez",
-     "ev": [
-      "2018",
-      "Manchester City",
-      "Leicester"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-011",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "أشرف حكيمي انتقل سنة 2021 من إنتر ميلان لأنهي نادي؟",
-    "en": "Achraf Hakimi moved from Inter Milan in 2021 to which club?"
-   },
-   "a": {
-    "ar": "باريس سان جيرمان",
-    "en": "Paris Saint-Germain"
-   },
-   "x": [
-    {
-     "ar": "ريال مدريد",
-     "en": "Real Madrid"
-    },
-    {
-     "ar": "تشيلسي",
-     "en": "Chelsea"
-    },
-    {
-     "ar": "بايرن ميونخ",
-     "en": "Bayern Munich"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Achraf Hakimi",
-     "ev": [
-      "2021",
-      "Paris Saint-Germain",
-      "Inter"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-012",
-   "cat": "a-football",
-   "d": 3,
-   "type": "mc",
-   "q": {
-    "ar": "نهائي كأس العالم 2022 اتلعب على أنهي استاد؟",
-    "en": "Which stadium hosted the 2022 World Cup final?"
-   },
-   "a": {
-    "ar": "استاد لوسيل",
-    "en": "Lusail Stadium"
-   },
-   "x": [
-    {
-     "ar": "استاد البيت",
-     "en": "Al Bayt Stadium"
-    },
-    {
-     "ar": "استاد خليفة الدولي",
-     "en": "Khalifa International Stadium"
-    },
-    {
-     "ar": "استاد المدينة التعليمية",
-     "en": "Education City Stadium"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2022 FIFA World Cup",
-     "ev": [
-      "final",
-      "Lusail"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-013",
-   "cat": "a-football",
-   "d": 3,
-   "type": "mc",
-   "q": {
-    "ar": "مين كسب كأس العرب 2021 اللي اتلعبت في قطر؟",
-    "en": "Who won the 2021 FIFA Arab Cup, held in Qatar?"
-   },
-   "a": {
-    "ar": "الجزائر",
-    "en": "Algeria"
-   },
-   "x": [
-    {
-     "ar": "تونس",
-     "en": "Tunisia"
-    },
-    {
-     "ar": "قطر",
-     "en": "Qatar"
-    },
-    {
-     "ar": "المغرب",
-     "en": "Morocco"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2021 FIFA Arab Cup",
-     "ev": [
-      "Algeria won the match",
-      "first Arab Cup"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-014",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "محمد النني انضم لأرسنال سنة 2016 من أنهي نادي؟",
-    "en": "Mohamed Elneny joined Arsenal in 2016 from which club?"
-   },
-   "a": {
-    "ar": "بازل",
-    "en": "Basel"
-   },
-   "x": [
-    {
-     "ar": "أياكس",
-     "en": "Ajax"
-    },
-    {
-     "ar": "أندرلشت",
-     "en": "Anderlecht"
-    },
-    {
-     "ar": "الزمالك",
-     "en": "Zamalek"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Mohamed Elneny",
-     "ev": [
-      "Arsenal",
-      "2016",
-      "Basel"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-015",
-   "cat": "a-football",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "عمر مرموش انضم لمانشستر سيتي سنة 2025 من أنهي نادي؟",
-    "en": "Omar Marmoush joined Manchester City in 2025 from which club?"
-   },
-   "a": {
-    "ar": "آينتراخت فرانكفورت",
-    "en": "Eintracht Frankfurt"
-   },
-   "x": [
-    {
-     "ar": "شتوتجارت",
-     "en": "VfB Stuttgart"
-    },
-    {
-     "ar": "لايبزيج",
-     "en": "RB Leipzig"
-    },
-    {
-     "ar": "بوروسيا دورتموند",
-     "en": "Borussia Dortmund"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Omar Marmoush",
-     "ev": [
-      "2025",
-      "Manchester City",
-      "Eintracht Frankfurt"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-016",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "مصر كسبت كأس أمم أفريقيا 2006 على أرضها بضربات الترجيح على مين؟",
-    "en": "Egypt won the 2006 Africa Cup of Nations at home on penalties against which team?"
-   },
-   "a": {
-    "ar": "كوت ديفوار",
-    "en": "Ivory Coast"
-   },
-   "x": [
-    {
-     "ar": "الكاميرون",
-     "en": "Cameroon"
-    },
-    {
-     "ar": "غانا",
-     "en": "Ghana"
-    },
-    {
-     "ar": "نيجيريا",
-     "en": "Nigeria"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2006 Africa Cup of Nations",
-     "ev": [
-      "beating Ivory Coast",
-      "penalty shootout"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-017",
-   "cat": "a-football",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "رابح مادجر كسب كأس أوروبا للأندية سنة 1987 مع أنهي نادي؟",
-    "en": "Rabah Madjer won the 1987 European Cup with which club?"
-   },
-   "a": {
-    "ar": "بورتو",
-    "en": "Porto"
-   },
-   "x": [
-    {
-     "ar": "بنفيكا",
-     "en": "Benfica"
-    },
-    {
-     "ar": "ريال مدريد",
-     "en": "Real Madrid"
-    },
-    {
-     "ar": "مارسيليا",
-     "en": "Marseille"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "1987",
-      "Porto",
-      "European Cup"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-018",
-   "cat": "a-football",
-   "d": 1,
-   "type": "tf",
-   "q": {
-    "ar": "مصر كانت أول منتخب أفريقي يلعب في كأس العالم.",
-    "en": "Egypt was the first African team to play in a World Cup."
-   },
-   "a": true,
-   "note": {
-    "ar": "كان ده سنة 1934 في إيطاليا.",
-    "en": "That was in 1934, in Italy."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt national football team",
-     "ev": [
-      "1934",
-      "first African country to qualify for the World Cup"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-019",
-   "cat": "a-football",
-   "d": 1,
-   "type": "tf",
-   "q": {
-    "ar": "السعودية هزمت الأرجنتين في كأس العالم 2022.",
-    "en": "Saudi Arabia beat Argentina at the 2022 World Cup."
-   },
-   "a": true,
-   "note": {
-    "ar": "الأرجنتين نفسها خدت الكأس في الآخر.",
-    "en": "Argentina still went on to win the trophy."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saudi Arabia national football team",
-     "ev": [
-      "Argentina",
-      "2022",
-      "2–1"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-020",
-   "cat": "a-football",
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "مصر وصلت لدور الـ16 في كأس العالم 2018.",
-    "en": "Egypt reached the round of 16 at the 2018 World Cup."
-   },
-   "a": false,
-   "note": {
-    "ar": "مصر خرجت من دور المجموعات.",
-    "en": "Egypt went out in the group stage."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2018 FIFA World Cup Group A",
-     "ev": [
-      "Egypt",
-      "Saudi Arabia",
-      "eliminated at the group stage"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-021",
-   "cat": "a-football",
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "أشرف حكيمي اتولد في المغرب.",
-    "en": "Achraf Hakimi was born in Morocco."
-   },
-   "a": false,
-   "note": {
-    "ar": "اتولد في مدريد لأسرة مغربية.",
-    "en": "He was born in Madrid to Moroccan parents."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Achraf Hakimi",
-     "ev": [
-      "born",
-      "Madrid"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-022",
-   "cat": "a-football",
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "ميدو لعب في توتنهام.",
-    "en": "Mido played for Tottenham Hotspur."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Ahmed Hossam",
-     "ev": [
-      "Tottenham",
-      "Mido"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-023",
-   "cat": "a-football",
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "مصر فازت بأول كأس أمم أفريقيا سنة كام؟",
-    "en": "In which year did Egypt win the first-ever Africa Cup of Nations?"
-   },
-   "a": 1957,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1957 African Cup of Nations",
-     "ev": [
-      "1957",
-      "Egypt"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-024",
-   "cat": "a-football",
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "السعودية وصلت لدور الـ16 في كأس العالم لأول مرة سنة كام؟",
-    "en": "In which year did Saudi Arabia first reach the World Cup round of 16?"
-   },
-   "a": 1994,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saudi Arabia national football team",
-     "ev": [
-      "1994",
-      "round of 16"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-025",
-   "cat": "a-football",
-   "d": 1,
-   "type": "num",
-   "q": {
-    "ar": "كام منتخب شارك في كأس العالم 2022 في قطر؟",
-    "en": "How many teams played in the 2022 World Cup in Qatar?"
-   },
-   "a": 32,
-   "unit": {
-    "ar": "منتخب",
-    "en": "teams"
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "2022 FIFA World Cup",
-     "ev": [
-      "32 teams",
-      "Qatar"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-026",
-   "cat": "a-football",
-   "d": 3,
-   "type": "num",
-   "q": {
-    "ar": "أول نسخة من كأس العرب اتلعبت سنة كام؟",
-    "en": "In which year was the first Arab Cup played?"
-   },
-   "a": 1963,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "FIFA Arab Cup",
-     "ev": [
-      "1963",
-      "first"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-027",
-   "cat": "a-football",
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب البطولات دي اللي مصر كسبتها حسب السنة، من الأقدم للأحدث.",
-    "en": "Put these Africa Cup of Nations tournaments that Egypt won in order, earliest first."
-   },
-   "items": [
-    {
-     "ar": "البطولة اللي اتلعبت في السودان",
-     "en": "The tournament held in Sudan",
-     "v": "1957"
-    },
-    {
-     "ar": "البطولة اللي اتلعبت في بوركينا فاسو",
-     "en": "The tournament held in Burkina Faso",
-     "v": "1998"
-    },
-    {
-     "ar": "البطولة اللي اتلعبت في غانا",
-     "en": "The tournament held in Ghana",
-     "v": "2008"
-    },
-    {
-     "ar": "البطولة اللي اتلعبت في أنجولا",
-     "en": "The tournament held in Angola",
-     "v": "2010"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1957 African Cup of Nations",
-     "ev": [
-      "1957",
-      "Sudan",
-      "champion Egypt"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "1998 African Cup of Nations",
-     "ev": [
-      "1998",
-      "Burkina Faso",
-      "champion Egypt"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2008 Africa Cup of Nations",
-     "ev": [
-      "2008",
-      "Ghana",
-      "champion Egypt"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2010 Africa Cup of Nations",
-     "ev": [
-      "2010",
-      "Angola",
-      "champion Egypt"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-028",
-   "cat": "a-football",
-   "d": 3,
-   "type": "order",
-   "q": {
-    "ar": "رتّب المنتخبات دي حسب سنة أول ظهور ليها في كأس العالم، من الأقدم للأحدث.",
-    "en": "Order these teams by the year of their World Cup debut, earliest first."
-   },
-   "items": [
-    {
-     "ar": "مصر",
-     "en": "Egypt",
-     "v": "1934"
-    },
-    {
-     "ar": "المغرب",
-     "en": "Morocco",
-     "v": "1970"
-    },
-    {
-     "ar": "تونس",
-     "en": "Tunisia",
-     "v": "1978"
-    },
-    {
-     "ar": "السعودية",
-     "en": "Saudi Arabia",
-     "v": "1994"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt national football team",
-     "ev": [
-      "World Cup first",
-      "1934"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Morocco national football team",
-     "ev": [
-      "World Cup first",
-      "1970"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Tunisia national football team",
-     "ev": [
-      "World Cup first",
-      "1978"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Saudi Arabia national football team",
-     "ev": [
-      "World Cup first",
-      "1994"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-029",
-   "cat": "a-football",
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب اللاعبين دول حسب تاريخ الميلاد، من الأكبر للأصغر.",
-    "en": "Put these Egyptian players in order of birth, oldest first."
-   },
-   "items": [
-    {
-     "ar": "هاني رمزي",
-     "en": "Hany Ramzy",
-     "v": "1969"
-    },
-    {
-     "ar": "ميدو",
-     "en": "Mido",
-     "v": "1983"
-    },
-    {
-     "ar": "محمد صلاح",
-     "en": "Mohamed Salah",
-     "v": "1992"
-    },
-    {
-     "ar": "عمر مرموش",
-     "en": "Omar Marmoush",
-     "v": "1999"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Hany Ramzy",
-     "ev": [
-      "born",
-      "1969"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ahmed Hossam",
-     "ev": [
-      "born",
-      "1983"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mohamed Salah",
-     "ev": [
-      "born",
-      "1992"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Omar Marmoush",
-     "ev": [
-      "born",
-      "1999"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-030",
-   "cat": "a-football",
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب المنتخبات دي حسب سنة فوزها بكأس أمم أفريقيا، من الأقدم للأحدث.",
-    "en": "Order these Arab national teams by the year they won an Africa Cup of Nations, earliest first."
-   },
-   "items": [
-    {
-     "ar": "الجزائر",
-     "en": "Algeria",
-     "v": "1990"
-    },
-    {
-     "ar": "تونس",
-     "en": "Tunisia",
-     "v": "2004"
-    },
-    {
-     "ar": "مصر",
-     "en": "Egypt",
-     "v": "2010"
-    },
-    {
-     "ar": "الجزائر (تاني مرة)",
-     "en": "Algeria again",
-     "v": "2019"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1990 African Cup of Nations",
-     "ev": [
-      "1990",
-      "champion Algeria"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2004 African Cup of Nations",
-     "ev": [
-      "2004",
-      "champion Tunisia"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2010 Africa Cup of Nations",
-     "ev": [
-      "2010",
-      "champion Egypt"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "2019 Africa Cup of Nations",
-     "ev": [
-      "2019",
-      "champion alg"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-031",
-   "cat": "a-football",
-   "d": 1,
-   "type": "odd",
-   "q": {
-    "ar": "تلاتة من دول جزايريين. مين فيهم لأ؟",
-    "en": "Three of these players are Algerian. Which one is not?"
-   },
-   "a": {
-    "ar": "أشرف حكيمي",
-    "en": "Achraf Hakimi"
-   },
-   "x": [
-    {
-     "ar": "رياض محرز",
-     "en": "Riyad Mahrez"
-    },
-    {
-     "ar": "رابح مادجر",
-     "en": "Rabah Madjer"
-    },
-    {
-     "ar": "لخضر بلومي",
-     "en": "Lakhdar Belloumi"
-    }
-   ],
-   "why": {
-    "ar": "حكيمي مغربي.",
-    "en": "Hakimi is Moroccan."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Achraf Hakimi",
-     "ev": [
-      "Hakimi",
-      "Moroccan"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Riyad Mahrez",
-     "ev": [
-      "Mahrez",
-      "Algerian"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "Madjer",
-      "Algerian"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Lakhdar Belloumi",
-     "ev": [
-      "Belloumi",
-      "Algerian"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-032",
-   "cat": "a-football",
-   "d": 1,
-   "type": "odd",
-   "q": {
-    "ar": "تلات منتخبات من دول بيلعبوا في تصفيات كأس أمم أفريقيا. أنهي واحد لأ؟",
-    "en": "Three of these national teams belong to the African confederation. Which one does not?"
-   },
-   "a": {
-    "ar": "السعودية",
-    "en": "Saudi Arabia"
-   },
-   "x": [
-    {
-     "ar": "مصر",
-     "en": "Egypt"
-    },
-    {
-     "ar": "الجزائر",
-     "en": "Algeria"
-    },
-    {
-     "ar": "تونس",
-     "en": "Tunisia"
-    }
-   ],
-   "why": {
-    "ar": "السعودية في الاتحاد الآسيوي.",
-    "en": "Saudi Arabia is in the Asian confederation."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saudi Arabia national football team",
-     "ev": [
-      "Asian Football Confederation",
-      "Saudi"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Egypt national football team",
-     "ev": [
-      "Confederation of African Football",
-      "Egypt"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Algeria national football team",
-     "ev": [
-      "Confederation of African Football",
-      "Algeria"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Tunisia national football team",
-     "ev": [
-      "Confederation of African Football",
-      "Tunisia"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-033",
-   "cat": "a-football",
-   "d": 1,
-   "type": "odd",
-   "q": {
-    "ar": "تلاتة من دول لاعبين مصريين. مين فيهم لأ؟",
-    "en": "Three of these players are Egyptian. Which one is not?"
-   },
-   "a": {
-    "ar": "سامي الجابر",
-    "en": "Sami Al-Jaber"
-   },
-   "x": [
-    {
-     "ar": "محمد صلاح",
-     "en": "Mohamed Salah"
-    },
-    {
-     "ar": "محمد النني",
-     "en": "Mohamed Elneny"
-    },
-    {
-     "ar": "عمر مرموش",
-     "en": "Omar Marmoush"
-    }
-   ],
-   "why": {
-    "ar": "سامي الجابر سعودي.",
-    "en": "Sami Al-Jaber is Saudi."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Sami Al-Jaber",
-     "ev": [
-      "Al-Jaber",
-      "Saudi"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mohamed Salah",
-     "ev": [
-      "Salah",
-      "Egyptian"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mohamed Elneny",
-     "ev": [
-      "Elneny",
-      "Egyptian"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Omar Marmoush",
-     "ev": [
-      "Marmoush",
-      "Egyptian"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-034",
-   "cat": "a-football",
-   "d": 2,
-   "type": "odd",
-   "q": {
-    "ar": "تلاتة من دول دربوا منتخب مصر. مين فيهم لأ؟",
-    "en": "Three of these coaches managed Egypt. Which one did not?"
-   },
-   "a": {
-    "ar": "وليد الركراكي",
-    "en": "Walid Regragui"
-   },
-   "x": [
-    {
-     "ar": "حسن شحاتة",
-     "en": "Hassan Shehata"
-    },
-    {
-     "ar": "محمود الجوهري",
-     "en": "Mahmoud El-Gohary"
-    },
-    {
-     "ar": "بوب برادلي",
-     "en": "Bob Bradley"
-    }
-   ],
-   "why": {
-    "ar": "الركراكي مدرب المغرب.",
-    "en": "Regragui coaches Morocco."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Walid Regragui",
-     "ev": [
-      "Regragui",
-      "Morocco"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "Shehata",
-      "Egypt national football team"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mahmoud El-Gohary",
-     "ev": [
-      "Gohary",
-      "Egypt national football team"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Bob Bradley",
-     "ev": [
-      "Bradley",
-      "Egypt national football team"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-035",
-   "cat": "a-football",
-   "d": 2,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت في الجزائر وكنت مهاجم.",
-     "en": "I was born in Algeria and played as a striker."
-    },
-    {
-     "ar": "كسبت كأس أمم أفريقيا 1990.",
-     "en": "I won the 1990 Africa Cup of Nations."
-    },
-    {
-     "ar": "أشهر هدف ليا كان قدام ألمانيا في كأس العالم 1982.",
-     "en": "My most famous goal came against Germany at the 1982 World Cup."
-    },
-    {
-     "ar": "كسبت كأس أوروبا للأندية 1987 مع بورتو.",
-     "en": "I won the 1987 European Cup with Porto."
-    }
-   ],
-   "a": {
-    "ar": "رابح مادجر",
-    "en": "Rabah Madjer"
-   },
-   "x": [
-    {
-     "ar": "لخضر بلومي",
-     "en": "Lakhdar Belloumi"
-    },
-    {
-     "ar": "رياض محرز",
-     "en": "Riyad Mahrez"
-    },
-    {
-     "ar": "عبد الحفيظ تاسفاوت",
-     "en": "Abdelhafid Tasfaout"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "1958",
-      "Algerian",
-      "striker"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "won the Africa Cup of Nations in 1990",
-      "retired"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "2 1 win over Germany",
-      "1982 World Cup"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Rabah Madjer",
-     "ev": [
-      "1987 European Cup",
-      "Porto"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-036",
-   "cat": "a-football",
-   "d": 2,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت في كفر الدوار سنة 1947.",
-     "en": "I was born in Kafr El Dawwar in 1947."
-    },
-    {
-     "ar": "دربت منتخب مصر من 2004 لحد 2011.",
-     "en": "I coached Egypt from 2004 to 2011."
-    },
-    {
-     "ar": "كسبت مع مصر كأس أمم أفريقيا تلات مرات ورا بعض.",
-     "en": "I won three Africa Cup titles in a row with Egypt."
-    },
-    {
-     "ar": "كنت لاعب في الزمالك.",
-     "en": "I played for Zamalek."
-    }
-   ],
-   "a": {
-    "ar": "حسن شحاتة",
-    "en": "Hassan Shehata"
-   },
-   "x": [
-    {
-     "ar": "محمود الجوهري",
-     "en": "Mahmoud El-Gohary"
-    },
-    {
-     "ar": "هيكتور كوبر",
-     "en": "Héctor Cúper"
-    },
-    {
-     "ar": "حسام حسن",
-     "en": "Hossam Hassan"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "1947",
-      "Kafr El Dawwar"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "2004 2011",
-      "Egypt national football team"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Hassan Shehata",
-     "ev": [
-      "three consecutive",
-      "2006",
-      "2010"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-037",
-   "cat": "a-football",
-   "d": 3,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "أنا سعودي ولعبت في أربع نسخ من كأس العالم.",
-     "en": "I am Saudi and played in four World Cups."
-    },
-    {
-     "ar": "اتولدت في الرياض سنة 1972.",
-     "en": "I was born in Riyadh in 1972."
-    },
-    {
-     "ar": "لعبت معارًا في وولفرهامبتون.",
-     "en": "I played on loan for Wolverhampton Wanderers."
-    },
-    {
-     "ar": "قضيت أغلب مشواري مع الهلال.",
-     "en": "I spent most of my career with Al-Hilal."
-    }
-   ],
-   "a": {
-    "ar": "سامي الجابر",
-    "en": "Sami Al-Jaber"
-   },
-   "x": [
-    {
-     "ar": "سعيد العويران",
-     "en": "Saeed Al-Owairan"
-    },
-    {
-     "ar": "ياسر القحطاني",
-     "en": "Yasser Al-Qahtani"
-    },
-    {
-     "ar": "ماجد عبد الله",
-     "en": "Majed Abdullah"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Sami Al-Jaber",
-     "ev": [
-      "1972",
-      "Riyadh"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Sami Al-Jaber",
-     "ev": [
-      "four consecutive FIFA World Cup",
-      "1994 to 2006"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Sami Al-Jaber",
-     "ev": [
-      "entirety of his career with Al Hilal",
-      "Wolverhampton"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-038",
-   "cat": "a-football",
-   "d": 2,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت سنة 1983.",
-     "en": "I was born in 1983."
-    },
-    {
-     "ar": "لعبت في أياكس ومارسيليا وتوتنهام.",
-     "en": "I played for Ajax, Marseille and Tottenham."
-    },
-    {
-     "ar": "مهاجم مصري.",
-     "en": "I am an Egyptian striker."
-    },
-    {
-     "ar": "اسمي أحمد حسام.",
-     "en": "My real name is Ahmed Hossam."
-    }
-   ],
-   "a": {
-    "ar": "ميدو",
-    "en": "Mido"
-   },
-   "x": [
-    {
-     "ar": "عمرو زكي",
-     "en": "Amr Zaki"
-    },
-    {
-     "ar": "محمد زيدان",
-     "en": "Mohamed Zidan"
-    },
-    {
-     "ar": "أحمد حسن",
-     "en": "Ahmed Hassan"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Ahmed Hossam",
-     "ev": [
-      "1983",
-      "Ajax",
-      "Marseille",
-      "Tottenham"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-039",
-   "cat": "a-football",
-   "d": 2,
-   "type": "fill",
-   "q": {
-    "ar": "منتخب تونس لقبه «نسور ___».",
-    "en": "Tunisia's national team is nicknamed the \"Eagles of ___\"."
-   },
-   "a": {
-    "ar": "قرطاج",
-    "en": "Carthage"
-   },
-   "x": [
-    {
-     "ar": "تونس",
-     "en": "Tunis"
-    },
-    {
-     "ar": "الصحراء",
-     "en": "the Sahara"
-    },
-    {
-     "ar": "القيروان",
-     "en": "Kairouan"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Tunisia national football team",
-     "ev": [
-      "Eagles of Carthage",
-      "colloquially known"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-040",
-   "cat": "a-football",
-   "d": 1,
-   "type": "fill",
-   "q": {
-    "ar": "منتخب السعودية لقبه «الصقور ___».",
-    "en": "Saudi Arabia's team is nicknamed \"The ___ Falcons\"."
-   },
-   "a": {
-    "ar": "الخضر",
-    "en": "Green"
-   },
-   "x": [
-    {
-     "ar": "الذهبية",
-     "en": "Golden"
-    },
-    {
-     "ar": "السود",
-     "en": "Black"
-    },
-    {
-     "ar": "الحمر",
-     "en": "Red"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saudi Arabia national football team",
-     "ev": [
-      "Green Falcons",
-      "Arabian Falcons"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-041",
-   "cat": "a-football",
-   "d": 2,
-   "type": "fill",
-   "q": {
-    "ar": "منتخب الجزائر لقبه «ثعالب ___».",
-    "en": "Algeria's national team is nicknamed the \"___ Foxes\"."
-   },
-   "a": {
-    "ar": "الصحراء",
-    "en": "Desert"
-   },
-   "x": [
-    {
-     "ar": "الجبل",
-     "en": "Mountain"
-    },
-    {
-     "ar": "الثلج",
-     "en": "Snow"
-    },
-    {
-     "ar": "الغابة",
-     "en": "Forest"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Algeria national football team",
-     "ev": [
-      "Desert Foxes",
-      "finished second in their group"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-042",
-   "cat": "a-football",
-   "d": 1,
-   "type": "emoji",
-   "emoji": "🔺👑",
-   "q": {
-    "ar": "ده لقب أنهي منتخب؟",
-    "en": "These emoji point to the nickname of which national team?"
-   },
-   "a": {
-    "ar": "مصر (الفراعنة)",
-    "en": "Egypt (the Pharaohs)"
-   },
-   "x": [
-    {
-     "ar": "المغرب (أسود الأطلس)",
-     "en": "Morocco (Atlas Lions)"
-    },
-    {
-     "ar": "السعودية (الصقور الخضر)",
-     "en": "Saudi Arabia (Green Falcons)"
-    },
-    {
-     "ar": "تونس (نسور قرطاج)",
-     "en": "Tunisia (Eagles of Carthage)"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt national football team",
-     "ev": [
-      "The Pharaohs",
-      "nickname"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-043",
-   "cat": "a-football",
-   "d": 1,
-   "type": "emoji",
-   "emoji": "🦁⛰️",
-   "q": {
-    "ar": "اللقب ده بتاع أنهي منتخب بالظبط؟",
-    "en": "Which national team goes by the nickname that these emoji suggest?"
-   },
-   "a": {
-    "ar": "المغرب (أسود الأطلس)",
-    "en": "Morocco (Atlas Lions)"
-   },
-   "x": [
-    {
-     "ar": "مصر (الفراعنة)",
-     "en": "Egypt (the Pharaohs)"
-    },
-    {
-     "ar": "الجزائر (محاربو الصحراء)",
-     "en": "Algeria (Desert Warriors)"
-    },
-    {
-     "ar": "تونس (نسور قرطاج)",
-     "en": "Tunisia (Eagles of Carthage)"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Morocco national football team",
-     "ev": [
-      "Atlas Lions",
-      "known as"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a-football-2-044",
-   "cat": "a-football",
-   "d": 1,
-   "type": "emoji",
-   "emoji": "👑🇪🇬⚽",
-   "q": {
-    "ar": "ده لقب أنهي لاعب؟",
-    "en": "These emoji point to the nickname of which footballer?"
-   },
-   "a": {
-    "ar": "محمد صلاح",
-    "en": "Mohamed Salah"
-   },
-   "x": [
-    {
-     "ar": "محمد أبو تريكة",
-     "en": "Mohamed Aboutrika"
-    },
-    {
-     "ar": "محمد النني",
-     "en": "Mohamed Elneny"
-    },
-    {
-     "ar": "عصام الحضري",
-     "en": "Essam El-Hadary"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Mohamed Salah",
-     "ev": [
-      "Salah",
-      "dubbed the Egyptian King"
-     ]
-    }
-   ]
-  }
- ]
+  "pack": "a-football-2",
+  "about": "The Egypt national team, the Africa Cup of Nations, Arab teams at the World Cup and Arab footballers abroad.",
+  "questions": [
+    {
+      "id": "a-football-2-001",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مصر كانت أول فريق أفريقي يلعب في كأس العالم سنة 1934. أنهي منتخب كسبها 4-2 في المباراة؟",
+        "en": "Egypt became the first African team at a World Cup in 1934. Which team beat them 4–2?"
+      },
+      "a": {
+        "ar": "المجر",
+        "en": "Hungary"
+      },
+      "x": [
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt national football team",
+          "ev": [
+            "1934",
+            "Hungary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-002",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المدرب اللي كسّب مصر كأس أمم أفريقيا في 2006 و2008 و2010؟",
+        "en": "Which coach led Egypt to the Africa Cup of Nations titles of 2006, 2008 and 2010?"
+      },
+      "a": {
+        "ar": "حسن شحاتة",
+        "en": "Hassan Shehata"
+      },
+      "x": [
+        {
+          "ar": "هيكتور كوبر",
+          "en": "Héctor Cúper"
+        },
+        {
+          "ar": "بوب برادلي",
+          "en": "Bob Bradley"
+        },
+        {
+          "ar": "خافيير أغيري",
+          "en": "Javier Aguirre"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "Hassan Shehata",
+            "led Egypt",
+            "three consecutive"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "led Egypt",
+            "three consecutive",
+            "2006",
+            "2008",
+            "2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-003",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مصر افتتحت كأس العالم 2018 بخسارة 1-0 قدام أنهي منتخب؟",
+        "en": "Egypt opened the 2018 World Cup with a 1–0 defeat to which team?"
+      },
+      "a": {
+        "ar": "أوروجواي",
+        "en": "Uruguay"
+      },
+      "x": [
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        },
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup Group A",
+          "ev": [
+            "Egypt vs Uruguay",
+            "0 1",
+            "Gimenez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-004",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المدرب الأرجنتيني اللي قاد مصر في كأس العالم 2018؟",
+        "en": "Which Argentine coach led Egypt at the 2018 World Cup?"
+      },
+      "a": {
+        "ar": "هيكتور كوبر",
+        "en": "Héctor Cúper"
+      },
+      "x": [
+        {
+          "ar": "كارلوس كيروش",
+          "en": "Carlos Queiroz"
+        },
+        {
+          "ar": "مارسيلو بيلسا",
+          "en": "Marcelo Bielsa"
+        },
+        {
+          "ar": "بوب برادلي",
+          "en": "Bob Bradley"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Héctor Cúper",
+          "ev": [
+            "Cúper",
+            "Egypt",
+            "2018 FIFA World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-005",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مصر فازت بكأس أمم أفريقيا 2010 في أنهي دولة؟",
+        "en": "In which country did Egypt win the 2010 Africa Cup of Nations?"
+      },
+      "a": {
+        "ar": "أنجولا",
+        "en": "Angola"
+      },
+      "x": [
+        {
+          "ar": "غانا",
+          "en": "Ghana"
+        },
+        {
+          "ar": "نيجيريا",
+          "en": "Nigeria"
+        },
+        {
+          "ar": "الجابون",
+          "en": "Gabon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2010 Africa Cup of Nations",
+          "ev": [
+            "Angola",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-006",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج المغرب من نصف نهائي كأس العالم 2022؟",
+        "en": "Which team knocked Morocco out of the 2022 World Cup semi-finals?"
+      },
+      "a": {
+        "ar": "فرنسا",
+        "en": "France"
+      },
+      "x": [
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup knockout stage",
+          "ev": [
+            "France vs Morocco",
+            "2–0"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup knockout stage",
+          "ev": [
+            "Morocco",
+            "first African and first Arab",
+            "semi final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-007",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللاعب السعودي اللي سجّل هدف الجري الشهير قدام بلجيكا في كأس العالم 1994؟",
+        "en": "Which Saudi player scored the famous solo goal against Belgium at the 1994 World Cup?"
+      },
+      "a": {
+        "ar": "سعيد العويران",
+        "en": "Saeed Al-Owairan"
+      },
+      "x": [
+        {
+          "ar": "محمد الدعيع",
+          "en": "Mohamed Al-Deayea"
+        },
+        {
+          "ar": "ماجد عبد الله",
+          "en": "Majed Abdullah"
+        },
+        {
+          "ar": "ياسر القحطاني",
+          "en": "Yasser Al-Qahtani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saeed Al-Owairan",
+          "ev": [
+            "Owairan",
+            "renowned for his goal against Belgium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-008",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الجزائر سنة 1982 هزمت أنهي منتخب أوروبي كبير 2-1 في كأس العالم؟",
+        "en": "At the 1982 World Cup, Algeria beat which European giant 2–1?"
+      },
+      "a": {
+        "ar": "ألمانيا الغربية",
+        "en": "West Germany"
+      },
+      "x": [
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "إنجلترا",
+          "en": "England"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algeria national football team",
+          "ev": [
+            "1982",
+            "West Germany"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-009",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "تونس بقت أول منتخب أفريقي يكسب مباراة في كأس العالم سنة 1978. كسبت مين؟",
+        "en": "Tunisia became the first African team to win a World Cup match, in 1978. Whom did they beat?"
+      },
+      "a": {
+        "ar": "المكسيك",
+        "en": "Mexico"
+      },
+      "x": [
+        {
+          "ar": "بولندا",
+          "en": "Poland"
+        },
+        {
+          "ar": "ألمانيا الغربية",
+          "en": "West Germany"
+        },
+        {
+          "ar": "اسكتلندا",
+          "en": "Scotland"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tunisia national football team",
+          "ev": [
+            "1978",
+            "Mexico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-010",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "رياض محرز سيب ليستر سيتي سنة 2018 ورجع لأنهي نادي؟",
+        "en": "Riyad Mahrez left Leicester City in 2018 for which club?"
+      },
+      "a": {
+        "ar": "مانشستر سيتي",
+        "en": "Manchester City"
+      },
+      "x": [
+        {
+          "ar": "تشيلسي",
+          "en": "Chelsea"
+        },
+        {
+          "ar": "أرسنال",
+          "en": "Arsenal"
+        },
+        {
+          "ar": "ليفربول",
+          "en": "Liverpool"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Riyad Mahrez",
+          "ev": [
+            "2018",
+            "Manchester City",
+            "Leicester"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-011",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أشرف حكيمي انتقل سنة 2021 من إنتر ميلان لأنهي نادي؟",
+        "en": "Achraf Hakimi moved from Inter Milan in 2021 to which club?"
+      },
+      "a": {
+        "ar": "باريس سان جيرمان",
+        "en": "Paris Saint-Germain"
+      },
+      "x": [
+        {
+          "ar": "ريال مدريد",
+          "en": "Real Madrid"
+        },
+        {
+          "ar": "تشيلسي",
+          "en": "Chelsea"
+        },
+        {
+          "ar": "بايرن ميونخ",
+          "en": "Bayern Munich"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Achraf Hakimi",
+          "ev": [
+            "2021",
+            "Paris Saint-Germain",
+            "Inter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-012",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "نهائي كأس العالم 2022 اتلعب على أنهي استاد؟",
+        "en": "Which stadium hosted the 2022 World Cup final?"
+      },
+      "a": {
+        "ar": "استاد لوسيل",
+        "en": "Lusail Stadium"
+      },
+      "x": [
+        {
+          "ar": "استاد البيت",
+          "en": "Al Bayt Stadium"
+        },
+        {
+          "ar": "استاد خليفة الدولي",
+          "en": "Khalifa International Stadium"
+        },
+        {
+          "ar": "استاد المدينة التعليمية",
+          "en": "Education City Stadium"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "final",
+            "Lusail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-013",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب كأس العرب 2021 اللي اتلعبت في قطر؟",
+        "en": "Who won the 2021 FIFA Arab Cup, held in Qatar?"
+      },
+      "a": {
+        "ar": "الجزائر",
+        "en": "Algeria"
+      },
+      "x": [
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        },
+        {
+          "ar": "قطر",
+          "en": "Qatar"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2021 FIFA Arab Cup",
+          "ev": [
+            "Algeria won the match",
+            "first Arab Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-014",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "محمد النني انضم لأرسنال سنة 2016 من أنهي نادي؟",
+        "en": "Mohamed Elneny joined Arsenal in 2016 from which club?"
+      },
+      "a": {
+        "ar": "بازل",
+        "en": "Basel"
+      },
+      "x": [
+        {
+          "ar": "أياكس",
+          "en": "Ajax"
+        },
+        {
+          "ar": "أندرلشت",
+          "en": "Anderlecht"
+        },
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Elneny",
+          "ev": [
+            "Arsenal",
+            "2016",
+            "Basel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-015",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عمر مرموش انضم لمانشستر سيتي سنة 2025 من أنهي نادي؟",
+        "en": "Omar Marmoush joined Manchester City in 2025 from which club?"
+      },
+      "a": {
+        "ar": "آينتراخت فرانكفورت",
+        "en": "Eintracht Frankfurt"
+      },
+      "x": [
+        {
+          "ar": "شتوتجارت",
+          "en": "VfB Stuttgart"
+        },
+        {
+          "ar": "لايبزيج",
+          "en": "RB Leipzig"
+        },
+        {
+          "ar": "بوروسيا دورتموند",
+          "en": "Borussia Dortmund"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Omar Marmoush",
+          "ev": [
+            "2025",
+            "Manchester City",
+            "Eintracht Frankfurt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-016",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مصر كسبت كأس أمم أفريقيا 2006 على أرضها بضربات الترجيح على مين؟",
+        "en": "Egypt won the 2006 Africa Cup of Nations at home on penalties against which team?"
+      },
+      "a": {
+        "ar": "كوت ديفوار",
+        "en": "Ivory Coast"
+      },
+      "x": [
+        {
+          "ar": "الكاميرون",
+          "en": "Cameroon"
+        },
+        {
+          "ar": "غانا",
+          "en": "Ghana"
+        },
+        {
+          "ar": "نيجيريا",
+          "en": "Nigeria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2006 Africa Cup of Nations",
+          "ev": [
+            "beating Ivory Coast",
+            "penalty shootout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-017",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "رابح مادجر كسب كأس أوروبا للأندية سنة 1987 مع أنهي نادي؟",
+        "en": "Rabah Madjer won the 1987 European Cup with which club?"
+      },
+      "a": {
+        "ar": "بورتو",
+        "en": "Porto"
+      },
+      "x": [
+        {
+          "ar": "بنفيكا",
+          "en": "Benfica"
+        },
+        {
+          "ar": "ريال مدريد",
+          "en": "Real Madrid"
+        },
+        {
+          "ar": "مارسيليا",
+          "en": "Marseille"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "1987",
+            "Porto",
+            "European Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-018",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مصر كانت أول منتخب أفريقي يلعب في كأس العالم.",
+        "en": "Egypt was the first African team to play in a World Cup."
+      },
+      "a": true,
+      "note": {
+        "ar": "كان ده سنة 1934 في إيطاليا.",
+        "en": "That was in 1934, in Italy."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt national football team",
+          "ev": [
+            "1934",
+            "first African country to qualify for the World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-019",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "السعودية هزمت الأرجنتين في كأس العالم 2022.",
+        "en": "Saudi Arabia beat Argentina at the 2022 World Cup."
+      },
+      "a": true,
+      "note": {
+        "ar": "الأرجنتين نفسها خدت الكأس في الآخر.",
+        "en": "Argentina still went on to win the trophy."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia national football team",
+          "ev": [
+            "Argentina",
+            "2022",
+            "2–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-020",
+      "cat": "a-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مصر وصلت لدور الـ16 في كأس العالم 2018.",
+        "en": "Egypt reached the round of 16 at the 2018 World Cup."
+      },
+      "a": false,
+      "note": {
+        "ar": "مصر خرجت من دور المجموعات.",
+        "en": "Egypt went out in the group stage."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup Group A",
+          "ev": [
+            "Egypt",
+            "Saudi Arabia",
+            "eliminated at the group stage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-021",
+      "cat": "a-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أشرف حكيمي اتولد في المغرب.",
+        "en": "Achraf Hakimi was born in Morocco."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولد في مدريد لأسرة مغربية.",
+        "en": "He was born in Madrid to Moroccan parents."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Achraf Hakimi",
+          "ev": [
+            "born",
+            "Madrid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-022",
+      "cat": "a-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "ميدو لعب في توتنهام.",
+        "en": "Mido played for Tottenham Hotspur."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Hossam",
+          "ev": [
+            "Tottenham",
+            "Mido"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-023",
+      "cat": "a-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "مصر فازت بأول كأس أمم أفريقيا سنة كام؟",
+        "en": "In which year did Egypt win the first-ever Africa Cup of Nations?"
+      },
+      "a": 1957,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1957 African Cup of Nations",
+          "ev": [
+            "1957",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-024",
+      "cat": "a-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "السعودية وصلت لدور الـ16 في كأس العالم لأول مرة سنة كام؟",
+        "en": "In which year did Saudi Arabia first reach the World Cup round of 16?"
+      },
+      "a": 1994,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia national football team",
+          "ev": [
+            "1994",
+            "round of 16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-025",
+      "cat": "a-football",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كام منتخب شارك في كأس العالم 2022 في قطر؟",
+        "en": "How many teams played in the 2022 World Cup in Qatar?"
+      },
+      "a": 32,
+      "unit": {
+        "ar": "منتخب",
+        "en": "teams"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "32 teams",
+            "Qatar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-026",
+      "cat": "a-football",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "أول نسخة من كأس العرب اتلعبت سنة كام؟",
+        "en": "In which year was the first Arab Cup played?"
+      },
+      "a": 1963,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA Arab Cup",
+          "ev": [
+            "1963",
+            "first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-027",
+      "cat": "a-football",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب البطولات دي اللي مصر كسبتها حسب السنة، من الأقدم للأحدث.",
+        "en": "Put these Africa Cup of Nations tournaments that Egypt won in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "البطولة اللي اتلعبت في السودان",
+          "en": "The tournament held in Sudan",
+          "v": "1957"
+        },
+        {
+          "ar": "البطولة اللي اتلعبت في بوركينا فاسو",
+          "en": "The tournament held in Burkina Faso",
+          "v": "1998"
+        },
+        {
+          "ar": "البطولة اللي اتلعبت في غانا",
+          "en": "The tournament held in Ghana",
+          "v": "2008"
+        },
+        {
+          "ar": "البطولة اللي اتلعبت في أنجولا",
+          "en": "The tournament held in Angola",
+          "v": "2010"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1957 African Cup of Nations",
+          "ev": [
+            "1957",
+            "Sudan",
+            "champion Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1998 African Cup of Nations",
+          "ev": [
+            "1998",
+            "Burkina Faso",
+            "champion Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2008 Africa Cup of Nations",
+          "ev": [
+            "2008",
+            "Ghana",
+            "champion Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2010 Africa Cup of Nations",
+          "ev": [
+            "2010",
+            "Angola",
+            "champion Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-028",
+      "cat": "a-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المنتخبات دي حسب سنة أول ظهور ليها في كأس العالم، من الأقدم للأحدث.",
+        "en": "Order these teams by the year of their World Cup debut, earliest first."
+      },
+      "items": [
+        {
+          "ar": "مصر",
+          "en": "Egypt",
+          "v": "1934"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco",
+          "v": "1970"
+        },
+        {
+          "ar": "تونس",
+          "en": "Tunisia",
+          "v": "1978"
+        },
+        {
+          "ar": "السعودية",
+          "en": "Saudi Arabia",
+          "v": "1994"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt national football team",
+          "ev": [
+            "World Cup first",
+            "1934"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Morocco national football team",
+          "ev": [
+            "World Cup first",
+            "1970"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tunisia national football team",
+          "ev": [
+            "World Cup first",
+            "1978"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia national football team",
+          "ev": [
+            "World Cup first",
+            "1994"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-029",
+      "cat": "a-football",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب اللاعبين دول حسب تاريخ الميلاد، من الأكبر للأصغر.",
+        "en": "Put these Egyptian players in order of birth, oldest first."
+      },
+      "items": [
+        {
+          "ar": "هاني رمزي",
+          "en": "Hany Ramzy",
+          "v": "1969"
+        },
+        {
+          "ar": "ميدو",
+          "en": "Mido",
+          "v": "1983"
+        },
+        {
+          "ar": "محمد صلاح",
+          "en": "Mohamed Salah",
+          "v": "1992"
+        },
+        {
+          "ar": "عمر مرموش",
+          "en": "Omar Marmoush",
+          "v": "1999"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hany Ramzy",
+          "ev": [
+            "born",
+            "1969"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Hossam",
+          "ev": [
+            "born",
+            "1983"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "born",
+            "1992"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Omar Marmoush",
+          "ev": [
+            "born",
+            "1999"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-031",
+      "cat": "a-football",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "تلاتة من دول جزايريين. مين فيهم لأ؟",
+        "en": "Three of these players are Algerian. Which one is not?"
+      },
+      "a": {
+        "ar": "أشرف حكيمي",
+        "en": "Achraf Hakimi"
+      },
+      "x": [
+        {
+          "ar": "رياض محرز",
+          "en": "Riyad Mahrez"
+        },
+        {
+          "ar": "رابح مادجر",
+          "en": "Rabah Madjer"
+        },
+        {
+          "ar": "لخضر بلومي",
+          "en": "Lakhdar Belloumi"
+        }
+      ],
+      "why": {
+        "ar": "حكيمي مغربي.",
+        "en": "Hakimi is Moroccan."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Achraf Hakimi",
+          "ev": [
+            "Hakimi",
+            "Moroccan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Riyad Mahrez",
+          "ev": [
+            "Mahrez",
+            "Algerian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "Madjer",
+            "Algerian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lakhdar Belloumi",
+          "ev": [
+            "Belloumi",
+            "Algerian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-032",
+      "cat": "a-football",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "تلات منتخبات من دول بيلعبوا في تصفيات كأس أمم أفريقيا. أنهي واحد لأ؟",
+        "en": "Three of these national teams belong to the African confederation. Which one does not?"
+      },
+      "a": {
+        "ar": "السعودية",
+        "en": "Saudi Arabia"
+      },
+      "x": [
+        {
+          "ar": "مصر",
+          "en": "Egypt"
+        },
+        {
+          "ar": "الجزائر",
+          "en": "Algeria"
+        },
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        }
+      ],
+      "why": {
+        "ar": "السعودية في الاتحاد الآسيوي.",
+        "en": "Saudi Arabia is in the Asian confederation."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia national football team",
+          "ev": [
+            "Asian Football Confederation",
+            "Saudi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egypt national football team",
+          "ev": [
+            "Confederation of African Football",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Algeria national football team",
+          "ev": [
+            "Confederation of African Football",
+            "Algeria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tunisia national football team",
+          "ev": [
+            "Confederation of African Football",
+            "Tunisia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-033",
+      "cat": "a-football",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "تلاتة من دول لاعبين مصريين. مين فيهم لأ؟",
+        "en": "Three of these players are Egyptian. Which one is not?"
+      },
+      "a": {
+        "ar": "سامي الجابر",
+        "en": "Sami Al-Jaber"
+      },
+      "x": [
+        {
+          "ar": "محمد صلاح",
+          "en": "Mohamed Salah"
+        },
+        {
+          "ar": "محمد النني",
+          "en": "Mohamed Elneny"
+        },
+        {
+          "ar": "عمر مرموش",
+          "en": "Omar Marmoush"
+        }
+      ],
+      "why": {
+        "ar": "سامي الجابر سعودي.",
+        "en": "Sami Al-Jaber is Saudi."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sami Al-Jaber",
+          "ev": [
+            "Al-Jaber",
+            "Saudi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "Salah",
+            "Egyptian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Elneny",
+          "ev": [
+            "Elneny",
+            "Egyptian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Omar Marmoush",
+          "ev": [
+            "Marmoush",
+            "Egyptian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-034",
+      "cat": "a-football",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "تلاتة من دول دربوا منتخب مصر. مين فيهم لأ؟",
+        "en": "Three of these coaches managed Egypt. Which one did not?"
+      },
+      "a": {
+        "ar": "وليد الركراكي",
+        "en": "Walid Regragui"
+      },
+      "x": [
+        {
+          "ar": "حسن شحاتة",
+          "en": "Hassan Shehata"
+        },
+        {
+          "ar": "محمود الجوهري",
+          "en": "Mahmoud El-Gohary"
+        },
+        {
+          "ar": "بوب برادلي",
+          "en": "Bob Bradley"
+        }
+      ],
+      "why": {
+        "ar": "الركراكي مدرب المغرب.",
+        "en": "Regragui coaches Morocco."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Walid Regragui",
+          "ev": [
+            "Regragui",
+            "Morocco"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "Shehata",
+            "Egypt national football team"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El-Gohary",
+          "ev": [
+            "Gohary",
+            "Egypt national football team"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bob Bradley",
+          "ev": [
+            "Bradley",
+            "Egypt national football team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-035",
+      "cat": "a-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في الجزائر وكنت مهاجم.",
+          "en": "I was born in Algeria and played as a striker."
+        },
+        {
+          "ar": "كسبت كأس أمم أفريقيا 1990.",
+          "en": "I won the 1990 Africa Cup of Nations."
+        },
+        {
+          "ar": "أشهر هدف ليا كان قدام ألمانيا في كأس العالم 1982.",
+          "en": "My most famous goal came against Germany at the 1982 World Cup."
+        },
+        {
+          "ar": "كسبت كأس أوروبا للأندية 1987 مع بورتو.",
+          "en": "I won the 1987 European Cup with Porto."
+        }
+      ],
+      "a": {
+        "ar": "رابح مادجر",
+        "en": "Rabah Madjer"
+      },
+      "x": [
+        {
+          "ar": "لخضر بلومي",
+          "en": "Lakhdar Belloumi"
+        },
+        {
+          "ar": "رياض محرز",
+          "en": "Riyad Mahrez"
+        },
+        {
+          "ar": "عبد الحفيظ تاسفاوت",
+          "en": "Abdelhafid Tasfaout"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "1958",
+            "Algerian",
+            "striker"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "won the Africa Cup of Nations in 1990",
+            "retired"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "2 1 win over Germany",
+            "1982 World Cup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rabah Madjer",
+          "ev": [
+            "1987 European Cup",
+            "Porto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-036",
+      "cat": "a-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في كفر الدوار سنة 1947.",
+          "en": "I was born in Kafr El Dawwar in 1947."
+        },
+        {
+          "ar": "دربت منتخب مصر من 2004 لحد 2011.",
+          "en": "I coached Egypt from 2004 to 2011."
+        },
+        {
+          "ar": "كسبت مع مصر كأس أمم أفريقيا تلات مرات ورا بعض.",
+          "en": "I won three Africa Cup titles in a row with Egypt."
+        },
+        {
+          "ar": "كنت لاعب في الزمالك.",
+          "en": "I played for Zamalek."
+        }
+      ],
+      "a": {
+        "ar": "حسن شحاتة",
+        "en": "Hassan Shehata"
+      },
+      "x": [
+        {
+          "ar": "محمود الجوهري",
+          "en": "Mahmoud El-Gohary"
+        },
+        {
+          "ar": "هيكتور كوبر",
+          "en": "Héctor Cúper"
+        },
+        {
+          "ar": "حسام حسن",
+          "en": "Hossam Hassan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "1947",
+            "Kafr El Dawwar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "2004 2011",
+            "Egypt national football team"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hassan Shehata",
+          "ev": [
+            "three consecutive",
+            "2006",
+            "2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-037",
+      "cat": "a-football",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا سعودي ولعبت في أربع نسخ من كأس العالم.",
+          "en": "I am Saudi and played in four World Cups."
+        },
+        {
+          "ar": "اتولدت في الرياض سنة 1972.",
+          "en": "I was born in Riyadh in 1972."
+        },
+        {
+          "ar": "لعبت معارًا في وولفرهامبتون.",
+          "en": "I played on loan for Wolverhampton Wanderers."
+        },
+        {
+          "ar": "قضيت أغلب مشواري مع الهلال.",
+          "en": "I spent most of my career with Al-Hilal."
+        }
+      ],
+      "a": {
+        "ar": "سامي الجابر",
+        "en": "Sami Al-Jaber"
+      },
+      "x": [
+        {
+          "ar": "سعيد العويران",
+          "en": "Saeed Al-Owairan"
+        },
+        {
+          "ar": "ياسر القحطاني",
+          "en": "Yasser Al-Qahtani"
+        },
+        {
+          "ar": "ماجد عبد الله",
+          "en": "Majed Abdullah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sami Al-Jaber",
+          "ev": [
+            "1972",
+            "Riyadh"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sami Al-Jaber",
+          "ev": [
+            "four consecutive FIFA World Cup",
+            "1994 to 2006"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sami Al-Jaber",
+          "ev": [
+            "entirety of his career with Al Hilal",
+            "Wolverhampton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-038",
+      "cat": "a-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1983.",
+          "en": "I was born in 1983."
+        },
+        {
+          "ar": "لعبت في أياكس ومارسيليا وتوتنهام.",
+          "en": "I played for Ajax, Marseille and Tottenham."
+        },
+        {
+          "ar": "مهاجم مصري.",
+          "en": "I am an Egyptian striker."
+        },
+        {
+          "ar": "اسمي أحمد حسام.",
+          "en": "My real name is Ahmed Hossam."
+        }
+      ],
+      "a": {
+        "ar": "ميدو",
+        "en": "Mido"
+      },
+      "x": [
+        {
+          "ar": "عمرو زكي",
+          "en": "Amr Zaki"
+        },
+        {
+          "ar": "محمد زيدان",
+          "en": "Mohamed Zidan"
+        },
+        {
+          "ar": "أحمد حسن",
+          "en": "Ahmed Hassan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Hossam",
+          "ev": [
+            "1983",
+            "Ajax",
+            "Marseille",
+            "Tottenham"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-039",
+      "cat": "a-football",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "منتخب تونس لقبه «نسور ___».",
+        "en": "Tunisia's national team is nicknamed the \"Eagles of ___\"."
+      },
+      "a": {
+        "ar": "قرطاج",
+        "en": "Carthage"
+      },
+      "x": [
+        {
+          "ar": "تونس",
+          "en": "Tunis"
+        },
+        {
+          "ar": "الصحراء",
+          "en": "the Sahara"
+        },
+        {
+          "ar": "القيروان",
+          "en": "Kairouan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tunisia national football team",
+          "ev": [
+            "Eagles of Carthage",
+            "colloquially known"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-040",
+      "cat": "a-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "منتخب السعودية لقبه «الصقور ___».",
+        "en": "Saudi Arabia's team is nicknamed \"The ___ Falcons\"."
+      },
+      "a": {
+        "ar": "الخضر",
+        "en": "Green"
+      },
+      "x": [
+        {
+          "ar": "الذهبية",
+          "en": "Golden"
+        },
+        {
+          "ar": "السود",
+          "en": "Black"
+        },
+        {
+          "ar": "الحمر",
+          "en": "Red"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Arabia national football team",
+          "ev": [
+            "Green Falcons",
+            "Arabian Falcons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-041",
+      "cat": "a-football",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "منتخب الجزائر لقبه «ثعالب ___».",
+        "en": "Algeria's national team is nicknamed the \"___ Foxes\"."
+      },
+      "a": {
+        "ar": "الصحراء",
+        "en": "Desert"
+      },
+      "x": [
+        {
+          "ar": "الجبل",
+          "en": "Mountain"
+        },
+        {
+          "ar": "الثلج",
+          "en": "Snow"
+        },
+        {
+          "ar": "الغابة",
+          "en": "Forest"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algeria national football team",
+          "ev": [
+            "Desert Foxes",
+            "finished second in their group"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-042",
+      "cat": "a-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🔺👑",
+      "q": {
+        "ar": "ده لقب أنهي منتخب؟",
+        "en": "These emoji point to the nickname of which national team?"
+      },
+      "a": {
+        "ar": "مصر (الفراعنة)",
+        "en": "Egypt (the Pharaohs)"
+      },
+      "x": [
+        {
+          "ar": "المغرب (أسود الأطلس)",
+          "en": "Morocco (Atlas Lions)"
+        },
+        {
+          "ar": "السعودية (الصقور الخضر)",
+          "en": "Saudi Arabia (Green Falcons)"
+        },
+        {
+          "ar": "تونس (نسور قرطاج)",
+          "en": "Tunisia (Eagles of Carthage)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt national football team",
+          "ev": [
+            "The Pharaohs",
+            "nickname"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-043",
+      "cat": "a-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🦁⛰️",
+      "q": {
+        "ar": "اللقب ده بتاع أنهي منتخب بالظبط؟",
+        "en": "Which national team goes by the nickname that these emoji suggest?"
+      },
+      "a": {
+        "ar": "المغرب (أسود الأطلس)",
+        "en": "Morocco (Atlas Lions)"
+      },
+      "x": [
+        {
+          "ar": "مصر (الفراعنة)",
+          "en": "Egypt (the Pharaohs)"
+        },
+        {
+          "ar": "الجزائر (محاربو الصحراء)",
+          "en": "Algeria (Desert Warriors)"
+        },
+        {
+          "ar": "تونس (نسور قرطاج)",
+          "en": "Tunisia (Eagles of Carthage)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Morocco national football team",
+          "ev": [
+            "Atlas Lions",
+            "known as"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-2-044",
+      "cat": "a-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "👑🇪🇬⚽",
+      "q": {
+        "ar": "ده لقب أنهي لاعب؟",
+        "en": "These emoji point to the nickname of which footballer?"
+      },
+      "a": {
+        "ar": "محمد صلاح",
+        "en": "Mohamed Salah"
+      },
+      "x": [
+        {
+          "ar": "محمد أبو تريكة",
+          "en": "Mohamed Aboutrika"
+        },
+        {
+          "ar": "محمد النني",
+          "en": "Mohamed Elneny"
+        },
+        {
+          "ar": "عصام الحضري",
+          "en": "Essam El-Hadary"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "Salah",
+            "dubbed the Egyptian King"
+          ]
+        }
+      ]
+    }
+  ]
 }

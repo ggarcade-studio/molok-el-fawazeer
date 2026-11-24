@@ -391,44 +391,6 @@
       ]
     },
     {
-      "id": "a-film-2-011",
-      "cat": "a-film",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "أحداث فيلم «اشتباك» (2016) كلها تقريبًا بتدور جوه إيه؟",
-        "en": "Almost all of the film Clash (2016) takes place inside what?"
-      },
-      "a": {
-        "ar": "عربية ترحيلات الشرطة",
-        "en": "A police van"
-      },
-      "x": [
-        {
-          "ar": "ميكروباص",
-          "en": "A minibus"
-        },
-        {
-          "ar": "عربية إسعاف",
-          "en": "An ambulance"
-        },
-        {
-          "ar": "عربة قطر",
-          "en": "A train carriage"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Clash (2016 film)",
-          "ev": [
-            "police van",
-            "shot entirely"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-film-2-012",
       "cat": "a-film",
       "d": 1,
@@ -1158,72 +1120,6 @@
       ]
     },
     {
-      "id": "a-film-2-031",
-      "cat": "a-film",
-      "d": 1,
-      "type": "odd",
-      "q": {
-        "ar": "تلاتة من دول مخرجين مصريين. أنهي واحدة لأ؟",
-        "en": "Three of these are Egyptian directors. Which one is not?"
-      },
-      "a": {
-        "ar": "نادين لبكي",
-        "en": "Nadine Labaki"
-      },
-      "x": [
-        {
-          "ar": "شريف عرفة",
-          "en": "Sherif Arafa"
-        },
-        {
-          "ar": "خالد يوسف",
-          "en": "Khaled Youssef"
-        },
-        {
-          "ar": "يسري نصر الله",
-          "en": "Yousry Nasrallah"
-        }
-      ],
-      "why": {
-        "ar": "نادين لبكي مخرجة لبنانية.",
-        "en": "Nadine Labaki is a Lebanese director."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Nadine Labaki",
-          "ev": [
-            "Lebanese",
-            "actress, director and activist"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Sherif Arafa",
-          "ev": [
-            "Egyptian",
-            "director"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Khaled Youssef",
-          "ev": [
-            "Egyptian",
-            "director"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Yousry Nasrallah",
-          "ev": [
-            "Egyptian",
-            "director"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-film-2-032",
       "cat": "a-film",
       "d": 2,
@@ -1427,82 +1323,6 @@
           "ev": [
             "Raafat El Hagan",
             "tv series"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-film-2-035",
-      "cat": "a-film",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت في الإسكندرية في عيلة من الروم الكاثوليك (الملكيين).",
-          "en": "I was born in Alexandria to a Melkite Greek Catholic family."
-        },
-        {
-          "ar": "اتنين عشر فيلم من أفلامي في قايمة أفضل 100 فيلم مصري.",
-          "en": "Twelve of my films are on the list of the top 100 Egyptian films."
-        },
-        {
-          "ar": "أنا اللي قدمت عمر الشريف للسينما.",
-          "en": "I launched Omar Sharif's career."
-        },
-        {
-          "ar": "خدت جايزة اليوبيل الخمسيني لمهرجان كان عن مجمل أعمالي.",
-          "en": "I won the Cannes 50th anniversary award for lifetime achievement."
-        }
-      ],
-      "a": {
-        "ar": "يوسف شاهين",
-        "en": "Youssef Chahine"
-      },
-      "x": [
-        {
-          "ar": "صلاح أبو سيف",
-          "en": "Salah Abu Seif"
-        },
-        {
-          "ar": "خيري بشارة",
-          "en": "Khairy Beshara"
-        },
-        {
-          "ar": "داود عبد السيد",
-          "en": "Daoud Abdel Sayed"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Youssef Chahine",
-          "ev": [
-            "was born in Alexandria",
-            "Melkite Greek Catholic"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Youssef Chahine",
-          "ev": [
-            "directed twelve films",
-            "top 100 Egyptian films"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Youssef Chahine",
-          "ev": [
-            "Cannes 50th anniversary award",
-            "launching the career of actor Omar Sharif"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Youssef Chahine",
-          "ev": [
-            "Cannes 50th anniversary award",
-            "lifetime achievement"
           ]
         }
       ]
