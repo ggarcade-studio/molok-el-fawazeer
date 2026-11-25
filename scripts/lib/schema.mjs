@@ -98,6 +98,12 @@ export function validateQuestion(q, packName = "") {
       bi(errors, q.q, "q", LIMITS.q);
       options(errors, q);
       if (q.type === "fill" && q.q && !(q.q.ar?.includes("___") && q.q.en?.includes("___"))) errors.push('q: a "fill" question shows the gap as ___ in both languages');
+      // "a ___" or "an ___" rules out every option that starts the other way.
+      const article = q.q?.en?.match(/(an?) ___/i);
+      if (article && Array.isArray(q.x) && q.a?.en) {
+        const vowel = (text) => /^[aeiou]/i.test(String(text).trim());
+        if ([q.a, ...q.x].some((o) => vowel(o?.en ?? "") !== (article[1].toLowerCase() === "an"))) errors.push('q: "' + article[1] + ' ___" gives some options away; write "a(n) ___" or reword');
+      }
       if (q.type === "emoji") {
         allow("emoji");
         if (typeof q.emoji !== "string" || !q.emoji.trim() || /[A-Za-z؀-ۿ]/.test(q.emoji) || [...q.emoji].length > 16) errors.push("emoji: 1 to 16 emoji and no letters");

@@ -1,0 +1,1826 @@
+{
+  "pack": "w-film-2",
+  "about": "Film franchises and animation: Marvel, DC, Star Wars, Harry Potter, Bond, Pixar, Disney, DreamWorks, Ghibli and their composers.",
+  "questions": [
+    {
+      "id": "w-film-2-001",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور أيرون مان في أفلام مارفل؟",
+        "en": "Who played Iron Man in the Marvel films?"
+      },
+      "a": {
+        "ar": "روبرت داوني جونيور",
+        "en": "Robert Downey Jr."
+      },
+      "x": [
+        {
+          "ar": "كريس إيفانز",
+          "en": "Chris Evans"
+        },
+        {
+          "ar": "مارك روفالو",
+          "en": "Mark Ruffalo"
+        },
+        {
+          "ar": "كريس هيمسوورث",
+          "en": "Chris Hemsworth"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iron Man (2008 film)",
+          "ev": [
+            "Robert Downey Jr.",
+            "Tony Stark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-002",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم بلاك بانثر سنة 2018؟",
+        "en": "Who directed Black Panther (2018)?"
+      },
+      "a": {
+        "ar": "رايان كوجلر",
+        "en": "Ryan Coogler"
+      },
+      "x": [
+        {
+          "ar": "تايكا وايتيتي",
+          "en": "Taika Waititi"
+        },
+        {
+          "ar": "جيمس جَن",
+          "en": "James Gunn"
+        },
+        {
+          "ar": "جوس ويدون",
+          "en": "Joss Whedon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Black Panther (film)",
+          "ev": [
+            "directed by Ryan Coogler",
+            "2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-003",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور باتمان في فيلم The Dark Knight؟",
+        "en": "Who played Batman in The Dark Knight?"
+      },
+      "a": {
+        "ar": "كريستيان بيل",
+        "en": "Christian Bale"
+      },
+      "x": [
+        {
+          "ar": "مايكل كيتون",
+          "en": "Michael Keaton"
+        },
+        {
+          "ar": "بن أفليك",
+          "en": "Ben Affleck"
+        },
+        {
+          "ar": "روبرت باتينسون",
+          "en": "Robert Pattinson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Dark Knight",
+          "ev": [
+            "Christian Bale",
+            "Bruce Wayne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-004",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أدّى صوت دارث فيدر في أفلام حرب النجوم الأصلية؟",
+        "en": "Who provided the voice of Darth Vader in the original Star Wars films?"
+      },
+      "a": {
+        "ar": "جيمس إيرل جونز",
+        "en": "James Earl Jones"
+      },
+      "x": [
+        {
+          "ar": "مارك هامل",
+          "en": "Mark Hamill"
+        },
+        {
+          "ar": "هاريسون فورد",
+          "en": "Harrison Ford"
+        },
+        {
+          "ar": "أليك جينيس",
+          "en": "Alec Guinness"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Darth Vader",
+          "ev": [
+            "James Earl Jones",
+            "voice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-005",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور جاندالف في ثلاثية سيد الخواتم؟",
+        "en": "Who played Gandalf in The Lord of the Rings films?"
+      },
+      "a": {
+        "ar": "إيان ماكيلين",
+        "en": "Ian McKellen"
+      },
+      "x": [
+        {
+          "ar": "كريستوفر لي",
+          "en": "Christopher Lee"
+        },
+        {
+          "ar": "إيان هولم",
+          "en": "Ian Holm"
+        },
+        {
+          "ar": "فيجو مورتنسن",
+          "en": "Viggo Mortensen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gandalf",
+          "ev": [
+            "Ian McKellen",
+            "Peter Jackson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-006",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج ثلاثية سيد الخواتم؟",
+        "en": "Who directed The Lord of the Rings film trilogy?"
+      },
+      "a": {
+        "ar": "بيتر جاكسون",
+        "en": "Peter Jackson"
+      },
+      "x": [
+        {
+          "ar": "جيمس كاميرون",
+          "en": "James Cameron"
+        },
+        {
+          "ar": "ريدلي سكوت",
+          "en": "Ridley Scott"
+        },
+        {
+          "ar": "سام ريمي",
+          "en": "Sam Raimi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lord of the Rings (film series)",
+          "ev": [
+            "Peter Jackson",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-007",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين غنّت أغنية فيلم جيمس بوند Skyfall؟",
+        "en": "Who sang the James Bond theme song \"Skyfall\"?"
+      },
+      "a": {
+        "ar": "أديل",
+        "en": "Adele"
+      },
+      "x": [
+        {
+          "ar": "سام سميث",
+          "en": "Sam Smith"
+        },
+        {
+          "ar": "بيلي أيليش",
+          "en": "Billie Eilish"
+        },
+        {
+          "ar": "مادونا",
+          "en": "Madonna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Skyfall (song)",
+          "ev": [
+            "Adele",
+            "James Bond"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-008",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم Jurassic Park سنة 1993؟",
+        "en": "Who directed Jurassic Park (1993)?"
+      },
+      "a": {
+        "ar": "ستيفن سبيلبرج",
+        "en": "Steven Spielberg"
+      },
+      "x": [
+        {
+          "ar": "جيمس كاميرون",
+          "en": "James Cameron"
+        },
+        {
+          "ar": "جورج لوكاس",
+          "en": "George Lucas"
+        },
+        {
+          "ar": "روبرت زيميكيس",
+          "en": "Robert Zemeckis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jurassic Park (film)",
+          "ev": [
+            "Steven Spielberg",
+            "1993"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-009",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيلعب دور دومينيك توريتو في سلسلة Fast & Furious؟",
+        "en": "Who plays Dominic Toretto in the Fast & Furious films?"
+      },
+      "a": {
+        "ar": "فين ديزل",
+        "en": "Vin Diesel"
+      },
+      "x": [
+        {
+          "ar": "بول ووكر",
+          "en": "Paul Walker"
+        },
+        {
+          "ar": "دواين جونسون",
+          "en": "Dwayne Johnson"
+        },
+        {
+          "ar": "جيسون ستاثام",
+          "en": "Jason Statham"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dominic Toretto",
+          "ev": [
+            "Vin Diesel",
+            "Dominic Toretto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-010",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور الكابتن جاك سبارو في Pirates of the Caribbean؟",
+        "en": "Who played Captain Jack Sparrow in Pirates of the Caribbean?"
+      },
+      "a": {
+        "ar": "جوني ديب",
+        "en": "Johnny Depp"
+      },
+      "x": [
+        {
+          "ar": "أورلاندو بلوم",
+          "en": "Orlando Bloom"
+        },
+        {
+          "ar": "جيفري راش",
+          "en": "Geoffrey Rush"
+        },
+        {
+          "ar": "خافيير بارديم",
+          "en": "Javier Bardem"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jack Sparrow",
+          "ev": [
+            "Johnny Depp",
+            "Pirates of the Caribbean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-011",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيدّي صوت وودي في أفلام Toy Story؟",
+        "en": "Who voices Woody in the Toy Story films?"
+      },
+      "a": {
+        "ar": "توم هانكس",
+        "en": "Tom Hanks"
+      },
+      "x": [
+        {
+          "ar": "تيم ألن",
+          "en": "Tim Allen"
+        },
+        {
+          "ar": "روبن ويليامز",
+          "en": "Robin Williams"
+        },
+        {
+          "ar": "بيلي كريستال",
+          "en": "Billy Crystal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Woody (Toy Story)",
+          "ev": [
+            "Tom Hanks",
+            "Woody"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-012",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أدّى صوت الجني في فيلم علاء الدين الكرتون سنة 1992؟",
+        "en": "Who voiced the Genie in the 1992 animated Aladdin?"
+      },
+      "a": {
+        "ar": "روبن ويليامز",
+        "en": "Robin Williams"
+      },
+      "x": [
+        {
+          "ar": "إيدي ميرفي",
+          "en": "Eddie Murphy"
+        },
+        {
+          "ar": "جيم كاري",
+          "en": "Jim Carrey"
+        },
+        {
+          "ar": "ويل سميث",
+          "en": "Will Smith"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aladdin (1992 Disney film)",
+          "ev": [
+            "Robin Williams",
+            "Genie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-013",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم الأسد الملك اتأثر بأنهي مسرحية لشكسبير؟",
+        "en": "The Lion King was inspired by which Shakespeare play?"
+      },
+      "a": {
+        "ar": "هاملت",
+        "en": "Hamlet"
+      },
+      "x": [
+        {
+          "ar": "ماكبث",
+          "en": "Macbeth"
+        },
+        {
+          "ar": "روميو وجولييت",
+          "en": "Romeo and Juliet"
+        },
+        {
+          "ar": "عطيل",
+          "en": "Othello"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lion King",
+          "ev": [
+            "Hamlet",
+            "Shakespeare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-014",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أدّى صوت ماوي في فيلم موانا؟",
+        "en": "Who voiced Maui in Moana?"
+      },
+      "a": {
+        "ar": "دواين جونسون",
+        "en": "Dwayne Johnson"
+      },
+      "x": [
+        {
+          "ar": "كيفن هارت",
+          "en": "Kevin Hart"
+        },
+        {
+          "ar": "فين ديزل",
+          "en": "Vin Diesel"
+        },
+        {
+          "ar": "جيسون موموا",
+          "en": "Jason Momoa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Moana (2016 film)",
+          "ev": [
+            "Dwayne Johnson",
+            "Maui"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-015",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيدّي صوت بو الباندا في Kung Fu Panda؟",
+        "en": "Who voices Po in Kung Fu Panda?"
+      },
+      "a": {
+        "ar": "جاك بلاك",
+        "en": "Jack Black"
+      },
+      "x": [
+        {
+          "ar": "سيث روجن",
+          "en": "Seth Rogen"
+        },
+        {
+          "ar": "مايك مايرز",
+          "en": "Mike Myers"
+        },
+        {
+          "ar": "بين ستيلر",
+          "en": "Ben Stiller"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kung Fu Panda",
+          "ev": [
+            "Jack Black",
+            "Po"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-016",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم الأنمي Spirited Away؟",
+        "en": "Who directed the animated film Spirited Away?"
+      },
+      "a": {
+        "ar": "هاياو ميازاكي",
+        "en": "Hayao Miyazaki"
+      },
+      "x": [
+        {
+          "ar": "إيساو تاكاهاتا",
+          "en": "Isao Takahata"
+        },
+        {
+          "ar": "ماكوتو شينكاي",
+          "en": "Makoto Shinkai"
+        },
+        {
+          "ar": "ساتوشي كون",
+          "en": "Satoshi Kon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spirited Away",
+          "ev": [
+            "Hayao Miyazaki",
+            "directed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-017",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين ألّف الموسيقى التصويرية لفيلم الأسد الملك (1994)؟",
+        "en": "Who composed the original score for The Lion King (1994)?"
+      },
+      "a": {
+        "ar": "هانز زيمر",
+        "en": "Hans Zimmer"
+      },
+      "x": [
+        {
+          "ar": "آلان مينكن",
+          "en": "Alan Menken"
+        },
+        {
+          "ar": "جون ويليامز",
+          "en": "John Williams"
+        },
+        {
+          "ar": "داني إلفمان",
+          "en": "Danny Elfman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lion King",
+          "ev": [
+            "Hans Zimmer",
+            "score"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-018",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Toy Story من إنتاج دريم ووركس.",
+        "en": "Toy Story was made by DreamWorks."
+      },
+      "a": false,
+      "note": {
+        "ar": "لأ، من بيكسار سنة 1995.",
+        "en": "No, it is a Pixar film from 1995."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Toy Story",
+          "ev": [
+            "Pixar",
+            "1995"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-019",
+      "cat": "w-film",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "دامبلدور اتلعب في كل أفلام هاري بوتر التمانية بنفس الممثل.",
+        "en": "Dumbledore was played by the same actor in all eight Harry Potter films."
+      },
+      "a": false,
+      "note": {
+        "ar": "ريتشارد هاريس لعبه في أول فيلمين، وبعدها مايكل جامبون.",
+        "en": "Richard Harris played him in the first two, then Michael Gambon took over."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Albus Dumbledore",
+          "ev": [
+            "Richard Harris",
+            "Michael Gambon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-020",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Spirited Away كسب أوسكار أحسن فيلم رسوم متحركة.",
+        "en": "Spirited Away won the Academy Award for Best Animated Feature."
+      },
+      "a": true,
+      "note": {
+        "ar": "الأوسكار كان سنة 2003.",
+        "en": "The award was in 2003."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spirited Away",
+          "ev": [
+            "Academy Award for Best Animated Feature",
+            "2003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-021",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أفلام Mission: Impossible مبنية على مسلسل تلفزيوني قديم.",
+        "en": "The Mission: Impossible films are based on an older TV series."
+      },
+      "a": true,
+      "note": {
+        "ar": "الفيلم الأول طلع سنة 1996.",
+        "en": "The first film came out in 1996."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mission: Impossible (film)",
+          "ev": [
+            "1996",
+            "television series"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-022",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "سوبرمان أصله من كوكب كريبتون.",
+        "en": "Superman comes from the planet Krypton."
+      },
+      "a": true,
+      "note": {
+        "ar": "واسمه هناك كال-إل.",
+        "en": "His birth name there is Kal-El."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Superman",
+          "ev": [
+            "Krypton",
+            "Kal-El"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-023",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Jurassic Park نزل في أنهي سنة؟",
+        "en": "In what year was Jurassic Park released?"
+      },
+      "a": 1993,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jurassic Park (film)",
+          "ev": [
+            "1993",
+            "Steven Spielberg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-024",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم The Fast and the Furious الأول نزل في أنهي سنة؟",
+        "en": "In what year did the first The Fast and the Furious film come out?"
+      },
+      "a": 2001,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Fast and the Furious (2001 film)",
+          "ev": [
+            "2001",
+            "Rob Cohen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-025",
+      "cat": "w-film",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Frozen نزل في أنهي سنة؟",
+        "en": "In what year was Frozen released?"
+      },
+      "a": 2013,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Frozen (2013 film)",
+          "ev": [
+            "2013",
+            "Walt Disney Animation Studios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-026",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Kung Fu Panda الأول نزل في أنهي سنة؟",
+        "en": "In what year was the first Kung Fu Panda film released?"
+      },
+      "a": 2008,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kung Fu Panda",
+          "ev": [
+            "2008",
+            "DreamWorks Animation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-027",
+      "cat": "w-film",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأفلام دي اللي ظهر فيها الجوكر، من الأقدم للأحدث.",
+        "en": "Put these Joker films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "باتمان (جاك نيكلسون)",
+          "en": "Batman (Jack Nicholson)",
+          "v": "1989"
+        },
+        {
+          "ar": "The Dark Knight (هيث ليدجر)",
+          "en": "The Dark Knight (Heath Ledger)",
+          "v": "2008"
+        },
+        {
+          "ar": "Suicide Squad (جاريد ليتو)",
+          "en": "Suicide Squad (Jared Leto)",
+          "v": "2016"
+        },
+        {
+          "ar": "Joker (خواكين فينيكس)",
+          "en": "Joker (Joaquin Phoenix)",
+          "v": "2019"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Batman (1989 film)",
+          "ev": [
+            "1989",
+            "Jack Nicholson"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Dark Knight",
+          "ev": [
+            "2008",
+            "Heath Ledger"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jared Leto",
+          "ev": [
+            "Joker",
+            "Suicide Squad",
+            "2016"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Joker (2019 film)",
+          "ev": [
+            "2019",
+            "Joaquin Phoenix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-028",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام حرب النجوم دي من الأقدم للأحدث.",
+        "en": "Put these Star Wars films in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "حرب النجوم (الأمل الجديد)",
+          "en": "A New Hope",
+          "v": "1977"
+        },
+        {
+          "ar": "الإمبراطورية تضرب من جديد",
+          "en": "The Empire Strikes Back",
+          "v": "1980"
+        },
+        {
+          "ar": "عودة الجيداي",
+          "en": "Return of the Jedi",
+          "v": "1983"
+        },
+        {
+          "ar": "شبح التهديد",
+          "en": "The Phantom Menace",
+          "v": "1999"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Star Wars (film)",
+          "ev": [
+            "1977",
+            "George Lucas"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Empire Strikes Back",
+          "ev": [
+            "1980",
+            "Irvin Kershner"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Return of the Jedi",
+          "ev": [
+            "1983",
+            "Richard Marquand"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Star Wars: Episode I – The Phantom Menace",
+          "ev": [
+            "1999",
+            "George Lucas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-029",
+      "cat": "w-film",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب ممثلين جيمس بوند حسب أول فيلم لهم، من الأقدم للأحدث.",
+        "en": "Put these James Bond actors in order of their first Bond film, oldest first."
+      },
+      "items": [
+        {
+          "ar": "شون كونري",
+          "en": "Sean Connery",
+          "v": "1962"
+        },
+        {
+          "ar": "روجر مور",
+          "en": "Roger Moore",
+          "v": "1973"
+        },
+        {
+          "ar": "بيرس بروسنان",
+          "en": "Pierce Brosnan",
+          "v": "1995"
+        },
+        {
+          "ar": "دانيال كريج",
+          "en": "Daniel Craig",
+          "v": "2006"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dr. No (film)",
+          "ev": [
+            "1962",
+            "Sean Connery"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Live and Let Die (film)",
+          "ev": [
+            "1973",
+            "Roger Moore"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "GoldenEye",
+          "ev": [
+            "1995",
+            "Pierce Brosnan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Casino Royale (2006 film)",
+          "ev": [
+            "2006",
+            "Daniel Craig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-030",
+      "cat": "w-film",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام بيكسار دي من الأقدم للأحدث.",
+        "en": "Put these Pixar films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Toy Story",
+          "en": "Toy Story",
+          "v": "1995"
+        },
+        {
+          "ar": "البحث عن نيمو",
+          "en": "Finding Nemo",
+          "v": "2003"
+        },
+        {
+          "ar": "Up",
+          "en": "Up",
+          "v": "2009"
+        },
+        {
+          "ar": "Inside Out",
+          "en": "Inside Out",
+          "v": "2015"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Toy Story",
+          "ev": [
+            "1995",
+            "Pixar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Finding Nemo",
+          "ev": [
+            "2003",
+            "Pixar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Up (2009 film)",
+          "ev": [
+            "2009",
+            "Pixar"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Inside Out (2015 film)",
+          "ev": [
+            "2015",
+            "Pixar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-031",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من بيوت هوجورتس الأربعة؟",
+        "en": "Which of these is not one of the four Hogwarts houses?"
+      },
+      "a": {
+        "ar": "دورمسترانج",
+        "en": "Durmstrang"
+      },
+      "x": [
+        {
+          "ar": "جريفندور",
+          "en": "Gryffindor"
+        },
+        {
+          "ar": "ريفنكلو",
+          "en": "Ravenclaw"
+        },
+        {
+          "ar": "سليذرين",
+          "en": "Slytherin"
+        }
+      ],
+      "why": {
+        "ar": "هوجورتس فيها أربع بيوت، ودورمسترانج مدرسة سحر تانية.",
+        "en": "Hogwarts has four houses; Durmstrang is a different wizarding school."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hogwarts",
+          "ev": [
+            "Gryffindor",
+            "Ravenclaw",
+            "Slytherin",
+            "Hufflepuff"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Triwizard Tournament",
+          "ev": [
+            "Durmstrang",
+            "Hogwarts",
+            "Beauxbatons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-032",
+      "cat": "w-film",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من أفلام بيكسار؟",
+        "en": "Which of these is not a Pixar film?"
+      },
+      "a": {
+        "ar": "شريك",
+        "en": "Shrek"
+      },
+      "x": [
+        {
+          "ar": "Up",
+          "en": "Up"
+        },
+        {
+          "ar": "كوكو",
+          "en": "Coco"
+        },
+        {
+          "ar": "Inside Out",
+          "en": "Inside Out"
+        }
+      ],
+      "why": {
+        "ar": "شريك من دريم ووركس، والباقي من بيكسار.",
+        "en": "Shrek is from DreamWorks; the others are Pixar."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shrek",
+          "ev": [
+            "Shrek",
+            "DreamWorks Animation"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Up (2009 film)",
+          "ev": [
+            "Up",
+            "Pixar Animation Studios"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Coco (2017 film)",
+          "ev": [
+            "Coco",
+            "Pixar Animation Studios"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Inside Out (2015 film)",
+          "ev": [
+            "Inside Out",
+            "Pixar Animation Studios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-033",
+      "cat": "w-film",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من شخصيات مارفل؟",
+        "en": "Which of these heroes is not from Marvel?"
+      },
+      "a": {
+        "ar": "باتمان",
+        "en": "Batman"
+      },
+      "x": [
+        {
+          "ar": "أيرون مان",
+          "en": "Iron Man"
+        },
+        {
+          "ar": "ثور",
+          "en": "Thor"
+        },
+        {
+          "ar": "بلاك بانثر",
+          "en": "Black Panther"
+        }
+      ],
+      "why": {
+        "ar": "باتمان من دي سي، والباقي من مارفل.",
+        "en": "Batman is from DC; the others are Marvel."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Batman",
+          "ev": [
+            "Batman",
+            "DC Comics"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iron Man",
+          "ev": [
+            "Iron Man",
+            "Marvel Comics"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Thor (Marvel Comics)",
+          "ev": [
+            "Thor",
+            "Marvel Comics"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Black Panther (character)",
+          "ev": [
+            "Black Panther",
+            "Marvel Comics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-034",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم موسيقاه مش لجون ويليامز؟",
+        "en": "Which of these films does not have a John Williams score?"
+      },
+      "a": {
+        "ar": "الأسد الملك",
+        "en": "The Lion King"
+      },
+      "x": [
+        {
+          "ar": "الفك المفترس",
+          "en": "Jaws"
+        },
+        {
+          "ar": "إي تي",
+          "en": "E.T. the Extra-Terrestrial"
+        },
+        {
+          "ar": "قائمة شندلر",
+          "en": "Schindler's List"
+        }
+      ],
+      "why": {
+        "ar": "الأسد الملك موسيقاه لهانز زيمر.",
+        "en": "The Lion King was scored by Hans Zimmer."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lion King",
+          "ev": [
+            "The Lion King",
+            "Hans Zimmer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jaws (film)",
+          "ev": [
+            "Jaws",
+            "John Williams"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "E.T. the Extra-Terrestrial",
+          "ev": [
+            "E.T.",
+            "John Williams"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Schindler's List",
+          "ev": [
+            "Schindler",
+            "John Williams"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-035",
+      "cat": "w-film",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "عشت في منفى على مستنقعات كوكب داجوبا.",
+          "en": "I lived in exile on the swamp planet Dagobah."
+        },
+        {
+          "ar": "الممثل فرانك أوز هو اللي أدّى صوتي في الأفلام.",
+          "en": "Frank Oz gave me my voice in the films."
+        },
+        {
+          "ar": "عمري كان حوالي 900 سنة لما مت.",
+          "en": "I was about 900 years old when I died."
+        },
+        {
+          "ar": "أنا جيداي صغير وأخضر، ومعلّم لوك سكاي ووكر.",
+          "en": "I am a small green Jedi, and Luke Skywalker's teacher."
+        }
+      ],
+      "a": {
+        "ar": "يودا",
+        "en": "Yoda"
+      },
+      "x": [
+        {
+          "ar": "أوبي وان كينوبي",
+          "en": "Obi-Wan Kenobi"
+        },
+        {
+          "ar": "شيوباكا",
+          "en": "Chewbacca"
+        },
+        {
+          "ar": "الكونت دوكو",
+          "en": "Count Dooku"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yoda",
+          "ev": [
+            "Yoda",
+            "Dagobah"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yoda",
+          "ev": [
+            "Yoda",
+            "900"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yoda",
+          "ev": [
+            "Yoda",
+            "Frank Oz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-036",
+      "cat": "w-film",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "زمان كنت اسمي سميجول.",
+          "en": "Long ago my name was Sméagol."
+        },
+        {
+          "ar": "لقيت الخاتم الأعظم وبقيت أقول عليه \"حبيبي\".",
+          "en": "I found the One Ring and called it my \"precious\"."
+        },
+        {
+          "ar": "الممثل آندي سيركيس هو اللي أدّاني بتقنية الحركة.",
+          "en": "Andy Serkis played me using motion capture."
+        },
+        {
+          "ar": "أنا مخلوق متوحّش عايش في الكهوف بتكلم نفسي.",
+          "en": "I am a wretched creature of the caves who talks to himself."
+        }
+      ],
+      "a": {
+        "ar": "جولم",
+        "en": "Gollum"
+      },
+      "x": [
+        {
+          "ar": "بيلبو باجينز",
+          "en": "Bilbo Baggins"
+        },
+        {
+          "ar": "سارومان",
+          "en": "Saruman"
+        },
+        {
+          "ar": "سورون",
+          "en": "Sauron"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gollum",
+          "ev": [
+            "Gollum",
+            "Sméagol"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gollum",
+          "ev": [
+            "Gollum",
+            "precious"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gollum",
+          "ev": [
+            "Gollum",
+            "Andy Serkis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-037",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "عمي سكار خلّاني أصدّق إني السبب في موت أبويا.",
+          "en": "My uncle Scar made me believe I caused my father's death."
+        },
+        {
+          "ar": "هربت ولقيت صحاب جداد، ميركات وخنزير بري.",
+          "en": "I ran away and found new friends, a meerkat and a warthog."
+        },
+        {
+          "ar": "رجعت وواجهت عمي وبقيت الملك.",
+          "en": "I came back, faced my uncle and became king."
+        },
+        {
+          "ar": "أنا أسد صغير، وأبويا اسمه موفاسا.",
+          "en": "I am a lion cub, and my father's name is Mufasa."
+        }
+      ],
+      "a": {
+        "ar": "سيمبا",
+        "en": "Simba"
+      },
+      "x": [
+        {
+          "ar": "موفاسا",
+          "en": "Mufasa"
+        },
+        {
+          "ar": "سكار",
+          "en": "Scar"
+        },
+        {
+          "ar": "تيمون",
+          "en": "Timon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Simba",
+          "ev": [
+            "Scar",
+            "Mufasa",
+            "Timon and Pumbaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-038",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "فاكر نفسي رينجر فضاء حقيقي مش لعبة.",
+          "en": "I believe I am a real space ranger, not a toy."
+        },
+        {
+          "ar": "الممثل تيم ألن هو اللي بيدّي صوتي.",
+          "en": "Tim Allen voices me."
+        },
+        {
+          "ar": "أنا تابع لقيادة النجوم \"Star Command\".",
+          "en": "I belong to Star Command."
+        },
+        {
+          "ar": "بقول: \"إلى ما لا نهاية وما بعدها!\"",
+          "en": "I say: \"To infinity and beyond!\""
+        }
+      ],
+      "a": {
+        "ar": "باز لايتيير",
+        "en": "Buzz Lightyear"
+      },
+      "x": [
+        {
+          "ar": "وودي",
+          "en": "Woody"
+        },
+        {
+          "ar": "ريكس",
+          "en": "Rex"
+        },
+        {
+          "ar": "مستر بوتيتو هيد",
+          "en": "Mr. Potato Head"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Buzz Lightyear",
+          "ev": [
+            "Buzz",
+            "Tim Allen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Buzz Lightyear",
+          "ev": [
+            "Buzz",
+            "Star Command"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Buzz Lightyear",
+          "ev": [
+            "Buzz",
+            "infinity and beyond"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-039",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Casino ___",
+        "en": "Complete the James Bond film title: Casino ___"
+      },
+      "a": {
+        "ar": "رويال",
+        "en": "Royale"
+      },
+      "x": [
+        {
+          "ar": "بالاس",
+          "en": "Palace"
+        },
+        {
+          "ar": "نايت",
+          "en": "Night"
+        },
+        {
+          "ar": "روليت",
+          "en": "Roulette"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casino Royale (2006 film)",
+          "ev": [
+            "Casino Royale",
+            "Daniel Craig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-040",
+      "cat": "w-film",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Pirates of the Caribbean: The Curse of the Black ___",
+        "en": "Complete the film title: Pirates of the Caribbean: The Curse of the Black ___"
+      },
+      "a": {
+        "ar": "بيرل (اللؤلؤة)",
+        "en": "Pearl"
+      },
+      "x": [
+        {
+          "ar": "فلاج (العلم)",
+          "en": "Flag"
+        },
+        {
+          "ar": "سيل (الشراع)",
+          "en": "Sail"
+        },
+        {
+          "ar": "شيب (السفينة)",
+          "en": "Ship"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+          "ev": [
+            "The Curse of the Black Pearl",
+            "2003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-041",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Kung Fu ___",
+        "en": "Complete the film title: Kung Fu ___"
+      },
+      "a": {
+        "ar": "باندا",
+        "en": "Panda"
+      },
+      "x": [
+        {
+          "ar": "تايجر",
+          "en": "Tiger"
+        },
+        {
+          "ar": "دراجون",
+          "en": "Dragon"
+        },
+        {
+          "ar": "كرين",
+          "en": "Crane"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kung Fu Panda",
+          "ev": [
+            "Kung Fu Panda",
+            "2008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-042",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "❄️👸⛄",
+      "q": {
+        "ar": "الرسوم دي بتشاور على أنهي فيلم كرتون؟",
+        "en": "Which animated film do these emoji point to?"
+      },
+      "a": {
+        "ar": "Frozen",
+        "en": "Frozen"
+      },
+      "x": [
+        {
+          "ar": "موانا",
+          "en": "Moana"
+        },
+        {
+          "ar": "تانجلد",
+          "en": "Tangled"
+        },
+        {
+          "ar": "بريف",
+          "en": "Brave"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Frozen (2013 film)",
+          "ev": [
+            "Frozen",
+            "Elsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-2-044",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "⚡👓🪄",
+      "q": {
+        "ar": "سلسلة أفلام إيه دي؟",
+        "en": "Which film series is this?"
+      },
+      "a": {
+        "ar": "هاري بوتر",
+        "en": "Harry Potter"
+      },
+      "x": [
+        {
+          "ar": "بيرسي جاكسون",
+          "en": "Percy Jackson"
+        },
+        {
+          "ar": "نارنيا",
+          "en": "Narnia"
+        },
+        {
+          "ar": "البوصلة الذهبية",
+          "en": "The Golden Compass"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Harry Potter (film series)",
+          "ev": [
+            "Harry Potter",
+            "wizard"
+          ]
+        }
+      ]
+    }
+  ]
+}

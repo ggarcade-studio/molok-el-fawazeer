@@ -1,0 +1,1234 @@
+{
+  "pack": "a-proverbs-2",
+  "about": "More Egyptian proverbs: complete the saying, what it means, when to say it, emoji and odd-one-out.",
+  "questions": [
+    {
+      "id": "a-proverbs-2-001",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «آخر العنقود ___ معقود»",
+        "en": "Finish the Egyptian proverb: \"The last of the bunch is ___ set in a knot\""
+      },
+      "a": {
+        "ar": "سكر",
+        "en": "sugar"
+      },
+      "x": [
+        {
+          "ar": "عسل",
+          "en": "honey"
+        },
+        {
+          "ar": "ملح",
+          "en": "salt"
+        },
+        {
+          "ar": "تمر",
+          "en": "dates"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "آخر العنقود",
+            "سكر معقود"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-003",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اتمسكن لحد ما ___»",
+        "en": "Finish the Egyptian proverb: \"Act poor and humble until you ___\""
+      },
+      "a": {
+        "ar": "اتمكن",
+        "en": "are in power"
+      },
+      "x": [
+        {
+          "ar": "اتجوز",
+          "en": "get married"
+        },
+        {
+          "ar": "اتعلم",
+          "en": "learn"
+        },
+        {
+          "ar": "اتشفى",
+          "en": "get your revenge"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اتمسكن لحد ما",
+            "اتمكن"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-004",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «كل ___ لها غطى»",
+        "en": "Finish the Egyptian proverb: \"Every ___ has its lid\""
+      },
+      "a": {
+        "ar": "قدر",
+        "en": "pot"
+      },
+      "x": [
+        {
+          "ar": "علبة",
+          "en": "box"
+        },
+        {
+          "ar": "زجاجة",
+          "en": "bottle"
+        },
+        {
+          "ar": "شنطة",
+          "en": "bag"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "كل قدر",
+            "لها غطى"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-006",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي مكتوب على الجبين لازم تشوفه ___»",
+        "en": "Finish the Egyptian proverb: \"What is written on the forehead, the ___ is bound to see\""
+      },
+      "a": {
+        "ar": "العين",
+        "en": "eye"
+      },
+      "x": [
+        {
+          "ar": "الودن",
+          "en": "ear"
+        },
+        {
+          "ar": "الإيد",
+          "en": "hand"
+        },
+        {
+          "ar": "الرجل",
+          "en": "foot"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى مكتوب على الجبين",
+            "لازم تشوفه العين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-007",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اسأل مجرب ولا تسأل ___»",
+        "en": "Finish the Egyptian proverb: \"Ask someone who has tried it, not a(n) ___\""
+      },
+      "a": {
+        "ar": "طبيب",
+        "en": "doctor"
+      },
+      "x": [
+        {
+          "ar": "مهندس",
+          "en": "engineer"
+        },
+        {
+          "ar": "معلم",
+          "en": "teacher"
+        },
+        {
+          "ar": "محامي",
+          "en": "lawyer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اسال مجرب",
+            "ولا تسال طبيب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-009",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الفاضي يعمل ___»",
+        "en": "Finish the Egyptian proverb: \"The idle man plays the ___\""
+      },
+      "a": {
+        "ar": "قاضي",
+        "en": "judge"
+      },
+      "x": [
+        {
+          "ar": "وزير",
+          "en": "minister"
+        },
+        {
+          "ar": "مدير",
+          "en": "manager"
+        },
+        {
+          "ar": "دكتور",
+          "en": "doctor"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الفاضي",
+            "يعمل قاضي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-010",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي تحسبه موسى يطلع ___»",
+        "en": "Finish the Egyptian proverb: \"The one you take for Moses turns out to be ___\""
+      },
+      "a": {
+        "ar": "فرعون",
+        "en": "Pharaoh"
+      },
+      "x": [
+        {
+          "ar": "هامان",
+          "en": "Haman"
+        },
+        {
+          "ar": "قارون",
+          "en": "Qarun"
+        },
+        {
+          "ar": "النمرود",
+          "en": "Nimrod"
+        }
+      ],
+      "note": {
+        "ar": "يعني ناس بنفتكرها كويسة وتطلع وحشة.",
+        "en": "Meaning: some people you take for good turn out to be bad."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي تحسبه موسى يطلع فرعون",
+            "تظنهم صالحين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-011",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي ماتعرفش ترقص تقول الأرض ___»",
+        "en": "Finish the Egyptian proverb: \"The one who cannot dance says the floor is ___\""
+      },
+      "a": {
+        "ar": "عوجة",
+        "en": "crooked"
+      },
+      "x": [
+        {
+          "ar": "مبلولة",
+          "en": "wet"
+        },
+        {
+          "ar": "ضلمة",
+          "en": "dark"
+        },
+        {
+          "ar": "زحمة",
+          "en": "crowded"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى ماتعرفش ترقص",
+            "الأرض عوجة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-012",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «رزق الهبل على ___»",
+        "en": "Finish the Egyptian proverb: \"The luck of the silly falls on the ___\""
+      },
+      "a": {
+        "ar": "المجانين",
+        "en": "mad"
+      },
+      "x": [
+        {
+          "ar": "الغلابة",
+          "en": "poor"
+        },
+        {
+          "ar": "الصغيرين",
+          "en": "young"
+        },
+        {
+          "ar": "الكسلانين",
+          "en": "lazy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "رزق الهبل على المجانين",
+            "رزق الهبل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-013",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «النبي وصّى على سابع ___»",
+        "en": "Finish the Egyptian proverb: \"The Prophet gave his advice about the seventh ___\""
+      },
+      "a": {
+        "ar": "جار",
+        "en": "neighbour"
+      },
+      "x": [
+        {
+          "ar": "قريب",
+          "en": "relative"
+        },
+        {
+          "ar": "صاحب",
+          "en": "friend"
+        },
+        {
+          "ar": "بلد",
+          "en": "town"
+        }
+      ],
+      "note": {
+        "ar": "يعني راعي كل جيرانك حتى لو بعيدين عنك.",
+        "en": "Meaning: look after all your neighbours, even the far ones."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "النبى وصى على سابع جار",
+            "راعى كل جيرانك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-014",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «لو دخل الفقر من الباب خرج الحب من ___»",
+        "en": "Finish the Egyptian proverb: \"If poverty comes in at the door, love leaves by the ___\""
+      },
+      "a": {
+        "ar": "الشباك",
+        "en": "window"
+      },
+      "x": [
+        {
+          "ar": "السطح",
+          "en": "roof"
+        },
+        {
+          "ar": "البلكونة",
+          "en": "balcony"
+        },
+        {
+          "ar": "الحيطة",
+          "en": "wall"
+        }
+      ],
+      "note": {
+        "ar": "يعني الفقر ساعات بيبوّظ الحب.",
+        "en": "Meaning: poverty can spoil love."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "من الباب خرج",
+            "من الشباك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-017",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «مافيش حلاوة من غير ___»",
+        "en": "Finish the Egyptian proverb: \"There is no sweetness without ___\""
+      },
+      "a": {
+        "ar": "نار",
+        "en": "fire"
+      },
+      "x": [
+        {
+          "ar": "ملح",
+          "en": "salt"
+        },
+        {
+          "ar": "زيت",
+          "en": "oil"
+        },
+        {
+          "ar": "دقيق",
+          "en": "flour"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "مافيش حلاوة",
+            "من غير نار"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-018",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الشاطرة تغزل ولو برجل ___»",
+        "en": "Finish the Egyptian proverb: \"The skilled woman spins even with the leg of a ___\""
+      },
+      "a": {
+        "ar": "حمار",
+        "en": "donkey"
+      },
+      "x": [
+        {
+          "ar": "جمل",
+          "en": "camel"
+        },
+        {
+          "ar": "حصان",
+          "en": "horse"
+        },
+        {
+          "ar": "بقرة",
+          "en": "cow"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الشاطرة تغزل ولو برجل حمار",
+            "والخايبة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-019",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي في الحلة تطلعه ___»",
+        "en": "Finish the Egyptian proverb: \"What is in the pot comes out with the ___\""
+      },
+      "a": {
+        "ar": "المغرفة",
+        "en": "ladle"
+      },
+      "x": [
+        {
+          "ar": "الشوكة",
+          "en": "fork"
+        },
+        {
+          "ar": "السكينة",
+          "en": "knife"
+        },
+        {
+          "ar": "الصينية",
+          "en": "tray"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي جوّا الواحد هو اللي بيطلع منه.",
+        "en": "Meaning: what comes out of a person is what is inside them."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي في الحله تطلعه المغرفه",
+            "من داخله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-020",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الفقر مش قلة فلوس، الفقر قلة ___»",
+        "en": "Finish the Egyptian proverb: \"Poverty is not a lack of money; poverty is a lack of ___\""
+      },
+      "a": {
+        "ar": "عقل",
+        "en": "sense"
+      },
+      "x": [
+        {
+          "ar": "صحة",
+          "en": "health"
+        },
+        {
+          "ar": "أصحاب",
+          "en": "friends"
+        },
+        {
+          "ar": "شغل",
+          "en": "work"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الفقر مش قلة فلوس",
+            "الفقر قلة عقل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-021",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «يا بخت من زار و___»",
+        "en": "Finish the Egyptian proverb: \"Lucky is the one who visited and ___\""
+      },
+      "a": {
+        "ar": "خفّف",
+        "en": "kept it light"
+      },
+      "x": [
+        {
+          "ar": "ضحك",
+          "en": "laughed"
+        },
+        {
+          "ar": "أكل",
+          "en": "ate"
+        },
+        {
+          "ar": "شكر",
+          "en": "gave thanks"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي يزور وما يتقلش على حد.",
+        "en": "Meaning: blessed is the visitor who does not burden his hosts."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا بخت من زار وخفف",
+            "دون أن يجهدهم"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-022",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «أنا وأخويا على ابن عمي وأنا وابن عمي على ___»",
+        "en": "Finish the Egyptian proverb: \"Me and my brother against my cousin, me and my cousin against the ___\""
+      },
+      "a": {
+        "ar": "الغريب",
+        "en": "stranger"
+      },
+      "x": [
+        {
+          "ar": "الجار",
+          "en": "neighbour"
+        },
+        {
+          "ar": "الصاحب",
+          "en": "friend"
+        },
+        {
+          "ar": "العدو",
+          "en": "enemy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "أنا وأخويا على ابن عمى",
+            "وأنا وابن عمى على الغريب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-023",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «كلام الليل مدهون بزبدة، يطلع عليه النهار ___»",
+        "en": "Finish the Egyptian proverb: \"Night talk is smeared with butter; when day comes it ___\""
+      },
+      "a": {
+        "ar": "يسيح",
+        "en": "melts"
+      },
+      "x": [
+        {
+          "ar": "يجمد",
+          "en": "freezes"
+        },
+        {
+          "ar": "يتحرق",
+          "en": "burns"
+        },
+        {
+          "ar": "يطير",
+          "en": "flies away"
+        }
+      ],
+      "note": {
+        "ar": "يعني الكلام اللي بيتقال بالليل بيتغيّر بالنهار.",
+        "en": "Meaning: what is promised at night changes by day."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "كلام الليل مدهون بزبدة",
+            "يطلع عليه النهار يسيح"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-024",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الحلو حلو لو لسه صاحي من ___»",
+        "en": "Finish the Egyptian proverb: \"The beautiful is beautiful even just up from ___\""
+      },
+      "a": {
+        "ar": "النوم",
+        "en": "sleep"
+      },
+      "x": [
+        {
+          "ar": "الشغل",
+          "en": "work"
+        },
+        {
+          "ar": "السفر",
+          "en": "a trip"
+        },
+        {
+          "ar": "المدرسة",
+          "en": "school"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الحلو حلو لو لسًه صاحى من النوم",
+            "الوحش وحش لو استحما"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-026",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«اقطع عرق وسيّح دمه» بتتقال لمين؟",
+        "en": "Who is the proverb \"Cut the vein and let the blood flow\" said to?"
+      },
+      "a": {
+        "ar": "اللي بيتجنب المشاكل بدل ما يواجهها",
+        "en": "Someone who dodges instead of facing it"
+      },
+      "x": [
+        {
+          "ar": "لحد بيتخانق مع الناس كتير",
+          "en": "Someone who quarrels with people a lot"
+        },
+        {
+          "ar": "لحد بيبذّر فلوسه",
+          "en": "Someone who wastes money"
+        },
+        {
+          "ar": "لحد تعبان ومحتاج دكتور",
+          "en": "Someone who is ill and needs a doctor"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اقطع عرق وسيح دمه",
+            "يتجنب المشاكل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-029",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«لا تعايرني ولا أعايرك، دا الهم طايلني وطايلك» بتتقال لمين؟",
+        "en": "Who is the proverb \"Do not taunt me and I will not taunt you; trouble reaches me and you\" said to?"
+      },
+      "a": {
+        "ar": "اللي بيعيّر حد وهو في نفس المشكلة",
+        "en": "Someone taunting one in the same trouble"
+      },
+      "x": [
+        {
+          "ar": "لحد بيعتذر عن غلطة",
+          "en": "Someone apologising for a mistake"
+        },
+        {
+          "ar": "لحد بيطلب فلوس",
+          "en": "Someone asking for money"
+        },
+        {
+          "ar": "لحد بيصلح بين اتنين",
+          "en": "Someone making peace between two people"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "لا تعايرنى ولا أعايرك",
+            "نفس المشكلة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-030",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "لما نقول «فاضل على الحلو دقة»، يعني إيه؟",
+        "en": "What does \"Only a knock is left for the sweet\" mean?"
+      },
+      "a": {
+        "ar": "فاضل جهد بسيط ونخلّص",
+        "en": "Only a little effort remains"
+      },
+      "x": [
+        {
+          "ar": "الحلو لسه ما اتعملش",
+          "en": "The dessert has not been made yet"
+        },
+        {
+          "ar": "لازم نشتري حلويات",
+          "en": "We have to buy sweets"
+        },
+        {
+          "ar": "لازم نخبط على الباب الأول",
+          "en": "We must knock on the door first"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "فاضل على الحلو دقة",
+            "جهد بسيط"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-031",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "«يا داخل بين البصلة وقشرتها ما ينوبك إلا صنّتها» بتتقال لمين؟",
+        "en": "Who is the proverb \"You who step between the onion and its skin will get only its smell\" said to?"
+      },
+      "a": {
+        "ar": "اللي بيدخل بين شخصين متقاربين",
+        "en": "Someone stepping between two close people"
+      },
+      "x": [
+        {
+          "ar": "اللي بيحب أكل البصل",
+          "en": "Someone who loves eating onions"
+        },
+        {
+          "ar": "اللي بيطبخ من غير خبرة",
+          "en": "Someone who cooks without experience"
+        },
+        {
+          "ar": "اللي بيفضح سر حد",
+          "en": "Someone who spills a secret"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ياداخل بين البصلة وقشرتها",
+            "بين شخصين متقاربين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-032",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "لما حد يقول «ماهي كانت ناقصة»، يقصد إيه؟",
+        "en": "What does someone mean by \"That was all that was missing\"?"
+      },
+      "a": {
+        "ar": "مشكلة معقدة زوّد عليها حد حاجة صغيرة",
+        "en": "A tangled problem someone made worse"
+      },
+      "x": [
+        {
+          "ar": "حاجة ناقصة ولازم نكمّلها",
+          "en": "Something is missing and we complete it"
+        },
+        {
+          "ar": "أكل ناقص ملح",
+          "en": "Food that lacks salt"
+        },
+        {
+          "ar": "حد جاي متأخر عن معاده",
+          "en": "Someone arriving late"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ماهى كانت ناقصة",
+            "مشكلة معقدة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-033",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "في المثل، الخنفسة شافت ولادها ماشيين على الحيط وقالت إنهم زي إيه؟",
+        "en": "In the proverb, the beetle sees her children walking up the wall. What does she say they look like?"
+      },
+      "a": {
+        "ar": "اللولي اللي ملضوم في خيط",
+        "en": "Pearls strung on a thread"
+      },
+      "x": [
+        {
+          "ar": "نجوم في السما",
+          "en": "Stars in the sky"
+        },
+        {
+          "ar": "سكر على الطبق",
+          "en": "Sugar on a plate"
+        },
+        {
+          "ar": "ورد في الجنينة",
+          "en": "Flowers in a garden"
+        }
+      ],
+      "note": {
+        "ar": "يعني أهلك أكتر ناس بيشوفوا مميزاتك.",
+        "en": "Meaning: your family sees your good points more than anyone."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "خنفسه شافت ولادها ماشيين ع الحيط",
+            "اللولي اللي ملضوم في خيط"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-034",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إمتى نقول «جت الحزينة تفرح، ما لقيتلهاش مطرح»؟",
+        "en": "When do we say \"The sad woman came to be happy and found no place for herself\"?"
+      },
+      "a": {
+        "ar": "لما تظهر له مشكلة بعد ما يخلص من همومه",
+        "en": "A new problem appears after relief"
+      },
+      "x": [
+        {
+          "ar": "لما حد يتأخر على فرح",
+          "en": "When someone is late to a wedding"
+        },
+        {
+          "ar": "لما حد يتفاجئ بفرح مفاجئ",
+          "en": "When someone gets a surprise party"
+        },
+        {
+          "ar": "لما حد يزعل على حاجة تافهة",
+          "en": "When someone grieves over a trifle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "جت الحزينه تفرح",
+            "تظهر له مشكلة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-035",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «أسمع كلامك أصدقك، أشوف أمورك أستعجب» بيتقال على اللي بيعمل غير اللي بيقوله.",
+        "en": "The proverb \"I hear your words and believe you; I see your deeds and wonder\" is said of someone who does not do what he says."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "أسمع كلامك أصدقك",
+            "أشوف أمورك أستعجب",
+            "يقال عن من يفعل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-036",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «الفلوس تخلي العجوز ننوس» معناه إن الفلوس ممكن تغيّر رأي الناس في واحد وحش.",
+        "en": "The proverb \"Money makes the old man a darling\" means money can change people's opinion of a bad person."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الفلوس تخلي العجوز ننوس",
+            "يمكن للنقود أن تغير رأى الناس في شخص"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-037",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «يا نحلة لا تقرصيني ولا عايز منك عسل» بيقوله واحد عايز يقرّب من حد ويصاحبه.",
+        "en": "The proverb \"Bee, do not sting me, I want no honey from you\" is said by someone who wants to get close to a person and befriend him."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيقوله اللي عايز يبعد حد عنه ومن غير ما يتدخل في شؤونه.",
+        "en": "It is said by someone who wants to keep another person away and out of his business."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا نحلة لا",
+            "ولا عايز منك عسل",
+            "يريد ابعاده عنه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-038",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «اللي ميشفش من الغربال يبقى أعمى» بيتقال على واحد عنده مشكلة في نظره.",
+        "en": "The proverb \"Whoever cannot see through the sieve is blind\" is said of someone with poor eyesight."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيتقال على اللي بيتمسك برأيه رغم إن كل الدلايل ضده.",
+        "en": "It is said of someone who clings to his opinion although all the evidence is against him."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى ميشفش من الغربال يبقى أعمى",
+            "كل الدلائل تؤكد عكس ما تقول"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-039",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐫🌴",
+      "q": {
+        "ar": "مثل مصري متشفّر بالإيموجي. إيه هو؟",
+        "en": "An Egyptian proverb hidden in emoji. Which?"
+      },
+      "a": {
+        "ar": "قالوا الجمل بيطلع النخلة",
+        "en": "They said the camel climbs the palm"
+      },
+      "x": [
+        {
+          "ar": "اتبع الكداب لحد بابا الدار",
+          "en": "Follow the liar to the door of the house"
+        },
+        {
+          "ar": "ابن الهبلة يعيش أكتر",
+          "en": "The silly woman's son lives longer"
+        },
+        {
+          "ar": "الدخان القريب يعمّي",
+          "en": "Smoke close by blinds"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "قالوا الجمل بيطلع النخلة",
+            "أدى الجمل وأدى النخلة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-040",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🌍💰☁️🆓",
+      "q": {
+        "ar": "فُكّ الإيموجي: ده أنهي مثل؟",
+        "en": "Decode the emoji: which proverb is it?"
+      },
+      "a": {
+        "ar": "الأرض بفلوس والسما ببلاش",
+        "en": "Land costs money and the sky is free"
+      },
+      "x": [
+        {
+          "ar": "الصغار زينة الدار",
+          "en": "Little ones are the home's ornament"
+        },
+        {
+          "ar": "اللي مالوش كبير يشتريله كبير",
+          "en": "Whoever has no elder, let him buy one"
+        },
+        {
+          "ar": "العدد في اللمون",
+          "en": "Counting is in the lemons"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الأرض بفلوس والسما ببلاش",
+            "بفلوس",
+            "ببلاش"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-2-041",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "👨‍🦲💇👸",
+      "q": {
+        "ar": "خمّن المثل المصري من الإيموجي دي.",
+        "en": "Guess the Egyptian proverb from these emoji."
+      },
+      "a": {
+        "ar": "جابوا الأقرع يسرح لبنت السلطان",
+        "en": "They sent the bald man to comb a princess"
+      },
+      "x": [
+        {
+          "ar": "جات تكحلها عمتها",
+          "en": "Her aunt came to put kohl on her eyes"
+        },
+        {
+          "ar": "حمارتك العارجة تغنيك عن سؤال اللئيم",
+          "en": "A lame donkey saves you begging the mean"
+        },
+        {
+          "ar": "لبس البوصة تبقى عروسة",
+          "en": "Dress up a reed and she becomes a bride"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "جابوا الأقرع يسرح لبنت السلطان",
+            "يطلب من شخص بلا خبرة"
+          ]
+        }
+      ]
+    }
+  ]
+}

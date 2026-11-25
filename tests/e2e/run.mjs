@@ -211,7 +211,8 @@ async function tapAnswer(page, q, how = "right") {
   }
   if (q.type === "order") {
     const items = right ? full.items : [...full.items].reverse();
-    for (const item of items) await dock.locator(".order-item", { hasText: item.en }).first().click();
+    // Exact names: "PlayStation" must not also match "PlayStation 2".
+    for (const item of items) await dock.locator(".order-item").filter({ has: page.getByText(item.en, { exact: true }) }).click();
     return dock.getByRole("button", { name: "Done", exact: true }).click();
   }
   if (q.type === "who" && (await dock.getByRole("button", { name: /I know!/ }).count())) await dock.getByRole("button", { name: /I know!/ }).click();
@@ -728,6 +729,21 @@ test("online: a flag round shows each flag whole", async () => {
   assert(await fits(host), "a flag question should fit a small phone");
   await tapAnswer(host, q, "right");
   equal(await stampText(host), "Right!", "the stamp");
+});
+
+test("online: things to order can be tapped even when one name contains another", async () => {
+  // The games category has four ordering questions, one of them PlayStation, PlayStation 2, 3 and 4.
+  const { code, host } = await hostRoom({ settings: { cats: ["w-games"], types: ["order"] }, viewport: PHONE });
+  let q = await start(code, host);
+  const asked = [];
+  for (let i = 0; i < 4; i++) {
+    asked.push(q.id);
+    await tapAnswer(host, q, "right");
+    equal(await stampText(host), "Right!", `${q.id}: the stamp`);
+    await skip(code, host);
+    if (i < 3) q = await question(host, q.key);
+  }
+  assert(asked.includes("w-games-1-030"), `the PlayStation question should come up among ${asked.join(", ")}`);
 });
 
 test("online: a question nobody answers ends with the time, and says so", async () => {
