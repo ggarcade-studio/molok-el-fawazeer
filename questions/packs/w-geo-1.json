@@ -622,31 +622,6 @@
       ]
     },
     {
-      "id": "w-geo-1-018",
-      "cat": "w-geo",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "جرينلاند أكبر جزيرة في العالم.",
-        "en": "Greenland is the largest island in the world."
-      },
-      "a": true,
-      "note": {
-        "ar": "وهي تابعة لمملكة الدنمارك.",
-        "en": "It belongs to the Kingdom of Denmark."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Greenland",
-          "ev": [
-            "world's largest island",
-            "Greenland"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-geo-1-019",
       "cat": "w-geo",
       "d": 1,
@@ -731,31 +706,6 @@
           "ev": [
             "Kazakhstan",
             "largest landlocked country"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-geo-1-023",
-      "cat": "w-geo",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "ارتفاع قمة إفرست كام متر تقريبًا؟",
-        "en": "About how high is Mount Everest, in metres?"
-      },
-      "a": 8848,
-      "unit": {
-        "ar": "متر",
-        "en": "metres"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mount Everest",
-          "ev": [
-            "8848 m",
-            "Everest"
           ]
         }
       ]
@@ -1752,16 +1702,16 @@
       },
       "x": [
         {
-          "ar": "قمر",
-          "en": "Moon"
-        },
-        {
-          "ar": "نجم",
+          "ar": "نجمة",
           "en": "Star"
         },
         {
           "ar": "زهرة",
           "en": "Flower"
+        },
+        {
+          "ar": "موجة",
+          "en": "Wave"
         }
       ],
       "src": [

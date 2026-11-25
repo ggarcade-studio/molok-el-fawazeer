@@ -149,9 +149,9 @@
           "wiki": "en",
           "title": "Valentina Tereshkova",
           "ev": [
-            "Valentina Tereshkova",
-            "first woman",
-            "space"
+            "tereshkova",
+            "solo space mission",
+            "first woman to orbit earth"
           ]
         }
       ]
@@ -497,9 +497,8 @@
           "wiki": "en",
           "title": "Red blood cell",
           "ev": [
-            "Red blood cells",
-            "oxygen",
-            "hemoglobin"
+            "red blood cells",
+            "oxygen delivering blood cell"
           ]
         }
       ]
@@ -860,7 +859,7 @@
       },
       "a": 8,
       "unit": {
-        "ar": "دقيقة",
+        "ar": "دقايق",
         "en": "minutes"
       },
       "src": [
@@ -1628,8 +1627,8 @@
       },
       "x": [
         {
-          "ar": "طريق",
-          "en": "road"
+          "ar": "مهمة",
+          "en": "mission"
         },
         {
           "ar": "خطوة",

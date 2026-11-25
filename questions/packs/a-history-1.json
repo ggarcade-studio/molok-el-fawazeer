@@ -7,130 +7,367 @@
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "الهرم الأكبر في الجيزة اتبنى مقبرة لأنهي فرعون؟", "en": "The Great Pyramid of Giza was built as the tomb of which pharaoh?" },
-      "a": { "ar": "خوفو", "en": "Khufu" },
+      "q": {
+        "ar": "الهرم الأكبر في الجيزة اتبنى مقبرة لأنهي فرعون؟",
+        "en": "The Great Pyramid of Giza was built as the tomb of which pharaoh?"
+      },
+      "a": {
+        "ar": "خوفو",
+        "en": "Khufu"
+      },
       "x": [
-        { "ar": "خفرع", "en": "Khafre" },
-        { "ar": "منقرع", "en": "Menkaure" },
-        { "ar": "سنفرو", "en": "Sneferu" }
+        {
+          "ar": "خفرع",
+          "en": "Khafre"
+        },
+        {
+          "ar": "منقرع",
+          "en": "Menkaure"
+        },
+        {
+          "ar": "سنفرو",
+          "en": "Sneferu"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["Great Pyramid of Giza was the tomb of pharaoh Khufu", "sarcophagus"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "Great Pyramid of Giza was the tomb of pharaoh Khufu",
+            "sarcophagus"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-002",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "مين عالم الآثار اللي اكتشف مقبرة توت عنخ آمون سنة 1922؟", "en": "Which archaeologist discovered the tomb of Tutankhamun in 1922?" },
-      "a": { "ar": "هوارد كارتر", "en": "Howard Carter" },
+      "q": {
+        "ar": "مين عالم الآثار اللي اكتشف مقبرة توت عنخ آمون سنة 1922؟",
+        "en": "Which archaeologist discovered the tomb of Tutankhamun in 1922?"
+      },
+      "a": {
+        "ar": "هوارد كارتر",
+        "en": "Howard Carter"
+      },
       "x": [
-        { "ar": "فلندرز بيتري", "en": "Flinders Petrie" },
-        { "ar": "أوجوست مارييت", "en": "Auguste Mariette" },
-        { "ar": "جيوفاني بلزوني", "en": "Giovanni Belzoni" }
+        {
+          "ar": "فلندرز بيتري",
+          "en": "Flinders Petrie"
+        },
+        {
+          "ar": "أوجوست مارييت",
+          "en": "Auguste Mariette"
+        },
+        {
+          "ar": "جيوفاني بلزوني",
+          "en": "Giovanni Belzoni"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Howard Carter", "ev": ["Howard Carter", "pharaoh Tutankhamun in November 1922", "Valley of the Kings"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "Howard Carter",
+            "pharaoh Tutankhamun in November 1922",
+            "Valley of the Kings"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-003",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "حجر رشيد معروض من سنة 1802 في أنهي متحف؟", "en": "The Rosetta Stone has been on display since 1802 in which museum?" },
-      "a": { "ar": "المتحف البريطاني", "en": "The British Museum" },
+      "q": {
+        "ar": "حجر رشيد معروض من سنة 1802 في أنهي متحف؟",
+        "en": "The Rosetta Stone has been on display since 1802 in which museum?"
+      },
+      "a": {
+        "ar": "المتحف البريطاني",
+        "en": "The British Museum"
+      },
       "x": [
-        { "ar": "متحف اللوفر", "en": "The Louvre" },
-        { "ar": "المتحف المصري في القاهرة", "en": "The Egyptian Museum in Cairo" },
-        { "ar": "متحف المتروبوليتان", "en": "The Metropolitan Museum" }
+        {
+          "ar": "متحف اللوفر",
+          "en": "The Louvre"
+        },
+        {
+          "ar": "المتحف المصري في القاهرة",
+          "en": "The Egyptian Museum in Cairo"
+        },
+        {
+          "ar": "متحف المتروبوليتان",
+          "en": "The Metropolitan Museum"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Rosetta Stone", "ev": ["since 1802", "public display at the British Museum"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rosetta Stone",
+          "ev": [
+            "since 1802",
+            "public display at the British Museum"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-004",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "تمثال راس نفرتيتي المشهور معروض في متحف في أنهي مدينة؟", "en": "The famous bust of Nefertiti is kept in a museum in which city?" },
-      "a": { "ar": "برلين", "en": "Berlin" },
+      "q": {
+        "ar": "تمثال راس نفرتيتي المشهور معروض في متحف في أنهي مدينة؟",
+        "en": "The famous bust of Nefertiti is kept in a museum in which city?"
+      },
+      "a": {
+        "ar": "برلين",
+        "en": "Berlin"
+      },
       "x": [
-        { "ar": "لندن", "en": "London" },
-        { "ar": "باريس", "en": "Paris" },
-        { "ar": "تورينو", "en": "Turin" }
+        {
+          "ar": "لندن",
+          "en": "London"
+        },
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "تورينو",
+          "en": "Turin"
+        }
       ],
-      "note": { "ar": "اتلقى في تل العمارنة سنة 1912.", "en": "It was found at Amarna in 1912." },
-      "src": [{ "wiki": "en", "title": "Nefertiti Bust", "ev": ["Amarna", "1912", "Neues Museum", "Berlin"] }]
+      "note": {
+        "ar": "اتلقى في تل العمارنة سنة 1912.",
+        "en": "It was found at Amarna in 1912."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nefertiti Bust",
+          "ev": [
+            "Amarna",
+            "1912",
+            "Neues Museum",
+            "Berlin"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-005",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "أنهي إله مصري قديم بيترسم بجسم إنسان وراس ابن آوى؟", "en": "Which ancient Egyptian god is shown with a man's body and a jackal's head?" },
-      "a": { "ar": "أنوبيس", "en": "Anubis" },
+      "q": {
+        "ar": "أنهي إله مصري قديم بيترسم بجسم إنسان وراس ابن آوى؟",
+        "en": "Which ancient Egyptian god is shown with a man's body and a jackal's head?"
+      },
+      "a": {
+        "ar": "أنوبيس",
+        "en": "Anubis"
+      },
       "x": [
-        { "ar": "حورس", "en": "Horus" },
-        { "ar": "تحوت", "en": "Thoth" },
-        { "ar": "سوبك", "en": "Sobek" }
+        {
+          "ar": "حورس",
+          "en": "Horus"
+        },
+        {
+          "ar": "تحوت",
+          "en": "Thoth"
+        },
+        {
+          "ar": "سوبك",
+          "en": "Sobek"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Anubis", "ev": ["Anubis", "body of a man", "head of a jackal"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Anubis",
+          "ev": [
+            "Anubis",
+            "body of a man",
+            "head of a jackal"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-006",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي إله مصري قديم كان بيترسم براس طائر أبو منجل وهو إله الكتابة والحكمة؟", "en": "Which ancient Egyptian god, shown with the head of an ibis, was the god of writing and wisdom?" },
-      "a": { "ar": "تحوت", "en": "Thoth" },
+      "q": {
+        "ar": "أنهي إله مصري قديم كان بيترسم براس طائر أبو منجل وهو إله الكتابة والحكمة؟",
+        "en": "Which ancient Egyptian god, shown with the head of an ibis, was the god of writing and wisdom?"
+      },
+      "a": {
+        "ar": "تحوت",
+        "en": "Thoth"
+      },
       "x": [
-        { "ar": "حورس", "en": "Horus" },
-        { "ar": "أنوبيس", "en": "Anubis" },
-        { "ar": "رع", "en": "Ra" }
+        {
+          "ar": "حورس",
+          "en": "Horus"
+        },
+        {
+          "ar": "أنوبيس",
+          "en": "Anubis"
+        },
+        {
+          "ar": "رع",
+          "en": "Ra"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Thoth", "ev": ["Thoth", "head of an", "ibis", "wisdom", "writing"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Thoth",
+          "ev": [
+            "Thoth",
+            "head of an",
+            "ibis",
+            "wisdom",
+            "writing"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-007",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "معبدين أبو سمبل اتنحتوا في الجبل في عهد أنهي فرعون؟", "en": "The twin temples of Abu Simbel were carved into the mountainside under which pharaoh?" },
-      "a": { "ar": "رمسيس الثاني", "en": "Ramesses II" },
+      "q": {
+        "ar": "معبدين أبو سمبل اتنحتوا في الجبل في عهد أنهي فرعون؟",
+        "en": "The twin temples of Abu Simbel were carved into the mountainside under which pharaoh?"
+      },
+      "a": {
+        "ar": "رمسيس الثاني",
+        "en": "Ramesses II"
+      },
       "x": [
-        { "ar": "سيتي الأول", "en": "Seti I" },
-        { "ar": "تحتمس الثالث", "en": "Thutmose III" },
-        { "ar": "أمنحتب الثالث", "en": "Amenhotep III" }
+        {
+          "ar": "سيتي الأول",
+          "en": "Seti I"
+        },
+        {
+          "ar": "تحتمس الثالث",
+          "en": "Thutmose III"
+        },
+        {
+          "ar": "أمنحتب الثالث",
+          "en": "Amenhotep III"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Abu Simbel", "ev": ["carved out of the mountainside", "13th century BC", "Ramesses II"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abu Simbel",
+          "ev": [
+            "carved out of the mountainside",
+            "13th century BC",
+            "Ramesses II"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-008",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "عاصمة مصر أيام البطالمة كانت أنهي مدينة؟", "en": "Which city was the capital of Egypt under the Ptolemies?" },
-      "a": { "ar": "الإسكندرية", "en": "Alexandria" },
+      "q": {
+        "ar": "عاصمة مصر أيام البطالمة كانت أنهي مدينة؟",
+        "en": "Which city was the capital of Egypt under the Ptolemies?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
       "x": [
-        { "ar": "منف", "en": "Memphis" },
-        { "ar": "طيبة", "en": "Thebes" },
-        { "ar": "هليوبوليس", "en": "Heliopolis" }
+        {
+          "ar": "منف",
+          "en": "Memphis"
+        },
+        {
+          "ar": "طيبة",
+          "en": "Thebes"
+        },
+        {
+          "ar": "هليوبوليس",
+          "en": "Heliopolis"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Ptolemaic Kingdom", "ev": ["Alexandria", "founded by Alexander the Great", "became the capital city"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ptolemaic Kingdom",
+          "ev": [
+            "Alexandria",
+            "founded by Alexander the Great",
+            "became the capital city"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-009",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "الأواني الكانوبية في مصر القديمة كانوا بيحطوا فيها إيه؟", "en": "What did the ancient Egyptians keep in canopic jars?" },
-      "a": { "ar": "أعضاء الميت المتحنطة", "en": "The embalmed organs" },
+      "q": {
+        "ar": "الأواني الكانوبية في مصر القديمة كانوا بيحطوا فيها إيه؟",
+        "en": "What did the ancient Egyptians keep in canopic jars?"
+      },
+      "a": {
+        "ar": "أعضاء الميت المتحنطة",
+        "en": "The embalmed organs"
+      },
       "x": [
-        { "ar": "عطور وزيوت", "en": "Perfumes and oils" },
-        { "ar": "دهب ومجوهرات", "en": "Gold and jewellery" },
-        { "ar": "أكل وشرب للميت", "en": "Food and drink for the dead" }
+        {
+          "ar": "عطور وزيوت",
+          "en": "Perfumes and oils"
+        },
+        {
+          "ar": "دهب ومجوهرات",
+          "en": "Gold and jewellery"
+        },
+        {
+          "ar": "أكل وشرب للميت",
+          "en": "Food and drink for the dead"
+        }
       ],
-      "note": { "ar": "أربع أواني: للرئتين والكبد والمعدة والأمعاء.", "en": "Four jars: for the lungs, liver, stomach and intestines." },
+      "note": {
+        "ar": "أربع أواني: للرئتين والكبد والمعدة والأمعاء.",
+        "en": "Four jars: for the lungs, liver, stomach and intestines."
+      },
       "src": [
-        { "wiki": "en", "title": "Canopic jar", "ev": ["canopic jars", "embalmed organs", "mummification"] },
-        { "wiki": "en", "title": "Canopic jar", "ev": ["lungs liver stomach and intestines", "four canopic jars"] }
+        {
+          "wiki": "en",
+          "title": "Canopic jar",
+          "ev": [
+            "canopic jars",
+            "embalmed organs",
+            "mummification"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Canopic jar",
+          "ev": [
+            "lungs liver stomach and intestines",
+            "four canopic jars"
+          ]
+        }
       ]
     },
     {
@@ -138,45 +375,129 @@
       "cat": "a-history",
       "d": 3,
       "type": "mc",
-      "q": { "ar": "في التحنيط، أنهي عضو المصريين القدماء كانوا بيسيبوه جوه الجسم؟", "en": "During mummification, which organ did the ancient Egyptians leave inside the body?" },
-      "a": { "ar": "القلب", "en": "The heart" },
+      "q": {
+        "ar": "في التحنيط، أنهي عضو المصريين القدماء كانوا بيسيبوه جوه الجسم؟",
+        "en": "During mummification, which organ did the ancient Egyptians leave inside the body?"
+      },
+      "a": {
+        "ar": "القلب",
+        "en": "The heart"
+      },
       "x": [
-        { "ar": "المخ", "en": "The brain" },
-        { "ar": "الكبد", "en": "The liver" },
-        { "ar": "الرئتين", "en": "The lungs" }
+        {
+          "ar": "المخ",
+          "en": "The brain"
+        },
+        {
+          "ar": "الكبد",
+          "en": "The liver"
+        },
+        {
+          "ar": "الرئتين",
+          "en": "The lungs"
+        }
       ],
-      "note": { "ar": "كانوا مؤمنين إن القلب هو مقر الروح.", "en": "They believed the heart was the seat of the soul." },
-      "src": [{ "wiki": "en", "title": "Canopic jar", "ev": ["seat of the soul", "heart", "not removed"] }]
+      "note": {
+        "ar": "كانوا مؤمنين إن القلب هو مقر الروح.",
+        "en": "They believed the heart was the seat of the soul."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Canopic jar",
+          "ev": [
+            "seat of the soul",
+            "heart",
+            "not removed"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-011",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "فنار الإسكندرية القديم اتبنى على أنهي جزيرة؟", "en": "The ancient Lighthouse of Alexandria stood on which island?" },
-      "a": { "ar": "فاروس", "en": "Pharos" },
+      "q": {
+        "ar": "فنار الإسكندرية القديم اتبنى على أنهي جزيرة؟",
+        "en": "The ancient Lighthouse of Alexandria stood on which island?"
+      },
+      "a": {
+        "ar": "فاروس",
+        "en": "Pharos"
+      },
       "x": [
-        { "ar": "رودس", "en": "Rhodes" },
-        { "ar": "كريت", "en": "Crete" },
-        { "ar": "قبرص", "en": "Cyprus" }
+        {
+          "ar": "رودس",
+          "en": "Rhodes"
+        },
+        {
+          "ar": "كريت",
+          "en": "Crete"
+        },
+        {
+          "ar": "قبرص",
+          "en": "Cyprus"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Lighthouse of Alexandria", "ev": ["island of Pharos", "site of the lighthouse"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lighthouse of Alexandria",
+          "ev": [
+            "island of Pharos",
+            "site of the lighthouse"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-012",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "في معركة أكتيوم سنة 31 ق.م، مين القائد الروماني اللي اتهزم هو وكليوباترا قدام أوكتافيان؟", "en": "At the Battle of Actium in 31 BC, which Roman general lost alongside Cleopatra against Octavian?" },
-      "a": { "ar": "ماركوس أنطونيوس", "en": "Mark Antony" },
+      "q": {
+        "ar": "في معركة أكتيوم سنة 31 ق.م، مين القائد الروماني اللي اتهزم هو وكليوباترا قدام أوكتافيان؟",
+        "en": "At the Battle of Actium in 31 BC, which Roman general lost alongside Cleopatra against Octavian?"
+      },
+      "a": {
+        "ar": "ماركوس أنطونيوس",
+        "en": "Mark Antony"
+      },
       "x": [
-        { "ar": "يوليوس قيصر", "en": "Julius Caesar" },
-        { "ar": "بومبي", "en": "Pompey" },
-        { "ar": "بروتوس", "en": "Brutus" }
+        {
+          "ar": "يوليوس قيصر",
+          "en": "Julius Caesar"
+        },
+        {
+          "ar": "بومبي",
+          "en": "Pompey"
+        },
+        {
+          "ar": "بروتوس",
+          "en": "Brutus"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Battle of Actium", "ev": ["Octavian", "Mark Antony", "Cleopatra", "31 BC"] },
-        { "wiki": "en", "title": "Battle of Actium", "ev": ["Octavian's victory", "Mark Antony", "Ptolemaic Egypt"] }
+        {
+          "wiki": "en",
+          "title": "Battle of Actium",
+          "ev": [
+            "Octavian",
+            "Mark Antony",
+            "Cleopatra",
+            "31 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Battle of Actium",
+          "ev": [
+            "Octavian's victory",
+            "Mark Antony",
+            "Ptolemaic Egypt"
+          ]
+        }
       ]
     },
     {
@@ -184,121 +505,335 @@
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "تمثال أبو الهول له راس إنسان وجسم أنهي حيوان؟", "en": "The Great Sphinx has a human head and the body of which animal?" },
-      "a": { "ar": "أسد", "en": "A lion" },
+      "q": {
+        "ar": "تمثال أبو الهول له راس إنسان وجسم أنهي حيوان؟",
+        "en": "The Great Sphinx has a human head and the body of which animal?"
+      },
+      "a": {
+        "ar": "أسد",
+        "en": "A lion"
+      },
       "x": [
-        { "ar": "تور", "en": "A bull" },
-        { "ar": "ابن آوى", "en": "A jackal" },
-        { "ar": "تمساح", "en": "A crocodile" }
+        {
+          "ar": "تور",
+          "en": "A bull"
+        },
+        {
+          "ar": "ابن آوى",
+          "en": "A jackal"
+        },
+        {
+          "ar": "تمساح",
+          "en": "A crocodile"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Great Sphinx of Giza", "ev": ["head of a", "human", "body of a lion"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Sphinx of Giza",
+          "ev": [
+            "head of a",
+            "human",
+            "body of a lion"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-014",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "وادي الملوك موجود على البر الغربي للنيل قصاد أنهي مدينة؟", "en": "The Valley of the Kings lies on the west bank of the Nile opposite which modern city?" },
-      "a": { "ar": "الأقصر", "en": "Luxor" },
+      "q": {
+        "ar": "وادي الملوك موجود على البر الغربي للنيل قصاد أنهي مدينة؟",
+        "en": "The Valley of the Kings lies on the west bank of the Nile opposite which modern city?"
+      },
+      "a": {
+        "ar": "الأقصر",
+        "en": "Luxor"
+      },
       "x": [
-        { "ar": "أسوان", "en": "Aswan" },
-        { "ar": "الجيزة", "en": "Giza" },
-        { "ar": "المنيا", "en": "Minya" }
+        {
+          "ar": "أسوان",
+          "en": "Aswan"
+        },
+        {
+          "ar": "الجيزة",
+          "en": "Giza"
+        },
+        {
+          "ar": "المنيا",
+          "en": "Minya"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Valley of the Kings", "ev": ["west bank of the Nile", "Thebes", "modern-day Luxor"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Valley of the Kings",
+          "ev": [
+            "west bank of the Nile",
+            "Thebes",
+            "modern-day Luxor"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-015",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أكبر جزء في معابد الكرنك متكرّس لأنهي إله؟", "en": "The largest precinct of the Karnak temple complex is dedicated to which god?" },
-      "a": { "ar": "آمون", "en": "Amun" },
+      "q": {
+        "ar": "أكبر جزء في معابد الكرنك متكرّس لأنهي إله؟",
+        "en": "The largest precinct of the Karnak temple complex is dedicated to which god?"
+      },
+      "a": {
+        "ar": "آمون",
+        "en": "Amun"
+      },
       "x": [
-        { "ar": "حورس", "en": "Horus" },
-        { "ar": "أوزوريس", "en": "Osiris" },
-        { "ar": "أنوبيس", "en": "Anubis" }
+        {
+          "ar": "حورس",
+          "en": "Horus"
+        },
+        {
+          "ar": "أوزوريس",
+          "en": "Osiris"
+        },
+        {
+          "ar": "أنوبيس",
+          "en": "Anubis"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Karnak", "ev": ["largest of the precincts of the temple complex", "dedicated to Amun-Re", "Theban Triad"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Karnak",
+          "ev": [
+            "largest of the precincts of the temple complex",
+            "dedicated to Amun-Re",
+            "Theban Triad"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-016",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "أنهي مدينة كانت عاصمة مصر في عصر الدولة القديمة؟", "en": "Which city was the capital of Egypt during the Old Kingdom?" },
-      "a": { "ar": "منف", "en": "Memphis" },
+      "q": {
+        "ar": "أنهي مدينة كانت عاصمة مصر في عصر الدولة القديمة؟",
+        "en": "Which city was the capital of Egypt during the Old Kingdom?"
+      },
+      "a": {
+        "ar": "منف",
+        "en": "Memphis"
+      },
       "x": [
-        { "ar": "طيبة", "en": "Thebes" },
-        { "ar": "الإسكندرية", "en": "Alexandria" },
-        { "ar": "أخيتاتون (تل العمارنة)", "en": "Akhetaten (Amarna)" }
+        {
+          "ar": "طيبة",
+          "en": "Thebes"
+        },
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "أخيتاتون (تل العمارنة)",
+          "en": "Akhetaten (Amarna)"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Memphis, Egypt", "ev": ["Old Kingdom", "Memphis became the capital of ancient Egypt"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Memphis, Egypt",
+          "ev": [
+            "Old Kingdom",
+            "Memphis became the capital of ancient Egypt"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-017",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "الإطار البيضاوي اللي بيتكتب جواه اسم الملك بالهيروغليفي اسمه إيه؟", "en": "What is the oval that encloses a royal name written in hieroglyphs called?" },
-      "a": { "ar": "خرطوش", "en": "Cartouche" },
+      "q": {
+        "ar": "الإطار البيضاوي اللي بيتكتب جواه اسم الملك بالهيروغليفي اسمه إيه؟",
+        "en": "What is the oval that encloses a royal name written in hieroglyphs called?"
+      },
+      "a": {
+        "ar": "خرطوش",
+        "en": "Cartouche"
+      },
       "x": [
-        { "ar": "عنخ", "en": "Ankh" },
-        { "ar": "جعران", "en": "Scarab" },
-        { "ar": "مسلة", "en": "Obelisk" }
+        {
+          "ar": "عنخ",
+          "en": "Ankh"
+        },
+        {
+          "ar": "جعران",
+          "en": "Scarab"
+        },
+        {
+          "ar": "مسلة",
+          "en": "Obelisk"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Cartouche", "ev": ["cartouche", "oval enclosing hieroglyphs of a royal name"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cartouche",
+          "ev": [
+            "cartouche",
+            "oval enclosing hieroglyphs of a royal name"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-018",
       "cat": "a-history",
       "d": 1,
       "type": "mc",
-      "q": { "ar": "الرمز الفرعوني اللي على شكل حرف T وفوقه حلقة اسمه إيه؟", "en": "What is the ancient Egyptian symbol shaped like a T with a loop on top called?" },
-      "a": { "ar": "عنخ (مفتاح الحياة)", "en": "The ankh" },
+      "q": {
+        "ar": "الرمز الفرعوني اللي على شكل حرف T وفوقه حلقة اسمه إيه؟",
+        "en": "What is the ancient Egyptian symbol shaped like a T with a loop on top called?"
+      },
+      "a": {
+        "ar": "عنخ (مفتاح الحياة)",
+        "en": "The ankh"
+      },
       "x": [
-        { "ar": "عين حورس", "en": "The Eye of Horus" },
-        { "ar": "الجعران", "en": "The scarab" },
-        { "ar": "عمود جد", "en": "The djed pillar" }
+        {
+          "ar": "عين حورس",
+          "en": "The Eye of Horus"
+        },
+        {
+          "ar": "الجعران",
+          "en": "The scarab"
+        },
+        {
+          "ar": "عمود جد",
+          "en": "The djed pillar"
+        }
       ],
-      "note": { "ar": "كان رمز للحياة نفسها.", "en": "It stood for life itself." },
-      "src": [{ "wiki": "en", "title": "Ankh", "ev": ["symbol of life", "the ankh has a T-shape", "loop"] }]
+      "note": {
+        "ar": "كان رمز للحياة نفسها.",
+        "en": "It stood for life itself."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ankh",
+          "ev": [
+            "symbol of life",
+            "the ankh has a T-shape",
+            "loop"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-019",
       "cat": "a-history",
       "d": 2,
       "type": "mc",
-      "q": { "ar": "مين الملك اللي كتير من العلماء بيعتبروه موحّد مصر ومؤسس الأسرة الأولى؟", "en": "Which king do many scholars consider the unifier of Egypt and founder of the First Dynasty?" },
-      "a": { "ar": "نارمر (مينا)", "en": "Narmer (Menes)" },
+      "q": {
+        "ar": "مين الملك اللي كتير من العلماء بيعتبروه موحّد مصر ومؤسس الأسرة الأولى؟",
+        "en": "Which king do many scholars consider the unifier of Egypt and founder of the First Dynasty?"
+      },
+      "a": {
+        "ar": "نارمر (مينا)",
+        "en": "Narmer (Menes)"
+      },
       "x": [
-        { "ar": "زوسر", "en": "Djoser" },
-        { "ar": "سنفرو", "en": "Sneferu" },
-        { "ar": "أحمس الأول", "en": "Ahmose I" }
+        {
+          "ar": "زوسر",
+          "en": "Djoser"
+        },
+        {
+          "ar": "سنفرو",
+          "en": "Sneferu"
+        },
+        {
+          "ar": "أحمس الأول",
+          "en": "Ahmose I"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Narmer", "ev": ["Narmer", "Menes", "unifier of Egypt", "founder of the First Dynasty"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Narmer",
+          "ev": [
+            "Narmer",
+            "Menes",
+            "unifier of Egypt",
+            "founder of the First Dynasty"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-020",
       "cat": "a-history",
       "d": 1,
       "type": "tf",
-      "q": { "ar": "أهرامات الجيزة بناها عبيد.", "en": "The pyramids of Giza were built by slaves." },
+      "q": {
+        "ar": "أهرامات الجيزة بناها عبيد.",
+        "en": "The pyramids of Giza were built by slaves."
+      },
       "a": false,
-      "note": { "ar": "مقابر العمال جنب الأهرامات بتدعم إنهم كانوا عمال بأجر مش عبيد.", "en": "Workers' tombs beside the pyramids support that they were paid labourers, not slaves." },
-      "src": [{ "wiki": "en", "title": "Giza pyramid complex", "ev": ["proximity to the pyramids", "paid laborers", "were not slaves"] }]
+      "note": {
+        "ar": "مقابر العمال جنب الأهرامات بتدعم إنهم كانوا عمال بأجر مش عبيد.",
+        "en": "Workers' tombs beside the pyramids support that they were paid labourers, not slaves."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Giza pyramid complex",
+          "ev": [
+            "proximity to the pyramids",
+            "paid laborers",
+            "were not slaves"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-021",
       "cat": "a-history",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "مناخير أبو الهول اتكسرت بمدافع جنود نابليون.", "en": "The Sphinx's nose was shot off by Napoleon's troops." },
+      "q": {
+        "ar": "مناخير أبو الهول اتكسرت بمدافع جنود نابليون.",
+        "en": "The Sphinx's nose was shot off by Napoleon's troops."
+      },
       "a": false,
-      "note": { "ar": "دي أسطورة؛ المناخير متسجل إنها مكسورة من القرن العاشر على الأقل.", "en": "A myth: the nose is documented as damaged since at least the 10th century." },
+      "note": {
+        "ar": "دي أسطورة؛ المناخير متسجل إنها مكسورة من القرن العاشر على الأقل.",
+        "en": "A myth: the nose is documented as damaged since at least the 10th century."
+      },
       "src": [
-        { "wiki": "en", "title": "Great Sphinx of Giza", "ev": ["contrary to a popular myth", "nose was not destroyed", "Napoleon"] },
-        { "wiki": "en", "title": "Great Sphinx of Giza", "ev": ["Napoleon Bonaparte", "documented as damaged since at least the 10th century"] }
+        {
+          "wiki": "en",
+          "title": "Great Sphinx of Giza",
+          "ev": [
+            "contrary to a popular myth",
+            "nose was not destroyed",
+            "Napoleon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Great Sphinx of Giza",
+          "ev": [
+            "Napoleon Bonaparte",
+            "documented as damaged since at least the 10th century"
+          ]
+        }
       ]
     },
     {
@@ -306,21 +841,53 @@
       "cat": "a-history",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "في التحنيط، المصريين القدماء كانوا بيطلّعوا المخ من المناخير.", "en": "In mummification, the ancient Egyptians removed the brain through the nose." },
+      "q": {
+        "ar": "في التحنيط، المصريين القدماء كانوا بيطلّعوا المخ من المناخير.",
+        "en": "In mummification, the ancient Egyptians removed the brain through the nose."
+      },
       "a": true,
-      "src": [{ "wiki": "en", "title": "Mummy", "ev": ["brain was removed from the cranium", "through the nose"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mummy",
+          "ev": [
+            "brain was removed from the cranium",
+            "through the nose"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-023",
       "cat": "a-history",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "المسلة اللي في ميدان الكونكورد في باريس أصلها من معبد الأقصر.", "en": "The obelisk in the Place de la Concorde in Paris originally stood at Luxor Temple." },
+      "q": {
+        "ar": "المسلة اللي في ميدان الكونكورد في باريس أصلها من معبد الأقصر.",
+        "en": "The obelisk in the Place de la Concorde in Paris originally stood at Luxor Temple."
+      },
       "a": true,
-      "note": { "ar": "أختها لسه واقفة قدام معبد الأقصر.", "en": "Its twin still stands at Luxor Temple." },
+      "note": {
+        "ar": "أختها لسه واقفة قدام معبد الأقصر.",
+        "en": "Its twin still stands at Luxor Temple."
+      },
       "src": [
-        { "wiki": "en", "title": "Luxor Temple", "ev": ["two obelisks", "now at the Place de la Concorde in Paris"] },
-        { "wiki": "en", "title": "Luxor Obelisks", "ev": ["Place de la Concorde", "remaining obelisk at Luxor Temple"] }
+        {
+          "wiki": "en",
+          "title": "Luxor Temple",
+          "ev": [
+            "two obelisks",
+            "now at the Place de la Concorde in Paris"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Luxor Obelisks",
+          "ev": [
+            "Place de la Concorde",
+            "remaining obelisk at Luxor Temple"
+          ]
+        }
       ]
     },
     {
@@ -328,23 +895,61 @@
       "cat": "a-history",
       "d": 2,
       "type": "tf",
-      "q": { "ar": "كليوباترا كانت من أسرة أصلها مقدوني يوناني، مش مصري.", "en": "Cleopatra came from a family of Macedonian Greek, not Egyptian, origin." },
+      "q": {
+        "ar": "كليوباترا كانت من أسرة أصلها مقدوني يوناني، مش مصري.",
+        "en": "Cleopatra came from a family of Macedonian Greek, not Egyptian, origin."
+      },
       "a": true,
-      "note": { "ar": "جدها الأكبر بطليموس الأول كان قائد مقدوني.", "en": "Her ancestor Ptolemy I was a Macedonian general." },
-      "src": [{ "wiki": "en", "title": "Cleopatra", "ev": ["descendant of its founder Ptolemy I Soter", "Macedonian Greek general"] }]
+      "note": {
+        "ar": "جدها الأكبر بطليموس الأول كان قائد مقدوني.",
+        "en": "Her ancestor Ptolemy I was a Macedonian general."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cleopatra",
+          "ev": [
+            "descendant of its founder Ptolemy I Soter",
+            "Macedonian Greek general"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-025",
       "cat": "a-history",
       "d": 2,
       "type": "num",
-      "q": { "ar": "الهرم الأكبر كان ارتفاعه حوالي كام متر وقت ما اتبنى؟", "en": "About how tall, in metres, was the Great Pyramid when it was built?" },
+      "q": {
+        "ar": "الهرم الأكبر كان ارتفاعه حوالي كام متر وقت ما اتبنى؟",
+        "en": "About how tall, in metres, was the Great Pyramid when it was built?"
+      },
       "a": 147,
-      "unit": { "ar": "متر", "en": "metres" },
-      "note": { "ar": "146.6 متر بالظبط، ودلوقتي حوالي 138.5 متر.", "en": "146.6 m to be exact; today it stands about 138.5 m." },
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "note": {
+        "ar": "146.6 متر بالظبط، ودلوقتي حوالي 138.5 متر.",
+        "en": "146.6 m to be exact; today it stands about 138.5 m."
+      },
       "src": [
-        { "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["initially standing at", "146.6 m"] },
-        { "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["146.6 m", "138.5 m"] }
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "initially standing at",
+            "146.6 m"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "146.6 m",
+            "138.5 m"
+          ]
+        }
       ]
     },
     {
@@ -352,48 +957,144 @@
       "cat": "a-history",
       "d": 3,
       "type": "num",
-      "q": { "ar": "حجر رشيد اتلقى سنة كام؟", "en": "In which year was the Rosetta Stone found?" },
+      "q": {
+        "ar": "حجر رشيد اتلقى سنة كام؟",
+        "en": "In which year was the Rosetta Stone found?"
+      },
       "a": 1799,
-      "note": { "ar": "لقاه الظابط الفرنساوي بيير بوشار أيام الحملة الفرنسية.", "en": "French officer Pierre-François Bouchard found it during France's invasion of Egypt." },
-      "src": [{ "wiki": "en", "title": "Rosetta Stone", "ev": ["found there in July 1799", "Bouchard", "invasion of Egypt"] }]
+      "note": {
+        "ar": "لقاه الظابط الفرنساوي بيير بوشار أيام الحملة الفرنسية.",
+        "en": "French officer Pierre-François Bouchard found it during France's invasion of Egypt."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rosetta Stone",
+          "ev": [
+            "found there in July 1799",
+            "Bouchard",
+            "invasion of Egypt"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-027",
       "cat": "a-history",
       "d": 3,
       "type": "num",
-      "q": { "ar": "رمسيس التاني حكم مصر كام سنة؟", "en": "For how many years did Ramesses II rule Egypt?" },
+      "q": {
+        "ar": "رمسيس التاني حكم مصر كام سنة؟",
+        "en": "For how many years did Ramesses II rule Egypt?"
+      },
       "a": 66,
-      "unit": { "ar": "سنة", "en": "years" },
-      "src": [{ "wiki": "en", "title": "Ramesses II", "ev": ["Ramesses II died", "reigning 66 years"] }]
+      "unit": {
+        "ar": "سنة",
+        "en": "years"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ramesses II",
+          "ev": [
+            "Ramesses II died",
+            "reigning 66 years"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-028",
       "cat": "a-history",
       "d": 3,
       "type": "num",
-      "q": { "ar": "صالة الأعمدة الكبرى في معبد الكرنك فيها كام عمود؟", "en": "How many columns stand in the Great Hypostyle Hall at Karnak?" },
+      "q": {
+        "ar": "صالة الأعمدة الكبرى في معبد الكرنك فيها كام عمود؟",
+        "en": "How many columns stand in the Great Hypostyle Hall at Karnak?"
+      },
       "a": 134,
-      "unit": { "ar": "عمود", "en": "columns" },
-      "src": [{ "wiki": "en", "title": "Karnak", "ev": ["Great Hypostyle Hall", "134 massive columns"] }]
+      "unit": {
+        "ar": "عمود",
+        "en": "columns"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Karnak",
+          "ev": [
+            "Great Hypostyle Hall",
+            "134 massive columns"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-029",
       "cat": "a-history",
       "d": 1,
       "type": "order",
-      "q": { "ar": "رتّب عصور مصر القديمة دي من الأقدم للأحدث.", "en": "Put these periods of ancient Egypt in order, oldest first." },
+      "q": {
+        "ar": "رتّب عصور مصر القديمة دي من الأقدم للأحدث.",
+        "en": "Put these periods of ancient Egypt in order, oldest first."
+      },
       "items": [
-        { "ar": "الدولة القديمة", "en": "The Old Kingdom", "v": "~2686 BC" },
-        { "ar": "الدولة الوسطى", "en": "The Middle Kingdom", "v": "~2055 BC" },
-        { "ar": "الدولة الحديثة", "en": "The New Kingdom", "v": "~1550 BC" },
-        { "ar": "عصر البطالمة", "en": "The Ptolemaic period", "v": "305 BC" }
+        {
+          "ar": "الدولة القديمة",
+          "en": "The Old Kingdom",
+          "v": "~2686 BC"
+        },
+        {
+          "ar": "الدولة الوسطى",
+          "en": "The Middle Kingdom",
+          "v": "~2055 BC"
+        },
+        {
+          "ar": "الدولة الحديثة",
+          "en": "The New Kingdom",
+          "v": "~1550 BC"
+        },
+        {
+          "ar": "عصر البطالمة",
+          "en": "The Ptolemaic period",
+          "v": "305 BC"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Old Kingdom of Egypt", "ev": ["2686", "2181 BC", "Old Kingdom"] },
-        { "wiki": "en", "title": "Middle Kingdom of Egypt", "ev": ["Middle Kingdom of Egypt", "circa 2055 BC"] },
-        { "wiki": "en", "title": "New Kingdom of Egypt", "ev": ["1550", "1069 BC", "New Kingdom of Egypt"] },
-        { "wiki": "en", "title": "Ptolemaic Kingdom", "ev": ["305 BC", "Ptolemy I Soter", "pharaoh"] }
+        {
+          "wiki": "en",
+          "title": "Old Kingdom of Egypt",
+          "ev": [
+            "2686",
+            "2181 BC",
+            "Old Kingdom"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Middle Kingdom of Egypt",
+          "ev": [
+            "Middle Kingdom of Egypt",
+            "circa 2055 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "New Kingdom of Egypt",
+          "ev": [
+            "1550",
+            "1069 BC",
+            "New Kingdom of Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ptolemaic Kingdom",
+          "ev": [
+            "305 BC",
+            "Ptolemy I Soter",
+            "pharaoh"
+          ]
+        }
       ]
     },
     {
@@ -401,18 +1102,69 @@
       "cat": "a-history",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الآثار دي من الأعلى للأقصر.", "en": "Put these monuments in order, tallest first." },
+      "q": {
+        "ar": "رتّب الآثار دي من الأعلى للأقصر.",
+        "en": "Put these monuments in order, tallest first."
+      },
       "items": [
-        { "ar": "الهرم الأكبر (وقت بناه)", "en": "The Great Pyramid (as built)", "v": "146.6 m" },
-        { "ar": "الهرم الأحمر", "en": "The Red Pyramid", "v": "105 m" },
-        { "ar": "هرم زوسر المدرج", "en": "The Step Pyramid of Djoser", "v": "62.5 m" },
-        { "ar": "أبو الهول", "en": "The Great Sphinx", "v": "20 m" }
+        {
+          "ar": "الهرم الأكبر (وقت بناه)",
+          "en": "The Great Pyramid (as built)",
+          "v": "146.6 m"
+        },
+        {
+          "ar": "الهرم الأحمر",
+          "en": "The Red Pyramid",
+          "v": "105 m"
+        },
+        {
+          "ar": "هرم زوسر المدرج",
+          "en": "The Step Pyramid of Djoser",
+          "v": "62.5 m"
+        },
+        {
+          "ar": "أبو الهول",
+          "en": "The Great Sphinx",
+          "v": "20 m"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["initially standing at", "146.6 m"] },
-        { "wiki": "en", "title": "Red Pyramid", "ev": ["Red Pyramid is", "105 m", "high"] },
-        { "wiki": "en", "title": "Pyramid of Djoser", "ev": ["step pyramid", "height", "62.5 m"] },
-        { "wiki": "en", "title": "Great Sphinx of Giza", "ev": ["73 m", "long from paw to tail", "20 m", "high from the base to the top of the head"] }
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "initially standing at",
+            "146.6 m"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Red Pyramid",
+          "ev": [
+            "Red Pyramid is",
+            "105 m",
+            "high"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pyramid of Djoser",
+          "ev": [
+            "step pyramid",
+            "height",
+            "62.5 m"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Great Sphinx of Giza",
+          "ev": [
+            "73 m",
+            "long from paw to tail",
+            "20 m",
+            "high from the base to the top of the head"
+          ]
+        }
       ]
     },
     {
@@ -420,18 +1172,66 @@
       "cat": "a-history",
       "d": 3,
       "type": "order",
-      "q": { "ar": "رتّب الأحداث دي من الأقدم للأحدث.", "en": "Put these events in order, earliest first." },
+      "q": {
+        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
+        "en": "Put these events in order, earliest first."
+      },
       "items": [
-        { "ar": "شامبليون يفك رموز الهيروغليفية", "en": "Champollion deciphers hieroglyphs", "v": "1822" },
-        { "ar": "اكتشاف تمثال راس نفرتيتي", "en": "Nefertiti's bust is found", "v": "1912" },
-        { "ar": "اكتشاف مقبرة توت عنخ آمون", "en": "Tutankhamun's tomb is found", "v": "1922" },
-        { "ar": "اكتشاف مركب خوفو", "en": "Khufu's boat is found", "v": "1954" }
+        {
+          "ar": "شامبليون يفك رموز الهيروغليفية",
+          "en": "Champollion deciphers hieroglyphs",
+          "v": "1822"
+        },
+        {
+          "ar": "اكتشاف تمثال راس نفرتيتي",
+          "en": "Nefertiti's bust is found",
+          "v": "1912"
+        },
+        {
+          "ar": "اكتشاف مقبرة توت عنخ آمون",
+          "en": "Tutankhamun's tomb is found",
+          "v": "1922"
+        },
+        {
+          "ar": "اكتشاف مركب خوفو",
+          "en": "Khufu's boat is found",
+          "v": "1954"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Jean-François Champollion", "ev": ["In 1822", "Champollion published his first breakthrough", "decipherment"] },
-        { "wiki": "en", "title": "Nefertiti Bust", "ev": ["Ludwig Borchardt", "discovered the bust in 1912"] },
-        { "wiki": "en", "title": "Howard Carter", "ev": ["pharaoh Tutankhamun in November 1922", "tomb"] },
-        { "wiki": "en", "title": "Khufu ship", "ev": ["rediscovered in 1954", "Kamal el-Mallakh"] }
+        {
+          "wiki": "en",
+          "title": "Jean-François Champollion",
+          "ev": [
+            "In 1822",
+            "Champollion published his first breakthrough",
+            "decipherment"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nefertiti Bust",
+          "ev": [
+            "Ludwig Borchardt",
+            "discovered the bust in 1912"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "pharaoh Tutankhamun in November 1922",
+            "tomb"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Khufu ship",
+          "ev": [
+            "rediscovered in 1954",
+            "Kamal el-Mallakh"
+          ]
+        }
       ]
     },
     {
@@ -439,18 +1239,66 @@
       "cat": "a-history",
       "d": 2,
       "type": "order",
-      "q": { "ar": "رتّب الحكام دول حسب بداية حكمهم، من الأقدم للأحدث.", "en": "Put these rulers of Egypt in order of when they reigned, earliest first." },
+      "q": {
+        "ar": "رتّب الحكام دول حسب بداية حكمهم، من الأقدم للأحدث.",
+        "en": "Put these rulers of Egypt in order of when they reigned, earliest first."
+      },
       "items": [
-        { "ar": "خوفو", "en": "Khufu", "v": "~2600 BC" },
-        { "ar": "حتشبسوت", "en": "Hatshepsut", "v": "1479 BC" },
-        { "ar": "رمسيس الثاني", "en": "Ramesses II", "v": "1279 BC" },
-        { "ar": "كليوباترا", "en": "Cleopatra", "v": "51 BC" }
+        {
+          "ar": "خوفو",
+          "en": "Khufu",
+          "v": "~2600 BC"
+        },
+        {
+          "ar": "حتشبسوت",
+          "en": "Hatshepsut",
+          "v": "1479 BC"
+        },
+        {
+          "ar": "رمسيس الثاني",
+          "en": "Ramesses II",
+          "v": "1279 BC"
+        },
+        {
+          "ar": "كليوباترا",
+          "en": "Cleopatra",
+          "v": "51 BC"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["Khufu", "Fourth Dynasty", "circa 2600 BC"] },
-        { "wiki": "en", "title": "Hatshepsut", "ev": ["pharaoh of Egypt from 1479 to 1458 BC", "Hatshepsut"] },
-        { "wiki": "en", "title": "Ramesses II", "ev": ["pharaoh of Egypt from 1279 to 1213 BC", "Ramses II"] },
-        { "wiki": "en", "title": "Cleopatra", "ev": ["pharaoh of Egypt from 51 to 30 BC", "Cleopatra"] }
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "Khufu",
+            "Fourth Dynasty",
+            "circa 2600 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "pharaoh of Egypt from 1479 to 1458 BC",
+            "Hatshepsut"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ramesses II",
+          "ev": [
+            "pharaoh of Egypt from 1279 to 1213 BC",
+            "Ramses II"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cleopatra",
+          "ev": [
+            "pharaoh of Egypt from 51 to 30 BC",
+            "Cleopatra"
+          ]
+        }
       ]
     },
     {
@@ -458,32 +1306,95 @@
       "cat": "a-history",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي واحدة من دول مش من عجايب الدنيا السبع القديمة؟", "en": "Which of these is not one of the Seven Wonders of the Ancient World?" },
-      "a": { "ar": "مكتبة الإسكندرية", "en": "The Library of Alexandria" },
+      "q": {
+        "ar": "أنهي واحدة من دول مش من عجايب الدنيا السبع القديمة؟",
+        "en": "Which of these is not one of the Seven Wonders of the Ancient World?"
+      },
+      "a": {
+        "ar": "مكتبة الإسكندرية",
+        "en": "The Library of Alexandria"
+      },
       "x": [
-        { "ar": "الهرم الأكبر في الجيزة", "en": "The Great Pyramid of Giza" },
-        { "ar": "فنار الإسكندرية", "en": "The Lighthouse of Alexandria" },
-        { "ar": "حدائق بابل المعلقة", "en": "The Hanging Gardens of Babylon" }
+        {
+          "ar": "الهرم الأكبر في الجيزة",
+          "en": "The Great Pyramid of Giza"
+        },
+        {
+          "ar": "فنار الإسكندرية",
+          "en": "The Lighthouse of Alexandria"
+        },
+        {
+          "ar": "حدائق بابل المعلقة",
+          "en": "The Hanging Gardens of Babylon"
+        }
       ],
-      "why": { "ar": "التلاتة التانيين في قايمة العجايب السبع؛ المكتبة مش منها.", "en": "The other three are on the list of seven wonders; the Library is not." },
-      "src": [{ "wiki": "en", "title": "Seven Wonders of the Ancient World", "ev": ["list of seven", "Great Pyramid of Giza", "Lighthouse of Alexandria", "Hanging Gardens of Babylon", "Mausoleum at Halicarnassus"] }]
+      "why": {
+        "ar": "التلاتة التانيين في قايمة العجايب السبع؛ المكتبة مش منها.",
+        "en": "The other three are on the list of seven wonders; the Library is not."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seven Wonders of the Ancient World",
+          "ev": [
+            "list of seven",
+            "Great Pyramid of Giza",
+            "Lighthouse of Alexandria",
+            "Hanging Gardens of Babylon",
+            "Mausoleum at Halicarnassus"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-034",
       "cat": "a-history",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "مين فيهم مش من آلهة مصر القديمة؟", "en": "Which of these is not an ancient Egyptian god?" },
-      "a": { "ar": "زيوس", "en": "Zeus" },
+      "q": {
+        "ar": "مين فيهم مش من آلهة مصر القديمة؟",
+        "en": "Which of these is not an ancient Egyptian god?"
+      },
+      "a": {
+        "ar": "زيوس",
+        "en": "Zeus"
+      },
       "x": [
-        { "ar": "أنوبيس", "en": "Anubis" },
-        { "ar": "حورس", "en": "Horus" },
-        { "ar": "أوزوريس", "en": "Osiris" }
+        {
+          "ar": "أنوبيس",
+          "en": "Anubis"
+        },
+        {
+          "ar": "حورس",
+          "en": "Horus"
+        },
+        {
+          "ar": "أوزوريس",
+          "en": "Osiris"
+        }
       ],
-      "why": { "ar": "زيوس إله السما والرعد عند اليونانيين؛ التلاتة التانيين آلهة مصرية.", "en": "Zeus is the Greek god of sky and thunder; the other three are Egyptian gods." },
+      "why": {
+        "ar": "زيوس إله السما والرعد عند اليونانيين؛ التلاتة التانيين آلهة مصرية.",
+        "en": "Zeus is the Greek god of sky and thunder; the other three are Egyptian gods."
+      },
       "src": [
-        { "wiki": "en", "title": "Zeus", "ev": ["sky and thunder god", "ancient Greek religion"] },
-        { "wiki": "en", "title": "Ancient Egyptian deities", "ev": ["the gods Osiris", "Anubis", "Horus"] }
+        {
+          "wiki": "en",
+          "title": "Zeus",
+          "ev": [
+            "sky and thunder god",
+            "ancient Greek religion"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ancient Egyptian deities",
+          "ev": [
+            "the gods Osiris",
+            "Anubis",
+            "Horus"
+          ]
+        }
       ]
     },
     {
@@ -491,19 +1402,66 @@
       "cat": "a-history",
       "d": 2,
       "type": "odd",
-      "q": { "ar": "أنهي هرم من دول مش في الجيزة؟", "en": "Which of these pyramids is not at Giza?" },
-      "a": { "ar": "هرم زوسر المدرج", "en": "The Step Pyramid of Djoser" },
+      "q": {
+        "ar": "أنهي هرم من دول مش في الجيزة؟",
+        "en": "Which of these pyramids is not at Giza?"
+      },
+      "a": {
+        "ar": "هرم زوسر المدرج",
+        "en": "The Step Pyramid of Djoser"
+      },
       "x": [
-        { "ar": "هرم خوفو (الأكبر)", "en": "The Pyramid of Khufu (Great Pyramid)" },
-        { "ar": "هرم خفرع", "en": "The Pyramid of Khafre" },
-        { "ar": "هرم منقرع", "en": "The Pyramid of Menkaure" }
+        {
+          "ar": "هرم خوفو (الأكبر)",
+          "en": "The Pyramid of Khufu (Great Pyramid)"
+        },
+        {
+          "ar": "هرم خفرع",
+          "en": "The Pyramid of Khafre"
+        },
+        {
+          "ar": "هرم منقرع",
+          "en": "The Pyramid of Menkaure"
+        }
       ],
-      "why": { "ar": "هرم زوسر المدرج في سقارة؛ التلاتة التانيين هم أهرامات الجيزة.", "en": "Djoser's Step Pyramid is at Saqqara; the other three are the pyramids of Giza." },
+      "why": {
+        "ar": "هرم زوسر المدرج في سقارة؛ التلاتة التانيين هم أهرامات الجيزة.",
+        "en": "Djoser's Step Pyramid is at Saqqara; the other three are the pyramids of Giza."
+      },
       "src": [
-        { "wiki": "en", "title": "Pyramid of Djoser", "ev": ["Djoser's step pyramid at Saqqara", "Imhotep"] },
-        { "wiki": "en", "title": "Great Pyramid of Giza", "ev": ["pyramid of Khufu", "largest of the Egyptian pyramids", "Giza pyramid complex"] },
-        { "wiki": "en", "title": "Pyramid of Khafre", "ev": ["pyramids of Giza", "second tallest"] },
-        { "wiki": "en", "title": "Pyramid of Menkaure", "ev": ["smallest of the three main pyramids", "Giza pyramid complex"] }
+        {
+          "wiki": "en",
+          "title": "Pyramid of Djoser",
+          "ev": [
+            "Djoser's step pyramid at Saqqara",
+            "Imhotep"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "pyramid of Khufu",
+            "largest of the Egyptian pyramids",
+            "Giza pyramid complex"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pyramid of Khafre",
+          "ev": [
+            "pyramids of Giza",
+            "second tallest"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pyramid of Menkaure",
+          "ev": [
+            "smallest of the three main pyramids",
+            "Giza pyramid complex"
+          ]
+        }
       ]
     },
     {
@@ -511,19 +1469,67 @@
       "cat": "a-history",
       "d": 1,
       "type": "odd",
-      "q": { "ar": "أنهي أثر من دول مش في الأقصر؟", "en": "Which of these monuments is not in Luxor?" },
-      "a": { "ar": "معبد أبو سمبل", "en": "Abu Simbel" },
+      "q": {
+        "ar": "أنهي أثر من دول مش في الأقصر؟",
+        "en": "Which of these monuments is not in Luxor?"
+      },
+      "a": {
+        "ar": "معبد أبو سمبل",
+        "en": "Abu Simbel"
+      },
       "x": [
-        { "ar": "معبد الكرنك", "en": "Karnak" },
-        { "ar": "معبد الأقصر", "en": "Luxor Temple" },
-        { "ar": "تمثالا ممنون", "en": "The Colossi of Memnon" }
+        {
+          "ar": "معبد الكرنك",
+          "en": "Karnak"
+        },
+        {
+          "ar": "معبد الأقصر",
+          "en": "Luxor Temple"
+        },
+        {
+          "ar": "تمثالا ممنون",
+          "en": "The Colossi of Memnon"
+        }
       ],
-      "why": { "ar": "أبو سمبل في محافظة أسوان قرب حدود السودان؛ التلاتة التانيين في الأقصر.", "en": "Abu Simbel is in Aswan Governorate near the Sudanese border; the other three are in Luxor." },
+      "why": {
+        "ar": "أبو سمبل في محافظة أسوان قرب حدود السودان؛ التلاتة التانيين في الأقصر.",
+        "en": "Abu Simbel is in Aswan Governorate near the Sudanese border; the other three are in Luxor."
+      },
       "src": [
-        { "wiki": "en", "title": "Abu Simbel", "ev": ["Aswan Governorate", "border with Sudan"] },
-        { "wiki": "en", "title": "Karnak", "ev": ["Karnak", "near Luxor", "Egypt"] },
-        { "wiki": "en", "title": "Luxor Temple", "ev": ["east bank of the Nile", "city of Luxor"] },
-        { "wiki": "en", "title": "Colossi of Memnon", "ev": ["Colossi of Memnon", "statues", "near Luxor"] }
+        {
+          "wiki": "en",
+          "title": "Abu Simbel",
+          "ev": [
+            "Aswan Governorate",
+            "border with Sudan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Karnak",
+          "ev": [
+            "Karnak",
+            "near Luxor",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Luxor Temple",
+          "ev": [
+            "east bank of the Nile",
+            "city of Luxor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Colossi of Memnon",
+          "ev": [
+            "Colossi of Memnon",
+            "statues",
+            "near Luxor"
+          ]
+        }
       ]
     },
     {
@@ -532,22 +1538,75 @@
       "d": 3,
       "type": "who",
       "clues": [
-        { "ar": "بعد ألفين سنة من موتي بقيت في نظر الناس إله للطب والشفا.", "en": "Two thousand years after my death I had risen to the status of a god of medicine and healing." },
-        { "ar": "كنت مستشار الملك زوسر وكبير كهنة رع.", "en": "I was chancellor to King Djoser and high priest of Ra." },
-        { "ar": "بيتقال إني المهندس اللي صمم هرم سقارة المدرج.", "en": "I am thought to be the architect of the Step Pyramid at Saqqara." },
-        { "ar": "اسمي هو اسم الشرير في فيلم The Mummy.", "en": "My name is shared by the villain of the film The Mummy." }
+        {
+          "ar": "بعد ألفين سنة من موتي بقيت في نظر الناس إله للطب والشفا.",
+          "en": "Two thousand years after my death I had risen to the status of a god of medicine and healing."
+        },
+        {
+          "ar": "كنت مستشار الملك زوسر وكبير كهنة رع.",
+          "en": "I was chancellor to King Djoser and high priest of Ra."
+        },
+        {
+          "ar": "بيتقال إني المهندس اللي صمم هرم سقارة المدرج.",
+          "en": "I am thought to be the architect of the Step Pyramid at Saqqara."
+        },
+        {
+          "ar": "اسمي هو اسم الشرير في فيلم The Mummy.",
+          "en": "My name is shared by the villain of the film The Mummy."
+        }
       ],
-      "a": { "ar": "إمحوتب", "en": "Imhotep" },
+      "a": {
+        "ar": "إمحوتب",
+        "en": "Imhotep"
+      },
       "x": [
-        { "ar": "حم إيونو", "en": "Hemiunu" },
-        { "ar": "سنموت", "en": "Senenmut" },
-        { "ar": "أمنحتب بن حابو", "en": "Amenhotep, son of Hapu" }
+        {
+          "ar": "حم إيونو",
+          "en": "Hemiunu"
+        },
+        {
+          "ar": "سنموت",
+          "en": "Senenmut"
+        },
+        {
+          "ar": "أمنحتب بن حابو",
+          "en": "Amenhotep, son of Hapu"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Imhotep", "ev": ["two thousand years after his death", "god of medicine and healing"] },
-        { "wiki": "en", "title": "Imhotep", "ev": ["chancellor to the king Djoser", "high priest of Ra"] },
-        { "wiki": "en", "title": "Imhotep", "ev": ["possible architect", "Djoser's step pyramid"] },
-        { "wiki": "en", "title": "Imhotep", "ev": ["name is shared by the antagonist", "The Mummy", "1999 remake"] }
+        {
+          "wiki": "en",
+          "title": "Imhotep",
+          "ev": [
+            "two thousand years after his death",
+            "god of medicine and healing"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Imhotep",
+          "ev": [
+            "chancellor to the king Djoser",
+            "high priest of Ra"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Imhotep",
+          "ev": [
+            "possible architect",
+            "Djoser's step pyramid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Imhotep",
+          "ev": [
+            "name is shared by the antagonist",
+            "The Mummy",
+            "1999 remake"
+          ]
+        }
       ]
     },
     {
@@ -556,21 +1615,67 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "اتولدت سنة 1790 في مدينة فيجاك في فرنسا.", "en": "I was born in 1790 in Figeac, France." },
-        { "ar": "اشتغلت أمين الآثار المصرية في متحف اللوفر.", "en": "I served as curator of the Egyptian antiquities at the Louvre." },
-        { "ar": "سنة 1822 نشرت أول اختراق ليّا في قراءة كتابة قديمة.", "en": "In 1822 I published my first breakthrough in reading an ancient script." },
-        { "ar": "أنا اللي فكيت رموز الهيروغليفية بمساعدة حجر رشيد.", "en": "I deciphered Egyptian hieroglyphs with the help of the Rosetta Stone." }
+        {
+          "ar": "اتولدت سنة 1790 في مدينة فيجاك في فرنسا.",
+          "en": "I was born in 1790 in Figeac, France."
+        },
+        {
+          "ar": "اشتغلت أمين الآثار المصرية في متحف اللوفر.",
+          "en": "I served as curator of the Egyptian antiquities at the Louvre."
+        },
+        {
+          "ar": "سنة 1822 نشرت أول اختراق ليّا في قراءة كتابة قديمة.",
+          "en": "In 1822 I published my first breakthrough in reading an ancient script."
+        },
+        {
+          "ar": "أنا اللي فكيت رموز الهيروغليفية بمساعدة حجر رشيد.",
+          "en": "I deciphered Egyptian hieroglyphs with the help of the Rosetta Stone."
+        }
       ],
-      "a": { "ar": "جان فرانسوا شامبليون", "en": "Jean-François Champollion" },
+      "a": {
+        "ar": "جان فرانسوا شامبليون",
+        "en": "Jean-François Champollion"
+      },
       "x": [
-        { "ar": "توماس يونج", "en": "Thomas Young" },
-        { "ar": "أوجوست مارييت", "en": "Auguste Mariette" },
-        { "ar": "جاستون ماسبيرو", "en": "Gaston Maspero" }
+        {
+          "ar": "توماس يونج",
+          "en": "Thomas Young"
+        },
+        {
+          "ar": "أوجوست مارييت",
+          "en": "Auguste Mariette"
+        },
+        {
+          "ar": "جاستون ماسبيرو",
+          "en": "Gaston Maspero"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Jean-François Champollion", "ev": ["1790", "Figeac"] },
-        { "wiki": "en", "title": "Jean-François Champollion", "ev": ["curator of the Egyptian antiquities in the Louvre", "Egyptian collection"] },
-        { "wiki": "en", "title": "Jean-François Champollion", "ev": ["In 1822", "Champollion published his first breakthrough", "Rosetta hieroglyphs"] }
+        {
+          "wiki": "en",
+          "title": "Jean-François Champollion",
+          "ev": [
+            "1790",
+            "Figeac"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jean-François Champollion",
+          "ev": [
+            "curator of the Egyptian antiquities in the Louvre",
+            "Egyptian collection"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jean-François Champollion",
+          "ev": [
+            "In 1822",
+            "Champollion published his first breakthrough",
+            "Rosetta hieroglyphs"
+          ]
+        }
       ]
     },
     {
@@ -579,22 +1684,77 @@
       "d": 1,
       "type": "who",
       "clues": [
-        { "ar": "جهّزت بعثة لبلاد بونت، ورجعت بأشجار المُرّ.", "en": "I prepared a mission to the Land of Punt, and it came back with myrrh trees." },
-        { "ar": "أبويا تحتمس الأول، وجوزي كان تحتمس الثاني.", "en": "My father was Thutmose I, and my husband was Thutmose II." },
-        { "ar": "بدأت وصيّة على ابن جوزي تحتمس الثالث، وبعدين حكمت مصر كفرعون.", "en": "I began as regent for my stepson Thutmose III, then ruled Egypt as pharaoh." },
-        { "ar": "أنا ملكة، ومعبدي الجنائزي المشهور في الدير البحري.", "en": "I am a queen, and my famous mortuary temple is at Deir el-Bahari." }
+        {
+          "ar": "جهّزت بعثة لبلاد بونت، ورجعت بأشجار المُرّ.",
+          "en": "I prepared a mission to the Land of Punt, and it came back with myrrh trees."
+        },
+        {
+          "ar": "أبويا تحتمس الأول، وجوزي كان تحتمس الثاني.",
+          "en": "My father was Thutmose I, and my husband was Thutmose II."
+        },
+        {
+          "ar": "بدأت وصيّة على ابن جوزي تحتمس الثالث، وبعدين حكمت مصر كفرعون.",
+          "en": "I began as regent for my stepson Thutmose III, then ruled Egypt as pharaoh."
+        },
+        {
+          "ar": "أنا ملكة، ومعبدي الجنائزي المشهور في الدير البحري.",
+          "en": "I am a queen, and my famous mortuary temple is at Deir el-Bahari."
+        }
       ],
-      "a": { "ar": "حتشبسوت", "en": "Hatshepsut" },
+      "a": {
+        "ar": "حتشبسوت",
+        "en": "Hatshepsut"
+      },
       "x": [
-        { "ar": "نفرتيتي", "en": "Nefertiti" },
-        { "ar": "نفرتاري", "en": "Nefertari" },
-        { "ar": "كليوباترا", "en": "Cleopatra" }
+        {
+          "ar": "نفرتيتي",
+          "en": "Nefertiti"
+        },
+        {
+          "ar": "نفرتاري",
+          "en": "Nefertari"
+        },
+        {
+          "ar": "كليوباترا",
+          "en": "Cleopatra"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Hatshepsut", "ev": ["mission to the Land of Punt", "delegation returned from Punt", "myrrh trees"] },
-        { "wiki": "en", "title": "Hatshepsut", "ev": ["daughter of Thutmose I", "Thutmose II", "regent to her stepson"] },
-        { "wiki": "en", "title": "Hatshepsut", "ev": ["regent", "Thutmose III", "1479 BC"] },
-        { "wiki": "en", "title": "Hatshepsut", "ev": ["mortuary temple of Hatshepsut", "Deir el-Bahari"] }
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "mission to the Land of Punt",
+            "delegation returned from Punt",
+            "myrrh trees"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "daughter of Thutmose I",
+            "Thutmose II",
+            "regent to her stepson"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "regent",
+            "Thutmose III",
+            "1479 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "mortuary temple of Hatshepsut",
+            "Deir el-Bahari"
+          ]
+        }
       ]
     },
     {
@@ -603,21 +1763,67 @@
       "d": 2,
       "type": "who",
       "clues": [
-        { "ar": "بنيت عاصمة جديدة اسمها أخيتاتون، مكانها دلوقتي تل العمارنة.", "en": "I built a new capital called Akhetaten, at the site now known as Amarna." },
-        { "ar": "اسمي الأول كان أمنحتب الرابع.", "en": "I was first known as Amenhotep IV." },
-        { "ar": "مراتي الملكة نفرتيتي.", "en": "My wife was Queen Nefertiti." },
-        { "ar": "أنا الفرعون اللي عبد قرص الشمس آتون.", "en": "I am the pharaoh who worshipped the sun disc, the Aten." }
+        {
+          "ar": "بنيت عاصمة جديدة اسمها أخيتاتون، مكانها دلوقتي تل العمارنة.",
+          "en": "I built a new capital called Akhetaten, at the site now known as Amarna."
+        },
+        {
+          "ar": "اسمي الأول كان أمنحتب الرابع.",
+          "en": "I was first known as Amenhotep IV."
+        },
+        {
+          "ar": "مراتي الملكة نفرتيتي.",
+          "en": "My wife was Queen Nefertiti."
+        },
+        {
+          "ar": "أنا الفرعون اللي عبد قرص الشمس آتون.",
+          "en": "I am the pharaoh who worshipped the sun disc, the Aten."
+        }
       ],
-      "a": { "ar": "أخناتون", "en": "Akhenaten" },
+      "a": {
+        "ar": "أخناتون",
+        "en": "Akhenaten"
+      },
       "x": [
-        { "ar": "أمنحتب الثالث", "en": "Amenhotep III" },
-        { "ar": "توت عنخ آمون", "en": "Tutankhamun" },
-        { "ar": "تحتمس الثالث", "en": "Thutmose III" }
+        {
+          "ar": "أمنحتب الثالث",
+          "en": "Amenhotep III"
+        },
+        {
+          "ar": "توت عنخ آمون",
+          "en": "Tutankhamun"
+        },
+        {
+          "ar": "تحتمس الثالث",
+          "en": "Thutmose III"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Akhenaten", "ev": ["Amarna", "Akhetaten", "new capital city he built for the worship of Aten"] },
-        { "wiki": "en", "title": "Akhenaten", "ev": ["Akhenaten", "Amenhotep IV"] },
-        { "wiki": "en", "title": "Akhenaten", "ev": ["Akhenaten was married to Nefertiti", "Great Royal Wife"] }
+        {
+          "wiki": "en",
+          "title": "Akhenaten",
+          "ev": [
+            "Amarna",
+            "Akhetaten",
+            "new capital city he built for the worship of Aten"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Akhenaten",
+          "ev": [
+            "Akhenaten",
+            "Amenhotep IV"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Akhenaten",
+          "ev": [
+            "Akhenaten was married to Nefertiti",
+            "Great Royal Wife"
+          ]
+        }
       ]
     },
     {
@@ -625,60 +1831,126 @@
       "cat": "a-history",
       "d": 3,
       "type": "fill",
-      "q": { "ar": "قدام مقبرة توت عنخ آمون، كارنارفون سأل كارتر «شايف حاجة؟» فرد: «أيوه، حاجات ___»", "en": "At Tutankhamun's tomb, Carnarvon asked \"Can you see anything?\" and Carter replied: \"Yes, ___ things\"" },
-      "a": { "ar": "رائعة", "en": "wonderful" },
+      "q": {
+        "ar": "قدام مقبرة توت عنخ آمون، كارنارفون سأل كارتر «شايف حاجة؟» فرد: «أيوه، حاجات ___»",
+        "en": "At Tutankhamun's tomb, Carnarvon asked \"Can you see anything?\" and Carter replied: \"Yes, ___ things\""
+      },
+      "a": {
+        "ar": "رائعة",
+        "en": "wonderful"
+      },
       "x": [
-        { "ar": "دهبية", "en": "golden" },
-        { "ar": "غريبة", "en": "strange" },
-        { "ar": "مرعبة", "en": "terrifying" }
+        {
+          "ar": "دهبية",
+          "en": "golden"
+        },
+        {
+          "ar": "غريبة",
+          "en": "strange"
+        },
+        {
+          "ar": "مرعبة",
+          "en": "terrifying"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Howard Carter", "ev": ["Carnarvon asked", "can you see anything", "Carter replied", "yes, wonderful things"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "Carnarvon asked",
+            "can you see anything",
+            "Carter replied",
+            "yes, wonderful things"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-042",
       "cat": "a-history",
       "d": 1,
       "type": "fill",
-      "q": { "ar": "نص جنائزي مصري قديم كان بيتكتب على ورق البردي، معروف باسم «كتاب ___»", "en": "An ancient Egyptian funerary text, usually written on papyrus, is known as the \"Book of ___\"" },
-      "a": { "ar": "الموتى", "en": "the Dead" },
+      "q": {
+        "ar": "نص جنائزي مصري قديم كان بيتكتب على ورق البردي، معروف باسم «كتاب ___»",
+        "en": "An ancient Egyptian funerary text, usually written on papyrus, is known as the \"Book of ___\""
+      },
+      "a": {
+        "ar": "الموتى",
+        "en": "the Dead"
+      },
       "x": [
-        { "ar": "الملوك", "en": "the Kings" },
-        { "ar": "الشمس", "en": "the Sun" },
-        { "ar": "الخلود", "en": "Eternity" }
+        {
+          "ar": "الملوك",
+          "en": "the Kings"
+        },
+        {
+          "ar": "الشمس",
+          "en": "the Sun"
+        },
+        {
+          "ar": "الخلود",
+          "en": "Eternity"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Book of the Dead", "ev": ["Book of the Dead", "ancient Egyptian funerary text", "written on papyrus"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Book of the Dead",
+          "ev": [
+            "Book of the Dead",
+            "ancient Egyptian funerary text",
+            "written on papyrus"
+          ]
+        }
+      ]
     },
     {
       "id": "a-history-1-043",
       "cat": "a-history",
       "d": 2,
       "type": "fill",
-      "q": { "ar": "التمثالين العملاقين للملك أمنحتب الثالث قرب الأقصر اسمهم «تمثالا ___»", "en": "The two giant statues of Amenhotep III near Luxor are called the \"Colossi of ___\"" },
-      "a": { "ar": "ممنون", "en": "Memnon" },
+      "q": {
+        "ar": "التمثالين العملاقين للملك أمنحتب الثالث قرب الأقصر اسمهم «تمثالا ___»",
+        "en": "The two giant statues of Amenhotep III near Luxor are called the \"Colossi of ___\""
+      },
+      "a": {
+        "ar": "ممنون",
+        "en": "Memnon"
+      },
       "x": [
-        { "ar": "أخيل", "en": "Achilles" },
-        { "ar": "هرقل", "en": "Hercules" },
-        { "ar": "أجاممنون", "en": "Agamemnon" }
+        {
+          "ar": "أخيل",
+          "en": "Achilles"
+        },
+        {
+          "ar": "هرقل",
+          "en": "Hercules"
+        },
+        {
+          "ar": "أجاممنون",
+          "en": "Agamemnon"
+        }
       ],
       "src": [
-        { "wiki": "en", "title": "Colossi of Memnon", "ev": ["Colossi of Memnon", "statues", "near Luxor"] },
-        { "wiki": "en", "title": "Colossi of Memnon", "ev": ["twin statues depict Amenhotep III", "seated position"] }
+        {
+          "wiki": "en",
+          "title": "Colossi of Memnon",
+          "ev": [
+            "Colossi of Memnon",
+            "statues",
+            "near Luxor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Colossi of Memnon",
+          "ev": [
+            "twin statues depict Amenhotep III",
+            "seated position"
+          ]
+        }
       ]
-    },
-    {
-      "id": "a-history-1-044",
-      "cat": "a-history",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "⛰️👑👑⚰️",
-      "q": { "ar": "أنهي مكان أثري في مصر ده؟", "en": "Which ancient site in Egypt is this?" },
-      "a": { "ar": "وادي الملوك", "en": "Valley of the Kings" },
-      "x": [
-        { "ar": "وادي الملكات", "en": "Valley of the Queens" },
-        { "ar": "دير المدينة", "en": "Deir el-Medina" },
-        { "ar": "سقارة", "en": "Saqqara" }
-      ],
-      "src": [{ "wiki": "en", "title": "Valley of the Kings", "ev": ["Valley of the Kings", "rock-cut tombs were excavated for pharaoh", "New Kingdom"] }]
     },
     {
       "id": "a-history-1-045",
@@ -686,14 +1958,39 @@
       "d": 1,
       "type": "emoji",
       "emoji": "🔥🗼🌊",
-      "q": { "ar": "أنهي واحدة من عجايب الدنيا السبع القديمة دي؟", "en": "Which of the Seven Wonders of the Ancient World is this?" },
-      "a": { "ar": "فنار الإسكندرية", "en": "The Lighthouse of Alexandria" },
+      "q": {
+        "ar": "أنهي واحدة من عجايب الدنيا السبع القديمة دي؟",
+        "en": "Which of the Seven Wonders of the Ancient World is this?"
+      },
+      "a": {
+        "ar": "فنار الإسكندرية",
+        "en": "The Lighthouse of Alexandria"
+      },
       "x": [
-        { "ar": "تمثال رودس العملاق", "en": "The Colossus of Rhodes" },
-        { "ar": "حدائق بابل المعلقة", "en": "The Hanging Gardens of Babylon" },
-        { "ar": "ضريح هاليكارناسوس", "en": "The Mausoleum at Halicarnassus" }
+        {
+          "ar": "تمثال رودس العملاق",
+          "en": "The Colossus of Rhodes"
+        },
+        {
+          "ar": "حدائق بابل المعلقة",
+          "en": "The Hanging Gardens of Babylon"
+        },
+        {
+          "ar": "ضريح هاليكارناسوس",
+          "en": "The Mausoleum at Halicarnassus"
+        }
       ],
-      "src": [{ "wiki": "en", "title": "Lighthouse of Alexandria", "ev": ["lighthouse", "one of the Seven Wonders of the Ancient World", "tallest man-made structures"] }]
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lighthouse of Alexandria",
+          "ev": [
+            "lighthouse",
+            "one of the Seven Wonders of the Ancient World",
+            "tallest man-made structures"
+          ]
+        }
+      ]
     }
   ]
 }

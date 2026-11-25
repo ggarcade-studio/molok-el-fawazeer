@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 2,250 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 2,222 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 2,250 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** 2,222 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
 - **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
@@ -163,7 +163,7 @@ WIKI_CONTACT="you@example.com" npm run questions:verify
 
 A question reported during a game (the host's flag button at the reveal) is listed in `data/flagged.json` and not asked again. `node scripts/drop-questions.mjs --flagged` takes the reported ones out of their packs.
 
-**What the checks do and do not prove.** The source check is mechanical: it proves the answer and the words that tie it to the question appear together in the article, in the revision recorded. It does not prove a question is unambiguous or well pitched. The second pack of each Arab category, and the film franchise pack, were also read by a separate editor (`npm run questions:review` prints what it read), who dropped about one question in twelve: ambiguous years, orders that could be argued, Arabic that gave the answer away or read like formal Arabic. The first packs were reviewed only by their writers. Expect to flag a few in the first nights.
+**What the checks do and do not prove.** The source check is mechanical: it proves the answer and the words that tie it to the question appear together in the article, in the revision recorded. It does not prove a question is unambiguous or well pitched. Every written question was also read by a separate editor beside its matched sentence (`npm run questions:review` prints the same view). About one question in twenty was dropped: ambiguous years, orders that could be argued, a clue that named its answer, an emoji that fit a wrong option too, Arabic that gave the answer away or read like formal Arabic, and facts that have changed. Where a fact was certain but its matched evidence was only a title or a category line, the evidence was replaced with a real sentence. The picture questions were spot-checked by eye, not read one by one. Expect to flag a few in the first nights.
 
 ## Next steps
 

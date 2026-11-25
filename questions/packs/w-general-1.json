@@ -230,10 +230,6 @@
           "en": "The queen"
         }
       ],
-      "note": {
-        "ar": "هو القطعة الوحيدة اللي تقدر تعدّي فوق القطع التانية.",
-        "en": "It is the only piece that can jump over other pieces."
-      },
       "src": [
         {
           "wiki": "en",
@@ -688,10 +684,6 @@
         "en": "The Red Cross emblem is the Swiss flag with its colours reversed."
       },
       "a": true,
-      "note": {
-        "ar": "تكريم لسويسرا بلد مؤسسه.",
-        "en": "A tribute to Switzerland, the home of its founder."
-      },
       "src": [
         {
           "wiki": "en",
@@ -1703,44 +1695,6 @@
       ]
     },
     {
-      "id": "w-general-1-042",
-      "cat": "w-general",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم الرواية: «أليس في بلاد ___»",
-        "en": "Finish the title: \"Alice's Adventures in ___\""
-      },
-      "a": {
-        "ar": "العجائب",
-        "en": "Wonderland"
-      },
-      "x": [
-        {
-          "ar": "الأحلام",
-          "en": "Dreamland"
-        },
-        {
-          "ar": "الخيال",
-          "en": "Fairyland"
-        },
-        {
-          "ar": "نارنيا",
-          "en": "Narnia"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Alice's Adventures in Wonderland",
-          "ev": [
-            "Wonderland",
-            "Lewis Carroll"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-general-1-043",
       "cat": "w-general",
       "d": 1,
@@ -1776,45 +1730,6 @@
             "Harry Potter",
             "J. K. Rowling",
             "wizard"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-1-044",
-      "cat": "w-general",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "💍🧙🌋",
-      "q": {
-        "ar": "اسم أنهي رواية ده؟",
-        "en": "Which novel is this?"
-      },
-      "a": {
-        "ar": "سيد الخواتم",
-        "en": "The Lord of the Rings"
-      },
-      "x": [
-        {
-          "ar": "الهوبيت",
-          "en": "The Hobbit"
-        },
-        {
-          "ar": "إيراجون",
-          "en": "Eragon"
-        },
-        {
-          "ar": "أغنية الجليد والنار",
-          "en": "A Song of Ice and Fire"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "The Lord of the Rings",
-          "ev": [
-            "The Lord of the Rings",
-            "J. R. R. Tolkien"
           ]
         }
       ]

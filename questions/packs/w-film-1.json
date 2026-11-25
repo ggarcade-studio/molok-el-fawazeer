@@ -193,44 +193,6 @@
       ]
     },
     {
-      "id": "w-film-1-006",
-      "cat": "w-film",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين المخرج بتاع فيلم Inception؟",
-        "en": "Who directed Inception?"
-      },
-      "a": {
-        "ar": "كريستوفر نولان",
-        "en": "Christopher Nolan"
-      },
-      "x": [
-        {
-          "ar": "ريدلي سكوت",
-          "en": "Ridley Scott"
-        },
-        {
-          "ar": "ديفيد فينشر",
-          "en": "David Fincher"
-        },
-        {
-          "ar": "جيمس كاميرون",
-          "en": "James Cameron"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Inception",
-          "ev": [
-            "Christopher Nolan",
-            "Inception"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-film-1-007",
       "cat": "w-film",
       "d": 2,
@@ -419,44 +381,6 @@
             "2001: A Space Odyssey",
             "HAL 9000",
             "Stanley Kubrick"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-1-012",
-      "cat": "w-film",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين أخرج وبطل فيلم الإيطالي Life Is Beautiful؟",
-        "en": "Who directed and starred in the Italian film Life Is Beautiful?"
-      },
-      "a": {
-        "ar": "روبرتو بينيني",
-        "en": "Roberto Benigni"
-      },
-      "x": [
-        {
-          "ar": "مارسيلو ماستروياني",
-          "en": "Marcello Mastroianni"
-        },
-        {
-          "ar": "فيدريكو فيليني",
-          "en": "Federico Fellini"
-        },
-        {
-          "ar": "جوزيبي تورناتوري",
-          "en": "Giuseppe Tornatore"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Life Is Beautiful",
-          "ev": [
-            "Roberto Benigni",
-            "directed"
           ]
         }
       ]
@@ -805,27 +729,6 @@
           "ev": [
             "1942",
             "Michael Curtiz"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-1-025",
-      "cat": "w-film",
-      "d": 1,
-      "type": "num",
-      "q": {
-        "ar": "فيلم Jaws نزل في أنهي سنة؟",
-        "en": "In what year was Jaws released?"
-      },
-      "a": 1975,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Jaws (film)",
-          "ev": [
-            "1975",
-            "Steven Spielberg"
           ]
         }
       ]
@@ -1698,86 +1601,6 @@
             "Dances with Wolves",
             "Kevin Costner",
             "1990"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-1-042",
-      "cat": "w-film",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "🦈🌊",
-      "q": {
-        "ar": "فيلم إيه ده؟",
-        "en": "Which film is this?"
-      },
-      "a": {
-        "ar": "Jaws",
-        "en": "Jaws"
-      },
-      "x": [
-        {
-          "ar": "Open Water",
-          "en": "Open Water"
-        },
-        {
-          "ar": "Deep Blue Sea",
-          "en": "Deep Blue Sea"
-        },
-        {
-          "ar": "The Meg",
-          "en": "The Meg"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Jaws (film)",
-          "ev": [
-            "Jaws",
-            "1975",
-            "shark"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-1-043",
-      "cat": "w-film",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "🦖🌴",
-      "q": {
-        "ar": "اسم الفيلم الشهير ده إيه؟",
-        "en": "Name this famous film."
-      },
-      "a": {
-        "ar": "Jurassic Park",
-        "en": "Jurassic Park"
-      },
-      "x": [
-        {
-          "ar": "King Kong",
-          "en": "King Kong"
-        },
-        {
-          "ar": "Godzilla",
-          "en": "Godzilla"
-        },
-        {
-          "ar": "The Lost World",
-          "en": "The Lost World"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Jurassic Park (film)",
-          "ev": [
-            "Jurassic Park",
-            "1993",
-            "dinosaurs"
           ]
         }
       ]

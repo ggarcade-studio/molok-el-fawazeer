@@ -585,49 +585,6 @@
       ]
     },
     {
-      "id": "a-life-1-015",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "ورقة الجنيه المصري على ضهرها رسمة أنهي معبد؟",
-        "en": "Which temple is pictured on the back of the Egyptian one-pound note?"
-      },
-      "a": {
-        "ar": "أبو سمبل",
-        "en": "Abu Simbel"
-      },
-      "x": [
-        {
-          "ar": "الكرنك",
-          "en": "Karnak"
-        },
-        {
-          "ar": "فيلة",
-          "en": "Philae"
-        },
-        {
-          "ar": "كوم أمبو",
-          "en": "Kom Ombo"
-        }
-      ],
-      "note": {
-        "ar": "ووشّها عليه مسجد السلطان قايتباي.",
-        "en": "The front shows the mosque of Sultan Qaitbay."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Egyptian pound",
-          "ev": [
-            "1 Egyptian pound backside",
-            "Qaitbay",
-            "Abu Simbel temples"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-1-016",
       "cat": "a-life",
       "d": 1,
@@ -1398,31 +1355,6 @@
       ]
     },
     {
-      "id": "a-life-1-034",
-      "cat": "a-life",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "الحرم الرئيسي لجامعة القاهرة موجود في محافظة القاهرة.",
-        "en": "Cairo University's main campus is in the city of Cairo itself."
-      },
-      "a": false,
-      "note": {
-        "ar": "الحرم الرئيسي في الجيزة، على الناحية التانية من النيل.",
-        "en": "The main campus is in Giza, across the Nile from Cairo."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairo University",
-          "ev": [
-            "main campus is in Giza",
-            "across the Nile from Cairo"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-1-035",
       "cat": "a-life",
       "d": 1,
@@ -1672,31 +1604,6 @@
           "ev": [
             "28 unique pieces",
             "double-six set"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-1-040",
-      "cat": "a-life",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "في الطاولة، كل لاعب بيلعب بكام قشاط؟",
-        "en": "In backgammon (tawla), how many pieces does each player have?"
-      },
-      "a": 15,
-      "unit": {
-        "ar": "قشاط",
-        "en": "pieces"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Backgammon",
-          "ev": [
-            "two-player game",
-            "each player has 15"
           ]
         }
       ]

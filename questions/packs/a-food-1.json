@@ -506,59 +506,6 @@
       ]
     },
     {
-      "id": "a-food-1-013",
-      "cat": "a-food",
-      "d": 1,
-      "type": "odd",
-      "q": {
-        "ar": "أنهي واحدة من دول مش من أكل شم النسيم؟",
-        "en": "Which of these is not a traditional food of Sham El-Nessim, Egypt's spring festival?"
-      },
-      "a": {
-        "ar": "كحك",
-        "en": "Kahk (sugar-dusted biscuits)"
-      },
-      "x": [
-        {
-          "ar": "فسيخ",
-          "en": "Fesikh (salted mullet)"
-        },
-        {
-          "ar": "ترمس",
-          "en": "Lupin beans"
-        },
-        {
-          "ar": "بيض ملوّن",
-          "en": "Coloured eggs"
-        }
-      ],
-      "why": {
-        "ar": "الكحك بتاع عيد الفطر؛ التلاتة التانيين من أكل شم النسيم.",
-        "en": "Kahk belongs to Eid al-Fitr; the other three are Sham El-Nessim foods."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sham Ennessim",
-          "ev": [
-            "customary foods",
-            "fesikh",
-            "lupin bean",
-            "eggs"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Kahk",
-          "ev": [
-            "kahk",
-            "shortbread biscuit",
-            "Eid al-Fitr"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-food-1-015",
       "cat": "a-food",
       "d": 1,
@@ -890,36 +837,6 @@
             "served exclusively during the month of Ramadan",
             "mini pancake",
             "filled with cream and nuts"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-food-1-022",
-      "cat": "a-food",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "عصير القصب واحد من الخامات الأساسية اللي بيتعمل منها مشروب الرَّم.",
-        "en": "Sugarcane juice, sold as \"asab\" in juice shops all over Egypt, is one of the main raw materials of rum."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sugarcane juice",
-          "ev": [
-            "sugarcane juice",
-            "one of the main precursors of rum"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Sugarcane juice",
-          "ev": [
-            "in Egypt",
-            "known as asab",
-            "sold in juice shops around the country"
           ]
         }
       ]
@@ -1340,45 +1257,6 @@
             "Ramadan",
             "qamar al-din",
             "sheets of dried apricot"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-food-1-034",
-      "cat": "a-food",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "الشاي الخفيف اللي بيتنقع في مية مغلية من غير ما يتغلي، ومشهور في وجه بحري، اسمه إيه؟",
-        "en": "In Egypt, what is the light tea called that is steeped in boiled water, not boiled, and is popular in Lower Egypt?"
-      },
-      "a": {
-        "ar": "شاي كشري",
-        "en": "Koshari tea"
-      },
-      "x": [
-        {
-          "ar": "شاي صعيدي",
-          "en": "Sa'idi tea"
-        },
-        {
-          "ar": "شاي بدوي",
-          "en": "Bedouin tea"
-        },
-        {
-          "ar": "شاي كرك",
-          "en": "Karak tea"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Egyptian cuisine",
-          "ev": [
-            "koshari tea",
-            "popular in Lower Egypt",
-            "steeping black tea in boiled water"
           ]
         }
       ]
