@@ -92,6 +92,8 @@ export function stage(q: Question, rand: Rand = Math.random): Staged {
 
 /** The answer in words. */
 export function answerText(q: Question): Bi {
+  // The show round: the real name for a backwards one, otherwise the prompt itself.
+  if (q.type === "say") return (q.a as Bi | undefined) ?? q.big ?? { ar: "", en: "" };
   if (q.type === "tf") return q.a ? { ar: "صح", en: "True" } : { ar: "غلط", en: "False" };
   if (q.type === "num") {
     const n = formatNumber(q.a as number);
@@ -147,6 +149,8 @@ export function present(
     img: o.img ?? null,
     fx: o.fx ?? null,
     whole: q.kind === "flag",
+    kind: q.type === "say" ? (q.kind ?? null) : null,
+    big: q.big ?? null,
     unit: q.unit ?? null,
     points: q.type === "who" ? WHO_POINTS[Math.min(clue, WHO_POINTS.length - 1)] : basePoints(q.type),
     wager: o.wager ?? false,
@@ -158,7 +162,7 @@ export function present(
 /** Is this a well-formed answer for the question? Guards what arrives from a browser. */
 export function validAnswer(s: Staged, answer: unknown): answer is Answer {
   const type = s.q.type;
-  if (type === "tf") return typeof answer === "boolean";
+  if (type === "tf" || type === "say") return typeof answer === "boolean";
   if (type === "num") return typeof answer === "number" && Number.isInteger(answer) && answer >= 0 && answer <= 9_999_999_999;
   if (type === "order") {
     if (!Array.isArray(answer) || answer.length !== s.order.length) return false;
@@ -170,6 +174,8 @@ export function validAnswer(s: Staged, answer: unknown): answer is Answer {
 /** Right or wrong, and for "put in order" how many items sit in the right place. */
 export function judge(s: Staged, answer: Answer): { correct: boolean; hits: number } {
   const type = s.q.type;
+  // The show round: the answer is the judges' verdict.
+  if (type === "say") return { correct: answer === true, hits: 0 };
   if (type === "tf") return { correct: answer === s.q.a, hits: 0 };
   if (type === "num") return { correct: answer === s.q.a, hits: 0 };
   if (type === "order") {
@@ -256,13 +262,24 @@ export function rankClosest(guesses: { id: string; value: number }[], truth: num
   return out;
 }
 
+/**
+ * A 50:50: two wrong options to take off one player's phone, never ones
+ * already ruled out. Empty when there is nothing to take away.
+ */
+export function fiftyFifty(s: Staged, gone: number[], rand: Rand = Math.random): number[] {
+  if (!s.options) return [];
+  const wrong = s.options.map((_, i) => i).filter((i) => i !== s.right && !gone.includes(i));
+  if (wrong.length < 2) return [];
+  return shuffled(wrong, rand).slice(0, 2).sort();
+}
+
 /** The most a player may bet on the last question: half their points, and never less than 100. */
 export const maxBet = (score: number) => Math.max(100, Math.floor(score / 20) * 10);
 
 // ---------- choosing what to ask ----------
 
 // How often each way of asking comes up, when all are allowed.
-const TYPE_WEIGHT: Record<QType, number> = { mc: 3, pic: 2.2, tf: 1.4, fill: 1.4, odd: 1.3, who: 1.2, num: 1.1, order: 1.1, emoji: 1 };
+const TYPE_WEIGHT: Record<QType, number> = { mc: 3, pic: 2.2, tf: 1.4, fill: 1.4, odd: 1.3, who: 1.2, num: 1.1, order: 1.1, emoji: 1, say: 0 };
 /** Types that suit a bet on the last question: one clear pick, no partial credit. */
 const WAGER_TYPES: QType[] = ["mc", "pic", "fill", "odd", "emoji", "tf"];
 
@@ -387,4 +404,52 @@ export function stockOf(pool: readonly Question[], cats: string[], types: QType[
     if (!seen.has(q.id)) fresh++;
   }
   return { total, fresh };
+}
+
+// ---------- the show round ----------
+
+export interface ShowPrompts {
+  song: Bi[];
+  three: Bi[];
+}
+
+/** A name written backwards, letter by letter, the way the game shows have it. */
+export const backwards = (text: string) => [...text].reverse().join("");
+
+const SHOW_PLAN = ["backwards", "song", "three", "backwards", "song"] as const;
+const READABLE_AR = /^[\u0621-\u064A ]{3,14}$/;
+const READABLE_EN = /^[A-Za-z ]{3,14}$/;
+
+/**
+ * Five prompts said out loud and judged by the host: names to read backwards
+ * (well-known names from the library's picture questions, so the answer is
+ * certain), songs to sing with a given word, and three things to name.
+ */
+export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { game: number; used: Set<string>; rand?: Rand }): Question[] {
+  const rand = o.rand ?? Math.random;
+  const names = shuffled(
+    pool.filter((q) => q.type === "pic" && q.d === 1 && ["flag", "footballer", "singer", "actor", "city"].includes(q.kind ?? "") && READABLE_AR.test((q.a as Bi).ar) && READABLE_EN.test((q.a as Bi).en)),
+    rand,
+  );
+  const songs = shuffled(prompts.song, rand);
+  const threes = shuffled(prompts.three, rand);
+  const order = shuffled([...SHOW_PLAN], rand);
+  const out: Question[] = [];
+  order.forEach((kind, i) => {
+    const id = `show-${o.game}-${i}-${kind}`;
+    if (kind === "backwards") {
+      const name = names.find((q) => !o.used.has(q.id));
+      if (!name) return;
+      o.used.add(name.id);
+      const real = name.a as Bi;
+      out.push({ id, cat: "x-show", d: 1, type: "say", kind, q: { ar: "الاسم ده مكتوب بالعكس. هو مين؟", en: "This name is written backwards. What is it?" }, big: { ar: backwards(real.ar), en: backwards(real.en.toLowerCase()) }, a: real, src: name.src });
+    } else {
+      const list = kind === "song" ? songs : threes;
+      const prompt = list.shift();
+      if (!prompt) return;
+      const q = kind === "song" ? { ar: "غنّي حتة من أغنية فيها كلمة", en: "Sing a bit of a song with the word" } : { ar: "قول تلاتة:", en: "Name three:" };
+      out.push({ id, cat: "x-show", d: 1, type: "say", kind, q, big: prompt, src: [] });
+    }
+  });
+  return out;
 }

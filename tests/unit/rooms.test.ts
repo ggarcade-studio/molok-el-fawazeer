@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { getCrew, resetCrew } from "@/lib/server/crews";
+import { resetStats, tallyOf } from "@/lib/server/stats";
 import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
 import { DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
 
@@ -11,6 +12,7 @@ beforeEach(() => {
   vi.useFakeTimers();
   vi.setSystemTime(new Date("2026-11-24T20:00:00Z"));
   resetCrew("main");
+  resetStats();
 });
 afterEach(() => {
   vi.useRealTimers();
@@ -396,7 +398,8 @@ describe("a whole game", () => {
       while (r.host.view.phase !== "done") {
         if (r.host.view.phase === "question") {
           ids.push(r.host.view.q!.id);
-          r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+          // Different scores, so the game ends without a tie-break.
+          r.seats.forEach((s, i) => s.send("answer", { answer: i === 0 ? truth(r.code) : wrong(r.code) }));
         }
         await tick(REVEAL_MS + 50);
       }
@@ -459,6 +462,176 @@ describe("a whole game", () => {
     late.send("answer", { answer: truth(r.code) });
     r.seats.forEach((s) => s.send("answer", { answer: wrong(r.code) }));
     expect(me(late).score).toBe(100);
+  });
+});
+
+/** Plays every question until the game reaches `phase`, answering with `how(seatIndex)`. */
+async function playUntil(r: ReturnType<typeof room>, done: () => boolean, how: (i: number) => "right" | "wrong") {
+  for (let guard = 0; guard < 60 && !done(); guard++) {
+    const view = r.host.view;
+    if (view.phase === "question" && view.q?.type !== "say") {
+      r.seats.forEach((s, i) => s.send("answer", { answer: how(i) === "right" ? truth(r.code) : wrong(r.code) }));
+    }
+    if (done()) break;
+    await tick(Math.max(REVEAL_MS, SCORES_MS, INTRO_MS) + 50);
+  }
+}
+
+describe("the 50:50", () => {
+  it("takes two wrong options off one player's phone, once a game", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], fifty: true });
+    await begin(r);
+    const [a, b] = r.seats;
+    expect(a.view.yours.fifty).toBe(1);
+    a.send("fifty");
+    const cut = a.view.yours.cut;
+    expect(cut).toHaveLength(2);
+    expect(cut).not.toContain(truth(r.code));
+    expect(a.view.q!.gone).toEqual(cut);
+    expect(b.view.q!.gone).toEqual([]); // the other phone keeps all four
+    expect(a.view.yours.fifty).toBe(0);
+    expect(errorCode(() => a.send("answer", { answer: cut[0] }))).toBe("bad-request");
+    a.send("answer", { answer: truth(r.code) });
+    b.send("answer", { answer: truth(r.code) });
+    expect(me(a).delta).toBe(100); // no cost beyond using it up
+    await tick(REVEAL_MS + 50);
+    a.send("fifty");
+    expect(a.view.yours.cut).toEqual([]);
+  });
+
+  it("is off when the host switches it off, and does nothing on true or false", async () => {
+    const off = room(["Hamada", "Mokhtar"], { types: ["mc"], fifty: false });
+    await begin(off);
+    off.host.send("fifty");
+    expect(off.host.view.yours).toMatchObject({ fifty: 0, cut: [] });
+    const tf = room(["Hamada", "Mokhtar"], { types: ["tf"], fifty: true });
+    await begin(tf);
+    tf.host.send("fifty");
+    expect(tf.host.view.yours).toMatchObject({ fifty: 1, cut: [] });
+  });
+
+  it("works for the player who buzzed, and only after the buzz", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], fifty: true }, "buzz");
+    await begin(r);
+    r.host.send("fifty");
+    expect(r.host.view.yours.cut).toEqual([]);
+    r.host.send("buzz");
+    r.host.send("fifty");
+    expect(r.host.view.q!.gone).toHaveLength(2);
+  });
+});
+
+describe("a tie at the top", () => {
+  it("is played off with one closest-number question between the tied players", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"] });
+    await begin(r);
+    await playUntil(r, () => r.host.view.q?.type === "num", (i) => (i < 2 ? "right" : "wrong"));
+    const [a, b, c] = r.seats;
+    expect(a.view.phase).toBe("question");
+    expect([...a.view.tiebreak!].sort()).toEqual([a.pid, b.pid].sort());
+    c.send("answer", { answer: truth(r.code) }); // not in it
+    expect(c.view.yours.answer).toBeNull();
+    a.send("answer", { answer: truth(r.code) });
+    b.send("answer", { answer: (truth(r.code) as number) + 500 });
+    expect(a.view.phase).toBe("reveal");
+    expect([me(a).delta, me(b).delta, me(c).delta]).toEqual([150, 0, 0]); // closest, and spot on
+    await tick(REVEAL_MS + 50);
+    expect(a.view.phase).toBe("done");
+    expect(me(a).score).toBeGreaterThan(me(b).score);
+  });
+
+  it("is not played when the scores differ, with teams, or when the host ends the game", async () => {
+    const apart = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(apart);
+    await playUntil(apart, () => apart.host.view.phase === "done", (i) => (i === 0 ? "right" : "wrong"));
+    expect(apart.host.view.tiebreak).toBeNull();
+    const teams = room(["A", "B", "C", "D"], { types: ["mc"], teams: 2 });
+    await begin(teams);
+    await playUntil(teams, () => teams.host.view.phase === "done", () => "right");
+    expect(teams.host.view.phase).toBe("done");
+    const stopped = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(stopped);
+    stopped.host.send("stop");
+    expect(stopped.host.view.phase).toBe("done");
+  });
+});
+
+describe("the show round", () => {
+  it("comes halfway through a longer game, and the host judges what is said out loud", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], questions: 20, show: true });
+    await begin(r);
+    await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
+    expect(r.host.view).toMatchObject({ round: 2, rounds: 4 });
+    if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
+    const [host, a, b] = r.seats;
+    const kinds: string[] = [];
+    for (let i = 0; i < 5; i++) {
+      const { question } = peek(r.code)!;
+      kinds.push(question.kind!);
+      expect(a.view.q).toMatchObject({ type: "say", mode: "buzz", kind: question.kind, options: null });
+      // Only the judge sees what to judge by.
+      expect(a.view.yours.judge).toBeNull();
+      expect(host.view.yours.judge).toEqual({ key: question.a ?? null });
+      if (question.kind === "backwards") expect(JSON.stringify(a.view)).not.toContain((question.a as { en: string }).en);
+      // The judge does not buzz, and nobody types an answer.
+      host.send("buzz");
+      expect(host.view.buzz).toBeNull();
+      a.send("answer", { answer: true });
+      expect(a.view.phase).toBe("question");
+      const before = [me(a).score, me(b).score];
+      a.send("buzz");
+      expect(errorCode(() => a.send("rule", { verdict: true }))).toBe("forbidden");
+      host.send("rule", { verdict: false });
+      expect(me(a)).toMatchObject({ out: true, score: before[0] - 50 });
+      expect(a.view.phase).toBe("question"); // open to the others
+      b.send("buzz");
+      host.send("rule", { verdict: true });
+      expect(b.view.phase).toBe("reveal");
+      expect(me(b).score).toBe(before[1] + 100);
+      await tick(REVEAL_MS + 50);
+    }
+    expect(kinds.sort()).toEqual(["backwards", "backwards", "song", "song", "three"]);
+    // Made up fresh: nothing from the show round is remembered as seen.
+    expect([...getCrew("main").seen.keys()].some((id) => id.startsWith("show-"))).toBe(false);
+  });
+
+  it("gives a singer longer than a reader, and a silent judge's room times out as a miss", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"], questions: 20, show: true });
+    await begin(r);
+    await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
+    if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
+    const { question } = peek(r.code)!;
+    r.seats[1].send("buzz");
+    expect(r.host.view.buzz!.until - r.host.view.now).toBe(question.kind === "backwards" ? ANSWER_MS : ANSWER_MS * 1.5);
+    await tick(ANSWER_MS * 1.5 + 500);
+    expect(me(r.seats[1]).out).toBe(true);
+  });
+
+  it("is left out of a ten-question game, and when switched off", async () => {
+    const short = room(["Hamada", "Mokhtar"], { types: ["mc"], questions: 10, show: true });
+    await begin(short);
+    const cats: (string | null)[] = [];
+    await playUntil(short, () => (cats.push(short.host.view.cat), short.host.view.phase === "done"), (i) => (i === 0 ? "right" : "wrong"));
+    expect(cats.filter(Boolean).length).toBeGreaterThan(3);
+    const off = room(["Hamada", "Mokhtar"], { types: ["mc"], questions: 20, show: false });
+    await begin(off);
+    let sawShow = false;
+    await playUntil(off, () => (sawShow ||= off.host.view.cat === "x-show") || off.host.view.phase === "done", (i) => (i === 0 ? "right" : "wrong"));
+    expect(sawShow).toBe(false);
+    expect(cats).not.toContain("x-show");
+  });
+});
+
+describe("learning from play", () => {
+  it("counts how each question was answered, and which option was picked", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    const { question, staged } = peek(r.code)!;
+    r.seats[0].send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: wrong(r.code) });
+    const tally = tallyOf(question.id)!;
+    expect(tally).toMatchObject({ n: 2, r: 1 });
+    expect(tally.picks).toEqual({ [staged.options![staged.right].en]: 1, [staged.options![wrong(r.code) as number].en]: 1 });
   });
 });
 

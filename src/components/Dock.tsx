@@ -44,6 +44,10 @@ interface DockProps {
   footer?: React.ReactNode;
   /** A big screen shows the choices but nobody taps them. */
   readOnly?: boolean;
+  /** The show round's judge (the host): what to judge by, who is answering, and the call. */
+  judge?: { key: Bi | null; speaker: string | null; until: number; span: number; onRule: (right: boolean) => void };
+  /** One phone: the whole table judges a show-round answer. */
+  tableJudge?: boolean;
 }
 
 function Picks({ list }: { list?: Pick[] }) {
@@ -214,14 +218,77 @@ function Guesses({ guesses, unit }: { guesses: Guess[]; unit: Bi | null }) {
   );
 }
 
-export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, readOnly }: DockProps) {
+export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, readOnly, judge, tableJudge }: DockProps) {
   const { t, sayQ: say } = useLang();
   const options = isOptionType(q.type);
 
   let controls: React.ReactNode = null;
   let note: React.ReactNode = null;
 
-  if (sol) {
+  const verdict = (onRule: (right: boolean) => void) => (
+    <div className="opts">
+      <button type="button" className="btn btn-big opt opt-right opt-keep" onClick={() => onRule(true)}>
+        <Check />
+        {t.judgeRight}
+      </button>
+      <button type="button" className="btn btn-big opt opt-wrong opt-keep" onClick={() => onRule(false)}>
+        <Close />
+        {t.judgeWrong}
+      </button>
+    </div>
+  );
+
+  if (q.type === "say" && !sol) {
+    // ---- the show round: said out loud, judged ----
+    if (judge) {
+      const key = judge.key && (
+        <p className="tag tag-ink mx-auto text-base" data-judge-key>
+          {t.judgeKey}: {say(judge.key)}
+        </p>
+      );
+      if (judge.speaker) {
+        note = (
+          <span className="flex items-center justify-center gap-2">
+            <Clock deadline={judge.until} span={judge.span} silent />
+            {fill(t.judgeAsk, { name: judge.speaker })}
+          </span>
+        );
+        controls = (
+          <>
+            {key}
+            {verdict(judge.onRule)}
+          </>
+        );
+      } else {
+        note = (
+          <>
+            <b className="block text-mango">{t.judgeTitle}</b>
+            {t.judgeWait}
+          </>
+        );
+        controls = key;
+      }
+    } else if (tableJudge) {
+      note = t.sayAloud;
+      controls = verdict((right) => onAnswer(right));
+    } else if (buzzer?.state === "mine") {
+      note = (
+        <span className="flex items-center justify-center gap-2">
+          <Clock deadline={buzzer.until} span={buzzer.span} />
+          {t.sayAloud}
+        </span>
+      );
+      controls = (
+        <p className="display text-center text-6xl" aria-hidden>
+          🎤
+        </p>
+      );
+    }
+  }
+
+  if (q.type === "say" && !sol && (judge || tableJudge || buzzer?.state === "mine")) {
+    // handled above
+  } else if (sol) {
     // ---- the reveal ----
     if (q.type === "tf") controls = <TrueFalse sol={sol} mine={mine} onAnswer={onAnswer} picks={picks} />;
     else if (q.type === "num") controls = guesses?.length ? <Guesses guesses={guesses} unit={q.unit} /> : null;

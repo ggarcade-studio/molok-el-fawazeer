@@ -2,6 +2,7 @@ import "server-only";
 import { randomBytes } from "node:crypto";
 import {
   BUZZ_PENALTY,
+  fiftyFifty,
   JOKER_PENALTY,
   judge,
   maxBet,
@@ -13,6 +14,7 @@ import {
   scoreBuzz,
   secondsFor,
   solve,
+  showRound,
   stage,
   stockOf,
   streakBonus,
@@ -32,8 +34,10 @@ import {
   QTYPES,
   REACTIONS,
   SECOND_CHOICES,
+  SHOW_CATEGORY,
   TEAM_CHOICES,
   type Answer,
+  type Bi,
   type Format,
   type GameSettings,
   type Mix,
@@ -47,6 +51,8 @@ import { getCrew, markSeen } from "./crews";
 import { flagQuestion } from "./flags";
 import { imageKey, isWarm, warm } from "./images";
 import { library } from "./library";
+import { recordAnswers } from "./stats";
+import showPrompts from "../../data/show.json";
 
 // Online rooms live in this server's memory. That is all a party needs: one
 // Node process (your PC behind a tunnel, or any always-on host) holds every
@@ -96,6 +102,8 @@ interface Player {
   out: boolean; // buzzed wrong
   rank: number | null;
   bet: number | null;
+  fifty: number; // 50:50s left this game
+  cut: number[]; // options a 50:50 took off this player's phone
 }
 
 /** The question on the table. */
@@ -116,6 +124,8 @@ interface Live {
   gone: number[];
   img: string | null;
   fx: "zoom" | "blur" | null;
+  /** A tie-break: only these players answer. */
+  tiebreak: string[] | null;
 }
 
 type Listener = (event: RoomEvent) => void;
@@ -147,6 +157,8 @@ interface Room {
   hold: boolean;
   /** Held because everyone left; lifts itself when someone comes back. */
   emptyHold: boolean;
+  /** This game's tie-break has been played. */
+  tiebroken: boolean;
   pending: (() => void) | null; // what happens when the current pause ends
   timer: ReturnType<typeof setTimeout> | null;
   listeners: Map<Listener, string>; // listener → player or screen id
@@ -238,6 +250,7 @@ export function createRoom(input: { format?: unknown; crew?: unknown } = {}): st
     nextAt: 0,
     hold: false,
     emptyHold: false,
+    tiebroken: false,
     pending: null,
     timer: null,
     listeners: new Map(),
@@ -302,6 +315,8 @@ export function joinRoom(code: string, rawName: unknown): { pid: string; token: 
     out: false,
     rank: null,
     bet: null,
+    fifty: room.settings.fifty ? 1 : 0,
+    cut: [],
   };
   room.players.set(player.id, player);
   if (!room.hostId || !room.players.has(room.hostId)) room.hostId = player.id;
@@ -345,7 +360,8 @@ function viewFor(room: Room, pid: string): RoomView {
     // question only the player who buzzed sees them, and in "who am I?" only
     // a player who has committed to answering.
     const showOptions = live.mode === "buzz" ? live.buzzBy === pid : type === "who" ? Boolean(me?.lockedAt) : true;
-    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: live.gone, clue: live.clue, img: live.img, fx: live.fx, wager: live.wager });
+    // A 50:50 takes options off this player's phone only.
+    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: [...live.gone, ...(me?.cut ?? [])], clue: live.clue, img: live.img, fx: live.fx, wager: live.wager });
   } else if (revealed) {
     q = present(live.s, { key: live.key, mode: live.mode, showOptions: true, gone: live.gone, clue: 99, img: live.img, fx: null, wager: live.wager });
   }
@@ -370,6 +386,7 @@ function viewFor(room: Room, pid: string): RoomView {
     deadline: asking ? live.stepAt : room.deadline,
     span: asking ? live.span : room.span,
     buzz: asking && live.buzzBy ? { by: live.buzzBy, until: live.buzzUntil } : null,
+    tiebreak: (asking || revealed) && live.tiebreak ? live.tiebreak : null,
     nextAt: room.nextAt,
     hold: room.hold,
     now: Date.now(),
@@ -398,6 +415,10 @@ function viewFor(room: Room, pid: string): RoomView {
       jokers: me?.jokers ?? 0,
       bet: me?.bet ?? null,
       maxBet: maxBet(me?.score ?? 0),
+      fifty: me?.fifty ?? 0,
+      cut: me?.cut ?? [],
+      // In the show round the host judges, and only the host sees what to judge by.
+      judge: asking && live.s.q.type === "say" && me && pid === room.hostId ? { key: (live.s.q.a as Bi | undefined) ?? null } : null,
     },
   };
 }
@@ -500,6 +521,7 @@ const lastRound = (room: Room) => room.round >= roundsOf(room.settings.questions
 function startGame(room: Room) {
   room.game++;
   room.round = 0;
+  room.tiebroken = false;
   room.played = [];
   room.used = new Set();
   room.hold = false;
@@ -508,6 +530,7 @@ function startGame(room: Room) {
     p.score = 0;
     p.streak = 0;
     p.jokers = room.settings.joker ? JOKERS_PER_GAME : 0;
+    p.fifty = room.settings.fifty ? 1 : 0;
     resetForQuestion(p);
     p.bet = null;
   }
@@ -525,6 +548,7 @@ function resetForQuestion(p: Player) {
   p.delta = 0;
   p.out = false;
   p.rank = null;
+  p.cut = [];
 }
 
 /** Who chooses the next category: the lowest scorer who is here (of the last team, with teams). */
@@ -541,7 +565,30 @@ function lastPlace(room: Room): Player | null {
   return pool.reduce((low, p) => (p.score <= low.score ? p : low), pool[0]);
 }
 
+/** The middle round of a game of four rounds or more, when the host has the show round on. */
+function isShowRound(room: Room): boolean {
+  const rounds = roundsOf(room.settings.questions);
+  return room.settings.show && rounds >= 4 && room.round === Math.floor(rounds / 2) && room.players.size >= 2;
+}
+
+/** A round said out loud: the host judges, everyone else buzzes. */
+function openShowRound(room: Room): boolean {
+  const prompts = showRound(library(), showPrompts, { game: room.game, used: room.used });
+  if (prompts.length < 3) return false;
+  room.pick = null;
+  room.roundQs = prompts;
+  room.cat = SHOW_CATEGORY.id;
+  room.qIndex = -1;
+  room.live = null;
+  room.sol = null;
+  room.phase = "intro";
+  pause(room, INTRO_MS, () => nextQuestion(room));
+  broadcast(room);
+  return true;
+}
+
 function beginRound(room: Room) {
+  if (isShowRound(room) && openShowRound(room)) return;
   const per = ROUND_SIZE;
   const choices = offerCategories(library(), { cats: room.settings.cats, types: room.settings.types, played: room.played, seen: seenBy(room), used: room.used, count: 3, per });
   if (!choices.length) return finish(room);
@@ -620,11 +667,12 @@ function nextQuestion(room: Room) {
   askQuestion(room, false);
 }
 
-function askQuestion(room: Room, wager: boolean) {
+function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = null) {
   const q = room.roundQs[room.qIndex];
   const now = Date.now();
-  // "Closest number" and "put in order" are for everyone at once, and so is the wager.
-  const mode: Format = room.format === "buzz" && !wager && q.type !== "num" && q.type !== "order" ? "buzz" : "all";
+  // "Closest number" and "put in order" are for everyone at once, and so are the
+  // wager and a tie-break. The show round is always on the buzzer: one voice at a time.
+  const mode: Format = q.type === "say" ? "buzz" : room.format === "buzz" && !wager && !tiebreak && q.type !== "num" && q.type !== "order" ? "buzz" : "all";
   const span = secondsFor(q.type, room.settings.seconds) * 1000;
   const key = q.img ? imageKey(q.img) : null;
   room.live = {
@@ -642,6 +690,7 @@ function askQuestion(room: Room, wager: boolean) {
     gone: [],
     img: key ? `/api/img/${key}` : null,
     fx: key ? (Math.random() < 0.5 ? "zoom" : "blur") : null,
+    tiebreak,
   };
   room.sol = null;
   room.pending = null;
@@ -687,8 +736,10 @@ function reveal(room: Room) {
   const bonuses = room.settings.speed;
 
   if (live.mode === "all") {
-    const ranks = q.type === "num" ? rankClosest([...room.players.values()].filter((p) => p.answer !== null).map((p) => ({ id: p.id, value: p.answer as number })), q.a as number) : null;
-    for (const p of room.players.values()) {
+    // In a tie-break only the tied players answer, and only they are ranked.
+    const counted = [...room.players.values()].filter((p) => !live.tiebreak || live.tiebreak.includes(p.id));
+    const ranks = q.type === "num" ? rankClosest(counted.filter((p) => p.answer !== null).map((p) => ({ id: p.id, value: p.answer as number })), q.a as number) : null;
+    for (const p of counted) {
       let points = 0;
       if (p.answer === null) {
         // Committing to a "who am I?" and then freezing counts as a miss.
@@ -732,16 +783,43 @@ function reveal(room: Room) {
     }
   }
 
-  // A question nobody was there for has not been seen.
-  if (present_(room).length || [...room.players.values()].some((p) => p.answer !== null)) markSeen(room.crew, [q.id]);
+  // How it went, so the library can learn which questions are easy, hard or wrong.
+  if (q.type !== "say" && q.type !== "num" && q.type !== "order") {
+    const results = [...room.players.values()]
+      .filter((p) => p.answer !== null && p.correct !== null)
+      .map((p) => ({ correct: Boolean(p.correct), pick: typeof p.answer === "number" ? live.s.options?.[p.answer]?.en : String(p.answer) }));
+    recordAnswers(q.id, results);
+  }
+  // A question nobody was there for has not been seen; the show round is made up fresh each time.
+  if (q.type !== "say" && (present_(room).length || [...room.players.values()].some((p) => p.answer !== null))) markSeen(room.crew, [q.id]);
   room.sol = solve(live.s);
   room.phase = "reveal";
-  pause(room, REVEAL_MS, () => nextQuestion(room));
+  pause(room, REVEAL_MS, () => (live.tiebreak ? finish(room) : nextQuestion(room)));
   broadcast(room);
 }
 
+/**
+ * A tie at the top at the end of a game: the tied players play off one
+ * "closest number" question. Not with teams, and only once a game.
+ */
+function startTiebreak(room: Room): boolean {
+  if (room.tiebroken || room.settings.teams) return false;
+  const here = present_(room);
+  const top = Math.max(0, ...here.map((p) => p.score));
+  const tied = here.filter((p) => p.score === top);
+  if (top === 0 || tied.length < 2) return false;
+  const [question] = pickRound(library(), { cat: null, n: 1, mix: room.settings.mix, cats: room.settings.cats, types: ["num"], seen: seenBy(room), used: room.used });
+  if (!question || question.type !== "num") return false;
+  room.tiebroken = true;
+  room.used.add(question.id);
+  room.roundQs = [question];
+  room.qIndex = 0;
+  askQuestion(room, false, tied.map((p) => p.id));
+  return true;
+}
+
 function endRound(room: Room) {
-  if (lastRound(room)) return finish(room);
+  if (lastRound(room)) return startTiebreak(room) || finish(room);
   room.phase = "scores";
   room.live = null;
   room.sol = null;
@@ -772,15 +850,19 @@ function settleIfReady(room: Room) {
   const live = room.live;
   if (room.phase !== "question" || !live) return;
   if (live.mode === "all") {
-    if (here.every((p) => p.answer !== null)) reveal(room);
+    const answering = live.tiebreak ? here.filter((p) => live.tiebreak!.includes(p.id)) : here;
+    if (answering.every((p) => p.answer !== null)) reveal(room);
     return;
   }
   // Buzzer: the one answering left, or nobody is left who may buzz.
   if (live.buzzBy && !here.some((p) => p.id === live.buzzBy)) return buzzMissed(room, live.buzzBy, null);
-  if (!live.buzzBy && here.every((p) => p.out)) reveal(room);
+  if (!live.buzzBy && mayBuzz(room).every((p) => p.out)) reveal(room);
 }
 
 // ---- the buzzer ----
+
+/** Who may buzz: everyone here, except the host in the show round, who judges it. */
+const mayBuzz = (room: Room) => present_(room).filter((p) => !(room.live?.s.q.type === "say" && p.id === room.hostId));
 
 function buzzMissed(room: Room, pid: string, answer: Answer | null) {
   const live = room.live;
@@ -797,8 +879,9 @@ function buzzMissed(room: Room, pid: string, answer: Answer | null) {
   if (typeof answer === "number" && live.s.options) live.gone.push(answer);
   live.buzzBy = null;
 
-  const optionsLeft = live.s.options ? live.s.options.length - live.gone.length : 1;
-  const contenders = present_(room).filter((p) => !p.out);
+  // A wrong true-or-false gives the answer away; a show-round prompt stays open for the next voice.
+  const optionsLeft = live.s.options ? live.s.options.length - live.gone.length : live.s.q.type === "say" ? Infinity : 1;
+  const contenders = mayBuzz(room).filter((p) => !p.out);
   // One option left would give the answer away, and so does a wrong "true or false".
   if (optionsLeft <= 1 || !contenders.length) return reveal(room);
 
@@ -833,12 +916,15 @@ function applySettings(room: Room, input: Record<string, unknown>) {
     const types = QTYPES.filter((t) => (input.types as unknown[]).includes(t));
     next.types = types.length === QTYPES.length ? [] : types;
   }
-  for (const flag of ["speed", "joker", "pick", "wager"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
+  for (const flag of ["speed", "joker", "pick", "wager", "fifty", "show"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
 
   const teamsChanged = next.teams !== room.settings.teams;
   room.settings = next;
   if (teamsChanged) dealTeams(room, false);
-  for (const p of room.players.values()) p.jokers = next.joker ? JOKERS_PER_GAME : 0;
+  for (const p of room.players.values()) {
+    p.jokers = next.joker ? JOKERS_PER_GAME : 0;
+    p.fifty = next.fifty ? 1 : 0;
+  }
   refreshStock(room);
 }
 
@@ -971,16 +1057,48 @@ export function act(code: string, body: Record<string, unknown>) {
     case "buzz": {
       if (room.phase !== "question" || !live || live.mode !== "buzz") return;
       if (live.buzzBy || player.out || now > live.stepAt + GRACE_MS) return;
+      // The show round's judge does not buzz.
+      if (live.s.q.type === "say" && isHost) return;
       live.buzzBy = player.id;
       live.pausedLeft = Math.max(0, live.stepAt - now);
-      const ms = live.s.q.type === "tf" ? ANSWER_MS * 0.6 : ANSWER_MS;
+      // Singing a line or naming three takes longer than picking an option.
+      const ms = live.s.q.type === "tf" ? ANSWER_MS * 0.6 : live.s.q.type === "say" && live.s.q.kind !== "backwards" ? ANSWER_MS * 1.5 : ANSWER_MS;
       live.buzzUntil = now + ms;
       arm(room, player, body.joker);
       setTimer(room, ms + GRACE_MS, () => buzzMissed(room, player.id, null));
       break;
     }
+    case "rule": {
+      // The host's call on a show-round answer said out loud.
+      if (!isHost) throw new RoomError("forbidden", 403);
+      if (room.phase !== "question" || !live || live.s.q.type !== "say" || !live.buzzBy) return;
+      if (typeof body.verdict !== "boolean") throw new RoomError("bad-request");
+      const speaker = room.players.get(live.buzzBy);
+      if (!speaker) return;
+      if (!body.verdict) return buzzMissed(room, speaker.id, false);
+      speaker.answer = true;
+      speaker.correct = true;
+      gain(speaker, scoreBuzz({ type: "say", streak: speaker.streak, joker: speaker.armed, bonuses: room.settings.speed }));
+      speaker.streak++;
+      reveal(room);
+      return;
+    }
+    case "fifty": {
+      // Takes two wrong options off this player's phone, once a game.
+      if (room.phase !== "question" || !live || live.tiebreak || !room.settings.fifty) return;
+      if (player.fifty <= 0 || player.cut.length || player.answer !== null) return;
+      if (live.mode === "buzz" ? live.buzzBy !== player.id : live.s.q.type === "who" && !player.lockedAt) return;
+      const cut = fiftyFifty(live.s, live.gone);
+      if (!cut.length) return;
+      player.cut = cut;
+      player.fifty--;
+      break;
+    }
     case "answer": {
       if (room.phase !== "question" || !live) return;
+      if (live.s.q.type === "say") return; // said out loud, judged by the host
+      if (live.tiebreak && !live.tiebreak.includes(player.id)) return;
+      if (typeof body.answer === "number" && player.cut.includes(body.answer)) throw new RoomError("bad-request");
       if (live.mode === "buzz") {
         if (live.buzzBy !== player.id) return;
         if (!validAnswer(live.s, body.answer)) throw new RoomError("bad-request");

@@ -13,7 +13,9 @@ A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian c
 - **Nine ways of asking.** Four choices, true or false, picture rounds (a face, a city, a landmark, a dish or a flag that starts zoomed in or blurred and clears with the clock), "who am I?" with clues that appear one at a time for fewer points, closest number wins, put four things in order, odd one out, complete the proverb or title, and titles spelled in emoji.
 - **Two formats, chosen before the room is made.** *Everyone answers*: the question shows on every phone and everyone answers against the clock. *Buzzer*: first to buzz gets the choices; a wrong answer costs 50 and opens the question to the others.
 - **Rounds with a topic.** Five questions a round on one category, easy to hard. Games of 10, 20, 30 or 40 questions (two to eight rounds); the host picks the categories, the difficulty and which ways of asking are in play.
-- **Twists, each with a switch.** Speed and streak bonuses; a double to play twice per game (×2 if right, minus 100 if wrong); whoever is last picks the next round's topic; and a secret bet on the last question.
+- **Twists, each with a switch.** Speed and streak bonuses; a double to play twice per game (×2 if right, minus 100 if wrong); a 50:50 once per game that takes two wrong answers off your phone only; whoever is last picks the next round's topic; and a secret bet on the last question.
+- **A show round.** In games of 20 questions or more, the middle round is said out loud on the buzzer and judged by the host, who sees the answer and taps right or wrong: a well-known name written backwards (built from names in the library, so there is a definite answer), a song to sing with a given word, or three things to name. On one phone, every fifth turn is one of these and the table judges. Inspired by the formats of Egyptian game shows.
+- **No shared crowns.** A tie for first place at the end is played off with one "closest number" question between the tied players.
 - **Teams or everyone for themselves.** Two to four teams, picked in the lobby. When everyone answers a team earns its members' average, so uneven teams stay fair; on the buzzer one member answers for the team.
 - **A big screen if you have one.** Open the room's screen link on a TV or laptop: the invite in the lobby, then each question, who buzzed, the answer and the standings. It is optional; phones show everything too.
 - **One phone works too.** Pass it around: everyone gets questions of their own, 10 to 40 each.
@@ -163,12 +165,13 @@ WIKI_CONTACT="you@example.com" npm run questions:verify
 
 A question reported during a game (the host's flag button at the reveal) is listed in `data/flagged.json` and not asked again. `node scripts/drop-questions.mjs --flagged` takes the reported ones out of their packs.
 
+**Learning from play.** The server counts how every question is answered, across all crews, in `data/stats.json`: how often it is answered right, and which option people pick. Once a question has 12 answers, it plays at the difficulty it has earned (right 70% of the time or more is easy, under 35% is hard), whatever its label says. `npm run questions:stats` lists the ones worth a second look: an option most people pick that is marked wrong (often a wrong answer key), an "easy" question few get, a "hard" one nearly everyone gets.
+
 **What the checks do and do not prove.** The source check is mechanical: it proves the answer and the words that tie it to the question appear together in the article, in the revision recorded. It does not prove a question is unambiguous or well pitched. Every written question was also read by a separate editor beside its matched sentence (`npm run questions:review` prints the same view). About one question in twenty was dropped: ambiguous years, orders that could be argued, a clue that named its answer, an emoji that fit a wrong option too, Arabic that gave the answer away or read like formal Arabic, and facts that have changed. Where a fact was certain but its matched evidence was only a title or a category line, the evidence was replaced with a real sentence. The picture questions were spot-checked by eye, not read one by one. Expect to flag a few in the first nights.
 
 ## Next steps
 
 - **More packs.** The themes still waiting for a second pack are listed in `questions/README.md`.
-- **Reversed words and "name a song with this word".** Two formats from Egyptian game shows that need a judge rather than a right answer; they would suit a quizmaster mode.
 - **Online play on serverless hosting.** Move the room store in `src/lib/server/rooms.ts` and the crew files to a shared database such as Redis.
 
 ## Screenshots
@@ -181,7 +184,8 @@ A question reported during a game (the host's flag button at the reveal) is list
 | ![Closest number](demo/8-closest-number.jpg) | ![Emoji](demo/10-emoji.jpg) |
 | ![Complete the proverb](demo/9-proverb.jpg) | ![A picture round](demo/11-picture.jpg) |
 | ![The buzzer](demo/12-buzzer.jpg) | ![Someone buzzed](demo/13-someone-buzzed.jpg) |
-| ![Final standings](demo/16-standings.jpg) | |
+| ![Final standings](demo/16-standings.jpg) | ![A 50:50](demo/17-fifty-fifty.jpg) |
+| ![The show round, judged by the host](demo/18-show-round-judge.jpg) | |
 
 ![The big screen](demo/15-big-screen-question.jpg)
 

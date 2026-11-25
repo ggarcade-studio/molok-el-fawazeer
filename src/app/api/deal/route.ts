@@ -1,8 +1,9 @@
-import { pickRound } from "@/lib/engine";
+import { pickRound, showRound } from "@/lib/engine";
 import { getCrew } from "@/lib/server/crews";
 import { imageKey, warm } from "@/lib/server/images";
 import { library } from "@/lib/server/library";
 import { readBody, respond } from "@/lib/server/respond";
+import showPrompts from "@/data/show.json";
 import { CATEGORY_IDS, MIX_IDS, QTYPES, type Mix, type QType, type Question } from "@/lib/types";
 
 // Deals the questions for a game played on one phone, answers included (there
@@ -28,6 +29,14 @@ export async function POST(request: Request) {
       for (const q of hand) {
         used.add(q.id);
         dealt.push(q);
+      }
+    }
+    // Show-round prompts, said out loud and judged by the table: one in every five turns.
+    if (body.show !== false && dealt.length >= 10) {
+      let game = 0;
+      for (let at = 4; at < dealt.length; at += 5) {
+        const [prompt] = showRound(library(), showPrompts, { game: game++, used });
+        if (prompt) dealt.splice(at, 1, prompt);
       }
     }
     // The first photos must be ready before play starts; the rest load while it goes on.

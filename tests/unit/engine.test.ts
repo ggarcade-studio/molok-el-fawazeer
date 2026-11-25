@@ -1,7 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
   answerText,
+  backwards,
+  fiftyFifty,
   localValue,
+  showRound,
   basePoints,
   judge,
   maxBet,
@@ -313,6 +316,65 @@ describe("the values shown at an ordering reveal", () => {
     expect(localValue("119,099 km²", "ar")).toBe("119,099 كم²");
     expect(localValue("1998", "ar")).toBe("1998");
     expect(localValue("~2686 BC", "en")).toBe("~2686 BC");
+  });
+});
+
+describe("the show round", () => {
+  const prompts = { song: [{ ar: "قلب", en: "heart" }, { ar: "ليل", en: "night" }], three: [{ ar: "فواكه", en: "fruits" }] };
+
+  it("writes names backwards, letter by letter", () => {
+    expect(backwards("مصر")).toBe("رصم");
+    expect(backwards("salah")).toBe("halas");
+  });
+
+  it("makes five prompts: names to read backwards, songs to sing and three things to name", () => {
+    const round = showRound(pool(), prompts, { game: 1, used: new Set(), rand: seeded(4) });
+    expect(round).toHaveLength(5);
+    expect(round.every((q) => q.type === "say" && q.cat === "x-show")).toBe(true);
+    expect(round.map((q) => q.kind).sort()).toEqual(["backwards", "backwards", "song", "song", "three"]);
+    for (const q of round.filter((x) => x.kind === "backwards")) {
+      // The answer is a real, well-known name from the library, and the card shows it reversed.
+      expect(q.big!.ar).toBe(backwards((q.a as Bi).ar));
+      expect(q.big!.en).toBe(backwards((q.a as Bi).en.toLowerCase()));
+      expect(pool().some((p) => p.type === "pic" && (p.a as Bi).en === (q.a as Bi).en)).toBe(true);
+    }
+    expect(round.find((q) => q.kind === "three")!.big).toEqual(prompts.three[0]);
+    expect(new Set(round.map((q) => q.id)).size).toBe(5);
+  });
+
+  it("never reuses a name already played, and presents the prompt without its answer", () => {
+    const used = new Set<string>();
+    const first = showRound(pool(), prompts, { game: 1, used, rand: seeded(1) });
+    const second = showRound(pool(), prompts, { game: 2, used, rand: seeded(2) });
+    const names = [...first, ...second].filter((q) => q.kind === "backwards").map((q) => (q.a as Bi).en);
+    expect(new Set(names).size).toBe(names.length);
+    const shown = present(stage(first[0]), { key: "k", mode: "buzz", showOptions: false });
+    expect(shown).toMatchObject({ type: "say", kind: first[0].kind, big: first[0].big, options: null });
+    if (first[0].kind === "backwards") expect(JSON.stringify(shown)).not.toContain((first[0].a as Bi).en);
+  });
+
+  it("is judged by the verdict, and scores like any buzz", () => {
+    const s = stage(showRound(pool(), prompts, { game: 1, used: new Set(), rand: seeded(3) })[0]);
+    expect(judge(s, true).correct).toBe(true);
+    expect(judge(s, false).correct).toBe(false);
+    expect(scoreBuzz({ type: "say", streak: 1 })).toBe(110);
+  });
+});
+
+describe("the 50:50", () => {
+  it("takes away two wrong options, never the right one or one already gone", () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      const s = stage(one("mc"), seeded(seed));
+      const cut = fiftyFifty(s, [], seeded(seed + 100));
+      expect(cut).toHaveLength(2);
+      expect(cut).not.toContain(s.right);
+      const gone = [0, 1, 2, 3].find((i) => i !== s.right)!;
+      expect(fiftyFifty(s, [gone], seeded(seed))).not.toContain(gone);
+    }
+    // Nothing to take on true or false, or with one wrong option left.
+    expect(fiftyFifty(stage(one("tf")), [])).toEqual([]);
+    const s = stage(one("mc"));
+    expect(fiftyFifty(s, [0, 1, 2, 3].filter((i) => i !== s.right).slice(0, 2))).toEqual([]);
   });
 });
 

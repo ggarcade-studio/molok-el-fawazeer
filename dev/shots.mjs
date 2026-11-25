@@ -171,6 +171,29 @@ try {
   await buzz.page.locator(".dock .clock").waitFor();
   await shot(buzz.page, "13-someone-buzzed.jpg");
 
+  // 5b. A 50:50, and the show round with the host as judge.
+  const fifty = await game("all", ["mc"], { fifty: true });
+  await start(fifty);
+  await fifty.page.getByRole("button", { name: /50:50|حذف إجابتين/ }).click();
+  await fifty.page.locator(".opts .opt-gone").nth(1).waitFor();
+  await shot(fifty.page, "17-fifty-fifty.jpg");
+
+  const show = await game("buzz", ["mc"], { questions: 20, show: true });
+  await start(show);
+  const everyone = [show.seat, ...show.others];
+  for (let i = 0; i < 80 && !(await show.page.locator(".say-big").count()); i++) {
+    // Each player buzzes in turn and tries a different option, so somebody gets it; then the host moves on.
+    for (const [n, seat] of everyone.entries()) {
+      await act(show.code, seat, "buzz");
+      await act(show.code, seat, "answer", { answer: n });
+    }
+    await act(show.code, show.seat, "next");
+    await sleep(200);
+  }
+  await act(show.code, show.others[1], "buzz");
+  await show.page.locator(".dock-note", { hasText: "صح ولا غلط" }).waitFor();
+  await shot(show.page, "18-show-round-judge.jpg");
+
   // 6. The big screen, and the final standings.
   const tv = await game("all", ["mc"], {}, "en");
   const screen = await open(`/en/room/${tv.code}/screen`, { width: 1280, height: 720 }, "en-US");

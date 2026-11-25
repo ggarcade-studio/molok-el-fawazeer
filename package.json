@@ -18,7 +18,8 @@
     "test:e2e": "node tests/e2e/run.mjs",
     "test:all": "vitest run && node tests/e2e/run.mjs",
     "shots": "node dev/shots.mjs",
-    "questions:review": "node scripts/review-pack.mjs"
+    "questions:review": "node scripts/review-pack.mjs",
+    "questions:stats": "node scripts/question-stats.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

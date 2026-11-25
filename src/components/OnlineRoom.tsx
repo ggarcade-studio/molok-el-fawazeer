@@ -420,9 +420,22 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     </div>
   );
 
-  if (q && (asking || revealed)) {
-    const buzzing = q.mode === "buzz" && asking;
+  // A tie-break is for the tied players only; the rest of the table watches.
+  const watching = Boolean(view.tiebreak && !view.tiebreak.includes(view.you));
+  if (q && asking && watching) {
+    dock = (
+      <div className="dock">
+        <p className="dock-note" role="status">
+          {t.tiebreakWatch}
+        </p>
+      </div>
+    );
+  } else if (q && (asking || revealed)) {
+    // In the show round the host judges instead of buzzing.
+    const judging = q.type === "say" && isHost && asking;
+    const buzzing = q.mode === "buzz" && asking && !judging;
     const by = view.players.find((p) => p.id === view.buzz?.by);
+    const answerSpan = q.type === "tf" ? 6000 : q.type === "say" && q.kind !== "backwards" ? 15_000 : 10_000;
     dock = (
       <Dock
         key={q.key}
@@ -439,9 +452,14 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
                 state: view.buzz ? (view.buzz.by === view.you ? "mine" : "theirs") : me?.out ? "out" : "open",
                 name: by?.name ?? "",
                 until: (view.buzz?.until ?? 0) - offset,
-                span: q.type === "tf" ? 6000 : 10_000,
+                span: answerSpan,
                 onBuzz: buzz,
               }
+            : undefined
+        }
+        judge={
+          judging && view.yours.judge
+            ? { key: view.yours.judge.key, speaker: by?.name ?? null, until: (view.buzz?.until ?? 0) - offset, span: answerSpan, onRule: (right) => send("rule", { verdict: right }) }
             : undefined
         }
         picks={revealed ? picksOf(view) : undefined}
@@ -509,8 +527,27 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     );
   } else if (asking && q) {
     const acted = view.yours.answer !== null || view.yours.locked || view.buzz?.by === view.you || me?.out;
-    if (!acted && view.settings.joker && !q.wager) {
+    // A 50:50 once there are options in front of you and before you have answered.
+    const canFifty = view.settings.fifty && Boolean(q.options) && view.yours.answer === null && view.yours.cut.length === 0 && !view.tiebreak && (q.mode === "all" || view.buzz?.by === view.you);
+    const fiftyButton = canFifty && (
+      <button
+        type="button"
+        className="btn btn-small btn-royal"
+        disabled={view.yours.fifty <= 0}
+        onClick={() => {
+          play("double");
+          send("fifty");
+        }}
+      >
+        {t.fifty}
+        <span className="text-xs font-semibold opacity-75">{fill(t.fiftyLeft, { n: view.yours.fifty })}</span>
+      </button>
+    );
+    if (fiftyButton && acted) {
+      status = fiftyButton;
+    } else if (!acted && view.settings.joker && !q.wager && !(q.type === "say" && isHost) && !watching) {
       status = (
+        <span className="flex flex-wrap gap-2">
         <button
           type="button"
           className={`btn btn-small ${jokerOn ? "btn-mango" : "btn-royal"}`}
@@ -525,7 +562,11 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
           {t.joker} ×2
           <span className="text-xs font-semibold opacity-75">{fill(t.jokersLeft, { n: view.yours.jokers })}</span>
         </button>
+        {fiftyButton}
+        </span>
       );
+    } else if (fiftyButton) {
+      status = fiftyButton;
     } else if (acted) {
       status = (
         <p className="min-w-0 text-sm font-semibold" role="status">
@@ -542,7 +583,9 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
 
   // In a buzzer question the card says how it ended.
   let cardBanner: string | null = null;
-  if (revealed && q?.mode === "buzz") {
+  if (view.tiebreak && (asking || revealed)) {
+    cardBanner = fill(t.tiebreak, { names: view.players.filter((p) => view.tiebreak!.includes(p.id)).map((p) => p.name).join(" · ") });
+  } else if (revealed && q?.mode === "buzz") {
     const winner = view.players.find((p) => p.correct === true);
     cardBanner = winner ? `👑 ${winner.name}` : t.nobody;
   } else if (asking && q?.mode === "all" && view.format === "buzz") {

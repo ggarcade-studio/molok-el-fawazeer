@@ -39,6 +39,8 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
     { key: "joker", name: t.twistJoker, hint: t.twistJokerHint },
     { key: "pick", name: t.twistPick, hint: t.twistPickHint },
     { key: "wager", name: t.twistWager, hint: t.twistWagerHint },
+    { key: "fifty", name: t.twistFifty, hint: t.twistFiftyHint },
+    { key: "show", name: t.twistShow, hint: t.twistShowHint },
   ] as const;
 
   return (
@@ -194,6 +196,8 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
     [value.joker, t.twistJoker],
     [value.pick, t.twistPick],
     [value.wager, t.twistWager],
+    [value.fifty, t.twistFifty],
+    [value.show, t.twistShow],
   ] as const;
   return (
     <section className="flex flex-col gap-3" aria-label={t.summaryTitle} data-summary>

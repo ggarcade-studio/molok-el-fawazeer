@@ -576,6 +576,15 @@
     animation-play-state: paused;
   }
 
+  /* The show round's word, name or category. */
+  .say-big {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 9vmin + 0.5rem, 4.6rem);
+    line-height: 1.2;
+    color: var(--color-mango);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
   .emoji-line {
     font-size: clamp(2.8rem, 13vmin, 6.5rem);
     line-height: 1.25;

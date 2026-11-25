@@ -201,9 +201,10 @@ function answerFor(q, how = "right") {
 
 /** Answers the question on a page the way a player would, by tapping. English pages only. */
 async function tapAnswer(page, q, how = "right") {
-  const full = byId.get(q.id);
   const right = how === "right";
   const dock = page.locator("footer .dock");
+  if (q.type === "say") return dock.getByRole("button", { name: right ? "Right" : "Wrong", exact: true }).click();
+  const full = byId.get(q.id);
   if (q.type === "tf") return dock.getByRole("button", { name: (right ? full.a : !full.a) ? "True" : "False", exact: true }).click();
   if (q.type === "num") {
     for (const digit of String(right ? full.a : full.a + 5000)) await dock.locator(".keypad .key", { hasText: new RegExp(`^${digit}$`) }).click();
@@ -368,7 +369,10 @@ test("api: crews remember what they have seen, and a one-phone deal avoids it", 
   equal(made.name, "Test crew", "the tidied crew name");
   equal((await api("POST", "/api/crews", { name: " " })).status, 400, "a crew without a name");
 
-  const dealt = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10 })).json.questions;
+  // By default a one-phone deal mixes in show-round prompts, one turn in five.
+  const mixed = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10 })).json.questions;
+  equal(mixed.filter((q) => q.type === "say").length, 2, "show-round turns in a deal of ten");
+  const dealt = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10, show: false })).json.questions;
   equal(dealt.length, 10, "questions dealt");
   assert(dealt.every((q) => q.cat === "a-proverbs"), "only the chosen category");
   assert(dealt.every((q) => q.type !== "num"), "no closest-number question on one phone");
@@ -381,7 +385,7 @@ test("api: crews remember what they have seen, and a one-phone deal avoids it", 
   equal(after.crews.find((c) => c.id === made.id).seen, 10, "seen by the crew");
   equal(after.crews.find((c) => c.id === "main").seen, before.crews[0].seen, "the other crew is untouched");
 
-  const again = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10 })).json.questions;
+  const again = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10, show: false })).json.questions;
   assert(!again.some((q) => ids.includes(q.id)), "a second deal repeats a question the crew has seen");
 
   equal((await api("POST", "/api/crews", { reset: made.id })).json.ok, true, "reset");
@@ -744,6 +748,91 @@ test("online: things to order can be tapped even when one name contains another"
     if (i < 3) q = await question(host, q.key);
   }
   assert(asked.includes("w-games-1-030"), `the PlayStation question should come up among ${asked.join(", ")}`);
+});
+
+test("online: the 50:50 takes two wrong answers off your phone only", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], fifty: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const q = await start(code, host);
+  await host.getByRole("button", { name: /^50:50/ }).click();
+  await until(async () => (await host.locator(".opts .opt-gone").count()) === 2, "two options to be struck out");
+  const full = byId.get(q.id);
+  assert(!(await host.getByRole("button", { name: full.a.en, exact: true }).isDisabled()), "the right answer stays");
+  equal(await guest.locator(".opts .opt-gone").count(), 0, "the other phone keeps all four");
+  assert(await host.getByRole("button", { name: /^50:50/ }).isHidden(), "it is used up for this question");
+  await tapAnswer(host, q, "right");
+  await act(code, guest.seat, "answer", { answer: answerFor(guest.feed.view.q, "wrong") });
+  await host.locator(".stamp").waitFor();
+  equal(await stampText(host), "Right!", "the stamp");
+  assert(await fits(host), "the reveal should fit one phone screen");
+  equal(host.problems, [], "errors on screen");
+});
+
+test("online: the show round, judged by the host from their phone", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], questions: 20, show: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  let q = await start(code, host);
+  // Two ordinary rounds first; the show round is the third of four.
+  for (let asked = 0; asked < 10; asked++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (asked === 4 || asked === 9) {
+      await phase(host, "scores");
+      await skip(code, host);
+    }
+    if (asked < 9) q = await question(host, q.key);
+  }
+  await until(() => host.feed.view.cat === "x-show", "the show round");
+  await host.locator(".interlude").getByText("Show round").waitFor();
+  if (host.feed.view.phase === "intro") await skip(code, host);
+  q = await question(host);
+  equal(q.type, "say", "a show-round prompt");
+  await host.locator(".say-big").waitFor();
+  await guest.locator(".say-big").waitFor();
+  // The host judges and does not buzz; the guest buzzes and says it out loud.
+  await host.getByText("You're the judge").waitFor();
+  equal(await host.getByRole("button", { name: "BUZZ!" }).count(), 0, "the judge has no buzzer");
+  if (q.kind === "backwards") await host.locator("[data-judge-key]").waitFor();
+  await guest.getByRole("button", { name: "BUZZ!" }).click();
+  await guest.getByText("Say it out loud!").waitFor();
+  await host.getByText("Mokhtar is answering. Right or wrong?").waitFor();
+  assert(await fits(host), "the judge's screen should fit one phone");
+  const before = guest.feed.view.players.find((p) => p.id === guest.seat.pid).score;
+  await host.getByRole("button", { name: "Right", exact: true }).click();
+  await guest.locator(".stamp").waitFor();
+  equal(await stampText(guest), "Right!", "the guest's stamp");
+  await until(() => guest.feed.view.players.find((p) => p.id === guest.seat.pid).score === before + 100, "the points for the guest");
+  assert(await fits(guest), "the reveal should fit one phone screen");
+  equal(host.problems, [], "errors on the host's screen");
+  equal(guest.problems, [], "errors on the guest's screen");
+});
+
+test("online: a tie at the top is played off with one closest-number question", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["tf"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  let q = await start(code, host);
+  for (let asked = 0; asked < 10; asked++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    await act(code, guest.seat, "answer", { answer: answerFor(q, "right") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (asked === 4) {
+      await phase(host, "scores");
+      await skip(code, host);
+    }
+    if (asked < 9) q = await question(host, q.key);
+  }
+  q = await question(host, q.key);
+  equal(q.type, "num", "a closest-number tie-break");
+  await host.locator(".qcard").getByText("A tie! Tie-break: Hamada · Mokhtar").waitFor();
+  await tapAnswer(host, q, "right");
+  await act(code, guest.seat, "answer", { answer: answerFor(q, "wrong") });
+  await host.locator(".stamp").waitFor();
+  equal(await stampText(host), "Closest!", "the stamp");
+  await skip(code, host);
+  await host.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
 });
 
 test("online: a question nobody answers ends with the time, and says so", async () => {
@@ -1128,7 +1217,10 @@ test("one phone: turns go round, right answers score, and the crew remembers the
   }
   await page.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
   equal(await page.locator(".confetti").count(), 1, "confetti");
-  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + 20, "the twenty questions to be remembered");
+  // Show-round prompts are made up fresh, so only the library questions are remembered.
+  const fromLibrary = dealt.filter((q) => q.type !== "say").length;
+  assert(fromLibrary < 20, "a one-phone game mixes in show-round turns");
+  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + fromLibrary, "the library questions to be remembered");
   await page.getByRole("button", { name: "Play again" }).click();
   await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
   equal(page.problems, [], "errors on screen");

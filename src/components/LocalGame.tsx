@@ -5,7 +5,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { judge, present, scoreAnswer, solve, stage, type Staged } from "@/lib/engine";
+import { fiftyFifty, judge, present, scoreAnswer, solve, stage, type Staged } from "@/lib/engine";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
@@ -26,6 +26,7 @@ interface LocalPlayer {
   color: number;
   score: number;
   streak: number;
+  fifty: number; // 50:50s left
 }
 
 interface Game {
@@ -39,6 +40,7 @@ interface Game {
   mine: Answer | null;
   correct: boolean;
   delta: number;
+  cut: number[]; // options a 50:50 took away this turn
 }
 
 export function LocalGame() {
@@ -76,7 +78,7 @@ export function LocalGame() {
       if (!usable.length) throw new Error("no questions");
       writeStored("party-names", JSON.stringify(names));
       setGame({
-        players: names.map((name, i) => ({ name: name.trim() || fill(t.playerN, { n: i + 1 }), color: i, score: 0, streak: 0 })),
+        players: names.map((name, i) => ({ name: name.trim() || fill(t.playerN, { n: i + 1 }), color: i, score: 0, streak: 0, fifty: 1 })),
         questions: usable,
         index: 0,
         step: "pass",
@@ -86,6 +88,7 @@ export function LocalGame() {
         mine: null,
         correct: false,
         delta: 0,
+        cut: [],
       });
       setStage("play");
     } catch {
@@ -198,7 +201,7 @@ export function LocalGame() {
   const player = game.players[seat];
   const type = game.s.q.type;
   const revealed = game.step === "reveal";
-  const q = present(game.s, { key: `local:${game.index}`, mode: "all", showOptions: type !== "who" || game.locked || revealed, clue: revealed ? 99 : game.clue, img: game.s.q.img ?? null });
+  const q = present(game.s, { key: `local:${game.index}`, mode: "all", showOptions: type !== "who" || game.locked || revealed, gone: revealed ? [] : game.cut, clue: revealed ? 99 : game.clue, img: game.s.q.img ?? null });
   const lastTurn = game.index + 1 >= game.questions.length;
 
   const answer = (value: Answer) => {
@@ -208,8 +211,10 @@ export function LocalGame() {
     play(verdict.correct ? "right" : "wrong");
     const players = game.players.map((p, i) => (i === seat ? { ...p, score: p.score + delta, streak: verdict.correct ? p.streak + 1 : 0 } : p));
     setGame({ ...game, players, step: "reveal", mine: value, correct: verdict.correct, delta });
-    // Remember it for this crew, so it does not come up again next time.
-    void fetch("/api/seen", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ crew: crew.crew, ids: [game.s.q.id] }) }).catch(() => {});
+    // Remember it for this crew, so it does not come up again, and how it went, so the library learns.
+    const pick = typeof value === "number" ? game.s.options?.[value]?.en : typeof value === "boolean" ? String(value) : undefined;
+    const results = type === "say" || type === "order" ? [] : [{ id: game.s.q.id, correct: verdict.correct, pick }];
+    void fetch("/api/seen", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ crew: crew.crew, ids: [game.s.q.id], results }) }).catch(() => {});
   };
 
   const next = () => {
@@ -219,7 +224,7 @@ export function LocalGame() {
       return setStage("over");
     }
     const index = game.index + 1;
-    setGame({ ...game, index, step: "pass", s: stage(game.questions[index]), clue: 0, locked: false, mine: null, correct: false, delta: 0 });
+    setGame({ ...game, index, step: "pass", s: stage(game.questions[index]), clue: 0, locked: false, mine: null, correct: false, delta: 0, cut: [] });
   };
 
   const stamp: Stamp | null = revealed ? (game.correct ? "right" : type === "order" && game.delta > 0 ? "almost" : "wrong") : null;
@@ -272,6 +277,22 @@ export function LocalGame() {
               {player.streak > 1 && <span className="ms-3 font-sans text-base font-semibold opacity-80">{fill(t.inARow, { n: player.streak })}</span>}
             </p>
           )}
+          {game.step === "ask" && q.options && !game.cut.length && (
+            <button
+              type="button"
+              className="btn btn-royal btn-small"
+              disabled={player.fifty <= 0}
+              onClick={() => {
+                play("double");
+                const cut = fiftyFifty(game.s, []);
+                const players = game.players.map((p, i) => (i === seat ? { ...p, fifty: p.fifty - 1 } : p));
+                setGame({ ...game, players, cut });
+              }}
+            >
+              {t.fifty}
+              <span className="text-xs font-semibold opacity-75">{fill(t.fiftyLeft, { n: player.fifty })}</span>
+            </button>
+          )}
           {game.step === "ask" && type === "who" && !game.locked && game.clue < q.clueCount - 1 && (
             <button
               type="button"
@@ -305,6 +326,7 @@ export function LocalGame() {
             sol={revealed ? solve(game.s) : null}
             mine={game.mine}
             onAnswer={answer}
+            tableJudge={type === "say"}
             locked={game.locked}
             onLock={() => {
               play("double");

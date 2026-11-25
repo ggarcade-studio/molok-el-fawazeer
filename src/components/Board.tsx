@@ -61,7 +61,20 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
   const stampText = { right: t.right, wrong: t.wrong, none: t.timeUp, closest: t.closest, far: t.notClosest, almost: t.almost };
 
   let body: React.ReactNode;
-  if (q.type === "who") {
+  if (q.type === "say") {
+    // The show round: a word or a category, big, and what to do with it.
+    body = (
+      <>
+        <p className="qask">{TYPE_TEXT[lang].say.ask}</p>
+        <h2 className="qtext qtext-long" {...qattrs}>
+          {text}
+        </h2>
+        <p className="say-big" {...qattrs} data-say={q.kind}>
+          {sayQ(q.big)}
+        </p>
+      </>
+    );
+  } else if (q.type === "who") {
     const shown = sol?.clues ?? q.clues;
     body = (
       <>
@@ -160,7 +173,8 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
         </p>
       )}
 
-      {sol && (q.type !== "order" || sol.note) && (
+      {/* A sung line or three names have no answer to show: the stamp and the judge's call say it all. */}
+      {sol && (q.type !== "order" || sol.note) && !(q.type === "say" && q.kind !== "backwards") && (
         <div className="answer-band">
           {q.type !== "order" && (
             <>

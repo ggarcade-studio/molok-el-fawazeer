@@ -21,7 +21,9 @@ export interface Category {
 }
 export const CATEGORIES = categories as Category[];
 export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
-export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? null;
+/** The show round is a round of its own, not a topic in the library. */
+export const SHOW_CATEGORY: Category = { id: "x-show", group: "world", icon: "🎤", ar: "جولة الشو", en: "Show round" };
+export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? (id === SHOW_CATEGORY.id ? SHOW_CATEGORY : null);
 
 /**
  * The ways of asking:
@@ -30,8 +32,10 @@ export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id ===
  *  odd    find the odd one out        who    "who am I?", clues one at a time
  *  fill   complete the proverb/title  emoji  a title spelled in emoji
  *  pic    name what is in a photo
+ *  say    the show round: buzz, say it out loud, the host judges
+ *         (not in the library; made up fresh for each game)
  */
-export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic";
+export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic" | "say";
 export const QTYPES: QType[] = ["mc", "pic", "tf", "fill", "odd", "who", "num", "order", "emoji"];
 /** Types answered by picking one of four options. */
 export const OPTION_TYPES: QType[] = ["mc", "odd", "who", "fill", "emoji", "pic"];
@@ -55,8 +59,10 @@ export interface Question {
   clues?: Bi[];
   emoji?: string;
   img?: string;
-  /** Picture questions: what is in the photo (singer, city, flag…). */
+  /** Picture questions: what is in the photo (singer, city, flag…). Show round: backwards, song or three. */
   kind?: string;
+  /** Show round: the word or category shown big on the card. */
+  big?: Bi;
   src: { wiki: string; title: string; rev?: number }[];
   at?: string;
 }
@@ -98,6 +104,8 @@ export interface GameSettings {
   joker: boolean; // two doubles per player
   pick: boolean; // last place picks the next category
   wager: boolean; // secret bet on the last question
+  fifty: boolean; // one 50:50 per player per game
+  show: boolean; // a show round the host judges, in games of 20 questions or more
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -111,6 +119,8 @@ export const DEFAULT_SETTINGS: GameSettings = {
   joker: true,
   pick: true,
   wager: true,
+  fifty: true,
+  show: true,
 };
 export const SECOND_CHOICES = [15, 20, 30];
 export const TEAM_CHOICES = [0, 2, 3, 4];
@@ -151,6 +161,9 @@ export interface PublicQuestion {
   fx: "zoom" | "blur" | null;
   /** Show the picture whole (a flag), not cropped to fill the frame. */
   whole: boolean;
+  /** Show round: what kind of prompt, and the word or category shown big. */
+  kind: string | null;
+  big: Bi | null;
   unit: Bi | null;
   /** Points on offer right now. */
   points: number;
@@ -215,6 +228,8 @@ export interface RoomView {
   span: number;
   /** Buzzer games: who is answering now, and until when. */
   buzz: { by: string; until: number } | null;
+  /** A tie at the top: the players playing it off. */
+  tiebreak: string[] | null;
   nextAt: number;
   hold: boolean;
   now: number;
@@ -229,6 +244,11 @@ export interface RoomView {
     jokers: number;
     bet: number | null;
     maxBet: number;
+    /** 50:50s left, and the options this one removed for you. */
+    fifty: number;
+    cut: number[];
+    /** The show round's judge (the host) sees the answer to judge by, if there is one. */
+    judge: { key: Bi | null } | null;
   };
 }
 

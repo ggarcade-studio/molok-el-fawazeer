@@ -43,6 +43,32 @@ function make(cat: string, type: (typeof TYPES)[number], d: 1 | 2 | 3, n: number
 const questions: Question[] = [];
 for (const cat of FIXTURE_CATS) for (const type of TYPES) for (const d of [1, 2, 3] as const) for (const n of [0, 1]) questions.push(make(cat, type, d, n));
 
+// Well-known names for the show round to write backwards (it uses easy picture questions).
+for (const [ar, en] of [
+  ["عمرو دياب", "Amr Diab"],
+  ["محمد صلاح", "Mohamed Salah"],
+  ["الإسكندرية", "Alexandria"],
+  ["المغرب", "Morocco"],
+]) {
+  const id = `fx-name-${en.toLowerCase().replace(/ /g, "-")}`;
+  questions.push({
+    id,
+    cat: "w-science",
+    d: 1,
+    type: "pic",
+    kind: "singer",
+    q: { ar: "مين ده؟ ع", en: "Who is this?" },
+    img: `https://upload.wikimedia.org/secret-name-${id}.jpg`,
+    a: { ar, en },
+    x: [
+      { ar: `غلط أ ${id}`, en: `Wrong A ${id}` },
+      { ar: `غلط ب ${id}`, en: `Wrong B ${id}` },
+      { ar: `غلط ج ${id}`, en: `Wrong C ${id}` },
+    ],
+    src: [{ wiki: "wd", title: "Q1" }],
+  });
+}
+
 const file = path.join(dir, "library.json");
 writeFileSync(file, JSON.stringify({ count: questions.length, questions }));
 
