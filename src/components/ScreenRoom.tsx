@@ -14,7 +14,7 @@ import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
 import { Avatar, Confetti, FloatingReactions, NextIn, Standings, useWakeLock } from "./Parts";
 import { useLang } from "./Providers";
-import { Invite } from "./ShareQr";
+import { Invite, MiniInvite } from "./ShareQr";
 import { Brand, LangSwitch, QuestionLangToggle, SoundToggle } from "./TopBar";
 import { useRoom, type Seat } from "./useRoom";
 
@@ -164,6 +164,7 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
       <h2 className="display text-2xl">{t.standingsTitle}</h2>
       {teams && <Standings rows={teams} compact />}
       <Standings rows={players} compact />
+      <MiniInvite code={code} />
     </aside>
   );
 

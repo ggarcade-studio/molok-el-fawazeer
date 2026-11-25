@@ -1,0 +1,1762 @@
+{
+  "pack": "a-life-2",
+  "about": "Arabic literature and writers, the Arabic language and script, Arab Nobel winners, golden-age scholars, institutions and Arab brands.",
+  "questions": [
+    {
+      "id": "a-life-2-001",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الثلاثية القاهرية لنجيب محفوظ بتبدأ بأنهي رواية؟",
+        "en": "Which novel opens Naguib Mahfouz's Cairo Trilogy?"
+      },
+      "a": {
+        "ar": "بين القصرين",
+        "en": "Palace Walk"
+      },
+      "x": [
+        {
+          "ar": "زقاق المدق",
+          "en": "Midaq Alley"
+        },
+        {
+          "ar": "اللص والكلاب",
+          "en": "The Thief and the Dogs"
+        },
+        {
+          "ar": "أولاد حارتنا",
+          "en": "Children of the Alley"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Trilogy",
+          "ev": [
+            "Palace Walk",
+            "Palace of Desire",
+            "Sugar Street"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-002",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي اتلقّب بـ«أمير الشعراء»؟",
+        "en": "Which poet was nicknamed the \"Prince of Poets\"?"
+      },
+      "a": {
+        "ar": "أحمد شوقي",
+        "en": "Ahmed Shawqi"
+      },
+      "x": [
+        {
+          "ar": "حافظ إبراهيم",
+          "en": "Hafez Ibrahim"
+        },
+        {
+          "ar": "نزار قباني",
+          "en": "Nizar Qabbani"
+        },
+        {
+          "ar": "صلاح جاهين",
+          "en": "Salah Jahin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Shawqi",
+          "ev": [
+            "Prince of Poets",
+            "Shawqi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-003",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الشاعر اللي بيتقال عليه شاعر فلسطين الوطني؟",
+        "en": "Which poet is regarded as the national poet of Palestine?"
+      },
+      "a": {
+        "ar": "محمود درويش",
+        "en": "Mahmoud Darwish"
+      },
+      "x": [
+        {
+          "ar": "نزار قباني",
+          "en": "Nizar Qabbani"
+        },
+        {
+          "ar": "أحمد مطر",
+          "en": "Ahmed Matar"
+        },
+        {
+          "ar": "أدونيس",
+          "en": "Adonis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahmoud Darwish",
+          "ev": [
+            "Mahmoud Darwish",
+            "national poet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-004",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في «ألف ليلة وليلة»، مين اللي بتحكي حكاية كل ليلة عشان الملك ما يقتلهاش؟",
+        "en": "In One Thousand and One Nights, who tells a story each night to avoid being executed?"
+      },
+      "a": {
+        "ar": "شهرزاد",
+        "en": "Scheherazade"
+      },
+      "x": [
+        {
+          "ar": "زبيدة",
+          "en": "Zubaida"
+        },
+        {
+          "ar": "مرجانة",
+          "en": "Morgiana"
+        },
+        {
+          "ar": "بدور",
+          "en": "Budur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "One Thousand and One Nights",
+          "ev": [
+            "Scheherazade",
+            "execution",
+            "stories"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-005",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "جحا شخصية فكاهية معروفة في التراث العربي. اسمه إيه في تركيا؟",
+        "en": "Juha is a comic folk figure in Arab tradition. What is he called in Turkey?"
+      },
+      "a": {
+        "ar": "نصر الدين خوجة",
+        "en": "Nasreddin"
+      },
+      "x": [
+        {
+          "ar": "كراكوز",
+          "en": "Karagöz"
+        },
+        {
+          "ar": "دده قورقود",
+          "en": "Dede Korkut"
+        },
+        {
+          "ar": "كيلوغلان",
+          "en": "Keloğlan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nasreddin",
+          "ev": [
+            "Nasreddin",
+            "Turkish",
+            "joke teller",
+            "Juha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-006",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نوع من الخط العربي بيتنسب لمدينة الكوفة؟",
+        "en": "Which Arabic calligraphy style is named after the city of Kufa?"
+      },
+      "a": {
+        "ar": "الخط الكوفي",
+        "en": "Kufic"
+      },
+      "x": [
+        {
+          "ar": "خط النسخ",
+          "en": "Naskh"
+        },
+        {
+          "ar": "خط الثلث",
+          "en": "Thuluth"
+        },
+        {
+          "ar": "الخط الديواني",
+          "en": "Diwani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kufic",
+          "ev": [
+            "Kufa",
+            "Kufic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-007",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الأرقام 0 لـ 9 اللي بنستخدمها في العالم أصلها بدأ من أنهي بلد؟",
+        "en": "The digits 0 to 9 used worldwide first developed in which country?"
+      },
+      "a": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "x": [
+        {
+          "ar": "اليونان",
+          "en": "Greece"
+        },
+        {
+          "ar": "مصر",
+          "en": "Egypt"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        }
+      ],
+      "note": {
+        "ar": "اتعرفت في أوروبا من العرب، عشان كده اسمها «أرقام عربية».",
+        "en": "They reached Europe through the Arabs, hence the name \"Arabic numerals\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic numerals",
+          "ev": [
+            "India",
+            "Hindu–Arabic numeral system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-008",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنور السادات خد جايزة نوبل في أنهي مجال سنة 1978؟",
+        "en": "In which field did Anwar Sadat win a Nobel Prize in 1978?"
+      },
+      "a": {
+        "ar": "السلام",
+        "en": "Peace"
+      },
+      "x": [
+        {
+          "ar": "الأدب",
+          "en": "Literature"
+        },
+        {
+          "ar": "الكيمياء",
+          "en": "Chemistry"
+        },
+        {
+          "ar": "الطب",
+          "en": "Medicine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Anwar Sadat",
+          "ev": [
+            "1978",
+            "Nobel Peace Prize"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-009",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «الخوارزميات» (Algorithm) مأخوذة من اسم أنهي عالم؟",
+        "en": "The word \"algorithm\" comes from the name of which scholar?"
+      },
+      "a": {
+        "ar": "الخوارزمي",
+        "en": "Al-Khwarizmi"
+      },
+      "x": [
+        {
+          "ar": "ابن سينا",
+          "en": "Ibn Sina"
+        },
+        {
+          "ar": "ابن الهيثم",
+          "en": "Ibn al-Haytham"
+        },
+        {
+          "ar": "الرازي",
+          "en": "Al-Razi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad ibn Musa al-Khwarizmi",
+          "ev": [
+            "Al-Khwarizmi",
+            "algorithm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-010",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كتاب «القانون في الطب» ألّفه مين؟",
+        "en": "Who wrote \"The Canon of Medicine\"?"
+      },
+      "a": {
+        "ar": "ابن سينا",
+        "en": "Ibn Sina"
+      },
+      "x": [
+        {
+          "ar": "ابن النفيس",
+          "en": "Ibn al-Nafis"
+        },
+        {
+          "ar": "ابن رشد",
+          "en": "Ibn Rushd"
+        },
+        {
+          "ar": "الرازي",
+          "en": "Al-Razi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Avicenna",
+          "ev": [
+            "Ibn Sina",
+            "Canon of Medicine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-011",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ابن الهيثم اتعرف بإنه من مؤسسي أنهي علم؟",
+        "en": "Ibn al-Haytham is known as a pioneer of which science?"
+      },
+      "a": {
+        "ar": "البصريات",
+        "en": "Optics"
+      },
+      "x": [
+        {
+          "ar": "الفلك",
+          "en": "Astronomy"
+        },
+        {
+          "ar": "الجبر",
+          "en": "Algebra"
+        },
+        {
+          "ar": "الكيمياء",
+          "en": "Chemistry"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn al-Haytham",
+          "ev": [
+            "Book of Optics",
+            "optics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-012",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أوبرا فيردي «عايدة» اتعرضت لأول مرة سنة 1871 في أنهي مدينة؟",
+        "en": "Verdi's opera \"Aida\" premiered in 1871 in which city?"
+      },
+      "a": {
+        "ar": "القاهرة",
+        "en": "Cairo"
+      },
+      "x": [
+        {
+          "ar": "ميلانو",
+          "en": "Milan"
+        },
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "فيينا",
+          "en": "Vienna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aida",
+          "ev": [
+            "Cairo",
+            "1871",
+            "Khedivial Opera House"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-013",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "قناة MBC اتأسست سنة 1991 في أنهي مدينة؟",
+        "en": "The TV network MBC was launched in 1991 in which city?"
+      },
+      "a": {
+        "ar": "لندن",
+        "en": "London"
+      },
+      "x": [
+        {
+          "ar": "دبي",
+          "en": "Dubai"
+        },
+        {
+          "ar": "الرياض",
+          "en": "Riyadh"
+        },
+        {
+          "ar": "بيروت",
+          "en": "Beirut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "MBC Group",
+          "ev": [
+            "1991",
+            "London"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-014",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كتاب «الرحلة» المشهور كتبه أنهي رحّالة؟",
+        "en": "Which traveller wrote the famous travel book \"Rihla\"?"
+      },
+      "a": {
+        "ar": "ابن بطوطة",
+        "en": "Ibn Battuta"
+      },
+      "x": [
+        {
+          "ar": "ابن جبير",
+          "en": "Ibn Jubayr"
+        },
+        {
+          "ar": "ابن خلدون",
+          "en": "Ibn Khaldun"
+        },
+        {
+          "ar": "المسعودي",
+          "en": "Al-Masudi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn Battuta",
+          "ev": [
+            "Rihla",
+            "Ibn Battuta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-016",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المتنبي عاش في أنهي قرن ميلادي؟",
+        "en": "In which century (AD) did the poet Al-Mutanabbi live?"
+      },
+      "a": {
+        "ar": "القرن العاشر",
+        "en": "10th century"
+      },
+      "x": [
+        {
+          "ar": "القرن السادس",
+          "en": "6th century"
+        },
+        {
+          "ar": "القرن الخامس عشر",
+          "en": "15th century"
+        },
+        {
+          "ar": "القرن التاسع عشر",
+          "en": "19th century"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Mutanabbi",
+          "ev": [
+            "10th century",
+            "965"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-017",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مقر شركة طيران الإمارات في أنهي مدينة؟",
+        "en": "Emirates airline is headquartered in which city?"
+      },
+      "a": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "x": [
+        {
+          "ar": "أبو ظبي",
+          "en": "Abu Dhabi"
+        },
+        {
+          "ar": "الدوحة",
+          "en": "Doha"
+        },
+        {
+          "ar": "الرياض",
+          "en": "Riyadh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Emirates (airline)",
+          "ev": [
+            "Dubai",
+            "headquarters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-018",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "توفيق الحكيم اشتهر بكتابة إيه؟",
+        "en": "Tawfiq al-Hakim was best known for writing what?"
+      },
+      "a": {
+        "ar": "المسرحيات",
+        "en": "Plays"
+      },
+      "x": [
+        {
+          "ar": "الشعر",
+          "en": "Poetry"
+        },
+        {
+          "ar": "الأغاني",
+          "en": "Song lyrics"
+        },
+        {
+          "ar": "القواميس",
+          "en": "Dictionaries"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tawfiq al-Hakim",
+          "ev": [
+            "plays",
+            "Tawfiq al-Hakim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-019",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "اللغة العربية بتتكتب من اليمين لليسار.",
+        "en": "Arabic is written from right to left."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic alphabet",
+          "ev": [
+            "right-to-left",
+            "Arabic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-020",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "ابن سينا اتعرف في أوروبا باسم «أفيسينا».",
+        "en": "Ibn Sina became known in Europe as Avicenna."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Avicenna",
+          "ev": [
+            "Avicenna",
+            "Latinized"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-021",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مقر شركة أرامكو السعودية الرئيسي في الظهران.",
+        "en": "Saudi Aramco's headquarters are in Dhahran."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saudi Aramco",
+          "ev": [
+            "is headquartered in Dhahran",
+            "national oil company"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-022",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "ابن بطوطة اتولد في القاهرة.",
+        "en": "Ibn Battuta was born in Cairo."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولد في طنجة بالمغرب.",
+        "en": "He was born in Tangier, Morocco."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn Battuta",
+          "ev": [
+            "Tangier",
+            "born"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-023",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "جبران خليل جبران كتب «النبي» بالعربي في الأول.",
+        "en": "Gibran Khalil Gibran first wrote \"The Prophet\" in Arabic."
+      },
+      "a": false,
+      "note": {
+        "ar": "الكتاب اتكتب بالإنجليزي واتنشر سنة 1923.",
+        "en": "It was written in English and published in 1923."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Prophet (book)",
+          "ev": [
+            "English",
+            "1923"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-024",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مقر قناة الجزيرة الرئيسي في دبي.",
+        "en": "Al Jazeera's main headquarters are in Dubai."
+      },
+      "a": false,
+      "note": {
+        "ar": "مقرها في الدوحة، قطر.",
+        "en": "It is based in Doha, Qatar."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Jazeera",
+          "ev": [
+            "headquartered",
+            "Doha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-025",
+      "cat": "a-life",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "حروف الأبجدية العربية كام حرف؟",
+        "en": "How many letters are there in the Arabic alphabet?"
+      },
+      "a": 28,
+      "unit": {
+        "ar": "حرف",
+        "en": "letters"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic alphabet",
+          "ev": [
+            "28 letters",
+            "Arabic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-026",
+      "cat": "a-life",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "مكتبة الإسكندرية الجديدة اتفتحت في سنة كام؟",
+        "en": "In which year did the new Bibliotheca Alexandrina open?"
+      },
+      "a": 2002,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bibliotheca Alexandrina",
+          "ev": [
+            "opened in October 2002",
+            "Alexandria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-027",
+      "cat": "a-life",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "طيران الإمارات اتأسست سنة كام؟",
+        "en": "In which year was Emirates airline founded?"
+      },
+      "a": 1985,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Emirates (airline)",
+          "ev": [
+            "1985",
+            "founded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-028",
+      "cat": "a-life",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "قناة الجزيرة بدأت بثها سنة كام؟",
+        "en": "In which year did Al Jazeera begin broadcasting?"
+      },
+      "a": 1996,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Jazeera",
+          "ev": [
+            "1 November 1996",
+            "launched"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-029",
+      "cat": "a-life",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأدباء دول حسب سنة الميلاد، من الأقدم للأحدث.",
+        "en": "Put these writers in order of birth year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "أحمد شوقي",
+          "en": "Ahmed Shawqi",
+          "v": "1868"
+        },
+        {
+          "ar": "طه حسين",
+          "en": "Taha Hussein",
+          "v": "1889"
+        },
+        {
+          "ar": "نزار قباني",
+          "en": "Nizar Qabbani",
+          "v": "1923"
+        },
+        {
+          "ar": "محمود درويش",
+          "en": "Mahmoud Darwish",
+          "v": "1941"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Shawqi",
+          "ev": [
+            "1868",
+            "Shawqi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taha Hussein",
+          "ev": [
+            "1889",
+            "Taha Hussein"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nizar Qabbani",
+          "ev": [
+            "1923",
+            "Qabbani"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud Darwish",
+          "ev": [
+            "1941",
+            "Darwish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-030",
+      "cat": "a-life",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفايزين بجايزة نوبل دول حسب سنة الفوز، من الأقدم للأحدث.",
+        "en": "Put these Nobel winners in order of the year they won, earliest first."
+      },
+      "items": [
+        {
+          "ar": "أنور السادات",
+          "en": "Anwar Sadat",
+          "v": "1978"
+        },
+        {
+          "ar": "نجيب محفوظ",
+          "en": "Naguib Mahfouz",
+          "v": "1988"
+        },
+        {
+          "ar": "أحمد زويل",
+          "en": "Ahmed Zewail",
+          "v": "1999"
+        },
+        {
+          "ar": "محمد البرادعي",
+          "en": "Mohamed ElBaradei",
+          "v": "2005"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Anwar Sadat",
+          "ev": [
+            "1978",
+            "Nobel Peace Prize"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Naguib Mahfouz",
+          "ev": [
+            "1988",
+            "Nobel Prize in Literature"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Zewail",
+          "ev": [
+            "1999",
+            "Nobel Prize in Chemistry"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed ElBaradei",
+          "ev": [
+            "2005",
+            "Nobel Peace Prize"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-031",
+      "cat": "a-life",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الشخصيات دي حسب سنة الميلاد، من الأقدم للأحدث.",
+        "en": "Put these scholars in order of birth year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الخوارزمي",
+          "en": "Al-Khwarizmi",
+          "v": "780"
+        },
+        {
+          "ar": "ابن سينا",
+          "en": "Ibn Sina",
+          "v": "980"
+        },
+        {
+          "ar": "ابن بطوطة",
+          "en": "Ibn Battuta",
+          "v": "1304"
+        },
+        {
+          "ar": "ابن خلدون",
+          "en": "Ibn Khaldun",
+          "v": "1332"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad ibn Musa al-Khwarizmi",
+          "ev": [
+            "780",
+            "Khwarizmi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Avicenna",
+          "ev": [
+            "980",
+            "Avicenna"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ibn Battuta",
+          "ev": [
+            "1304",
+            "Ibn Battuta"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ibn Khaldun",
+          "ev": [
+            "1332",
+            "Ibn Khaldun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-032",
+      "cat": "a-life",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مصري؟",
+        "en": "Which of these writers is not Egyptian?"
+      },
+      "a": {
+        "ar": "نزار قباني",
+        "en": "Nizar Qabbani"
+      },
+      "x": [
+        {
+          "ar": "توفيق الحكيم",
+          "en": "Tawfiq al-Hakim"
+        },
+        {
+          "ar": "طه حسين",
+          "en": "Taha Hussein"
+        },
+        {
+          "ar": "يوسف إدريس",
+          "en": "Yusuf Idris"
+        }
+      ],
+      "why": {
+        "ar": "نزار قباني سوري، والباقيين مصريين.",
+        "en": "Qabbani was Syrian; the others were Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nizar Qabbani",
+          "ev": [
+            "Syrian",
+            "Qabbani"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tawfiq al-Hakim",
+          "ev": [
+            "Egyptian",
+            "Tawfiq al-Hakim"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taha Hussein",
+          "ev": [
+            "Egyptian",
+            "Taha Hussein"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yusuf Idris",
+          "ev": [
+            "Egyptian",
+            "Idris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-033",
+      "cat": "a-life",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مخدش جايزة نوبل للسلام؟",
+        "en": "Which of these did not win the Nobel Peace Prize?"
+      },
+      "a": {
+        "ar": "أحمد زويل",
+        "en": "Ahmed Zewail"
+      },
+      "x": [
+        {
+          "ar": "محمد البرادعي",
+          "en": "Mohamed ElBaradei"
+        },
+        {
+          "ar": "توكل كرمان",
+          "en": "Tawakkol Karman"
+        },
+        {
+          "ar": "ملالا يوسفزاي",
+          "en": "Malala Yousafzai"
+        }
+      ],
+      "why": {
+        "ar": "زويل خد نوبل في الكيمياء.",
+        "en": "Zewail won the Nobel Prize in Chemistry."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Zewail",
+          "ev": [
+            "Chemistry",
+            "1999"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed ElBaradei",
+          "ev": [
+            "Nobel Peace Prize",
+            "2005"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tawakkol Karman",
+          "ev": [
+            "Nobel Peace Prize",
+            "2011"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Malala Yousafzai",
+          "ev": [
+            "Nobel Peace Prize",
+            "2014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-034",
+      "cat": "a-life",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش شركة طيران إماراتية؟",
+        "en": "Which of these is not a United Arab Emirates airline?"
+      },
+      "a": {
+        "ar": "الخطوط القطرية",
+        "en": "Qatar Airways"
+      },
+      "x": [
+        {
+          "ar": "الاتحاد للطيران",
+          "en": "Etihad Airways"
+        },
+        {
+          "ar": "فلاي دبي",
+          "en": "flydubai"
+        },
+        {
+          "ar": "العربية للطيران",
+          "en": "Air Arabia"
+        }
+      ],
+      "why": {
+        "ar": "الخطوط القطرية قطرية، والباقي إماراتي.",
+        "en": "Qatar Airways is Qatari; the rest are Emirati."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Qatar Airways",
+          "ev": [
+            "Qatar",
+            "Doha"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Etihad Airways",
+          "ev": [
+            "United Arab Emirates",
+            "Abu Dhabi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Flydubai",
+          "ev": [
+            "Dubai",
+            "United Arab Emirates"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Air Arabia",
+          "ev": [
+            "Sharjah",
+            "United Arab Emirates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-035",
+      "cat": "a-life",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش كلمة إنجليزية أصلها عربي؟",
+        "en": "Which of these English words does not come from Arabic?"
+      },
+      "a": {
+        "ar": "Tomato",
+        "en": "Tomato"
+      },
+      "x": [
+        {
+          "ar": "Algebra",
+          "en": "Algebra"
+        },
+        {
+          "ar": "Alcohol",
+          "en": "Alcohol"
+        },
+        {
+          "ar": "Sugar",
+          "en": "Sugar"
+        }
+      ],
+      "why": {
+        "ar": "Tomato جاية من لغة الناهواتل في المكسيك.",
+        "en": "\"Tomato\" comes from Nahuatl in Mexico."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tomato",
+          "ev": [
+            "Nahuatl",
+            "tomato"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Algebra",
+          "ev": [
+            "Arabic",
+            "al-jabr"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alcohol (drug)",
+          "ev": [
+            "al-kuhul",
+            "Arabic"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sugar",
+          "ev": [
+            "Arabic",
+            "sukkar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-036",
+      "cat": "a-life",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في تونس سنة 1332.",
+          "en": "I was born in Tunis in 1332."
+        },
+        {
+          "ar": "أنا عالم عربي من شمال أفريقيا، ومؤرخ وفيلسوف.",
+          "en": "I was an Arab scholar from North Africa, a historian and philosopher."
+        },
+        {
+          "ar": "كتبت كتاب «المقدمة».",
+          "en": "I wrote a book called the \"Muqaddimah\"."
+        },
+        {
+          "ar": "اتوفيت في القاهرة سنة 1406 وأنا عالم اجتماع ومؤرخ.",
+          "en": "I died in Cairo in 1406, a historian and sociologist."
+        }
+      ],
+      "a": {
+        "ar": "ابن خلدون",
+        "en": "Ibn Khaldun"
+      },
+      "x": [
+        {
+          "ar": "ابن بطوطة",
+          "en": "Ibn Battuta"
+        },
+        {
+          "ar": "المقريزي",
+          "en": "Al-Maqrizi"
+        },
+        {
+          "ar": "ابن رشد",
+          "en": "Ibn Rushd"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn Khaldun",
+          "ev": [
+            "1332",
+            "Tunis",
+            "1406",
+            "Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ibn Khaldun",
+          "ev": [
+            "scholar",
+            "historian",
+            "philosopher",
+            "sociologist"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ibn Khaldun",
+          "ev": [
+            "best known book",
+            "Muqaddimah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-037",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بشرّي في لبنان سنة 1883.",
+          "en": "I was born in Bsharri, Lebanon, in 1883."
+        },
+        {
+          "ar": "عشت في أمريكا واتوفيت في نيويورك سنة 1931.",
+          "en": "I lived in America and died in New York in 1931."
+        },
+        {
+          "ar": "كنت كاتب وشاعر ورسام.",
+          "en": "I was a writer, a poet and a painter."
+        },
+        {
+          "ar": "أشهر كتبي «النبي».",
+          "en": "My best-known book is \"The Prophet\"."
+        }
+      ],
+      "a": {
+        "ar": "جبران خليل جبران",
+        "en": "Gibran Khalil Gibran"
+      },
+      "x": [
+        {
+          "ar": "ميخائيل نعيمة",
+          "en": "Mikhail Naimy"
+        },
+        {
+          "ar": "أمين الريحاني",
+          "en": "Ameen Rihani"
+        },
+        {
+          "ar": "إيليا أبو ماضي",
+          "en": "Elia Abu Madi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kahlil Gibran",
+          "ev": [
+            "1883",
+            "Bsharri",
+            "1931",
+            "New York City"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kahlil Gibran",
+          "ev": [
+            "writer",
+            "poet",
+            "visual artist"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kahlil Gibran",
+          "ev": [
+            "best known",
+            "The Prophet",
+            "1923"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-038",
+      "cat": "a-life",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتأسست في القاهرة في عصر الفاطميين.",
+          "en": "I was founded in Cairo under the Fatimids."
+        },
+        {
+          "ar": "بقالي أكتر من ألف سنة.",
+          "en": "I am more than a thousand years old."
+        },
+        {
+          "ar": "بدرّس العلوم الإسلامية واللغة العربية.",
+          "en": "I teach Islamic sciences and the Arabic language."
+        },
+        {
+          "ar": "أنا جامع وجامعة في قلب القاهرة القديمة.",
+          "en": "I am both a mosque and a university in the heart of old Cairo."
+        }
+      ],
+      "a": {
+        "ar": "الأزهر",
+        "en": "Al-Azhar"
+      },
+      "x": [
+        {
+          "ar": "جامعة القاهرة",
+          "en": "Cairo University"
+        },
+        {
+          "ar": "جامع عمرو بن العاص",
+          "en": "Mosque of Amr ibn al-As"
+        },
+        {
+          "ar": "جامع القرويين",
+          "en": "Al-Qarawiyyin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Azhar University",
+          "ev": [
+            "Fatimid",
+            "Cairo",
+            "Al-Azhar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-039",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتفتحت رسمي سنة 2002.",
+          "en": "I officially opened in 2002."
+        },
+        {
+          "ar": "الفكرة إني أرجع من جديد بدأت سنة 1974.",
+          "en": "The idea of reviving me dates back to 1974."
+        },
+        {
+          "ar": "واقفة على ساحل البحر المتوسط.",
+          "en": "I stand on the Mediterranean coast."
+        },
+        {
+          "ar": "اتبنيت جنب المكان اللي كانت فيه مكتبة قديمة مشهورة.",
+          "en": "I was built close to where a famous ancient library once stood."
+        }
+      ],
+      "a": {
+        "ar": "مكتبة الإسكندرية",
+        "en": "Bibliotheca Alexandrina"
+      },
+      "x": [
+        {
+          "ar": "دار الكتب المصرية",
+          "en": "Egyptian National Library"
+        },
+        {
+          "ar": "مكتبة القاهرة الكبرى",
+          "en": "Greater Cairo Library"
+        },
+        {
+          "ar": "مكتبة الأزهر",
+          "en": "Al-Azhar Library"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bibliotheca Alexandrina",
+          "ev": [
+            "Mediterranean",
+            "October 2002"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bibliotheca Alexandrina",
+          "ev": [
+            "reviving the library",
+            "1974",
+            "ancient library once stood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-040",
+      "cat": "a-life",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل عنوان الرواية: «موسم الهجرة إلى ___»",
+        "en": "Finish the novel's title: \"Season of Migration to the ___\""
+      },
+      "a": {
+        "ar": "الشمال",
+        "en": "North"
+      },
+      "x": [
+        {
+          "ar": "الجنوب",
+          "en": "South"
+        },
+        {
+          "ar": "الشرق",
+          "en": "East"
+        },
+        {
+          "ar": "الغرب",
+          "en": "West"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Season of Migration to the North",
+          "ev": [
+            "Season of Migration to the North",
+            "Tayeb Salih"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-042",
+      "cat": "a-life",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل عنوان كتاب الخوارزمي: «الكتاب المختصر في حساب الجبر و___»",
+        "en": "Finish the title of Al-Khwarizmi's book: \"...by Completion and ___\""
+      },
+      "a": {
+        "ar": "المقابلة",
+        "en": "Balancing"
+      },
+      "x": [
+        {
+          "ar": "القسمة",
+          "en": "Division"
+        },
+        {
+          "ar": "الهندسة",
+          "en": "Geometry"
+        },
+        {
+          "ar": "الطرح",
+          "en": "Subtraction"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Compendious Book on Calculation by Completion and Balancing",
+          "ev": [
+            "Completion and Balancing",
+            "Khwarizmi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-043",
+      "cat": "a-life",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🧞🪔",
+      "q": {
+        "ar": "حكاية إيه دي؟",
+        "en": "Which tale is this?"
+      },
+      "a": {
+        "ar": "علاء الدين",
+        "en": "Aladdin"
+      },
+      "x": [
+        {
+          "ar": "علي بابا",
+          "en": "Ali Baba"
+        },
+        {
+          "ar": "السندباد",
+          "en": "Sinbad"
+        },
+        {
+          "ar": "جحا",
+          "en": "Juha"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aladdin",
+          "ev": [
+            "Aladdin",
+            "One Thousand and One Nights"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-2-044",
+      "cat": "a-life",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "⛵🐦🏝️",
+      "q": {
+        "ar": "بطل أنهي حكاية؟",
+        "en": "Whose tales are these?"
+      },
+      "a": {
+        "ar": "السندباد",
+        "en": "Sinbad"
+      },
+      "x": [
+        {
+          "ar": "علاء الدين",
+          "en": "Aladdin"
+        },
+        {
+          "ar": "علي بابا",
+          "en": "Ali Baba"
+        },
+        {
+          "ar": "شهريار",
+          "en": "Shahryar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sinbad the Sailor",
+          "ev": [
+            "Sinbad",
+            "voyages",
+            "roc"
+          ]
+        }
+      ]
+    }
+  ]
+}

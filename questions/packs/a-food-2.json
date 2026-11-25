@@ -1,0 +1,1630 @@
+{
+  "pack": "a-food-2",
+  "about": "Food and drink of the Levant, the Gulf, the Maghreb, Yemen, Iraq and the wider Middle East: dishes, sweets, spices and drinks.",
+  "questions": [
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الكبة بتتعمل من لحمة مفرومة مع أنهي حبوب مجروشة؟",
+        "en": "Kibbeh is made of ground meat mixed with which cracked grain?"
+      },
+      "a": {
+        "ar": "برغل",
+        "en": "Bulgur"
+      },
+      "x": [
+        {
+          "ar": "عدس",
+          "en": "Lentils"
+        },
+        {
+          "ar": "ذرة",
+          "en": "Corn"
+        },
+        {
+          "ar": "شعير",
+          "en": "Barley"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kibbeh",
+          "ev": [
+            "spiced lean ground meat",
+            "bulgur wheat",
+            "kibbeh"
+          ]
+        }
+      ],
+      "id": "a-food-2-001",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الورق الأخضر الأساسي في سلطة التبولة اللبنانية؟",
+        "en": "Which herb is the main ingredient of the Lebanese salad tabbouleh?"
+      },
+      "a": {
+        "ar": "بقدونس",
+        "en": "Parsley"
+      },
+      "x": [
+        {
+          "ar": "كزبرة",
+          "en": "Coriander"
+        },
+        {
+          "ar": "ريحان",
+          "en": "Basil"
+        },
+        {
+          "ar": "شبت",
+          "en": "Dill"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tabbouleh",
+          "ev": [
+            "main ingredient parsley",
+            "bulgur",
+            "tabbouleh"
+          ]
+        }
+      ],
+      "id": "a-food-2-002",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اللي بيدّي الفتوش الشامي طعمه الحامض؟",
+        "en": "What gives the Levantine salad fattoush its sour taste?"
+      },
+      "a": {
+        "ar": "السماق",
+        "en": "Sumac"
+      },
+      "x": [
+        {
+          "ar": "الكمون",
+          "en": "Cumin"
+        },
+        {
+          "ar": "الكركم",
+          "en": "Turmeric"
+        },
+        {
+          "ar": "الحبهان",
+          "en": "Cardamom"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fattoush",
+          "ev": [
+            "sumac",
+            "sour taste",
+            "fattoush"
+          ]
+        }
+      ],
+      "id": "a-food-2-003",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المنسف، لحمة ضاني في صلصة لبن، هو الأكلة الوطنية لأنهي بلد؟",
+        "en": "Mansaf, lamb in a yogurt sauce, is the national dish of which country?"
+      },
+      "a": {
+        "ar": "الأردن",
+        "en": "Jordan"
+      },
+      "x": [
+        {
+          "ar": "لبنان",
+          "en": "Lebanon"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mansaf",
+          "ev": [
+            "mansaf",
+            "national dish of jordan",
+            "lamb"
+          ]
+        }
+      ],
+      "id": "a-food-2-004",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اسم المقلوبة الشامية معناه إيه بالظبط؟",
+        "en": "What does the name of the Levantine dish maqluba literally mean?"
+      },
+      "a": {
+        "ar": "مقلوبة على وشّها",
+        "en": "Upside down"
+      },
+      "x": [
+        {
+          "ar": "محشية",
+          "en": "Stuffed"
+        },
+        {
+          "ar": "مدفونة",
+          "en": "Buried"
+        },
+        {
+          "ar": "مشوية",
+          "en": "Grilled"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maqluba",
+          "ev": [
+            "maqluba",
+            "upside down",
+            "pilaf"
+          ]
+        }
+      ],
+      "id": "a-food-2-005",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الكنافة النابلسية اتسمّت على اسم أنهي مدينة؟",
+        "en": "Knafeh Nabulsieh is named after which city?"
+      },
+      "a": {
+        "ar": "نابلس",
+        "en": "Nablus"
+      },
+      "x": [
+        {
+          "ar": "حلب",
+          "en": "Aleppo"
+        },
+        {
+          "ar": "دمشق",
+          "en": "Damascus"
+        },
+        {
+          "ar": "بيروت",
+          "en": "Beirut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Knafeh",
+          "ev": [
+            "nabulseyeh",
+            "nablus",
+            "hence the name"
+          ]
+        }
+      ],
+      "id": "a-food-2-006",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الهريس عبارة عن قمح مجروش متطبخ مع إيه؟",
+        "en": "Harees is cracked wheat cooked together with what?"
+      },
+      "a": {
+        "ar": "لحمة وسمن",
+        "en": "Meat and butter"
+      },
+      "x": [
+        {
+          "ar": "عدس وبصل",
+          "en": "Lentils and onions"
+        },
+        {
+          "ar": "جمبري ورز",
+          "en": "Shrimp and rice"
+        },
+        {
+          "ar": "تمر ولبن",
+          "en": "Dates and milk"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Harees",
+          "ev": [
+            "harees",
+            "cracked wheat",
+            "meat",
+            "butter"
+          ]
+        }
+      ],
+      "id": "a-food-2-007",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الكسكسي بيتعمل من حبيبات بتتطبخ على البخار. من أنهي حاجة؟",
+        "en": "Couscous is made of steamed granules of what?"
+      },
+      "a": {
+        "ar": "السميد",
+        "en": "Semolina"
+      },
+      "x": [
+        {
+          "ar": "الرز",
+          "en": "Rice"
+        },
+        {
+          "ar": "الذرة",
+          "en": "Corn"
+        },
+        {
+          "ar": "العدس",
+          "en": "Lentils"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Couscous",
+          "ev": [
+            "steamed granules of rolled semolina",
+            "couscous"
+          ]
+        }
+      ],
+      "id": "a-food-2-008",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الطاجن المغربي اتسمّى على اسم إيه؟",
+        "en": "The Maghreb stew tagine is named after what?"
+      },
+      "a": {
+        "ar": "الإناء الفخار اللي بيتطبخ فيه",
+        "en": "The earthenware pot"
+      },
+      "x": [
+        {
+          "ar": "التوابل اللي فيه",
+          "en": "The spice mix in it"
+        },
+        {
+          "ar": "المدينة اللي طلع منها",
+          "en": "The city it came from"
+        },
+        {
+          "ar": "اليوم اللي بيتاكل فيه",
+          "en": "The day it is eaten"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tagine",
+          "ev": [
+            "earthenware pot",
+            "maghrebi",
+            "stew"
+          ]
+        }
+      ],
+      "id": "a-food-2-009",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "صلصة الهريسة الحارة بدأت في شبه جزيرة الوطن القبلي. دي في أنهي بلد؟",
+        "en": "Harissa chili paste began on the Cape Bon peninsula. In which country is that?"
+      },
+      "a": {
+        "ar": "تونس",
+        "en": "Tunisia"
+      },
+      "x": [
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        },
+        {
+          "ar": "الجزائر",
+          "en": "Algeria"
+        },
+        {
+          "ar": "ليبيا",
+          "en": "Libya"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Harissa",
+          "ev": [
+            "tunisian hot chili pepper paste",
+            "cape bon",
+            "birthplace of the condiment"
+          ]
+        }
+      ],
+      "id": "a-food-2-010",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "البسطيلة المغربية كانت بتتعمل زمان بلحم أنهي طير؟",
+        "en": "Moroccan pastilla was traditionally made with the meat of which bird?"
+      },
+      "a": {
+        "ar": "الحمام",
+        "en": "Pigeon (squab)"
+      },
+      "x": [
+        {
+          "ar": "البط",
+          "en": "Duck"
+        },
+        {
+          "ar": "السمّان",
+          "en": "Quail"
+        },
+        {
+          "ar": "الديك الرومي",
+          "en": "Turkey"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pastilla",
+          "ev": [
+            "pastilla",
+            "squab",
+            "pigeon"
+          ]
+        }
+      ],
+      "id": "a-food-2-011",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه هو المسمّن اللي بيتاكل في المغرب والجزائر؟",
+        "en": "What is msemen, eaten in Morocco and Algeria?"
+      },
+      "a": {
+        "ar": "عيش مفرود ومطبّق طبقات",
+        "en": "A flatbread folded in layers"
+      },
+      "x": [
+        {
+          "ar": "طاجن لحمة في إناء فخار",
+          "en": "A meat stew in a clay pot"
+        },
+        {
+          "ar": "شوربة حمص",
+          "en": "A chickpea soup"
+        },
+        {
+          "ar": "كيكة سميد",
+          "en": "A semolina cake"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Msemmen",
+          "ev": [
+            "flatbread",
+            "maghreb",
+            "multiple internal layers"
+          ]
+        }
+      ],
+      "id": "a-food-2-012",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الشكشوكة بيض بيتطبخ في صلصة من إيه؟",
+        "en": "Shakshuka (chakchouka) is eggs cooked in a sauce of what?"
+      },
+      "a": {
+        "ar": "طماطم وفلفل",
+        "en": "Tomatoes and peppers"
+      },
+      "x": [
+        {
+          "ar": "زبادي وخيار",
+          "en": "Yogurt and cucumber"
+        },
+        {
+          "ar": "طحينة وليمون",
+          "en": "Tahini and lemon"
+        },
+        {
+          "ar": "كريمة وعيش غراب",
+          "en": "Cream and mushrooms"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shakshouka",
+          "ev": [
+            "sauce of tomatoes",
+            "peppers",
+            "shakshouka"
+          ]
+        }
+      ],
+      "id": "a-food-2-013",
+      "cat": "a-food"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «مندي» جاية من كلمة عربية معناها إيه؟",
+        "en": "The name of the dish mandi comes from an Arabic word meaning what?"
+      },
+      "a": {
+        "ar": "ندى",
+        "en": "Dew"
+      },
+      "x": [
+        {
+          "ar": "نار",
+          "en": "Fire"
+        },
+        {
+          "ar": "رمل",
+          "en": "Sand"
+        },
+        {
+          "ar": "خيمة",
+          "en": "Tent"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mandi (food)",
+          "ev": [
+            "mandi",
+            "dew",
+            "moist"
+          ]
+        }
+      ],
+      "id": "a-food-2-014",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "السلتة هي الأكلة الوطنية لأنهي بلد؟",
+        "en": "Saltah is considered the national dish of which country?"
+      },
+      "a": {
+        "ar": "اليمن",
+        "en": "Yemen"
+      },
+      "x": [
+        {
+          "ar": "عُمان",
+          "en": "Oman"
+        },
+        {
+          "ar": "السعودية",
+          "en": "Saudi Arabia"
+        },
+        {
+          "ar": "السودان",
+          "en": "Sudan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saltah",
+          "ev": [
+            "saltah",
+            "national dish of yemen"
+          ]
+        }
+      ],
+      "id": "a-food-2-015",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المسكوف بيتقال عليه الأكلة الوطنية في العراق. هو إيه؟",
+        "en": "Masgouf is often called Iraq's national dish. What is it?"
+      },
+      "a": {
+        "ar": "سمك شبّوط متشوي",
+        "en": "Grilled carp"
+      },
+      "x": [
+        {
+          "ar": "خروف محشي",
+          "en": "Stuffed lamb"
+        },
+        {
+          "ar": "فراخ بالرز",
+          "en": "Chicken and rice"
+        },
+        {
+          "ar": "شوربة سمك",
+          "en": "Fish soup"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Masgouf",
+          "ev": [
+            "masgouf",
+            "grilled carp",
+            "national dish of iraq"
+          ]
+        }
+      ],
+      "id": "a-food-2-016",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "البقلاوة طبقات رفيعة من أنهي عجينة، بين المكسّرات والشربات؟",
+        "en": "Baklava is layers of which thin dough, with nuts and syrup?"
+      },
+      "a": {
+        "ar": "عجينة الفيلو",
+        "en": "Filo (phyllo)"
+      },
+      "x": [
+        {
+          "ar": "عجينة الشو",
+          "en": "Choux pastry"
+        },
+        {
+          "ar": "عجينة البريوش",
+          "en": "Brioche dough"
+        },
+        {
+          "ar": "عجينة البسكوت",
+          "en": "Shortcrust"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Baklava",
+          "ev": [
+            "baklava",
+            "phyllo",
+            "nut",
+            "syrup"
+          ]
+        }
+      ],
+      "id": "a-food-2-017",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الحشو التقليدي لكعك المعمول؟",
+        "en": "Which of these is a traditional filling for ma'amoul cookies?"
+      },
+      "a": {
+        "ar": "التمر",
+        "en": "Dates"
+      },
+      "x": [
+        {
+          "ar": "الشيكولاتة",
+          "en": "Chocolate"
+        },
+        {
+          "ar": "مربى الفراولة",
+          "en": "Strawberry jam"
+        },
+        {
+          "ar": "جوز الهند",
+          "en": "Coconut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ma'amoul",
+          "ev": [
+            "ma amoul",
+            "semolina",
+            "dates",
+            "pistachios"
+          ]
+        }
+      ],
+      "id": "a-food-2-018",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "القهوة العربية بتتعمل غالبًا بتوابل إيه؟",
+        "en": "Which spice is most often added to Arabic coffee?"
+      },
+      "a": {
+        "ar": "الحبهان",
+        "en": "Cardamom"
+      },
+      "x": [
+        {
+          "ar": "القرفة",
+          "en": "Cinnamon"
+        },
+        {
+          "ar": "جوزة الطيب",
+          "en": "Nutmeg"
+        },
+        {
+          "ar": "الزنجبيل",
+          "en": "Ginger"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic coffee",
+          "ev": [
+            "cardamom is an often added spice",
+            "arabic coffee"
+          ]
+        }
+      ],
+      "id": "a-food-2-019",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "القهوة العربية بتتعمل غالبًا في إبريق اسمه إيه؟",
+        "en": "In what traditional pot is Arabic coffee typically brewed?"
+      },
+      "a": {
+        "ar": "الدلّة",
+        "en": "Dallah"
+      },
+      "x": [
+        {
+          "ar": "السماور",
+          "en": "The samovar"
+        },
+        {
+          "ar": "إبريق الشاي",
+          "en": "The teapot"
+        },
+        {
+          "ar": "الطاجن",
+          "en": "The tagine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabic coffee",
+          "ev": [
+            "dallah",
+            "coffee pot",
+            "arabic coffee"
+          ]
+        }
+      ],
+      "id": "a-food-2-020",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الكبة بتتعتبر أكلة وطنية في لبنان وسوريا.",
+        "en": "Kibbeh is considered a national dish of Lebanon and Syria."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kibbeh",
+          "ev": [
+            "national dish of lebanon and syria",
+            "kibbeh"
+          ]
+        }
+      ],
+      "id": "a-food-2-021",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الكبسة بتتعتبر أكلة وطنية في كل دول مجلس التعاون الخليجي.",
+        "en": "Kabsa is commonly regarded as a national dish in all the Gulf Cooperation Council countries."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kabsa",
+          "ev": [
+            "national dish in all the countries of the gulf",
+            "kabsa"
+          ]
+        }
+      ],
+      "id": "a-food-2-022",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "في التبولة السورية واللبنانية، البرغل أكتر من البقدونس.",
+        "en": "In Syrian and Lebanese tabbouleh there is more bulgur than parsley."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيحطوا بقدونس أكتر من البرغل.",
+        "en": "They use more parsley than bulgur wheat."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tabbouleh",
+          "ev": [
+            "more parsley than bulgur",
+            "syrian",
+            "lebanese"
+          ]
+        }
+      ],
+      "id": "a-food-2-023",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الشاي بالنعناع المغربي بيتعمل بشاي أسود.",
+        "en": "Maghrebi mint tea is made with black tea."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيتعمل بشاي أخضر ونعناع وسكر.",
+        "en": "It is made with green tea, spearmint leaves and sugar."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maghrebi mint tea",
+          "ev": [
+            "gunpowder green tea",
+            "spearmint",
+            "sugar"
+          ]
+        }
+      ],
+      "id": "a-food-2-024",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المعمول بيتعمل عادة قبل عيد الفطر بكام يوم، وفي الفصح كمان.",
+        "en": "Ma'amoul is usually made a few days before Eid al-Fitr, and at Easter too."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ma'amoul",
+          "ev": [
+            "ma amoul",
+            "easter",
+            "eid al fitr"
+          ]
+        }
+      ],
+      "id": "a-food-2-025",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "القهوة التركي بتتعمل في كنكة وبتتصفّى بفلتر ورق.",
+        "en": "Turkish coffee is brewed in a cezve and strained through a paper filter."
+      },
+      "a": false,
+      "note": {
+        "ar": "بتتعمل من بن مطحون ناعم جدًا من غير تصفية.",
+        "en": "It uses very finely ground coffee and is not filtered."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Turkish coffee",
+          "ev": [
+            "cezve",
+            "very finely ground coffee",
+            "without filtering"
+          ]
+        }
+      ],
+      "id": "a-food-2-026",
+      "cat": "a-food"
+    },
+    {
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "أقدم ذكر للحمص في كتاب طبخ كان في القرن رقم كام؟",
+        "en": "The earliest mention of hummus, in a cookbook, dates from which century? (Type the number.)"
+      },
+      "a": 13,
+      "unit": {
+        "ar": "قرن",
+        "en": "century"
+      },
+      "note": {
+        "ar": "الكتاب منسوب للمؤرخ ابن العديم من حلب.",
+        "en": "The book is attributed to the historian Ibn al-Adim of Aleppo."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hummus",
+          "ev": [
+            "earliest mention of hummus",
+            "13th century",
+            "ibn al adim"
+          ]
+        }
+      ],
+      "id": "a-food-2-027",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "في أنهي سنة ضافت اليونسكو الهريسة التونسية لقوايم التراث غير المادي؟",
+        "en": "In which year did UNESCO add harissa to its intangible cultural heritage lists?"
+      },
+      "a": 2022,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Harissa",
+          "ev": [
+            "december 1 2022",
+            "unesco",
+            "harissa"
+          ]
+        }
+      ],
+      "id": "a-food-2-028",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي حاجة من دول مش مشروب؟",
+        "en": "Which of these is not a drink?"
+      },
+      "a": {
+        "ar": "التبولة",
+        "en": "Tabbouleh"
+      },
+      "x": [
+        {
+          "ar": "القهوة العربية",
+          "en": "Arabic coffee"
+        },
+        {
+          "ar": "العيران",
+          "en": "Ayran"
+        },
+        {
+          "ar": "الشاي بالنعناع",
+          "en": "Mint tea"
+        }
+      ],
+      "why": {
+        "ar": "التبولة سلطة، والباقي مشروبات.",
+        "en": "Tabbouleh is a salad; the others are drinks."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tabbouleh",
+          "ev": [
+            "tabbouleh",
+            "salad"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arabic coffee",
+          "ev": [
+            "arabic coffee",
+            "coffea arabica"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ayran",
+          "ev": [
+            "ayran",
+            "yogurt based salted drink"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Maghrebi mint tea",
+          "ev": [
+            "mint tea",
+            "green tea",
+            "spearmint"
+          ]
+        }
+      ],
+      "id": "a-food-2-032",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحدة من دول مش من أكل اليمن؟",
+        "en": "Which of these is not a Yemeni dish?"
+      },
+      "a": {
+        "ar": "المسكوف",
+        "en": "Masgouf"
+      },
+      "x": [
+        {
+          "ar": "السلتة",
+          "en": "Saltah"
+        },
+        {
+          "ar": "بنت الصحن",
+          "en": "Bint al-sahn"
+        },
+        {
+          "ar": "المندي",
+          "en": "Mandi"
+        }
+      ],
+      "why": {
+        "ar": "المسكوف سمك مشوي عراقي، والباقي يمني.",
+        "en": "Masgouf is Iraqi grilled fish; the others are Yemeni."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Masgouf",
+          "ev": [
+            "masgouf",
+            "iraqi cuisine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saltah",
+          "ev": [
+            "saltah",
+            "traditional yemeni dish"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bint al-sahn",
+          "ev": [
+            "bint al sahn",
+            "yemeni dishes"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mandi (food)",
+          "ev": [
+            "mandi",
+            "strongly associated with yemeni cuisine"
+          ]
+        }
+      ],
+      "id": "a-food-2-034",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد من دول مش توابل؟",
+        "en": "Which of these is not a spice or spice mix?"
+      },
+      "a": {
+        "ar": "الطحينة",
+        "en": "Tahini"
+      },
+      "x": [
+        {
+          "ar": "السماق",
+          "en": "Sumac"
+        },
+        {
+          "ar": "الزعتر",
+          "en": "Za'atar"
+        },
+        {
+          "ar": "راس الحانوت",
+          "en": "Ras el hanout"
+        }
+      ],
+      "why": {
+        "ar": "الطحينة معجون سمسم، والباقي توابل.",
+        "en": "Tahini is a sesame paste; the others are spices."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Halva",
+          "ev": [
+            "sesame butter or paste",
+            "tahini"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sumac",
+          "ev": [
+            "crimson spice",
+            "sumac"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Za'atar",
+          "ev": [
+            "za atar",
+            "spice mix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ras el hanout",
+          "ev": [
+            "ras el hanout",
+            "spice mix"
+          ]
+        }
+      ],
+      "id": "a-food-2-035",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بدخل في تركيبتي نبات أوريجانو سوري اسمه Origanum syriacum.",
+          "en": "I'm made with a Syrian oregano, Origanum syriacum."
+        },
+        {
+          "ar": "فيّا سمسم محمّص وملح.",
+          "en": "I contain roasted sesame seeds and salt."
+        },
+        {
+          "ar": "ساعات بيزوّدوا فيّا السماق عشان طعمي يبقى حامض شوية.",
+          "en": "Sometimes sumac berries are added to make me tart."
+        },
+        {
+          "ar": "أنا خلطة توابل شامية، وبتتحط على المناقيش.",
+          "en": "I'm a Levantine spice mix, and I top manakish."
+        }
+      ],
+      "a": {
+        "ar": "الزعتر",
+        "en": "Za'atar"
+      },
+      "x": [
+        {
+          "ar": "السماق",
+          "en": "Sumac"
+        },
+        {
+          "ar": "راس الحانوت",
+          "en": "Ras el hanout"
+        },
+        {
+          "ar": "البهارات",
+          "en": "Baharat"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Za'atar",
+          "ev": [
+            "origanum syriacum",
+            "roasted sesame seeds",
+            "sumac berries for tartness"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Za'atar",
+          "ev": [
+            "za atar",
+            "levant",
+            "spice mix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manakish",
+          "ev": [
+            "dough",
+            "za atar",
+            "cheese"
+          ]
+        }
+      ],
+      "id": "a-food-2-036",
+      "cat": "a-food"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "مصنع بيعمل نسختي بالطحينة اتأسس في بيروت من سنة 1874.",
+          "en": "A factory making my tahini version opened in Beirut as early as 1874."
+        },
+        {
+          "ar": "اسمي دخل الإنجليزي بين 1840 و1850 عن طريق اللغة الرومانية.",
+          "en": "My name entered English between 1840 and 1850, through Romanian."
+        },
+        {
+          "ar": "معروفة في البلقان وبولندا والشرق الأوسط.",
+          "en": "I'm popular in the Balkans, Poland and the Middle East."
+        },
+        {
+          "ar": "أنا حلو من معجون السمسم (الطحينة) والسكر.",
+          "en": "I'm a sweet of sesame paste (tahini) and sugar."
+        }
+      ],
+      "a": {
+        "ar": "الحلاوة الطحينية",
+        "en": "Halva"
+      },
+      "x": [
+        {
+          "ar": "البقلاوة",
+          "en": "Baklava"
+        },
+        {
+          "ar": "البسبوسة",
+          "en": "Basbousa"
+        },
+        {
+          "ar": "المعمول",
+          "en": "Ma'amoul"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Halva",
+          "ev": [
+            "factory for tahini halwa",
+            "1874",
+            "beirut"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Halva",
+          "ev": [
+            "halva",
+            "1840",
+            "1850",
+            "romanian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Halva",
+          "ev": [
+            "balkans",
+            "poland",
+            "middle east"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Halva",
+          "ev": [
+            "sesame butter or paste",
+            "tahini",
+            "sugar"
+          ]
+        }
+      ],
+      "id": "a-food-2-037",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أصلي من بلاد الشام في عهد الدولة العثمانية.",
+          "en": "I come from the Levant, in Ottoman times."
+        },
+        {
+          "ar": "لحمي بيتقطع شرايح رفيعة وبتتحط فوق بعض.",
+          "en": "My meat is cut in thin slices and stacked."
+        },
+        {
+          "ar": "بتتحمّر على سيخ رأسي بيلف ببطء.",
+          "en": "I roast on a slowly turning vertical spit."
+        },
+        {
+          "ar": "بتتعمل تقليديًا من الضاني، وساعات من الفراخ أو الديك الرومي.",
+          "en": "I'm traditionally lamb or mutton, sometimes chicken or turkey."
+        }
+      ],
+      "a": {
+        "ar": "الشاورما",
+        "en": "Shawarma"
+      },
+      "x": [
+        {
+          "ar": "الكفتة",
+          "en": "Kofta"
+        },
+        {
+          "ar": "الكباب",
+          "en": "Shish kebab"
+        },
+        {
+          "ar": "الكبة",
+          "en": "Kibbeh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shawarma",
+          "ev": [
+            "originated in the levant",
+            "ottoman empire"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shawarma",
+          "ev": [
+            "thin slices",
+            "stacked",
+            "vertical rotisserie",
+            "lamb or mutton"
+          ]
+        }
+      ],
+      "id": "a-food-2-038",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا من سوريا ولبنان والأردن وفلسطين.",
+          "en": "I come from Syria, Lebanon, Jordan and Palestine."
+        },
+        {
+          "ar": "بيتاكلوني عادة فطار أو غدا.",
+          "en": "I'm usually eaten for breakfast or lunch."
+        },
+        {
+          "ar": "أنا عيش مفرود من عجينة بتتخبز.",
+          "en": "I'm a flatbread made of baked dough."
+        },
+        {
+          "ar": "بيتحط عليّا زعتر أو جبنة أو لحمة مفرومة.",
+          "en": "I'm topped with za'atar, cheese or ground meat."
+        }
+      ],
+      "a": {
+        "ar": "المناقيش",
+        "en": "Manakish"
+      },
+      "x": [
+        {
+          "ar": "خبز المرقوق",
+          "en": "Markouk bread"
+        },
+        {
+          "ar": "فطيرة السبانخ",
+          "en": "Spinach pie"
+        },
+        {
+          "ar": "خبز التنور",
+          "en": "Tannour bread"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Manakish",
+          "ev": [
+            "syria",
+            "lebanon",
+            "jordan",
+            "palestine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manakish",
+          "ev": [
+            "breakfast or lunch",
+            "flatbread"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manakish",
+          "ev": [
+            "dough",
+            "za atar",
+            "cheese or ground meat"
+          ]
+        }
+      ],
+      "id": "a-food-2-039",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم خلطة التوابل المغربية: راس الـ ___",
+        "en": "Complete the name of the Maghreb spice mix: Ras el ___"
+      },
+      "a": {
+        "ar": "حانوت",
+        "en": "hanout"
+      },
+      "x": [
+        {
+          "ar": "السوق",
+          "en": "souk"
+        },
+        {
+          "ar": "الخان",
+          "en": "khan"
+        },
+        {
+          "ar": "البيت",
+          "en": "bayt"
+        }
+      ],
+      "note": {
+        "ar": "معناها «راس الحانوت»، يعني أحسن توابل عند البياع.",
+        "en": "It means \"head of the shop\": the best spices the seller has."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ras el hanout",
+          "ev": [
+            "head of the shop",
+            "best spices the seller has",
+            "ras el hanout"
+          ]
+        }
+      ],
+      "id": "a-food-2-040",
+      "cat": "a-food"
+    },
+    {
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الحلوى اليمنية: بنت الـ ___",
+        "en": "Complete the Yemeni pastry's name: Bint al-___ (\"daughter of the ___\")"
+      },
+      "a": {
+        "ar": "صحن",
+        "en": "sahn"
+      },
+      "x": [
+        {
+          "ar": "سلطان",
+          "en": "sultan"
+        },
+        {
+          "ar": "بحر",
+          "en": "bahr"
+        },
+        {
+          "ar": "صحرا",
+          "en": "sahra"
+        }
+      ],
+      "note": {
+        "ar": "معجنات طبقات بتتاكل بالعسل.",
+        "en": "A flaky layered pastry served with honey."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bint al-sahn",
+          "ev": [
+            "bint al sahn",
+            "honey",
+            "flaky pastry"
+          ]
+        }
+      ],
+      "id": "a-food-2-041",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🍳🍅",
+      "q": {
+        "ar": "إيه الأكلة دي؟",
+        "en": "Which North African dish is this?"
+      },
+      "a": {
+        "ar": "الشكشوكة",
+        "en": "Shakshouka"
+      },
+      "x": [
+        {
+          "ar": "الكسكسي",
+          "en": "Couscous"
+        },
+        {
+          "ar": "الطاجن",
+          "en": "Tagine"
+        },
+        {
+          "ar": "الهريسة",
+          "en": "Harissa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shakshouka",
+          "ev": [
+            "shakshouka",
+            "eggs",
+            "tomatoes"
+          ]
+        }
+      ],
+      "id": "a-food-2-043",
+      "cat": "a-food"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🍵🌿🇲🇦",
+      "q": {
+        "ar": "مشروب إيه ده؟",
+        "en": "Which North African drink is this?"
+      },
+      "a": {
+        "ar": "الشاي بالنعناع المغربي",
+        "en": "Mint tea"
+      },
+      "x": [
+        {
+          "ar": "شاي الينسون",
+          "en": "Anise tea"
+        },
+        {
+          "ar": "الكركديه",
+          "en": "Hibiscus tea"
+        },
+        {
+          "ar": "السحلب",
+          "en": "Sahlab"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maghrebi mint tea",
+          "ev": [
+            "mint tea",
+            "gunpowder green tea",
+            "spearmint"
+          ]
+        }
+      ],
+      "id": "a-food-2-044",
+      "cat": "a-food"
+    }
+  ]
+}

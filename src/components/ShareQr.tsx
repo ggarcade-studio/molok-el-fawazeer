@@ -100,6 +100,23 @@ export function Invite({ code }: { code: string }) {
   );
 }
 
+/** A small QR code for the big screen during a game, for whoever arrives late. */
+export function MiniInvite({ code }: { code: string }) {
+  const { t } = useLang();
+  const { link, qr } = useShareLink(`/room/${code}`);
+  return (
+    <div className="mt-auto flex items-center gap-3 rounded-2xl bg-plum p-3" data-mini-invite>
+      <div className="h-24 w-24 flex-none overflow-hidden rounded-lg bg-milk">{qr && <img src={qr} alt={t.roomCode} width={96} height={96} />}</div>
+      <div className="min-w-0">
+        <p className="font-bold">{t.screenJoin}</p>
+        <p className="text-sm font-semibold break-all text-mango" dir="ltr">
+          {bare(link)}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 /** A QR code for the site itself, so nobody has to type the address. */
 export function SiteQr() {
   const { t } = useLang();

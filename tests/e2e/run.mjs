@@ -960,6 +960,7 @@ test("big screen: shows the invite, then the question and the answer, and takes 
   assert(await screen.locator(".opts .opt").first().isDisabled(), "nobody answers on the screen");
   await screen.getByText("0 of 1 answered").waitFor();
   await screen.getByRole("heading", { name: "Standings" }).waitFor();
+  await screen.locator("[data-mini-invite] img").waitFor(); // a QR code for latecomers, mid-game
   assert(await fits(screen), "the big screen should not scroll");
   equal(await screen.locator(".answer-band").count(), 0, "no answer before the reveal");
 

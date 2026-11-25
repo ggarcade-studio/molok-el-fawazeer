@@ -830,31 +830,6 @@
       ]
     },
     {
-      "id": "a-geo-2-024",
-      "cat": "a-geo",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "نهر دجلة طوله حوالي كام كيلومتر؟",
-        "en": "About how long is the Tigris, in kilometres?"
-      },
-      "a": 1750,
-      "unit": {
-        "ar": "كيلومتر",
-        "en": "kilometres"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Tigris",
-          "ev": [
-            "1,750 km",
-            "Tigris"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-geo-2-025",
       "cat": "a-geo",
       "d": 3,
@@ -876,31 +851,6 @@
             "4,167 m",
             "highest peak",
             "Atlas Mountains"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-geo-2-026",
-      "cat": "a-geo",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "جبال الأطلس بتمتد حوالي كام كيلومتر؟",
-        "en": "About how far do the Atlas Mountains stretch, in kilometres?"
-      },
-      "a": 2500,
-      "unit": {
-        "ar": "كيلومتر",
-        "en": "kilometres"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Atlas Mountains",
-          "ev": [
-            "2,500 km",
-            "Morocco"
           ]
         }
       ]

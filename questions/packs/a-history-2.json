@@ -1,1873 +1,1707 @@
 {
- "pack": "a-history-2",
- "about": "Islamic, Ottoman and modern Egyptian and Arab history: Fustat and Cairo, Saladin, the Mamluks, Muhammad Ali, the Suez Canal, 1919, 1952, 1973.",
- "questions": [
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين القائد اللي قاد الفتح العربي لمصر اللي بدأ سنة 639؟",
-    "en": "Who led the Arab conquest of Egypt that began in 639?"
-   },
-   "a": {
-    "ar": "عمرو بن العاص",
-    "en": "Amr ibn al-As"
-   },
-   "x": [
-    {
-     "ar": "خالد بن الوليد",
-     "en": "Khalid ibn al-Walid"
-    },
-    {
-     "ar": "سعد بن أبي وقاص",
-     "en": "Sa'd ibn Abi Waqqas"
-    },
-    {
-     "ar": "أبو عبيدة بن الجراح",
-     "en": "Abu Ubayda ibn al-Jarrah"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Muslim conquest of Egypt",
-     "ev": [
-      "Amr ibn al-As",
-      "639"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-001"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "أول عاصمة إسلامية لمصر أسسها عمرو بن العاص. اسمها إيه؟",
-    "en": "Amr ibn al-As founded the first Muslim capital of Egypt. What was it called?"
-   },
-   "a": {
-    "ar": "الفسطاط",
-    "en": "Fustat"
-   },
-   "x": [
-    {
-     "ar": "القاهرة",
-     "en": "Cairo"
-    },
-    {
-     "ar": "الإسكندرية",
-     "en": "Alexandria"
-    },
-    {
-     "ar": "دمياط",
-     "en": "Damietta"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Fustat",
-     "ev": [
-      "founder Amr ibn al-As",
-      "Fustat",
-      "capital of Egypt under Muslim rule"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-002"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين اللي أسّس القاهرة سنة 969؟",
-    "en": "Which dynasty founded Cairo in 969?"
-   },
-   "a": {
-    "ar": "الفاطميين",
-    "en": "The Fatimids"
-   },
-   "x": [
-    {
-     "ar": "الأيوبيين",
-     "en": "The Ayyubids"
-    },
-    {
-     "ar": "المماليك",
-     "en": "The Mamluks"
-    },
-    {
-     "ar": "العثمانيين",
-     "en": "The Ottomans"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Cairo",
-     "ev": [
-      "969",
-      "Fatimid"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-003"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "صلاح الدين الأيوبي أسّس أنهي دولة؟",
-    "en": "Saladin founded which dynasty?"
-   },
-   "a": {
-    "ar": "الدولة الأيوبية",
-    "en": "The Ayyubid dynasty"
-   },
-   "x": [
-    {
-     "ar": "الدولة الفاطمية",
-     "en": "The Fatimid dynasty"
-    },
-    {
-     "ar": "دولة المماليك",
-     "en": "The Mamluk sultanate"
-    },
-    {
-     "ar": "الدولة العثمانية",
-     "en": "The Ottoman Empire"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saladin",
-     "ev": [
-      "founder",
-      "Ayyubid dynasty"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-004"
-  },
-  {
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "ثورة 1952 قام بيها تنظيم من ضباط الجيش اسمه إيه؟",
-    "en": "The 1952 revolution was carried out by an army group called what?"
-   },
-   "a": {
-    "ar": "الضباط الأحرار",
-    "en": "The Free Officers"
-   },
-   "x": [
-    {
-     "ar": "الوفد",
-     "en": "The Wafd"
-    },
-    {
-     "ar": "مصر الفتاة",
-     "en": "Young Egypt"
-    },
-    {
-     "ar": "الإخوان المسلمين",
-     "en": "The Muslim Brotherhood"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1952 Egyptian revolution",
-     "ev": [
-      "Free Officers",
-      "1952"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-005"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "في معركة عين جالوت سنة 1260 المماليك هزموا مين؟",
-    "en": "At the Battle of Ain Jalut in 1260, the Mamluks defeated whom?"
-   },
-   "a": {
-    "ar": "المغول",
-    "en": "The Mongols"
-   },
-   "x": [
-    {
-     "ar": "الصليبيين",
-     "en": "The Crusaders"
-    },
-    {
-     "ar": "البيزنطيين",
-     "en": "The Byzantines"
-    },
-    {
-     "ar": "الفرنساويين",
-     "en": "The French"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Battle of Ain Jalut",
-     "ev": [
-      "Mamluk victory",
-      "the Mongols withdraw",
-      "1260"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-006"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين قاد الحملة الفرنسية على مصر سنة 1798؟",
-    "en": "Who led the French expedition to Egypt in 1798?"
-   },
-   "a": {
-    "ar": "نابليون بونابرت",
-    "en": "Napoleon Bonaparte"
-   },
-   "x": [
-    {
-     "ar": "لويس الرابع عشر",
-     "en": "Louis XIV"
-    },
-    {
-     "ar": "اللورد نيلسون",
-     "en": "Lord Nelson"
-    },
-    {
-     "ar": "دوق ويلينغتون",
-     "en": "The Duke of Wellington"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "French campaign in Egypt and Syria",
-     "ev": [
-      "Napoleon Bonaparte",
-      "1798"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-007"
-  },
-  {
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "صلاح الدين انتصر على الصليبيين سنة 1187 في أنهي معركة؟",
-    "en": "Saladin defeated the Crusaders in 1187 at which battle?"
-   },
-   "a": {
-    "ar": "حطين",
-    "en": "Hattin"
-   },
-   "x": [
-    {
-     "ar": "عين جالوت",
-     "en": "Ain Jalut"
-    },
-    {
-     "ar": "المنصورة",
-     "en": "Mansurah"
-    },
-    {
-     "ar": "اليرموك",
-     "en": "Yarmouk"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Battle of Hattin",
-     "ev": [
-      "Battle of Hattin",
-      "1187 Saladin victory over the Crusaders"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-008"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "المماليك كانوا في الأصل إيه؟",
-    "en": "What were the Mamluks originally?"
-   },
-   "a": {
-    "ar": "جنود من العبيد",
-    "en": "Slave soldiers"
-   },
-   "x": [
-    {
-     "ar": "تجار",
-     "en": "Merchants"
-    },
-    {
-     "ar": "فلاحين",
-     "en": "Peasant farmers"
-    },
-    {
-     "ar": "علماء دين",
-     "en": "Religious scholars"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Mamluk",
-     "ev": [
-      "slave soldiers",
-      "Mamluk"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-009"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين اللي أمّم قناة السويس سنة 1956؟",
-    "en": "Who nationalised the Suez Canal in 1956?"
-   },
-   "a": {
-    "ar": "جمال عبد الناصر",
-    "en": "Gamal Abdel Nasser"
-   },
-   "x": [
-    {
-     "ar": "محمد نجيب",
-     "en": "Muhammad Naguib"
-    },
-    {
-     "ar": "أنور السادات",
-     "en": "Anwar Sadat"
-    },
-    {
-     "ar": "حسني مبارك",
-     "en": "Hosni Mubarak"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Suez Crisis",
-     "ev": [
-      "Gamal Abdel Nasser",
-      "Nasser had nationalised"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-010"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين كان أول رئيس لمصر؟",
-    "en": "Who was the first President of Egypt?"
-   },
-   "a": {
-    "ar": "محمد نجيب",
-    "en": "Muhammad Naguib"
-   },
-   "x": [
-    {
-     "ar": "جمال عبد الناصر",
-     "en": "Gamal Abdel Nasser"
-    },
-    {
-     "ar": "أنور السادات",
-     "en": "Anwar Sadat"
-    },
-    {
-     "ar": "حسني مبارك",
-     "en": "Hosni Mubarak"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Muhammad Naguib",
-     "ev": [
-      "first President of Egypt",
-      "Muhammad"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-011"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "السد العالي اتبنى بمساعدة أنهي دولة؟",
-    "en": "Which country helped Egypt build the Aswan High Dam?"
-   },
-   "a": {
-    "ar": "الاتحاد السوفيتي",
-    "en": "The Soviet Union"
-   },
-   "x": [
-    {
-     "ar": "أمريكا",
-     "en": "The United States"
-    },
-    {
-     "ar": "الصين",
-     "en": "China"
-    },
-    {
-     "ar": "فرنسا",
-     "en": "France"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Aswan Dam",
-     "ev": [
-      "with the help of the Soviet Union",
-      "Aswan High Dam"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-012"
-  },
-  {
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "السادات وقّع اتفاقيات كامب ديفيد سنة 1978 مع رئيس وزراء إسرائيل مين؟",
-    "en": "Sadat signed the 1978 Camp David Accords with which Israeli prime minister?"
-   },
-   "a": {
-    "ar": "مناحم بيجن",
-    "en": "Menachem Begin"
-   },
-   "x": [
-    {
-     "ar": "إسحاق رابين",
-     "en": "Yitzhak Rabin"
-    },
-    {
-     "ar": "ديفيد بن غوريون",
-     "en": "David Ben-Gurion"
-    },
-    {
-     "ar": "جولدا مائير",
-     "en": "Golda Meir"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Camp David Accords",
-     "ev": [
-      "Sadat",
-      "Begin",
-      "1978"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-013"
-  },
-  {
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "سعد زغلول قاد أنهي حزب بعد ثورة 1919؟",
-    "en": "Saad Zaghloul led which party after the 1919 revolution?"
-   },
-   "a": {
-    "ar": "حزب الوفد",
-    "en": "The Wafd Party"
-   },
-   "x": [
-    {
-     "ar": "الحزب الوطني",
-     "en": "The National Party"
-    },
-    {
-     "ar": "الإخوان المسلمين",
-     "en": "The Muslim Brotherhood"
-    },
-    {
-     "ar": "حزب الأحرار الدستوريين",
-     "en": "The Liberal Constitutional Party"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saad Zaghloul",
-     "ev": [
-      "Wafd",
-      "1919"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-014"
-  },
-  {
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "جامعة الدول العربية اتأسست سنة 1945 في أنهي مدينة؟",
-    "en": "In which city was the Arab League founded in 1945?"
-   },
-   "a": {
-    "ar": "القاهرة",
-    "en": "Cairo"
-   },
-   "x": [
-    {
-     "ar": "دمشق",
-     "en": "Damascus"
-    },
-    {
-     "ar": "بغداد",
-     "en": "Baghdad"
-    },
-    {
-     "ar": "بيروت",
-     "en": "Beirut"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Arab League",
-     "ev": [
-      "1945",
-      "Cairo"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-015"
-  },
-  {
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "الاحتلال البريطاني لمصر بدأ سنة 1882 بعد انتصارهم في أنهي معركة؟",
-    "en": "Britain occupied Egypt in 1882 after winning which battle?"
-   },
-   "a": {
-    "ar": "التل الكبير",
-    "en": "Tel el-Kebir"
-   },
-   "x": [
-    {
-     "ar": "عين جالوت",
-     "en": "Ain Jalut"
-    },
-    {
-     "ar": "حطين",
-     "en": "Hattin"
-    },
-    {
-     "ar": "الأهرام",
-     "en": "The Pyramids"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Anglo-Egyptian War",
-     "ev": [
-      "Tel el-Kebir",
-      "1882"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-016"
-  },
-  {
-   "d": 3,
-   "type": "mc",
-   "q": {
-    "ar": "مين السلطان العثماني اللي فتح مصر سنة 1517؟",
-    "en": "Which Ottoman sultan conquered Egypt in 1517?"
-   },
-   "a": {
-    "ar": "سليم الأول",
-    "en": "Selim I"
-   },
-   "x": [
-    {
-     "ar": "سليمان القانوني",
-     "en": "Suleiman the Magnificent"
-    },
-    {
-     "ar": "محمد الفاتح",
-     "en": "Mehmed the Conqueror"
-    },
-    {
-     "ar": "عبد الحميد الثاني",
-     "en": "Abdul Hamid II"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Ottoman Egypt",
-     "ev": [
-      "1517",
-      "Selim"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-017"
-  },
-  {
-   "d": 1,
-   "type": "tf",
-   "q": {
-    "ar": "الجامع الأزهر اتبنى في عهد الفاطميين.",
-    "en": "Al-Azhar Mosque was built under the Fatimids."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Al-Azhar Mosque",
-     "ev": [
-      "commissioned as the new capital of the Fatimid Caliphate",
-      "970"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-018"
-  },
-  {
-   "d": 1,
-   "type": "tf",
-   "q": {
-    "ar": "الملك فاروق كان أول رئيس لمصر.",
-    "en": "King Farouk was the first President of Egypt."
-   },
-   "a": false,
-   "note": {
-    "ar": "فاروق كان ملك. أول رئيس كان محمد نجيب.",
-    "en": "Farouk was a king. The first president was Muhammad Naguib."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Muhammad Naguib",
-     "ev": [
-      "first President of Egypt",
-      "Muhammad"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-019"
-  },
-  {
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "القاهرة اتأسست على إيد عمرو بن العاص.",
-    "en": "Cairo was founded by Amr ibn al-As."
-   },
-   "a": false,
-   "note": {
-    "ar": "عمرو بن العاص أسّس الفسطاط. القاهرة أسسها الفاطميين سنة 969.",
-    "en": "Amr ibn al-As founded Fustat. Cairo was founded by the Fatimids in 969."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Cairo",
-     "ev": [
-      "969",
-      "Fatimid"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Fustat",
-     "ev": [
-      "Amr ibn al-As",
-      "founded"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-020"
-  },
-  {
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "مصر وإسرائيل وقّعوا معاهدة سلام سنة 1979.",
-    "en": "Egypt and Israel signed a peace treaty in 1979."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt–Israel peace treaty",
-     "ev": [
-      "signed in Washington",
-      "26 March 1979"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-021"
-  },
-  {
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "مصر وسوريا اتحدوا سنة 1958 في الجمهورية العربية المتحدة.",
-    "en": "Egypt and Syria united in 1958 as the United Arab Republic."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "United Arab Republic",
-     "ev": [
-      "established on 1 February 1958",
-      "Egypt",
-      "Syria"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-022"
-  },
-  {
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "قناة السويس اتفتحت للملاحة سنة كام؟",
-    "en": "In which year did the Suez Canal open?"
-   },
-   "a": 1869,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Suez Canal",
-     "ev": [
-      "1869",
-      "opened"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-023"
-  },
-  {
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "الجزائر خدت استقلالها من فرنسا سنة كام؟",
-    "en": "In which year did Algeria win independence from France?"
-   },
-   "a": 1962,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Algerian War",
-     "ev": [
-      "1962",
-      "winning its independence from France"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-024"
-  },
-  {
-   "d": 1,
-   "type": "num",
-   "q": {
-    "ar": "الحملة الفرنسية على مصر بدأت سنة كام؟",
-    "en": "In which year did the French campaign in Egypt begin?"
-   },
-   "a": 1798,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "French campaign in Egypt and Syria",
-     "ev": [
-      "1798",
-      "Napoleon"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-025"
-  },
-  {
-   "d": 1,
-   "type": "num",
-   "q": {
-    "ar": "ثورة الضباط الأحرار قامت سنة كام؟",
-    "en": "In which year did the Free Officers carry out the Egyptian revolution?"
-   },
-   "a": 1952,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1952 Egyptian revolution",
-     "ev": [
-      "23 July 1952",
-      "Free Officers"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-026"
-  },
-  {
-   "d": 3,
-   "type": "num",
-   "q": {
-    "ar": "محمد علي بقى والي مصر سنة كام؟",
-    "en": "In which year did Muhammad Ali become the ruler of Egypt?"
-   },
-   "a": 1805,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Muhammad Ali of Egypt",
-     "ev": [
-      "1805",
-      "Wāli"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-027"
-  },
-  {
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب الدول اللي حكمت مصر دي من الأقدم للأحدث.",
-    "en": "Put these dynasties that ruled Egypt in order, earliest first."
-   },
-   "items": [
-    {
-     "ar": "الفاطميين",
-     "en": "Fatimids",
-     "v": "969"
-    },
-    {
-     "ar": "الأيوبيين",
-     "en": "Ayyubids",
-     "v": "1171"
-    },
-    {
-     "ar": "المماليك",
-     "en": "Mamluks",
-     "v": "1250"
-    },
-    {
-     "ar": "العثمانيين",
-     "en": "Ottomans",
-     "v": "1517"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Fatimid Caliphate",
-     "ev": [
-      "969",
-      "Fatimid"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ayyubid dynasty",
-     "ev": [
-      "1171",
-      "Ayyubid"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mamluk Sultanate",
-     "ev": [
-      "1250",
-      "Mamluk"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ottoman Egypt",
-     "ev": [
-      "1517",
-      "Ottoman"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-028"
-  },
-  {
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب الحروب دي من الأقدم للأحدث.",
-    "en": "Put these wars in order, earliest first."
-   },
-   "items": [
-    {
-     "ar": "حرب 1948",
-     "en": "1948 Arab–Israeli War",
-     "v": "1948"
-    },
-    {
-     "ar": "العدوان الثلاثي",
-     "en": "Suez Crisis",
-     "v": "1956"
-    },
-    {
-     "ar": "حرب 1967",
-     "en": "Six-Day War",
-     "v": "1967"
-    },
-    {
-     "ar": "حرب أكتوبر",
-     "en": "October War",
-     "v": "1973"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "1948 Arab–Israeli War",
-     "ev": [
-      "1948",
-      "1948"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Suez Crisis",
-     "ev": [
-      "1956",
-      "Suez"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Six-Day War",
-     "ev": [
-      "1967",
-      "Six-Day"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Yom Kippur War",
-     "ev": [
-      "1973",
-      "Yom"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-029"
-  },
-  {
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
-    "en": "Order these Egypt and Suez events from the earliest to the latest."
-   },
-   "items": [
-    {
-     "ar": "الحملة الفرنسية على مصر",
-     "en": "The French campaign in Egypt",
-     "v": "1798"
-    },
-    {
-     "ar": "افتتاح قناة السويس",
-     "en": "The Suez Canal opens",
-     "v": "1869"
-    },
-    {
-     "ar": "الاحتلال البريطاني لمصر",
-     "en": "The British occupation of Egypt",
-     "v": "1882"
-    },
-    {
-     "ar": "ثورة 1919",
-     "en": "The 1919 revolution",
-     "v": "1919"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "French campaign in Egypt and Syria",
-     "ev": [
-      "1798",
-      "Napoleon"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Suez Canal",
-     "ev": [
-      "1869",
-      "opened"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Anglo-Egyptian War",
-     "ev": [
-      "1882",
-      "British"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Egyptian revolution of 1919",
-     "ev": [
-      "1919",
-      "Zaghloul"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-030"
-  },
-  {
-   "d": 3,
-   "type": "order",
-   "q": {
-    "ar": "رتّب استقلال الدول دي من الأقدم للأحدث.",
-    "en": "Put these countries' independence in order, earliest first."
-   },
-   "items": [
-    {
-     "ar": "مصر",
-     "en": "Egypt",
-     "v": "1922"
-    },
-    {
-     "ar": "ليبيا",
-     "en": "Libya",
-     "v": "1951"
-    },
-    {
-     "ar": "السودان",
-     "en": "Sudan",
-     "v": "1956"
-    },
-    {
-     "ar": "الجزائر",
-     "en": "Algeria",
-     "v": "1962"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Egypt",
-     "ev": [
-      "1922",
-      "independence"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Libya",
-     "ev": [
-      "1951",
-      "independence"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Sudan",
-     "ev": [
-      "1956",
-      "independence"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Algerian War",
-     "ev": [
-      "1962",
-      "winning its independence from France"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-031"
-  },
-  {
-   "d": 2,
-   "type": "order",
-   "q": {
-    "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
-    "en": "Order these Arab world events from the earliest to the latest."
-   },
-   "items": [
-    {
-     "ar": "تأسيس جامعة الدول العربية",
-     "en": "The Arab League is founded",
-     "v": "1945"
-    },
-    {
-     "ar": "ثورة يوليو",
-     "en": "The July revolution",
-     "v": "1952"
-    },
-    {
-     "ar": "الوحدة مع سوريا",
-     "en": "Union with Syria",
-     "v": "1958"
-    },
-    {
-     "ar": "بداية بناء السد العالي",
-     "en": "Construction of the High Dam begins",
-     "v": "1960"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Arab League",
-     "ev": [
-      "1945",
-      "Cairo"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "1952 Egyptian revolution",
-     "ev": [
-      "23 July 1952",
-      "Free Officers"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "United Arab Republic",
-     "ev": [
-      "1958",
-      "Syria"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Aswan Dam",
-     "ev": [
-      "1960",
-      "construction began"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-032"
-  },
-  {
-   "d": 2,
-   "type": "odd",
-   "q": {
-    "ar": "مين فيهم مش من سلاطين المماليك؟",
-    "en": "Which of these was not a Mamluk sultan?"
-   },
-   "a": {
-    "ar": "صلاح الدين",
-    "en": "Saladin"
-   },
-   "x": [
-    {
-     "ar": "بيبرس",
-     "en": "Baybars"
-    },
-    {
-     "ar": "قطز",
-     "en": "Qutuz"
-    },
-    {
-     "ar": "قلاوون",
-     "en": "Qalawun"
-    }
-   ],
-   "why": {
-    "ar": "صلاح الدين أيوبي، والباقيين سلاطين مماليك.",
-    "en": "Saladin was an Ayyubid; the others were Mamluk sultans."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saladin",
-     "ev": [
-      "Ayyubid",
-      "Saladin"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Baibars",
-     "ev": [
-      "Mamluk",
-      "Baibars"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Qutuz",
-     "ev": [
-      "Mamluk",
-      "Qutuz"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Qalawun",
-     "ev": [
-      "Mamluk",
-      "Qalawun"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-033"
-  },
-  {
-   "d": 1,
-   "type": "odd",
-   "q": {
-    "ar": "مين فيهم مش من أسرة محمد علي؟",
-    "en": "Which of these was not a ruler from Muhammad Ali's dynasty?"
-   },
-   "a": {
-    "ar": "حسني مبارك",
-    "en": "Hosni Mubarak"
-   },
-   "x": [
-    {
-     "ar": "الملك فاروق",
-     "en": "King Farouk"
-    },
-    {
-     "ar": "الملك فؤاد الأول",
-     "en": "King Fuad I"
-    },
-    {
-     "ar": "الخديوي إسماعيل",
-     "en": "Khedive Ismail"
-    }
-   ],
-   "why": {
-    "ar": "مبارك كان رئيس جمهورية، والباقيين من الأسرة الملكية.",
-    "en": "Mubarak was a president; the others ruled from the royal dynasty."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Muhammad Ali dynasty",
-     "ev": [
-      "Farouk",
-      "Fuad I",
-      "Isma'il"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Hosni Mubarak",
-     "ev": [
-      "President of Egypt",
-      "1981"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-034"
-  },
-  {
-   "d": 2,
-   "type": "odd",
-   "q": {
-    "ar": "مين فيهم مش من الدول اللي أسست جامعة الدول العربية سنة 1945؟",
-    "en": "Which of these was not a founding member of the Arab League in 1945?"
-   },
-   "a": {
-    "ar": "المغرب",
-    "en": "Morocco"
-   },
-   "x": [
-    {
-     "ar": "مصر",
-     "en": "Egypt"
-    },
-    {
-     "ar": "سوريا",
-     "en": "Syria"
-    },
-    {
-     "ar": "العراق",
-     "en": "Iraq"
-    }
-   ],
-   "why": {
-    "ar": "المغرب انضم بعد التأسيس، والباقيين كانوا من المؤسسين.",
-    "en": "Morocco joined later; the others were founding members."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Arab League",
-     "ev": [
-      "formed in Cairo on 22 March 1945 initially with seven members",
-      "Iraq",
-      "Syria"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-035"
-  },
-  {
-   "d": 1,
-   "type": "odd",
-   "q": {
-    "ar": "مين فيهم محكمش مصر في العصر الإسلامي؟",
-    "en": "Which of these did not rule Egypt in the Islamic era?"
-   },
-   "a": {
-    "ar": "البطالمة",
-    "en": "The Ptolemies"
-   },
-   "x": [
-    {
-     "ar": "الفاطميين",
-     "en": "The Fatimids"
-    },
-    {
-     "ar": "الأيوبيين",
-     "en": "The Ayyubids"
-    },
-    {
-     "ar": "المماليك",
-     "en": "The Mamluks"
-    }
-   ],
-   "why": {
-    "ar": "البطالمة حكموا قبل الإسلام بقرون.",
-    "en": "The Ptolemies ruled centuries before Islam."
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Ptolemaic Kingdom",
-     "ev": [
-      "305 BC",
-      "Ptolemaic"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Fatimid Caliphate",
-     "ev": [
-      "969",
-      "Fatimid"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ayyubid dynasty",
-     "ev": [
-      "1171",
-      "Ayyubid"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Mamluk Sultanate",
-     "ev": [
-      "1250",
-      "Mamluk"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-036"
-  },
-  {
-   "d": 3,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت في سهول القبجاق واتباعت عبد قبل ما أبقى مملوك.",
-     "en": "I was born on the Kipchak steppe and sold into slavery before becoming a Mamluk."
-    },
-    {
-     "ar": "شاركت في معركة المنصورة سنة 1250 ضد الصليبيين.",
-     "en": "I fought at the Battle of Mansurah in 1250 against the Crusaders."
-    },
-    {
-     "ar": "بقيت سلطان مصر والشام وكنت من قادة عين جالوت.",
-     "en": "I became sultan of Egypt and Syria and was a commander at Ain Jalut."
-    },
-    {
-     "ar": "اسمي بيبرس.",
-     "en": "My name is Baybars."
-    }
-   ],
-   "a": {
-    "ar": "بيبرس",
-    "en": "Baybars"
-   },
-   "x": [
-    {
-     "ar": "قطز",
-     "en": "Qutuz"
-    },
-    {
-     "ar": "قلاوون",
-     "en": "Qalawun"
-    },
-    {
-     "ar": "صلاح الدين",
-     "en": "Saladin"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Baybars",
-     "ev": [
-      "sold into slavery",
-      "Kipchak"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Baybars",
-     "ev": [
-      "Battle of Mansurah",
-      "Battle of Ain Jalut"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-037"
-  },
-  {
-   "d": 2,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت سنة 1859 في كفر الشيخ.",
-     "en": "I was born in 1859 in Kafr el-Sheikh."
-    },
-    {
-     "ar": "اتنفيت لمالطا سنة 1919.",
-     "en": "I was exiled to Malta in 1919."
-    },
-    {
-     "ar": "كنت رئيس الوفد المصري في مؤتمر باريس للسلام سنة 1919.",
-     "en": "I headed the Egyptian delegation to the 1919 Paris Peace Conference."
-    },
-    {
-     "ar": "بقيت رئيس وزراء سنة 1924 وكنت زعيم الوفد.",
-     "en": "I became prime minister in 1924 and led the Wafd."
-    }
-   ],
-   "a": {
-    "ar": "سعد زغلول",
-    "en": "Saad Zaghloul"
-   },
-   "x": [
-    {
-     "ar": "مصطفى كامل",
-     "en": "Mostafa Kamel"
-    },
-    {
-     "ar": "مصطفى النحاس",
-     "en": "Mostafa el-Nahhas"
-    },
-    {
-     "ar": "أحمد عرابي",
-     "en": "Ahmed Urabi"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saad Zaghloul",
-     "ev": [
-      "1 July 1859",
-      "Kafr el Sheikh"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Saad Zaghloul",
-     "ev": [
-      "deported to Malta",
-      "1919"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Saad Zaghloul",
-     "ev": [
-      "head of the Egyptian delegation",
-      "Paris Peace Conference"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Saad Zaghloul",
-     "ev": [
-      "Prime Minister of Egypt",
-      "1924"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-038"
-  },
-  {
-   "d": 2,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "اتولدت في تكريت حوالي سنة 1137.",
-     "en": "I was born in Tikrit around 1137."
-    },
-    {
-     "ar": "أصلي كردي.",
-     "en": "I am of Kurdish origin."
-    },
-    {
-     "ar": "أسّست الدولة الأيوبية.",
-     "en": "I founded the Ayyubid dynasty."
-    },
-    {
-     "ar": "انتصرت على الصليبيين في حطين وفتحت القدس سنة 1187.",
-     "en": "I beat the Crusaders at Hattin and took Jerusalem in 1187."
-    }
-   ],
-   "a": {
-    "ar": "صلاح الدين",
-    "en": "Saladin"
-   },
-   "x": [
-    {
-     "ar": "نور الدين زنكي",
-     "en": "Nur ad-Din"
-    },
-    {
-     "ar": "قطز",
-     "en": "Qutuz"
-    },
-    {
-     "ar": "قلاوون",
-     "en": "Qalawun"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Saladin",
-     "ev": [
-      "1137",
-      "birth place Tikrit"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Saladin",
-     "ev": [
-      "Kurdish origin",
-      "founder of the Ayyubid dynasty"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Battle of Hattin",
-     "ev": [
-      "1187",
-      "Jerusalem"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-039"
-  },
-  {
-   "d": 3,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "كنت ضابط في الجيش المصري واتولدت سنة 1841.",
-     "en": "I was an officer in the Egyptian army, born in 1841."
-    },
-    {
-     "ar": "قدت ثورة سنة 1881 ضد التدخل الأجنبي.",
-     "en": "I led a revolt in 1881 against foreign influence."
-    },
-    {
-     "ar": "اتهزمت في التل الكبير.",
-     "en": "I was defeated at Tel el-Kebir."
-    },
-    {
-     "ar": "اتنفيت لسيلان.",
-     "en": "I was exiled to Ceylon."
-    }
-   ],
-   "a": {
-    "ar": "أحمد عرابي",
-    "en": "Ahmed Urabi"
-   },
-   "x": [
-    {
-     "ar": "سعد زغلول",
-     "en": "Saad Zaghloul"
-    },
-    {
-     "ar": "مصطفى كامل",
-     "en": "Mostafa Kamel"
-    },
-    {
-     "ar": "محمد فريد",
-     "en": "Mohamed Farid"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Ahmed Urabi",
-     "ev": [
-      "1841",
-      "military officer"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ahmed Urabi",
-     "ev": [
-      "1881",
-      "revolution"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ahmed Urabi",
-     "ev": [
-      "Tell el-Kebir",
-      "defeated"
-     ]
-    },
-    {
-     "wiki": "en",
-     "title": "Ahmed Urabi",
-     "ev": [
-      "Ceylon",
-      "exile"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-040"
-  },
-  {
-   "d": 2,
-   "type": "fill",
-   "q": {
-    "ar": "الفسطاط، أول عاصمة إسلامية لمصر، اسمها معناه ___.",
-    "en": "Fustat, the first Muslim capital of Egypt, is named after the Arabic word for a ___."
-   },
-   "a": {
-    "ar": "خيمة",
-    "en": "tent"
-   },
-   "x": [
-    {
-     "ar": "قلعة",
-     "en": "fortress"
-    },
-    {
-     "ar": "سوق",
-     "en": "market"
-    },
-    {
-     "ar": "برج",
-     "en": "tower"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Fustat",
-     "ev": [
-      "tent",
-      "Fustat"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-041"
-  },
-  {
-   "d": 1,
-   "type": "fill",
-   "q": {
-    "ar": "الخزان اللي ورا السد العالي اسمه بحيرة ___.",
-    "en": "The reservoir behind the Aswan High Dam is called Lake ___."
-   },
-   "a": {
-    "ar": "ناصر",
-    "en": "Nasser"
-   },
-   "x": [
-    {
-     "ar": "قارون",
-     "en": "Qarun"
-    },
-    {
-     "ar": "مريوط",
-     "en": "Mariout"
-    },
-    {
-     "ar": "فيكتوريا",
-     "en": "Victoria"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Aswan Dam",
-     "ev": [
-      "created the Lake Nasser reservoir",
-      "Aswan High Dam"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-042"
-  },
-  {
-   "d": 1,
-   "type": "emoji",
-   "emoji": "🚢🌊🇪🇬",
-   "q": {
-    "ar": "إيه المعلم ده؟",
-    "en": "Which waterway is this?"
-   },
-   "a": {
-    "ar": "قناة السويس",
-    "en": "The Suez Canal"
-   },
-   "x": [
-    {
-     "ar": "قناة بنما",
-     "en": "The Panama Canal"
-    },
-    {
-     "ar": "نهر النيل",
-     "en": "The Nile"
-    },
-    {
-     "ar": "البحر الأحمر",
-     "en": "The Red Sea"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Suez Canal",
-     "ev": [
-      "Egypt",
-      "canal",
-      "Red Sea"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-043"
-  },
-  {
-   "d": 2,
-   "type": "emoji",
-   "emoji": "🪨🔤",
-   "q": {
-    "ar": "إيه الأثر ده؟",
-    "en": "Which famous artefact is this?"
-   },
-   "a": {
-    "ar": "حجر رشيد",
-    "en": "The Rosetta Stone"
-   },
-   "x": [
-    {
-     "ar": "حجر الشمس",
-     "en": "The Sun Stone"
-    },
-    {
-     "ar": "لوحة نارمر",
-     "en": "The Narmer Palette"
-    },
-    {
-     "ar": "حجر بالرمو",
-     "en": "The Palermo Stone"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Rosetta Stone",
-     "ev": [
-      "Rosetta Stone",
-      "Egyptian hieroglyphs"
-     ]
-    }
-   ],
-   "cat": "a-history",
-   "id": "a-history-2-044"
-  }
- ]
+  "pack": "a-history-2",
+  "about": "Islamic, Ottoman and modern Egyptian and Arab history: Fustat and Cairo, Saladin, the Mamluks, Muhammad Ali, the Suez Canal, 1919, 1952, 1973.",
+  "questions": [
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين القائد اللي قاد الفتح العربي لمصر اللي بدأ سنة 639؟",
+        "en": "Who led the Arab conquest of Egypt that began in 639?"
+      },
+      "a": {
+        "ar": "عمرو بن العاص",
+        "en": "Amr ibn al-As"
+      },
+      "x": [
+        {
+          "ar": "خالد بن الوليد",
+          "en": "Khalid ibn al-Walid"
+        },
+        {
+          "ar": "سعد بن أبي وقاص",
+          "en": "Sa'd ibn Abi Waqqas"
+        },
+        {
+          "ar": "أبو عبيدة بن الجراح",
+          "en": "Abu Ubayda ibn al-Jarrah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muslim conquest of Egypt",
+          "ev": [
+            "Amr ibn al-As",
+            "639"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-001"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أول عاصمة إسلامية لمصر أسسها عمرو بن العاص. اسمها إيه؟",
+        "en": "Amr ibn al-As founded the first Muslim capital of Egypt. What was it called?"
+      },
+      "a": {
+        "ar": "الفسطاط",
+        "en": "Fustat"
+      },
+      "x": [
+        {
+          "ar": "القاهرة",
+          "en": "Cairo"
+        },
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "دمياط",
+          "en": "Damietta"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fustat",
+          "ev": [
+            "founder Amr ibn al-As",
+            "Fustat",
+            "capital of Egypt under Muslim rule"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-002"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أسّس القاهرة سنة 969؟",
+        "en": "Which dynasty founded Cairo in 969?"
+      },
+      "a": {
+        "ar": "الفاطميين",
+        "en": "The Fatimids"
+      },
+      "x": [
+        {
+          "ar": "الأيوبيين",
+          "en": "The Ayyubids"
+        },
+        {
+          "ar": "المماليك",
+          "en": "The Mamluks"
+        },
+        {
+          "ar": "العثمانيين",
+          "en": "The Ottomans"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo",
+          "ev": [
+            "969",
+            "Fatimid"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-003"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "صلاح الدين الأيوبي أسّس أنهي دولة؟",
+        "en": "Saladin founded which dynasty?"
+      },
+      "a": {
+        "ar": "الدولة الأيوبية",
+        "en": "The Ayyubid dynasty"
+      },
+      "x": [
+        {
+          "ar": "الدولة الفاطمية",
+          "en": "The Fatimid dynasty"
+        },
+        {
+          "ar": "دولة المماليك",
+          "en": "The Mamluk sultanate"
+        },
+        {
+          "ar": "الدولة العثمانية",
+          "en": "The Ottoman Empire"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saladin",
+          "ev": [
+            "founder",
+            "Ayyubid dynasty"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-004"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ثورة 1952 قام بيها تنظيم من ضباط الجيش اسمه إيه؟",
+        "en": "The 1952 revolution was carried out by an army group called what?"
+      },
+      "a": {
+        "ar": "الضباط الأحرار",
+        "en": "The Free Officers"
+      },
+      "x": [
+        {
+          "ar": "الوفد",
+          "en": "The Wafd"
+        },
+        {
+          "ar": "مصر الفتاة",
+          "en": "Young Egypt"
+        },
+        {
+          "ar": "الإخوان المسلمين",
+          "en": "The Muslim Brotherhood"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1952 Egyptian revolution",
+          "ev": [
+            "Free Officers",
+            "1952"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-005"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في معركة عين جالوت سنة 1260 المماليك هزموا مين؟",
+        "en": "At the Battle of Ain Jalut in 1260, the Mamluks defeated whom?"
+      },
+      "a": {
+        "ar": "المغول",
+        "en": "The Mongols"
+      },
+      "x": [
+        {
+          "ar": "الصليبيين",
+          "en": "The Crusaders"
+        },
+        {
+          "ar": "البيزنطيين",
+          "en": "The Byzantines"
+        },
+        {
+          "ar": "الفرنساويين",
+          "en": "The French"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Battle of Ain Jalut",
+          "ev": [
+            "Mamluk victory",
+            "the Mongols withdraw",
+            "1260"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-006"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين قاد الحملة الفرنسية على مصر سنة 1798؟",
+        "en": "Who led the French expedition to Egypt in 1798?"
+      },
+      "a": {
+        "ar": "نابليون بونابرت",
+        "en": "Napoleon Bonaparte"
+      },
+      "x": [
+        {
+          "ar": "لويس الرابع عشر",
+          "en": "Louis XIV"
+        },
+        {
+          "ar": "اللورد نيلسون",
+          "en": "Lord Nelson"
+        },
+        {
+          "ar": "دوق ويلينغتون",
+          "en": "The Duke of Wellington"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "French campaign in Egypt and Syria",
+          "ev": [
+            "Napoleon Bonaparte",
+            "1798"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-007"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "صلاح الدين انتصر على الصليبيين سنة 1187 في أنهي معركة؟",
+        "en": "Saladin defeated the Crusaders in 1187 at which battle?"
+      },
+      "a": {
+        "ar": "حطين",
+        "en": "Hattin"
+      },
+      "x": [
+        {
+          "ar": "عين جالوت",
+          "en": "Ain Jalut"
+        },
+        {
+          "ar": "المنصورة",
+          "en": "Mansurah"
+        },
+        {
+          "ar": "اليرموك",
+          "en": "Yarmouk"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Battle of Hattin",
+          "ev": [
+            "Battle of Hattin",
+            "1187 Saladin victory over the Crusaders"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-008"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المماليك كانوا في الأصل إيه؟",
+        "en": "What were the Mamluks originally?"
+      },
+      "a": {
+        "ar": "جنود من العبيد",
+        "en": "Slave soldiers"
+      },
+      "x": [
+        {
+          "ar": "تجار",
+          "en": "Merchants"
+        },
+        {
+          "ar": "فلاحين",
+          "en": "Peasant farmers"
+        },
+        {
+          "ar": "علماء دين",
+          "en": "Religious scholars"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mamluk",
+          "ev": [
+            "slave soldiers",
+            "Mamluk"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-009"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أمّم قناة السويس سنة 1956؟",
+        "en": "Who nationalised the Suez Canal in 1956?"
+      },
+      "a": {
+        "ar": "جمال عبد الناصر",
+        "en": "Gamal Abdel Nasser"
+      },
+      "x": [
+        {
+          "ar": "محمد نجيب",
+          "en": "Muhammad Naguib"
+        },
+        {
+          "ar": "أنور السادات",
+          "en": "Anwar Sadat"
+        },
+        {
+          "ar": "حسني مبارك",
+          "en": "Hosni Mubarak"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez Crisis",
+          "ev": [
+            "Gamal Abdel Nasser",
+            "Nasser had nationalised"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-010"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان أول رئيس لمصر؟",
+        "en": "Who was the first President of Egypt?"
+      },
+      "a": {
+        "ar": "محمد نجيب",
+        "en": "Muhammad Naguib"
+      },
+      "x": [
+        {
+          "ar": "جمال عبد الناصر",
+          "en": "Gamal Abdel Nasser"
+        },
+        {
+          "ar": "أنور السادات",
+          "en": "Anwar Sadat"
+        },
+        {
+          "ar": "حسني مبارك",
+          "en": "Hosni Mubarak"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad Naguib",
+          "ev": [
+            "first President of Egypt",
+            "Muhammad"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-011"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "السد العالي اتبنى بمساعدة أنهي دولة؟",
+        "en": "Which country helped Egypt build the Aswan High Dam?"
+      },
+      "a": {
+        "ar": "الاتحاد السوفيتي",
+        "en": "The Soviet Union"
+      },
+      "x": [
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aswan Dam",
+          "ev": [
+            "with the help of the Soviet Union",
+            "Aswan High Dam"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-012"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "السادات وقّع اتفاقيات كامب ديفيد سنة 1978 مع رئيس وزراء إسرائيل مين؟",
+        "en": "Sadat signed the 1978 Camp David Accords with which Israeli prime minister?"
+      },
+      "a": {
+        "ar": "مناحم بيجن",
+        "en": "Menachem Begin"
+      },
+      "x": [
+        {
+          "ar": "إسحاق رابين",
+          "en": "Yitzhak Rabin"
+        },
+        {
+          "ar": "ديفيد بن غوريون",
+          "en": "David Ben-Gurion"
+        },
+        {
+          "ar": "جولدا مائير",
+          "en": "Golda Meir"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Camp David Accords",
+          "ev": [
+            "Sadat",
+            "Begin",
+            "1978"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-013"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سعد زغلول قاد أنهي حزب بعد ثورة 1919؟",
+        "en": "Saad Zaghloul led which party after the 1919 revolution?"
+      },
+      "a": {
+        "ar": "حزب الوفد",
+        "en": "The Wafd Party"
+      },
+      "x": [
+        {
+          "ar": "الحزب الوطني",
+          "en": "The National Party"
+        },
+        {
+          "ar": "الإخوان المسلمين",
+          "en": "The Muslim Brotherhood"
+        },
+        {
+          "ar": "حزب الأحرار الدستوريين",
+          "en": "The Liberal Constitutional Party"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saad Zaghloul",
+          "ev": [
+            "Wafd",
+            "1919"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-014"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "جامعة الدول العربية اتأسست سنة 1945 في أنهي مدينة؟",
+        "en": "In which city was the Arab League founded in 1945?"
+      },
+      "a": {
+        "ar": "القاهرة",
+        "en": "Cairo"
+      },
+      "x": [
+        {
+          "ar": "دمشق",
+          "en": "Damascus"
+        },
+        {
+          "ar": "بغداد",
+          "en": "Baghdad"
+        },
+        {
+          "ar": "بيروت",
+          "en": "Beirut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab League",
+          "ev": [
+            "1945",
+            "Cairo"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-015"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الاحتلال البريطاني لمصر بدأ سنة 1882 بعد انتصارهم في أنهي معركة؟",
+        "en": "Britain occupied Egypt in 1882 after winning which battle?"
+      },
+      "a": {
+        "ar": "التل الكبير",
+        "en": "Tel el-Kebir"
+      },
+      "x": [
+        {
+          "ar": "عين جالوت",
+          "en": "Ain Jalut"
+        },
+        {
+          "ar": "حطين",
+          "en": "Hattin"
+        },
+        {
+          "ar": "الأهرام",
+          "en": "The Pyramids"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Anglo-Egyptian War",
+          "ev": [
+            "Tel el-Kebir",
+            "1882"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-016"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين السلطان العثماني اللي فتح مصر سنة 1517؟",
+        "en": "Which Ottoman sultan conquered Egypt in 1517?"
+      },
+      "a": {
+        "ar": "سليم الأول",
+        "en": "Selim I"
+      },
+      "x": [
+        {
+          "ar": "سليمان القانوني",
+          "en": "Suleiman the Magnificent"
+        },
+        {
+          "ar": "محمد الفاتح",
+          "en": "Mehmed the Conqueror"
+        },
+        {
+          "ar": "عبد الحميد الثاني",
+          "en": "Abdul Hamid II"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ottoman Egypt",
+          "ev": [
+            "1517",
+            "Selim"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-017"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الجامع الأزهر اتبنى في عهد الفاطميين.",
+        "en": "Al-Azhar Mosque was built under the Fatimids."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Azhar Mosque",
+          "ev": [
+            "commissioned as the new capital of the Fatimid Caliphate",
+            "970"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-018"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الملك فاروق كان أول رئيس لمصر.",
+        "en": "King Farouk was the first President of Egypt."
+      },
+      "a": false,
+      "note": {
+        "ar": "فاروق كان ملك. أول رئيس كان محمد نجيب.",
+        "en": "Farouk was a king. The first president was Muhammad Naguib."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad Naguib",
+          "ev": [
+            "first President of Egypt",
+            "Muhammad"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-019"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "القاهرة اتأسست على إيد عمرو بن العاص.",
+        "en": "Cairo was founded by Amr ibn al-As."
+      },
+      "a": false,
+      "note": {
+        "ar": "عمرو بن العاص أسّس الفسطاط. القاهرة أسسها الفاطميين سنة 969.",
+        "en": "Amr ibn al-As founded Fustat. Cairo was founded by the Fatimids in 969."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo",
+          "ev": [
+            "969",
+            "Fatimid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fustat",
+          "ev": [
+            "Amr ibn al-As",
+            "founded"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-020"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مصر وإسرائيل وقّعوا معاهدة سلام سنة 1979.",
+        "en": "Egypt and Israel signed a peace treaty in 1979."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt–Israel peace treaty",
+          "ev": [
+            "signed in Washington",
+            "26 March 1979"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-021"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مصر وسوريا اتحدوا سنة 1958 في الجمهورية العربية المتحدة.",
+        "en": "Egypt and Syria united in 1958 as the United Arab Republic."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "United Arab Republic",
+          "ev": [
+            "established on 1 February 1958",
+            "Egypt",
+            "Syria"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-022"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "قناة السويس اتفتحت للملاحة سنة كام؟",
+        "en": "In which year did the Suez Canal open?"
+      },
+      "a": 1869,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez Canal",
+          "ev": [
+            "1869",
+            "opened"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-023"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "الجزائر خدت استقلالها من فرنسا سنة كام؟",
+        "en": "In which year did Algeria win independence from France?"
+      },
+      "a": 1962,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Algerian War",
+          "ev": [
+            "1962",
+            "winning its independence from France"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-024"
+    },
+    {
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الحملة الفرنسية على مصر بدأت سنة كام؟",
+        "en": "In which year did the French campaign in Egypt begin?"
+      },
+      "a": 1798,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "French campaign in Egypt and Syria",
+          "ev": [
+            "1798",
+            "Napoleon"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-025"
+    },
+    {
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "ثورة الضباط الأحرار قامت سنة كام؟",
+        "en": "In which year did the Free Officers carry out the Egyptian revolution?"
+      },
+      "a": 1952,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1952 Egyptian revolution",
+          "ev": [
+            "23 July 1952",
+            "Free Officers"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-026"
+    },
+    {
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "محمد علي بقى والي مصر سنة كام؟",
+        "en": "In which year did Muhammad Ali become the ruler of Egypt?"
+      },
+      "a": 1805,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad Ali of Egypt",
+          "ev": [
+            "1805",
+            "Wāli"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-027"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدول اللي حكمت مصر دي من الأقدم للأحدث.",
+        "en": "Put these dynasties that ruled Egypt in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "الفاطميين",
+          "en": "Fatimids",
+          "v": "969"
+        },
+        {
+          "ar": "الأيوبيين",
+          "en": "Ayyubids",
+          "v": "1171"
+        },
+        {
+          "ar": "المماليك",
+          "en": "Mamluks",
+          "v": "1250"
+        },
+        {
+          "ar": "العثمانيين",
+          "en": "Ottomans",
+          "v": "1517"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fatimid Caliphate",
+          "ev": [
+            "969",
+            "Fatimid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ayyubid dynasty",
+          "ev": [
+            "1171",
+            "Ayyubid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mamluk Sultanate",
+          "ev": [
+            "1250",
+            "Mamluk"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ottoman Egypt",
+          "ev": [
+            "1517",
+            "Ottoman"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-028"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الحروب دي من الأقدم للأحدث.",
+        "en": "Put these wars in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "حرب 1948",
+          "en": "1948 Arab–Israeli War",
+          "v": "1948"
+        },
+        {
+          "ar": "العدوان الثلاثي",
+          "en": "Suez Crisis",
+          "v": "1956"
+        },
+        {
+          "ar": "حرب 1967",
+          "en": "Six-Day War",
+          "v": "1967"
+        },
+        {
+          "ar": "حرب أكتوبر",
+          "en": "October War",
+          "v": "1973"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1948 Arab–Israeli War",
+          "ev": [
+            "1948",
+            "1948"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Suez Crisis",
+          "ev": [
+            "1956",
+            "Suez"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Six-Day War",
+          "ev": [
+            "1967",
+            "Six-Day"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yom Kippur War",
+          "ev": [
+            "1973",
+            "Yom"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-029"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
+        "en": "Order these Egypt and Suez events from the earliest to the latest."
+      },
+      "items": [
+        {
+          "ar": "الحملة الفرنسية على مصر",
+          "en": "The French campaign in Egypt",
+          "v": "1798"
+        },
+        {
+          "ar": "افتتاح قناة السويس",
+          "en": "The Suez Canal opens",
+          "v": "1869"
+        },
+        {
+          "ar": "الاحتلال البريطاني لمصر",
+          "en": "The British occupation of Egypt",
+          "v": "1882"
+        },
+        {
+          "ar": "ثورة 1919",
+          "en": "The 1919 revolution",
+          "v": "1919"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "French campaign in Egypt and Syria",
+          "ev": [
+            "1798",
+            "Napoleon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Suez Canal",
+          "ev": [
+            "1869",
+            "opened"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Anglo-Egyptian War",
+          "ev": [
+            "1882",
+            "British"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian revolution of 1919",
+          "ev": [
+            "1919",
+            "Zaghloul"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-030"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
+        "en": "Order these Arab world events from the earliest to the latest."
+      },
+      "items": [
+        {
+          "ar": "تأسيس جامعة الدول العربية",
+          "en": "The Arab League is founded",
+          "v": "1945"
+        },
+        {
+          "ar": "ثورة يوليو",
+          "en": "The July revolution",
+          "v": "1952"
+        },
+        {
+          "ar": "الوحدة مع سوريا",
+          "en": "Union with Syria",
+          "v": "1958"
+        },
+        {
+          "ar": "بداية بناء السد العالي",
+          "en": "Construction of the High Dam begins",
+          "v": "1960"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab League",
+          "ev": [
+            "1945",
+            "Cairo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1952 Egyptian revolution",
+          "ev": [
+            "23 July 1952",
+            "Free Officers"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "United Arab Republic",
+          "ev": [
+            "1958",
+            "Syria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aswan Dam",
+          "ev": [
+            "1960",
+            "construction began"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-032"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من سلاطين المماليك؟",
+        "en": "Which of these was not a Mamluk sultan?"
+      },
+      "a": {
+        "ar": "صلاح الدين",
+        "en": "Saladin"
+      },
+      "x": [
+        {
+          "ar": "بيبرس",
+          "en": "Baybars"
+        },
+        {
+          "ar": "قطز",
+          "en": "Qutuz"
+        },
+        {
+          "ar": "قلاوون",
+          "en": "Qalawun"
+        }
+      ],
+      "why": {
+        "ar": "صلاح الدين أيوبي، والباقيين سلاطين مماليك.",
+        "en": "Saladin was an Ayyubid; the others were Mamluk sultans."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saladin",
+          "ev": [
+            "Ayyubid",
+            "Saladin"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Baibars",
+          "ev": [
+            "Mamluk",
+            "Baibars"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qutuz",
+          "ev": [
+            "Mamluk",
+            "Qutuz"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Qalawun",
+          "ev": [
+            "Mamluk",
+            "Qalawun"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-033"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من أسرة محمد علي؟",
+        "en": "Which of these was not a ruler from Muhammad Ali's dynasty?"
+      },
+      "a": {
+        "ar": "حسني مبارك",
+        "en": "Hosni Mubarak"
+      },
+      "x": [
+        {
+          "ar": "الملك فاروق",
+          "en": "King Farouk"
+        },
+        {
+          "ar": "الملك فؤاد الأول",
+          "en": "King Fuad I"
+        },
+        {
+          "ar": "الخديوي إسماعيل",
+          "en": "Khedive Ismail"
+        }
+      ],
+      "why": {
+        "ar": "مبارك كان رئيس جمهورية، والباقيين من الأسرة الملكية.",
+        "en": "Mubarak was a president; the others ruled from the royal dynasty."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad Ali dynasty",
+          "ev": [
+            "Farouk",
+            "Fuad I",
+            "Isma'il"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hosni Mubarak",
+          "ev": [
+            "President of Egypt",
+            "1981"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-034"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من الدول اللي أسست جامعة الدول العربية سنة 1945؟",
+        "en": "Which of these was not a founding member of the Arab League in 1945?"
+      },
+      "a": {
+        "ar": "المغرب",
+        "en": "Morocco"
+      },
+      "x": [
+        {
+          "ar": "مصر",
+          "en": "Egypt"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        }
+      ],
+      "why": {
+        "ar": "المغرب انضم بعد التأسيس، والباقيين كانوا من المؤسسين.",
+        "en": "Morocco joined later; the others were founding members."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab League",
+          "ev": [
+            "formed in Cairo on 22 March 1945 initially with seven members",
+            "Iraq",
+            "Syria"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-035"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم محكمش مصر في العصر الإسلامي؟",
+        "en": "Which of these did not rule Egypt in the Islamic era?"
+      },
+      "a": {
+        "ar": "البطالمة",
+        "en": "The Ptolemies"
+      },
+      "x": [
+        {
+          "ar": "الفاطميين",
+          "en": "The Fatimids"
+        },
+        {
+          "ar": "الأيوبيين",
+          "en": "The Ayyubids"
+        },
+        {
+          "ar": "المماليك",
+          "en": "The Mamluks"
+        }
+      ],
+      "why": {
+        "ar": "البطالمة حكموا قبل الإسلام بقرون.",
+        "en": "The Ptolemies ruled centuries before Islam."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ptolemaic Kingdom",
+          "ev": [
+            "305 BC",
+            "Ptolemaic"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fatimid Caliphate",
+          "ev": [
+            "969",
+            "Fatimid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ayyubid dynasty",
+          "ev": [
+            "1171",
+            "Ayyubid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mamluk Sultanate",
+          "ev": [
+            "1250",
+            "Mamluk"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-036"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1859 في كفر الشيخ.",
+          "en": "I was born in 1859 in Kafr el-Sheikh."
+        },
+        {
+          "ar": "اتنفيت لمالطا سنة 1919.",
+          "en": "I was exiled to Malta in 1919."
+        },
+        {
+          "ar": "كنت رئيس الوفد المصري في مؤتمر باريس للسلام سنة 1919.",
+          "en": "I headed the Egyptian delegation to the 1919 Paris Peace Conference."
+        },
+        {
+          "ar": "بقيت رئيس وزراء سنة 1924 وكنت زعيم الوفد.",
+          "en": "I became prime minister in 1924 and led the Wafd."
+        }
+      ],
+      "a": {
+        "ar": "سعد زغلول",
+        "en": "Saad Zaghloul"
+      },
+      "x": [
+        {
+          "ar": "مصطفى كامل",
+          "en": "Mostafa Kamel"
+        },
+        {
+          "ar": "مصطفى النحاس",
+          "en": "Mostafa el-Nahhas"
+        },
+        {
+          "ar": "أحمد عرابي",
+          "en": "Ahmed Urabi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saad Zaghloul",
+          "ev": [
+            "1 July 1859",
+            "Kafr el Sheikh"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saad Zaghloul",
+          "ev": [
+            "deported to Malta",
+            "1919"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saad Zaghloul",
+          "ev": [
+            "head of the Egyptian delegation",
+            "Paris Peace Conference"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saad Zaghloul",
+          "ev": [
+            "Prime Minister of Egypt",
+            "1924"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-038"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في تكريت حوالي سنة 1137.",
+          "en": "I was born in Tikrit around 1137."
+        },
+        {
+          "ar": "أصلي كردي.",
+          "en": "I am of Kurdish origin."
+        },
+        {
+          "ar": "أسّست الدولة الأيوبية.",
+          "en": "I founded the Ayyubid dynasty."
+        },
+        {
+          "ar": "انتصرت على الصليبيين في حطين وفتحت القدس سنة 1187.",
+          "en": "I beat the Crusaders at Hattin and took Jerusalem in 1187."
+        }
+      ],
+      "a": {
+        "ar": "صلاح الدين",
+        "en": "Saladin"
+      },
+      "x": [
+        {
+          "ar": "نور الدين زنكي",
+          "en": "Nur ad-Din"
+        },
+        {
+          "ar": "قطز",
+          "en": "Qutuz"
+        },
+        {
+          "ar": "قلاوون",
+          "en": "Qalawun"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saladin",
+          "ev": [
+            "1137",
+            "birth place Tikrit"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Saladin",
+          "ev": [
+            "Kurdish origin",
+            "founder of the Ayyubid dynasty"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Battle of Hattin",
+          "ev": [
+            "1187",
+            "Jerusalem"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-039"
+    },
+    {
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "كنت ضابط في الجيش المصري واتولدت سنة 1841.",
+          "en": "I was an officer in the Egyptian army, born in 1841."
+        },
+        {
+          "ar": "قدت ثورة سنة 1881 ضد التدخل الأجنبي.",
+          "en": "I led a revolt in 1881 against foreign influence."
+        },
+        {
+          "ar": "اتهزمت في التل الكبير.",
+          "en": "I was defeated at Tel el-Kebir."
+        },
+        {
+          "ar": "اتنفيت لسيلان.",
+          "en": "I was exiled to Ceylon."
+        }
+      ],
+      "a": {
+        "ar": "أحمد عرابي",
+        "en": "Ahmed Urabi"
+      },
+      "x": [
+        {
+          "ar": "سعد زغلول",
+          "en": "Saad Zaghloul"
+        },
+        {
+          "ar": "مصطفى كامل",
+          "en": "Mostafa Kamel"
+        },
+        {
+          "ar": "محمد فريد",
+          "en": "Mohamed Farid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Urabi",
+          "ev": [
+            "1841",
+            "military officer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Urabi",
+          "ev": [
+            "1881",
+            "revolution"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Urabi",
+          "ev": [
+            "Tell el-Kebir",
+            "defeated"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Urabi",
+          "ev": [
+            "Ceylon",
+            "exile"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-040"
+    },
+    {
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "الفسطاط، أول عاصمة إسلامية لمصر، اسمها معناه ___.",
+        "en": "Fustat, the first Muslim capital of Egypt, is named after the Arabic word for a ___."
+      },
+      "a": {
+        "ar": "خيمة",
+        "en": "tent"
+      },
+      "x": [
+        {
+          "ar": "قلعة",
+          "en": "fortress"
+        },
+        {
+          "ar": "سوق",
+          "en": "market"
+        },
+        {
+          "ar": "برج",
+          "en": "tower"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fustat",
+          "ev": [
+            "tent",
+            "Fustat"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-041"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "الخزان اللي ورا السد العالي اسمه بحيرة ___.",
+        "en": "The reservoir behind the Aswan High Dam is called Lake ___."
+      },
+      "a": {
+        "ar": "ناصر",
+        "en": "Nasser"
+      },
+      "x": [
+        {
+          "ar": "قارون",
+          "en": "Qarun"
+        },
+        {
+          "ar": "مريوط",
+          "en": "Mariout"
+        },
+        {
+          "ar": "فيكتوريا",
+          "en": "Victoria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aswan Dam",
+          "ev": [
+            "created the Lake Nasser reservoir",
+            "Aswan High Dam"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-042"
+    },
+    {
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🪨🔤",
+      "q": {
+        "ar": "إيه الأثر ده؟",
+        "en": "Which famous artefact is this?"
+      },
+      "a": {
+        "ar": "حجر رشيد",
+        "en": "The Rosetta Stone"
+      },
+      "x": [
+        {
+          "ar": "حجر الشمس",
+          "en": "The Sun Stone"
+        },
+        {
+          "ar": "لوحة نارمر",
+          "en": "The Narmer Palette"
+        },
+        {
+          "ar": "حجر بالرمو",
+          "en": "The Palermo Stone"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rosetta Stone",
+          "ev": [
+            "Rosetta Stone",
+            "Egyptian hieroglyphs"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-2-044"
+    }
+  ]
 }
