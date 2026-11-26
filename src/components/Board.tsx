@@ -6,6 +6,7 @@
 
 import { useState } from "react";
 import { localValue } from "@/lib/engine";
+import { usePhoto } from "@/lib/photo";
 import { TYPE_TEXT } from "@/lib/strings";
 import type { PublicQuestion, Solution } from "@/lib/types";
 import { CategoryTag, Clock } from "./Parts";
@@ -29,11 +30,12 @@ interface BoardProps {
 
 function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["clock"]; clear: boolean }) {
   const [failed, setFailed] = useState(false);
+  const src = usePhoto(q.img);
   // Where the effect should be by now: a late joiner sees the photo as clear as everyone else does.
   const [timing] = useState(() => (clock ? { dur: clock.span, skip: Math.min(clock.span, Math.max(0, clock.span - (clock.deadline - Date.now()))) } : null));
-  if (!q.img || failed) {
+  if (!src || failed) {
     return (
-      <div className="pic grid place-items-center text-6xl" aria-hidden>
+      <div className={`pic grid place-items-center text-6xl ${src === undefined ? "animate-pulse" : ""}`} aria-hidden>
         🖼️
       </div>
     );
@@ -44,7 +46,7 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
       <img
         className={fx}
         style={timing ? ({ "--dur": `${timing.dur}ms`, "--skip": `-${timing.skip}ms` } as React.CSSProperties) : undefined}
-        src={q.img}
+        src={src}
         alt=""
         decoding="async"
         draggable={false}

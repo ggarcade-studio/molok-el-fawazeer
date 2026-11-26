@@ -928,10 +928,12 @@ test("online: the host can pause the game and end it early", async () => {
   equal(host.feed.view.phase, "reveal", "still paused");
   await host.getByRole("button", { name: "Resume" }).click();
   await question(host, q.key);
-  // Ending the game is in the room menu, behind a confirmation.
-  host.once("dialog", (dialog) => dialog.accept());
+  // Ending the game is in the room menu, and takes a second tap.
   await host.getByRole("button", { name: `Invite friends ${code}` }).click();
   await host.getByRole("button", { name: "End the game" }).click();
+  await sleep(300);
+  equal(host.feed.view.phase !== "done", true, "one tap does not end it");
+  await host.getByRole("button", { name: "Tap again to end the game" }).click();
   await host.getByRole("heading", { name: /king of trivia|It's a tie/ }).waitFor();
   equal(host.problems, [], "errors on screen");
 });

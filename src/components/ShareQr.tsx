@@ -5,6 +5,7 @@
 
 import QRCode from "qrcode";
 import { useEffect, useState } from "react";
+import { shareLinkFor } from "@/lib/share";
 import { useLang } from "./Providers";
 
 interface ShareLink {
@@ -28,9 +29,10 @@ export function useShareLink(path: string): ShareLink {
     let cancelled = false;
     (async () => {
       const { protocol, hostname, port, origin } = window.location;
-      let link = origin + path;
+      const fixed = shareLinkFor(path);
+      let link = fixed ?? origin + path;
       let swapped = false;
-      if (["localhost", "127.0.0.1", "[::1]"].includes(hostname)) {
+      if (!fixed && ["localhost", "127.0.0.1", "[::1]"].includes(hostname)) {
         try {
           const { addresses } = await (await fetch("/api/host-info")).json();
           if (addresses?.[0]) {

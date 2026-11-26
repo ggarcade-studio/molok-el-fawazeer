@@ -8,6 +8,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
 import type { CrewInfo, QType } from "@/lib/types";
+import { ConfirmButton } from "./Parts";
 import { useLang } from "./Providers";
 
 interface CrewState {
@@ -58,7 +59,6 @@ export function CrewPicker({ crew, state, refresh, choose }: ReturnType<typeof u
     await refresh();
   }
   async function reset() {
-    if (!window.confirm(t.crewResetConfirm)) return;
     await post({ reset: crew });
     await refresh();
   }
@@ -96,9 +96,15 @@ export function CrewPicker({ crew, state, refresh, choose }: ReturnType<typeof u
           <button type="button" className="btn btn-ghost btn-small" onClick={() => setAdding(true)}>
             {t.crewNew}
           </button>
-          <button type="button" className="btn btn-ghost btn-small" disabled={!state?.crews.find((c) => c.id === crew)?.seen} onClick={reset}>
-            {t.crewReset}
-          </button>
+          {state?.crews.find((c) => c.id === crew)?.seen ? (
+            <ConfirmButton className="btn btn-ghost btn-small" sure={t.crewResetConfirm} onConfirm={reset}>
+              {t.crewReset}
+            </ConfirmButton>
+          ) : (
+            <button type="button" className="btn btn-ghost btn-small" disabled>
+              {t.crewReset}
+            </button>
+          )}
         </div>
       )}
     </section>

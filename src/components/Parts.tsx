@@ -23,6 +23,35 @@ export function Avatar({ name, color, large }: { name: string; color: number | s
   );
 }
 
+/**
+ * A button that acts on the second tap: the first turns it into `sure`
+ * ("tap again to …") for a few seconds. Used instead of a confirm dialog,
+ * which phones show badly and some pages (a page on claude.ai) never show.
+ */
+export function ConfirmButton({ sure, onConfirm, className = "", label, children }: { sure: string; onConfirm: () => void; className?: string; label?: string; children: React.ReactNode }) {
+  const [armed, setArmed] = useState(false);
+  useEffect(() => {
+    if (!armed) return;
+    const timer = setTimeout(() => setArmed(false), 4000);
+    return () => clearTimeout(timer);
+  }, [armed]);
+  return (
+    <button
+      type="button"
+      className={`${className} ${armed ? "btn-mango" : ""}`}
+      aria-label={armed ? sure : label}
+      title={armed ? sure : label}
+      onClick={() => {
+        if (!armed) return setArmed(true);
+        setArmed(false);
+        onConfirm();
+      }}
+    >
+      {armed ? sure : children}
+    </button>
+  );
+}
+
 /** A burst of paper for the winner. */
 export function Confetti() {
   const pieces = Array.from({ length: 70 }, (_, i) => i);

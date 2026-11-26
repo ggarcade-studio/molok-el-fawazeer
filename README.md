@@ -46,9 +46,30 @@ Online rooms live in the memory of the one server process, so any setup with a s
 
 - **Same Wi-Fi.** Run `npm run party` and create a room. The lobby shows a QR code and a link with your computer's network address (for example `http://192.168.1.20:3000/room/ABCD`) for phones on the same network.
 - **Friends somewhere else.** Run `npm run party`, then open a tunnel to port 3000, for example `cloudflared tunnel --url http://localhost:3000` or `ngrok http 3000`. Open the game through the tunnel's address and share the room link from the lobby.
-- **Always on.** Put it on a server: see the next section.
+- **On claude.ai.** No server at all: the game as a page on claude.ai. See [Play it on claude.ai](#play-it-on-claudeai).
+- **Always on.** Put it on a server: see [Put it on a server](#put-it-on-a-server).
 
 What the server remembers between nights lives in the `data/` folder: `data/crews/` (what each crew has seen), `data/flagged.json` (reported questions) and `data/photos/` (photos it has already fetched). Keep that folder when you move or redeploy the game; delete it to start fresh.
+
+## Play it on claude.ai
+
+The same game is published as a page on claude.ai: <https://claude.ai/artifact/5LqsSJKVWKxjyZQAJWBy5u>. Nothing to run or host.
+
+- **Who can play.** Friends need a claude.ai account and an invite from the page's Share menu (invite them by email as Editors). A public link only lets people look: they cannot join a room.
+- **Playing.** It plays like the server version: create a room, and the lobby's link and QR code open the page straight at that room (`…#room-ABCD`). Friends can also open the page and type the code. One-phone games work for anyone who can open the page.
+- **The host's page is the server.** The room lives in the page of whoever created it, and the other phones talk to it through the page's shared documents and live room. Keep the host's page open and in front for the whole game, on a laptop or the big screen if you can; if it closes, the room ends.
+- **What carries over.** The crews' memory of what they have been asked and the reported questions are kept in the page's shared documents, for everyone who plays there.
+- **What is different.** The answers travel with the page, so a determined friend could dig them out; the server version keeps them secret. Learning from play is off. Picture rounds use copies of the photos packed with the page, because a claude.ai page cannot load pictures from other sites.
+
+How it works: `claude/build.mjs` bundles the same screens and the same game code (`src/lib/server/rooms.ts` and the request handlers in `src/app/api/`) into one page, swapping the parts that use files for ones that use the page's shared documents. `claude/relay.ts` carries each phone's requests and live feed to the host's page. To build and publish a new version:
+
+```bash
+MOLOK_CONTACT=<your web page or email> npm run photos:fetch   # once, and after adding picture questions
+npm run claude:build -- --share https://claude.ai/artifact/5LqsSJKVWKxjyZQAJWBy5u
+npm run claude:test
+```
+
+Then publish `claude/dist/page.html` with `library.json` and `photos/` beside it, and the `db` and `room` capabilities (room topics `rq` and `rs` open to the interact level). Publishing a new version reloads the page for everyone who has it open, so not during a game. `npm run claude:dev` serves the built page on <http://localhost:3330> with a stand-in for claude.ai's shared documents and rooms, to try it in several browsers.
 
 ## Put it on a server
 
@@ -122,6 +143,8 @@ The live feed is a long-lived server-sent-events stream; Caddy passes it through
 | `tests/unit/` | Tests for the rules, the room server, crews, the text and the library |
 | `tests/e2e/run.mjs` | Tests that build the game and play every format in a real browser |
 | `dev/bot.mjs`, `dev/shots.mjs` | Bot players for trying rooms by hand; the script that takes the screenshots |
+| `claude/` | The claude.ai edition: the build, the relay between phones, stand-ins for the server's file-based modules, a local stand-in for claude.ai, and its browser tests |
+| `scripts/fetch-photos.mjs` | Downloads every picture question's photo into `data/photos/`, for the claude.ai edition to pack |
 | `demo/` | Screenshots |
 
 ## Build and test
@@ -136,6 +159,8 @@ npm run test:e2e
 `npm test` runs the unit tests: scoring, choosing questions without repeats, the room server for both formats from joining to the final standings (with the clock faked, so a whole game takes milliseconds), teams, the category pick, the final bet, crews remembered through a restart, the text in both languages, and the library itself: every question in both languages, exactly one right answer, a source, and a check record that matches the pack as it is written now.
 
 `npm run test:e2e` builds the game, starts it on a spare port and plays it in the Edge or Chrome already on your computer: the API (including that no answer reaches a browser before the reveal, for every kind of question), the pages in both languages, both formats between two browsers, every question type on a small phone, teams, the big screen and the one-phone game. Add `-- --no-build` to reuse the last build, or a word such as `-- buzzer` to run only the tests with that word in their name. A failing test leaves a screenshot in `tests/e2e/failures/`.
+
+`npm run claude:test` plays the built claude.ai edition (`npm run claude:build` first) in several browsers at once through a stand-in for claude.ai's shared documents and live rooms, with a little network latency: a friend joining by link, both formats, the buzzer, picture photos, the big screen, a friend whose phone leaves, and one-phone games.
 
 To try an online room by hand, create a room in the browser, then send bots into it:
 

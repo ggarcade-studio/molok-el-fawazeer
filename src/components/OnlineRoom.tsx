@@ -15,7 +15,8 @@ import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } from "./GameParts";
 import { Close } from "./Icons";
-import { Avatar, Confetti, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName, useWakeLock } from "./Parts";
+import { Avatar, Confetti, ConfirmButton, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName, useWakeLock } from "./Parts";
+import { shareLinkFor } from "@/lib/share";
 import { useLang } from "./Providers";
 import { SettingsForm, SettingsSummary } from "./SettingsForm";
 import { Invite, useShareLink } from "./ShareQr";
@@ -198,6 +199,9 @@ export function OnlineRoom({ code }: { code: string }) {
 
 // ---------- lobby ----------
 
+/** Where the big screen for a room opens: a path here, the published page's link in the Claude edition. */
+const screenHref = (lang: string, code: string) => shareLinkFor(`/${lang}/room/${code}/screen`) ?? `/${lang}/room/${code}/screen`;
+
 function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send: Send; leave: () => void }) {
   const { lang, t } = useLang();
   const teamName = useTeamName();
@@ -232,7 +236,7 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
             <p className="mt-2 text-sm font-bold break-all text-mango" dir="ltr">
               {screen.link.replace(/^https?:\/\//, "")}
             </p>
-            <a href={`/${lang}/room/${code}/screen`} target="_blank" rel="noreferrer" className="btn btn-royal btn-small mt-3">
+            <a href={screenHref(lang, code)} target="_blank" rel="noreferrer" className="btn btn-royal btn-small mt-3">
               {t.screenOpen}
             </a>
           </section>
@@ -385,19 +389,17 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   const hostBar = isHost && (
     <span className="flex gap-2">
       {revealed && q && reported !== q.key && (
-        <button
-          type="button"
+        <ConfirmButton
           className="btn btn-ghost btn-small"
-          aria-label={t.flag}
-          title={t.flag}
-          onClick={() => {
-            if (!window.confirm(t.flagConfirm)) return;
+          label={t.flag}
+          sure={t.flagConfirm}
+          onConfirm={() => {
             send("flag");
             setReported(q.key);
           }}
         >
           🚩
-        </button>
+        </ConfirmButton>
       )}
       <button type="button" className="btn btn-ghost btn-small" onClick={() => send("hold")}>
         {view.hold ? t.resume : t.hold}
@@ -616,22 +618,20 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         <div className="fixed inset-0 z-50 grid place-items-center overflow-y-auto bg-ink/85 p-4" role="dialog" aria-modal="true" aria-label={t.invite} onClick={() => setMenu(false)}>
           <div className="flex w-full max-w-sm flex-col gap-3" onClick={(e) => e.stopPropagation()}>
             <Invite code={code} />
-            <a href={`/${lang}/room/${code}/screen`} target="_blank" rel="noreferrer" className="btn btn-royal">
+            <a href={screenHref(lang, code)} target="_blank" rel="noreferrer" className="btn btn-royal">
               {t.screenOpen}
             </a>
             {isHost && (
-              <button
-                type="button"
+              <ConfirmButton
                 className="btn btn-ghost"
-                onClick={() => {
-                  if (window.confirm(t.stopConfirm)) {
-                    send("stop");
-                    setMenu(false);
-                  }
+                sure={t.stopConfirm}
+                onConfirm={() => {
+                  send("stop");
+                  setMenu(false);
                 }}
               >
                 {t.stop}
-              </button>
+              </ConfirmButton>
             )}
             <button type="button" className="btn btn-big" autoFocus onClick={() => setMenu(false)}>
               {t.close}
