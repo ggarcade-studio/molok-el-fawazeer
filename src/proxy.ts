@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { langRedirect } from "./lib/lang-redirect";
 
 // Two jobs, before any page or API call:
 //
@@ -18,17 +19,10 @@ export function proxy(request: NextRequest) {
     });
   }
 
-  // Pages only: not the API, Next's own files, or anything with a file extension.
-  if (pathname.startsWith("/api/") || pathname.startsWith("/_next/") || pathname.includes(".")) return;
-  if (/^\/(ar|en)(\/|$)/.test(pathname)) return;
-
-  const saved = request.cookies.get("lang")?.value;
-  const header = (request.headers.get("accept-language") ?? "").toLowerCase();
-  const wantsEnglish = header.startsWith("en") && !/(^|,)\s*ar\b/.test(header);
-  const lang = saved === "ar" || saved === "en" ? saved : wantsEnglish ? "en" : "ar";
-
+  const target = langRedirect(pathname, request.cookies.get("lang")?.value, request.headers.get("accept-language"));
+  if (!target) return;
   const url = request.nextUrl.clone();
-  url.pathname = `/${lang}${pathname === "/" ? "" : pathname}`;
+  url.pathname = target;
   return NextResponse.redirect(url);
 }
 

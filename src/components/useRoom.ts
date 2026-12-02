@@ -5,9 +5,13 @@
 // device's, reactions floating by, and the sounds everyone hears together.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { connectRoomSocket, sendOverSocket } from "@/lib/room-socket";
 import { play } from "@/lib/sound";
 import type { RoomEvent, RoomView } from "@/lib/types";
 import type { Floating } from "./Parts";
+
+/** The Cloudflare build talks to each room over a WebSocket; the Node server (and the claude.ai build) send server-sent events. */
+const ON_CLOUDFLARE = process.env.MOLOK_TARGET === "cloudflare";
 
 export interface Seat {
   pid: string;
@@ -50,11 +54,8 @@ export function useRoom(code: string, seat: Seat | null, handlers: { onGone: () 
 
   useEffect(() => {
     if (!seat) return;
-    const source = new EventSource(`/api/rooms/${code}/events?pid=${encodeURIComponent(seat.pid)}&token=${encodeURIComponent(seat.token)}`);
-    source.onopen = () => setLost(false);
-    source.onerror = () => setLost(true);
-    source.onmessage = (msg) => {
-      const event = JSON.parse(msg.data) as RoomEvent;
+    let close = () => {};
+    const onEvent = (event: RoomEvent) => {
       if (event.type === "state") {
         soundsFor(viewRef.current, event.state);
         viewRef.current = event.state;
@@ -67,25 +68,37 @@ export function useRoom(code: string, seat: Seat | null, handlers: { onGone: () 
         setFloating((list) => [...list.slice(-11), { id, emoji: event.emoji, name: from?.name ?? "", left: 8 + ((id * 37) % 72) }]);
         setTimeout(() => setFloating((list) => list.filter((f) => f.id !== id)), 2700);
       } else if (event.type === "gone") {
-        source.close();
+        close();
         viewRef.current = null;
         setViewState(null);
         handlerRef.current.onGone();
       }
     };
     // The server refused this seat: the room is gone, or the seat is no longer valid.
-    source.addEventListener("refused", (msg) => {
-      source.close();
+    const onRefused = (reason: string) => {
+      close();
       viewRef.current = null;
       setViewState(null);
-      handlerRef.current.onRefused(JSON.parse((msg as MessageEvent).data).reason);
-    });
-    return () => source.close();
+      handlerRef.current.onRefused(reason);
+    };
+
+    if (ON_CLOUDFLARE) {
+      close = connectRoomSocket(code, seat, { event: onEvent, lost: setLost, refused: onRefused });
+      return close;
+    }
+    const source = new EventSource(`/api/rooms/${code}/events?pid=${encodeURIComponent(seat.pid)}&token=${encodeURIComponent(seat.token)}`);
+    close = () => source.close();
+    source.onopen = () => setLost(false);
+    source.onerror = () => setLost(true);
+    source.onmessage = (msg) => onEvent(JSON.parse(msg.data) as RoomEvent);
+    source.addEventListener("refused", (msg) => onRefused(JSON.parse((msg as MessageEvent).data).reason));
+    return close;
   }, [seat, code]);
 
   const send = useCallback(
     async (type: string, extra: Record<string, unknown> = {}) => {
       if (!seat) return;
+      if (ON_CLOUDFLARE && sendOverSocket(code, { type, ...extra })) return;
       try {
         await fetch(`/api/rooms/${code}/action`, {
           method: "POST",

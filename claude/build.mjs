@@ -118,6 +118,8 @@ const bundle = await esbuild.build({
   tsconfig: path.join(ROOT, "tsconfig.json"),
   define: {
     "process.env.NODE_ENV": '"production"',
+    // Rooms talk to the host's page through claude/relay.ts, which stands in for server-sent events.
+    "process.env.MOLOK_TARGET": '"claude"',
     __PHOTO_KEYS__: JSON.stringify(packed),
     __SHARE_URL__: JSON.stringify(SHARE),
   },

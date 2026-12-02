@@ -1,0 +1,50 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "molok-el-fawazeer",
+  "main": "cloudflare/src/worker.ts",
+  // The newest date the pinned local runtime (wrangler 4.164.0, workerd 1.20261117.1) knows,
+  // so localhost behaves as Cloudflare does.
+  "compatibility_date": "2026-11-17",
+  // Production is served only at the game's own address, a Workers Custom Domain under molok.gg
+  // (the zone is on the owner's Cloudflare account; deploying creates the DNS record). No
+  // workers.dev address for production. Branch Previews do get workers.dev Preview URLs
+  // (<branch>-molok-el-fawazeer.<subdomain>.workers.dev): without them a Preview has no address.
+  // Version URLs are never made for Workers with Durable Objects. No account ID or token is
+  // kept in this file.
+  "routes": [{ "pattern": "fawazeer.molok.gg", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": true,
+  // Static files are served directly (free and unlimited); requests with no matching file,
+  // such as /api/*, a room page or a link without /ar or /en, run the Worker. The folder is
+  // the static export from `npm run build:cloudflare`.
+  "assets": {
+    "directory": "./out",
+    // No not_found_handling: with "404-page", a browser opening a room link would get
+    // 404.html without the Worker ever running. The Worker serves 404.html itself.
+    "binding": "ASSETS"
+  },
+  // One Durable Object per room code (SQLite storage, on the Free plan).
+  "durable_objects": {
+    "bindings": [{ "name": "ROOM", "class_name": "Room" }]
+  },
+  // Never edit or reorder these; a new class or a rename is a new tag at the end.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  // What the game remembers between nights: the questions each crew has seen, reported
+  // questions and how each question has been answered. Tables in cloudflare/migrations/.
+  "d1_databases": [{ "binding": "DB", "database_name": "molok-el-fawazeer", "migrations_dir": "cloudflare/migrations" }],
+  // Branch Previews get their own new, empty Durable Object namespace, so a branch never
+  // touches live rooms. Bindings are not inherited, so ROOM is repeated here, and a Preview
+  // gets a database of its own: D1 is shared with production unless bound separately.
+  "previews": {
+    "durable_objects": {
+      "bindings": [{ "name": "ROOM", "class_name": "Room" }]
+    },
+    "d1_databases": [{ "binding": "DB", "database_name": "molok-el-fawazeer-preview", "migrations_dir": "cloudflare/migrations" }]
+  },
+  // MOLOK_CONTACT (how Wikimedia can reach whoever runs the game, sent with each photo
+  // request) is a variable set in the Cloudflare dashboard, never kept here. Deploys keep it.
+  "keep_vars": true,
+  // Workers Logs: every Worker and Durable Object call (URL, status, errors) shows in the
+  // dashboard. Static file requests never run the Worker, so they are not logged.
+  "observability": { "enabled": true }
+}

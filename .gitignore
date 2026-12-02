@@ -54,3 +54,8 @@ tests/e2e/failures/
 
 # the Claude edition's built page (claude/build.mjs)
 /claude/dist/
+
+# Cloudflare: local runtime state, local secrets and the types made by `wrangler types`
+.wrangler/
+.dev.vars*
+cloudflare/worker-configuration.d.ts
