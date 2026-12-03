@@ -47,7 +47,7 @@ Online rooms live in the memory of the one server process, so any setup with a s
 - **Same Wi-Fi.** Run `npm run party` and create a room. The lobby shows a QR code and a link with your computer's network address (for example `http://192.168.1.20:3000/room/ABCD`) for phones on the same network.
 - **Friends somewhere else.** Run `npm run party`, then open a tunnel to port 3000, for example `cloudflared tunnel --url http://localhost:3000` or `ngrok http 3000`. Open the game through the tunnel's address and share the room link from the lobby.
 - **On claude.ai.** No server at all: the game as a page on claude.ai. See [Play it on claude.ai](#play-it-on-claudeai).
-- **Always on.** Put it on a server: see [Put it on a server](#put-it-on-a-server).
+- **Always on.** Put it on a server: see [Put it on a server](#put-it-on-a-server), or on Cloudflare's free plan: see [On Cloudflare](#on-cloudflare).
 
 What the server remembers between nights lives in the `data/` folder: `data/crews/` (what each crew has seen), `data/flagged.json` (reported questions) and `data/photos/` (photos it has already fetched). Keep that folder when you move or redeploy the game; delete it to start fresh.
 
@@ -118,6 +118,72 @@ The live feed is a long-lived server-sent-events stream; Caddy passes it through
 | `MOLOK_PASSWORD` | Ask for this password before anything else (default: no password) |
 | `MOLOK_DATA_DIR` | Where crews, reported questions and photos are kept (default `data/`, `/data` in Docker) |
 
+## On Cloudflare
+
+The game also runs on Cloudflare's free plan, at <https://fawazeer.molok.gg>, the same way as ملوك التريند:
+
+```text
+phone ──► https://fawazeer.molok.gg ──► Cloudflare
+                                          ├─ static files (out/)      the pages; free, the Worker never runs
+                                          └─ Worker                   /api, the language redirect, the room pages
+                                               ├─ Room Durable Object   one per room code: the rules, the clock, the photos
+                                               ├─ Deal Durable Object   one per one-phone deal: its photos
+                                               └─ D1 database           crews, seen questions, reported questions, answers
+```
+
+- **Pages.** `npm run build:cloudflare` makes a static export (`MOLOK_TARGET=cloudflare`, see `next.config.ts`). It builds one room page and one big-screen page per language, `/ar/room/_` and `/ar/room/_/screen`, which the Worker serves for every code.
+- **Rooms.** The same rules as the Node server and the claude.ai build: `src/lib/server/room-engine.ts`. A room is plain data, kept in its Durable Object's storage, so the object can sleep between moves while the phones stay connected (WebSockets), and one alarm runs the clock. The answers stay in the room until the reveal.
+- **Photos.** When a round opens, its room fetches the round's photos from Wikimedia, two at a time, and keeps them until the room is deleted; a photo that cannot be had swaps its question for another. Phones load them from `/api/img/<code>/<key>`, under random keys, with Cloudflare's cache in front. One-phone games keep theirs in a Deal object for 6 hours. Wikimedia asks scripts to give a way to reach whoever runs them: set it as the Worker secret `MOLOK_CONTACT` (an email address or a web page).
+- **What the game remembers** is in the D1 database `molok-el-fawazeer`, tables in `cloudflare/migrations/`. Branch Previews use their own database, `molok-el-fawazeer-preview`.
+- **Differences from the Node server.** The site is open, like the other Cloudflare games: `MOLOK_PASSWORD` is a Node-only setting. The crews list counts seen questions only for the chosen crew (the only count the home page shows). A long one-phone game is dealt in parts of 60 questions, so no request goes over the free plan's 10 ms of CPU.
+
+### Try it on this computer
+
+```bash
+npm run cloudflare
+```
+
+It builds, then runs the game on Cloudflare's local runtime (`wrangler dev --local`) at <http://localhost:8794>, with rooms and a local copy of the database in `.wrangler/fawazeer-localhost`. It never signs in to Cloudflare. Photos are drawn placeholders; `-- --real-photos` fetches them from Wikimedia. `-- --no-build` reuses the last build and `-- --reset` starts from an empty database. The static export shares `.next/` with the Node build, so run `npm run build` again before `npm start`.
+
+### Checks
+
+```bash
+npm run test:cloudflare          # the Worker, its rooms and D1, on the local runtime
+npm run test:e2e -- --cloudflare # the whole end-to-end suite against the Cloudflare build
+npm run check:load               # a busy day against the free plan's daily limits
+npm run check:deploy             # after a deploy: the live site (FAWAZEER_BASE_URL for another address)
+```
+
+`check:load` replays a busy day: 20 rooms of 6 phones (6 of them on the buzzer), each playing 2 games of 20 questions with the default twists, plus 60 one-phone games of 20 questions. Measured on 2026-12-03, with ملوك السوق's and ملوك التريند's use of the same account added:
+
+| Per day (Free plan) | This game | All three games | Limit |
+|---|---|---|---|
+| Worker requests | 2,065 (2.1%) | 6,825 (6.8%) | 100,000 |
+| Durable Object requests | 2,394 (2.4%) | 9,353 (9.4%) | 100,000 |
+| Durable Object rows written | 9,221 (9.2%) | 16,501 (16.5%) | 100,000 |
+| Durable Object duration | about 2,900 GB-s (22%) | about 2,900 GB-s (22%) | 13,000 GB-s |
+| D1 rows written | 4,222 (4.2%) | 4,222 (4.2%) | 100,000 |
+| D1 rows read | 12,228 (0.2%) | 12,228 (0.2%) | 5,000,000 |
+
+Duration is the figure to watch. During a game something happens at least every 10 seconds, so a room never sleeps while it plays and is billed for the whole game, about 8 minutes, at 128 MB. It cannot be measured locally: it is worked out from the game's real timings. After the first busy night, read the real figure in the dashboard (Workers & Pages → `molok-el-fawazeer` → Metrics).
+
+### Going live
+
+Once, from this folder on `main`, with permission to deploy on the Cloudflare account:
+
+```bash
+npm ci
+npx wrangler login
+npx wrangler d1 create molok-el-fawazeer --binding DB --update-config --location eeur
+npx wrangler d1 migrations apply DB --remote
+npm run build:cloudflare
+npx wrangler deploy
+npx wrangler secret put MOLOK_CONTACT
+npm run check:deploy
+```
+
+`d1 create` writes the database's id into `wrangler.jsonc`. The first deploy creates the address `fawazeer.molok.gg` (the `molok.gg` zone must not already have a `fawazeer` record) and its certificate. Later deploys: `npm run build:cloudflare`, then `npx wrangler deploy`; after a change to `cloudflare/migrations/`, run `npx wrangler d1 migrations apply DB --remote` first. To go back: `npx wrangler rollback` (it cannot undo the database or cross a Durable Object migration).
+
 ## Project layout
 
 | Path | What it is |
@@ -132,7 +198,9 @@ The live feed is a long-lived server-sent-events stream; Caddy passes it through
 | `src/lib/types.ts` | Shared types and game constants (formats, lengths, difficulty mixes) |
 | `src/lib/engine.ts` | The rules as pure functions: laying out a question, judging, scoring, choosing what to ask |
 | `src/lib/strings.ts` | Every piece of text in Arabic and English |
-| `src/lib/server/rooms.ts` | Online rooms: players, teams, the round loop, the clock, the buzzer, what each player may see |
+| `src/lib/server/room-engine.ts` | The rules of an online room: players, teams, the round loop, the clock, the buzzer, what each player may see. Plain data, shared by the Node server, the claude.ai build and Cloudflare |
+| `src/lib/server/rooms.ts` | Online rooms on the Node server: the rooms in memory, their live feeds and timers |
+| `src/lib/deal.ts` | Dealing a one-phone game, in parts |
 | `src/lib/server/crews.ts`, `flags.ts`, `images.ts`, `library.ts` | What crews have seen, reported questions, the photo cache, and loading the library |
 | `src/app/api/` | The room API (create, join, act, live feed, big screen), crews, photos, and dealing for one-phone games |
 | `src/app/[lang]/` | The pages: home, a room, its big screen, and one phone |
@@ -144,6 +212,8 @@ The live feed is a long-lived server-sent-events stream; Caddy passes it through
 | `tests/e2e/run.mjs` | Tests that build the game and play every format in a real browser |
 | `dev/bot.mjs`, `dev/shots.mjs` | Bot players for trying rooms by hand; the script that takes the screenshots |
 | `claude/` | The claude.ai edition: the build, the relay between phones, stand-ins for the server's file-based modules, a local stand-in for claude.ai, and its browser tests |
+| `cloudflare/`, `wrangler.jsonc`, `scripts/cloudflare.mjs` | The Cloudflare version: the Worker, the Room and Deal Durable Objects, the D1 tables, the build and the local run (see [On Cloudflare](#on-cloudflare)) |
+| `tests/cloudflare/` | The Worker checks, the load replay and the after-deploy check |
 | `scripts/fetch-photos.mjs` | Downloads every picture question's photo into `data/photos/`, for the claude.ai edition to pack |
 | `demo/` | Screenshots |
 
@@ -197,7 +267,6 @@ A question reported during a game (the host's flag button at the reveal) is list
 ## Next steps
 
 - **More packs.** The themes still waiting for a second pack are listed in `questions/README.md`.
-- **Online play on serverless hosting.** Move the room store in `src/lib/server/rooms.ts` and the crew files to a shared database such as Redis.
 
 ## Screenshots
 

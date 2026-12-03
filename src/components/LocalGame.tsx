@@ -5,11 +5,12 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { drop } from "@/lib/http";
 import { fiftyFifty, judge, present, scoreAnswer, solve, stage, type Staged } from "@/lib/engine";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
-import { DEFAULT_SETTINGS, MAX_PLAYERS, type Answer, type GameSettings, type Question } from "@/lib/types";
+import { DEAL_PART, DEFAULT_SETTINGS, MAX_PLAYERS, type Answer, type GameSettings, type Question } from "@/lib/types";
 import { Board, type Stamp } from "./Board";
 import { CrewPicker, useCrew } from "./Crew";
 import { Dock } from "./Dock";
@@ -66,13 +67,31 @@ export function LocalGame() {
     setError(false);
     setStage("dealing");
     try {
-      const res = await fetch("/api/deal", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ crew: crew.crew, cats: settings.cats, types: settings.types, mix: settings.mix, n: names.length * turns }),
-      });
-      if (!res.ok) throw new Error(String(res.status));
-      const { questions } = (await res.json()) as { questions: Question[] };
+      // A long game is dealt in parts (src/lib/deal.ts), each with the ids already dealt, so none repeats.
+      const total = names.length * turns;
+      const questions: Question[] = [];
+      for (let part = 0; questions.length < total && part < Math.ceil(total / DEAL_PART) + 2; part++) {
+        const res = await fetch("/api/deal", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            crew: crew.crew,
+            cats: settings.cats,
+            types: settings.types,
+            mix: settings.mix,
+            n: Math.min(DEAL_PART, total - questions.length),
+            from: questions.length,
+            used: questions.filter((q) => q.type !== "say").map((q) => q.id),
+          }),
+        });
+        if (!res.ok) {
+          drop(res);
+          throw new Error(String(res.status));
+        }
+        const dealt = ((await res.json()) as { questions: Question[] }).questions;
+        if (!dealt.length) break; // the library ran short
+        questions.push(...dealt.slice(0, total - questions.length));
+      }
       // Everyone gets the same number of turns, even if the library ran short.
       const usable = questions.slice(0, Math.floor(questions.length / names.length) * names.length);
       if (!usable.length) throw new Error("no questions");
@@ -214,7 +233,9 @@ export function LocalGame() {
     // Remember it for this crew, so it does not come up again, and how it went, so the library learns.
     const pick = typeof value === "number" ? game.s.options?.[value]?.en : typeof value === "boolean" ? String(value) : undefined;
     const results = type === "say" || type === "order" ? [] : [{ id: game.s.q.id, correct: verdict.correct, pick }];
-    void fetch("/api/seen", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ crew: crew.crew, ids: [game.s.q.id], results }) }).catch(() => {});
+    void fetch("/api/seen", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ crew: crew.crew, ids: [game.s.q.id], results }) })
+      .then(drop)
+      .catch(() => {});
   };
 
   const next = () => {

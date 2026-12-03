@@ -327,25 +327,49 @@ export function pickRound(pool: readonly Question[], o: PickOptions): Question[]
   const levels = MIXES[o.mix];
   const picked: Question[] = [];
   const taken = new Set<string>();
-  const allowed = (q: Question) => !o.used.has(q.id) && !taken.has(q.id) && (o.types.length === 0 || o.types.includes(q.type));
+  // What this round may ask at all, worked out once: the library is walked once
+  // per call rather than several times per question, which keeps dealing a long
+  // one-phone game within a Cloudflare Worker's CPU limit.
+  const open = pool.filter((q) => !o.used.has(q.id) && (o.types.length === 0 || o.types.includes(q.type)));
   const inCats = (q: Question) => o.cats.length === 0 || o.cats.includes(q.cat);
+  // The unseen ones by difficulty, in library order: most picks are made from these alone.
+  const freshByLevel = new Map<number, Question[]>();
+  for (const q of open) {
+    if (o.seen.has(q.id)) continue;
+    let level = freshByLevel.get(q.d);
+    if (!level) freshByLevel.set(q.d, (level = []));
+    level.push(q);
+  }
 
   for (let slot = 0; slot < o.n; slot++) {
     const want = levels[Math.min(levels.length - 1, Math.floor((slot * levels.length) / o.n))];
     const wager = Boolean(o.wagerLast) && slot === o.n - 1;
-    const fits = (q: Question) => allowed(q) && (!wager || WAGER_TYPES.includes(q.type));
-    // Nearest first: the round's category, then any allowed category, then anything at all.
-    const scopes = [pool.filter((q) => fits(q) && (o.cat === null ? inCats(q) : q.cat === o.cat)), pool.filter((q) => fits(q) && inCats(q)), pool.filter(fits), pool.filter(allowed)];
+    const fits = (q: Question) => !taken.has(q.id) && (!wager || WAGER_TYPES.includes(q.type));
+    const inRound = (q: Question) => (o.cat === null ? inCats(q) : q.cat === o.cat);
     let choice: Question | null = null;
+    // The usual case, found quickly: an unseen question of the wanted difficulty in
+    // the round's own topic. It is exactly what the full search below would choose from.
+    const quick = (freshByLevel.get(want) ?? []).filter((q) => fits(q) && inRound(q));
+    let allowedList: Question[] | undefined;
+    let fittingList: Question[] | undefined;
+    const allowed = () => (allowedList ??= taken.size ? open.filter((q) => !taken.has(q.id)) : open);
+    const fitting = () => (fittingList ??= wager ? allowed().filter((q) => WAGER_TYPES.includes(q.type)) : allowed());
+    // Nearest first: the round's category, then any allowed category, then anything
+    // at all. Each is made only when the ones before it are not enough.
+    const scopeList: (() => Question[])[] = [() => fitting().filter(inRound), () => (o.cats.length === 0 ? fitting() : fitting().filter(inCats)), fitting, allowed];
+    const made: Question[][] = [];
+    const scopeAt = (i: number) => (made[i] ??= scopeList[i]());
     // An unseen question from another allowed topic beats a repeat from the
     // round's own: nothing comes back while anything that fits is unseen. (The
     // last two scopes ignore the chosen topics, so they are only a last resort.)
-    const freshScope = scopes.slice(0, 2).findIndex((scope) => scope.some((q) => !o.seen.has(q.id)));
-    for (const scope of freshScope >= 0 ? [scopes[freshScope]] : scopes) {
+    const freshScope = quick.length ? 0 : ([0, 1].find((i) => scopeAt(i).some((q) => !o.seen.has(q.id))) ?? -1);
+    for (const scope of quick.length ? [quick] : freshScope >= 0 ? [made[freshScope]] : [0, 1, 2, 3].map(scopeAt)) {
       if (!scope.length) continue;
-      const fresh = scope.filter((q) => !o.seen.has(q.id));
-      const tiers = [fresh.filter((q) => q.d === want), fresh.filter((q) => Math.abs(q.d - want) === 1), fresh];
-      let tier = tiers.find((t) => t.length > 0);
+      let tier: Question[] | undefined = quick.length ? quick : undefined;
+      if (!tier) {
+        const fresh = scope.filter((q) => !o.seen.has(q.id));
+        tier = [fresh.filter((q) => q.d === want), fresh.filter((q) => Math.abs(q.d - want) === 1), fresh].find((t) => t.length > 0);
+      }
       if (!tier) {
         // Everything here has been seen: bring back what was seen longest ago.
         const stale = [...scope].sort((a, b) => (o.seen.get(a.id) ?? 0) - (o.seen.get(b.id) ?? 0));

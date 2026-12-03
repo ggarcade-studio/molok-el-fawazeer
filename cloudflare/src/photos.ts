@@ -4,8 +4,8 @@
 // Wikimedia's robot policy asks scripts to say who they are, with a way to
 // reach whoever runs them, and to keep at most two requests to
 // upload.wikimedia.org going at a time. The contact comes from the Worker
-// variable MOLOK_CONTACT, set in the Cloudflare dashboard; it is never kept
-// in this repository. Without it the User-Agent is the Node server's.
+// secret MOLOK_CONTACT (`npx wrangler secret put MOLOK_CONTACT`); it is never
+// kept in this repository. Without it the User-Agent is the Node server's.
 
 export interface Photo {
   type: string;

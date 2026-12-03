@@ -7,6 +7,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { drop } from "@/lib/http";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
@@ -73,8 +74,11 @@ export function OnlineRoom({ code }: { code: string }) {
       }
       try {
         const res = await fetch(`/api/rooms/${code}`);
-        if (cancelled) return;
-        if (res.status === 404) return setStatus("missing");
+        if (cancelled || res.status === 404) {
+          drop(res);
+          if (!cancelled) setStatus("missing");
+          return;
+        }
         const info = await res.json();
         setName(readStored("name") ?? "");
         setStatus(info.full ? "full" : "name");

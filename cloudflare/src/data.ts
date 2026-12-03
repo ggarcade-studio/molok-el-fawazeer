@@ -20,6 +20,17 @@ const ALL = (libraryFile as unknown as { questions: Question[] }).questions;
 const KNOWN = new Set(ALL.map((q) => q.id));
 const LABEL = new Map(ALL.map((q) => [q.id, q.d]));
 
+/** Rows D1 reports reading and writing, from each query's own figures; read by the local load replay. */
+export const d1Meter = { queries: 0, rowsRead: 0, rowsWritten: 0 };
+function metered<T extends D1Result | D1Result[]>(result: T): T {
+  for (const one of Array.isArray(result) ? result : [result]) {
+    d1Meter.queries++;
+    d1Meter.rowsRead += one.meta?.rows_read ?? 0;
+    d1Meter.rowsWritten += one.meta?.rows_written ?? 0;
+  }
+  return result;
+}
+
 export const validCrewId = (id: unknown): id is string => typeof id === "string" && /^[a-z0-9]{1,24}$/.test(id);
 export const isQuestion = (id: unknown): id is string => typeof id === "string" && KNOWN.has(id);
 
@@ -33,10 +44,10 @@ let playable: Question[] | null = null;
 /** Reads the reported questions and the earned difficulties again, if this isolate's copy is older than maxAgeMs. */
 export async function loadLibrary(db: D1Database, maxAgeMs: number): Promise<void> {
   if (libraryLoadedAt && Date.now() - libraryLoadedAt < maxAgeMs) return;
-  const [flags, moved] = await db.batch<Record<string, unknown>>([
+  const [flags, moved] = metered(await db.batch<Record<string, unknown>>([
     db.prepare("SELECT question FROM flagged"),
     db.prepare("SELECT question, earned FROM stats WHERE earned IS NOT NULL AND earned <> label"),
-  ]);
+  ]));
   flagged = new Set(flags.results.map((row) => String(row.question)));
   earned = new Map(moved.results.map((row) => [String(row.question), Number(row.earned) as Difficulty]));
   libraryLoadedAt = Date.now();
@@ -60,7 +71,7 @@ const seenCache = new Map<string, { seen: Map<string, number>; at: number }>();
 export async function loadSeen(db: D1Database, crew: string, maxAgeMs: number): Promise<Map<string, number>> {
   const hit = seenCache.get(crew);
   if (hit && Date.now() - hit.at < maxAgeMs) return hit.seen;
-  const { results } = await db.prepare("SELECT question, at FROM seen WHERE crew = ?").bind(crew).all<{ question: string; at: number }>();
+  const { results } = metered(await db.prepare("SELECT question, at FROM seen WHERE crew = ?").bind(crew).all<{ question: string; at: number }>());
   const seen = new Map(results.map((row) => [row.question, Number(row.at)]));
   seenCache.set(crew, { seen, at: Date.now() });
   return seen;
@@ -79,8 +90,8 @@ export function seenBy(crew: string): Map<string, number> {
 /** The crew with this id, or the default crew when it is unknown (as getCrew on the Node server). */
 export async function resolveCrew(db: D1Database, id: unknown): Promise<string> {
   if (!validCrewId(id) || id === DEFAULT_CREW) return DEFAULT_CREW;
-  const row = await db.prepare("SELECT id FROM crews WHERE id = ?").bind(id).first<{ id: string }>();
-  return row ? row.id : DEFAULT_CREW;
+  const { results } = metered(await db.prepare("SELECT id FROM crews WHERE id = ?").bind(id).all<{ id: string }>());
+  return results[0]?.id ?? DEFAULT_CREW;
 }
 
 /**
@@ -89,7 +100,7 @@ export async function resolveCrew(db: D1Database, id: unknown): Promise<string> 
  * shows; counting every crew would read every row of `seen`.
  */
 export async function listCrews(db: D1Database, counted: string): Promise<CrewInfo[]> {
-  const { results } = await db.prepare("SELECT id, name FROM crews").all<{ id: string; name: string }>();
+  const { results } = metered(await db.prepare("SELECT id, name FROM crews").all<{ id: string; name: string }>());
   const crews = [{ id: DEFAULT_CREW, name: "" }, ...results.filter((c) => c.id !== DEFAULT_CREW)];
   return crews
     .sort((a, b) => Number(b.id === DEFAULT_CREW) - Number(a.id === DEFAULT_CREW) || a.id.localeCompare(b.id))
@@ -100,10 +111,10 @@ export async function addCrew(db: D1Database, rawName: unknown): Promise<CrewInf
   if (typeof rawName !== "string") return null;
   const name = rawName.replace(/\s+/g, " ").trim().slice(0, 24);
   if (!name) return null;
-  const count = await db.prepare("SELECT COUNT(*) AS n FROM crews").first<{ n: number }>();
-  if ((count?.n ?? 0) + 1 >= MAX_CREWS) return null; // the default crew counts too
+  const { results } = metered(await db.prepare("SELECT COUNT(*) AS n FROM crews").all<{ n: number }>());
+  if ((results[0]?.n ?? 0) + 1 >= MAX_CREWS) return null; // the default crew counts too
   const id = Array.from(crypto.getRandomValues(new Uint8Array(5)), (b) => b.toString(16).padStart(2, "0")).join("");
-  await db.prepare("INSERT INTO crews (id, name, created_at) VALUES (?, ?, ?)").bind(id, name, Date.now()).run();
+  metered(await db.prepare("INSERT INTO crews (id, name, created_at) VALUES (?, ?, ?)").bind(id, name, Date.now()).run());
   return { id, name, seen: 0 };
 }
 
@@ -111,7 +122,7 @@ export async function addCrew(db: D1Database, rawName: unknown): Promise<CrewInf
 export async function resetCrew(db: D1Database, id: unknown): Promise<boolean> {
   if (!validCrewId(id)) return false;
   if (id !== DEFAULT_CREW && (await resolveCrew(db, id)) !== id) return false;
-  await db.prepare("DELETE FROM seen WHERE crew = ?").bind(id).run();
+  metered(await db.prepare("DELETE FROM seen WHERE crew = ?").bind(id).run());
   seenCache.set(id, { seen: new Map(), at: Date.now() });
   return true;
 }
@@ -163,7 +174,7 @@ export async function flush(db: D1Database): Promise<void> {
   const batch = queued;
   queued = [];
   try {
-    await db.batch(batch);
+    metered(await db.batch(batch));
   } catch (err) {
     console.error(`could not save to D1: ${err instanceof Error ? err.message : String(err)}`);
   }

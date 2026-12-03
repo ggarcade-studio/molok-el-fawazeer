@@ -25,7 +25,10 @@
     "claude:dev": "node claude/dev/server.mjs",
     "claude:test": "node claude/test.mjs",
     "build:cloudflare": "node scripts/cloudflare.mjs build",
-    "cloudflare": "node scripts/cloudflare.mjs"
+    "cloudflare": "node scripts/cloudflare.mjs",
+    "test:cloudflare": "node tests/cloudflare/worker.mjs",
+    "check:deploy": "node tests/cloudflare/worker.mjs --remote",
+    "check:load": "node tests/cloudflare/load.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

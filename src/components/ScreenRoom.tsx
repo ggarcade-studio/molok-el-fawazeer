@@ -6,6 +6,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { drop } from "@/lib/http";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
 import { MAX_PLAYERS, TEAMS, type RoomView } from "@/lib/types";
@@ -37,8 +38,11 @@ export function ScreenRoom({ code }: { code: string }) {
       }
       try {
         const res = await fetch(`/api/rooms/${code}/screen`, { method: "POST" });
-        if (cancelled) return;
-        if (!res.ok) return setRefused(true);
+        if (cancelled || !res.ok) {
+          drop(res);
+          if (!cancelled) setRefused(true);
+          return;
+        }
         const data = (await res.json()) as Seat;
         writeStored(`screen:${code}`, JSON.stringify(data));
         setSeat(data);

@@ -8,16 +8,22 @@
 // The main module may export only the handler and the Durable Object class: the
 // runtime treats every export as an entry point.
 
+import { DEAL_BODY_CHARS, dealHand } from "../../src/lib/deal";
 import { stockOf } from "../../src/lib/engine";
 import { langRedirect } from "../../src/lib/lang-redirect";
 import { randomCode } from "../../src/lib/server/room-engine";
 import { CATEGORY_IDS, QTYPES, type QType } from "../../src/lib/types";
 import * as data from "./data";
+import { Deal } from "./deal";
 import { MAX_MESSAGE_CHARS, Room, type Reply, type Timing } from "./room";
 
-export { Room };
+export { Deal, Room };
 
 const ROOM_CODE = /^[A-Z]{4}$/;
+/** A one-phone deal's photo holder: "d-" and 16 hex digits. */
+const DEAL_ID = /^d-[0-9a-f]{16}$/;
+/** The first questions of a deal whose photos must be ready before play starts, as on the Node server. */
+const DEAL_READY = 15;
 /** Set only by `wrangler dev --var FAWAZEER_TEST_HOOKS:1` in the local checks; never deployed. */
 interface TestVars {
   FAWAZEER_TEST_HOOKS?: string;
@@ -58,9 +64,9 @@ const reply = (run: () => Promise<Reply>) =>
   });
 
 /** A JSON object from a request body, at most as long as the Node server allows. */
-async function readBody(request: Request): Promise<Record<string, unknown> | null> {
+async function readBody(request: Request, maxChars = MAX_MESSAGE_CHARS): Promise<Record<string, unknown> | null> {
   const text = await request.text();
-  if (text.length > MAX_MESSAGE_CHARS) return null;
+  if (text.length > maxChars) return null;
   try {
     const body: unknown = text ? JSON.parse(text) : {};
     return body && typeof body === "object" && !Array.isArray(body) ? (body as Record<string, unknown>) : null;
@@ -113,9 +119,55 @@ async function crews(request: Request, env: Env, url: URL): Promise<Response> {
   return json({ crews: await data.listCrews(db, crew), total: all.length, crew, stock });
 }
 
-/** A photo for a picture question, by its room and key. The room keeps it; Cloudflare's cache spares asking the room again. */
-async function photo(request: Request, env: Env, ctx: ExecutionContext, code: string, key: string): Promise<Response> {
-  const cacheKey = new Request(new URL(`/api/img/${code}/${key}`, request.url).toString());
+/**
+ * Deals the questions for a game played on one phone, answers included (there is
+ * no second screen to keep them from), in parts (src/lib/deal.ts). The deal's
+ * photos are fetched and kept by a Deal object of its own; the first ones must be
+ * ready before play starts, and a question whose photo cannot be had is left out.
+ */
+async function deal(request: Request, env: Env): Promise<Response> {
+  const body = await readBody(request, DEAL_BODY_CHARS);
+  if (!body) return json({ error: "bad-request" }, 400);
+  await data.loadLibrary(env.DB, LIBRARY_FRESH_MS);
+  const crew = await data.resolveCrew(env.DB, body.crew);
+  const dealt = dealHand(data.library(), body, await data.loadSeen(env.DB, crew, SEEN_FRESH_MS));
+  const urls = dealt.map((q) => q.img).filter((url): url is string => Boolean(url));
+  if (!urls.length) return json({ questions: dealt });
+  const id = `d-${Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("")}`;
+  const readyFirst = dealt.slice(0, DEAL_READY).filter((q) => q.img).length;
+  const { keys, failed } = await env.DEAL.get(env.DEAL.idFromName(id)).hold(urls, readyFirst);
+  const keyOf = new Map(urls.map((url, i) => [url, keys[i]]));
+  const missing = new Set(failed);
+  const questions = dealt.filter((q) => !q.img || !missing.has(q.img)).map((q) => (q.img ? { ...q, img: `/api/img/${id}/${keyOf.get(q.img)}` } : q));
+  return json({ questions });
+}
+
+/**
+ * A one-phone game reports the questions it asked, so the crew is not asked
+ * them again next time, and how each was answered, so the library learns.
+ */
+async function seen(request: Request, env: Env): Promise<Response> {
+  const body = await readBody(request);
+  if (!body) return json({ error: "bad-request" }, 400);
+  const crew = await data.resolveCrew(env.DB, body.crew);
+  const ids = Array.isArray(body.ids) ? body.ids.filter(data.isQuestion).slice(0, 200) : [];
+  if (ids.length) data.markSeen(env.DB, crew, ids);
+  const results = Array.isArray(body.results) ? (body.results.slice(0, 200) as unknown[]) : [];
+  let counted = 0;
+  for (const r of results) {
+    if (!r || typeof r !== "object") continue;
+    const { id, correct, pick } = r as Record<string, unknown>;
+    if (!data.isQuestion(id) || typeof correct !== "boolean") continue;
+    data.recordAnswers(env.DB, id, [{ correct, pick: typeof pick === "string" ? pick : undefined }]);
+    counted++;
+  }
+  await data.flush(env.DB);
+  return json({ ok: true, marked: ids.length, counted });
+}
+
+/** A photo for a picture question, by its holder (a room's code or a deal's id) and key. Cloudflare's cache spares asking the holder again. */
+async function photo(request: Request, env: Env, ctx: ExecutionContext, holder: string, key: string): Promise<Response> {
+  const cacheKey = new Request(new URL(`/api/img/${holder}/${key}`, request.url).toString());
   const cache = caches.default;
   let type: string;
   let body: ArrayBuffer | ReadableStream | null;
@@ -124,7 +176,7 @@ async function photo(request: Request, env: Env, ctx: ExecutionContext, code: st
     type = hit.headers.get("Content-Type") ?? "application/octet-stream";
     body = hit.body;
   } else {
-    const found = await roomOf(env, code).photo(key);
+    const found = DEAL_ID.test(holder) ? await env.DEAL.get(env.DEAL.idFromName(holder)).photo(key) : await roomOf(env, holder).photo(key);
     if (!found) return new Response(null, { status: 404, headers: NO_STORE });
     type = found.type;
     body = found.body;
@@ -138,7 +190,7 @@ async function photo(request: Request, env: Env, ctx: ExecutionContext, code: st
 
 /** Local checks only: counters for the load replay, shorter waits, and the question on the table. */
 async function testRoute(request: Request, env: Env, url: URL): Promise<Response> {
-  if (url.pathname === "/api/test/metrics") return json({ workerRequests });
+  if (url.pathname === "/api/test/metrics") return json({ workerRequests, d1: data.d1Meter });
   const [, , , section, rawCode, action] = url.pathname.split("/");
   const code = (rawCode ?? "").toUpperCase();
   if (section !== "rooms" || !ROOM_CODE.test(code)) return json({ error: "not-found" }, 404);
@@ -147,7 +199,7 @@ async function testRoute(request: Request, env: Env, url: URL): Promise<Response
   if (action === "peek") return withTimeout(async () => json(await room.peek()));
   if (action === "timing" && request.method === "POST") {
     const timing: Timing = {};
-    for (const key of ["hostGraceMs", "emptyMs", "silentMs", "stepMs"] as const) {
+    for (const key of ["hostGraceMs", "emptyMs", "silentMs", "stepMs", "pauseMs"] as const) {
       const value = Number(url.searchParams.get(key));
       if (value > 0) timing[key] = value;
     }
@@ -168,10 +220,15 @@ async function api(request: Request, env: Env, ctx: ExecutionContext, url: URL):
   if (url.pathname === "/api/host-info" && method === "GET") return json({ addresses: [] });
   if (url.pathname === "/api/crews" && (method === "GET" || method === "POST")) return withTimeout(() => crews(request, env, url));
   if (url.pathname === "/api/rooms" && method === "POST") return withTimeout(() => createRoom(request, env));
+  if (url.pathname === "/api/deal" && method === "POST") return withTimeout(() => deal(request, env));
+  if (url.pathname === "/api/seen" && method === "POST") return withTimeout(() => seen(request, env));
 
   const [, , section, rawCode, action, ...rest] = url.pathname.split("/");
   const code = (rawCode ?? "").toUpperCase();
-  if (section === "img" && ROOM_CODE.test(code) && action && !rest.length && method === "GET") return withTimeout(() => photo(request, env, ctx, code, action));
+  if (section === "img" && action && !rest.length && method === "GET") {
+    const holder = DEAL_ID.test(rawCode ?? "") ? rawCode : ROOM_CODE.test(rawCode ?? "") ? rawCode : null;
+    return holder ? withTimeout(() => photo(request, env, ctx, holder, action)) : json({ error: "not-found" }, 404);
+  }
   if (section === "rooms" && rawCode && !rest.length) {
     if (!ROOM_CODE.test(code)) return json({ error: "not-found" }, 404);
     const room = roomOf(env, code);

@@ -23,26 +23,34 @@
     // 404.html without the Worker ever running. The Worker serves 404.html itself.
     "binding": "ASSETS"
   },
-  // One Durable Object per room code (SQLite storage, on the Free plan).
+  // One Durable Object per room code, and one per one-phone deal to keep its photos
+  // (SQLite storage, on the Free plan).
   "durable_objects": {
-    "bindings": [{ "name": "ROOM", "class_name": "Room" }]
+    "bindings": [
+      { "name": "ROOM", "class_name": "Room" },
+      { "name": "DEAL", "class_name": "Deal" }
+    ]
   },
   // Never edit or reorder these; a new class or a rename is a new tag at the end.
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room", "Deal"] }],
   // What the game remembers between nights: the questions each crew has seen, reported
   // questions and how each question has been answered. Tables in cloudflare/migrations/.
   "d1_databases": [{ "binding": "DB", "database_name": "molok-el-fawazeer", "migrations_dir": "cloudflare/migrations" }],
   // Branch Previews get their own new, empty Durable Object namespace, so a branch never
-  // touches live rooms. Bindings are not inherited, so ROOM is repeated here, and a Preview
+  // touches live rooms. Bindings are not inherited, so ROOM and DEAL are repeated here, and a Preview
   // gets a database of its own: D1 is shared with production unless bound separately.
   "previews": {
     "durable_objects": {
-      "bindings": [{ "name": "ROOM", "class_name": "Room" }]
+      "bindings": [
+        { "name": "ROOM", "class_name": "Room" },
+        { "name": "DEAL", "class_name": "Deal" }
+      ]
     },
     "d1_databases": [{ "binding": "DB", "database_name": "molok-el-fawazeer-preview", "migrations_dir": "cloudflare/migrations" }]
   },
   // MOLOK_CONTACT (how Wikimedia can reach whoever runs the game, sent with each photo
-  // request) is a variable set in the Cloudflare dashboard, never kept here. Deploys keep it.
+  // request) is a secret, set once with `npx wrangler secret put MOLOK_CONTACT` and never kept
+  // here. Deploys keep secrets; keep_vars also keeps it if it is set as a plain dashboard variable.
   "keep_vars": true,
   // Workers Logs: every Worker and Durable Object call (URL, status, errors) shows in the
   // dashboard. Static file requests never run the Worker, so they are not logged.

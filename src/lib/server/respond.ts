@@ -14,9 +14,9 @@ export async function respond(run: () => unknown | Promise<unknown>): Promise<Re
   }
 }
 
-export async function readBody(request: Request): Promise<Record<string, unknown>> {
+export async function readBody(request: Request, maxChars = 12000): Promise<Record<string, unknown>> {
   const text = await request.text();
-  if (text.length > 12000) throw new SyntaxError("too large");
+  if (text.length > maxChars) throw new SyntaxError("too large");
   const body = text ? JSON.parse(text) : {};
   if (!body || typeof body !== "object" || Array.isArray(body)) throw new SyntaxError("not an object");
   return body as Record<string, unknown>;

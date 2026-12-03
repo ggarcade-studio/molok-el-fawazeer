@@ -5,6 +5,7 @@
 // device's, reactions floating by, and the sounds everyone hears together.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { drop } from "@/lib/http";
 import { connectRoomSocket, sendOverSocket } from "@/lib/room-socket";
 import { play } from "@/lib/sound";
 import type { RoomEvent, RoomView } from "@/lib/types";
@@ -100,11 +101,12 @@ export function useRoom(code: string, seat: Seat | null, handlers: { onGone: () 
       if (!seat) return;
       if (ON_CLOUDFLARE && sendOverSocket(code, { type, ...extra })) return;
       try {
-        await fetch(`/api/rooms/${code}/action`, {
+        const res = await fetch(`/api/rooms/${code}/action`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ ...seat, type, ...extra }),
         });
+        drop(res);
       } catch {
         // the live feed will show whether it went through
       }

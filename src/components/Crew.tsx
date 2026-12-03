@@ -5,6 +5,7 @@
 // to the next. Most people only ever need the one crew that is there already.
 
 import { useCallback, useEffect, useState } from "react";
+import { drop } from "@/lib/http";
 import { useStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
 import type { CrewInfo, QType } from "@/lib/types";
@@ -28,6 +29,7 @@ export function useCrew(cats: string[] = [], types: QType[] = []) {
     try {
       const res = await fetch(`/api/crews?${new URLSearchParams({ crew, cats: catKey, types: typeKey })}`);
       if (res.ok) setState(await res.json());
+      else drop(res);
     } catch {
       // the picker simply stays empty
     }
@@ -48,7 +50,9 @@ export function CrewPicker({ crew, state, refresh, choose }: ReturnType<typeof u
 
   async function post(body: Record<string, unknown>) {
     const res = await fetch("/api/crews", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-    return res.ok ? await res.json() : null;
+    if (res.ok) return await res.json();
+    drop(res);
+    return null;
   }
   async function add(e: React.FormEvent) {
     e.preventDefault();

@@ -52,6 +52,8 @@ export interface Timing {
   emptyMs?: number;
   silentMs?: number;
   stepMs?: number;
+  /** The load replay's compressed clock: a pause (round intro, reveal, standings) lasts at most this long. */
+  pauseMs?: number;
 }
 
 /** Billable work, counted by this code for the local load replay (one row per key read or written). */
@@ -77,6 +79,9 @@ interface Stored {
   /** Only in local checks. */
   timing?: Timing;
 }
+
+/** Each room's meter, kept by the isolate so it survives the object sleeping (local checks only read it). */
+const meters = new Map<string, Meter>();
 
 /** Kept on each socket, so it survives the object sleeping. */
 interface Attachment {
@@ -164,11 +169,14 @@ export class Room extends DurableObject<Env> {
   private queue: Promise<unknown> = Promise.resolve();
   private photoQueue: string[] = [];
   private photoBusy = new Set<string>();
-  private meter: Meter = { requests: 0, messages: 0, alarms: 0, rowsRead: 0, rowsWritten: 0 };
+  private meter: Meter;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
     db = env.DB;
+    const id = ctx.id.toString();
+    if (!meters.has(id)) meters.set(id, { requests: 0, messages: 0, alarms: 0, rowsRead: 0, rowsWritten: 0 });
+    this.meter = meters.get(id)!;
     // Keep-alive pings are answered by the runtime without waking the object, and are not charged.
     ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair("ping", "pong"));
     // Runs again after every wake-up: one row read.
@@ -476,6 +484,8 @@ export class Room extends DurableObject<Env> {
     } finally {
       current = null;
     }
+    const pauseMs = stored.timing?.pauseMs;
+    if (pauseMs && room.due?.what === "goOn") room.due.at = Math.min(room.due.at, Date.now() + pauseMs);
     if (effects.changed || opts.save || room.due !== due) await this.save();
     for (const pid of effects.dismissed) this.dismiss(pid);
     if (effects.changed) this.broadcast();

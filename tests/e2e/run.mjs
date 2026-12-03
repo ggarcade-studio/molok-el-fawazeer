@@ -3,6 +3,8 @@
 //   npm run test:e2e                 build, start on a spare port, run every test
 //   npm run test:e2e -- --no-build   reuse the last build
 //   npm run test:e2e -- buzzer       only tests whose name contains "buzzer"
+//   npm run test:e2e -- --cloudflare the Cloudflare build instead, on the local
+//                                    Cloudflare runtime (scripts/cloudflare.mjs)
 //
 // Uses the Edge or Chrome already installed on this computer (through
 // playwright-core), so there is no browser to download. The server runs with
@@ -11,17 +13,19 @@
 // tests/e2e/failures/.
 
 import { spawn, spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
+import { buildCloudflare, startWorker, stopWorker } from "../../scripts/cloudflare.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const NEXT = path.join(ROOT, "node_modules", "next", "dist", "bin", "next");
-const PORT = 3210;
-const BASE = `http://localhost:${PORT}`;
 const args = process.argv.slice(2);
+const CLOUDFLARE = args.includes("--cloudflare");
+const PORT = CLOUDFLARE ? 3211 : 3210;
+const BASE = `http://${CLOUDFLARE ? "127.0.0.1" : "localhost"}:${PORT}`;
 const only = args.find((a) => !a.startsWith("--"));
 const PHONE = { width: 390, height: 844 };
 const SMALL_PHONE = { width: 360, height: 640 };
@@ -64,11 +68,23 @@ async function until(fn, message, timeout = 15000) {
 // ---------- server and browser ----------
 
 let server;
+let worker;
+let workerState;
 let browser;
 const openContexts = new Set();
 const openFeeds = new Set();
 
 async function startServer() {
+  if (CLOUDFLARE) {
+    if (!args.includes("--no-build")) {
+      console.log("Building the Cloudflare version…");
+      buildCloudflare();
+    }
+    // A fresh store for rooms and the database each run, and drawn photos.
+    workerState = mkdtempSync(path.join(tmpdir(), "molok-e2e-cf-"));
+    worker = (await startWorker(PORT, workerState, { extra: ["--var", "MOLOK_FAKE_IMAGES:1"] })).child;
+    return;
+  }
   if (!args.includes("--no-build")) {
     console.log("Building…");
     const built = spawnSync(process.execPath, [NEXT, "build"], { cwd: ROOT, stdio: "pipe" });
@@ -109,7 +125,7 @@ async function open(urlPath, { viewport = DESKTOP, locale = "en-US" } = {}) {
   page.on("pageerror", (e) => page.problems.push(String(e)));
   page.on("console", (m) => {
     // A live feed that closes when a test leaves a room is not a fault.
-    if (m.type() === "error" && !/Failed to load resource|EventSource/.test(m.text())) page.problems.push(m.text());
+    if (m.type() === "error" && !/Failed to load resource|EventSource|WebSocket/.test(m.text())) page.problems.push(m.text());
   });
   await page.goto(BASE + urlPath, { waitUntil: "networkidle" });
   return page;
@@ -137,6 +153,7 @@ const act = (code, seat, type, extra = {}) => api("POST", `/api/rooms/${code}/ac
 
 /** Opens a seat's live feed. `feed.view` is always the latest state; `feed.raw` is everything received. */
 async function watch(code, seat) {
+  if (CLOUDFLARE) return watchSocket(code, seat);
   const controller = new AbortController();
   const res = await fetch(`${BASE}/api/rooms/${code}/events?pid=${seat.pid}&token=${seat.token}`, { signal: controller.signal });
   const feed = { view: null, raw: "", events: [], close: () => controller.abort() };
@@ -168,6 +185,24 @@ async function watch(code, seat) {
     }
   })();
   await until(() => feed.view, "the first state on a live feed");
+  return feed;
+}
+
+/** The Cloudflare build's live feed: the room's WebSocket, as src/lib/room-socket.ts opens it. */
+async function watchSocket(code, seat) {
+  const ws = new WebSocket(`${BASE.replace(/^http/, "ws")}/api/rooms/${code}/ws`);
+  const feed = { view: null, raw: "", events: [], refused: null, close: () => ws.close(1000) };
+  openFeeds.add(feed);
+  ws.addEventListener("open", () => ws.send(JSON.stringify({ type: "hello", pid: seat.pid, token: seat.token })));
+  ws.addEventListener("message", (msg) => {
+    if (msg.data === "pong") return;
+    feed.raw += `${msg.data}\n`;
+    const event = JSON.parse(msg.data);
+    if (event.type === "refused") feed.refused = event.reason;
+    feed.events.push(event);
+    if (event.type === "state") feed.view = event.state;
+  });
+  await until(() => feed.view || feed.refused, "the first state on a live feed");
   return feed;
 }
 
@@ -302,6 +337,10 @@ test("api: actions need the player's own token", async () => {
 test("api: the live feed refuses a wrong token", async () => {
   const code = await newRoom();
   const seat = await joinApi(code, "Hamada");
+  if (CLOUDFLARE) {
+    equal((await watch(code, { pid: seat.pid, token: "wrong" })).refused, "forbidden", "a refusal");
+    return;
+  }
   const res = await fetch(`${BASE}/api/rooms/${code}/events?pid=${seat.pid}&token=wrong`);
   const text = await res.text();
   assert(text.includes("event: refused"), `expected a refusal, got ${text.slice(0, 80)}`);
@@ -354,11 +393,12 @@ test("api: photos are served under a random address, and an unknown one is a 404
   await act(code, a, "settings", { ...PLAIN, types: ["pic"] });
   await act(code, a, "start");
   const view = await until(() => a.feed.view.phase === "question" && a.feed.view, "a picture question");
-  assert(/^\/api\/img\/[\w-]{12,}$/.test(view.q.img), `odd photo address ${view.q.img}`);
+  // On Cloudflare the room's code comes first: the room keeps its photos.
+  assert((CLOUDFLARE ? /^\/api\/img\/[A-Z]{4}\/[\w-]{12,}$/ : /^\/api\/img\/[\w-]{12,}$/).test(view.q.img), `odd photo address ${view.q.img}`);
   const res = await fetch(BASE + view.q.img);
   equal(res.status, 200, "the photo");
   assert((res.headers.get("content-type") ?? "").startsWith("image/"), "an image");
-  equal((await fetch(`${BASE}/api/img/nothing-here`)).status, 404, "an unknown key");
+  equal((await fetch(`${BASE}/api/img/${CLOUDFLARE ? `${code}/` : ""}nothing-here`)).status, 404, "an unknown key");
 });
 
 test("api: crews remember what they have seen, and a one-phone deal avoids it", async () => {
@@ -383,7 +423,8 @@ test("api: crews remember what they have seen, and a one-phone deal avoids it", 
   const after = (await api("GET", `/api/crews?crew=${made.id}&cats=a-proverbs`)).json;
   equal(after.stock.total - after.stock.fresh, 10, "seen in this category");
   equal(after.crews.find((c) => c.id === made.id).seen, 10, "seen by the crew");
-  equal(after.crews.find((c) => c.id === "main").seen, before.crews[0].seen, "the other crew is untouched");
+  // Asked for by name: on Cloudflare only the chosen crew's count is worked out (see cloudflare/src/data.ts).
+  equal((await api("GET", "/api/crews?crew=main")).json.crews.find((c) => c.id === "main").seen, before.crews[0].seen, "the other crew is untouched");
 
   const again = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10, show: false })).json.questions;
   assert(!again.some((q) => ids.includes(q.id)), "a second deal repeats a question the crew has seen");
@@ -1310,5 +1351,15 @@ try {
 } finally {
   await browser?.close().catch(() => {});
   server?.kill();
+  if (worker) stopWorker(worker);
+  // Windows lets go of the runtime's database files a moment after it stops.
+  for (let i = 0; workerState && i < 20; i++) {
+    try {
+      rmSync(workerState, { recursive: true, force: true });
+      break;
+    } catch {
+      await sleep(500);
+    }
+  }
 }
 process.exit(failed ? 1 : 0);
