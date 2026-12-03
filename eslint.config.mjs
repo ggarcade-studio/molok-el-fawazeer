@@ -19,6 +19,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Made by `wrangler types`, and the local Cloudflare runtime's state.
+    "cloudflare/worker-configuration.d.ts",
+    ".wrangler/**",
   ]),
 ]);
 

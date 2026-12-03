@@ -13,7 +13,7 @@
     "questions:build": "node scripts/build-library.mjs",
     "bots": "node dev/bot.mjs",
     "lint": "eslint",
-    "typecheck": "next typegen && tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit && wrangler types cloudflare/worker-configuration.d.ts && tsc --noEmit -p cloudflare",
     "test": "vitest run",
     "test:e2e": "node tests/e2e/run.mjs",
     "test:all": "vitest run && node tests/e2e/run.mjs",
@@ -23,7 +23,12 @@
     "photos:fetch": "node scripts/fetch-photos.mjs",
     "claude:build": "node claude/build.mjs",
     "claude:dev": "node claude/dev/server.mjs",
-    "claude:test": "node claude/test.mjs"
+    "claude:test": "node claude/test.mjs",
+    "build:cloudflare": "node scripts/cloudflare.mjs build",
+    "cloudflare": "node scripts/cloudflare.mjs",
+    "test:cloudflare": "node tests/cloudflare/worker.mjs",
+    "check:deploy": "node tests/cloudflare/worker.mjs --remote",
+    "check:load": "node tests/cloudflare/load.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -43,6 +48,7 @@
     "playwright-core": "^1.65.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.1",
+    "wrangler": "4.164.0"
   }
 }

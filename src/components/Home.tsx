@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { drop } from "@/lib/http";
 import { play } from "@/lib/sound";
 import { FORMAT_TEXT } from "@/lib/strings";
 import { FORMATS, type Format } from "@/lib/types";
@@ -28,7 +29,10 @@ export function Home() {
     play("tap");
     try {
       const res = await fetch("/api/rooms", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ format, crew: crew.crew }) });
-      if (!res.ok) throw new Error(String(res.status));
+      if (!res.ok) {
+        drop(res);
+        throw new Error(String(res.status));
+      }
       const data = (await res.json()) as { code: string };
       router.push(`/${lang}/room/${data.code}`);
     } catch {

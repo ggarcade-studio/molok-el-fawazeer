@@ -126,6 +126,8 @@ export const SECOND_CHOICES = [15, 20, 30];
 export const TEAM_CHOICES = [0, 2, 3, 4];
 export const MAX_PLAYERS = 10;
 export const JOKERS_PER_GAME = 2;
+/** A one-phone game is dealt this many questions at a time at most (see src/lib/deal.ts). */
+export const DEAL_PART = 60;
 
 /** Team colours and names. Mint and tomato are kept for right and wrong. */
 export const TEAMS: { color: string; ar: string; en: string }[] = [
