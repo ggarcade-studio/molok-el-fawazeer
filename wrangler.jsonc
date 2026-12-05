@@ -82,7 +82,8 @@
 			{
 				"binding": "DB",
 				"database_name": "molok-el-fawazeer-preview",
-				"migrations_dir": "cloudflare/migrations"
+				"migrations_dir": "cloudflare/migrations",
+				"database_id": "11935365-f525-4de0-8d44-0f23687489fa"
 			}
 		]
 	},

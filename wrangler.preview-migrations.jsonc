@@ -1,0 +1,14 @@
+// Only for applying D1 migrations to the shared Preview database (branch Previews use it via
+// the "previews" block in wrangler.jsonc). Name and id must match that block.
+//   npx wrangler d1 migrations apply PREVIEW_DB --remote --config wrangler.preview-migrations.jsonc
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"d1_databases": [
+		{
+			"binding": "PREVIEW_DB",
+			"database_name": "molok-el-fawazeer-preview",
+			"database_id": "11935365-f525-4de0-8d44-0f23687489fa",
+			"migrations_dir": "cloudflare/migrations"
+		}
+	]
+}
