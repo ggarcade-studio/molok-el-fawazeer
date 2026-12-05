@@ -182,7 +182,30 @@ npx wrangler secret put MOLOK_CONTACT
 npm run check:deploy
 ```
 
-`d1 create` writes the database's id into `wrangler.jsonc`. The first deploy creates the address `fawazeer.molok.gg` (the `molok.gg` zone must not already have a `fawazeer` record) and its certificate. Later deploys: `npm run build:cloudflare`, then `npx wrangler deploy`; after a change to `cloudflare/migrations/`, run `npx wrangler d1 migrations apply DB --remote` first. To go back: `npx wrangler rollback` (it cannot undo the database or cross a Durable Object migration).
+`d1 create` writes the database's id into `wrangler.jsonc`. The first deploy creates the address `fawazeer.molok.gg` (the `molok.gg` zone must not already have a `fawazeer` record) and its certificate. To deploy by hand later: `npm run build:cloudflare`, then `npx wrangler deploy`; after a change to `cloudflare/migrations/`, run `npx wrangler d1 migrations apply DB --remote` first. To go back: `npx wrangler rollback` (it cannot undo the database or cross a Durable Object migration).
+
+### Deploying from GitHub (Workers Builds)
+
+Once Workers Builds is connected, every push to `main` deploys production, and every other branch gets a Preview at a workers.dev address with its own empty rooms.
+
+**Previews share one database**, `molok-el-fawazeer-preview`, bound in the `previews` block of `wrangler.jsonc`: never production's. Its tables are applied with a separate config, `wrangler.preview-migrations.jsonc`, which names the same database:
+
+```bash
+npx wrangler d1 migrations apply PREVIEW_DB --remote --config wrangler.preview-migrations.jsonc
+```
+
+Settings for the Worker `molok-el-fawazeer` (Settings → Builds → Connect, repository `ggarcade-studio/molok-el-fawazeer`):
+
+| Setting | Value |
+|---|---|
+| Production branch | `main` |
+| Root directory | `/` |
+| Build command | `npm run build:cloudflare` |
+| Deploy command | `npx wrangler d1 migrations apply DB --remote && npx wrangler deploy` |
+| Builds for non-production branches | on |
+| Preview command | `npx wrangler d1 migrations apply PREVIEW_DB --remote --config wrangler.preview-migrations.jsonc && npx wrangler preview` |
+
+Both commands apply new migrations before the code that needs them; a migration already applied is skipped. `MOLOK_CONTACT` stays set across deploys (`keep_vars`). Previews may not have it, in which case Wikimedia refuses their photos and picture questions are swapped for others.
 
 ## Project layout
 
