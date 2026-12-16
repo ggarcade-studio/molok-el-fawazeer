@@ -437,10 +437,12 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
       </div>
     );
   } else if (q && (asking || revealed)) {
-    // In the show round the host judges instead of buzzing.
-    const judging = q.type === "say" && isHost && asking;
+    // A show-round prompt's judge rules on it instead of buzzing.
+    const judging = q.type === "say" && asking && Boolean(view.yours.judge);
     const buzzing = q.mode === "buzz" && asking && !judging;
     const by = view.players.find((p) => p.id === view.buzz?.by);
+    const teammate = Boolean(by && me && by.id !== me.id && view.settings.teams && by.team >= 0 && by.team === me.team);
+    const opensAt = view.reading ? view.reading.until - offset : 0;
     const answerSpan = q.type === "tf" ? 6000 : q.type === "say" && q.kind !== "backwards" ? 15_000 : 10_000;
     dock = (
       <Dock
@@ -455,11 +457,12 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         buzzer={
           buzzing
             ? {
-                state: view.buzz ? (view.buzz.by === view.you ? "mine" : "theirs") : me?.out ? "out" : "open",
+                state: view.buzz ? (view.buzz.by === view.you ? "mine" : teammate ? "team" : "theirs") : me?.out ? "out" : "open",
                 name: by?.name ?? "",
                 until: (view.buzz?.until ?? 0) - offset,
                 span: answerSpan,
                 onBuzz: buzz,
+                opensAt,
               }
             : undefined
         }
@@ -551,7 +554,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     );
     if (fiftyButton && acted) {
       status = fiftyButton;
-    } else if (!acted && view.settings.joker && !q.wager && !(q.type === "say" && isHost) && !watching) {
+    } else if (!acted && view.settings.joker && !q.wager && !(q.type === "say" && view.judge === view.you) && !watching) {
       status = (
         <span className="flex flex-wrap gap-2">
         <button
@@ -591,6 +594,8 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   let cardBanner: string | null = null;
   if (view.tiebreak && (asking || revealed)) {
     cardBanner = fill(t.tiebreak, { names: view.players.filter((p) => view.tiebreak!.includes(p.id)).map((p) => p.name).join(" · ") });
+  } else if (asking && q?.type === "say" && view.judge && view.judge !== view.you) {
+    cardBanner = fill(t.judgedBy, { name: view.players.find((p) => p.id === view.judge)?.name ?? "" });
   } else if (revealed && q?.mode === "buzz") {
     const winner = view.players.find((p) => p.correct === true);
     cardBanner = winner ? `👑 ${winner.name}` : t.nobody;
@@ -653,6 +658,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
             q={q}
             sol={view.sol}
             clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
+            reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null}
             stamp={stampFor(view)}
             banner={cardBanner}
           />

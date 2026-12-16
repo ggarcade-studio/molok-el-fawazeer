@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { getCrew, resetCrew } from "@/lib/server/crews";
 import { resetStats, tallyOf } from "@/lib/server/stats";
 import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
+import { readingMs } from "@/lib/engine";
 import { DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
 
 // Online rooms, driven the way browsers drive them: join, open the live feed,
@@ -30,15 +31,23 @@ interface Seat {
 function watch(code: string, pid: string, token: string): Seat {
   const events: RoomEvent[] = [];
   const leaveFeed = subscribe(code, pid, token, (e) => events.push(e));
+  const view = () => {
+    const states = events.filter((e) => e.type === "state");
+    return (states[states.length - 1] as { state: RoomView }).state;
+  };
   return {
     pid,
     token,
     events,
     get view() {
-      const states = events.filter((e) => e.type === "state");
-      return (states[states.length - 1] as { state: RoomView }).state;
+      return view();
     },
-    send: (type, extra = {}) => act(code, { pid, token, type, ...extra }),
+    send: (type, extra = {}) => {
+      // On the buzzer a question appears a word at a time first; a player buzzes once it has.
+      const reading = type === "buzz" ? view()?.reading : null;
+      if (reading && reading.until > Date.now()) vi.advanceTimersByTime(reading.until - Date.now());
+      return act(code, { pid, token, type, ...extra });
+    },
     leaveFeed,
   };
 }
@@ -65,6 +74,9 @@ async function begin(r: ReturnType<typeof room>) {
   r.host.send("start");
   await tick(INTRO_MS);
   expect(r.host.view.phase).toBe("question");
+  // A buzzer question appears a word at a time before its clock starts.
+  const reading = r.host.view.reading;
+  if (reading) await tick(reading.until - Date.now());
 }
 
 /** The right answer to the question on the table, straight from the server's memory. */
@@ -557,40 +569,51 @@ describe("a tie at the top", () => {
 });
 
 describe("the show round", () => {
-  it("comes halfway through a longer game, and the host judges what is said out loud", async () => {
+  it("comes halfway through a longer game, and the players take turns to judge what is said out loud", async () => {
     const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], questions: 20, show: true });
     await begin(r);
     await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
     expect(r.host.view).toMatchObject({ round: 2, rounds: 4 });
     if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
-    const [host, a, b] = r.seats;
     const kinds: string[] = [];
+    const judges: string[] = [];
     for (let i = 0; i < 5; i++) {
       const { question } = peek(r.code)!;
       kinds.push(question.kind!);
+      // This prompt's judge, the same on every phone; the other two play it.
+      const judgeId = r.host.view.judge!;
+      judges.push(judgeId);
+      const judge = r.seats.find((s) => s.pid === judgeId)!;
+      const [a, b] = r.seats.filter((s) => s !== judge);
+      for (const seat of r.seats) expect(seat.view.judge).toBe(judgeId);
       expect(a.view.q).toMatchObject({ type: "say", mode: "buzz", kind: question.kind, options: null });
       // Only the judge sees what to judge by.
       expect(a.view.yours.judge).toBeNull();
-      expect(host.view.yours.judge).toEqual({ key: question.a ?? null });
+      expect(b.view.yours.judge).toBeNull();
+      expect(judge.view.yours.judge).toEqual({ key: question.a ?? null });
       if (question.kind === "backwards") expect(JSON.stringify(a.view)).not.toContain((question.a as { en: string }).en);
       // The judge does not buzz, and nobody types an answer.
-      host.send("buzz");
-      expect(host.view.buzz).toBeNull();
+      judge.send("buzz");
+      expect(judge.view.buzz).toBeNull();
       a.send("answer", { answer: true });
       expect(a.view.phase).toBe("question");
       const before = [me(a).score, me(b).score];
       a.send("buzz");
       expect(errorCode(() => a.send("rule", { verdict: true }))).toBe("forbidden");
-      host.send("rule", { verdict: false });
+      expect(errorCode(() => b.send("rule", { verdict: true }))).toBe("forbidden");
+      judge.send("rule", { verdict: false });
       expect(me(a)).toMatchObject({ out: true, score: before[0] - 50 });
       expect(a.view.phase).toBe("question"); // open to the others
       b.send("buzz");
-      host.send("rule", { verdict: true });
+      judge.send("rule", { verdict: true });
       expect(b.view.phase).toBe("reveal");
       expect(me(b).score).toBe(before[1] + 100);
       await tick(REVEAL_MS + 50);
     }
     expect(kinds.sort()).toEqual(["backwards", "backwards", "song", "song", "three"]);
+    // Everyone judged, the host included, and nobody judged twice in a row.
+    expect(new Set(judges)).toEqual(new Set(r.seats.map((s) => s.pid)));
+    for (let i = 1; i < judges.length; i++) expect(judges[i]).not.toBe(judges[i - 1]);
     // Made up fresh: nothing from the show round is remembered as seen.
     expect([...getCrew("main").seen.keys()].some((id) => id.startsWith("show-"))).toBe(false);
   });
@@ -601,10 +624,35 @@ describe("the show round", () => {
     await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
     if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
     const { question } = peek(r.code)!;
-    r.seats[1].send("buzz");
+    const speaker = r.seats.find((s) => s.pid !== r.host.view.judge)!;
+    speaker.send("buzz");
     expect(r.host.view.buzz!.until - r.host.view.now).toBe(question.kind === "backwards" ? ANSWER_MS : ANSWER_MS * 1.5);
     await tick(ANSWER_MS * 1.5 + 500);
-    expect(me(r.seats[1]).out).toBe(true);
+    expect(me(speaker).out).toBe(true);
+  });
+
+  it("lets the host rule when a prompt's judge has left, so the round goes on", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], questions: 20, show: true });
+    await begin(r);
+    await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
+    if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
+    // Play on until a prompt is judged by someone other than the host.
+    while (r.host.view.judge === r.host.pid) {
+      const speaker = r.seats.find((s) => s.pid !== r.host.pid)!;
+      speaker.send("buzz");
+      r.host.send("rule", { verdict: true });
+      await tick(REVEAL_MS + 50);
+    }
+    const judge = r.seats.find((s) => s.pid === r.host.view.judge)!;
+    const speaker = r.seats.find((s) => s !== judge && s !== r.host)!;
+    expect(errorCode(() => r.host.send("rule", { verdict: true }))).not.toBe("forbidden"); // nothing to rule on yet
+    judge.leaveFeed();
+    expect(r.host.view.judge).toBe(r.host.pid);
+    expect(r.host.view.yours.judge).not.toBeNull(); // the host now sees what to judge by
+    speaker.send("buzz");
+    const before = me(speaker).score;
+    r.host.send("rule", { verdict: true });
+    expect(me(speaker).score).toBe(before + 100);
   });
 
   it("is left out of a ten-question game, and when switched off", async () => {
@@ -796,6 +844,34 @@ describe("the final wager", () => {
 
 describe("the buzzer", () => {
   const buzzRoom = (names: string[], settings: Partial<GameSettings> = {}) => room(names, { types: ["mc"], ...settings }, "buzz");
+
+  it("lets the question appear a word at a time, and opens the buzzer only after the last word", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    r.host.send("start");
+    await tick(INTRO_MS);
+    const view = r.host.view;
+    expect(view.phase).toBe("question");
+    const { question } = peek(r.code)!;
+    expect(view.reading).toEqual({ from: view.now, until: view.now + readingMs(question) });
+    // The clock starts once the question has appeared.
+    expect(view.deadline).toBe(view.reading!.until + view.span);
+    // A buzz before the last word is not taken, however fast.
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toBeNull();
+    await tick(view.reading!.until - Date.now() - 50);
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toBeNull();
+    await tick(50);
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toMatchObject({ by: r.seats[1].pid });
+  });
+
+  it("shows questions whole when everyone answers", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    expect(r.host.view.reading).toBeNull();
+    expect(r.host.view.deadline - r.host.view.now).toBe(r.host.view.span);
+  });
 
   it("hides the options until someone buzzes, and shows them only to that player", async () => {
     const r = buzzRoom(["Hamada", "Mokhtar", "Salma"]);
@@ -990,6 +1066,24 @@ describe("teams", () => {
     d.send("answer", { answer: truth(r.code) });
     expect(a.view.teamScores).toEqual([0, 100]);
     expect(me(b).delta).toBe(0);
+  });
+
+  it("buzzer: when one member buzzes, the rest of the team sees the choices too, and only they answer", async () => {
+    const r = room(["A", "B", "C", "D"], { teams: 2, types: ["mc"], fifty: true }, "buzz"); // A+C against B+D
+    await begin(r);
+    const [a, b, c, d] = r.seats;
+    a.send("buzz");
+    a.send("fifty");
+    expect(a.view.q?.options).toHaveLength(4);
+    expect(c.view.q?.options).toEqual(a.view.q?.options); // the teammate sees what A is choosing from
+    expect(c.view.q?.gone).toEqual(a.view.q?.gone); // A's 50:50 included
+    expect(c.view.q?.gone).toHaveLength(2);
+    expect(b.view.q?.options).toBeNull(); // the other team does not
+    expect(d.view.q?.options).toBeNull();
+    c.send("answer", { answer: truth(r.code) }); // only the one who buzzed answers
+    expect(a.view.phase).toBe("question");
+    a.send("answer", { answer: truth(r.code) });
+    expect(a.view.teamScores).toEqual([100, 0]);
   });
 });
 

@@ -625,6 +625,13 @@
     font-size: 1rem;
     line-height: 1;
   }
+  /* A buzzer question appearing a word at a time: each word keeps its place until it shows. */
+  .rd-word {
+    transition: opacity 0.2s ease-out;
+  }
+  .rd-word[data-on="false"] {
+    opacity: 0;
+  }
   .clue-wait {
     opacity: 0.32;
     animation: none;

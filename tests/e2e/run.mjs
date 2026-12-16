@@ -285,6 +285,19 @@ async function start(code, host) {
 const question = async (page, after = null) => (await until(() => page.feed.view.phase === "question" && page.feed.view.q && page.feed.view.q.key !== after && page.feed.view, "a question", 20000)).q;
 const phase = (page, wanted, timeout = 20000) => until(() => page.feed.view.phase === wanted && page.feed.view, `phase "${wanted}" (now "${page.feed.view.phase}")`, timeout);
 const skip = (code, host) => act(code, host.seat, "next");
+/**
+ * Buzzes for a browser page (with its seat) or a bot as soon as the buzzer is
+ * open: a buzzer question appears a word at a time first, and the server
+ * ignores a buzz before the last word.
+ */
+async function buzzWhenOpen(code, who) {
+  const seat = who.seat ?? who;
+  await until(async () => {
+    await act(code, seat, "buzz");
+    await sleep(150);
+    return who.feed.view.buzz?.by === seat.pid;
+  }, "the buzzer to open and take the buzz");
+}
 const stampText = async (page) => (await page.locator(".stamp").textContent()).trim();
 const myScore = async (page) => Number((await page.locator(".player-chip-turn [data-score]").textContent()).replace(/[^\d-]/g, ""));
 const fits = (page) => page.evaluate(() => document.documentElement.scrollHeight <= window.innerHeight + 1 && document.documentElement.scrollWidth <= window.innerWidth);
@@ -809,7 +822,7 @@ test("online: the 50:50 takes two wrong answers off your phone only", async () =
   equal(host.problems, [], "errors on screen");
 });
 
-test("online: the show round, judged by the host from their phone", async () => {
+test("online: the show round, the players taking turns to judge from their phones", async () => {
   const { code, host } = await hostRoom({ settings: { types: ["mc"], questions: 20, show: true }, viewport: PHONE });
   const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
   let q = await start(code, host);
@@ -828,24 +841,35 @@ test("online: the show round, judged by the host from their phone", async () => 
   await until(() => host.feed.view.cat === "x-show", "the show round");
   await host.locator(".interlude").getByText("Show round").waitFor();
   if (host.feed.view.phase === "intro") await skip(code, host);
-  q = await question(host);
-  equal(q.type, "say", "a show-round prompt");
-  await host.locator(".say-big").waitFor();
-  await guest.locator(".say-big").waitFor();
-  // The host judges and does not buzz; the guest buzzes and says it out loud.
-  await host.getByText("You're the judge").waitFor();
-  equal(await host.getByRole("button", { name: "BUZZ!" }).count(), 0, "the judge has no buzzer");
-  if (q.kind === "backwards") await host.locator("[data-judge-key]").waitFor();
-  await guest.getByRole("button", { name: "BUZZ!" }).click();
-  await guest.getByText("Say it out loud!").waitFor();
-  await host.getByText("Mokhtar is answering. Right or wrong?").waitFor();
-  assert(await fits(host), "the judge's screen should fit one phone");
-  const before = guest.feed.view.players.find((p) => p.id === guest.seat.pid).score;
-  await host.getByRole("button", { name: "Right", exact: true }).click();
-  await guest.locator(".stamp").waitFor();
-  equal(await stampText(guest), "Right!", "the guest's stamp");
-  await until(() => guest.feed.view.players.find((p) => p.id === guest.seat.pid).score === before + 100, "the points for the guest");
-  assert(await fits(guest), "the reveal should fit one phone screen");
+  // Two prompts: one judged by each player, so the host plays one of them.
+  const names = { [host.seat.pid]: "Hamada", [guest.seat.pid]: "Mokhtar" };
+  const judged = [];
+  for (let prompt = 0; prompt < 2; prompt++) {
+    q = await question(host, prompt ? q.key : null);
+    equal(q.type, "say", "a show-round prompt");
+    const judgeId = host.feed.view.judge;
+    judged.push(judgeId);
+    const [judge, speaker] = judgeId === host.seat.pid ? [host, guest] : [guest, host];
+    await judge.locator(".say-big").waitFor();
+    await speaker.locator(".say-big").waitFor();
+    // The judge does not buzz; the other player buzzes and says it out loud.
+    await judge.getByText("You're the judge").waitFor();
+    equal(await judge.getByRole("button", { name: "BUZZ!" }).count(), 0, "the judge has no buzzer");
+    await speaker.locator(".qcard").getByText(`Judge: ${names[judgeId]}`).waitFor();
+    if (q.kind === "backwards") await judge.locator("[data-judge-key]").waitFor();
+    await speaker.getByRole("button", { name: "BUZZ!" }).click();
+    await speaker.getByText("Say it out loud!").waitFor();
+    await judge.getByText(`${names[speaker.seat.pid]} is answering. Right or wrong?`).waitFor();
+    assert(await fits(judge), "the judge's screen should fit one phone");
+    const before = speaker.feed.view.players.find((p) => p.id === speaker.seat.pid).score;
+    await judge.getByRole("button", { name: "Right", exact: true }).click();
+    await speaker.locator(".stamp").waitFor();
+    equal(await stampText(speaker), "Right!", "the speaker's stamp");
+    await until(() => speaker.feed.view.players.find((p) => p.id === speaker.seat.pid).score === before + 100, "the points for the speaker");
+    assert(await fits(speaker), "the reveal should fit one phone screen");
+    await skip(code, host);
+  }
+  equal(new Set(judged).size, 2, "each player judged one prompt, the host included");
   equal(host.problems, [], "errors on the host's screen");
   equal(guest.problems, [], "errors on the guest's screen");
 });
@@ -1032,11 +1056,35 @@ test("buzzer: first to buzz answers, a wrong answer costs 50 and opens it to the
   equal(guest.problems, [], "errors on the guest's screen");
 });
 
+test("buzzer: the question appears a word at a time, and the buzzer opens after the last word", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  await act(code, host.seat, "start");
+  await guest.locator(".qcard").waitFor({ timeout: 15000 });
+  const { reading } = await until(() => guest.feed.view.phase === "question" && guest.feed.view, "the question");
+  assert(reading && reading.until - reading.from >= 1200, "a buzzer question takes time to appear");
+  // While it appears: some words still hidden, and a buzzer that cannot be pressed.
+  await guest.locator('.qcard .rd-word[data-on="false"]').first().waitFor({ state: "attached" });
+  const waiting = guest.getByRole("button", { name: "Read first" });
+  await waiting.waitFor();
+  assert(await waiting.isDisabled(), "the buzzer is shut while the question appears");
+  // A buzz sent early, straight to the server, is not taken either.
+  await act(code, guest.seat, "buzz");
+  await sleep(200);
+  equal(guest.feed.view.buzz, null, "an early buzz");
+  // Then every word is there and the buzzer opens.
+  await guest.getByRole("button", { name: "BUZZ!" }).click();
+  await host.getByText("Mokhtar is answering…").waitFor();
+  equal(await guest.locator('.qcard .rd-word[data-on="false"]').count(), 0, "every word shown");
+  assert(await fits(guest), "it should fit one phone screen");
+  equal(guest.problems, [], "errors on screen");
+});
+
 test("buzzer: nobody buzzing ends the question with no winner", async () => {
   const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["tf"], seconds: 15 } });
   if (!TYPES.includes("tf")) return;
   await start(code, host);
-  await host.locator(".qcard").getByText("Nobody got it").waitFor({ timeout: 15000 });
+  await host.locator(".qcard").getByText("Nobody got it").waitFor({ timeout: 25000 });
   equal(await host.locator(".stamp").count(), 0, "no stamp without a buzz");
   equal(await myScore(host), 0, "no points");
 });
@@ -1046,7 +1094,7 @@ test("buzzer: 'who am I?' pays by the clue, and number questions go to everyone"
   const who = await hostRoom({ format: "buzz", settings: { types: ["who"], seconds: 15 }, viewport: PHONE });
   let q = await start(who.code, who.host);
   await who.host.getByRole("heading", { name: "Who am I?" }).waitFor();
-  await until(() => who.host.feed.view.q.clues.length === 2, "the second clue", 12000);
+  await until(() => who.host.feed.view.q.clues.length === 2, "the second clue", 20000);
   equal(await who.host.locator(".clue:not(.clue-wait)").count(), 2, "clues on screen");
   await who.host.getByRole("button", { name: "BUZZ!" }).click();
   await until(() => who.host.feed.view.q.options, "the choices");
@@ -1091,6 +1139,31 @@ test("teams: players pick sides in the lobby and the teams share the score", asy
   await act(code, host.seat, "stop");
   await host.getByRole("heading", { name: "Team Sky are the kings of trivia!" }).waitFor();
   equal(host.problems, [], "errors on screen");
+});
+
+test("teams on the buzzer: when a teammate buzzes, the rest of the team sees the choices", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"], teams: 2 }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const rival = await bot(code, "Salma");
+  // Mokhtar joins Hamada's team; Salma is the other team.
+  await act(code, rival, "team", { team: 1 });
+  await guest.locator('[data-team="0"]').getByRole("button", { name: "Join" }).click();
+  await host.locator('[data-team="1"]').getByText("Salma").waitFor();
+  await until(async () => (await host.locator('[data-team="0"] li').count()) === 2, "Mokhtar to join Hamada's team");
+  const q = await start(code, host);
+  await buzzWhenOpen(code, guest);
+  const full = byId.get(q.id);
+  // Hamada sees what Mokhtar is choosing from, and cannot pick for him.
+  await host.getByText("Mokhtar is answering for your team").waitFor();
+  const option = host.locator("footer .dock").getByRole("button", { name: full.a.en, exact: true });
+  await option.waitFor();
+  assert(await option.isDisabled(), "the teammate's choices are to read, not to tap");
+  equal(rival.feed.view.q.options, null, "the other team sees no choices");
+  assert(await fits(host), "the teammate's screen should fit one phone");
+  await tapAnswer(guest, q, "right");
+  await phase(host, "reveal");
+  equal(host.feed.view.teamScores, [100, 0], "the team's points");
+  equal(host.problems, [], "errors on Hamada's screen");
 });
 
 test("big screen: shows the invite, then the question and the answer, and takes no part", async () => {

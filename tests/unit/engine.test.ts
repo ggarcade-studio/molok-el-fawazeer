@@ -12,6 +12,8 @@ import {
   pickRound,
   present,
   rankClosest,
+  readingMs,
+  READ_MS_PER_WORD,
   scoreAnswer,
   scoreBuzz,
   secondsFor,
@@ -27,6 +29,24 @@ import { MIXES, QTYPES, type Bi, type Question } from "@/lib/types";
 
 const pool = () => library();
 const one = (type: string, cat = "a-film") => pool().find((q) => q.type === type && q.cat === cat)!;
+
+describe("a buzzer question appearing a word at a time", () => {
+  const ask = (ar: string, en: string, extra: Partial<Question> = {}) => ({ ...one("mc"), q: { ar, en }, ...extra }) as Question;
+  it("takes a word-time for each word of the longer language", () => {
+    const q = ask("مين كتب رواية الثلاثية اللي فيها بين القصرين؟", "Who wrote the trilogy that begins with Palace Walk, set in old Cairo?");
+    expect(readingMs(q)).toBe(400 + 13 * READ_MS_PER_WORD); // the English has 13 words, the Arabic 8
+  });
+  it("gives a short question at least 1.2 s and a long one at most 6 s", () => {
+    expect(readingMs(ask("مين ده؟", "Who is this?"))).toBe(1200);
+    expect(readingMs(ask("كلمة ".repeat(40), "word ".repeat(40)))).toBe(6000);
+  });
+  it("counts the emoji line or the show round's word as one more, and a 'who am I?' by its first clue", () => {
+    const plain = readingMs(ask("أنهي فيلم ده؟ قول اسمه", "Which film is this? Say its name"));
+    expect(readingMs(ask("أنهي فيلم ده؟ قول اسمه", "Which film is this? Say its name", { emoji: "🦁👑" }))).toBe(plain + READ_MS_PER_WORD);
+    const who = { ...one("who"), q: undefined, clues: [{ ar: "أنا ممثل مصري مشهور جدا وكوميدي", en: "I am a very famous Egyptian comic actor" }, { ar: "x", en: "x" }] } as Question;
+    expect(readingMs(who)).toBe(400 + 8 * READ_MS_PER_WORD);
+  });
+});
 
 describe("laying a question out", () => {
   it("shuffles the four options and remembers where the right one went", () => {

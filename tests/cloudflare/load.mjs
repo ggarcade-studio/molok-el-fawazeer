@@ -58,6 +58,8 @@ const QUIET_MINUTES_PER_ROOM = 6;
 const MAX_DELAY_MS = 2000;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** How long until a buzzer question has appeared in full and the buzzer opens. */
+const readingLeft = (s) => (s.reading ? Math.max(0, s.reading.until - s.now) + 50 : 0);
 const pick = (list) => list[Math.floor(Math.random() * list.length)];
 let base;
 const delays = [];
@@ -78,8 +80,8 @@ function answerFor(q) {
   return right || !misses.length ? at : pick(misses);
 }
 
-/** A phone that plays whatever the room asks, at once: picks topics, bets, answers, buzzes, and judges the show round when it hosts. */
-function autoplay(phone, isHost) {
+/** A phone that plays whatever the room asks, at once: picks topics, bets, answers, buzzes, and judges a show-round prompt when it is its turn. */
+function autoplay(phone) {
   const acted = new Set();
   const once = (key, fn) => {
     if (acted.has(key)) return;
@@ -93,11 +95,11 @@ function autoplay(phone, isHost) {
     else if (s.phase === "wager" && s.yours.bet === null) once(`wager:${s.deadline}`, () => phone.send({ type: "bet", amount: Math.random() < 0.5 ? s.yours.maxBet : 0 }));
     else if (s.phase === "question" && q) {
       if (q.type === "say") {
-        if (isHost && s.buzz) once(`rule:${q.key}:${s.buzz.by}`, () => phone.send({ type: "rule", verdict: Math.random() < 0.7 }));
-        else if (!isHost && !s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${s.players.filter((p) => p.out).length}`, () => phone.send({ type: "buzz" }));
+        if (s.judge === s.you && s.buzz) once(`rule:${q.key}:${s.buzz.by}`, () => phone.send({ type: "rule", verdict: Math.random() < 0.7 }));
+        else if (s.judge !== s.you && !s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${s.players.filter((p) => p.out).length}`, () => setTimeout(() => phone.send({ type: "buzz" }), readingLeft(s)));
       } else if (q.mode === "buzz") {
         if (s.buzz?.by === s.you && q.options) once(`answer:${q.key}:${q.gone.length}`, () => phone.send({ type: "answer", answer: answerFor(q) }));
-        else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}`, () => setTimeout(() => phone.send({ type: "buzz" }), Math.random() * 30));
+        else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}`, () => setTimeout(() => phone.send({ type: "buzz" }), readingLeft(s) + Math.random() * 30));
       } else if (q.type === "who" && !s.yours.locked) once(`lock:${q.key}`, () => phone.send({ type: "lock" }));
       else if (s.yours.answer === null && (q.type !== "who" || q.options)) {
         once(`answer:${q.key}`, () => {
@@ -140,12 +142,12 @@ async function playRoom(n) {
   for (let i = 0; i < phones.length; i++) await http(base, "GET", "/"); // everyone opens the site
   const code = (await http(base, "POST", "/api/rooms", { format })).json.code;
   await http(base, "POST", `/api/test/rooms/${code}/timing?pauseMs=40`);
-  for (const [i, phone] of phones.entries()) {
+  for (const phone of phones) {
     await http(base, "GET", `/en/room/${code}`); // the room link (the page is served by the Worker)
     await http(base, "GET", `/api/rooms/${code}`); // "is there a seat?"
     await phone.join(code);
     watch(phone, host);
-    autoplay(phone, i === 0);
+    autoplay(phone);
     await phone.connect();
   }
   await host.stateWhen((s) => s.players.length === DAY.phones);

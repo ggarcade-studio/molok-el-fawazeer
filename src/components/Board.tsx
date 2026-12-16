@@ -4,7 +4,7 @@
 // then the answer and the verdict. Online games, the big screen and one-phone
 // games all draw it the same way. The controls live below it, in <Dock>.
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { localValue } from "@/lib/engine";
 import { usePhoto } from "@/lib/photo";
 import { TYPE_TEXT } from "@/lib/strings";
@@ -26,6 +26,48 @@ interface BoardProps {
   banner?: string | null;
   /** A big screen has no dock under the card, so the things to order are shown on it. */
   big?: boolean;
+  /** A buzzer question appearing a word at a time, on this device's clock. */
+  reading?: { from: number; until: number } | null;
+}
+
+/** How far a question is through appearing, from 0 to 1, refreshed while it appears. */
+function useReading(reading: BoardProps["reading"]): number {
+  const from = reading?.from ?? 0;
+  const until = reading?.until ?? 0;
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    if (!until) return;
+    const id = setInterval(() => {
+      const at = Date.now();
+      setNow(at);
+      if (at >= until) clearInterval(id);
+    }, 80);
+    return () => clearInterval(id);
+  }, [until]);
+  if (!until) return 1;
+  return Math.min(1, Math.max(0, (now - from) / Math.max(1, until - from)));
+}
+
+const wordsIn = (text: string) => text.split(/\s+/).filter(Boolean).length;
+
+/** Text whose words appear one at a time: word number `first` onwards shows once `shown` passes it. Hidden words keep their place, so nothing moves. */
+function Words({ text, first, shown }: { text: string; first: number; shown: number }) {
+  if (shown >= first + wordsIn(text)) return <>{text}</>;
+  const pieces = text.split(/(\s+)/);
+  const before = pieces.map((_, i) => pieces.slice(0, i).filter((p) => p.trim()).length);
+  return (
+    <>
+      {pieces.map((piece, i) =>
+        piece.trim() ? (
+          <span key={i} className="rd-word" data-on={first + before[i] < shown}>
+            {piece}
+          </span>
+        ) : (
+          piece
+        ),
+      )}
+    </>
+  );
 }
 
 function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["clock"]; clear: boolean }) {
@@ -56,10 +98,18 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
   );
 }
 
-export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
+export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps) {
   const { lang, t, ql, sayQ, qattrs } = useLang();
   const text = sayQ(q.text);
   const size = text.length > 105 ? "qtext-small" : text.length > 60 ? "qtext-long" : "";
+  // On the buzzer the question appears a word at a time (the words of the
+  // text, or of the first "who am I?" clue), then the emoji or the show
+  // round's word, and the buzzer opens after that.
+  const progress = useReading(sol ? null : reading);
+  const readText = q.type === "who" ? sayQ(q.clues[0]) : text;
+  const slots = wordsIn(readText.replace(/___/g, " ")) + (q.emoji || q.big ? 1 : 0);
+  const shown = progress >= 1 ? Infinity : Math.min(slots, 1 + Math.floor(progress * slots));
+  const lastOn = shown > slots - 1;
   const stampText = { right: t.right, wrong: t.wrong, none: t.timeUp, closest: t.closest, far: t.notClosest, almost: t.almost };
 
   let body: React.ReactNode;
@@ -69,23 +119,23 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
       <>
         <p className="qask">{TYPE_TEXT[lang].say.ask}</p>
         <h2 className="qtext qtext-long" {...qattrs}>
-          {text}
+          <Words text={text} first={0} shown={shown} />
         </h2>
-        <p className="say-big" {...qattrs} data-say={q.kind}>
+        <p className="say-big rd-word" {...qattrs} data-say={q.kind} data-on={lastOn}>
           {sayQ(q.big)}
         </p>
       </>
     );
   } else if (q.type === "who") {
-    const shown = sol?.clues ?? q.clues;
+    const clues = sol?.clues ?? q.clues;
     body = (
       <>
         <h2 className="qtext text-mango">{t.whoTitle}</h2>
         <ol className="clues" {...qattrs}>
           {Array.from({ length: q.clueCount }, (_, i) => (
-            <li key={i} className={`clue ${i < shown.length ? "" : "clue-wait"}`}>
+            <li key={i} className={`clue ${i < clues.length ? "" : "clue-wait"}`}>
               <span className="clue-num">{i + 1}</span>
-              <span>{i < shown.length ? sayQ(shown[i]) : "…"}</span>
+              <span>{i >= clues.length ? "…" : i === 0 ? <Words text={sayQ(clues[0])} first={0} shown={shown} /> : sayQ(clues[i])}</span>
             </li>
           ))}
         </ol>
@@ -113,11 +163,12 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
   } else {
     // "Complete the …": the gap fills in with the answer at the reveal.
     const parts = q.type === "fill" ? text.split("___") : [text];
+    const firsts = parts.map((_, i) => wordsIn(parts.slice(0, i).join(" ")));
     body = (
       <>
         {q.type === "pic" && <Photo key={q.key} q={q} clock={clock} clear={Boolean(sol)} />}
         {q.type === "emoji" && (
-          <p className="emoji-line" aria-hidden>
+          <p className="emoji-line rd-word" aria-hidden data-on={lastOn}>
             {q.emoji}
           </p>
         )}
@@ -126,7 +177,7 @@ export function Board({ q, sol, clock, stamp, banner, big }: BoardProps) {
           {parts.map((part, i) => (
             <span key={i}>
               {i > 0 && (sol ? <span className="text-mint"> {sayQ(sol.text)} </span> : <span className="text-mango"> ــــــ </span>)}
-              {part}
+              <Words text={part} first={firsts[i]} shown={shown} />
             </span>
           ))}
         </h2>

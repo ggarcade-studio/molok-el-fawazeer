@@ -440,12 +440,29 @@ export interface ShowPrompts {
 /** A name written backwards, letter by letter, the way the game shows have it. */
 export const backwards = (text: string) => [...text].reverse().join("");
 
+/** How long each word takes to appear on a buzzer question, about the pace of reading it. */
+export const READ_MS_PER_WORD = 260;
+
+/**
+ * On the buzzer a question appears a word at a time, and the buzzer opens
+ * after the last word, so nobody can buzz before reading it. This is how long
+ * that takes: a word-time for each word of the longer language (the first
+ * clue of a "who am I?"), and one more for an emoji line or a show-round word,
+ * which appear last. At least 1.2 s, at most 6 s.
+ */
+export function readingMs(q: Question): number {
+  const words = (text?: string) => (text ? text.split(/\s+/).filter(Boolean).length : 0);
+  const text = q.type === "who" ? q.clues?.[0] : q.q;
+  const count = Math.max(words(text?.ar), words(text?.en)) + (q.emoji || q.big ? 1 : 0);
+  return Math.min(6000, Math.max(1200, 400 + count * READ_MS_PER_WORD));
+}
+
 const SHOW_PLAN = ["backwards", "song", "three", "backwards", "song"] as const;
 const READABLE_AR = /^[\u0621-\u064A ]{3,14}$/;
 const READABLE_EN = /^[A-Za-z ]{3,14}$/;
 
 /**
- * Five prompts said out loud and judged by the host: names to read backwards
+ * Five prompts said out loud, the players taking turns to judge: names to read backwards
  * (well-known names from the library's picture questions, so the answer is
  * certain), songs to sing with a given word, and three things to name.
  */

@@ -122,7 +122,8 @@ export function useCountdown(deadline: number, frozen = false): number {
 
 /** The ring that empties as the time runs out, ticking through the last three seconds. */
 export function Clock({ deadline, span, frozen, silent }: { deadline: number; span: number; frozen?: boolean; silent?: boolean }) {
-  const left = useCountdown(deadline, frozen);
+  // Full until the clock starts: a buzzer question's clock waits for the question to appear.
+  const left = Math.min(span, useCountdown(deadline, frozen));
   const secs = Math.ceil(left / 1000);
   const lastTick = useRef(0);
   useEffect(() => {

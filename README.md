@@ -11,10 +11,10 @@ A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian c
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
 - **Nine ways of asking.** Four choices, true or false, picture rounds (a face, a city, a landmark, a dish or a flag that starts zoomed in or blurred and clears with the clock), "who am I?" with clues that appear one at a time for fewer points, closest number wins, put four things in order, odd one out, complete the proverb or title, and titles spelled in emoji.
-- **Two formats, chosen before the room is made.** *Everyone answers*: the question shows on every phone and everyone answers against the clock. *Buzzer*: first to buzz gets the choices; a wrong answer costs 50 and opens the question to the others.
+- **Two formats, chosen before the room is made.** *Everyone answers*: the question shows on every phone and everyone answers against the clock. *Buzzer*: the question appears a word at a time and the buzzer opens after the last word, so nobody buzzes before reading it; first to buzz gets the choices (with teams, the whole team sees them and the one who buzzed answers); a wrong answer costs 50 and opens the question to the others.
 - **Rounds with a topic.** Five questions a round on one category, easy to hard. Games of 10, 20, 30 or 40 questions (two to eight rounds); the host picks the categories, the difficulty and which ways of asking are in play.
 - **Twists, each with a switch.** Speed and streak bonuses; a double to play twice per game (×2 if right, minus 100 if wrong); a 50:50 once per game that takes two wrong answers off your phone only; whoever is last picks the next round's topic; and a secret bet on the last question.
-- **A show round.** In games of 20 questions or more, the middle round is said out loud on the buzzer and judged by the host, who sees the answer and taps right or wrong: a well-known name written backwards (built from names in the library, so there is a definite answer), a song to sing with a given word, or three things to name. On one phone, every fifth turn is one of these and the table judges. Inspired by the formats of Egyptian game shows.
+- **A show round.** In games of 20 questions or more, the middle round is said out loud on the buzzer. The players take turns to judge, one prompt each, host included: the judge sees the answer, taps right or wrong, and sits that prompt out. The prompts are a well-known name written backwards (built from names in the library, so there is a definite answer), a song to sing with a given word, or three things to name. On one phone, every fifth turn is one of these and the table judges. Inspired by the formats of Egyptian game shows.
 - **No shared crowns.** A tie for first place at the end is played off with one "closest number" question between the tied players.
 - **Teams or everyone for themselves.** Two to four teams, picked in the lobby. When everyone answers a team earns its members' average, so uneven teams stay fair; on the buzzer one member answers for the team.
 - **A big screen if you have one.** Open the room's screen link on a TV or laptop: the invite in the lobby, then each question, who buzzed, the answer and the standings. It is optional; phones show everything too.
@@ -302,7 +302,7 @@ A question reported during a game (the host's flag button at the reveal) is list
 | ![Complete the proverb](demo/9-proverb.jpg) | ![A picture round](demo/11-picture.jpg) |
 | ![The buzzer](demo/12-buzzer.jpg) | ![Someone buzzed](demo/13-someone-buzzed.jpg) |
 | ![Final standings](demo/16-standings.jpg) | ![A 50:50](demo/17-fifty-fifty.jpg) |
-| ![The show round, judged by the host](demo/18-show-round-judge.jpg) | |
+| ![The show round, on the judge's phone](demo/18-show-round-judge.jpg) | |
 
 ![The big screen](demo/15-big-screen-question.jpg)
 
