@@ -1,0 +1,2457 @@
+{
+  "pack": "w-film-3",
+  "about": "Modern world cinema: superheroes, animation, the Oscars and big franchises.",
+  "questions": [
+    {
+      "id": "w-film-3-001",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم The Avengers سنة 2012؟",
+        "en": "Who directed The Avengers (2012)?"
+      },
+      "a": {
+        "ar": "جوس ويدون",
+        "en": "Joss Whedon"
+      },
+      "x": [
+        {
+          "ar": "جون فافرو",
+          "en": "Jon Favreau"
+        },
+        {
+          "ar": "كينيث براناه",
+          "en": "Kenneth Branagh"
+        },
+        {
+          "ar": "زاك سنايدر",
+          "en": "Zack Snyder"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Avengers (2012 film)",
+          "ev": [
+            "written and directed by Joss Whedon",
+            "Marvel Cinematic Universe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-002",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم Guardians of the Galaxy سنة 2014؟",
+        "en": "Who directed Guardians of the Galaxy (2014)?"
+      },
+      "a": {
+        "ar": "جيمس جان",
+        "en": "James Gunn"
+      },
+      "x": [
+        {
+          "ar": "تايكا وايتيتي",
+          "en": "Taika Waititi"
+        },
+        {
+          "ar": "جون واتس",
+          "en": "Jon Watts"
+        },
+        {
+          "ar": "بيتون ريد",
+          "en": "Peyton Reed"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Guardians of the Galaxy (film)",
+          "ev": [
+            "is a 2014 American",
+            "directed by James Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-003",
+      "cat": "w-film",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Avengers: Endgame نزل في أنهي سنة؟",
+        "en": "In what year was Avengers: Endgame released?"
+      },
+      "a": 2019,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Avengers: Endgame",
+          "ev": [
+            "is a 2019 American superhero film",
+            "Directed by Anthony and Joe Russo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-004",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرجت فيلم Wonder Woman سنة 2017؟",
+        "en": "Who directed Wonder Woman (2017)?"
+      },
+      "a": {
+        "ar": "باتي جينكينز",
+        "en": "Patty Jenkins"
+      },
+      "x": [
+        {
+          "ar": "زاك سنايدر",
+          "en": "Zack Snyder"
+        },
+        {
+          "ar": "جيمس وان",
+          "en": "James Wan"
+        },
+        {
+          "ar": "مات ريفز",
+          "en": "Matt Reeves"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wonder Woman (2017 film)",
+          "ev": [
+            "Wonder Woman",
+            "directed by Patty Jenkins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-005",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور سوبرمان في فيلم Man of Steel (2013)؟",
+        "en": "Who played Superman in Man of Steel (2013)?"
+      },
+      "a": {
+        "ar": "هنري كافيل",
+        "en": "Henry Cavill"
+      },
+      "x": [
+        {
+          "ar": "براندون راوث",
+          "en": "Brandon Routh"
+        },
+        {
+          "ar": "كريستوفر ريف",
+          "en": "Christopher Reeve"
+        },
+        {
+          "ar": "توم ويلينج",
+          "en": "Tom Welling"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Man of Steel (film)",
+          "ev": [
+            "Henry Cavill stars as Superman",
+            "Amy Adams"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-006",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين خد أوسكار بعد وفاته عن دور الجوكر في The Dark Knight؟",
+        "en": "Who won a posthumous Oscar for playing the Joker in The Dark Knight?"
+      },
+      "a": {
+        "ar": "هيث ليدجر",
+        "en": "Heath Ledger"
+      },
+      "x": [
+        {
+          "ar": "جاريد ليتو",
+          "en": "Jared Leto"
+        },
+        {
+          "ar": "خواكين فينيكس",
+          "en": "Joaquin Phoenix"
+        },
+        {
+          "ar": "جاك نيكلسون",
+          "en": "Jack Nicholson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Heath Ledger",
+          "ev": [
+            "Ledger",
+            "posthumously won",
+            "Academy Award for Best Supporting Actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-007",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بتلعب دور بلاك ويدو في أفلام مارفل؟",
+        "en": "Who plays Black Widow in the Marvel films?"
+      },
+      "a": {
+        "ar": "سكارليت جوهانسون",
+        "en": "Scarlett Johansson"
+      },
+      "x": [
+        {
+          "ar": "إليزابيث أولسن",
+          "en": "Elizabeth Olsen"
+        },
+        {
+          "ar": "بري لارسون",
+          "en": "Brie Larson"
+        },
+        {
+          "ar": "زوي سالدانا",
+          "en": "Zoe Saldaña"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Black Widow (Natasha Romanova)",
+          "ev": [
+            "portrayed by Scarlett Johansson in the Marvel Cinematic Universe",
+            "Iron Man 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-008",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور سبايدر مان في فيلم 2002؟",
+        "en": "Who played Spider-Man in the 2002 film?"
+      },
+      "a": {
+        "ar": "توبي ماغواير",
+        "en": "Tobey Maguire"
+      },
+      "x": [
+        {
+          "ar": "أندرو غارفيلد",
+          "en": "Andrew Garfield"
+        },
+        {
+          "ar": "توم هولاند",
+          "en": "Tom Holland"
+        },
+        {
+          "ar": "جيك جيلنهال",
+          "en": "Jake Gyllenhaal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spider-Man (2002 film)",
+          "ev": [
+            "timid teenager Peter Parker",
+            "Tobey Maguire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-009",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم من بيكسار بتدور أحداثه حوالين «يوم الموتى» في المكسيك؟",
+        "en": "Which Pixar film revolves around the Day of the Dead in Mexico?"
+      },
+      "a": {
+        "ar": "Coco",
+        "en": "Coco"
+      },
+      "x": [
+        {
+          "ar": "Brave",
+          "en": "Brave"
+        },
+        {
+          "ar": "Soul",
+          "en": "Soul"
+        },
+        {
+          "ar": "Luca",
+          "en": "Luca"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coco (2017 film)",
+          "ev": [
+            "Coco",
+            "Day of the Dead",
+            "Pixar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-010",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في أنهي فيلم من بيكسار روبوت صغير بينضف كوكب الأرض المهجور؟",
+        "en": "In which Pixar film does a little robot tidy up an abandoned Earth?"
+      },
+      "a": {
+        "ar": "WALL-E",
+        "en": "WALL-E"
+      },
+      "x": [
+        {
+          "ar": "Cars",
+          "en": "Cars"
+        },
+        {
+          "ar": "Monsters, Inc.",
+          "en": "Monsters, Inc."
+        },
+        {
+          "ar": "Brave",
+          "en": "Brave"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "WALL-E",
+          "ev": [
+            "WALL-E",
+            "robot",
+            "Earth",
+            "Pixar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-011",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم Tangled (2010) من ديزني مأخود عن أنهي حدوتة؟",
+        "en": "Disney's Tangled (2010) retells which fairy tale?"
+      },
+      "a": {
+        "ar": "راپونزل",
+        "en": "Rapunzel"
+      },
+      "x": [
+        {
+          "ar": "سندريلا",
+          "en": "Cinderella"
+        },
+        {
+          "ar": "الجميلة النائمة",
+          "en": "Sleeping Beauty"
+        },
+        {
+          "ar": "ذات الرداء الأحمر",
+          "en": "Little Red Riding Hood"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tangled",
+          "ev": [
+            "Tangled",
+            "Rapunzel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-012",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم من أفلام استوديو جيبلي فيه «حافلة القط» العجيبة؟",
+        "en": "Which Studio Ghibli film features the magical \"Catbus\"?"
+      },
+      "a": {
+        "ar": "جاري توتورو",
+        "en": "My Neighbor Totoro"
+      },
+      "x": [
+        {
+          "ar": "خدمة توصيل كيكي",
+          "en": "Kiki's Delivery Service"
+        },
+        {
+          "ar": "بونيو",
+          "en": "Ponyo"
+        },
+        {
+          "ar": "الأميرة مونونوكي",
+          "en": "Princess Mononoke"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "My Neighbor Totoro",
+          "ev": [
+            "Catbus",
+            "Totoro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-013",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم Howl's Moving Castle من جيبلي مأخود عن رواية لأنهي كاتبة؟",
+        "en": "Studio Ghibli's Howl's Moving Castle is based on a novel by which author?"
+      },
+      "a": {
+        "ar": "ديانا وين جونز",
+        "en": "Diana Wynne Jones"
+      },
+      "x": [
+        {
+          "ar": "رولد دال",
+          "en": "Roald Dahl"
+        },
+        {
+          "ar": "جي كيه رولينج",
+          "en": "J. K. Rowling"
+        },
+        {
+          "ar": "سي إس لويس",
+          "en": "C. S. Lewis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howl's Moving Castle (film)",
+          "ev": [
+            "adaptation of Diana Wynne Jones' novel",
+            "Howl's Moving Castle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-014",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم في حفل 2017 بعد غلطة المظروف الشهيرة؟",
+        "en": "Which film won Best Picture at the 2017 Oscars after the famous envelope mix-up?"
+      },
+      "a": {
+        "ar": "Moonlight",
+        "en": "Moonlight"
+      },
+      "x": [
+        {
+          "ar": "Arrival",
+          "en": "Arrival"
+        },
+        {
+          "ar": "Hidden Figures",
+          "en": "Hidden Figures"
+        },
+        {
+          "ar": "Manchester by the Sea",
+          "en": "Manchester by the Sea"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "89th Academy Awards",
+          "ev": [
+            "Moonlight won three awards",
+            "La La Land was mistakenly announced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-015",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم هندي الأجواء خد أوسكار أحسن فيلم عن أفلام سنة 2008؟",
+        "en": "Which film, set largely in Mumbai, won Best Picture for 2008's films?"
+      },
+      "a": {
+        "ar": "Slumdog Millionaire",
+        "en": "Slumdog Millionaire"
+      },
+      "x": [
+        {
+          "ar": "The Reader",
+          "en": "The Reader"
+        },
+        {
+          "ar": "Milk",
+          "en": "Milk"
+        },
+        {
+          "ar": "Frost/Nixon",
+          "en": "Frost/Nixon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "81st Academy Awards",
+          "ev": [
+            "Slumdog Millionaire won eight awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-016",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم عن أفلام سنة 2022؟",
+        "en": "Which film won Best Picture for 2022's films?"
+      },
+      "a": {
+        "ar": "Everything Everywhere All at Once",
+        "en": "Everything Everywhere All at Once"
+      },
+      "x": [
+        {
+          "ar": "Top Gun: Maverick",
+          "en": "Top Gun: Maverick"
+        },
+        {
+          "ar": "The Banshees of Inisherin",
+          "en": "The Banshees of Inisherin"
+        },
+        {
+          "ar": "Avatar: The Way of Water",
+          "en": "Avatar: The Way of Water"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "95th Academy Awards",
+          "ev": [
+            "Everything Everywhere All at Once won seven awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-017",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم في حفل مارس 2024؟",
+        "en": "Which film won Best Picture at the March 2024 Oscars?"
+      },
+      "a": {
+        "ar": "Oppenheimer",
+        "en": "Oppenheimer"
+      },
+      "x": [
+        {
+          "ar": "Poor Things",
+          "en": "Poor Things"
+        },
+        {
+          "ar": "Killers of the Flower Moon",
+          "en": "Killers of the Flower Moon"
+        },
+        {
+          "ar": "Maestro",
+          "en": "Maestro"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "96th Academy Awards",
+          "ev": [
+            "Oppenheimer won seven awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-018",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم في حفل 2025؟",
+        "en": "Which film won Best Picture at the 2025 Oscars?"
+      },
+      "a": {
+        "ar": "Anora",
+        "en": "Anora"
+      },
+      "x": [
+        {
+          "ar": "The Brutalist",
+          "en": "The Brutalist"
+        },
+        {
+          "ar": "Conclave",
+          "en": "Conclave"
+        },
+        {
+          "ar": "Emilia Pérez",
+          "en": "Emilia Pérez"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "97th Academy Awards",
+          "ev": [
+            "Anora won a leading five awards",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-019",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم رسوم متحركة عن أفلام سنة 2018؟",
+        "en": "Which film won Best Animated Feature for 2018's films?"
+      },
+      "a": {
+        "ar": "Spider-Man: Into the Spider-Verse",
+        "en": "Spider-Man: Into the Spider-Verse"
+      },
+      "x": [
+        {
+          "ar": "Incredibles 2",
+          "en": "Incredibles 2"
+        },
+        {
+          "ar": "Isle of Dogs",
+          "en": "Isle of Dogs"
+        },
+        {
+          "ar": "Ralph Breaks the Internet",
+          "en": "Ralph Breaks the Internet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "ev": [
+            "Spider-Man: Into the Spider-Verse",
+            "2018 American animated superhero film"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "ev": [
+            "The film won",
+            "91st Academy Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-020",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم لهاياو ميازاكي خد أوسكار أحسن فيلم رسوم متحركة في حفل 2024؟",
+        "en": "Which Hayao Miyazaki film won Best Animated Feature at the 2024 Oscars?"
+      },
+      "a": {
+        "ar": "The Boy and the Heron",
+        "en": "The Boy and the Heron"
+      },
+      "x": [
+        {
+          "ar": "Elemental",
+          "en": "Elemental"
+        },
+        {
+          "ar": "Nimona",
+          "en": "Nimona"
+        },
+        {
+          "ar": "Robot Dreams",
+          "en": "Robot Dreams"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Boy and the Heron",
+          "ev": [
+            "Boy and the Heron",
+            "animated fantasy film",
+            "Miyazaki"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Boy and the Heron",
+          "ev": [
+            "won",
+            "Academy Awards",
+            "Best Animated Feature Film"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-021",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور براين أوكونر في سلسلة Fast & Furious؟",
+        "en": "Who played Brian O'Conner in the Fast & Furious films?"
+      },
+      "a": {
+        "ar": "بول ووكر",
+        "en": "Paul Walker"
+      },
+      "x": [
+        {
+          "ar": "جيسون ستاثام",
+          "en": "Jason Statham"
+        },
+        {
+          "ar": "تايريس جيبسون",
+          "en": "Tyrese Gibson"
+        },
+        {
+          "ar": "جون سينا",
+          "en": "John Cena"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Paul Walker",
+          "ev": [
+            "Walker",
+            "Brian O'Conner",
+            "Fast & Furious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-022",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية لويز خليفة وتشارلي بوث بتتسمع في نهاية فيلم Furious 7؟",
+        "en": "Which song by Wiz Khalifa and Charlie Puth plays at the end of Furious 7?"
+      },
+      "a": {
+        "ar": "See You Again",
+        "en": "See You Again"
+      },
+      "x": [
+        {
+          "ar": "Lean On",
+          "en": "Lean On"
+        },
+        {
+          "ar": "Uptown Funk",
+          "en": "Uptown Funk"
+        },
+        {
+          "ar": "Sugar",
+          "en": "Sugar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "See You Again",
+          "ev": [
+            "See You Again",
+            "Furious 7 as a tribute to",
+            "Wiz Khalifa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-023",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيلعب دور إيثان هانت في أفلام Mission: Impossible؟",
+        "en": "Who plays Ethan Hunt in the Mission: Impossible films?"
+      },
+      "a": {
+        "ar": "توم كروز",
+        "en": "Tom Cruise"
+      },
+      "x": [
+        {
+          "ar": "مات ديمون",
+          "en": "Matt Damon"
+        },
+        {
+          "ar": "براد بيت",
+          "en": "Brad Pitt"
+        },
+        {
+          "ar": "جيرارد بتلر",
+          "en": "Gerard Butler"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ethan Hunt",
+          "ev": [
+            "He is portrayed by Tom Cruise",
+            "Ethan Hunt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-024",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في Mission: Impossible – Ghost Protocol، إيثان هانت بيتسلق ناطحة سحاب في أنهي مدينة؟",
+        "en": "In Mission: Impossible – Ghost Protocol, Ethan Hunt climbs a skyscraper in which city?"
+      },
+      "a": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "x": [
+        {
+          "ar": "هونج كونج",
+          "en": "Hong Kong"
+        },
+        {
+          "ar": "شنغهاي",
+          "en": "Shanghai"
+        },
+        {
+          "ar": "سنغافورة",
+          "en": "Singapore"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mission: Impossible – Ghost Protocol",
+          "ev": [
+            "Tom Cruise scaling the world's tallest building",
+            "Burj Khalifa in Dubai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-025",
+      "cat": "w-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كيانو ريفز اتولد في أنهي مدينة؟",
+        "en": "In which city was Keanu Reeves born?"
+      },
+      "a": {
+        "ar": "بيروت",
+        "en": "Beirut"
+      },
+      "x": [
+        {
+          "ar": "تورونتو",
+          "en": "Toronto"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        },
+        {
+          "ar": "لوس أنجلوس",
+          "en": "Los Angeles"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Keanu Reeves",
+          "ev": [
+            "Born in Beirut and raised in Toronto",
+            "Reeves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-026",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعبت دور كاتنيس إيفردين في The Hunger Games؟",
+        "en": "Who played Katniss Everdeen in The Hunger Games?"
+      },
+      "a": {
+        "ar": "جينيفر لورانس",
+        "en": "Jennifer Lawrence"
+      },
+      "x": [
+        {
+          "ar": "إيما ستون",
+          "en": "Emma Stone"
+        },
+        {
+          "ar": "شايلين وودلي",
+          "en": "Shailene Woodley"
+        },
+        {
+          "ar": "كريستين ستيوارت",
+          "en": "Kristen Stewart"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katniss Everdeen",
+          "ev": [
+            "Katniss Everdeen is a fictional character",
+            "She is portrayed by Jennifer Lawrence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-027",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "أول فيلم من The Hunger Games نزل في أنهي سنة؟",
+        "en": "In what year did the first The Hunger Games film come out?"
+      },
+      "a": 2012,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Hunger Games (film)",
+          "ev": [
+            "The Hunger Games",
+            "2012",
+            "Suzanne Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-028",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أخرج فيلم Dune سنة 2021؟",
+        "en": "Who directed the 2021 film Dune?"
+      },
+      "a": {
+        "ar": "دينيس فيلنوف",
+        "en": "Denis Villeneuve"
+      },
+      "x": [
+        {
+          "ar": "ريدلي سكوت",
+          "en": "Ridley Scott"
+        },
+        {
+          "ar": "كريستوفر نولان",
+          "en": "Christopher Nolan"
+        },
+        {
+          "ar": "جيمس كاميرون",
+          "en": "James Cameron"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dune (2021 film)",
+          "ev": [
+            "is a 2021 American epic space opera film",
+            "directed by Denis Villeneuve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-029",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور بول أتريديس في Dune؟",
+        "en": "Who plays Paul Atreides in Dune?"
+      },
+      "a": {
+        "ar": "تيموثي شالاميه",
+        "en": "Timothée Chalamet"
+      },
+      "x": [
+        {
+          "ar": "توم هولاند",
+          "en": "Tom Holland"
+        },
+        {
+          "ar": "روبرت باتينسون",
+          "en": "Robert Pattinson"
+        },
+        {
+          "ar": "أوستن بتلر",
+          "en": "Austin Butler"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dune (2021 film)",
+          "ev": [
+            "Timothée Chalamet",
+            "the film follows Paul Atreides (Chalamet)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-030",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "براندن فريزر خد أوسكار أحسن ممثل عن أنهي فيلم؟",
+        "en": "Brendan Fraser won the Best Actor Oscar for which film?"
+      },
+      "a": {
+        "ar": "The Whale",
+        "en": "The Whale"
+      },
+      "x": [
+        {
+          "ar": "Elvis",
+          "en": "Elvis"
+        },
+        {
+          "ar": "Tár",
+          "en": "Tár"
+        },
+        {
+          "ar": "Living",
+          "en": "Living"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brendan Fraser",
+          "ev": [
+            "The Whale",
+            "Academy Award for Best Actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-031",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "رامي مالك خد أوسكار أحسن ممثل عن أنهي فيلم؟",
+        "en": "Rami Malek won the Best Actor Oscar for which film?"
+      },
+      "a": {
+        "ar": "Bohemian Rhapsody",
+        "en": "Bohemian Rhapsody"
+      },
+      "x": [
+        {
+          "ar": "A Star Is Born",
+          "en": "A Star Is Born"
+        },
+        {
+          "ar": "Green Book",
+          "en": "Green Book"
+        },
+        {
+          "ar": "Vice",
+          "en": "Vice"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rami Malek",
+          "ev": [
+            "Rami Malek",
+            "Bohemian Rhapsody",
+            "Academy Award for Best Actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-032",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثل المصري الكندي اللي لعب دور علاء الدين في فيلم 2019؟",
+        "en": "Which Egyptian-Canadian actor played Aladdin in the 2019 live-action film?"
+      },
+      "a": {
+        "ar": "مينا مسعود",
+        "en": "Mena Massoud"
+      },
+      "x": [
+        {
+          "ar": "ديف باتيل",
+          "en": "Dev Patel"
+        },
+        {
+          "ar": "رِز أحمد",
+          "en": "Riz Ahmed"
+        },
+        {
+          "ar": "طاهر رحيم",
+          "en": "Tahar Rahim"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mena Massoud",
+          "ev": [
+            "Massoud",
+            "born on September 17, 1991, in Cairo",
+            "Egyptian Coptic"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mena Massoud",
+          "ev": [
+            "Massoud",
+            "breakthrough",
+            "Aladdin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-033",
+      "cat": "w-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم لجريتا جيرويج بطولة مارجوت روبي نزل في يوليو 2023؟",
+        "en": "Which film directed by Greta Gerwig and starring Margot Robbie came out in July 2023?"
+      },
+      "a": {
+        "ar": "Barbie",
+        "en": "Barbie"
+      },
+      "x": [
+        {
+          "ar": "Wonka",
+          "en": "Wonka"
+        },
+        {
+          "ar": "Elemental",
+          "en": "Elemental"
+        },
+        {
+          "ar": "Blue Beetle",
+          "en": "Blue Beetle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Barbie (film)",
+          "ev": [
+            "Barbie",
+            "directed by Greta Gerwig"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Barbie (film)",
+          "ev": [
+            "Robbie was cast in 2019",
+            "Gerwig was announced as director"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-034",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أدّت صوت إلسا في Frozen بالإنجليزي؟",
+        "en": "Who provided the English voice of Elsa in Frozen?"
+      },
+      "a": {
+        "ar": "إيدينا مينزل",
+        "en": "Idina Menzel"
+      },
+      "x": [
+        {
+          "ar": "كريستين بيل",
+          "en": "Kristen Bell"
+        },
+        {
+          "ar": "ديمي لوفاتو",
+          "en": "Demi Lovato"
+        },
+        {
+          "ar": "جوش جاد",
+          "en": "Josh Gad"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elsa (Frozen)",
+          "ev": [
+            "She is voiced mainly by Idina Menzel",
+            "Elsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-035",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيما ستون خدت أوسكار أحسن ممثلة عن أنهي فيلم؟",
+        "en": "Emma Stone won the Best Actress Oscar for which film?"
+      },
+      "a": {
+        "ar": "La La Land",
+        "en": "La La Land"
+      },
+      "x": [
+        {
+          "ar": "Poor Things",
+          "en": "Poor Things"
+        },
+        {
+          "ar": "The Favourite",
+          "en": "The Favourite"
+        },
+        {
+          "ar": "Birdman",
+          "en": "Birdman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Emma Stone",
+          "ev": [
+            "Emma Stone",
+            "La La Land",
+            "Academy Award for Best Actress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-036",
+      "cat": "w-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لعب دور كوبر في Interstellar؟",
+        "en": "Who played Cooper in Interstellar?"
+      },
+      "a": {
+        "ar": "ماثيو ماكونهي",
+        "en": "Matthew McConaughey"
+      },
+      "x": [
+        {
+          "ar": "كريستيان بيل",
+          "en": "Christian Bale"
+        },
+        {
+          "ar": "كيسي أفليك",
+          "en": "Casey Affleck"
+        },
+        {
+          "ar": "جيف بريدجز",
+          "en": "Jeff Bridges"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Interstellar (film)",
+          "ev": [
+            "ensemble cast led by Matthew McConaughey",
+            "Interstellar is a 2014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-037",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كريستوفر نولان كسب أوسكار أحسن مخرج.",
+        "en": "Christopher Nolan has won the Best Director Oscar."
+      },
+      "a": true,
+      "note": {
+        "ar": "كسبه أول مرة سنة 2024.",
+        "en": "He first won it in 2024."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Christopher Nolan",
+          "ev": [
+            "The former won him",
+            "Best Director"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-038",
+      "cat": "w-film",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Toy Story 3 اترشح لأوسكار أحسن فيلم.",
+        "en": "Toy Story 3 was nominated for the Best Picture Oscar."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Toy Story 3",
+          "ev": [
+            "Toy Story 3",
+            "Best Picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-039",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "أحداث فيلم The Mummy (1999) بتدور في مصر.",
+        "en": "The film The Mummy (1999) is set in Egypt."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Mummy (1999 film)",
+          "ev": [
+            "In 1926 AD Cairo, Kingdom of Egypt",
+            "Evelyn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-040",
+      "cat": "w-film",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم The Return of the King كسب كل الأوسكارات الـ11 اللي اترشح ليها.",
+        "en": "The Return of the King won all 11 Academy Awards it was nominated for."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Lord of the Rings: The Return of the King",
+          "ev": [
+            "76th Academy Awards",
+            "won all 11 awards for which it was nominated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-041",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Encanto من ديزني بتدور أحداثه في كولومبيا.",
+        "en": "Disney's Encanto is set in Colombia."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Encanto",
+          "ev": [
+            "Colombian family",
+            "Madrigals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-042",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "قطر هوجورتس إكسبريس بيطلع من محطة واترلو في لندن.",
+        "en": "The Hogwarts Express leaves from Waterloo station in London."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيطلع من محطة كينجز كروس، رصيف 9¾.",
+        "en": "It leaves from King's Cross station, platform 9¾."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hogwarts Express",
+          "ev": [
+            "Hogwarts Express",
+            "King's Cross"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-043",
+      "cat": "w-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Frozen من إنتاج بيكسار.",
+        "en": "Frozen was made by Pixar."
+      },
+      "a": false,
+      "note": {
+        "ar": "من إنتاج ديزني للرسوم المتحركة، مش بيكسار.",
+        "en": "It was made by Walt Disney Animation Studios, not Pixar."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Frozen (2013 film)",
+          "ev": [
+            "Frozen is a 2013 American",
+            "produced by Walt Disney Animation Studios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-044",
+      "cat": "w-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم Joker (2019) خد أوسكار أحسن فيلم.",
+        "en": "Joker (2019) won the Best Picture Oscar."
+      },
+      "a": false,
+      "note": {
+        "ar": "اترشح لأحسن فيلم، بس الأوسكار الكبير راح لأحسن ممثل.",
+        "en": "It was nominated for Best Picture, but its big win was Best Actor."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Joker (2019 film)",
+          "ev": [
+            "Joker",
+            "Best Picture",
+            "Best Actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-045",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم John Wick الأول نزل في أنهي سنة؟",
+        "en": "In what year did the first John Wick film come out?"
+      },
+      "a": 2014,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "John Wick (film)",
+          "ev": [
+            "John Wick is a 2014 American",
+            "action thriller film directed by Chad Stahelski"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-046",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Top Gun: Maverick بيكمّل فيلم Top Gun اللي نزل في أنهي سنة؟",
+        "en": "Top Gun: Maverick is the sequel to the original Top Gun, released in which year?"
+      },
+      "a": 1986,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Top Gun: Maverick",
+          "ev": [
+            "It is the sequel to the 1986 film Top Gun",
+            "Tom Cruise reprising"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-047",
+      "cat": "w-film",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فيلم Avatar: The Way of Water نزل في أنهي سنة؟",
+        "en": "In what year was Avatar: The Way of Water released?"
+      },
+      "a": 2022,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Avatar: The Way of Water",
+          "ev": [
+            "is a 2022 American epic science fiction film directed by James Cameron",
+            "Avatar: The Way of Water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-048",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام مارفل دي من الأقدم للأحدث.",
+        "en": "Put these Marvel films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الرجل الحديدي",
+          "en": "Iron Man",
+          "v": "2008"
+        },
+        {
+          "ar": "حراس المجرة",
+          "en": "Guardians of the Galaxy",
+          "v": "2014"
+        },
+        {
+          "ar": "بلاك بانثر",
+          "en": "Black Panther",
+          "v": "2018"
+        },
+        {
+          "ar": "شانغ تشي",
+          "en": "Shang-Chi",
+          "v": "2021"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iron Man (2008 film)",
+          "ev": [
+            "Iron Man is a 2008 American superhero film",
+            "Marvel Comics"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Guardians of the Galaxy (film)",
+          "ev": [
+            "Guardians of the Galaxy",
+            "is a 2014 American"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Black Panther (film)",
+          "ev": [
+            "Black Panther is a 2018 American superhero film",
+            "T'Challa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "ev": [
+            "is a 2021 American superhero film",
+            "Shang-Chi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-049",
+      "cat": "w-film",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام ديزني دي من الأقدم للأحدث.",
+        "en": "Put these Disney animated films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "سنو وايت",
+          "en": "Snow White and the Seven Dwarfs",
+          "v": "1937"
+        },
+        {
+          "ar": "حورية البحر",
+          "en": "The Little Mermaid",
+          "v": "1989"
+        },
+        {
+          "ar": "Tangled",
+          "en": "Tangled",
+          "v": "2010"
+        },
+        {
+          "ar": "موانا",
+          "en": "Moana",
+          "v": "2016"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Snow White and the Seven Dwarfs (1937 film)",
+          "ev": [
+            "Snow White and the Seven Dwarfs is a 1937 American animated musical fantasy film",
+            "Walt Disney"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Little Mermaid (1989 film)",
+          "ev": [
+            "The Little Mermaid is a 1989 American animated musical fantasy film",
+            "Musker"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tangled",
+          "ev": [
+            "Tangled is a 2010 American animated musical fantasy comedy film",
+            "Rapunzel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Moana (2016 film)",
+          "ev": [
+            "Moana",
+            "2016 American",
+            "Walt Disney Animation Studios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-050",
+      "cat": "w-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب أفلام كريستوفر نولان دي من الأقدم للأحدث.",
+        "en": "Put these Christopher Nolan films in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Memento",
+          "en": "Memento",
+          "v": "2000"
+        },
+        {
+          "ar": "The Dark Knight",
+          "en": "The Dark Knight",
+          "v": "2008"
+        },
+        {
+          "ar": "Interstellar",
+          "en": "Interstellar",
+          "v": "2014"
+        },
+        {
+          "ar": "Tenet",
+          "en": "Tenet",
+          "v": "2020"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Memento (film)",
+          "ev": [
+            "Memento is a 2000 American neo-noir psychological thriller film",
+            "Christopher Nolan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Dark Knight",
+          "ev": [
+            "The Dark Knight is a 2008",
+            "directed by Christopher Nolan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Interstellar (film)",
+          "ev": [
+            "Interstellar is a 2014",
+            "directed by Christopher Nolan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tenet (film)",
+          "ev": [
+            "is a 2020",
+            "written and directed by Christopher Nolan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-051",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي فيلم من دول مكسبش أوسكار أحسن فيلم؟",
+        "en": "Which of these films did not win the Best Picture Oscar?"
+      },
+      "a": {
+        "ar": "Inception",
+        "en": "Inception"
+      },
+      "x": [
+        {
+          "ar": "Argo",
+          "en": "Argo"
+        },
+        {
+          "ar": "The Artist",
+          "en": "The Artist"
+        },
+        {
+          "ar": "The King's Speech",
+          "en": "The King's Speech"
+        }
+      ],
+      "why": {
+        "ar": "Inception اترشح بس مكسبش؛ الباقي كسبوه.",
+        "en": "Inception was nominated but did not win; the others did."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Inception",
+          "ev": [
+            "Inception",
+            "Best Picture",
+            "Best Cinematography"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Argo (2012 film)",
+          "ev": [
+            "won three",
+            "Best Picture"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Artist (film)",
+          "ev": [
+            "won five",
+            "Best Picture"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The King's Speech",
+          "ev": [
+            "The King's Speech won the Academy Award for Best Picture",
+            "Best Director (Hooper)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-052",
+      "cat": "w-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي فيلم أنمي من دول مش من أفلام استوديو جيبلي؟",
+        "en": "Which of these anime films is not from Studio Ghibli?"
+      },
+      "a": {
+        "ar": "Your Name",
+        "en": "Your Name"
+      },
+      "x": [
+        {
+          "ar": "Kiki's Delivery Service",
+          "en": "Kiki's Delivery Service"
+        },
+        {
+          "ar": "Ponyo",
+          "en": "Ponyo"
+        },
+        {
+          "ar": "Princess Mononoke",
+          "en": "Princess Mononoke"
+        }
+      ],
+      "why": {
+        "ar": "Your Name من إخراج ماكوتو شينكاي مش جيبلي.",
+        "en": "Your Name was directed by Makoto Shinkai and is not a Ghibli film."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Your Name",
+          "ev": [
+            "Shinkai delivered his initial film proposal to Toho",
+            "Your Name"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kiki's Delivery Service",
+          "ev": [
+            "It was the first Studio Ghibli film to be successful on initial release",
+            "Kiki's Delivery Service"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ponyo",
+          "ev": [
+            "widest opening for",
+            "Studio Ghibli"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Princess Mononoke",
+          "ev": [
+            "it was the first of Studio Ghibli's films to be released internationally",
+            "Princess Mononoke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-053",
+      "cat": "w-film",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي ممثل من دول عمره ما لعب دور باتمان؟",
+        "en": "Which of these actors has never played Batman on film?"
+      },
+      "a": {
+        "ar": "كريس همسورث",
+        "en": "Chris Hemsworth"
+      },
+      "x": [
+        {
+          "ar": "مايكل كيتون",
+          "en": "Michael Keaton"
+        },
+        {
+          "ar": "فال كيلمر",
+          "en": "Val Kilmer"
+        },
+        {
+          "ar": "بن أفليك",
+          "en": "Ben Affleck"
+        }
+      ],
+      "why": {
+        "ar": "همسورث بيلعب ثور في مارفل.",
+        "en": "Hemsworth plays Thor in Marvel films."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chris Hemsworth",
+          "ev": [
+            "He achieved global recognition for portraying Thor",
+            "Marvel Cinematic Universe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Batman (1989 film)",
+          "ev": [
+            "The film stars Jack Nicholson, Michael Keaton",
+            "Tim Burton"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Batman Forever",
+          "ev": [
+            "Val Kilmer",
+            "Joel Schumacher"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Batman v Superman: Dawn of Justice",
+          "ev": [
+            "The film stars Ben Affleck as Batman",
+            "Henry Cavill as Superman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-054",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا شخصية كوميكس من مارفل، شكلي شجرة.",
+          "en": "I am a Marvel Comics character, and I look like a tree."
+        },
+        {
+          "ar": "صاحبي المقرب راكون بيتكلم كتير، وأنا الوحيد اللي بيفهمه.",
+          "en": "My close friend is a talkative raccoon, and I always understand him."
+        },
+        {
+          "ar": "فين ديزل هو اللي بيدّي صوتي في الأفلام.",
+          "en": "Vin Diesel gives me my voice in the films."
+        },
+        {
+          "ar": "كل اللي بقوله جملة واحدة: «I am ___».",
+          "en": "All I ever say is one line: \"I am ___\"."
+        }
+      ],
+      "a": {
+        "ar": "جروت",
+        "en": "Groot"
+      },
+      "x": [
+        {
+          "ar": "دراكس",
+          "en": "Drax"
+        },
+        {
+          "ar": "روكيت",
+          "en": "Rocket"
+        },
+        {
+          "ar": "ستار لورد",
+          "en": "Star-Lord"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Groot",
+          "ev": [
+            "Groot",
+            "appearing in American",
+            "Marvel Comics"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Groot",
+          "ev": [
+            "Rocket Raccoon",
+            "Star-Lord",
+            "able to understand him"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Groot",
+          "ev": [
+            "Vin Diesel voices Groot",
+            "Guardians of the Galaxy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Groot",
+          "ev": [
+            "I Am Groot",
+            "Groot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-055",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أهلي اتنين دكاترة أسنان، وماحدش فيهم ساحر.",
+          "en": "My parents are two dentists, and neither of them is magical."
+        },
+        {
+          "ar": "بقيت صاحبة هاري ورون بعد ما أنقذوني من الوحش (التروّل).",
+          "en": "I became friends with Harry and Ron after they saved me from a troll."
+        },
+        {
+          "ar": "في السنة التانية اتعلقت شوية بالأستاذ جيلديروي لوكهارت.",
+          "en": "In my second year I developed a liking for Professor Gilderoy Lockhart."
+        },
+        {
+          "ar": "إيما واتسون هي اللي مثّلتني في الأفلام التمانية.",
+          "en": "Emma Watson played me in all eight films."
+        }
+      ],
+      "a": {
+        "ar": "هيرميون جرينجر",
+        "en": "Hermione Granger"
+      },
+      "x": [
+        {
+          "ar": "لونا لوفجود",
+          "en": "Luna Lovegood"
+        },
+        {
+          "ar": "جيني ويزلي",
+          "en": "Ginny Weasley"
+        },
+        {
+          "ar": "بيلاتريكس ليسترانج",
+          "en": "Bellatrix Lestrange"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hermione Granger",
+          "ev": [
+            "Hermione's parents, two Muggle dentists",
+            "Hermione"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hermione Granger",
+          "ev": [
+            "Ron Weasley",
+            "troll"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hermione Granger",
+          "ev": [
+            "Hermione",
+            "liking for Gilderoy Lockhart"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hermione Granger",
+          "ev": [
+            "portrayed by Emma Watson",
+            "all eight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-056",
+      "cat": "w-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في سيدني سنة 1968.",
+          "en": "I was born in Sydney in 1968."
+        },
+        {
+          "ar": "غنيت ومثلت على المسرح وفي فيلم Les Misérables.",
+          "en": "I sang on stage and in the film Les Misérables."
+        },
+        {
+          "ar": "لعبت دور بي. تي. بارنوم في The Greatest Showman.",
+          "en": "I played P. T. Barnum in The Greatest Showman."
+        },
+        {
+          "ar": "ظهرت في دور ولفرين بمخالب.",
+          "en": "I played Wolverine, claws and all."
+        }
+      ],
+      "a": {
+        "ar": "هيو جاكمان",
+        "en": "Hugh Jackman"
+      },
+      "x": [
+        {
+          "ar": "رايان رينولدز",
+          "en": "Ryan Reynolds"
+        },
+        {
+          "ar": "إريك بانا",
+          "en": "Eric Bana"
+        },
+        {
+          "ar": "كريستيان بيل",
+          "en": "Christian Bale"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hugh Jackman",
+          "ev": [
+            "Jackman was born in Sydney",
+            "New South Wales"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hugh Jackman",
+          "ev": [
+            "Les Misérables",
+            "Jean Valjean"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hugh Jackman",
+          "ev": [
+            "The Greatest Showman",
+            "Jackman"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hugh Jackman",
+          "ev": [
+            "breakthrough role",
+            "Wolverine",
+            "X-Men"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-057",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الأغنية من فيلم Encanto: «We Don't Talk About ___»",
+        "en": "Complete the title of the song from Encanto: \"We Don't Talk About ___\""
+      },
+      "a": {
+        "ar": "برونو",
+        "en": "Bruno"
+      },
+      "x": [
+        {
+          "ar": "لويزا",
+          "en": "Luisa"
+        },
+        {
+          "ar": "ميرابيل",
+          "en": "Mirabel"
+        },
+        {
+          "ar": "إيزابيلا",
+          "en": "Isabela"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "We Don't Talk About Bruno",
+          "ev": [
+            "We Don't Talk About Bruno",
+            "is a song from",
+            "Lin-Manuel Miranda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-058",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Spider-Man: No Way ___",
+        "en": "Complete the film title: Spider-Man: No Way ___"
+      },
+      "a": {
+        "ar": "Home",
+        "en": "Home"
+      },
+      "x": [
+        {
+          "ar": "Out",
+          "en": "Out"
+        },
+        {
+          "ar": "Back",
+          "en": "Back"
+        },
+        {
+          "ar": "Far",
+          "en": "Far"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spider-Man: No Way Home",
+          "ev": [
+            "Spider-Man: No Way Home is a 2021 American superhero film",
+            "Marvel Comics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-059",
+      "cat": "w-film",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الفيلم: Despicable ___",
+        "en": "Complete the film title: Despicable ___"
+      },
+      "a": {
+        "ar": "Me",
+        "en": "Me"
+      },
+      "x": [
+        {
+          "ar": "You",
+          "en": "You"
+        },
+        {
+          "ar": "Them",
+          "en": "Them"
+        },
+        {
+          "ar": "Us",
+          "en": "Us"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Despicable Me",
+          "ev": [
+            "Despicable Me",
+            "franchise",
+            "Illumination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-060",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐀👨‍🍳🇫🇷",
+      "q": {
+        "ar": "فيلم بيكسار إيه ده؟",
+        "en": "Which Pixar film is this?"
+      },
+      "a": {
+        "ar": "Ratatouille",
+        "en": "Ratatouille"
+      },
+      "x": [
+        {
+          "ar": "Madagascar",
+          "en": "Madagascar"
+        },
+        {
+          "ar": "Rio",
+          "en": "Rio"
+        },
+        {
+          "ar": "Zootopia",
+          "en": "Zootopia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ratatouille (film)",
+          "ev": [
+            "Ratatouille",
+            "young rat Remy",
+            "Paris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-film-3-061",
+      "cat": "w-film",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🤖🚗",
+      "q": {
+        "ar": "فيلم أكشن من سنة 2007 إيه ده؟",
+        "en": "Which 2007 action film is this?"
+      },
+      "a": {
+        "ar": "Transformers",
+        "en": "Transformers"
+      },
+      "x": [
+        {
+          "ar": "Pacific Rim",
+          "en": "Pacific Rim"
+        },
+        {
+          "ar": "Real Steel",
+          "en": "Real Steel"
+        },
+        {
+          "ar": "Iron Man",
+          "en": "Iron Man"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Transformers (film)",
+          "ev": [
+            "Directed by Michael Bay",
+            "first installment in the Transformers film series"
+          ]
+        }
+      ]
+    }
+  ]
+}
