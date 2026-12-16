@@ -118,44 +118,6 @@
       ]
     },
     {
-      "id": "a-life-3-004",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي منتجع في سيناء بيتسمى «مدينة السلام»؟",
-        "en": "Which resort town in Sinai is nicknamed the \"City of Peace\"?"
-      },
-      "a": {
-        "ar": "شرم الشيخ",
-        "en": "Sharm El Sheikh"
-      },
-      "x": [
-        {
-          "ar": "دهب",
-          "en": "Dahab"
-        },
-        {
-          "ar": "نويبع",
-          "en": "Nuweiba"
-        },
-        {
-          "ar": "طابا",
-          "en": "Taba"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sharm El Sheikh",
-          "ev": [
-            "Sharm El Sheikh",
-            "referred to as the city of peace"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-005",
       "cat": "a-life",
       "d": 2,
@@ -194,120 +156,6 @@
       ]
     },
     {
-      "id": "a-life-3-006",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "مدينة المحلة الكبرى مشهورة بأنهي صناعة؟",
-        "en": "El-Mahalla El-Kubra is best known for which industry?"
-      },
-      "a": {
-        "ar": "الغزل والنسيج",
-        "en": "Textile industry"
-      },
-      "x": [
-        {
-          "ar": "الحديد والصلب",
-          "en": "Steel industry"
-        },
-        {
-          "ar": "الأثاث",
-          "en": "Furniture industry"
-        },
-        {
-          "ar": "السكر",
-          "en": "Sugar industry"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "El Mahalla El Kubra",
-          "ev": [
-            "known for its textile industry",
-            "Mahalla"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-007",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "دمياط مشهورة بأنهي صناعة؟",
-        "en": "Damietta is famous for which industry?"
-      },
-      "a": {
-        "ar": "الأثاث",
-        "en": "Furniture"
-      },
-      "x": [
-        {
-          "ar": "الغزل والنسيج",
-          "en": "Textiles"
-        },
-        {
-          "ar": "الزجاج",
-          "en": "Glass"
-        },
-        {
-          "ar": "الأسمنت",
-          "en": "Cement"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Damietta",
-          "ev": [
-            "very famous for its furniture industry",
-            "Damietta"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-008",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "ضاحية مصر الجديدة اتأسست سنة 1905 على إيد أنهي بارون بلجيكي؟",
-        "en": "Which Belgian baron founded the Cairo suburb of Heliopolis in 1905?"
-      },
-      "a": {
-        "ar": "إدوار إمبان",
-        "en": "Édouard Empain"
-      },
-      "x": [
-        {
-          "ar": "ألبير رومان",
-          "en": "Albert Roman"
-        },
-        {
-          "ar": "هنري رودس",
-          "en": "Henri Rhodes"
-        },
-        {
-          "ar": "جان فان دايك",
-          "en": "Jan Van Dyck"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Heliopolis, Cairo",
-          "ev": [
-            "1905",
-            "Empain"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-009",
       "cat": "a-life",
       "d": 2,
@@ -334,8 +182,8 @@
       "d": 2,
       "type": "tf",
       "q": {
-        "ar": "العاصمة الإدارية الجديدة بتتبني في الغرب من القاهرة.",
-        "en": "Egypt's New Administrative Capital is being built to the west of Cairo."
+        "ar": "العاصمة الإدارية الجديدة موجودة في الغرب من القاهرة.",
+        "en": "Egypt's New Administrative Capital lies to the west of Cairo."
       },
       "a": false,
       "note": {
@@ -375,65 +223,6 @@
           "ev": [
             "Red Sea",
             "Sinai"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-012",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين من دول بنى برج «أيكونيك» في العاصمة الإدارية الجديدة؟",
-        "en": "Which company built the Iconic Tower in the New Administrative Capital?"
-      },
-      "a": {
-        "ar": "China State Construction Engineering",
-        "en": "China State Construction Engineering"
-      },
-      "x": [
-        {
-          "ar": "أوراسكوم",
-          "en": "Orascom"
-        },
-        {
-          "ar": "المقاولون العرب",
-          "en": "Arab Contractors"
-        },
-        {
-          "ar": "بيلفينجر",
-          "en": "Bilfinger"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Iconic Tower (Egypt)",
-          "ev": [
-            "China State Construction Engineering",
-            "main general contractor"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-013",
-      "cat": "a-life",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "أول خط سكة حديد في مصر اتفتح سنة كام؟",
-        "en": "In which year did Egypt's first railway line open?"
-      },
-      "a": 1854,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Egyptian National Railways",
-          "ev": [
-            "1854",
-            "railway"
           ]
         }
       ]
@@ -676,27 +465,6 @@
       ]
     },
     {
-      "id": "a-life-3-018",
-      "cat": "a-life",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "دار الأوبرا المصرية الجديدة اتفتحت سنة كام؟",
-        "en": "In which year did the new Cairo Opera House open?"
-      },
-      "a": 1988,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairo Opera House",
-          "ev": [
-            "1988",
-            "opened"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-019",
       "cat": "a-life",
       "d": 3,
@@ -737,7 +505,7 @@
     {
       "id": "a-life-3-020",
       "cat": "a-life",
-      "d": 1,
+      "d": 2,
       "type": "who",
       "clues": [
         {
@@ -812,86 +580,6 @@
       ]
     },
     {
-      "id": "a-life-3-021",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين اللي أسّس شركة «جهينة» للألبان والعصاير؟",
-        "en": "Who founded the Egyptian dairy and juice company Juhayna?"
-      },
-      "a": {
-        "ar": "صفوان ثابت",
-        "en": "Safwan Thabet"
-      },
-      "x": [
-        {
-          "ar": "حسن عبد الله",
-          "en": "Hassan Abdallah"
-        },
-        {
-          "ar": "أحمد بهجت",
-          "en": "Ahmed Bahgat"
-        },
-        {
-          "ar": "محمد فريد خميس",
-          "en": "Mohamed Farid Khamis"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Juhayna Food Industries",
-          "ev": [
-            "founded in 1983",
-            "Safwan Thabet"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-022",
-      "cat": "a-life",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "مصر للطيران اتأسست سنة كام؟",
-        "en": "In which year was EgyptAir founded?"
-      },
-      "a": 1932,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "EgyptAir",
-          "ev": [
-            "1932",
-            "Misr Airwork"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-023",
-      "cat": "a-life",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "أول بنكنوت مصري اتطبع في سنة كام؟",
-        "en": "In which year did Egypt's first banknotes enter circulation?"
-      },
-      "a": 1899,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Egyptian pound",
-          "ev": [
-            "1899",
-            "banknotes"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-024",
       "cat": "a-life",
       "d": 1,
@@ -913,89 +601,12 @@
       ]
     },
     {
-      "id": "a-life-3-025",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "الملوخية بتتعمل من ورق أنهي نبات؟",
-        "en": "Mulukhiyah is a green soup made from the leaves of which plant?"
-      },
-      "a": {
-        "ar": "الجوت",
-        "en": "Jute"
-      },
-      "x": [
-        {
-          "ar": "السبانخ",
-          "en": "Spinach"
-        },
-        {
-          "ar": "القلقاس",
-          "en": "Taro"
-        },
-        {
-          "ar": "الجرجير",
-          "en": "Rocket"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mulukhiyah",
-          "ev": [
-            "jute plant whose leaves are used to prepare",
-            "Egyptian"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-026",
-      "cat": "a-life",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "الكركديه بيتعمل من إيه؟",
-        "en": "Egyptian karkadeh is a drink made from what?"
-      },
-      "a": {
-        "ar": "زهور الكركديه",
-        "en": "Hibiscus"
-      },
-      "x": [
-        {
-          "ar": "قشر الليمون",
-          "en": "Lemon peel"
-        },
-        {
-          "ar": "النعناع",
-          "en": "Mint leaves"
-        },
-        {
-          "ar": "التمر الهندي",
-          "en": "Tamarind"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Hibiscus tea",
-          "ev": [
-            "karkadeh",
-            "Egypt",
-            "hibiscus tea"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-027",
       "cat": "a-life",
       "d": 1,
       "type": "odd",
       "q": {
-        "ar": "مين فيهم مش حلو؟",
+        "ar": "أنهي واحد فيهم مش من الحلويات؟",
         "en": "Which of these Egyptian foods is not a dessert?"
       },
       "a": {
@@ -1056,45 +667,6 @@
       ]
     },
     {
-      "id": "a-life-3-028",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "رأس السنة القبطية «النيروز» بتقع في أنهي شهر ميلادي؟",
-        "en": "In which month does the Coptic New Year, Neyrouz, fall?"
-      },
-      "a": {
-        "ar": "سبتمبر",
-        "en": "September"
-      },
-      "x": [
-        {
-          "ar": "يناير",
-          "en": "January"
-        },
-        {
-          "ar": "مارس",
-          "en": "March"
-        },
-        {
-          "ar": "ديسمبر",
-          "en": "December"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Coptic calendar",
-          "ev": [
-            "feast of Neyrouz",
-            "11 September",
-            "first day"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-029",
       "cat": "a-life",
       "d": 1,
@@ -1138,7 +710,7 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "المشربية في العمارة المصرية القديمة هي إيه؟",
+        "ar": "المشربية في بيوت القاهرة القديمة هي إيه؟",
         "en": "In old Cairene architecture, what is a mashrabiya?"
       },
       "a": {
@@ -1215,7 +787,7 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "القاهرة اتسمّت «هوليوود الشرق» بسبب إيه؟",
+        "ar": "مصر اتسمّت «هوليوود الشرق» بسبب إيه؟",
         "en": "Egypt was once called the \"Hollywood of the East\" because of what?"
       },
       "a": {
@@ -1258,8 +830,8 @@
         "en": "Egyptian cotton is prized for what?"
       },
       "a": {
-        "ar": "ألياف طويلة جداً",
-        "en": "Particularly long fibers"
+        "ar": "ألياف طويلة جدًا",
+        "en": "Long fibers"
       },
       "x": [
         {
@@ -1280,47 +852,8 @@
           "wiki": "en",
           "title": "Gossypium barbadense",
           "ev": [
-            "especially prized since a form with particularly long fibers",
+            "long fibers",
             "Egyptian"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-034",
-      "cat": "a-life",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم الرواية: «___ يعقوبيان»",
-        "en": "Finish the novel's title: \"The Yacoubian ___\""
-      },
-      "a": {
-        "ar": "عمارة",
-        "en": "Building"
-      },
-      "x": [
-        {
-          "ar": "برج",
-          "en": "Tower"
-        },
-        {
-          "ar": "فندق",
-          "en": "Hotel"
-        },
-        {
-          "ar": "بيت",
-          "en": "House"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "The Yacoubian Building",
-          "ev": [
-            "Yacoubian Building",
-            "is a novel",
-            "Alaa Al Aswany"
           ]
         }
       ]
@@ -1365,47 +898,9 @@
       ]
     },
     {
-      "id": "a-life-3-036",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "العالم المصري فاروق الباز ساعد ناسا في اختيار مواقع الهبوط لأنهي برنامج؟",
-        "en": "Egyptian geologist Farouk El-Baz helped NASA choose landing sites for which programme?"
-      },
-      "a": {
-        "ar": "أبولو",
-        "en": "Apollo"
-      },
-      "x": [
-        {
-          "ar": "جيميني",
-          "en": "Gemini"
-        },
-        {
-          "ar": "ميركوري",
-          "en": "Mercury"
-        },
-        {
-          "ar": "سكاي لاب",
-          "en": "Skylab"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Farouk El-Baz",
-          "ev": [
-            "Farouk El-Baz",
-            "selection of landing sites for the Apollo missions"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-037",
       "cat": "a-life",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "المعماري المصري حسن فتحي اشتهر بالبناء بأنهي خامة؟",
@@ -1436,44 +931,6 @@
           "ev": [
             "notably mud brick construction",
             "Fathy"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-038",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "مين اللي لحّن «بلادي بلادي»؟",
-        "en": "Who composed the music of the Egyptian song \"Bilady, Bilady\"?"
-      },
-      "a": {
-        "ar": "سيد درويش",
-        "en": "Sayed Darwish"
-      },
-      "x": [
-        {
-          "ar": "محمد عبد الوهاب",
-          "en": "Mohamed Abdel Wahab"
-        },
-        {
-          "ar": "رياض السنباطي",
-          "en": "Riad Al Sunbati"
-        },
-        {
-          "ar": "بليغ حمدي",
-          "en": "Baligh Hamdy"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Bilady, Bilady, Bilady",
-          "ev": [
-            "Sayed Darwish",
-            "composed"
           ]
         }
       ]
@@ -1534,6 +991,14 @@
           "ev": [
             "Harefield",
             "heart"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Magdi Yacoub",
+          "ev": [
+            "aswan heart centre",
+            "Aswan"
           ]
         }
       ]
@@ -1611,7 +1076,7 @@
     {
       "id": "a-life-3-041",
       "cat": "a-life",
-      "d": 3,
+      "d": 2,
       "type": "who",
       "clues": [
         {
@@ -1716,86 +1181,6 @@
       ]
     },
     {
-      "id": "a-life-3-043",
-      "cat": "a-life",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "مهرجان القاهرة السينمائي الدولي بدأ سنة كام؟",
-        "en": "In which year was the first Cairo International Film Festival held?"
-      },
-      "a": 1976,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairo International Film Festival",
-          "ev": [
-            "1976",
-            "first"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-044",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي بلد موّلت بناء دار الأوبرا المصرية الجديدة؟",
-        "en": "Which country funded the building of the new Cairo Opera House?"
-      },
-      "a": {
-        "ar": "اليابان",
-        "en": "Japan"
-      },
-      "x": [
-        {
-          "ar": "فرنسا",
-          "en": "France"
-        },
-        {
-          "ar": "إيطاليا",
-          "en": "Italy"
-        },
-        {
-          "ar": "ألمانيا",
-          "en": "Germany"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairo Opera House",
-          "ev": [
-            "gift from the nation of Japan",
-            "Japan"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-045",
-      "cat": "a-life",
-      "d": 1,
-      "type": "tf",
-      "q": {
-        "ar": "الغردقة مدينة على ساحل البحر الأحمر.",
-        "en": "Hurghada is a city on Egypt's Red Sea coast."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Hurghada",
-          "ev": [
-            "Hurghada",
-            "resort destinations along the Red Sea coast"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-046",
       "cat": "a-life",
       "d": 1,
@@ -1805,8 +1190,8 @@
         "en": "What is the \"eidiya\" that Egyptian children receive at Eid?"
       },
       "a": {
-        "ar": "هدية فلوس",
-        "en": "A gift usually in the form of money"
+        "ar": "فلوس",
+        "en": "Money"
       },
       "x": [
         {
@@ -1827,7 +1212,7 @@
           "wiki": "en",
           "title": "Eidiyah",
           "ev": [
-            "gift usually in the form of money",
+            "in the form of money",
             "children"
           ]
         }
@@ -1931,103 +1316,6 @@
       ]
     },
     {
-      "id": "a-life-3-050",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "في الإسكندرية، الملوخية بتتطبخ كتير بأنهي أكل بحري؟",
-        "en": "In Alexandria, mulukhiyah is often cooked with which seafood?"
-      },
-      "a": {
-        "ar": "الجمبري",
-        "en": "Shrimp"
-      },
-      "x": [
-        {
-          "ar": "الكابوريا",
-          "en": "Crab"
-        },
-        {
-          "ar": "الكالاماري",
-          "en": "Squid"
-        },
-        {
-          "ar": "بلح البحر",
-          "en": "Mussels"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mulukhiyah",
-          "ev": [
-            "cooks in Alexandria often opt to use shrimp",
-            "prawn"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-051",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مدينة المنصورة اتسمّت على اسم معركة سنة 1250 ضد أنهي ملك فرنسي؟",
-        "en": "Mansoura is named after a battle in 1250 against which French king?"
-      },
-      "a": {
-        "ar": "لويس التاسع",
-        "en": "Louis IX"
-      },
-      "x": [
-        {
-          "ar": "لويس الرابع عشر",
-          "en": "Louis XIV"
-        },
-        {
-          "ar": "نابليون",
-          "en": "Napoleon"
-        },
-        {
-          "ar": "فيليب الثاني",
-          "en": "Philip II"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mansoura, Egypt",
-          "ev": [
-            "named after the battle of Mansurah",
-            "Louis IX of France"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-052",
-      "cat": "a-life",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "حديقة الحيوان بالجيزة اتفتحت سنة كام؟",
-        "en": "In which year did the Giza Zoo open?"
-      },
-      "a": 1891,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Giza Zoo",
-          "ev": [
-            "built by Khedive Ismail and opened on 1 March 1891",
-            "harem gardens"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-life-3-053",
       "cat": "a-life",
       "d": 1,
@@ -2061,82 +1349,6 @@
           "ev": [
             "Nobel Prize in Literature",
             "Egyptian writer"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-054",
-      "cat": "a-life",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أحمد زويل كسب جايزة نوبل سنة 1999 في أنهي علم؟",
-        "en": "In which science did Ahmed Zewail win the 1999 Nobel Prize?"
-      },
-      "a": {
-        "ar": "الكيمياء",
-        "en": "Chemistry"
-      },
-      "x": [
-        {
-          "ar": "الفيزياء",
-          "en": "Physics"
-        },
-        {
-          "ar": "الطب",
-          "en": "Medicine"
-        },
-        {
-          "ar": "الاقتصاد",
-          "en": "Economics"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Ahmed Zewail",
-          "ev": [
-            "1999 Nobel Prize in Chemistry",
-            "femtochemistry"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-life-3-055",
-      "cat": "a-life",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين المعماري المصري اللي صمم برج القاهرة؟",
-        "en": "Which Egyptian architect designed the Cairo Tower?"
-      },
-      "a": {
-        "ar": "نعوم شبيب",
-        "en": "Naoum Shebib"
-      },
-      "x": [
-        {
-          "ar": "حسن فتحي",
-          "en": "Hassan Fathy"
-        },
-        {
-          "ar": "علي لبيب جبر",
-          "en": "Ali Labib Gabr"
-        },
-        {
-          "ar": "مارسيل دورنيون",
-          "en": "Marcel Dourgnon"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairo Tower",
-          "ev": [
-            "designed by the Egyptian architect Naoum Shebib",
-            "inspired by"
           ]
         }
       ]

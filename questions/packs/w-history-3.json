@@ -5,7 +5,7 @@
     {
       "id": "w-history-3-001",
       "cat": "w-history",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مين من رواد أبولو 11 فضل في المدار حوالين القمر بينما زميليه نزلوا عليه؟",
@@ -88,47 +88,9 @@
       ]
     },
     {
-      "id": "w-history-3-003",
-      "cat": "w-history",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين أول رائد فضاء عمل «سير في الفضاء» سنة 1965؟",
-        "en": "Who made the first spacewalk, in 1965?"
-      },
-      "a": {
-        "ar": "أليكسي ليونوف",
-        "en": "Alexei Leonov"
-      },
-      "x": [
-        {
-          "ar": "يوري جاجارين",
-          "en": "Yuri Gagarin"
-        },
-        {
-          "ar": "جيرمان تيتوف",
-          "en": "German Titov"
-        },
-        {
-          "ar": "نيل أرمسترونج",
-          "en": "Neil Armstrong"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Voskhod 2",
-          "ev": [
-            "Alexei Leonov became the first person to leave the spacecraft",
-            "spacewalk"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-3-004",
       "cat": "w-history",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مين أول أمريكي دار حوالين الأرض في مركبة فضاء سنة 1962؟",
@@ -164,121 +126,6 @@
       ]
     },
     {
-      "id": "w-history-3-005",
-      "cat": "w-history",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مهمة أبولو أنهي كانت أول مهمة بشرية تدور حوالين القمر سنة 1968؟",
-        "en": "Which Apollo mission was the first crewed flight to orbit the Moon, in 1968?"
-      },
-      "a": {
-        "ar": "أبولو 8",
-        "en": "Apollo 8"
-      },
-      "x": [
-        {
-          "ar": "أبولو 7",
-          "en": "Apollo 7"
-        },
-        {
-          "ar": "أبولو 10",
-          "en": "Apollo 10"
-        },
-        {
-          "ar": "أبولو 13",
-          "en": "Apollo 13"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Apollo 8",
-          "ev": [
-            "Apollo 8",
-            "first crewed spacecraft to leave Earth's sphere of influence",
-            "orbited"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-006",
-      "cat": "w-history",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مركبتين من أنهي بلدين اتقابلوا واتوصلوا ببعض في الفضاء سنة 1975؟",
-        "en": "Spacecraft from which two countries docked together in orbit in 1975?"
-      },
-      "a": {
-        "ar": "أمريكا والاتحاد السوفيتي",
-        "en": "The United States and the Soviet Union"
-      },
-      "x": [
-        {
-          "ar": "بريطانيا وفرنسا",
-          "en": "Britain and France"
-        },
-        {
-          "ar": "الصين واليابان",
-          "en": "China and Japan"
-        },
-        {
-          "ar": "ألمانيا وإيطاليا",
-          "en": "Germany and Italy"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Apollo–Soyuz",
-          "ev": [
-            "jointly by the United States and the Soviet Union",
-            "July 1975"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-007",
-      "cat": "w-history",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل جملة نيل أرمسترونج على القمر: «خطوة صغيرة للإنسان، وقفزة عملاقة ___»",
-        "en": "Finish Neil Armstrong's line on the Moon: \"One small step for man, one giant leap for ___\""
-      },
-      "a": {
-        "ar": "للبشرية",
-        "en": "mankind"
-      },
-      "x": [
-        {
-          "ar": "للعلم",
-          "en": "science"
-        },
-        {
-          "ar": "لأمريكا",
-          "en": "America"
-        },
-        {
-          "ar": "للمستقبل",
-          "en": "tomorrow"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Apollo 11",
-          "ev": [
-            "one giant leap for mankind",
-            "Armstrong"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-3-008",
       "cat": "w-history",
       "d": 1,
@@ -300,72 +147,6 @@
             "oxygen tank",
             "abort",
             "Moon"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-009",
-      "cat": "w-history",
-      "d": 3,
-      "type": "order",
-      "q": {
-        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
-        "en": "Put these space events in order, oldest first."
-      },
-      "items": [
-        {
-          "ar": "أول رحلة لمكوك الفضاء",
-          "en": "First Space Shuttle flight",
-          "v": "1981"
-        },
-        {
-          "ar": "كارثة مكوك تشالنجر",
-          "en": "The Challenger disaster",
-          "v": "1986"
-        },
-        {
-          "ar": "إطلاق أول وحدة في المحطة الدولية",
-          "en": "First module of the ISS launched",
-          "v": "1998"
-        },
-        {
-          "ar": "كارثة مكوك كولومبيا",
-          "en": "The Columbia disaster",
-          "v": "2003"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Space Shuttle Columbia",
-          "ev": [
-            "maiden flight on April 12, 1981",
-            "STS-1"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Space Shuttle Challenger disaster",
-          "ev": [
-            "Space Shuttle Challenger broke apart 73 seconds into its flight",
-            "January 28, 1986"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "International Space Station",
-          "ev": [
-            "first ISS module was launched in 1998",
-            "Zarya"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Space Shuttle Columbia disaster",
-          "ev": [
-            "Space Shuttle Columbia disintegrated",
-            "February 1, 2003"
           ]
         }
       ]
@@ -505,7 +286,7 @@
     {
       "id": "w-history-3-012",
       "cat": "w-history",
-      "d": 3,
+      "d": 2,
       "type": "num",
       "q": {
         "ar": "أزمة الصواريخ الكوبية اللي كانت على حافة حرب نووية حصلت سنة كام؟",
@@ -529,8 +310,8 @@
       "d": 2,
       "type": "order",
       "q": {
-        "ar": "رتّب التغييرات دي في أوروبا من الأقدم للأحدث.",
-        "en": "Put these changes in Europe in order, oldest first."
+        "ar": "رتّب الأحداث دي، اللي حصلت عند نهاية القرن، من الأقدم للأحدث.",
+        "en": "Put these turn-of-the-millennium events in order, oldest first."
       },
       "items": [
         {
@@ -585,31 +366,6 @@
           "ev": [
             "1 January 2002",
             "banknotes and coins"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-014",
-      "cat": "w-history",
-      "d": 1,
-      "type": "tf",
-      "q": {
-        "ar": "بريطانيا استخدمت اليورو بدل الجنيه الإسترليني من سنة 2002.",
-        "en": "Britain replaced the pound sterling with the euro in 2002."
-      },
-      "a": false,
-      "note": {
-        "ar": "بريطانيا فضلت على الجنيه الإسترليني.",
-        "en": "Britain kept the pound sterling."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Euro",
-          "ev": [
-            "United Kingdom",
-            "pound sterling"
           ]
         }
       ]
@@ -700,51 +456,12 @@
       ]
     },
     {
-      "id": "w-history-3-017",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "رئيس أمريكي اتقتل يوم 22 نوفمبر 1963 في أنهي مدينة؟",
-        "en": "In which city was a US president assassinated on 22 November 1963?"
-      },
-      "a": {
-        "ar": "دالاس",
-        "en": "Dallas"
-      },
-      "x": [
-        {
-          "ar": "واشنطن",
-          "en": "Washington"
-        },
-        {
-          "ar": "نيويورك",
-          "en": "New York"
-        },
-        {
-          "ar": "شيكاجو",
-          "en": "Chicago"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Assassination of John F. Kennedy",
-          "ev": [
-            "John F. Kennedy",
-            "November 22, 1963",
-            "Dallas"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-3-018",
       "cat": "w-history",
       "d": 2,
       "type": "tf",
       "q": {
-        "ar": "معبدين أبو سمبل اتنقلوا لمكان أعلى في ستينات القرن العشرين عشان ميغرقوش.",
+        "ar": "معبدي أبو سمبل اتنقلوا لمكان أعلى في ستينات القرن العشرين عشان ميغرقوش.",
         "en": "The Abu Simbel temples were moved to higher ground in the 1960s to save them from flooding."
       },
       "a": true,
@@ -759,149 +476,6 @@
           "ev": [
             "relocated in its entirety in 1968",
             "higher ground"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-019",
-      "cat": "w-history",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "الموبايل المحمول اتعمل أول مكالمة بيه سنة 1973. أنهي شركة اللي اشتغل فيها مارتن كوبر وقتها؟",
-        "en": "Martin Cooper made the first handheld mobile phone call in 1973. Which company did he work for?"
-      },
-      "a": {
-        "ar": "موتورولا",
-        "en": "Motorola"
-      },
-      "x": [
-        {
-          "ar": "نوكيا",
-          "en": "Nokia"
-        },
-        {
-          "ar": "إريكسون",
-          "en": "Ericsson"
-        },
-        {
-          "ar": "سوني",
-          "en": "Sony"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Martin Cooper (inventor)",
-          "ev": [
-            "Martin Cooper",
-            "Motorola",
-            "1973"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-020",
-      "cat": "w-history",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "أول رسالة SMS في التاريخ سنة 1992 كان مكتوب فيها إيه؟",
-        "en": "What did the very first SMS text message, sent in 1992, say?"
-      },
-      "a": {
-        "ar": "Merry Christmas",
-        "en": "Merry Christmas"
-      },
-      "x": [
-        {
-          "ar": "Hello World",
-          "en": "Hello World"
-        },
-        {
-          "ar": "Can you hear me",
-          "en": "Can you hear me"
-        },
-        {
-          "ar": "Happy New Year",
-          "en": "Happy New Year"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "SMS",
-          "ev": [
-            "Merry Christmas",
-            "1992"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-021",
-      "cat": "w-history",
-      "d": 2,
-      "type": "order",
-      "q": {
-        "ar": "رتّب الاختراعات والمواقع دي من الأقدم للأحدث.",
-        "en": "Put these inventions and sites in order, oldest first."
-      },
-      "items": [
-        {
-          "ar": "سوني ووكمان",
-          "en": "Sony Walkman",
-          "v": "1979"
-        },
-        {
-          "ar": "أمازون",
-          "en": "Amazon is founded",
-          "v": "1994"
-        },
-        {
-          "ar": "ويكيبيديا",
-          "en": "Wikipedia",
-          "v": "2001"
-        },
-        {
-          "ar": "جيميل",
-          "en": "Gmail launches",
-          "v": "2004"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Walkman",
-          "ev": [
-            "Walkman",
-            "manufactured by Sony since 1979"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Amazon (company)",
-          "ev": [
-            "1994",
-            "Jeff Bezos"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Wikipedia",
-          "ev": [
-            "Wikipedia was launched on January 15, 2001",
-            "Nupedia"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Gmail",
-          "ev": [
-            "April 1, 2004 Gmail was launched",
-            "one gigabyte"
           ]
         }
       ]
@@ -947,7 +521,7 @@
     {
       "id": "w-history-3-023",
       "cat": "w-history",
-      "d": 1,
+      "d": 2,
       "type": "who",
       "clues": [
         {
@@ -1084,65 +658,6 @@
           "ev": [
             "In October 1990, Gorbachev was awarded the Nobel Peace Prize",
             "Gorbachev"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-025",
-      "cat": "w-history",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "مايكل فيلبس كسب كام ميدالية ذهبية في أولمبياد 2008؟",
-        "en": "How many gold medals did Michael Phelps win at the 2008 Summer Olympics?"
-      },
-      "a": 8,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Michael Phelps",
-          "ev": [
-            "eight gold medals",
-            "2008"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-026",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي مدينة استضافت الأولمبياد سنة 2004، بعد 108 سنة من أول دورة حديثة فيها؟",
-        "en": "Which city hosted the 2004 Olympics, 108 years after the first modern Games there?"
-      },
-      "a": {
-        "ar": "أثينا",
-        "en": "Athens"
-      },
-      "x": [
-        {
-          "ar": "روما",
-          "en": "Rome"
-        },
-        {
-          "ar": "لندن",
-          "en": "London"
-        },
-        {
-          "ar": "باريس",
-          "en": "Paris"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2004 Summer Olympics",
-          "ev": [
-            "held from 13 to 29 August 2004 in Athens",
-            "Greece"
           ]
         }
       ]
@@ -1290,110 +805,6 @@
       ]
     },
     {
-      "id": "w-history-3-030",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "كأس العالم 2010 كان أول كأس عالم بيتعمل في أنهي قارة؟",
-        "en": "The 2010 World Cup was the first to be held on which continent?"
-      },
-      "a": {
-        "ar": "أفريقيا",
-        "en": "Africa"
-      },
-      "x": [
-        {
-          "ar": "آسيا",
-          "en": "Asia"
-        },
-        {
-          "ar": "أمريكا الجنوبية",
-          "en": "South America"
-        },
-        {
-          "ar": "أستراليا",
-          "en": "Oceania"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2010 FIFA World Cup",
-          "ev": [
-            "first World Cup to be hosted on the continent",
-            "African"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-031",
-      "cat": "w-history",
-      "d": 2,
-      "type": "order",
-      "q": {
-        "ar": "رتّب الإنجازات الطبية والعلمية دي من الأقدم للأحدث.",
-        "en": "Put these medical and science firsts in order, oldest first."
-      },
-      "items": [
-        {
-          "ar": "أول عملية زرع قلب بشري",
-          "en": "First human heart transplant",
-          "v": "1967"
-        },
-        {
-          "ar": "أول طفلة أنابيب",
-          "en": "First test-tube baby is born",
-          "v": "1978"
-        },
-        {
-          "ar": "إعلان القضاء على الجدري",
-          "en": "Smallpox declared eradicated",
-          "v": "1980"
-        },
-        {
-          "ar": "اكتمال مشروع الجينوم البشري",
-          "en": "Human Genome Project completed",
-          "v": "2003"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Christiaan Barnard",
-          "ev": [
-            "3 December 1967",
-            "heart transplant"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Louise Brown",
-          "ev": [
-            "born 25 July 1978 is an English woman",
-            "first human born following"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Smallpox",
-          "ev": [
-            "global eradication of the disease in 1980",
-            "smallpox"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Human Genome Project",
-          "ev": [
-            "started in 1990 and was completed in 2003",
-            "Human Genome Project"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-3-032",
       "cat": "w-history",
       "d": 2,
@@ -1460,7 +871,7 @@
     {
       "id": "w-history-3-034",
       "cat": "w-history",
-      "d": 1,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مين العالمين اللي اقترحوا شكل الحلزون المزدوج للـDNA سنة 1953؟",
@@ -1502,8 +913,8 @@
       "d": 3,
       "type": "mc",
       "q": {
-        "ar": "مين اللي لقى حطام السفينة تيتانيك سنة 1985؟",
-        "en": "Whose team found the wreck of the Titanic in 1985?"
+        "ar": "مين عالم المحيطات الأمريكي اللي شارك في قيادة البعثة اللي لقت حطام تيتانيك سنة 1985؟",
+        "en": "Which American oceanographer co-led the 1985 expedition that found the wreck of the Titanic?"
       },
       "a": {
         "ar": "روبرت بالارد",
@@ -1535,75 +946,9 @@
       ]
     },
     {
-      "id": "w-history-3-036",
-      "cat": "w-history",
-      "d": 2,
-      "type": "odd",
-      "q": {
-        "ar": "مين فيهم سفينة ركاب ما غرقتش؟",
-        "en": "Which of these ocean liners did not sink?"
-      },
-      "a": {
-        "ar": "كوين ماري",
-        "en": "Queen Mary"
-      },
-      "x": [
-        {
-          "ar": "تيتانيك",
-          "en": "Titanic"
-        },
-        {
-          "ar": "أندريا دوريا",
-          "en": "Andrea Doria"
-        },
-        {
-          "ar": "لوسيتانيا",
-          "en": "Lusitania"
-        }
-      ],
-      "why": {
-        "ar": "كوين ماري بقت متحف في كاليفورنيا؛ التلاتة التانيين غرقوا.",
-        "en": "Queen Mary became a museum in California; the other three sank."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "RMS Queen Mary",
-          "ev": [
-            "Cunard officially retired the Queen Mary from service in 1967",
-            "Long Beach"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Titanic",
-          "ev": [
-            "sank in the early hours of 15 April 1912",
-            "striking"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "SS Andrea Doria",
-          "ev": [
-            "Andrea Doria sank",
-            "divers"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "RMS Lusitania",
-          "ev": [
-            "German submarine",
-            "hit her with a torpedo on 7 May 1915"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-3-037",
       "cat": "w-history",
-      "d": 3,
+      "d": 1,
       "type": "mc",
       "q": {
         "ar": "ناقلة النفط «إكسون فالديز» سببت سنة 1989 تسرب نفط ضخم قدام ساحل أنهي ولاية أمريكية؟",
@@ -1634,141 +979,6 @@
           "ev": [
             "March 24, 1989 the spill occurred when Exxon Valdez",
             "Tatitlek, Alaska"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-038",
-      "cat": "w-history",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "تسونامي المحيط الهندي المدمر حصل سنة كام؟",
-        "en": "In which year did the devastating Indian Ocean tsunami happen?"
-      },
-      "a": 2004,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2004 Indian Ocean earthquake and tsunami",
-          "ev": [
-            "26 December 2004",
-            "tsunami"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-039",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "إعصار كاترينا سنة 2005 ضرب أنهي مدينة أمريكية وغرّق أجزاء كبيرة منها؟",
-        "en": "Hurricane Katrina in 2005 flooded large parts of which US city?"
-      },
-      "a": {
-        "ar": "نيو أورلينز",
-        "en": "New Orleans"
-      },
-      "x": [
-        {
-          "ar": "ميامي",
-          "en": "Miami"
-        },
-        {
-          "ar": "هيوستن",
-          "en": "Houston"
-        },
-        {
-          "ar": "أتلانتا",
-          "en": "Atlanta"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Hurricane Katrina",
-          "ev": [
-            "particularly in and around the city of New Orleans",
-            "late August 2005"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-040",
-      "cat": "w-history",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "زلزال مدمر ضرب أنهي دولة في الكاريبي في يناير 2010؟",
-        "en": "Which Caribbean country was devastated by an earthquake in January 2010?"
-      },
-      "a": {
-        "ar": "هايتي",
-        "en": "Haiti"
-      },
-      "x": [
-        {
-          "ar": "كوبا",
-          "en": "Cuba"
-        },
-        {
-          "ar": "جامايكا",
-          "en": "Jamaica"
-        },
-        {
-          "ar": "الدومينيكان",
-          "en": "Dominican Republic"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2010 Haiti earthquake",
-          "ev": [
-            "Haiti",
-            "12 January 2010"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-041",
-      "cat": "w-history",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "بركان جبل سانت هيلينز انفجر سنة 1980 في أنهي ولاية أمريكية؟",
-        "en": "Mount St. Helens erupted in 1980 in which US state?"
-      },
-      "a": {
-        "ar": "واشنطن",
-        "en": "Washington"
-      },
-      "x": [
-        {
-          "ar": "هاواي",
-          "en": "Hawaii"
-        },
-        {
-          "ar": "ألاسكا",
-          "en": "Alaska"
-        },
-        {
-          "ar": "أوريجون",
-          "en": "Oregon"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mount St. Helens",
-          "ev": [
-            "Mount St. Helens",
-            "Washington"
           ]
         }
       ]
@@ -1866,27 +1076,6 @@
           "ev": [
             "4 January 2010",
             "opened"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-045",
-      "cat": "w-history",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "حفلة «لايف إيد» الخيرية الضخمة في لندن وفيلادلفيا اتعملت سنة كام؟",
-        "en": "In which year was the Live Aid charity concert held in London and Philadelphia?"
-      },
-      "a": 1985,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Live Aid",
-          "ev": [
-            "13 July 1985",
-            "Wembley"
           ]
         }
       ]
@@ -2033,11 +1222,11 @@
       "d": 3,
       "type": "mc",
       "q": {
-        "ar": "أنهي كاتدرائية في لندن اتعمل فيها زفاف الأمير تشارلز والليدي ديانا سنة 1981؟",
-        "en": "Which London cathedral hosted the 1981 wedding of Prince Charles and Lady Diana Spencer?"
+        "ar": "فين اتعمل زفاف الأمير تشارلز والليدي ديانا سنة 1981؟",
+        "en": "Where was the 1981 wedding of Prince Charles and Lady Diana Spencer held?"
       },
       "a": {
-        "ar": "سانت بول",
+        "ar": "كاتدرائية سانت بول",
         "en": "St Paul's Cathedral"
       },
       "x": [
@@ -2046,12 +1235,12 @@
           "en": "Westminster Abbey"
         },
         {
-          "ar": "كاتدرائية ساوثوارك",
-          "en": "Southwark Cathedral"
+          "ar": "قلعة وندسور",
+          "en": "Windsor Castle"
         },
         {
-          "ar": "كاتدرائية كانتربري",
-          "en": "Canterbury Cathedral"
+          "ar": "قصر باكنجهام",
+          "en": "Buckingham Palace"
         }
       ],
       "src": [
@@ -2061,44 +1250,6 @@
           "ev": [
             "St Paul's Cathedral",
             "29 July 1981"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-051",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي مدينة صينية استضافت الأولمبياد الصيفي سنة 2008؟",
-        "en": "Which Chinese city hosted the 2008 Summer Olympics?"
-      },
-      "a": {
-        "ar": "بكين",
-        "en": "Beijing"
-      },
-      "x": [
-        {
-          "ar": "شنغهاي",
-          "en": "Shanghai"
-        },
-        {
-          "ar": "هونج كونج",
-          "en": "Hong Kong"
-        },
-        {
-          "ar": "جوانزو",
-          "en": "Guangzhou"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2008 Summer Olympics",
-          "ev": [
-            "held from 8 to 24 August 2008 in Beijing",
-            "China"
           ]
         }
       ]
@@ -2137,82 +1288,6 @@
           "ev": [
             "connects Folkestone in the United Kingdom with Coquelles in northern France",
             "France"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-053",
-      "cat": "w-history",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل: WWW اختصار World Wide ___",
-        "en": "Finish the name: \"WWW\" stands for World Wide ___"
-      },
-      "a": {
-        "ar": "ويب",
-        "en": "Web"
-      },
-      "x": [
-        {
-          "ar": "نت",
-          "en": "Net"
-        },
-        {
-          "ar": "ماب",
-          "en": "Map"
-        },
-        {
-          "ar": "لينك",
-          "en": "Link"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "World Wide Web",
-          "ev": [
-            "The World Wide Web",
-            "also known as WWW"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-3-054",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين الزعيم الأمريكي اللي قال خطاب «عندي حلم» سنة 1963؟",
-        "en": "Who delivered the famous \"I Have a Dream\" speech in 1963?"
-      },
-      "a": {
-        "ar": "مارتن لوثر كينج",
-        "en": "Martin Luther King Jr."
-      },
-      "x": [
-        {
-          "ar": "مالكولم إكس",
-          "en": "Malcolm X"
-        },
-        {
-          "ar": "روزا باركس",
-          "en": "Rosa Parks"
-        },
-        {
-          "ar": "جيسي جاكسون",
-          "en": "Jesse Jackson"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "I Have a Dream",
-          "ev": [
-            "Martin Luther King Jr.",
-            "August 28, 1963"
           ]
         }
       ]
