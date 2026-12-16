@@ -35,8 +35,8 @@ interface DockProps {
   locked?: boolean;
   lockUntil?: number;
   onLock?: () => void;
-  /** Buzzer questions. `mine`: you buzzed; `theirs`: someone else did; `out`: you got it wrong. */
-  buzzer?: { state: "open" | "mine" | "theirs" | "out"; name: string; until: number; span: number; onBuzz: () => void };
+  /** Buzzer questions. `mine`: you buzzed; `team`: a teammate did and answers for you all; `theirs`: someone else did; `out`: you got it wrong. */
+  buzzer?: { state: "open" | "mine" | "team" | "theirs" | "out"; name: string; until: number; span: number; onBuzz: () => void };
   /** At the reveal: who chose which option, and everyone's number. */
   picks?: Record<string, Pick[]>;
   guesses?: Guess[];
@@ -307,6 +307,16 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
         </button>
       );
       note = q.gone.length ? t.stole : t.buzzHint;
+    } else if (buzzer.state === "team") {
+      // A teammate buzzed: the team sees the choices and can talk it through, and the one who buzzed picks.
+      note = (
+        <span className="flex items-center justify-center gap-2">
+          <Clock deadline={buzzer.until} span={buzzer.span} silent />
+          {fill(t.answeringTeam, { name: buzzer.name })}
+        </span>
+      );
+      if (q.type === "tf") controls = <TrueFalse sol={null} mine={null} onAnswer={onAnswer} readOnly />;
+      else if (q.options) controls = <Options q={q} sol={null} mine={null} onAnswer={onAnswer} readOnly />;
     } else if (buzzer.state === "theirs") {
       controls = (
         <div className="flex items-center justify-center gap-3">

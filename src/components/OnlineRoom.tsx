@@ -441,6 +441,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     const judging = q.type === "say" && isHost && asking;
     const buzzing = q.mode === "buzz" && asking && !judging;
     const by = view.players.find((p) => p.id === view.buzz?.by);
+    const teammate = Boolean(by && me && by.id !== me.id && view.settings.teams && by.team >= 0 && by.team === me.team);
     const answerSpan = q.type === "tf" ? 6000 : q.type === "say" && q.kind !== "backwards" ? 15_000 : 10_000;
     dock = (
       <Dock
@@ -455,7 +456,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         buzzer={
           buzzing
             ? {
-                state: view.buzz ? (view.buzz.by === view.you ? "mine" : "theirs") : me?.out ? "out" : "open",
+                state: view.buzz ? (view.buzz.by === view.you ? "mine" : teammate ? "team" : "theirs") : me?.out ? "out" : "open",
                 name: by?.name ?? "",
                 until: (view.buzz?.until ?? 0) - offset,
                 span: answerSpan,

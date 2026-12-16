@@ -285,6 +285,8 @@ async function start(code, host) {
 const question = async (page, after = null) => (await until(() => page.feed.view.phase === "question" && page.feed.view.q && page.feed.view.q.key !== after && page.feed.view, "a question", 20000)).q;
 const phase = (page, wanted, timeout = 20000) => until(() => page.feed.view.phase === wanted && page.feed.view, `phase "${wanted}" (now "${page.feed.view.phase}")`, timeout);
 const skip = (code, host) => act(code, host.seat, "next");
+/** Buzzes for a browser page (with its seat) or a bot. */
+const buzzWhenOpen = (code, who) => act(code, who.seat ?? who, "buzz");
 const stampText = async (page) => (await page.locator(".stamp").textContent()).trim();
 const myScore = async (page) => Number((await page.locator(".player-chip-turn [data-score]").textContent()).replace(/[^\d-]/g, ""));
 const fits = (page) => page.evaluate(() => document.documentElement.scrollHeight <= window.innerHeight + 1 && document.documentElement.scrollWidth <= window.innerWidth);
@@ -1091,6 +1093,31 @@ test("teams: players pick sides in the lobby and the teams share the score", asy
   await act(code, host.seat, "stop");
   await host.getByRole("heading", { name: "Team Sky are the kings of trivia!" }).waitFor();
   equal(host.problems, [], "errors on screen");
+});
+
+test("teams on the buzzer: when a teammate buzzes, the rest of the team sees the choices", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"], teams: 2 }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const rival = await bot(code, "Salma");
+  // Mokhtar joins Hamada's team; Salma is the other team.
+  await act(code, rival, "team", { team: 1 });
+  await guest.locator('[data-team="0"]').getByRole("button", { name: "Join" }).click();
+  await host.locator('[data-team="1"]').getByText("Salma").waitFor();
+  await until(async () => (await host.locator('[data-team="0"] li').count()) === 2, "Mokhtar to join Hamada's team");
+  const q = await start(code, host);
+  await buzzWhenOpen(code, guest.seat);
+  const full = byId.get(q.id);
+  // Hamada sees what Mokhtar is choosing from, and cannot pick for him.
+  await host.getByText("Mokhtar is answering for your team").waitFor();
+  const option = host.locator("footer .dock").getByRole("button", { name: full.a.en, exact: true });
+  await option.waitFor();
+  assert(await option.isDisabled(), "the teammate's choices are to read, not to tap");
+  equal(rival.feed.view.q.options, null, "the other team sees no choices");
+  assert(await fits(host), "the teammate's screen should fit one phone");
+  await tapAnswer(guest, q, "right");
+  await phase(host, "reveal");
+  equal(host.feed.view.teamScores, [100, 0], "the team's points");
+  equal(host.problems, [], "errors on Hamada's screen");
 });
 
 test("big screen: shows the invite, then the question and the answer, and takes no part", async () => {

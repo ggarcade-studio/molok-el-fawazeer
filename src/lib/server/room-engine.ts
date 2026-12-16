@@ -371,12 +371,17 @@ export function viewFor(room: Room, pid: string): RoomView {
   let q = null;
   if (asking) {
     const type = live.s.q.type;
+    // On the buzzer with teams, the one who buzzed answers for the team, and
+    // the rest of the team sees what they are choosing from.
+    const buzzer = live.buzzBy ? room.players.get(live.buzzBy) : undefined;
+    const teammate = Boolean(buzzer && me && buzzer.id !== me.id && buzzer.team >= 0 && me.team === buzzer.team);
     // Options stay hidden until they are yours to pick from: in a buzzer
-    // question only the player who buzzed sees them, and in "who am I?" only
-    // a player who has committed to answering.
-    const showOptions = live.mode === "buzz" ? live.buzzBy === pid : type === "who" ? Boolean(me?.lockedAt) : true;
-    // A 50:50 takes options off this player's phone only.
-    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: [...live.gone, ...(me?.cut ?? [])], clue: live.clue, img: live.img, fx: live.fx, wager: live.wager });
+    // question only the player who buzzed (and their team) sees them, and in
+    // "who am I?" only a player who has committed to answering.
+    const showOptions = live.mode === "buzz" ? live.buzzBy === pid || teammate : type === "who" ? Boolean(me?.lockedAt) : true;
+    // A 50:50 takes options off this player's phone only (and the team's, for the one answering for it).
+    const cut = (teammate ? buzzer?.cut : me?.cut) ?? [];
+    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: [...live.gone, ...cut], clue: live.clue, img: live.img, fx: live.fx, wager: live.wager });
   } else if (revealed) {
     q = present(live.s, { key: live.key, mode: live.mode, showOptions: true, gone: live.gone, clue: 99, img: live.img, fx: null, wager: live.wager });
   }

@@ -991,6 +991,24 @@ describe("teams", () => {
     expect(a.view.teamScores).toEqual([0, 100]);
     expect(me(b).delta).toBe(0);
   });
+
+  it("buzzer: when one member buzzes, the rest of the team sees the choices too, and only they answer", async () => {
+    const r = room(["A", "B", "C", "D"], { teams: 2, types: ["mc"], fifty: true }, "buzz"); // A+C against B+D
+    await begin(r);
+    const [a, b, c, d] = r.seats;
+    a.send("buzz");
+    a.send("fifty");
+    expect(a.view.q?.options).toHaveLength(4);
+    expect(c.view.q?.options).toEqual(a.view.q?.options); // the teammate sees what A is choosing from
+    expect(c.view.q?.gone).toEqual(a.view.q?.gone); // A's 50:50 included
+    expect(c.view.q?.gone).toHaveLength(2);
+    expect(b.view.q?.options).toBeNull(); // the other team does not
+    expect(d.view.q?.options).toBeNull();
+    c.send("answer", { answer: truth(r.code) }); // only the one who buzzed answers
+    expect(a.view.phase).toBe("question");
+    a.send("answer", { answer: truth(r.code) });
+    expect(a.view.teamScores).toEqual([100, 0]);
+  });
 });
 
 describe("people coming and going", () => {
