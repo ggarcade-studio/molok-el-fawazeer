@@ -1,0 +1,1991 @@
+{
+  "pack": "w-games-2",
+  "about": "Video games and tech: chess and board games, the internet, phones and more video games.",
+  "questions": [
+    {
+      "id": "w-games-2-002",
+      "cat": "w-games",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "كل لاعب في الشطرنج بيبدأ بكام قطعة؟",
+        "en": "How many pieces does each player start a chess game with?"
+      },
+      "a": 16,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chess",
+          "ev": [
+            "16 pieces",
+            "king",
+            "queen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-004",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي كمبيوتر من IBM هزم بطل الشطرنج جاري كاسباروف سنة 1997؟",
+        "en": "Which IBM computer beat chess champion Garry Kasparov in 1997?"
+      },
+      "a": {
+        "ar": "Deep Blue",
+        "en": "Deep Blue"
+      },
+      "x": [
+        {
+          "ar": "Watson",
+          "en": "Watson"
+        },
+        {
+          "ar": "AlphaGo",
+          "en": "AlphaGo"
+        },
+        {
+          "ar": "Stockfish",
+          "en": "Stockfish"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Deep Blue (chess computer)",
+          "ev": [
+            "Deep Blue",
+            "Kasparov",
+            "1997"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-005",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "بطل الشطرنج ماجنوس كارلسن من أنهي بلد؟",
+        "en": "Which country is chess grandmaster Magnus Carlsen from?"
+      },
+      "a": {
+        "ar": "النرويج",
+        "en": "Norway"
+      },
+      "x": [
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "الدنمارك",
+          "en": "Denmark"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Magnus Carlsen",
+          "ev": [
+            "Norway",
+            "Carlsen",
+            "grandmaster"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-006",
+      "cat": "w-games",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "لعبة الشطرنج اتخترعت في أوروبا.",
+        "en": "Chess was invented in Europe."
+      },
+      "a": false,
+      "note": {
+        "ar": "بدأت في الهند في القرن السابع تقريبًا باسم «تشاتورانجا».",
+        "en": "It began in India around the 7th century, under the name chaturanga."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chess",
+          "ev": [
+            "recorded history of chess",
+            "chaturanga",
+            "7th century",
+            "India"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-007",
+      "cat": "w-games",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «كش مات» جاية من عبارة فارسية معناها تقريبًا إيه؟",
+        "en": "The word \"checkmate\" comes from a Persian phrase meaning roughly what?"
+      },
+      "a": {
+        "ar": "الملك بقى عاجز",
+        "en": "The king is helpless"
+      },
+      "x": [
+        {
+          "ar": "الوزير سقط",
+          "en": "The queen has fallen"
+        },
+        {
+          "ar": "الحصان هرب",
+          "en": "The knight fled"
+        },
+        {
+          "ar": "اللعبة خلصت",
+          "en": "The game is over"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Checkmate",
+          "ev": [
+            "shah mat",
+            "the king is helpless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-008",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي لعبة بتتلعب بورق «فرصة» و«صندوق المجتمع» وبتشتري فيها شوارع وفنادق؟",
+        "en": "Which board game has \"Chance\" and \"Community Chest\" cards, and has you buying streets and hotels?"
+      },
+      "a": {
+        "ar": "Monopoly",
+        "en": "Monopoly"
+      },
+      "x": [
+        {
+          "ar": "Scrabble",
+          "en": "Scrabble"
+        },
+        {
+          "ar": "Risk",
+          "en": "Risk"
+        },
+        {
+          "ar": "Cluedo",
+          "en": "Cluedo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Monopoly (game)",
+          "ev": [
+            "Monopoly",
+            "houses and hotels",
+            "chance and community chest cards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-009",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي لعبة معروفة في القهاوي المصرية، بتتلعب بزهر وبـ15 حجر لكل لاعب؟",
+        "en": "Which game, popular in Egyptian coffeehouses as \"tawla\", uses dice and 15 pieces per player?"
+      },
+      "a": {
+        "ar": "Backgammon",
+        "en": "Backgammon"
+      },
+      "x": [
+        {
+          "ar": "Checkers",
+          "en": "Checkers"
+        },
+        {
+          "ar": "Ludo",
+          "en": "Ludo"
+        },
+        {
+          "ar": "Chess",
+          "en": "Chess"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Backgammon",
+          "ev": [
+            "backgammon",
+            "dice",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-010",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي لعبة مصرية قديمة اتلقى لوحها في مقبرة توت عنخ آمون؟",
+        "en": "Which ancient Egyptian board game was found in Tutankhamun's tomb?"
+      },
+      "a": {
+        "ar": "سِنت (Senet)",
+        "en": "Senet"
+      },
+      "x": [
+        {
+          "ar": "لودو",
+          "en": "Ludo"
+        },
+        {
+          "ar": "الشطرنج",
+          "en": "Chess"
+        },
+        {
+          "ar": "مونوبولي",
+          "en": "Monopoly"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Senet",
+          "ev": [
+            "Senet",
+            "Tutankhamun's tomb also contained the game"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-011",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "لعبة «جو» (Go) القديمة بتتلعب بإيه؟",
+        "en": "The ancient game of Go is played with what?"
+      },
+      "a": {
+        "ar": "أحجار سودا وبيضا على لوحة",
+        "en": "Black and white stones on a board"
+      },
+      "x": [
+        {
+          "ar": "ورق لعب",
+          "en": "Playing cards"
+        },
+        {
+          "ar": "زهر وبيادق",
+          "en": "Dice and pawns"
+        },
+        {
+          "ar": "قطع دومينو",
+          "en": "Dominoes"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Go (game)",
+          "ev": [
+            "black and white",
+            "take turns placing stones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-013",
+      "cat": "w-games",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من «أشكال» الكوتشينة؟",
+        "en": "Which of these is not one of the four suits in a deck of playing cards?"
+      },
+      "a": {
+        "ar": "النجمة",
+        "en": "Stars"
+      },
+      "x": [
+        {
+          "ar": "القلب",
+          "en": "Hearts"
+        },
+        {
+          "ar": "البستوني",
+          "en": "Spades"
+        },
+        {
+          "ar": "الديناري",
+          "en": "Diamonds"
+        }
+      ],
+      "why": {
+        "ar": "الأشكال هي القلب والبستوني والديناري والسباتي.",
+        "en": "The four suits are hearts, spades, diamonds and clubs."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Playing card",
+          "ev": [
+            "spades",
+            "hearts",
+            "diamonds",
+            "clubs"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Playing card",
+          "ev": [
+            "suits",
+            "deck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-014",
+      "cat": "w-games",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش قطعة شطرنج؟",
+        "en": "Which of these is not a chess piece?"
+      },
+      "a": {
+        "ar": "الولد (Jack)",
+        "en": "Jack"
+      },
+      "x": [
+        {
+          "ar": "الحصان",
+          "en": "Knight"
+        },
+        {
+          "ar": "الفيل",
+          "en": "Bishop"
+        },
+        {
+          "ar": "الطابية",
+          "en": "Rook"
+        }
+      ],
+      "why": {
+        "ar": "الجاك ورقة كوتشينة، مش قطعة شطرنج.",
+        "en": "The jack is a playing card, not a chess piece."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jack (playing card)",
+          "ev": [
+            "jack",
+            "playing card"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Knight (chess)",
+          "ev": [
+            "knight",
+            "chess"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bishop (chess)",
+          "ev": [
+            "bishop",
+            "chess"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rook (chess)",
+          "ev": [
+            "rook",
+            "chess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-015",
+      "cat": "w-games",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "شركة نينتندو بدأت سنة 1889 وهي بتصنّع ورق لعب.",
+        "en": "Nintendo started in 1889 as a maker of playing cards."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nintendo",
+          "ev": [
+            "founded the company in 1889",
+            "handmade hanafuda playing cards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-016",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شركة بتصنّع متصفح فايرفوكس؟",
+        "en": "Which organisation makes the Firefox browser?"
+      },
+      "a": {
+        "ar": "Mozilla",
+        "en": "Mozilla"
+      },
+      "x": [
+        {
+          "ar": "Opera",
+          "en": "Opera"
+        },
+        {
+          "ar": "Brave",
+          "en": "Brave"
+        },
+        {
+          "ar": "Apple",
+          "en": "Apple"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Firefox",
+          "ev": [
+            "Mozilla",
+            "Firefox"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-017",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شبكة من الستينات اعتُبرت الجد الأكبر للإنترنت؟",
+        "en": "Which 1960s network is seen as the grandfather of the internet?"
+      },
+      "a": {
+        "ar": "ARPANET",
+        "en": "ARPANET"
+      },
+      "x": [
+        {
+          "ar": "Usenet",
+          "en": "Usenet"
+        },
+        {
+          "ar": "Ethernet",
+          "en": "Ethernet"
+        },
+        {
+          "ar": "Mosaic",
+          "en": "Mosaic"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "ARPANET",
+          "ev": [
+            "ARPANET",
+            "internet",
+            "packet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-018",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أسّس مايكروسوفت مع بول ألين؟",
+        "en": "Who co-founded Microsoft with Paul Allen?"
+      },
+      "a": {
+        "ar": "بيل جيتس",
+        "en": "Bill Gates"
+      },
+      "x": [
+        {
+          "ar": "ستيف جوبز",
+          "en": "Steve Jobs"
+        },
+        {
+          "ar": "لاري بيج",
+          "en": "Larry Page"
+        },
+        {
+          "ar": "جيف بيزوس",
+          "en": "Jeff Bezos"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Microsoft",
+          "ev": [
+            "Paul Allen",
+            "Bill Gates",
+            "founded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-019",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "موقع أمازون بدأ يبيع على الإنترنت إيه في الأول؟",
+        "en": "What did Amazon first sell online?"
+      },
+      "a": {
+        "ar": "كتب",
+        "en": "Books"
+      },
+      "x": [
+        {
+          "ar": "أسطوانات موسيقى",
+          "en": "Music CDs"
+        },
+        {
+          "ar": "هدوم",
+          "en": "Clothes"
+        },
+        {
+          "ar": "لعب أطفال",
+          "en": "Toys"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amazon (company)",
+          "ev": [
+            "Amazon",
+            "books",
+            "online bookstore"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-020",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي عمل شات جي بي تي (ChatGPT)؟",
+        "en": "Which company created ChatGPT?"
+      },
+      "a": {
+        "ar": "OpenAI",
+        "en": "OpenAI"
+      },
+      "x": [
+        {
+          "ar": "Google",
+          "en": "Google"
+        },
+        {
+          "ar": "Meta",
+          "en": "Meta"
+        },
+        {
+          "ar": "Apple",
+          "en": "Apple"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "ChatGPT",
+          "ev": [
+            "OpenAI",
+            "ChatGPT",
+            "chatbot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-021",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الـGPS معناها إيه بالإنجليزي؟",
+        "en": "What does GPS stand for?"
+      },
+      "a": {
+        "ar": "Global Positioning System",
+        "en": "Global Positioning System"
+      },
+      "x": [
+        {
+          "ar": "General Position Signal",
+          "en": "General Position Signal"
+        },
+        {
+          "ar": "Global Phone System",
+          "en": "Global Phone System"
+        },
+        {
+          "ar": "Ground Positioning Satellite",
+          "en": "Ground Positioning Satellite"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Global Positioning System",
+          "ev": [
+            "Global Positioning System",
+            "satellite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-022",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الـUSB معناها إيه بالإنجليزي؟",
+        "en": "What does USB stand for?"
+      },
+      "a": {
+        "ar": "Universal Serial Bus",
+        "en": "Universal Serial Bus"
+      },
+      "x": [
+        {
+          "ar": "United Signal Box",
+          "en": "United Signal Box"
+        },
+        {
+          "ar": "Universal System Base",
+          "en": "Universal System Base"
+        },
+        {
+          "ar": "Unified Serial Board",
+          "en": "Unified Serial Board"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "USB",
+          "ev": [
+            "Universal Serial Bus",
+            "USB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-023",
+      "cat": "w-games",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "البايت الواحد فيه كام بت (bit)؟",
+        "en": "How many bits are there in one byte?"
+      },
+      "a": 8,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Byte",
+          "ev": [
+            "8 bits",
+            "byte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-024",
+      "cat": "w-games",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "جوجل اتأسست في أنهي سنة؟",
+        "en": "In which year was Google founded?"
+      },
+      "a": 1998,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Google",
+          "ev": [
+            "1998",
+            "Larry Page",
+            "Sergey Brin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-025",
+      "cat": "w-games",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كمبيوتر ماكنتوش الأول من أبل نزل في أنهي سنة؟",
+        "en": "In which year did Apple introduce the first Macintosh computer?"
+      },
+      "a": 1984,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Macintosh",
+          "ev": [
+            "1984",
+            "Macintosh",
+            "Apple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-026",
+      "cat": "w-games",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كلمة Wi-Fi اختصار لـ«Wireless Fidelity».",
+        "en": "\"Wi-Fi\" is short for \"Wireless Fidelity\"."
+      },
+      "a": false,
+      "note": {
+        "ar": "الاسم ده تسويقي بس ومالوش معنى كامل رسمي.",
+        "en": "The name is a brand; it has no official long form."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wi-Fi",
+          "ev": [
+            "no expanded meaning",
+            "wireless fidelity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-027",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شركة نوكيا أصلها من أنهي بلد؟",
+        "en": "Nokia is a company from which country?"
+      },
+      "a": {
+        "ar": "فنلندا",
+        "en": "Finland"
+      },
+      "x": [
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "كوريا الجنوبية",
+          "en": "South Korea"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nokia",
+          "ev": [
+            "Nokia",
+            "Finland",
+            "Espoo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-028",
+      "cat": "w-games",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي عمل أول مكالمة موبايل محمول سنة 1973؟",
+        "en": "Who made the first handheld mobile phone call, in 1973?"
+      },
+      "a": {
+        "ar": "مارتن كوبر",
+        "en": "Martin Cooper"
+      },
+      "x": [
+        {
+          "ar": "فينت سيرف",
+          "en": "Vint Cerf"
+        },
+        {
+          "ar": "راي توملنسون",
+          "en": "Ray Tomlinson"
+        },
+        {
+          "ar": "ستيف وزنياك",
+          "en": "Steve Wozniak"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Martin Cooper (inventor)",
+          "ev": [
+            "Martin Cooper",
+            "Motorola",
+            "1973"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-029",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أول رسالة SMS في التاريخ سنة 1992 كان نصها إيه؟",
+        "en": "What did the world's first SMS text message, sent in 1992, say?"
+      },
+      "a": {
+        "ar": "Merry Christmas",
+        "en": "Merry Christmas"
+      },
+      "x": [
+        {
+          "ar": "Hello World",
+          "en": "Hello World"
+        },
+        {
+          "ar": "Can you hear me?",
+          "en": "Can you hear me?"
+        },
+        {
+          "ar": "Happy New Year",
+          "en": "Happy New Year"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SMS",
+          "ev": [
+            "Merry Christmas",
+            "1992",
+            "Vodafone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-030",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي لعبة أتاري من 1972 هي لعبة تنس بسيطة وكانت من أول الألعاب الناجحة؟",
+        "en": "Which simple 1972 Atari tennis game was one of the first hits of video gaming?"
+      },
+      "a": {
+        "ar": "Pong",
+        "en": "Pong"
+      },
+      "x": [
+        {
+          "ar": "Space Invaders",
+          "en": "Space Invaders"
+        },
+        {
+          "ar": "Pac-Man",
+          "en": "Pac-Man"
+        },
+        {
+          "ar": "Breakout",
+          "en": "Breakout"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pong",
+          "ev": [
+            "Pong",
+            "Atari",
+            "1972"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-031",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شركة يابانية عملت باك-مان؟",
+        "en": "Which Japanese company made Pac-Man?"
+      },
+      "a": {
+        "ar": "Namco",
+        "en": "Namco"
+      },
+      "x": [
+        {
+          "ar": "Taito",
+          "en": "Taito"
+        },
+        {
+          "ar": "Konami",
+          "en": "Konami"
+        },
+        {
+          "ar": "Sega",
+          "en": "Sega"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pac-Man",
+          "ev": [
+            "Namco",
+            "Pac-Man",
+            "1980"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-032",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "البطل «ماستر شيف» هو بطل أنهي سلسلة ألعاب؟",
+        "en": "Master Chief is the hero of which game series?"
+      },
+      "a": {
+        "ar": "Halo",
+        "en": "Halo"
+      },
+      "x": [
+        {
+          "ar": "Gears of War",
+          "en": "Gears of War"
+        },
+        {
+          "ar": "Doom",
+          "en": "Doom"
+        },
+        {
+          "ar": "Destiny",
+          "en": "Destiny"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Halo (franchise)",
+          "ev": [
+            "Master Chief",
+            "Halo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-033",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شركة بتصنّع ألعاب فيفا (FIFA) الشهيرة لسنين طويلة؟",
+        "en": "Which publisher made the popular FIFA football games for many years?"
+      },
+      "a": {
+        "ar": "Electronic Arts (EA)",
+        "en": "Electronic Arts (EA)"
+      },
+      "x": [
+        {
+          "ar": "Konami",
+          "en": "Konami"
+        },
+        {
+          "ar": "Ubisoft",
+          "en": "Ubisoft"
+        },
+        {
+          "ar": "Activision",
+          "en": "Activision"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FIFA (video game series)",
+          "ev": [
+            "Electronic Arts",
+            "FIFA",
+            "EA Sports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-034",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أميرة هي حاكمة مملكة الفطر في ألعاب ماريو؟",
+        "en": "Which princess rules the Mushroom Kingdom in the Mario games?"
+      },
+      "a": {
+        "ar": "بيتش",
+        "en": "Peach"
+      },
+      "x": [
+        {
+          "ar": "ديزي",
+          "en": "Daisy"
+        },
+        {
+          "ar": "زيلدا",
+          "en": "Zelda"
+        },
+        {
+          "ar": "روزالينا",
+          "en": "Rosalina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Princess Peach",
+          "ev": [
+            "princess of the Mushroom Kingdom",
+            "Peach"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Princess Peach",
+          "ev": [
+            "kidnapped by the series antagonist Bowser",
+            "rescued by Mario"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "بوزر بيخطفها في معظم الألعاب وماريو بينقذها.",
+        "en": "Bowser kidnaps her in most of the games, and Mario rescues her."
+      }
+    },
+    {
+      "id": "w-games-2-035",
+      "cat": "w-games",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "بيكاتشو بيتطوّر في بوكيمون لأنهي شكل؟",
+        "en": "In Pokémon, Pikachu evolves into which Pokémon?"
+      },
+      "a": {
+        "ar": "Raichu",
+        "en": "Raichu"
+      },
+      "x": [
+        {
+          "ar": "Pichu",
+          "en": "Pichu"
+        },
+        {
+          "ar": "Charizard",
+          "en": "Charizard"
+        },
+        {
+          "ar": "Jigglypuff",
+          "en": "Jigglypuff"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pikachu",
+          "ev": [
+            "Raichu",
+            "evolves",
+            "Pikachu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-036",
+      "cat": "w-games",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شركة بتصنّع جهاز بلايستيشن؟",
+        "en": "Which company makes the PlayStation console?"
+      },
+      "a": {
+        "ar": "Sony",
+        "en": "Sony"
+      },
+      "x": [
+        {
+          "ar": "Nintendo",
+          "en": "Nintendo"
+        },
+        {
+          "ar": "Microsoft",
+          "en": "Microsoft"
+        },
+        {
+          "ar": "Sega",
+          "en": "Sega"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "PlayStation (console)",
+          "ev": [
+            "Sony",
+            "PlayStation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-038",
+      "cat": "w-games",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش محرك بحث؟",
+        "en": "Which of these is not a search engine?"
+      },
+      "a": {
+        "ar": "Instagram",
+        "en": "Instagram"
+      },
+      "x": [
+        {
+          "ar": "Google",
+          "en": "Google"
+        },
+        {
+          "ar": "Bing",
+          "en": "Bing"
+        },
+        {
+          "ar": "DuckDuckGo",
+          "en": "DuckDuckGo"
+        }
+      ],
+      "why": {
+        "ar": "إنستجرام تطبيق صور، والباقي محركات بحث.",
+        "en": "Instagram is a photo app; the others are search engines."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Instagram",
+          "ev": [
+            "Instagram",
+            "photo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Google Search",
+          "ev": [
+            "Google",
+            "search engine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bing (search engine)",
+          "ev": [
+            "Bing",
+            "search engine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "DuckDuckGo",
+          "ev": [
+            "DuckDuckGo",
+            "search engine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-039",
+      "cat": "w-games",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش لغة برمجة؟",
+        "en": "Which of these is not a programming language?"
+      },
+      "a": {
+        "ar": "Photoshop",
+        "en": "Photoshop"
+      },
+      "x": [
+        {
+          "ar": "Python",
+          "en": "Python"
+        },
+        {
+          "ar": "Java",
+          "en": "Java"
+        },
+        {
+          "ar": "JavaScript",
+          "en": "JavaScript"
+        }
+      ],
+      "why": {
+        "ar": "فوتوشوب برنامج تعديل صور، والباقي لغات برمجة.",
+        "en": "Photoshop is a photo-editing program; the others are programming languages."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adobe Photoshop",
+          "ev": [
+            "Photoshop",
+            "image editing"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Python (programming language)",
+          "ev": [
+            "Python",
+            "programming language"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Java (programming language)",
+          "ev": [
+            "Java",
+            "programming language"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "JavaScript",
+          "ev": [
+            "JavaScript",
+            "programming language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-040",
+      "cat": "w-games",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من منتجات جوجل؟",
+        "en": "Which of these is not a Google product?"
+      },
+      "a": {
+        "ar": "Instagram",
+        "en": "Instagram"
+      },
+      "x": [
+        {
+          "ar": "Gmail",
+          "en": "Gmail"
+        },
+        {
+          "ar": "YouTube",
+          "en": "YouTube"
+        },
+        {
+          "ar": "Google Maps",
+          "en": "Google Maps"
+        }
+      ],
+      "why": {
+        "ar": "إنستجرام تابع لشركة ميتا، والباقي بتوع جوجل.",
+        "en": "Instagram belongs to Meta; the others are Google's."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Instagram",
+          "ev": [
+            "Meta",
+            "Instagram"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gmail",
+          "ev": [
+            "Google",
+            "Gmail"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "YouTube",
+          "ev": [
+            "Google",
+            "YouTube"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Google Maps",
+          "ev": [
+            "Google",
+            "Google Maps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-041",
+      "cat": "w-games",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المواقع دي حسب سنة التأسيس، من الأقدم للأحدث.",
+        "en": "Put these websites and apps in order of launch, oldest first."
+      },
+      "items": [
+        {
+          "ar": "جوجل",
+          "en": "Google",
+          "v": "1998"
+        },
+        {
+          "ar": "يوتيوب",
+          "en": "YouTube",
+          "v": "2005"
+        },
+        {
+          "ar": "إنستجرام",
+          "en": "Instagram",
+          "v": "2010"
+        },
+        {
+          "ar": "ديسكورد",
+          "en": "Discord",
+          "v": "2015"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Google",
+          "ev": [
+            "1998",
+            "Larry Page"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "YouTube",
+          "ev": [
+            "2005",
+            "founded"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Instagram",
+          "ev": [
+            "2010",
+            "launched"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Discord",
+          "ev": [
+            "2015",
+            "launched"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-042",
+      "cat": "w-games",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المتصفحات دي حسب سنة الإصدار، من الأقدم للأحدث.",
+        "en": "Put these web browsers in order of first release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "إنترنت إكسبلورر",
+          "en": "Internet Explorer",
+          "v": "1995"
+        },
+        {
+          "ar": "سفاري",
+          "en": "Safari",
+          "v": "2003"
+        },
+        {
+          "ar": "جوجل كروم",
+          "en": "Google Chrome",
+          "v": "2008"
+        },
+        {
+          "ar": "مايكروسوفت إيدج",
+          "en": "Microsoft Edge",
+          "v": "2015"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Internet Explorer",
+          "ev": [
+            "1995",
+            "Microsoft"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Safari (web browser)",
+          "ev": [
+            "2003",
+            "Apple"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Google Chrome",
+          "ev": [
+            "2008",
+            "Google"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Microsoft Edge",
+          "ev": [
+            "2015",
+            "Microsoft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-043",
+      "cat": "w-games",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الألعاب دي حسب سنة الصدور، من الأقدم للأحدث.",
+        "en": "Put these video games in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Pong",
+          "en": "Pong",
+          "v": "1972"
+        },
+        {
+          "ar": "Space Invaders",
+          "en": "Space Invaders",
+          "v": "1978"
+        },
+        {
+          "ar": "Super Mario Bros.",
+          "en": "Super Mario Bros.",
+          "v": "1985"
+        },
+        {
+          "ar": "Doom",
+          "en": "Doom",
+          "v": "1993"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pong",
+          "ev": [
+            "1972",
+            "Atari"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Space Invaders",
+          "ev": [
+            "1978",
+            "Taito"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Super Mario Bros.",
+          "ev": [
+            "1985",
+            "Nintendo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Doom (1993 video game)",
+          "ev": [
+            "1993",
+            "id Software"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-044",
+      "cat": "w-games",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الألعاب دي حسب سنة الصدور، من الأقدم للأحدث.",
+        "en": "Put these games in order of first release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "مونوبولي",
+          "en": "Monopoly",
+          "v": "1935"
+        },
+        {
+          "ar": "سكرابل",
+          "en": "Scrabble",
+          "v": "1948"
+        },
+        {
+          "ar": "مكعب روبيك",
+          "en": "Rubik's Cube",
+          "v": "1974"
+        },
+        {
+          "ar": "تتريس",
+          "en": "Tetris",
+          "v": "1984"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Monopoly (game)",
+          "ev": [
+            "1935",
+            "Parker Brothers"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Scrabble",
+          "ev": [
+            "1948",
+            "Scrabble"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rubik's Cube",
+          "ev": [
+            "1974",
+            "Rubik"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tetris",
+          "ev": [
+            "1984",
+            "Tetris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-045",
+      "cat": "w-games",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اسمي الياباني الأصلي كان Puck Man.",
+          "en": "My original Japanese name was Puck Man."
+        },
+        {
+          "ar": "نزلت في الصالات سنة 1980.",
+          "en": "I hit arcades in 1980."
+        },
+        {
+          "ar": "باكل نقط في متاهة وبهرب من أشباح.",
+          "en": "I eat dots in a maze while running from ghosts."
+        },
+        {
+          "ar": "أنا دايرة صفرا وبفتح بقي.",
+          "en": "I am a yellow circle with a mouth that opens and closes."
+        }
+      ],
+      "a": {
+        "ar": "باك-مان",
+        "en": "Pac-Man"
+      },
+      "x": [
+        {
+          "ar": "سونيك",
+          "en": "Sonic"
+        },
+        {
+          "ar": "ماريو",
+          "en": "Mario"
+        },
+        {
+          "ar": "كيربي",
+          "en": "Kirby"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pac-Man",
+          "ev": [
+            "Puck Man",
+            "Namco"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pac-Man",
+          "ev": [
+            "1980",
+            "arcade"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pac-Man",
+          "ev": [
+            "maze",
+            "ghosts"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pac-Man",
+          "ev": [
+            "yellow",
+            "Pac-Man"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-046",
+      "cat": "w-games",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اخترعني مهندس معماري مجري سنة 1974.",
+          "en": "A Hungarian architecture professor invented me in 1974."
+        },
+        {
+          "ar": "اسمي الأصلي كان «مكعب السحر».",
+          "en": "My first name was the Magic Cube."
+        },
+        {
+          "ar": "عندي ست وشوش، كل وش 9 مربعات.",
+          "en": "I have six faces, each with nine squares."
+        },
+        {
+          "ar": "لازم تلفّني وتخلّي كل وش بلون واحد.",
+          "en": "You twist me until each face is a single colour."
+        }
+      ],
+      "a": {
+        "ar": "مكعب روبيك",
+        "en": "Rubik's Cube"
+      },
+      "x": [
+        {
+          "ar": "لعبة جينجا",
+          "en": "Jenga"
+        },
+        {
+          "ar": "تتريس",
+          "en": "Tetris"
+        },
+        {
+          "ar": "التانجرام",
+          "en": "Tangram"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rubik's Cube",
+          "ev": [
+            "1974",
+            "Hungarian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rubik's Cube",
+          "ev": [
+            "Magic Cube",
+            "Rubik"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rubik's Cube",
+          "ev": [
+            "six faces",
+            "nine"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rubik's Cube",
+          "ev": [
+            "puzzle",
+            "colour"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-047",
+      "cat": "w-games",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتعملت في اليابان سنة 1996.",
+          "en": "I was made in Japan in 1996."
+        },
+        {
+          "ar": "شكلي بيضة صغيرة فيها شاشة.",
+          "en": "I am a small egg-shaped toy with a screen."
+        },
+        {
+          "ar": "لازم تأكلني وتنضفني.",
+          "en": "You have to feed me and clean up after me."
+        },
+        {
+          "ar": "أنا حيوان أليف إلكتروني.",
+          "en": "I am an electronic pet."
+        }
+      ],
+      "a": {
+        "ar": "تاماجوتشي",
+        "en": "Tamagotchi"
+      },
+      "x": [
+        {
+          "ar": "فيربي",
+          "en": "Furby"
+        },
+        {
+          "ar": "جيم بوي",
+          "en": "Game Boy"
+        },
+        {
+          "ar": "بوكيمون",
+          "en": "Pokémon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tamagotchi",
+          "ev": [
+            "1996",
+            "Japan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tamagotchi",
+          "ev": [
+            "egg",
+            "screen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tamagotchi",
+          "ev": [
+            "feed",
+            "pet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tamagotchi",
+          "ev": [
+            "digital pet",
+            "Tamagotchi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-048",
+      "cat": "w-games",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم اللعبة: Candy ___",
+        "en": "Complete the game title: Candy ___"
+      },
+      "a": {
+        "ar": "Crush",
+        "en": "Crush"
+      },
+      "x": [
+        {
+          "ar": "Rush",
+          "en": "Rush"
+        },
+        {
+          "ar": "Smash",
+          "en": "Smash"
+        },
+        {
+          "ar": "Pop",
+          "en": "Pop"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Candy Crush Saga",
+          "ev": [
+            "Candy Crush",
+            "King"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-games-2-049",
+      "cat": "w-games",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "⛏️🧱🧟",
+      "q": {
+        "ar": "الرموز دي بتدل على أنهي لعبة؟",
+        "en": "Which game do these emoji stand for?"
+      },
+      "a": {
+        "ar": "Minecraft",
+        "en": "Minecraft"
+      },
+      "x": [
+        {
+          "ar": "Roblox",
+          "en": "Roblox"
+        },
+        {
+          "ar": "Terraria",
+          "en": "Terraria"
+        },
+        {
+          "ar": "Fortnite",
+          "en": "Fortnite"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Minecraft",
+          "ev": [
+            "Minecraft",
+            "blocks",
+            "mine"
+          ]
+        }
+      ]
+    }
+  ]
+}
