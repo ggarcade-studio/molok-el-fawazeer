@@ -327,12 +327,12 @@
         "en": "Who created PUBG and goes by the name PlayerUnknown?"
       },
       "a": {
-        "ar": "بريندان جرين",
+        "ar": "بريندان غرين",
         "en": "Brendan Greene"
       },
       "x": [
         {
-          "ar": "كليف بلزينسكي",
+          "ar": "كليف بليزينسكي",
           "en": "Cliff Bleszinski"
         },
         {
@@ -510,6 +510,14 @@
             "final of this inaugural tournament was between Ukrainian based Natus Vincere",
             "Natus Vincere winning the series 3 1"
           ]
+        },
+        {
+          "wiki": "en",
+          "title": "Natus Vincere",
+          "ev": [
+            "In August 2011, NA'VI was invited to The International",
+            "NA'VI was the ultimate winner"
+          ]
         }
       ],
       "q": {
@@ -543,10 +551,11 @@
       "src": [
         {
           "wiki": "en",
-          "title": "League of Legends World Championship",
+          "title": "Fnatic",
           "ev": [
-            "held in June 2011",
-            "Fnatic"
+            "Fnatic",
+            "won the first League of Legends World Championship",
+            "2011"
           ]
         }
       ],
@@ -589,8 +598,8 @@
         }
       ],
       "q": {
-        "ar": "سنة 2023 EA سابت اسم FIFA وسمّت لعبة الكورة بتاعتها إيه؟",
-        "en": "In 2023 EA dropped the FIFA name. What did it call its football games?"
+        "ar": "من سنة 2023 لعبة الكورة اللي كانت اسمها FIFA بقى اسمها إيه؟",
+        "en": "From 2023, the football games that used to be called FIFA have a new name. What is it?"
       },
       "a": {
         "ar": "EA Sports FC",
@@ -779,8 +788,8 @@
         }
       ],
       "q": {
-        "ar": "أنهي لعبة Zelda نزلت مع جهاز Nintendo Switch سنة 2017؟",
-        "en": "Which Zelda game launched alongside the Nintendo Switch in 2017?"
+        "ar": "أنهي لعبة Zelda نزلت مع جهاز Nintendo Switch؟",
+        "en": "Which Zelda game launched alongside the Nintendo Switch?"
       },
       "a": {
         "ar": "Breath of the Wild",
@@ -802,44 +811,6 @@
       ]
     },
     {
-      "id": "w-games-3-022",
-      "cat": "w-games",
-      "d": 2,
-      "type": "mc",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Elden Ring",
-          "ev": [
-            "is a 2022 action role playing game developed by FromSoftware",
-            "Elden Ring"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "أنهي استوديو ياباني عمل لعبة Elden Ring؟",
-        "en": "Which Japanese studio developed Elden Ring?"
-      },
-      "a": {
-        "ar": "FromSoftware",
-        "en": "FromSoftware"
-      },
-      "x": [
-        {
-          "ar": "Capcom",
-          "en": "Capcom"
-        },
-        {
-          "ar": "Square Enix",
-          "en": "Square Enix"
-        },
-        {
-          "ar": "Sega",
-          "en": "Sega"
-        }
-      ]
-    },
-    {
       "id": "w-games-3-023",
       "cat": "w-games",
       "d": 3,
@@ -847,18 +818,10 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Baldur's Gate 3",
-          "ev": [
-            "first title to win",
-            "Game of the Year at all five major video game awards ceremonies"
-          ]
-        },
-        {
-          "wiki": "en",
           "title": "The Game Awards 2023",
           "ev": [
-            "Baldur's Gate 3",
-            "Game of the Year"
+            "Baldur's Gate 3 led the show with nine nominations and six wins including The Game Award for Game of the Year",
+            "Baldur's Gate 3"
           ]
         }
       ],
@@ -1003,12 +966,12 @@
         }
       ],
       "note": {
-        "ar": "نزلت 2018 بس انتشرت بجد سنة 2020.",
-        "en": "It came out in 2018 but only took off in 2020."
+        "ar": "انتشرت بجد في منتصف 2020 بعد ما نزلت بسنين.",
+        "en": "It only took off in mid-2020, years after it came out."
       },
       "q": {
-        "ar": "لعبة Among Us بقت مشهورة جدًا أول ما نزلت سنة 2018.",
-        "en": "Among Us became hugely popular as soon as it launched in 2018."
+        "ar": "لعبة Among Us بقت مشهورة جدًا أول ما نزلت.",
+        "en": "Among Us became hugely popular as soon as it came out."
       },
       "a": false
     },
@@ -1520,8 +1483,8 @@
           "wiki": "en",
           "title": "PUBG: Battlegrounds",
           "ev": [
-            "PUBG",
-            "battle royale"
+            "PUBG is a 2017 battle royale game published by Krafton",
+            "PUBG: Battlegrounds"
           ]
         },
         {
@@ -1785,8 +1748,8 @@
           "en": "I come from the kingdom of Hyrule."
         },
         {
-          "ar": "بحارب جانون عشان أنقذ الأميرة، واللعبة مكتوب عليها اسمها هي مش اسمي.",
-          "en": "I fight Ganon to save a princess, and the series carries her name, not mine."
+          "ar": "بحارب جانون، واللعبة اسمها على اسم أميرة مش اسمي.",
+          "en": "I fight Ganon, and the series is named after a princess, not me."
         },
         {
           "ar": "اسمي لينك.",
@@ -1911,54 +1874,16 @@
       },
       "x": [
         {
-          "ar": "Ninja",
-          "en": "Ninja"
+          "ar": "Bjergsen",
+          "en": "Bjergsen"
         },
         {
-          "ar": "Shroud",
-          "en": "Shroud"
+          "ar": "Doublelift",
+          "en": "Doublelift"
         },
         {
-          "ar": "s1mple",
-          "en": "s1mple"
-        }
-      ]
-    },
-    {
-      "id": "w-games-3-049",
-      "cat": "w-games",
-      "d": 1,
-      "type": "fill",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Grand Theft Auto V",
-          "ev": [
-            "Grand Theft Auto V",
-            "Rockstar North"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "كمّل اسم اللعبة: «Grand Theft ___»",
-        "en": "Complete the game title: \"Grand Theft ___\""
-      },
-      "a": {
-        "ar": "Auto",
-        "en": "Auto"
-      },
-      "x": [
-        {
-          "ar": "Car",
-          "en": "Car"
-        },
-        {
-          "ar": "Bike",
-          "en": "Bike"
-        },
-        {
-          "ar": "Drive",
-          "en": "Drive"
+          "ar": "Uzi",
+          "en": "Uzi"
         }
       ]
     },
@@ -2011,7 +1936,8 @@
           "title": "Angry Birds",
           "ev": [
             "Angry Birds",
-            "puzzle video game"
+            "anthropomorphic flightless birds",
+            "green rotund pigs"
           ]
         }
       ],
@@ -2049,8 +1975,8 @@
           "wiki": "en",
           "title": "Plants vs. Zombies",
           "ev": [
-            "Plants vs. Zombies",
-            "tower defense"
+            "are tower defense games where the player has to use plants",
+            "Plants vs. Zombies"
           ]
         }
       ],
@@ -2089,7 +2015,8 @@
           "title": "Mario Kart",
           "ev": [
             "Mario Kart",
-            "kart racing"
+            "is a series of kart racing game",
+            "based on the Mario franchise"
           ]
         }
       ],
@@ -2128,6 +2055,7 @@
           "title": "Rocket League",
           "ev": [
             "Rocket League",
+            "is a 2015 vehicular association football",
             "Psyonix"
           ]
         }

@@ -18,8 +18,8 @@
         }
       ],
       "note": {
-        "ar": "أول موسم نزل على Netflix سنة 2016.",
-        "en": "The first season reached Netflix in 2016."
+        "ar": "أول موسم نزل سنة 2016.",
+        "en": "The first season came out in 2016."
       },
       "q": {
         "ar": "مين الأخوين اللي عملوا مسلسل Stranger Things؟",
@@ -98,16 +98,16 @@
         }
       ],
       "q": {
-        "ar": "مين الممثلة اللي بتلعب دور «وينزداي» في مسلسل Wednesday على Netflix؟",
-        "en": "Which actress plays Wednesday Addams in Netflix's Wednesday?"
+        "ar": "مين الممثلة اللي بتلعب دور «وينزداي» في مسلسل Wednesday؟",
+        "en": "Which actress plays Wednesday Addams in the series Wednesday?"
       },
       "a": {
-        "ar": "جينا أورتيجا",
+        "ar": "جينا أورتيغا",
         "en": "Jenna Ortega"
       },
       "x": [
         {
-          "ar": "زيندايا",
+          "ar": "زندايا",
           "en": "Zendaya"
         },
         {
@@ -140,7 +140,7 @@
         "en": "Which famous director directed episodes of Wednesday?"
       },
       "a": {
-        "ar": "تيم بيرتون",
+        "ar": "تيم بورتون",
         "en": "Tim Burton"
       },
       "x": [
@@ -153,7 +153,7 @@
           "en": "Wes Anderson"
         },
         {
-          "ar": "جييرمو ديل تورو",
+          "ar": "غييرمو ديل تورو",
           "en": "Guillermo del Toro"
         }
       ]
@@ -199,8 +199,8 @@
         }
       ],
       "q": {
-        "ar": "مين الممثلة اللي بتلعب دور «إيلي» في مسلسل HBO اللي اسمه The Last of Us؟",
-        "en": "Which actress plays Ellie in HBO's The Last of Us?"
+        "ar": "مين الممثلة اللي بتلعب دور «إيلي» في مسلسل The Last of Us؟",
+        "en": "Which actress plays Ellie in the TV series The Last of Us?"
       },
       "a": {
         "ar": "بيلا رامزي",
@@ -352,8 +352,8 @@
         }
       ],
       "q": {
-        "ar": "مين صنّاع مسلسل Game of Thrones على HBO؟",
-        "en": "Who developed Game of Thrones for HBO?"
+        "ar": "مين اللي عملوا مسلسل Game of Thrones؟",
+        "en": "Who developed the series Game of Thrones?"
       },
       "a": {
         "ar": "ديفيد بينيوف ودي. بي. وايس",
@@ -432,7 +432,7 @@
         "en": "Which actor plays Thomas Shelby in Peaky Blinders?"
       },
       "a": {
-        "ar": "سيليان مورفي",
+        "ar": "كيليان مورفي",
         "en": "Cillian Murphy"
       },
       "x": [
@@ -559,7 +559,7 @@
         "en": "Which actor won the 2022 Emmy for Best Lead Actor in a Drama for Squid Game?"
       },
       "a": {
-        "ar": "لي جونج جاي",
+        "ar": "لي جونغ جاي",
         "en": "Lee Jung-jae"
       },
       "x": [
@@ -568,11 +568,11 @@
           "en": "Park Hae-soo"
         },
         {
-          "ar": "وي ها جون",
+          "ar": "وي ها-جون",
           "en": "Wi Ha-joon"
         },
         {
-          "ar": "هيو سونج تاي",
+          "ar": "هيو سونغ تاي",
           "en": "Heo Sung-tae"
         }
       ]
@@ -597,7 +597,7 @@
         "en": "Who is the writer and creator of The Crown?"
       },
       "a": {
-        "ar": "بيتر مورجان",
+        "ar": "بيتر مورغان",
         "en": "Peter Morgan"
       },
       "x": [
@@ -838,7 +838,7 @@
           "en": "Tite Kubo"
         },
         {
-          "ar": "أكيرا توريياما",
+          "ar": "أكيرا تورياما",
           "en": "Akira Toriyama"
         }
       ]
@@ -1216,8 +1216,8 @@
         "en": "In The Voice's blind auditions, what does a coach turn around to pick a singer?"
       },
       "a": {
-        "ar": "كرسيه",
-        "en": "Chair"
+        "ar": "الكرسي بتاعه",
+        "en": "Their chair"
       },
       "x": [
         {
@@ -1271,8 +1271,8 @@
         }
       ],
       "note": {
-        "ar": "المسلسل بدأ مع إطلاق Disney+ سنة 2019.",
-        "en": "It premiered with the Disney+ launch in 2019."
+        "ar": "المسلسل بيبدأ بعد الفيلم ده بخمس سنين.",
+        "en": "The story begins five years after that film."
       },
       "q": {
         "ar": "أحداث The Mandalorian بتحصل بعد أحداث فيلم Return of the Jedi.",
@@ -1353,27 +1353,6 @@
       "a": false
     },
     {
-      "id": "w-tv-3-038",
-      "cat": "w-tv",
-      "d": 2,
-      "type": "tf",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Netflix",
-          "ev": [
-            "1997",
-            "DVD"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "Netflix بدأت سنة 1997 كشركة بتأجّر أسطوانات DVD بالبريد.",
-        "en": "Netflix began in 1997 as a DVD-by-mail rental company."
-      },
-      "a": true
-    },
-    {
       "id": "w-tv-3-039",
       "cat": "w-tv",
       "d": 3,
@@ -1418,27 +1397,6 @@
         "en": "The manga Jujutsu Kaisen is based on a Japanese novel."
       },
       "a": false
-    },
-    {
-      "id": "w-tv-3-041",
-      "cat": "w-tv",
-      "d": 2,
-      "type": "num",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Game of Thrones",
-          "ev": [
-            "premiered on HBO",
-            "April 17, 2011"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "مسلسل Game of Thrones بدأ يتعرض على HBO سنة كام؟",
-        "en": "In what year did Game of Thrones first air on HBO?"
-      },
-      "a": 2011
     },
     {
       "id": "w-tv-3-042",
@@ -1696,10 +1654,10 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Stranger Things",
+          "title": "Bridgerton",
           "ev": [
-            "created by the Duffer Brothers for Netflix",
-            "American television series"
+            "created by Chris Van Dusen for Netflix",
+            "alternative history regency romance"
           ]
         },
         {
@@ -1714,16 +1672,16 @@
           "wiki": "en",
           "title": "Succession (TV series)",
           "ev": [
-            "Succession",
-            "HBO"
+            "created by English screenwriter Jesse Armstrong that aired for four seasons on HBO",
+            "Succession"
           ]
         },
         {
           "wiki": "en",
           "title": "Euphoria (American TV series)",
           "ev": [
-            "Euphoria",
-            "HBO"
+            "created and written by Sam Levinson for HBO",
+            "Euphoria"
           ]
         }
       ],
@@ -1732,8 +1690,8 @@
         "en": "Which of these is not an HBO series?"
       },
       "a": {
-        "ar": "Stranger Things",
-        "en": "Stranger Things"
+        "ar": "Bridgerton",
+        "en": "Bridgerton"
       },
       "x": [
         {
@@ -1750,8 +1708,8 @@
         }
       ],
       "why": {
-        "ar": "Stranger Things من إنتاج Netflix، والباقي من HBO.",
-        "en": "Stranger Things is a Netflix series; the rest are HBO."
+        "en": "Bridgerton is a Netflix series; the rest are HBO.",
+        "ar": "Bridgerton من إنتاج Netflix، والباقي من HBO."
       }
     },
     {
@@ -1853,8 +1811,8 @@
       ],
       "clues": [
         {
-          "ar": "جمعت 8 ناس بأسماء مدن عشان نسرق سوا.",
-          "en": "I recruit eight people with city names to pull off a robbery."
+          "ar": "بخطط لسرقة كبيرة مع عصابة من 8 أفراد.",
+          "en": "I plan a huge robbery with a gang of eight."
         },
         {
           "ar": "خطتي إننا نسرق دار سك العملة الإسبانية.",
@@ -1983,7 +1941,7 @@
         }
       ],
       "a": {
-        "ar": "جروجو",
+        "ar": "غروغو",
         "en": "Grogu"
       },
       "x": [
@@ -1998,199 +1956,6 @@
         {
           "ar": "ويكيت",
           "en": "Wicket"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-3-052",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "fill",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Demon Slayer: Kimetsu no Yaiba",
-          "ev": [
-            "Demon Slayer: Kimetsu no Yaiba",
-            "Japanese manga series"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "كمّل اسم الأنمي: «Demon ___»",
-        "en": "Complete the anime title: \"Demon ___\""
-      },
-      "a": {
-        "ar": "Slayer",
-        "en": "Slayer"
-      },
-      "x": [
-        {
-          "ar": "Hunter",
-          "en": "Hunter"
-        },
-        {
-          "ar": "Killer",
-          "en": "Killer"
-        },
-        {
-          "ar": "Breaker",
-          "en": "Breaker"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-3-053",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "fill",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Money Heist",
-          "ev": [
-            "Money Heist",
-            "heist crime drama television series created by Álex Pina"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "كمّل اسم المسلسل: «Money ___»",
-        "en": "Complete the series title: \"Money ___\""
-      },
-      "a": {
-        "ar": "Heist",
-        "en": "Heist"
-      },
-      "x": [
-        {
-          "ar": "Robbery",
-          "en": "Robbery"
-        },
-        {
-          "ar": "Theft",
-          "en": "Theft"
-        },
-        {
-          "ar": "Thieves",
-          "en": "Thieves"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-3-054",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Naruto",
-          "ev": [
-            "ninja",
-            "Naruto Uzumaki"
-          ]
-        }
-      ],
-      "emoji": "🍥🦊🥷",
-      "q": {
-        "ar": "أنمي إيه ده؟",
-        "en": "Which anime is this?"
-      },
-      "a": {
-        "ar": "Naruto",
-        "en": "Naruto"
-      },
-      "x": [
-        {
-          "ar": "One Piece",
-          "en": "One Piece"
-        },
-        {
-          "ar": "Bleach",
-          "en": "Bleach"
-        },
-        {
-          "ar": "Dragon Ball",
-          "en": "Dragon Ball"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-3-055",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "One Piece",
-          "ev": [
-            "One Piece",
-            "pirates"
-          ]
-        }
-      ],
-      "emoji": "🏴‍☠️👒🍖",
-      "q": {
-        "ar": "أنمي إيه ده؟ (قراصنة)",
-        "en": "Which anime about pirates is this?"
-      },
-      "a": {
-        "ar": "One Piece",
-        "en": "One Piece"
-      },
-      "x": [
-        {
-          "ar": "Naruto",
-          "en": "Naruto"
-        },
-        {
-          "ar": "Bleach",
-          "en": "Bleach"
-        },
-        {
-          "ar": "Fairy Tail",
-          "en": "Fairy Tail"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-3-056",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Squid Game",
-          "ev": [
-            "Squid Game",
-            "prize"
-          ]
-        }
-      ],
-      "emoji": "🦑🔺💰",
-      "q": {
-        "ar": "مسلسل كوري إيه ده؟",
-        "en": "Which Korean series is this?"
-      },
-      "a": {
-        "ar": "Squid Game",
-        "en": "Squid Game"
-      },
-      "x": [
-        {
-          "ar": "Goblin",
-          "en": "Goblin"
-        },
-        {
-          "ar": "Kingdom",
-          "en": "Kingdom"
-        },
-        {
-          "ar": "Hellbound",
-          "en": "Hellbound"
         }
       ]
     }
