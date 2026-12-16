@@ -58,6 +58,8 @@ const QUIET_MINUTES_PER_ROOM = 6;
 const MAX_DELAY_MS = 2000;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** How long until a buzzer question has appeared in full and the buzzer opens. */
+const readingLeft = (s) => (s.reading ? Math.max(0, s.reading.until - s.now) + 50 : 0);
 const pick = (list) => list[Math.floor(Math.random() * list.length)];
 let base;
 const delays = [];
@@ -94,10 +96,10 @@ function autoplay(phone) {
     else if (s.phase === "question" && q) {
       if (q.type === "say") {
         if (s.judge === s.you && s.buzz) once(`rule:${q.key}:${s.buzz.by}`, () => phone.send({ type: "rule", verdict: Math.random() < 0.7 }));
-        else if (s.judge !== s.you && !s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${s.players.filter((p) => p.out).length}`, () => phone.send({ type: "buzz" }));
+        else if (s.judge !== s.you && !s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${s.players.filter((p) => p.out).length}`, () => setTimeout(() => phone.send({ type: "buzz" }), readingLeft(s)));
       } else if (q.mode === "buzz") {
         if (s.buzz?.by === s.you && q.options) once(`answer:${q.key}:${q.gone.length}`, () => phone.send({ type: "answer", answer: answerFor(q) }));
-        else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}`, () => setTimeout(() => phone.send({ type: "buzz" }), Math.random() * 30));
+        else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}`, () => setTimeout(() => phone.send({ type: "buzz" }), readingLeft(s) + Math.random() * 30));
       } else if (q.type === "who" && !s.yours.locked) once(`lock:${q.key}`, () => phone.send({ type: "lock" }));
       else if (s.yours.answer === null && (q.type !== "who" || q.options)) {
         once(`answer:${q.key}`, () => {

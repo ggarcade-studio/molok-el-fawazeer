@@ -234,6 +234,8 @@ export interface RoomView {
   tiebreak: string[] | null;
   /** A show-round prompt: who judges it, the one player who sees its answer and does not buzz on it. */
   judge: string | null;
+  /** A buzzer question appearing a word at a time, on the server's clock: the buzzer opens at `until`. */
+  reading: { from: number; until: number } | null;
   nextAt: number;
   hold: boolean;
   now: number;

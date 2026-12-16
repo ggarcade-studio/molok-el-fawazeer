@@ -4,7 +4,7 @@
 // same place at the bottom of the screen. Four choices, true/false, a number
 // pad, things to tap in order, "I know!" for a "who am I?", or the buzzer.
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { formatNumber } from "@/lib/engine";
 import { play } from "@/lib/sound";
 import { fill } from "@/lib/strings";
@@ -36,7 +36,7 @@ interface DockProps {
   lockUntil?: number;
   onLock?: () => void;
   /** Buzzer questions. `mine`: you buzzed; `team`: a teammate did and answers for you all; `theirs`: someone else did; `out`: you got it wrong. */
-  buzzer?: { state: "open" | "mine" | "team" | "theirs" | "out"; name: string; until: number; span: number; onBuzz: () => void };
+  buzzer?: { state: "open" | "mine" | "team" | "theirs" | "out"; name: string; until: number; span: number; onBuzz: () => void; opensAt?: number };
   /** At the reveal: who chose which option, and everyone's number. */
   picks?: Record<string, Pick[]>;
   guesses?: Guess[];
@@ -218,8 +218,19 @@ function Guesses({ guesses, unit }: { guesses: Guess[]; unit: Bi | null }) {
   );
 }
 
+/** True from `at` on (this device's clock): a buzzer that opens once the question has appeared. */
+function useOpenFrom(at: number): boolean {
+  const [open, setOpen] = useState(() => Date.now() >= at);
+  useEffect(() => {
+    const id = setTimeout(() => setOpen(Date.now() >= at), Math.max(0, at - Date.now()) + 20);
+    return () => clearTimeout(id);
+  }, [at]);
+  return open;
+}
+
 export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, readOnly, judge, tableJudge }: DockProps) {
   const { t, sayQ: say } = useLang();
+  const buzzOpen = useOpenFrom(buzzer?.opensAt ?? 0);
   const options = isOptionType(q.type);
 
   let controls: React.ReactNode = null;
@@ -300,7 +311,15 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
     else if (options && q.options) controls = <Options q={q} sol={null} mine={null} onAnswer={onAnswer} readOnly />;
   } else if (buzzer && buzzer.state !== "mine") {
     // ---- the buzzer ----
-    if (buzzer.state === "open") {
+    if (buzzer.state === "open" && !buzzOpen) {
+      // The question is still appearing: read it first.
+      controls = (
+        <button type="button" className="buzzer" disabled>
+          {t.buzzWait}
+        </button>
+      );
+      note = t.buzzHint;
+    } else if (buzzer.state === "open") {
       controls = (
         <button type="button" className="buzzer" onClick={buzzer.onBuzz}>
           {t.buzz}

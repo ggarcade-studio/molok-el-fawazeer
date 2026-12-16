@@ -32,6 +32,8 @@ const LIBRARY = JSON.parse(readFileSync(path.join(ROOT, "src", "data", "library.
 const checks = [];
 const check = (name, fn, { remote = false } = {}) => checks.push({ name, fn, remote });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** Waits until a buzzer question has appeared in full: the server takes no buzz before that. */
+const afterReading = (phone) => sleep(phone.state.reading ? Math.max(0, phone.state.reading.until - phone.state.now) + 200 : 0);
 function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
@@ -240,6 +242,11 @@ check("local: the buzzer: options only for whoever buzzed, a wrong answer costs 
   await a.stateWhen((s) => s.phase === "question", 8000);
   equal(a.state.q.options, null, "no options before a buzz");
   const right = await truth(code);
+  assert(a.state.reading?.until > a.state.reading?.from, "a buzzer question appears a word at a time");
+  a.send({ type: "buzz" });
+  await sleep(300);
+  equal(a.state.buzz, null, "a buzz before the question has appeared is not taken");
+  await afterReading(a);
   a.send({ type: "buzz" });
   const buzzed = await a.stateWhen((s) => s.buzz?.by === a.seat.pid);
   equal(buzzed.q.options.length, 4, "the buzzer sees the options");
@@ -281,6 +288,7 @@ check("local: the show round comes halfway through, and the players take turns t
   // One of the two judges this prompt; the other buzzes and says it out loud.
   const [judge, speaker] = say.judge === host.seat.pid ? [host, guest] : [guest, host];
   assert(say.judge === host.seat.pid || say.judge === guest.seat.pid, "a player judges the prompt");
+  await afterReading(speaker);
   speaker.send({ type: "buzz" });
   await judge.stateWhen((s) => s.buzz?.by === speaker.seat.pid);
   const before = judge.state.players.find((p) => p.id === speaker.seat.pid).score;

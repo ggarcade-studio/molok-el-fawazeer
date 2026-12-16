@@ -186,6 +186,7 @@ const ar = {
   hiddenOptions: "الاختيارات هتظهر للي يدوس الأول",
 
   buzz: "دوس!",
+  buzzWait: "اقرا الأول",
   buzzHint: "أول واحد يدوس هو اللي يجاوب",
   answering: "{name} بيجاوب…",
   answeringTeam: "{name} بيجاوب عن فريقكم",
@@ -419,6 +420,7 @@ const en: typeof ar = {
   hiddenOptions: "The choices appear for whoever buzzes first",
 
   buzz: "BUZZ!",
+  buzzWait: "Read first",
   buzzHint: "First to buzz gets to answer",
   answering: "{name} is answering…",
   answeringTeam: "{name} is answering for your team",

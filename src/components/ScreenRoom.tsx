@@ -187,7 +187,7 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
       <div className="flex min-h-0 flex-col gap-3">
         <div className="min-h-0 flex-1">
           {q && (asking || revealed) ? (
-            <Board key={q.key} q={q} sol={view.sol} clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null} banner={banner} big />
+            <Board key={q.key} q={q} sol={view.sol} clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null} reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null} banner={banner} big />
           ) : (
             <Interlude view={view} offset={offset} big />
           )}

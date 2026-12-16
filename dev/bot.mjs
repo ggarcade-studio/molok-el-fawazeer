@@ -94,7 +94,8 @@ async function runBot(name) {
         if (q.mode === "buzz") {
           // Buzz if nobody has; once the choices are ours, answer.
           if (s.buzz?.by === s.you && q.options) once(`answer:${q.key}:${q.gone.length}`, () => sleep(800 + Math.random() * 2500).then(() => act("answer", { answer: answerFor(q, chance(0.6)) })));
-          else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${q.clues.length}`, () => sleep(1500 + Math.random() * 6000).then(() => act("buzz", { joker })));
+          // The buzzer opens once the question has appeared a word at a time.
+          else if (!s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${q.clues.length}`, () => sleep((s.reading ? Math.max(0, s.reading.until - s.now) : 0) + 500 + Math.random() * 5000).then(() => act("buzz", { joker })));
         } else if (q.type === "who" && !s.yours.locked) {
           // Commit on a random clue: later is likelier.
           if (chance(0.25 + 0.2 * q.clues.length)) once(`lock:${q.key}`, () => sleep(500 + Math.random() * 2000).then(() => act("lock", { joker })));

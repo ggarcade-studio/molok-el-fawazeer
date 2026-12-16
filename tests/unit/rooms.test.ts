@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { getCrew, resetCrew } from "@/lib/server/crews";
 import { resetStats, tallyOf } from "@/lib/server/stats";
 import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
+import { readingMs } from "@/lib/engine";
 import { DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
 
 // Online rooms, driven the way browsers drive them: join, open the live feed,
@@ -30,15 +31,23 @@ interface Seat {
 function watch(code: string, pid: string, token: string): Seat {
   const events: RoomEvent[] = [];
   const leaveFeed = subscribe(code, pid, token, (e) => events.push(e));
+  const view = () => {
+    const states = events.filter((e) => e.type === "state");
+    return (states[states.length - 1] as { state: RoomView }).state;
+  };
   return {
     pid,
     token,
     events,
     get view() {
-      const states = events.filter((e) => e.type === "state");
-      return (states[states.length - 1] as { state: RoomView }).state;
+      return view();
     },
-    send: (type, extra = {}) => act(code, { pid, token, type, ...extra }),
+    send: (type, extra = {}) => {
+      // On the buzzer a question appears a word at a time first; a player buzzes once it has.
+      const reading = type === "buzz" ? view()?.reading : null;
+      if (reading && reading.until > Date.now()) vi.advanceTimersByTime(reading.until - Date.now());
+      return act(code, { pid, token, type, ...extra });
+    },
     leaveFeed,
   };
 }
@@ -65,6 +74,9 @@ async function begin(r: ReturnType<typeof room>) {
   r.host.send("start");
   await tick(INTRO_MS);
   expect(r.host.view.phase).toBe("question");
+  // A buzzer question appears a word at a time before its clock starts.
+  const reading = r.host.view.reading;
+  if (reading) await tick(reading.until - Date.now());
 }
 
 /** The right answer to the question on the table, straight from the server's memory. */
@@ -832,6 +844,34 @@ describe("the final wager", () => {
 
 describe("the buzzer", () => {
   const buzzRoom = (names: string[], settings: Partial<GameSettings> = {}) => room(names, { types: ["mc"], ...settings }, "buzz");
+
+  it("lets the question appear a word at a time, and opens the buzzer only after the last word", async () => {
+    const r = buzzRoom(["Hamada", "Mokhtar"]);
+    r.host.send("start");
+    await tick(INTRO_MS);
+    const view = r.host.view;
+    expect(view.phase).toBe("question");
+    const { question } = peek(r.code)!;
+    expect(view.reading).toEqual({ from: view.now, until: view.now + readingMs(question) });
+    // The clock starts once the question has appeared.
+    expect(view.deadline).toBe(view.reading!.until + view.span);
+    // A buzz before the last word is not taken, however fast.
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toBeNull();
+    await tick(view.reading!.until - Date.now() - 50);
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toBeNull();
+    await tick(50);
+    act(r.code, { pid: r.seats[1].pid, token: r.seats[1].token, type: "buzz" });
+    expect(r.host.view.buzz).toMatchObject({ by: r.seats[1].pid });
+  });
+
+  it("shows questions whole when everyone answers", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    expect(r.host.view.reading).toBeNull();
+    expect(r.host.view.deadline - r.host.view.now).toBe(r.host.view.span);
+  });
 
   it("hides the options until someone buzzes, and shows them only to that player", async () => {
     const r = buzzRoom(["Hamada", "Mokhtar", "Salma"]);

@@ -8,6 +8,7 @@ import {
   pickRound,
   present,
   rankClosest,
+  readingMs,
   scoreAnswer,
   scoreBuzz,
   secondsFor,
@@ -125,6 +126,8 @@ export interface Live {
   tiebreak: string[] | null;
   /** A show-round prompt: the player who judges it (and does not buzz on it). */
   judge: string | null;
+  /** On the buzzer: when the question has appeared in full and the buzzer opens (startedAt otherwise). */
+  openAt: number;
 }
 
 /** What the clock does next, and when. */
@@ -410,6 +413,7 @@ export function viewFor(room: Room, pid: string): RoomView {
     buzz: asking && live.buzzBy ? { by: live.buzzBy, until: live.buzzUntil } : null,
     tiebreak: (asking || revealed) && live.tiebreak ? live.tiebreak : null,
     judge: (asking || revealed) && live.judge ? (asking ? rulerOf(room) : live.judge) : null,
+    reading: asking && live.openAt > live.startedAt ? { from: live.startedAt, until: live.openAt } : null,
     nextAt: room.nextAt,
     hold: room.hold,
     now: Date.now(),
@@ -721,6 +725,8 @@ function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = nul
   const mode: Format = q.type === "say" ? "buzz" : room.format === "buzz" && !wager && !tiebreak && q.type !== "num" && q.type !== "order" ? "buzz" : "all";
   const span = secondsFor(q.type, room.settings.seconds) * 1000;
   const key = q.img ? deps.imageKey(q.img) : null;
+  // On the buzzer the question appears a word at a time; the buzzer, and its clock, start after the last word.
+  const openAt = mode === "buzz" ? now + readingMs(q) : now;
   room.live = {
     s: stage(q),
     key: `${room.game}:${room.round}:${room.qIndex}`,
@@ -728,7 +734,7 @@ function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = nul
     wager,
     startedAt: now,
     clue: 0,
-    stepAt: now + span,
+    stepAt: openAt + span,
     span,
     buzzBy: null,
     buzzUntil: 0,
@@ -738,12 +744,13 @@ function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = nul
     fx: key ? (Math.random() < 0.5 ? "zoom" : "blur") : null,
     tiebreak,
     judge: q.type === "say" ? judgeFor(room) : null,
+    openAt,
   };
   room.sol = null;
   room.paused = false;
   for (const p of room.players.values()) resetForQuestion(p);
   room.phase = "question";
-  setTimer(room, span + GRACE_MS, "step");
+  setTimer(room, openAt - now + span + GRACE_MS, "step");
   broadcast(room);
 }
 
@@ -1124,6 +1131,8 @@ export function act(room: Room, body: Record<string, unknown>) {
     case "buzz": {
       if (room.phase !== "question" || !live || live.mode !== "buzz") return;
       if (live.buzzBy || player.out || now > live.stepAt + GRACE_MS) return;
+      // Not before the question has appeared in full.
+      if (now < live.openAt) return;
       // A show-round prompt's judge does not buzz on it.
       if (live.judge === player.id) return;
       live.buzzBy = player.id;

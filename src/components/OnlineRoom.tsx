@@ -442,6 +442,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     const buzzing = q.mode === "buzz" && asking && !judging;
     const by = view.players.find((p) => p.id === view.buzz?.by);
     const teammate = Boolean(by && me && by.id !== me.id && view.settings.teams && by.team >= 0 && by.team === me.team);
+    const opensAt = view.reading ? view.reading.until - offset : 0;
     const answerSpan = q.type === "tf" ? 6000 : q.type === "say" && q.kind !== "backwards" ? 15_000 : 10_000;
     dock = (
       <Dock
@@ -461,6 +462,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
                 until: (view.buzz?.until ?? 0) - offset,
                 span: answerSpan,
                 onBuzz: buzz,
+                opensAt,
               }
             : undefined
         }
@@ -656,6 +658,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
             q={q}
             sol={view.sol}
             clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
+            reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null}
             stamp={stampFor(view)}
             banner={cardBanner}
           />

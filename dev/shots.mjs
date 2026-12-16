@@ -167,6 +167,7 @@ try {
   const buzz = await game("buzz", ["mc"]);
   await start(buzz);
   await shot(buzz.page, "12-buzzer.jpg");
+  await sleep(6200); // the question appears a word at a time before the buzzer opens
   await act(buzz.code, buzz.others[0], "buzz");
   await buzz.page.locator(".dock .clock").waitFor();
   await shot(buzz.page, "13-someone-buzzed.jpg");
@@ -183,6 +184,7 @@ try {
   const everyone = [show.seat, ...show.others];
   for (let i = 0; i < 80 && !(await show.page.locator(".say-big").count()); i++) {
     // Each player buzzes in turn and tries a different option, so somebody gets it; then the host moves on.
+    await sleep(6200); // once the question has appeared and the buzzer is open
     for (const [n, seat] of everyone.entries()) {
       await act(show.code, seat, "buzz");
       await act(show.code, seat, "answer", { answer: n });
@@ -192,11 +194,13 @@ try {
   }
   // The players take turns to judge: play on until it is the host's turn.
   for (let i = 0; i < 6 && !(await show.page.getByText("إنت الحكم").count()); i++) {
+    await sleep(6200);
     for (const seat of show.others) await act(show.code, seat, "buzz"); // the judge's buzz does not count
     for (const seat of show.others) await act(show.code, seat, "rule", { verdict: true }).catch(() => {}); // only the judge's does
     await act(show.code, show.seat, "next");
     await sleep(600);
   }
+  await sleep(6200);
   for (const seat of show.others) await act(show.code, seat, "buzz");
   await show.page.locator(".dock-note", { hasText: "صح ولا غلط" }).waitFor();
   await shot(show.page, "18-show-round-judge.jpg");

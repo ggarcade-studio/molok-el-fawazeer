@@ -285,8 +285,19 @@ async function start(code, host) {
 const question = async (page, after = null) => (await until(() => page.feed.view.phase === "question" && page.feed.view.q && page.feed.view.q.key !== after && page.feed.view, "a question", 20000)).q;
 const phase = (page, wanted, timeout = 20000) => until(() => page.feed.view.phase === wanted && page.feed.view, `phase "${wanted}" (now "${page.feed.view.phase}")`, timeout);
 const skip = (code, host) => act(code, host.seat, "next");
-/** Buzzes for a browser page (with its seat) or a bot. */
-const buzzWhenOpen = (code, who) => act(code, who.seat ?? who, "buzz");
+/**
+ * Buzzes for a browser page (with its seat) or a bot as soon as the buzzer is
+ * open: a buzzer question appears a word at a time first, and the server
+ * ignores a buzz before the last word.
+ */
+async function buzzWhenOpen(code, who) {
+  const seat = who.seat ?? who;
+  await until(async () => {
+    await act(code, seat, "buzz");
+    await sleep(150);
+    return who.feed.view.buzz?.by === seat.pid;
+  }, "the buzzer to open and take the buzz");
+}
 const stampText = async (page) => (await page.locator(".stamp").textContent()).trim();
 const myScore = async (page) => Number((await page.locator(".player-chip-turn [data-score]").textContent()).replace(/[^\d-]/g, ""));
 const fits = (page) => page.evaluate(() => document.documentElement.scrollHeight <= window.innerHeight + 1 && document.documentElement.scrollWidth <= window.innerWidth);
@@ -1045,11 +1056,35 @@ test("buzzer: first to buzz answers, a wrong answer costs 50 and opens it to the
   equal(guest.problems, [], "errors on the guest's screen");
 });
 
+test("buzzer: the question appears a word at a time, and the buzzer opens after the last word", async () => {
+  const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["mc"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  await act(code, host.seat, "start");
+  await guest.locator(".qcard").waitFor({ timeout: 15000 });
+  const { reading } = await until(() => guest.feed.view.phase === "question" && guest.feed.view, "the question");
+  assert(reading && reading.until - reading.from >= 1200, "a buzzer question takes time to appear");
+  // While it appears: some words still hidden, and a buzzer that cannot be pressed.
+  await guest.locator('.qcard .rd-word[data-on="false"]').first().waitFor({ state: "attached" });
+  const waiting = guest.getByRole("button", { name: "Read first" });
+  await waiting.waitFor();
+  assert(await waiting.isDisabled(), "the buzzer is shut while the question appears");
+  // A buzz sent early, straight to the server, is not taken either.
+  await act(code, guest.seat, "buzz");
+  await sleep(200);
+  equal(guest.feed.view.buzz, null, "an early buzz");
+  // Then every word is there and the buzzer opens.
+  await guest.getByRole("button", { name: "BUZZ!" }).click();
+  await host.getByText("Mokhtar is answering…").waitFor();
+  equal(await guest.locator('.qcard .rd-word[data-on="false"]').count(), 0, "every word shown");
+  assert(await fits(guest), "it should fit one phone screen");
+  equal(guest.problems, [], "errors on screen");
+});
+
 test("buzzer: nobody buzzing ends the question with no winner", async () => {
   const { code, host } = await hostRoom({ format: "buzz", settings: { types: ["tf"], seconds: 15 } });
   if (!TYPES.includes("tf")) return;
   await start(code, host);
-  await host.locator(".qcard").getByText("Nobody got it").waitFor({ timeout: 15000 });
+  await host.locator(".qcard").getByText("Nobody got it").waitFor({ timeout: 25000 });
   equal(await host.locator(".stamp").count(), 0, "no stamp without a buzz");
   equal(await myScore(host), 0, "no points");
 });
@@ -1059,7 +1094,7 @@ test("buzzer: 'who am I?' pays by the clue, and number questions go to everyone"
   const who = await hostRoom({ format: "buzz", settings: { types: ["who"], seconds: 15 }, viewport: PHONE });
   let q = await start(who.code, who.host);
   await who.host.getByRole("heading", { name: "Who am I?" }).waitFor();
-  await until(() => who.host.feed.view.q.clues.length === 2, "the second clue", 12000);
+  await until(() => who.host.feed.view.q.clues.length === 2, "the second clue", 20000);
   equal(await who.host.locator(".clue:not(.clue-wait)").count(), 2, "clues on screen");
   await who.host.getByRole("button", { name: "BUZZ!" }).click();
   await until(() => who.host.feed.view.q.options, "the choices");
@@ -1116,7 +1151,7 @@ test("teams on the buzzer: when a teammate buzzes, the rest of the team sees the
   await host.locator('[data-team="1"]').getByText("Salma").waitFor();
   await until(async () => (await host.locator('[data-team="0"] li').count()) === 2, "Mokhtar to join Hamada's team");
   const q = await start(code, host);
-  await buzzWhenOpen(code, guest.seat);
+  await buzzWhenOpen(code, guest);
   const full = byId.get(q.id);
   // Hamada sees what Mokhtar is choosing from, and cannot pick for him.
   await host.getByText("Mokhtar is answering for your team").waitFor();
