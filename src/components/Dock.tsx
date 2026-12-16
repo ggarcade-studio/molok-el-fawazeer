@@ -42,6 +42,8 @@ interface DockProps {
   guesses?: Guess[];
   /** Shown under the controls at the reveal (the countdown to the next question). */
   footer?: React.ReactNode;
+  /** Shown under the controls all the time (a one-phone judge's "who got it right?"); the footer shows only after the reveal. */
+  panel?: React.ReactNode;
   /** A big screen shows the choices but nobody taps them. */
   readOnly?: boolean;
   /** The show round's judge (the host): what to judge by, who is answering, and the call. */
@@ -228,7 +230,7 @@ function useOpenFrom(at: number): boolean {
   return open;
 }
 
-export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, readOnly, judge, tableJudge }: DockProps) {
+export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, panel, readOnly, judge, tableJudge }: DockProps) {
   const { t, sayQ: say } = useLang();
   const buzzOpen = useOpenFrom(buzzer?.opensAt ?? 0);
   const options = isOptionType(q.type);
@@ -397,6 +399,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
         </div>
       )}
       {controls}
+      {panel}
       {sol && footer}
     </div>
   );
