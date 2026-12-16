@@ -110,7 +110,7 @@ function TrueFalse({ sol, mine, onAnswer, picks, readOnly, peek }: Pick_<DockPro
     const chosen = mine === value;
     const state = sol ? (right ? "opt-right opt-keep" : chosen ? "opt-wrong opt-keep" : "opt-dim") : chosen || readOnly ? "opt-keep" : mine !== null ? "opt-dim" : "";
     return (
-      <button type="button" className={`btn btn-big opt ${value ? "btn-mango" : "btn-sky"} ${state}`} disabled={done} aria-pressed={chosen} onClick={() => onAnswer(value)}>
+      <button type="button" className={`btn big btn-big opt ${value ? "btn-mango" : "btn-sky"} ${state}`} disabled={done} aria-pressed={chosen} onClick={() => onAnswer(value)}>
         {value ? <Check /> : <Close />}
         {value ? t.tfTrue : t.tfFalse}
         {sol && <Picks list={picks?.[String(value)]} />}
@@ -135,9 +135,9 @@ function NumberPad({ unit, onAnswer }: { unit: Bi | null; onAnswer: (answer: Ans
   };
   return (
     <>
-      <p className={`num-display ${digits ? "" : "text-milk/40"}`} dir="ltr" aria-live="polite">
+      <p className={`num-display ${digits ? "" : "molok:text-ink-2/50 classic:text-milk/40"}`} dir="ltr" aria-live="polite">
         {digits ? formatNumber(Number(digits)) : "?"}
-        {unit && digits && <span className="font-sans text-sm font-bold opacity-70">{say(unit)}</span>}
+        {unit && digits && <span className="font-sans text-sm font-bold molok:text-ink-2 classic:opacity-70">{say(unit)}</span>}
       </p>
       <div className="keypad">
         {["1", "2", "3", "4", "5", "6", "7", "8", "9"].map((d) => (
@@ -145,13 +145,13 @@ function NumberPad({ unit, onAnswer }: { unit: Bi | null; onAnswer: (answer: Ans
             {d}
           </button>
         ))}
-        <button type="button" className="btn key btn-royal" aria-label={t.numErase} onClick={() => setDigits((now) => now.slice(0, -1))}>
+        <button type="button" className="btn ghost c-key m-key btn-royal" aria-label={t.numErase} onClick={() => setDigits((now) => now.slice(0, -1))}>
           ⌫
         </button>
         <button type="button" className="btn key" onClick={() => press("0")}>
           0
         </button>
-        <button type="button" className="btn key btn-mango !text-base" disabled={!digits} onClick={() => onAnswer(Number(digits))}>
+        <button type="button" className="btn primary key molok:!font-sans btn-mango !text-base" disabled={!digits} onClick={() => onAnswer(Number(digits))}>
           {t.numSend}
         </button>
       </div>
@@ -181,10 +181,10 @@ function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: An
         ))}
       </div>
       <div className="mx-auto flex w-full max-w-[30rem] gap-2">
-        <button type="button" className="btn btn-ghost btn-small" disabled={!seq.length} onClick={() => setSeq([])}>
+        <button type="button" className="btn ghost btn-ghost sm btn-small" disabled={!seq.length} onClick={() => setSeq([])}>
           {t.orderReset}
         </button>
-        <button type="button" className="btn btn-mango flex-1" disabled={seq.length !== items.length} onClick={() => onAnswer(seq)}>
+        <button type="button" className="btn primary btn-mango flex-1" disabled={seq.length !== items.length} onClick={() => onAnswer(seq)}>
           {t.orderSend}
         </button>
       </div>
@@ -220,14 +220,14 @@ function Guesses({ guesses, unit }: { guesses: Guess[]; unit: Bi | null }) {
   return (
     <ol className="ranked">
       {top.map((g) => (
-        <li key={g.key} className={g.you ? "shadow-[inset_0_0_0_2px_var(--color-mango)]" : ""}>
-          <span className={`clue-num ${g.rank === 1 ? "!bg-mint" : "!bg-milk/40"}`}>{g.rank}</span>
+        <li key={g.key} className={g.you ? "molok:!bg-gold classic:shadow-[inset_0_0_0_2px_var(--color-mango)]" : ""}>
+          <span className={`clue-num ${g.rank === 1 ? "molok:!bg-cash molok:!text-cream classic:!bg-mint" : "molok:!bg-paper classic:!bg-milk/40"}`}>{g.rank}</span>
           <Avatar name={g.name} color={g.color} />
           <span className="min-w-0 flex-1 truncate">{g.name}</span>
           <span className="display text-xl tabular-nums" dir="ltr">
             {formatNumber(g.value)}
           </span>
-          {unit && <span className="text-xs opacity-70">{say(unit)}</span>}
+          {unit && <span className="text-xs molok:font-bold molok:text-ink-2 classic:opacity-70">{say(unit)}</span>}
         </li>
       ))}
     </ol>
@@ -254,11 +254,11 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
 
   const verdict = (onRule: (right: boolean) => void) => (
     <div className="opts">
-      <button type="button" className="btn btn-big opt opt-right opt-keep" onClick={() => onRule(true)}>
+      <button type="button" className="btn big btn-big opt opt-right opt-keep" onClick={() => onRule(true)}>
         <Check />
         {t.judgeRight}
       </button>
-      <button type="button" className="btn btn-big opt opt-wrong opt-keep" onClick={() => onRule(false)}>
+      <button type="button" className="btn big btn-big opt opt-wrong opt-keep" onClick={() => onRule(false)}>
         <Close />
         {t.judgeWrong}
       </button>
@@ -269,7 +269,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
     // ---- the show round: said out loud, judged ----
     if (judge) {
       const key = judge.key && (
-        <p className="tag tag-ink mx-auto text-base" data-judge-key>
+        <p className="pill tag gold tag-ink mx-auto molok:!text-base classic:text-base" data-judge-key>
           {t.judgeKey}: {say(judge.key)}
         </p>
       );
@@ -289,7 +289,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
       } else {
         note = (
           <>
-            <b className="block text-mango">{t.judgeTitle}</b>
+            <b className="block molok:text-gold classic:text-mango">{t.judgeTitle}</b>
             {t.judgeWait}
           </>
         );
@@ -364,9 +364,9 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
     }
   } else if (q.type === "who" && !buzzer && !locked) {
     controls = (
-      <button type="button" className="btn btn-mango btn-big min-h-20 w-full flex-col !gap-0" onClick={onLock}>
+      <button type="button" className="btn primary btn-mango big btn-big min-h-20 w-full flex-col !gap-0" onClick={onLock}>
         {t.whoKnow}
-        <span className="font-sans text-sm font-bold opacity-75">{fill(t.whoKnowHint, { n: q.points })}</span>
+        <span className="font-sans text-sm font-bold classic:opacity-75">{fill(t.whoKnowHint, { n: q.points })}</span>
       </button>
     );
   } else if (q.type === "tf") {
@@ -376,9 +376,9 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
       mine === null ? (
         <NumberPad unit={q.unit} onAnswer={onAnswer} />
       ) : (
-        <p className="num-display text-mango" dir="ltr">
+        <p className="num-display classic:text-mango" dir="ltr">
           {formatNumber(mine as number)}
-          {q.unit && <span className="font-sans text-sm font-bold opacity-70">{say(q.unit)}</span>}
+          {q.unit && <span className="font-sans text-sm font-bold molok:text-ink-2 classic:opacity-70">{say(q.unit)}</span>}
         </p>
       );
   } else if (q.type === "order") {

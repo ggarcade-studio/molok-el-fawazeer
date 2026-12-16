@@ -6,6 +6,7 @@ import { play, setMuted, useMuted } from "@/lib/sound";
 import { writeStored } from "@/lib/storage";
 import { Crown, SoundOff, SoundOn } from "./Icons";
 import { useLang } from "./Providers";
+import { ThemeSwitch } from "./ThemeSwitch";
 
 export function SoundToggle() {
   const { t } = useLang();
@@ -35,7 +36,7 @@ export function LangSwitch() {
   return (
     <Link
       href={href}
-      className="btn btn-ghost btn-small"
+      className="btn ghost btn-ghost sm btn-small max-[420px]:!px-2.5"
       hrefLang={other}
       lang={other}
       onClick={() => {
@@ -77,14 +78,14 @@ export function QuestionLangPicker() {
   return (
     <section>
       <h2 className="display mb-2 text-xl">{t.qlangTitle}</h2>
-      <div className="flex gap-2" role="radiogroup" aria-label={t.qlangTitle}>
+      <div className="seg classic:flex classic:gap-2" role="radiogroup" aria-label={t.qlangTitle}>
         {(["ar", "en"] as const).map((code) => (
-          <button key={code} type="button" role="radio" aria-checked={ql === code} lang={code} className="chip" onClick={() => setQl(code)}>
+          <button key={code} type="button" role="radio" aria-checked={ql === code} lang={code} className="segb c-chip" onClick={() => setQl(code)}>
             {code === "ar" ? "عربي" : "English"}
           </button>
         ))}
       </div>
-      <p className="mt-2 text-xs opacity-70">{t.qlangHint}</p>
+      <p className="mt-2 text-xs molok:text-table-muted classic:opacity-70">{t.qlangHint}</p>
     </section>
   );
 }
@@ -92,8 +93,8 @@ export function QuestionLangPicker() {
 export function Brand() {
   const { lang, t } = useLang();
   return (
-    <Link href={`/${lang}`} className="display flex items-center gap-2 text-2xl text-milk">
-      <Crown className="text-mango" />
+    <Link href={`/${lang}`} className="brand c-display flex min-w-0 items-center gap-2 whitespace-nowrap classic:text-2xl classic:text-milk max-[420px]:classic:text-xl max-[420px]:molok:text-[25px]">
+      <Crown className="molok:text-[0.8em] molok:text-gold classic:text-mango" />
       <span>{t.title}</span>
     </Link>
   );
@@ -102,9 +103,10 @@ export function Brand() {
 /** The header of the pages around a game: home, setup, lobby. */
 export function TopBar() {
   return (
-    <header className="flex items-center justify-between gap-3 py-4">
+    <header className="flex items-center justify-between gap-2 py-4">
       <Brand />
-      <div className="flex items-center gap-2">
+      <div className="flex flex-none items-center gap-1.5 sm:gap-2">
+        <ThemeSwitch />
         <LangSwitch />
         <SoundToggle />
       </div>

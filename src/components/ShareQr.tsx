@@ -75,24 +75,24 @@ export function Invite({ code }: { code: string }) {
   const canShare = typeof navigator !== "undefined" && "share" in navigator;
 
   return (
-    <section className="ticket ticket-mango text-center">
-      <p className="font-bold">{t.roomCode}</p>
-      <p className="display text-7xl tracking-[0.12em]" dir="ltr">
+    <section className="panel ticket ticket-mango text-center">
+      <p className="font-bold molok:text-ink-2">{t.roomCode}</p>
+      <p className="bigcode c-display molok:mt-1 classic:text-7xl molok:text-5xl classic:tracking-[0.12em]" dir="ltr">
         {code}
       </p>
-      <div className="ticket-tear">
-        {qr && <img src={qr} alt={t.roomCode} width={180} height={180} className="mx-auto rounded-xl" />}
+      <div className="tear ticket-tear">
+        {qr && <img src={qr} alt={t.roomCode} width={180} height={180} className="mx-auto molok:rounded-md molok:border-2 molok:border-ink classic:rounded-xl" />}
         <p className="mt-3 text-sm font-semibold">{t.inviteHint}</p>
-        {swapped && <p className="mt-2 text-xs font-semibold opacity-80">{t.lanHint}</p>}
+        {swapped && <p className="mt-2 text-xs font-semibold molok:text-ink-2 classic:opacity-80">{t.lanHint}</p>}
         <p className="mt-1 text-sm font-bold break-all" dir="ltr">
           {bare(link)}
         </p>
         <div className="mt-3 flex flex-wrap justify-center gap-2">
-          <button type="button" className="btn btn-ink btn-small" onClick={copy}>
+          <button type="button" className="btn sm btn-ink btn-small" onClick={copy}>
             {copied ? t.copied : t.copyLink}
           </button>
           {canShare && (
-            <button type="button" className="btn btn-ink btn-small" onClick={() => navigator.share({ title: t.title, text: t.shareText, url: link }).catch(() => {})}>
+            <button type="button" className="btn sm btn-ink btn-small" onClick={() => navigator.share({ title: t.title, text: t.shareText, url: link }).catch(() => {})}>
               {t.share}
             </button>
           )}
@@ -107,11 +107,11 @@ export function MiniInvite({ code }: { code: string }) {
   const { t } = useLang();
   const { link, qr } = useShareLink(`/room/${code}`);
   return (
-    <div className="mt-auto flex items-center gap-3 rounded-2xl bg-plum p-3" data-mini-invite>
-      <div className="h-24 w-24 flex-none overflow-hidden rounded-lg bg-milk">{qr && <img src={qr} alt={t.roomCode} width={96} height={96} />}</div>
+    <div className="panel mt-auto flex items-center gap-3 molok:!p-3 classic:rounded-2xl classic:bg-plum classic:p-3" data-mini-invite>
+      <div className="h-24 w-24 flex-none overflow-hidden molok:rounded-md classic:rounded-lg molok:border-2 molok:border-ink molok:bg-paper classic:bg-milk">{qr && <img src={qr} alt={t.roomCode} width={96} height={96} />}</div>
       <div className="min-w-0">
         <p className="font-bold">{t.screenJoin}</p>
-        <p className="text-sm font-semibold break-all text-mango" dir="ltr">
+        <p className="text-sm molok:font-bold classic:font-semibold break-all molok:text-red classic:text-mango" dir="ltr">
           {bare(link)}
         </p>
       </div>
@@ -125,11 +125,11 @@ export function SiteQr() {
   const { link, qr } = useShareLink("/");
   return (
     <div className="flex items-center gap-4">
-      <div className="h-28 w-28 flex-none overflow-hidden rounded-xl bg-milk">{qr && <img src={qr} alt={t.scanTitle} width={112} height={112} />}</div>
+      <div className="h-28 w-28 flex-none overflow-hidden molok:rounded-md classic:rounded-xl molok:border-2 molok:border-ink molok:bg-paper molok:shadow-[var(--shadow-md)] classic:bg-milk">{qr && <img src={qr} alt={t.scanTitle} width={112} height={112} />}</div>
       <div className="min-w-0">
-        <h2 className="display text-2xl">{t.scanTitle}</h2>
-        <p className="text-sm opacity-80">{t.scanHint}</p>
-        <p className="mt-1 text-sm font-bold break-all text-mango" dir="ltr">
+        <h2 className="display text-2xl molok:text-gold">{t.scanTitle}</h2>
+        <p className="text-sm molok:font-semibold molok:text-on-table classic:opacity-80">{t.scanHint}</p>
+        <p className="mt-1 text-sm font-bold break-all molok:text-gold classic:text-mango" dir="ltr">
           {bare(link)}
         </p>
       </div>

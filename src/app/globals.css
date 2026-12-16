@@ -1,18 +1,35 @@
 @import "tailwindcss";
 
 /*
-  ملوك الفوازير — look and feel
+  ملوك الفوازير — two looks, one game
 
-  The game borrows from hand-painted Egyptian cinema posters: flat saturated
-  colour, heavy poster lettering (Lalezar), a sunburst behind the title and a
-  rubber stamp for the verdict. Royal purple is the house colour (ملوك = kings).
+  Classic (the default): the game's own look, from hand-painted Egyptian cinema
+  posters. Royal purple, mango, poster lettering (Lalezar), a sunburst and a
+  rubber stamp. Colour jobs: mango = the main action, your pick, the clock;
+  sky = a second choice; mint = right; tomato = wrong.
 
-  Colour has jobs, and each colour keeps to its own:
-    mango  = the main action, your own pick, the clock
-    sky    = the second choice ("false", a second button)
-    mint   = a right answer        (only appears at the reveal)
-    tomato = a wrong answer, hearts (only appears at the reveal)
+  Molok: the look every ملوك game shares (gg-arcade design/molok-look.md, from
+  ملوك السوق). A printed cardboard party game on a green felt table: cream paper
+  panels with a 2px ink outline and a hard shadow, Rakkas for titles. Colour
+  jobs: red = the one main action and a wrong answer; gold = highlight only;
+  green = right, points gained; on the felt, text is cream or gold.
+
+  The player picks one with the Theme button (src/components/ThemeSwitch.tsx);
+  it is kept in this browser and set on <html data-theme="molok"> before the
+  first paint (src/app/[lang]/layout.tsx). No attribute means Classic.
+
+  Each element carries the classes of both looks. The classic rules live under
+  :root:not([data-theme="molok"]) and the Molok rules under
+  :root[data-theme="molok"], so one look never leaks into the other. Utilities
+  that differ carry the classic: or molok: variant. A class name both sheets use
+  for different things is written c-<name> (classic only) or m-<name> (Molok
+  only) on the element that needs just one of them.
+
+  Both looks read their text in Alexandria; Arabic gets taller lines.
 */
+
+@custom-variant classic (&:where(:root:not([data-theme="molok"]), :root:not([data-theme="molok"]) *));
+@custom-variant molok (&:where(:root[data-theme="molok"], :root[data-theme="molok"] *));
 
 @theme {
   --color-night: #1c0f45;
@@ -37,6 +54,30 @@
   --animate-float: float-up 2.6s ease-out forwards;
   --animate-pop: pop 0.28s cubic-bezier(0.2, 1.4, 0.4, 1) both;
   --animate-shake: shake 0.4s ease-in-out;
+
+  /* Molok colours (ink is set per theme below) */
+  --color-felt: #0e4a36;
+  --color-felt-dk: #082e22;
+  --color-felt-hi: #17684d;
+  --color-paper: #fff4d6;
+  --color-paper-2: #f6e2ae;
+  --color-paper-3: #ebcb80;
+  --color-paper-hi: #fffbea;
+  --color-input: #fffdf4;
+  --color-ink-2: #5b4430;
+  --color-red: #d3242b;
+  --color-red-hi: #e53b41;
+  --color-red-dk: #9c151b;
+  --color-gold: #f4b81c;
+  --color-gold-dk: #b98100;
+  --color-cash: #2e8b3e;
+  --color-cash-hi: #bfe3b4;
+  --color-cash-line: #45a955;
+  --color-cash-text: #1f6a2c;
+  --color-teal: #2f6fb0;
+  --color-cream: #fff4d6;
+  --color-on-table: #fff4d6;
+  --color-table-muted: #f6e2ae;
 }
 
 @keyframes stamp-in {
@@ -129,14 +170,61 @@
     box-shadow: 0 0 0 7px rgb(255 196 46 / 0.28);
   }
 }
+@keyframes urgent {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+/* ===================== Molok: tokens ===================== */
 
 @layer base {
-  html,
+  :root[data-theme="molok"] {
+  --color-ink: #1f150d;
+  --font-display: var(--font-rakkas), system-ui, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 2px 0 var(--color-ink);
+  --shadow-md: 0 4px 0 var(--color-ink);
+  --shadow-lg: 0 8px 0 rgb(0 0 0 / 0.32);
+  --animate-stamp: stamp-in 0.3s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+    --seat-0: #E3262E;
+    --seat-1: #2563EB;
+    --seat-2: #16A34A;
+    --seat-3: #F59E0B;
+    --seat-4: #9333EA;
+    --seat-5: #EC4899;
+    --seat-6: #0891B2;
+    --seat-7: #65A30D;
+    --seat-8: #7C2D12;
+    --seat-9: #334155;
+    --team-0: #F4B81C;
+    --team-1: #2F6FB0;
+    --team-2: #9333EA;
+    --team-3: #EC4899;
+  --ink-soft: rgb(31 21 13 / 0.22);
+  --ray-a: #fce9a8;
+  --ray-b: #f6d062;
+  --scrim: rgb(4 20 14 / 0.62);
+  /* the wordmark: gold letters with a red outline and an ink drop */
+  --outline-red:
+    0.028em 0.028em 0 var(--color-red-dk), -0.028em 0.028em 0 var(--color-red-dk), 0.028em -0.028em 0 var(--color-red-dk),
+    -0.028em -0.028em 0 var(--color-red-dk), 0 0.04em 0 var(--color-red-dk);
+  color-scheme: light;
+  }
+}
+
+/* ===================== Classic ===================== */
+
+@layer base {
+  :root:not([data-theme="molok"]) {
+  &,
   body {
     /* the title's sunburst is wider than the page; never let it scroll sideways */
     overflow-x: clip;
   }
-  html {
+  & {
     background: var(--color-night);
     color: var(--color-milk);
     -webkit-tap-highlight-color: transparent;
@@ -172,11 +260,14 @@
     background: var(--color-mango);
     color: var(--color-ink);
   }
+
+  }
 }
 
 @layer components {
+  :root:not([data-theme="molok"]) {
   /* Poster lettering. Lalezar sits tall, so it needs room above and below. */
-  .display {
+  :is(.display, .c-display) {
     font-family: var(--font-display);
     font-weight: 400;
     line-height: 1.12;
@@ -200,7 +291,7 @@
   }
 
   /* Buzzer buttons: a solid face on a darker lip that sinks when pressed. */
-  .btn {
+  :is(.btn, .c-btn) {
     --face: var(--color-milk);
     --lip: var(--color-milk-deep);
     --text: var(--color-ink);
@@ -224,14 +315,14 @@
       box-shadow 0.07s ease-out,
       filter 0.15s;
   }
-  .btn:hover:not(:disabled) {
+  :is(.btn, .c-btn):hover:not(:disabled) {
     filter: brightness(1.06);
   }
-  .btn:active:not(:disabled) {
+  :is(.btn, .c-btn):active:not(:disabled) {
     transform: translateY(4px);
     box-shadow: 0 1px 0 var(--lip);
   }
-  .btn:disabled {
+  :is(.btn, .c-btn):disabled {
     opacity: 0.45;
   }
   .btn-mango {
@@ -469,7 +560,7 @@
   }
 
   /* Choice chips (topics, round counts) and choice cards (decks). */
-  .chip {
+  :is(.chip, .c-chip) {
     display: inline-flex;
     align-items: center;
     min-height: 2.6rem;
@@ -484,13 +575,13 @@
       background 0.15s,
       color 0.15s;
   }
-  .chip[aria-pressed="true"],
-  .chip[aria-checked="true"] {
+  :is(.chip, .c-chip)[aria-pressed="true"],
+  :is(.chip, .c-chip)[aria-checked="true"] {
     background: var(--color-mango);
     color: var(--color-ink);
     box-shadow: none;
   }
-  .chip:disabled {
+  :is(.chip, .c-chip):disabled {
     opacity: 0.6;
   }
   .choice {
@@ -899,7 +990,7 @@
     margin-inline: auto;
     direction: ltr;
   }
-  .key {
+  :is(.key, .c-key) {
     min-height: 2.75rem;
     padding: 0;
     font-family: var(--font-display);
@@ -907,7 +998,7 @@
     font-size: 1.45rem;
     box-shadow: 0 3px 0 var(--lip);
   }
-  .key:active:not(:disabled) {
+  :is(.key, .c-key):active:not(:disabled) {
     transform: translateY(2px);
     box-shadow: 0 1px 0 var(--lip);
   }
@@ -1137,8 +1228,11 @@
     border-radius: 2px;
     animation: confetti-fall var(--dur, 3s) linear var(--delay, 0s) both;
   }
+
+  }
 }
 
+:root:not([data-theme="molok"]) {
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -1160,7 +1254,6 @@
   }
 }
 
-/* The two ways to play, chosen on the home page's mango ticket. */
 .format {
   display: flex;
   align-items: center;
@@ -1175,8 +1268,1301 @@
     background 0.15s,
     color 0.15s;
 }
+
 .format[aria-checked="true"] {
   background: var(--color-ink);
   color: var(--color-milk);
   box-shadow: none;
+}
+}
+
+/* ===================== Molok ===================== */
+
+@layer base {
+  :root[data-theme="molok"] {
+  &,
+  body {
+    /* nothing on the table is wider than the page; never let it scroll sideways */
+    overflow-x: clip;
+  }
+  & {
+    background: var(--color-felt-dk);
+    color: var(--color-on-table);
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* No visible scroll bars; everything still scrolls. */
+  &, & * {
+    scrollbar-width: none;
+  }
+  &::-webkit-scrollbar , & ::-webkit-scrollbar {
+    display: none;
+  }
+  /* The table: green felt, a light from above, and a faint gold eight-pointed star. */
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-felt);
+    background-image:
+      radial-gradient(120% 60% at 50% 0%, var(--color-felt-hi) 0%, transparent 65%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23F4B81C' stroke-opacity='.11' stroke-width='1.3'%3E%3Crect x='20' y='20' width='24' height='24'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3Cpath d='M0 0l10 10M64 0L54 10M0 64l10-10M64 64L54 54'/%3E%3C/g%3E%3C/svg%3E");
+    color: var(--color-on-table);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  /* Arabic letters need more room between lines than Latin ones, or the dots of one line crowd the next. */
+  &[lang="ar"] body {
+    line-height: 1.7;
+  }
+  main {
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  button,
+  a,
+  input {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  }
+}
+
+@layer components {
+  :root[data-theme="molok"] {
+  /* Rakkas: the wordmark, headings, a question, stamps and big moments. */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 0;
+  }
+  &[lang="ar"] .display {
+    line-height: 1.3;
+  }
+  /* A button label that runs to two lines keeps its lines apart. */
+  &[lang="ar"] :is(.btn, .m-btn) {
+    line-height: 1.4;
+  }
+
+  /* ---- the wordmark and its ribbon ---- */
+
+  .wordmark {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1;
+  }
+  .wm-ar {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(64px, 15vw, 104px);
+    line-height: 1;
+    color: var(--color-gold);
+    text-shadow:
+      var(--outline-red),
+      0 0.09em 0 var(--color-ink);
+  }
+  /* The small wordmark in the top bar. */
+  .brand {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1;
+    color: var(--color-gold);
+    text-shadow:
+      var(--outline-red),
+      0 0.12em 0 var(--color-ink);
+  }
+  .ribbon {
+    display: inline-block;
+    background: var(--color-red);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    font-weight: 800;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1;
+    padding: 7px 22px 7px 24px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 9px) 50%, 100% 100%, 0 100%, 9px 50%);
+    box-shadow:
+      inset 0 2px 0 var(--color-red-dk),
+      inset 0 -2px 0 var(--color-red-dk);
+  }
+  /* Arabic letters must stay joined: never letter-space or upper-case Arabic. */
+  &[lang="ar"] .ribbon {
+    letter-spacing: 0;
+    text-transform: none;
+    font-size: 14px;
+  }
+
+  /* ---- paper ---- */
+
+  /* A card laid on the felt: anything you read sits on one. */
+  .panel {
+    position: relative;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-lg);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-lg);
+  }
+  .panel h2 {
+    color: var(--color-red);
+  }
+  /* A panel's heading ends in a small gold diamond. */
+  .panel h2.display::after {
+    content: "";
+    display: inline-block;
+    width: 0.42em;
+    height: 0.42em;
+    margin-inline-start: 0.35em;
+    background: var(--color-gold);
+    transform: rotate(45deg);
+    vertical-align: 0.18em;
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+  }
+  /* A perforated tear across a panel, with notches cut out of its edges. */
+  .tear {
+    position: relative;
+    border-top: 2px dashed var(--ink-soft);
+    margin: 14px -16px 0;
+    padding: 14px 16px 0;
+  }
+  .tear::before,
+  .tear::after {
+    content: "";
+    position: absolute;
+    top: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: var(--color-felt);
+    border: 2px solid var(--color-ink);
+  }
+  .tear::before {
+    inset-inline-start: -12px;
+  }
+  .tear::after {
+    inset-inline-end: -12px;
+  }
+  /* A quieter box on paper. */
+  .inset {
+    background: var(--color-paper-2);
+    border: 1.5px solid var(--color-ink);
+    border-radius: var(--radius-md);
+  }
+  /* A dialog: rises from the bottom on phones, sits centred from 640px up. */
+  .scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow-y: auto;
+    background: var(--scrim);
+    padding: 16px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  }
+  @media (min-width: 640px) {
+    .scrim {
+      align-items: center;
+    }
+  }
+
+  /* ---- buttons: paper with an ink outline, pressed down 2px ---- */
+
+  :is(.btn, .m-btn) {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 42px;
+    padding: 6px 16px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: 15px;
+    line-height: 1.2;
+    text-align: center;
+    box-shadow: 0 3px 0 var(--color-ink);
+    transition:
+      transform 0.06s ease,
+      box-shadow 0.06s ease,
+      background-color 0.15s ease;
+  }
+  :is(.btn, .m-btn):hover:not(:disabled) {
+    background-color: var(--color-paper-hi);
+  }
+  :is(.btn, .m-btn):active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--color-ink);
+  }
+  :is(.btn, .m-btn):disabled {
+    opacity: 0.5;
+  }
+  /* The one main action on a screen. */
+  :is(.btn, .m-btn).primary {
+    background: linear-gradient(180deg, var(--color-red-hi) 0%, var(--color-red) 100%);
+    color: var(--color-cream);
+  }
+  :is(.btn, .m-btn).primary:hover:not(:disabled) {
+    background: var(--color-red-hi);
+  }
+  /* A second "go" action. */
+  :is(.btn, .m-btn).teal {
+    background: linear-gradient(180deg, var(--color-cash-line) 0%, var(--color-cash) 100%);
+    color: var(--color-cream);
+  }
+  :is(.btn, .m-btn).teal:hover:not(:disabled) {
+    background: var(--color-cash-line);
+  }
+  :is(.btn, .m-btn).ghost {
+    background: var(--color-paper-2);
+  }
+  :is(.btn, .m-btn).danger {
+    color: var(--color-red-dk);
+  }
+  :is(.btn, .m-btn).sm {
+    min-height: 34px;
+    padding: 2px 12px;
+    font-size: 13px;
+    border-radius: var(--radius-sm);
+  }
+  :is(.btn, .m-btn).big {
+    min-height: 50px;
+    padding-inline: 28px;
+    font-size: 18px;
+  }
+  /* A round paper button for an icon. */
+  .icon-btn {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: 2px solid var(--color-ink);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-sm);
+    transition:
+      transform 0.06s ease,
+      box-shadow 0.06s ease,
+      background-color 0.15s ease;
+  }
+  .icon-btn:hover {
+    background: var(--color-paper-hi);
+  }
+  .icon-btn:active {
+    transform: translateY(2px);
+    box-shadow: none;
+  }
+
+  /* ---- fields and choices ---- */
+
+  .field {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-input);
+    color: var(--color-ink);
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .field::placeholder {
+    color: var(--color-ink-2);
+    opacity: 0.6;
+  }
+  /* A room code is Latin: upper case, spaced, left to right, centred. */
+  .field.code {
+    font-weight: 800;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    direction: ltr;
+    text-align: center;
+  }
+  /* A segmented choice for a small set: rounds, seconds, teams, languages. */
+  .seg {
+    display: inline-flex;
+    max-width: 100%;
+    border: 2px solid var(--color-ink);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 0 var(--color-ink);
+  }
+  .segb {
+    appearance: none;
+    min-height: 40px;
+    padding: 4px 18px;
+    border: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font: inherit;
+    font-weight: 800;
+  }
+  .segb + .segb {
+    border-inline-start: 2px solid var(--color-ink);
+  }
+  .segb[aria-checked="true"] {
+    background: var(--color-red);
+    color: var(--color-cream);
+  }
+  .segb:focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: -3px;
+  }
+  /* A chip to switch on or off, for longer lists (topics, ways of asking): paper, gold when chosen. */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 38px;
+    padding: 4px 14px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-checked="true"] {
+    background: var(--color-gold);
+  }
+  .chip:disabled {
+    opacity: 0.6;
+  }
+  /* An option card: a choice with a title and a line under it; the chosen one gold. */
+  .choice,
+  .format {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    text-align: start;
+    box-shadow: 0 3px 0 var(--color-ink);
+  }
+  .choice[aria-checked="true"],
+  .format[aria-checked="true"] {
+    background: var(--color-gold);
+    box-shadow: var(--shadow-md);
+  }
+  .choice:disabled {
+    opacity: 0.6;
+  }
+  /* A switch row (twists and help tools in the lobby). */
+  .switch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 8px 12px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    text-align: start;
+  }
+  .switch-knob {
+    flex: none;
+    position: relative;
+    width: 44px;
+    height: 26px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper-3);
+    transition: background 0.15s;
+  }
+  .switch-knob::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    inset-inline-start: 2px;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper-hi);
+    transition: inset-inline-start 0.15s;
+  }
+  .switch[aria-checked="true"] .switch-knob {
+    background: var(--color-gold);
+  }
+  .switch[aria-checked="true"] .switch-knob::after {
+    inset-inline-start: 20px;
+  }
+  .switch:disabled {
+    opacity: 0.6;
+  }
+
+  /* ---- tags ---- */
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 1px 9px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-ink-2);
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+  .pill.gold {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+  .pill.red {
+    background: var(--color-red);
+    color: var(--color-cream);
+  }
+  .pill.ink {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .pill.cash {
+    background: var(--color-cash);
+    color: var(--color-cream);
+  }
+  /* The room code on paper. */
+  .codechip {
+    padding: 3px 9px 3px 13px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-sm);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-weight: 800;
+    letter-spacing: 0.25em;
+    direction: ltr;
+    box-shadow: 0 3px 0 var(--color-ink);
+  }
+  /* A room code as the main thing on a panel. */
+  .bigcode {
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: var(--color-red);
+    line-height: 1;
+    direction: ltr;
+    text-shadow: 0 3px 0 var(--ink-soft);
+  }
+
+  /* ---- the help tools: one row above the answers, each with how many are left ---- */
+
+  .helpbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .help {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 40px;
+    min-width: 46px;
+    padding: 0 12px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-weight: 800;
+    box-shadow: 0 3px 0 var(--color-ink);
+    transition:
+      transform 0.06s ease,
+      box-shadow 0.06s ease;
+  }
+  .help-face {
+    font-family: var(--font-display);
+    font-size: 18px;
+    line-height: 1;
+  }
+  .help-name {
+    font-size: 13px;
+  }
+  .help-left {
+    position: absolute;
+    top: -8px;
+    inset-inline-end: -6px;
+    display: grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 4px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 11px;
+    font-weight: 800;
+  }
+  .help[data-left="0"] .help-left {
+    background: var(--color-paper-3);
+    color: var(--color-ink-2);
+  }
+  /* In play on this question: gold. */
+  .help[aria-pressed="true"] {
+    background: var(--color-gold);
+  }
+  .help:disabled:not([aria-pressed="true"]) {
+    opacity: 0.45;
+  }
+  .help:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--color-ink);
+  }
+  /* Four help tools and the reactions share one row on a phone: the names show where there is room. */
+  @media (max-width: 459px) {
+    .help-name {
+      display: none;
+    }
+  }
+  /* A help tool's face beside its name in the lobby, as it looks in the game. */
+  .help-badge {
+    display: grid;
+    flex: none;
+    place-items: center;
+    min-width: 46px;
+    height: 36px;
+    padding: 0 10px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 17px;
+  }
+  /* A peek's count: a small tag on the corner of an option. */
+  .peek-count {
+    position: absolute;
+    top: -9px;
+    inset-inline-start: 10px;
+    padding: 0 7px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-gold);
+    color: var(--color-ink);
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 18px;
+    white-space: nowrap;
+  }
+
+  /* ---- the question card: a printed card on the table ---- */
+
+  .qcard {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-lg);
+    /* Faint rays from the top, and plain paper where the question sits so the words stand clear. */
+    background:
+      radial-gradient(75% 50% at 50% 58%, var(--color-paper) 35%, transparent 100%),
+      repeating-conic-gradient(from 0deg at 50% -12%, rgb(246 208 98 / 0.16) 0 6deg, transparent 6deg 12deg),
+      var(--color-paper);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-lg);
+  }
+  .qcard-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 52px;
+    padding: 8px 10px 0;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .pips {
+    display: inline-flex;
+    gap: 3px;
+  }
+  .pips i {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--color-paper-3);
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+  }
+  .pips i.on {
+    background: var(--color-red);
+  }
+  .qcard-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 6px 16px 14px;
+    text-align: center;
+  }
+  .qask {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-ink-2);
+  }
+  /* The question itself is read, not glanced at: Alexandria, bold, with room between the lines. Rakkas stays for short titles. */
+  .qtext {
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: clamp(1.4rem, 3.6vmin + 0.8rem, 2.7rem);
+    line-height: 1.4;
+    color: var(--color-ink);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  &[lang="ar"] .qtext {
+    line-height: 1.6;
+  }
+  .qtext-long {
+    font-size: clamp(1.2rem, 2.6vmin + 0.75rem, 2.1rem);
+  }
+  .qtext-small {
+    font-size: clamp(1.05rem, 1.8vmin + 0.68rem, 1.6rem);
+  }
+
+  /* The countdown: a paper dial whose gold ring empties, red in the last three seconds. */
+  .clock {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 22px;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    background:
+      radial-gradient(closest-side, var(--color-paper-hi) 72%, transparent 74%),
+      conic-gradient(var(--color-gold) calc(var(--left, 1) * 360deg), var(--color-paper-3) 0);
+    box-shadow: var(--shadow-sm);
+  }
+  .clock-urgent {
+    color: var(--color-red-dk);
+    animation: urgent 0.6s ease-in-out infinite;
+    background:
+      radial-gradient(closest-side, var(--color-paper-hi) 72%, transparent 74%),
+      conic-gradient(var(--color-red) calc(var(--left, 1) * 360deg), var(--color-paper-3) 0);
+  }
+  .clock-frozen {
+    opacity: 0.6;
+    animation: none;
+  }
+
+  /* Picture rounds: the photo starts zoomed in or blurred and clears with the clock. */
+  .pic {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    max-width: 30rem;
+    overflow: hidden;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-ink);
+  }
+  .pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 22%;
+  }
+  .pic-whole {
+    background: var(--color-paper-hi);
+  }
+  .pic-whole img {
+    object-fit: contain;
+    object-position: 50% 50%;
+    padding: 5%;
+  }
+  .qcard-body > * {
+    animation: rise 0.35s ease-out backwards;
+  }
+  /* backwards, not both: a kept transform would cancel the press-down on the buttons */
+  .opts > .opt {
+    animation: pop 0.26s cubic-bezier(0.2, 1.4, 0.4, 1) backwards;
+  }
+  .opts > .opt:nth-child(2) {
+    animation-delay: 50ms;
+  }
+  .opts > .opt:nth-child(3) {
+    animation-delay: 100ms;
+  }
+  .opts > .opt:nth-child(4) {
+    animation-delay: 150ms;
+  }
+  .fx-zoom {
+    transform-origin: 50% 30%;
+    animation: fx-zoom var(--dur, 20s) cubic-bezier(0.5, 0, 0.9, 0.6) var(--skip, 0s) both;
+  }
+  .fx-blur {
+    animation: fx-blur var(--dur, 20s) cubic-bezier(0.4, 0, 0.9, 0.7) var(--skip, 0s) both;
+  }
+  .fx-frozen {
+    animation-play-state: paused;
+  }
+
+  /* The show round's word, name or category: a heading on paper. */
+  .say-big {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 9vmin + 0.5rem, 4.6rem);
+    line-height: 1.2;
+    color: var(--color-red);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .emoji-line {
+    font-size: clamp(2.8rem, 13vmin, 6.5rem);
+    line-height: 1.25;
+    letter-spacing: 0.06em;
+    direction: ltr;
+  }
+
+  .clues {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    max-width: 36rem;
+  }
+  .clue {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 12px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper-2);
+    font-size: clamp(0.92rem, 1.2vmin + 0.65rem, 1.25rem);
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: start;
+    animation: var(--animate-rise);
+  }
+  &[lang="ar"] .clue {
+    line-height: 1.6;
+  }
+  .clue-num {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background: var(--color-gold);
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 15px;
+    line-height: 1;
+  }
+  /* A buzzer question appearing a word at a time: each word keeps its place until it shows. */
+  .rd-word {
+    transition: opacity 0.2s ease-out;
+  }
+  .rd-word[data-on="false"] {
+    opacity: 0;
+  }
+  .clue-wait {
+    opacity: 0.4;
+    animation: none;
+  }
+  .clue-wait .clue-num {
+    background: var(--color-paper-3);
+  }
+
+  /* The right answer, once it may be shown: a green band, cream letters. */
+  .answer-band {
+    margin: 0 10px 10px;
+    padding: 6px 14px 8px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-cash);
+    color: var(--color-cream);
+    box-shadow: inset 0 0 0 2px var(--color-cash-line);
+    text-align: center;
+    animation: var(--animate-rise);
+  }
+  .answer-band small {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .answer-band b {
+    display: block;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: clamp(1.2rem, 1.8vmin + 0.85rem, 2rem);
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+  .answer-note {
+    margin-top: 2px;
+    font-size: 13px;
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+  .ranked {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    max-width: 30rem;
+    margin-inline: auto;
+  }
+  .ranked li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 12px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper-2);
+    font-weight: 700;
+    text-align: start;
+  }
+
+  /* ---- the answer dock: one fixed place for the controls, under the card ---- */
+
+  .dock {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    min-height: 8.6rem;
+  }
+  /* A line on the felt: cream. */
+  .dock-note {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    text-wrap: balance;
+    color: var(--color-on-table);
+  }
+  .opts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px 9px;
+  }
+  /* An answer: a paper button. Chosen gold, right green, wrong red. */
+  .opt {
+    position: relative;
+    min-width: 0;
+    min-height: 58px;
+    padding: 6px 10px;
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  &[lang="ar"] .opt {
+    line-height: 1.5;
+  }
+  .opt-long {
+    font-size: 14px;
+  }
+  :is(.btn, .m-btn).opt-mine {
+    background: var(--color-gold);
+  }
+  :is(.btn, .m-btn).opt-right {
+    background: var(--color-cash);
+    color: var(--color-cream);
+  }
+  :is(.btn, .m-btn).opt-wrong {
+    background: var(--color-red);
+    color: var(--color-cream);
+  }
+  .opt.opt-dim:disabled {
+    opacity: 0.45;
+  }
+  .opt.opt-keep:disabled {
+    opacity: 1;
+  }
+  .opt-gone {
+    text-decoration: line-through;
+  }
+  .opt-picks {
+    position: absolute;
+    top: -9px;
+    inset-inline-end: 6px;
+    display: flex;
+    gap: 1px;
+  }
+  .opt-picks .avatar {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+  }
+  /* The buzzer: the screen's one big red action. */
+  .buzzer {
+    align-self: center;
+    display: grid;
+    place-items: center;
+    width: min(46vw, 9.2rem);
+    aspect-ratio: 1;
+    border: 3px solid var(--color-ink);
+    border-radius: 999px;
+    background: radial-gradient(circle at 50% 32%, var(--color-red-hi), var(--color-red) 64%);
+    color: var(--color-cream);
+    font-family: var(--font-display);
+    font-size: 2.3rem;
+    line-height: 1;
+    box-shadow:
+      0 8px 0 var(--color-ink),
+      0 0 0 8px rgb(244 184 28 / 0.22);
+    margin-bottom: 8px;
+    transition:
+      transform 0.06s ease-out,
+      box-shadow 0.06s ease-out;
+  }
+  .buzzer:active:not(:disabled) {
+    transform: translateY(6px);
+    box-shadow:
+      0 2px 0 var(--color-ink),
+      0 0 0 8px rgb(244 184 28 / 0.3);
+  }
+  .buzzer:disabled {
+    background: var(--color-paper-3);
+    color: var(--color-ink-2);
+    font-size: 1.6rem;
+  }
+  .keypad {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    max-width: 24rem;
+    margin-inline: auto;
+    direction: ltr;
+  }
+  :is(.key, .m-key) {
+    min-height: 44px;
+    padding: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 23px;
+  }
+  .num-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 24rem;
+    min-height: 48px;
+    margin-inline: auto;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-input);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 30px;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    max-width: 30rem;
+    margin-inline: auto;
+  }
+  .order-item {
+    justify-content: flex-start;
+    min-height: 44px;
+    padding: 4px 10px;
+    text-align: start;
+  }
+  .order-rank {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+    font-family: var(--font-display);
+    line-height: 1;
+  }
+  :is(.btn, .m-btn).order-item[aria-pressed="true"] {
+    background: var(--color-gold);
+  }
+  .order-item[aria-pressed="true"] .order-rank {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  /* Between questions: the round card, the category pick, the bet, the standings. A centre piece on a sunburst. */
+  .interlude {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 100%;
+    min-height: 0;
+    padding: 16px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    color: var(--color-ink);
+    background: repeating-conic-gradient(from 0deg at 50% 50%, var(--ray-a) 0deg 6deg, var(--ray-b) 6deg 12deg);
+    box-shadow: var(--shadow-lg);
+    animation: var(--animate-rise);
+  }
+  .interlude-icon {
+    font-size: clamp(3.4rem, 16vmin, 7rem);
+    line-height: 1.1;
+  }
+  /* A heading on the sunburst: red Rakkas with an ink drop. */
+  .interlude .display {
+    color: var(--color-red);
+  }
+
+  /* The verdict: a rubber stamp in the verdict's colour, landing from 2.6 times its size. */
+  .stamp {
+    --tilt: -12deg;
+    position: absolute;
+    z-index: 4;
+    top: 3.7rem;
+    left: 50%;
+    translate: -50% 0;
+    padding: 3px 18px 6px;
+    border: 3px solid currentColor;
+    border-radius: 10px;
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 9vmin, 4.2rem);
+    line-height: 1.2;
+    white-space: nowrap;
+    background: rgb(255 251 234 / 0.95);
+    box-shadow: 0 4px 0 rgb(0 0 0 / 0.25);
+    animation: var(--animate-stamp);
+    pointer-events: none;
+  }
+  .stamp-right {
+    color: var(--color-cash);
+  }
+  .stamp-wrong {
+    color: var(--color-red);
+    --tilt: 8deg;
+  }
+
+  /* ---- players ---- */
+
+  .player-chip {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex: none;
+    padding: 3px 11px 3px 4px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  [dir="rtl"] .player-chip {
+    padding: 3px 4px 3px 11px;
+  }
+  /* Whose turn it is, or you: gold. */
+  .player-chip-turn {
+    background: var(--color-gold);
+    box-shadow: var(--shadow-sm);
+  }
+  .player-chip-out {
+    opacity: 0.5;
+  }
+  /* A player's colour as a dot with an ink ring. */
+  .avatar {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: var(--c, var(--color-gold));
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+    color: var(--color-cream);
+    font-family: var(--font-display);
+    font-size: 15px;
+    line-height: 1;
+    text-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
+  }
+  .avatar-lg {
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
+  /* A row of the standings: paper; first place gold. */
+  .standing {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 12px;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .standing-top {
+    background: var(--color-gold);
+    box-shadow: var(--shadow-sm);
+  }
+  .standing-you {
+    box-shadow: inset 0 0 0 2px var(--color-red);
+  }
+  .rank {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    box-shadow: 0 0 0 1.5px var(--color-ink);
+    font-weight: 800;
+    font-size: 14px;
+    line-height: 1;
+  }
+  .standing-top .rank {
+    background: var(--color-paper-hi);
+  }
+
+  /* Reactions: a paper tray of buttons, and reactions rising over the screen. */
+  .tray {
+    border: 2px solid var(--color-ink);
+    border-radius: 14px;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    box-shadow: 0 6px 0 rgb(0 0 0 / 0.3);
+  }
+  .rbtn {
+    min-width: 44px;
+    min-height: 42px;
+    border: 2px solid var(--color-ink);
+    border-radius: 10px;
+    background: var(--color-input);
+    color: var(--color-ink);
+    font-size: 22px;
+    line-height: 1;
+    box-shadow: var(--shadow-sm);
+  }
+  .rbtn:active {
+    transform: translateY(2px);
+    box-shadow: none;
+  }
+  .reaction {
+    position: fixed;
+    z-index: 40;
+    bottom: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    font-weight: 800;
+    animation: var(--animate-float);
+    pointer-events: none;
+  }
+  .reaction small {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 1px 8px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 999px;
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  .confetti {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .confetti i {
+    position: absolute;
+    top: 0;
+    width: 0.6rem;
+    height: 1rem;
+    border-radius: 2px;
+    animation: confetti-fall var(--dur, 3s) linear var(--delay, 0s) both;
+  }
+
+  }
+}
+
+:root[data-theme="molok"] {
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reaction {
+    animation-duration: 2.6s !important;
+  }
+  .fx-zoom,
+  .fx-blur {
+    animation-duration: var(--dur, 20s) !important;
+    animation-delay: var(--skip, 0s) !important;
+  }
+  .confetti {
+    display: none;
+  }
+}
 }

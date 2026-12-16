@@ -130,7 +130,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
     const clues = sol?.clues ?? q.clues;
     body = (
       <>
-        <h2 className="qtext text-mango">{t.whoTitle}</h2>
+        <h2 className="qtext molok:text-red classic:text-mango">{t.whoTitle}</h2>
         <ol className="clues" {...qattrs}>
           {Array.from({ length: q.clueCount }, (_, i) => (
             <li key={i} className={`clue ${i < clues.length ? "" : "clue-wait"}`}>
@@ -154,7 +154,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
             <li key={seat}>
               <span className="clue-num">{rank + 1}</span>
               <span className="min-w-0 flex-1">{sayQ(q.items?.[seat])}</span>
-              <span className="display text-xl whitespace-nowrap text-mint">{localValue(sol.values?.[seat] ?? "", ql)}</span>
+              <span className="display text-xl whitespace-nowrap molok:text-cash-text classic:text-mint">{localValue(sol.values?.[seat] ?? "", ql)}</span>
             </li>
           ))}
         </ol>
@@ -176,13 +176,13 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
         <h2 className={`qtext ${q.type === "pic" || q.type === "emoji" ? "qtext-small" : size}`} {...qattrs}>
           {parts.map((part, i) => (
             <span key={i}>
-              {i > 0 && (sol ? <span className="text-mint"> {sayQ(sol.text)} </span> : <span className="text-mango"> ــــــ </span>)}
+              {i > 0 && (sol ? <span className="molok:text-cash-text classic:text-mint"> {sayQ(sol.text)} </span> : <span className="molok:text-red classic:text-mango"> ــــــ </span>)}
               <Words text={part} first={firsts[i]} shown={shown} />
             </span>
           ))}
         </h2>
         {q.type === "num" && q.unit && !sol && (
-          <p className="tag" {...qattrs}>
+          <p className="pill tag" {...qattrs}>
             {sayQ(q.unit)}
           </p>
         )}
@@ -208,10 +208,10 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
             <i key={n} className={n <= q.d ? "on" : ""} />
           ))}
         </span>
-        {q.wager && <span className="tag tag-ink">{t.lastQuestion}</span>}
+        {q.wager && <span className="pill tag red tag-ink">{t.lastQuestion}</span>}
         <span className="flex-1" />
         {!sol && (
-          <span className="tag tag-mango tabular-nums" dir="ltr">
+          <span className="pill tag gold tag-mango tabular-nums" dir="ltr">
             {q.points}
           </span>
         )}
@@ -221,7 +221,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
       <div className="qcard-body">{body}</div>
 
       {banner && (
-        <p className="tag tag-ink absolute start-1/2 top-14 z-[3] max-w-[90%] -translate-x-1/2 rtl:translate-x-1/2" role="status">
+        <p className="pill tag ink tag-ink absolute start-1/2 top-14 z-[3] max-w-[90%] -translate-x-1/2 molok:!text-sm rtl:translate-x-1/2" role="status">
           <span className="truncate">{banner}</span>
         </p>
       )}

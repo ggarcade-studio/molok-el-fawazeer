@@ -52,21 +52,24 @@ export function Home() {
 
       <div className="grid flex-1 items-center gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-12">
         <section className="rays py-4 lg:py-10">
-          <h1 className={`display flex flex-col leading-[0.95] ${lang === "ar" ? "text-[clamp(4.2rem,20vw,10rem)]" : "text-[clamp(3.4rem,15vw,8rem)]"}`} aria-label={t.title}>
-            <span className="text-milk">{t.heroTop}</span>
-            <span className="flex items-baseline gap-[0.12em] text-mango">
+          <h1
+            className={`wordmark c-display classic:flex classic:flex-col classic:leading-[0.95] ${lang === "ar" ? "classic:text-[clamp(4.2rem,20vw,10rem)]" : "classic:text-[clamp(3.4rem,15vw,8rem)]"}`}
+            aria-label={t.title}
+          >
+            <span className="wm-ar classic:text-milk">{t.heroTop}</span>
+            <span className="wm-ar flex items-baseline gap-[0.12em] classic:text-mango">
               {t.heroBottom}
-              <span className="inline-block rotate-12 text-[0.7em] text-sky" aria-hidden>
+              <span className="inline-block rotate-12 text-[0.7em] classic:text-sky" aria-hidden>
                 {lang === "ar" ? "؟" : "?"}
               </span>
             </span>
           </h1>
-          <p className="display mt-6 text-2xl text-milk sm:text-3xl">{t.heroLine}</p>
-          <p className="mt-3 max-w-[52ch] opacity-80">{t.heroIntro}</p>
+          <p className="ribbon c-display classic:mt-6 classic:text-2xl classic:text-milk molok:mt-5 classic:sm:text-3xl">{t.heroLine}</p>
+          <p className="molok:mt-4 classic:mt-3 max-w-[52ch] molok:text-base molok:font-semibold molok:text-on-table classic:opacity-80">{t.heroIntro}</p>
         </section>
 
         <section className="flex flex-col gap-4" aria-label={t.tagline}>
-          <div className="ticket ticket-mango">
+          <div className="panel ticket ticket-mango">
             {/* The format is chosen here, before the room exists. */}
             <h2 className="display text-3xl">{t.formatTitle}</h2>
             <div className="mt-3 grid gap-2" role="radiogroup" aria-label={t.formatTitle}>
@@ -93,22 +96,22 @@ export function Home() {
                 </button>
               ))}
             </div>
-            <button type="button" className="btn btn-ink btn-big mt-4 w-full" disabled={creating} onClick={createRoom}>
+            <button type="button" className="btn primary btn-ink big btn-big mt-4 w-full" disabled={creating} onClick={createRoom}>
               {creating ? t.creating : t.createRoom}
             </button>
             {failed && (
-              <p className="mt-3 font-bold" role="alert">
+              <p className="mt-3 font-bold molok:text-red-dk" role="alert">
                 {t.createFailed}
               </p>
             )}
-            <form className="ticket-tear" onSubmit={joinRoom}>
+            <form className="tear ticket-tear" onSubmit={joinRoom}>
               <label htmlFor="room-code" className="mb-2 block font-bold">
                 {t.codeLabel}
               </label>
               <div className="flex gap-2">
                 <input
                   id="room-code"
-                  className="field field-on-mango display min-w-0 flex-1 text-center text-2xl tracking-[0.3em] uppercase"
+                  className="field code field-on-mango c-display min-w-0 flex-1 molok:text-xl classic:text-center classic:text-2xl classic:tracking-[0.3em] classic:uppercase"
                   dir="ltr"
                   value={code}
                   maxLength={4}
@@ -129,10 +132,10 @@ export function Home() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <CrewPicker {...crew} />
-            <div className="ticket flex flex-col">
+            <div className="panel ticket flex flex-col">
               <h2 className="display text-3xl">{t.modeParty}</h2>
-              <p className="mt-1 mb-4 flex-1 text-sm opacity-80">{t.modePartyHint}</p>
-              <Link href={`/${lang}/party`} className="btn btn-sky">
+              <p className="mt-1 mb-4 flex-1 text-sm molok:font-semibold molok:text-ink-2 classic:opacity-80">{t.modePartyHint}</p>
+              <Link href={`/${lang}/party`} className="btn teal btn-sky">
                 {t.modePartyGo}
               </Link>
             </div>
@@ -140,10 +143,10 @@ export function Home() {
         </section>
       </div>
 
-      <section className="mt-10 grid gap-8 border-t-2 border-dashed border-milk/15 pt-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-12">
+      <section className="mt-10 grid gap-8 border-t-2 border-dashed molok:border-gold/25 classic:border-milk/15 pt-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-12">
         <div>
-          <h2 className="display mb-3 text-2xl">{t.howTitle}</h2>
-          <ul className="flex flex-col gap-2 text-sm opacity-85">
+          <h2 className="display mb-3 molok:text-3xl molok:text-gold classic:text-2xl">{t.howTitle}</h2>
+          <ul className="flex molok:list-disc flex-col gap-2 molok:ps-5 classic:text-sm molok:text-[15px] molok:font-semibold molok:text-on-table molok:marker:text-gold classic:opacity-85">
             <li>{t.how1}</li>
             <li>{t.how2}</li>
             <li>{t.how3}</li>
@@ -152,7 +155,7 @@ export function Home() {
         </div>
         <SiteQr />
       </section>
-      <p className="mt-6 max-w-[80ch] text-xs opacity-60">{t.credit}</p>
+      <p className="mt-6 max-w-[80ch] text-xs molok:text-table-muted classic:opacity-60">{t.credit}</p>
     </main>
   );
 }
