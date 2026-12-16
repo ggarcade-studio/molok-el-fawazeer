@@ -1,0 +1,1761 @@
+{
+  "pack": "a-music-3",
+  "about": "Modern Egyptian and Arab music: rap and trap, mahraganat, Cairokee, Amr Diab, Tamer Hosny, Mounir, Arab Idol and The Voice, plus a few regional stars and classics.",
+  "questions": [
+    {
+      "id": "a-music-3-001",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "عمرو دياب اتولد في أنهي مدينة؟",
+        "en": "In which city was Amr Diab born?"
+      },
+      "a": {
+        "ar": "بورسعيد",
+        "en": "Port Said"
+      },
+      "x": [
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "السويس",
+          "en": "Suez"
+        },
+        {
+          "ar": "المنصورة",
+          "en": "Mansoura"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "11 October 1961",
+            "Port Said"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-002",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب ألبومات عمرو دياب دي من الأقدم للأحدث.",
+        "en": "Put these Amr Diab albums in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "نور العين",
+          "en": "Nour El Ain",
+          "v": "1996"
+        },
+        {
+          "ar": "كمّل كلامك",
+          "en": "Kammel Kalamak",
+          "v": "2005"
+        },
+        {
+          "ar": "وياه",
+          "en": "Wayah",
+          "v": "2009"
+        },
+        {
+          "ar": "شُفت الأيام",
+          "en": "Shoft El Ayam",
+          "v": "2014"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Nour El Ain",
+            "1996"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Kammel Kalamak",
+            "2005"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Wayah",
+            "2009"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Shoft El Ayam",
+            "October 2014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-003",
+      "cat": "a-music",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "ألبوم عمرو دياب «شُفت الأيام» وصل للمركز الأول في قايمة بيلبورد لألبومات الموسيقى العالمية.",
+        "en": "Amr Diab's album \"Shoft El Ayam\" reached No. 1 on Billboard's World Albums chart."
+      },
+      "a": true,
+      "note": {
+        "ar": "كان أول مصري وأول شرق أوسطي يعمل كده.",
+        "en": "He was the first Egyptian and Middle Eastern performer to do so."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Shoft El Ayam",
+            "no 1 on the Billboard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-004",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "تامر حسني جمهوره بيلقّبه بإيه؟",
+        "en": "What nickname do Tamer Hosny's fans give him?"
+      },
+      "a": {
+        "ar": "نجم الجيل",
+        "en": "Star of the Generation"
+      },
+      "x": [
+        {
+          "ar": "الهضبة",
+          "en": "The Plateau"
+        },
+        {
+          "ar": "الكينج",
+          "en": "The King"
+        },
+        {
+          "ar": "قيصر الأغنية العربية",
+          "en": "Caesar of Arabic Song"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tamer Hosny",
+          "ev": [
+            "given the nickname",
+            "Star of the Generation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-005",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "تامر حسني غنّى «سي السيد» مع أنهي مغني راب أمريكي؟",
+        "en": "Which American rapper joined Tamer Hosny on \"Si El Sayed\"?"
+      },
+      "a": {
+        "ar": "سنوب دوج",
+        "en": "Snoop Dogg"
+      },
+      "x": [
+        {
+          "ar": "إيمينم",
+          "en": "Eminem"
+        },
+        {
+          "ar": "دريك",
+          "en": "Drake"
+        },
+        {
+          "ar": "لودكريس",
+          "en": "Ludacris"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tamer Hosny",
+          "ev": [
+            "collaboration with Snoop Dogg",
+            "Si El Sayed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-006",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "محمد منير اتولد ونشأ في أنهي محافظة؟",
+        "en": "Mohamed Mounir was born and raised in which governorate?"
+      },
+      "a": {
+        "ar": "أسوان",
+        "en": "Aswan"
+      },
+      "x": [
+        {
+          "ar": "الأقصر",
+          "en": "Luxor"
+        },
+        {
+          "ar": "المنيا",
+          "en": "Minya"
+        },
+        {
+          "ar": "سوهاج",
+          "en": "Sohag"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "Nubian family in Aswan",
+            "early childhood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-007",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "محمد منير درس إيه في جامعة حلوان؟",
+        "en": "What did Mohamed Mounir study at Helwan University?"
+      },
+      "a": {
+        "ar": "التصوير",
+        "en": "Photography"
+      },
+      "x": [
+        {
+          "ar": "الموسيقى",
+          "en": "Music"
+        },
+        {
+          "ar": "الحقوق",
+          "en": "Law"
+        },
+        {
+          "ar": "الهندسة",
+          "en": "Engineering"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "studied photography",
+            "Helwan University"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-008",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "لقب «الكينج» عند محمد منير جاي من أنهي ألبوم ومسرحية؟",
+        "en": "Mohamed Mounir's nickname \"El King\" refers to which album and play?"
+      },
+      "a": {
+        "ar": "الملك هو الملك",
+        "en": "El Malek Howwa El Malek"
+      },
+      "x": [
+        {
+          "ar": "طعم البيوت",
+          "en": "Ta'm El Beyout"
+        },
+        {
+          "ar": "يا أهل العرب وطرب",
+          "en": "Ya Ahl El Arab We Tarab"
+        },
+        {
+          "ar": "علّموني عينيكي",
+          "en": "Alemony Eneeki"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "known by his fans as El King",
+            "El Malek Howwa El Malek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-009",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية ويجز اللي نزلت في مارس 2020 وبقت نشيد فترة الحظر هي إيه؟",
+        "en": "Which Wegz song, released in March 2020, became an anthem of the lockdown?"
+      },
+      "a": {
+        "ar": "دورك جي",
+        "en": "Dorak Gai"
+      },
+      "x": [
+        {
+          "ar": "البخت",
+          "en": "El Bakht"
+        },
+        {
+          "ar": "باظت",
+          "en": "Bazeet"
+        },
+        {
+          "ar": "الغسالة",
+          "en": "El Ghasala"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "11 March 2020",
+            "Wegz released Dorak Gai",
+            "lockdown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-010",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ويجز ومروان بابلو الاتنين من أنهي مدينة؟",
+        "en": "Wegz and Marwan Pablo both come from which city?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
+      "x": [
+        {
+          "ar": "القاهرة",
+          "en": "Cairo"
+        },
+        {
+          "ar": "الجيزة",
+          "en": "Giza"
+        },
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "born on 11 September 1998 in Alexandria",
+            "Al Wardian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marwan Pablo",
+          "ev": [
+            "Egyptian rapper from Alexandria",
+            "trap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-011",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1998 في الإسكندرية، وكبرت في حي الورديان.",
+          "en": "I was born in 1998 in Alexandria and grew up in the Al Wardian district."
+        },
+        {
+          "ar": "سنة 2018 طلّعت أغنية «TNT» وبقيت من رواد التراب في مصر.",
+          "en": "In 2018 I released \"TNT\" and became a pioneer of Egyptian trap."
+        },
+        {
+          "ar": "أغنيتي «دورك جي» بقت نشيد الحظر سنة 2020.",
+          "en": "My song \"Dorak Gai\" became the lockdown anthem in 2020."
+        },
+        {
+          "ar": "اسمي الحقيقي أحمد علي شحات، والاسم الفني ويجز.",
+          "en": "My real name is Ahmed Ali Shahat, and my stage name is Wegz."
+        }
+      ],
+      "a": {
+        "ar": "ويجز",
+        "en": "Wegz"
+      },
+      "x": [
+        {
+          "ar": "مروان بابلو",
+          "en": "Marwan Pablo"
+        },
+        {
+          "ar": "مروان موسى",
+          "en": "Marwan Moussa"
+        },
+        {
+          "ar": "أبيوسف",
+          "en": "Abyusif"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "born on 11 September 1998 in Alexandria",
+            "Al Wardian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "In 2018 he released TNT",
+            "pioneer of the Egyptian trap sound"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "11 March 2020",
+            "Wegz released Dorak Gai"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "born Ahmed Ali Shahat",
+            "Wegz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-012",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مغني الراب ده اتولد في الإسماعيلية ودرس السينما في روما. هو مين؟",
+        "en": "Which rapper was born in Ismailia and studied cinema in Rome?"
+      },
+      "a": {
+        "ar": "مروان موسى",
+        "en": "Marwan Moussa"
+      },
+      "x": [
+        {
+          "ar": "ويجز",
+          "en": "Wegz"
+        },
+        {
+          "ar": "مروان بابلو",
+          "en": "Marwan Pablo"
+        },
+        {
+          "ar": "أبيوسف",
+          "en": "Abyusif"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Marwan Moussa",
+          "ev": [
+            "Marwan Moussa was born in Ismailia",
+            "cinema and directing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-013",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية سانت ليفانت اللي نزلت 2022: «Very Few ___»",
+        "en": "Finish the title of Saint Levant's 2022 song: \"Very Few ___\""
+      },
+      "a": {
+        "ar": "Friends",
+        "en": "Friends"
+      },
+      "x": [
+        {
+          "ar": "Words",
+          "en": "Words"
+        },
+        {
+          "ar": "Nights",
+          "en": "Nights"
+        },
+        {
+          "ar": "Days",
+          "en": "Days"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saint Levant",
+          "ev": [
+            "known for his 2022 song Very Few Friends",
+            "Palestinian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-014",
+      "cat": "a-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كايروكي طلّعت أول ألبوم ليها «مطلوب زعيم» سنة كام؟",
+        "en": "In which year did Cairokee release their first album, \"Matloob Zaeem\"?"
+      },
+      "a": 2011,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "first album Matloob Zaeem",
+            "June 2011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-015",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كايروكي عملت «صوت الحرية» مع هاني عادل من أنهي فرقة؟",
+        "en": "Cairokee made \"Sout El Horeya\" with Hany Adel of which band?"
+      },
+      "a": {
+        "ar": "وسط البلد",
+        "en": "Wust El Balad"
+      },
+      "x": [
+        {
+          "ar": "مسار إجباري",
+          "en": "Massar Egbari"
+        },
+        {
+          "ar": "مشروع ليلى",
+          "en": "Mashrou' Leila"
+        },
+        {
+          "ar": "إسكندرية",
+          "en": "Eskenderella"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Sout El Horeya",
+            "Hany Adel of the band Wust El Balad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-016",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية كايروكي «يا الميدان» رجّعت أنهي مطربة كبيرة بعد غياب 20 سنة؟",
+        "en": "Cairokee's \"Ya El Midan\" brought which veteran singer back after a 20-year break?"
+      },
+      "a": {
+        "ar": "عايدة الأيوبي",
+        "en": "Aida El Ayoubi"
+      },
+      "x": [
+        {
+          "ar": "ميادة الحناوي",
+          "en": "Mayada El Hennawy"
+        },
+        {
+          "ar": "روبي",
+          "en": "Ruby"
+        },
+        {
+          "ar": "أنغام",
+          "en": "Angham"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Ya El Midan",
+            "return of veteran singer Aida El Ayoubi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-017",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المغني الرئيسي في كايروكي؟",
+        "en": "Who is the lead vocalist of Cairokee?"
+      },
+      "a": {
+        "ar": "أمير عيد",
+        "en": "Amir Eid"
+      },
+      "x": [
+        {
+          "ar": "شريف الهواري",
+          "en": "Sherif El Hawary"
+        },
+        {
+          "ar": "تامر هاشم",
+          "en": "Tamer Hashem"
+        },
+        {
+          "ar": "آدم الألفي",
+          "en": "Adam El Alfy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Amir Eid",
+            "lead vocalist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-018",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كايروكي بدأت بفرقة بتغني أغاني إنجليزي.",
+        "en": "Cairokee started out as a band playing songs in English."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "an English band initially called Black Star",
+            "covers of English songs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-019",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «مهرجانات» معناها إيه بالإنجليزي؟",
+        "en": "What does the Arabic word \"mahraganat\" mean in English?"
+      },
+      "a": {
+        "ar": "Festivals",
+        "en": "Festivals"
+      },
+      "x": [
+        {
+          "ar": "Streets",
+          "en": "Streets"
+        },
+        {
+          "ar": "Neighbours",
+          "en": "Neighbours"
+        },
+        {
+          "ar": "Folk ballads",
+          "en": "Folk ballads"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Mahraganat",
+            "festivals",
+            "carnivals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-020",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي غنّى مع عمر كمال أغنية المهرجانات «بنت الجيران»؟",
+        "en": "Who sang the mahraganat hit \"Bent El Geran\" together with Omar Kamal?"
+      },
+      "a": {
+        "ar": "حسن شاكوش",
+        "en": "Hassan Shakoush"
+      },
+      "x": [
+        {
+          "ar": "أوكا",
+          "en": "Oka"
+        },
+        {
+          "ar": "ويجز",
+          "en": "Wegz"
+        },
+        {
+          "ar": "مروان بابلو",
+          "en": "Marwan Pablo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Hassan Shakoush",
+            "Omar Kamal",
+            "Bent El Geran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-021",
+      "cat": "a-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفايزين بـ Arab Idol حسب سنة الفوز، من الأقدم للأحدث.",
+        "en": "Put these Arab Idol winners in order of the year they won, earliest first."
+      },
+      "items": [
+        {
+          "ar": "كارمن سليمان",
+          "en": "Carmen Suleiman",
+          "v": "2012"
+        },
+        {
+          "ar": "محمد عساف",
+          "en": "Mohammed Assaf",
+          "v": "2013"
+        },
+        {
+          "ar": "حازم شريف",
+          "en": "Hazem Shareef",
+          "v": "2014"
+        },
+        {
+          "ar": "يعقوب شاهين",
+          "en": "Yacoub Shaheen",
+          "v": "2017"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Carmen Suleiman from Egypt was crowned the winner of the first season",
+            "March 2012"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Mohammed Assaf from Palestine was crowned the winner of the second season",
+            "June 2013"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Hazem Shareef from Syria was crowned the winner of the third season",
+            "13 December 2014"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Yacoub Shaheen from Palestine was crowned the winner of the fourth season",
+            "25 February 2017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-022",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم «يا طير الطاير» (The Idol) سنة 2015 بيحكي قصة حياة مين؟",
+        "en": "The 2015 film \"The Idol\" tells the life story of which singer?"
+      },
+      "a": {
+        "ar": "محمد عساف",
+        "en": "Mohammed Assaf"
+      },
+      "x": [
+        {
+          "ar": "حازم شريف",
+          "en": "Hazem Shareef"
+        },
+        {
+          "ar": "يعقوب شاهين",
+          "en": "Yacoub Shaheen"
+        },
+        {
+          "ar": "أمير دندن",
+          "en": "Ameer Dandan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Idol (2015 film)",
+          "ev": [
+            "tells the story of the life of Mohammed Assaf",
+            "2013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-023",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج «ذا فويس أحلى صوت» نسخة عربية من أنهي برنامج؟",
+        "en": "\"The Voice Ahla Sawt\" is the Arabic version of which show?"
+      },
+      "a": {
+        "ar": "ذا فويس أوف هولاند",
+        "en": "The Voice of Holland"
+      },
+      "x": [
+        {
+          "ar": "أمريكان أيدول",
+          "en": "American Idol"
+        },
+        {
+          "ar": "إكس فاكتور",
+          "en": "The X Factor"
+        },
+        {
+          "ar": "بريتنز جوت تالنت",
+          "en": "Britain's Got Talent"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Voice: Ahla Sawt",
+          "ev": [
+            "is the Arabic version of Dutch show",
+            "The Voice of Holland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-024",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية سنة 2002 كانت بداية نجاح إليسا الكبير؟",
+        "en": "Which 2002 single was Elissa's big breakthrough?"
+      },
+      "a": {
+        "ar": "عايشالك",
+        "en": "Ayshalak"
+      },
+      "x": [
+        {
+          "ar": "بتغيب بتروح",
+          "en": "Betghib Betrouh"
+        },
+        {
+          "ar": "أخاصمك آه",
+          "en": "Akhasmak Ah"
+        },
+        {
+          "ar": "نور العين",
+          "en": "Nour El Ain"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "breakthrough occurred with her 2002 single Ayshalak",
+            "Elissa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-025",
+      "cat": "a-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مطربة لبنانية لقبها «ملكة الإحساس»؟",
+        "en": "Which Lebanese singer is nicknamed \"the queen of emotions\"?"
+      },
+      "a": {
+        "ar": "إليسا",
+        "en": "Elissa"
+      },
+      "x": [
+        {
+          "ar": "نانسي عجرم",
+          "en": "Nancy Ajram"
+        },
+        {
+          "ar": "هيفاء وهبي",
+          "en": "Haifa Wehbe"
+        },
+        {
+          "ar": "نجوى كرم",
+          "en": "Najwa Karam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "Elissa",
+            "dubbed as the queen of emotions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-026",
+      "cat": "a-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية خالد «عايشة» (Aïcha) سنة 1996 كتبها مين؟",
+        "en": "Who wrote Khaled's 1996 hit \"Aïcha\"?"
+      },
+      "a": {
+        "ar": "جان جاك جولدمان",
+        "en": "Jean-Jacques Goldman"
+      },
+      "x": [
+        {
+          "ar": "جوني هاليداي",
+          "en": "Johnny Hallyday"
+        },
+        {
+          "ar": "شارل أزنافور",
+          "en": "Charles Aznavour"
+        },
+        {
+          "ar": "سيرج جينسبور",
+          "en": "Serge Gainsbourg"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khaled (musician)",
+          "ev": [
+            "Aicha",
+            "written almost entirely in French",
+            "Jean-Jacques Goldman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-027",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المطربة دليدا اتولدت في باريس.",
+        "en": "The singer Dalida was born in Paris."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولدت في القاهرة لأسرة إيطالية.",
+        "en": "She was born in Cairo to an Italian family."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dalida",
+          "ev": [
+            "Childhood in Cairo",
+            "Dalida was born Iolanda Cristina Gigliotti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-028",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "دليدا غنّت «سلمى يا سلامة» في الأول بأنهي لغة؟",
+        "en": "In which language did Dalida first sing \"Salma Ya Salama\"?"
+      },
+      "a": {
+        "ar": "العربية المصرية",
+        "en": "Egyptian Arabic"
+      },
+      "x": [
+        {
+          "ar": "الفرنسية",
+          "en": "French"
+        },
+        {
+          "ar": "الإيطالية",
+          "en": "Italian"
+        },
+        {
+          "ar": "الألمانية",
+          "en": "German"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dalida",
+          "ev": [
+            "Salma Ya Salama",
+            "originally sung in Egyptian Arabic",
+            "translated into French, Italian and German"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-029",
+      "cat": "a-music",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب ألبومات فرقة مشروع ليلى من الأقدم للأحدث.",
+        "en": "Put these Mashrou' Leila albums in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "مشروع ليلى (الأول)",
+          "en": "Mashrou' Leila (the first album)",
+          "v": "2009"
+        },
+        {
+          "ar": "راسك",
+          "en": "Raasuk",
+          "v": "2013"
+        },
+        {
+          "ar": "ابن الليل",
+          "en": "Ibn El Leil",
+          "v": "2015"
+        },
+        {
+          "ar": "مدرسة بيروت",
+          "en": "The Beirut School",
+          "v": "2019"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "Mashrou' Leila 2009",
+            "Raasuk 2013"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "Raasuk 2013",
+            "Ibn El Leil 2015"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mashrou' Leila",
+          "ev": [
+            "Ibn El Leil 2015",
+            "The Beirut School 2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-030",
+      "cat": "a-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "محمد عساف اتولد في غزة.",
+        "en": "Mohammed Assaf was born in Gaza."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولد في مصراتة بليبيا وانتقل لغزة وهو عنده 4 سنين.",
+        "en": "He was born in Misrata, Libya, and moved to Gaza at four."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohammed Assaf",
+          "ev": [
+            "born in Misrata, Libya",
+            "until Assaf was four years old"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-031",
+      "cat": "a-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "المهرجانات خليط من الشعبي والموسيقى الإلكترونية والهيب هوب.",
+        "en": "Mahraganat is a mix of shaabi, electronic dance music and hip hop."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "combination of working class popular Egyptian music",
+            "electronic dance music",
+            "hip hop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-032",
+      "cat": "a-music",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مغني راب مش مصري؟",
+        "en": "Which of these rappers is not Egyptian?"
+      },
+      "a": {
+        "ar": "سانت ليفانت",
+        "en": "Saint Levant"
+      },
+      "x": [
+        {
+          "ar": "ويجز",
+          "en": "Wegz"
+        },
+        {
+          "ar": "مروان بابلو",
+          "en": "Marwan Pablo"
+        },
+        {
+          "ar": "مروان موسى",
+          "en": "Marwan Moussa"
+        }
+      ],
+      "why": {
+        "ar": "سانت ليفانت فلسطيني، والتلاتة التانيين مصريين.",
+        "en": "Saint Levant is Palestinian; the other three are Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saint Levant",
+          "ev": [
+            "is a Palestinian singer",
+            "rapper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "Egyptian rapper",
+            "Alexandria"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marwan Pablo",
+          "ev": [
+            "is an Egyptian rapper from Alexandria",
+            "Marwan Pablo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Marwan Moussa",
+          "ev": [
+            "is an Egyptian rapper and music producer",
+            "Marwan Moussa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-033",
+      "cat": "a-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم المطرب اللبناني الوحيد؟",
+        "en": "Which of these four singers is the only Lebanese?"
+      },
+      "a": {
+        "ar": "إليسا",
+        "en": "Elissa"
+      },
+      "x": [
+        {
+          "ar": "عمرو دياب",
+          "en": "Amr Diab"
+        },
+        {
+          "ar": "تامر حسني",
+          "en": "Tamer Hosny"
+        },
+        {
+          "ar": "محمد منير",
+          "en": "Mohamed Mounir"
+        }
+      ],
+      "why": {
+        "ar": "إليسا لبنانية واتولدت في دير الأحمر، والباقيين مصريين.",
+        "en": "Elissa is Lebanese, born in Deir al-Ahmar; the others are Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elissa (singer)",
+          "ev": [
+            "was born on 27 October 1971 in Deir al-Ahmar",
+            "Lebanon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "11 October 1961",
+            "Port Said"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tamer Hosny",
+          "ev": [
+            "was born in Cairo",
+            "Egyptian father"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "Nubian family in Aswan",
+            "early childhood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-034",
+      "cat": "a-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بدأنا سنة 2003 كفرقة بتغني بالإنجليزي.",
+          "en": "We started in 2003 as a band singing in English."
+        },
+        {
+          "ar": "اشتهرنا بعد 2011 بأغنية «صوت الحرية».",
+          "en": "We became famous after 2011 with \"Sout El Horeya\"."
+        },
+        {
+          "ar": "أغنيتنا «يا الميدان» رجّعت عايدة الأيوبي بعد غياب.",
+          "en": "Our song \"Ya El Midan\" brought Aida El Ayoubi back."
+        },
+        {
+          "ar": "أول ألبوم لينا «مطلوب زعيم» سنة 2011.",
+          "en": "Our first album is \"Matloob Zaeem\", from 2011."
+        }
+      ],
+      "a": {
+        "ar": "كايروكي",
+        "en": "Cairokee"
+      },
+      "x": [
+        {
+          "ar": "مشروع ليلى",
+          "en": "Mashrou' Leila"
+        },
+        {
+          "ar": "وسط البلد",
+          "en": "Wust El Balad"
+        },
+        {
+          "ar": "مسار إجباري",
+          "en": "Massar Egbari"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Cairokee is an Egyptian rock",
+            "officially launched in 2003"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "first major hit",
+            "Sout El Horeya"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "Ya El Midan",
+            "Aida El Ayoubi"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairokee",
+          "ev": [
+            "first album Matloob Zaeem",
+            "June 2011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-035",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم ألبوم محمد منير (2003): «أحمر ___»",
+        "en": "Finish the title of Mohamed Mounir's 2003 album: \"Red ___\" (Ahmar ___)"
+      },
+      "a": {
+        "ar": "شفايف",
+        "en": "lipstick"
+      },
+      "x": [
+        {
+          "ar": "خدود",
+          "en": "cheeks"
+        },
+        {
+          "ar": "ورد",
+          "en": "roses"
+        },
+        {
+          "ar": "عيون",
+          "en": "eyes"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "Ahmar Shafayef",
+            "Red Lipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-036",
+      "cat": "a-music",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم ألبوم محمد منير: «إمبارح كان عمري ___»",
+        "en": "Finish the title of a Mohamed Mounir album: \"Yesterday I Was ___\""
+      },
+      "a": {
+        "ar": "عشرين",
+        "en": "Twenty"
+      },
+      "x": [
+        {
+          "ar": "تلاتين",
+          "en": "Thirty"
+        },
+        {
+          "ar": "خمسين",
+          "en": "Fifty"
+        },
+        {
+          "ar": "عشرة",
+          "en": "Ten"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Mounir",
+          "ev": [
+            "Embareh Kan Omry Eshren",
+            "Yesterday I was Twenty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-037",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية نانسي عجرم: «آه و___»",
+        "en": "Finish the title of the Nancy Ajram song: \"Ah W ___\""
+      },
+      "a": {
+        "ar": "نص",
+        "en": "Noss"
+      },
+      "x": [
+        {
+          "ar": "ألف",
+          "en": "Alf"
+        },
+        {
+          "ar": "كل",
+          "en": "Kol"
+        },
+        {
+          "ar": "واحد",
+          "en": "Wahed"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "fourth album Ah W Noss",
+            "2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-038",
+      "cat": "a-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية عمرو دياب: «تملّي ___»",
+        "en": "Finish the title of the Amr Diab song: \"Tamally ___\""
+      },
+      "a": {
+        "ar": "معاك",
+        "en": "Maak"
+      },
+      "x": [
+        {
+          "ar": "بيك",
+          "en": "Beek"
+        },
+        {
+          "ar": "ليك",
+          "en": "Leek"
+        },
+        {
+          "ar": "عليك",
+          "en": "Alayk"
+        }
+      ],
+      "note": {
+        "ar": "مجلة رولينج ستون حطتها رقم 1 في أحسن أغاني البوب العربي في القرن 21 (2024).",
+        "en": "Rolling Stone put it first on its 2024 list of the best Arabic pop songs of the 21st century."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Diab",
+          "ev": [
+            "Tamally Maak",
+            "best Arabic pop songs of the 21st century"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-039",
+      "cat": "a-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🍀🎲",
+      "q": {
+        "ar": "أغنية إيه لويجز سنة 2022؟",
+        "en": "Which Wegz song from 2022 is this?"
+      },
+      "a": {
+        "ar": "البخت",
+        "en": "El Bakht"
+      },
+      "x": [
+        {
+          "ar": "دورك جي",
+          "en": "Dorak Gai"
+        },
+        {
+          "ar": "الغسالة",
+          "en": "El Ghasala"
+        },
+        {
+          "ar": "باظت",
+          "en": "Bazeet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wegz",
+          "ev": [
+            "in February 2022 Wegz released El Bakht",
+            "luck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-040",
+      "cat": "a-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "👧🏠",
+      "q": {
+        "ar": "أغنية مهرجانات إيه دي؟",
+        "en": "Which mahraganat song is this?"
+      },
+      "a": {
+        "ar": "بنت الجيران",
+        "en": "Bent El Geran"
+      },
+      "x": [
+        {
+          "ar": "دورك جي",
+          "en": "Dorak Gai"
+        },
+        {
+          "ar": "الغسالة",
+          "en": "El Ghasala"
+        },
+        {
+          "ar": "باظت",
+          "en": "Bazeet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahraganat",
+          "ev": [
+            "Bent El Geran",
+            "the neighbor's daughter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-041",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2021 محمد حماقي عمل حفلة جوه أنهي لعبة فيديو؟",
+        "en": "In 2021 Mohamed Hamaki held a concert inside which video game?"
+      },
+      "a": {
+        "ar": "فورتنايت",
+        "en": "Fortnite"
+      },
+      "x": [
+        {
+          "ar": "ماينكرافت",
+          "en": "Minecraft"
+        },
+        {
+          "ar": "روبلوكس",
+          "en": "Roblox"
+        },
+        {
+          "ar": "ببجي",
+          "en": "PUBG"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hamaki",
+          "ev": [
+            "Hamaki collaborated with the American company Epic Games",
+            "Fortnite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-042",
+      "cat": "a-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج Arab Idol نسخة عربية من أنهي برنامج بريطاني؟",
+        "en": "Arab Idol is the Arabic version of which British show?"
+      },
+      "a": {
+        "ar": "بوب أيدول",
+        "en": "Pop Idol"
+      },
+      "x": [
+        {
+          "ar": "إكس فاكتور",
+          "en": "The X Factor"
+        },
+        {
+          "ar": "بريتنز جوت تالنت",
+          "en": "Britain's Got Talent"
+        },
+        {
+          "ar": "ذا فويس يو كيه",
+          "en": "The Voice UK"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "Arab Idol is an Arabic television show based on the British show",
+            "Pop Idol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-music-3-043",
+      "cat": "a-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "نانسي عجرم كانت مدربة في «ذا فويس كيدز أحلى صوت».",
+        "en": "Nancy Ajram was a coach on \"The Voice Kids Ahla Sawt\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nancy Ajram",
+          "ev": [
+            "served as a coach on The Voice Kids",
+            "between 2016 and 2020"
+          ]
+        }
+      ]
+    }
+  ]
+}

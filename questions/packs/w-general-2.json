@@ -1,0 +1,1803 @@
+{
+  "pack": "w-general-2",
+  "about": "Modern general knowledge: apps and tech firsts, brand origins, space milestones, landmark events of the 2000s and 2010s, capitals and currencies.",
+  "questions": [
+    {
+      "id": "w-general-2-001",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "يوتيوب اتأسس سنة كام؟",
+        "en": "In which year was YouTube founded?"
+      },
+      "a": 2005,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "YouTube",
+          "ev": [
+            "February 14, 2005",
+            "Steve Chen",
+            "Chad Hurley",
+            "Jawed Karim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-002",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إنستجرام اتعمل على إيد كيفين سيستروم ومين تاني؟",
+        "en": "Instagram was created by Kevin Systrom and which other person?"
+      },
+      "a": {
+        "ar": "مايك كريجر",
+        "en": "Mike Krieger"
+      },
+      "x": [
+        {
+          "ar": "يان كوم",
+          "en": "Jan Koum"
+        },
+        {
+          "ar": "إيفان شبيجل",
+          "en": "Evan Spiegel"
+        },
+        {
+          "ar": "جاك دورسي",
+          "en": "Jack Dorsey"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Instagram",
+          "ev": [
+            "created by Kevin Systrom and Mike Krieger",
+            "Burbn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-003",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شركة صينية هي الشركة الأم لتيك توك؟",
+        "en": "Which Chinese company is TikTok's parent company?"
+      },
+      "a": {
+        "ar": "بايت دانس",
+        "en": "ByteDance"
+      },
+      "x": [
+        {
+          "ar": "تينسنت",
+          "en": "Tencent"
+        },
+        {
+          "ar": "علي بابا",
+          "en": "Alibaba"
+        },
+        {
+          "ar": "بايدو",
+          "en": "Baidu"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "TikTok",
+          "ev": [
+            "its parent company Beijing-based ByteDance",
+            "owned by founders"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-004",
+      "cat": "w-general",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "👻📸",
+      "q": {
+        "ar": "ده تطبيق إيه؟",
+        "en": "Which app is this?"
+      },
+      "a": {
+        "ar": "سناب شات",
+        "en": "Snapchat"
+      },
+      "x": [
+        {
+          "ar": "إنستجرام",
+          "en": "Instagram"
+        },
+        {
+          "ar": "واتساب",
+          "en": "WhatsApp"
+        },
+        {
+          "ar": "تيك توك",
+          "en": "TikTok"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Snapchat",
+          "ev": [
+            "Snapchat",
+            "2011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-005",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "أول ما تويتر ظهر، التغريدة كان أقصى طولها كام حرف؟",
+        "en": "When Twitter began, how many characters could a tweet have at most?"
+      },
+      "a": 140,
+      "unit": {
+        "ar": "حرف",
+        "en": "characters"
+      },
+      "note": {
+        "ar": "اتضاعف لـ 280 حرف سنة 2017.",
+        "en": "It was doubled to 280 in 2017."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Twitter",
+          "ev": [
+            "140",
+            "280",
+            "2017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-006",
+      "cat": "w-general",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المنتجات دي من الأقدم للأحدث.",
+        "en": "Put these Apple products in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "آي بود",
+          "en": "iPod",
+          "v": "2001"
+        },
+        {
+          "ar": "آيفون",
+          "en": "iPhone",
+          "v": "2007"
+        },
+        {
+          "ar": "آيباد",
+          "en": "iPad",
+          "v": "2010"
+        },
+        {
+          "ar": "إيربودز",
+          "en": "AirPods",
+          "v": "2016"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "IPod",
+          "ev": [
+            "2001",
+            "October 23"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "IPhone",
+          "ev": [
+            "2007",
+            "June 29"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "IPad",
+          "ev": [
+            "iPad",
+            "introduced on January 27, 2010"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "AirPods",
+          "ev": [
+            "2016",
+            "December"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-007",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "نتفليكس بدأت سنة 1997 بتأجير إيه بالبريد؟",
+        "en": "Netflix started in 1997 by renting out what, by mail?"
+      },
+      "a": {
+        "ar": "أسطوانات DVD",
+        "en": "DVDs"
+      },
+      "x": [
+        {
+          "ar": "شرايط VHS",
+          "en": "VHS tapes"
+        },
+        {
+          "ar": "ألعاب فيديو",
+          "en": "Video games"
+        },
+        {
+          "ar": "أسطوانات مزيكا",
+          "en": "Music CDs"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Netflix",
+          "ev": [
+            "DVD",
+            "mail",
+            "1997"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-008",
+      "cat": "w-general",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "مفيش حد متأكد أنا مين بجد، واسمي ده اسم مستعار.",
+          "en": "Nobody is sure who I really am, and my name is a pseudonym."
+        },
+        {
+          "ar": "سنة 2008 نشرت ورقة بحث بتشرح عملة إلكترونية من غير بنوك.",
+          "en": "In 2008 I published a paper describing digital money with no banks."
+        },
+        {
+          "ar": "سنة 2009 اشتغلت أول نسخة من البرنامج.",
+          "en": "In 2009 I launched the first version of the software."
+        },
+        {
+          "ar": "أنا اللي اخترعت بيتكوين.",
+          "en": "I invented Bitcoin."
+        }
+      ],
+      "a": {
+        "ar": "ساتوشي ناكاموتو",
+        "en": "Satoshi Nakamoto"
+      },
+      "x": [
+        {
+          "ar": "فيتاليك بوتيرين",
+          "en": "Vitalik Buterin"
+        },
+        {
+          "ar": "تشارلي لي",
+          "en": "Charlie Lee"
+        },
+        {
+          "ar": "جيد مكاليب",
+          "en": "Jed McCaleb"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bitcoin",
+          "ev": [
+            "invented in 2008 when an unknown person",
+            "pseudonym of Satoshi Nakamoto"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bitcoin",
+          "ev": [
+            "pseudonym of Satoshi Nakamoto",
+            "began in 2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-009",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم جوجل جاي من كلمة «جوجول». الرقم ده شكله إيه؟",
+        "en": "Google's name comes from \"googol\". How big is that number?"
+      },
+      "a": {
+        "ar": "100 صفر",
+        "en": "One hundred zeros"
+      },
+      "x": [
+        {
+          "ar": "10 أصفار",
+          "en": "Ten zeros"
+        },
+        {
+          "ar": "1000 صفر",
+          "en": "One thousand zeros"
+        },
+        {
+          "ar": "مليون صفر",
+          "en": "One million zeros"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Googol",
+          "ev": [
+            "followed by one hundred zeros",
+            "googol"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Google",
+          "ev": [
+            "googol",
+            "misspelling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-010",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اسم نايكي جاي من اسم إلهة يونانية. هي إلهة إيه؟",
+        "en": "Nike is named after a Greek goddess. Goddess of what?"
+      },
+      "a": {
+        "ar": "النصر",
+        "en": "Victory"
+      },
+      "x": [
+        {
+          "ar": "الحكمة",
+          "en": "Wisdom"
+        },
+        {
+          "ar": "الحب",
+          "en": "Love"
+        },
+        {
+          "ar": "الحصاد",
+          "en": "The harvest"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nike, Inc.",
+          "ev": [
+            "Nike",
+            "goddess of victory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-011",
+      "cat": "w-general",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أديداس وبوما اتأسسوا على إيد اتنين إخوات.",
+        "en": "Adidas and Puma were started by two brothers."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adidas",
+          "ev": [
+            "relationship between the brothers",
+            "Adolf created Adidas",
+            "Rudolf established Puma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-012",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "شركة نينتندو بدأت سنة 1889 بتصنع إيه؟",
+        "en": "In 1889 Nintendo started out making what?"
+      },
+      "a": {
+        "ar": "ورق لعب",
+        "en": "Playing cards"
+      },
+      "x": [
+        {
+          "ar": "ساعات",
+          "en": "Watches"
+        },
+        {
+          "ar": "راديوهات",
+          "en": "Radios"
+        },
+        {
+          "ar": "صابون",
+          "en": "Soap"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nintendo",
+          "ev": [
+            "1889",
+            "playing cards",
+            "hanafuda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-013",
+      "cat": "w-general",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "المشروب ده كان اسمه في الأول «مشروب براد». هو أنهي مشروب؟",
+        "en": "This drink was first called \"Brad's Drink\". Which drink is it?"
+      },
+      "a": {
+        "ar": "بيبسي",
+        "en": "Pepsi"
+      },
+      "x": [
+        {
+          "ar": "كوكاكولا",
+          "en": "Coca-Cola"
+        },
+        {
+          "ar": "دكتور بيبر",
+          "en": "Dr Pepper"
+        },
+        {
+          "ar": "سفن أب",
+          "en": "7 Up"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pepsi",
+          "ev": [
+            "Brad's Drink",
+            "Pepsi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-014",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي اخترع الكوكاكولا في أتلانتا؟",
+        "en": "Who invented Coca-Cola in Atlanta?"
+      },
+      "a": {
+        "ar": "جون بيمبرتون",
+        "en": "John Pemberton"
+      },
+      "x": [
+        {
+          "ar": "كاليب برادهام",
+          "en": "Caleb Bradham"
+        },
+        {
+          "ar": "ميلتون هيرشي",
+          "en": "Milton Hershey"
+        },
+        {
+          "ar": "هنري فورد",
+          "en": "Henry Ford"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coca-Cola",
+          "ev": [
+            "Confederate colonel John Stith Pemberton",
+            "John Pemberton wounded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-015",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الكولونيل ساندرز هو مؤسس أنهي سلسلة مطاعم؟",
+        "en": "Colonel Sanders founded which restaurant chain?"
+      },
+      "a": {
+        "ar": "كنتاكي (KFC)",
+        "en": "Kentucky Fried Chicken"
+      },
+      "x": [
+        {
+          "ar": "ماكدونالدز",
+          "en": "McDonald's"
+        },
+        {
+          "ar": "برجر كينج",
+          "en": "Burger King"
+        },
+        {
+          "ar": "صبواي",
+          "en": "Subway"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Colonel Sanders",
+          "ev": [
+            "known for founding Kentucky Fried Chicken",
+            "Josephine King"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-016",
+      "cat": "w-general",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "اسم سامسونج بالكوري معناه إيه؟",
+        "en": "What does the name Samsung mean in Korean?"
+      },
+      "a": {
+        "ar": "ثلاث نجوم",
+        "en": "Three stars"
+      },
+      "x": [
+        {
+          "ar": "شمس ساطعة",
+          "en": "Bright sun"
+        },
+        {
+          "ar": "محيط أزرق",
+          "en": "Blue ocean"
+        },
+        {
+          "ar": "تنين دهبي",
+          "en": "Golden dragon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Samsung",
+          "ev": [
+            "Samsung",
+            "three stars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-017",
+      "cat": "w-general",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شركة تيسلا للعربيات اتسمت على اسم العالم نيكولا تيسلا.",
+        "en": "The car company Tesla is named after the scientist Nikola Tesla."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tesla, Inc.",
+          "ev": [
+            "its name is a tribute to the inventor",
+            "Nikola Tesla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-018",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إير بي إن بي بدأت لما مؤسسينها حطوا إيه في الصالة وأجّروه لمسافرين؟",
+        "en": "Airbnb began in 2008 when its founders rented out what to guests?"
+      },
+      "a": {
+        "ar": "مرتبة هوا",
+        "en": "An air mattress"
+      },
+      "x": [
+        {
+          "ar": "خيمة",
+          "en": "A tent"
+        },
+        {
+          "ar": "أرجوحة نوم",
+          "en": "A hammock"
+        },
+        {
+          "ar": "عربية كرفان",
+          "en": "A camper van"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Airbnb",
+          "ev": [
+            "an air mattress in their living room",
+            "bed and breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-019",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شعار «I'm lovin' it» بتاع أنهي شركة؟",
+        "en": "Whose slogan is \"I'm lovin' it\"?"
+      },
+      "a": {
+        "ar": "ماكدونالدز",
+        "en": "McDonald's"
+      },
+      "x": [
+        {
+          "ar": "كنتاكي",
+          "en": "KFC"
+        },
+        {
+          "ar": "برجر كينج",
+          "en": "Burger King"
+        },
+        {
+          "ar": "بيتزا هت",
+          "en": "Pizza Hut"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "I'm Lovin' It",
+          "ev": [
+            "McDonald's",
+            "2003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-020",
+      "cat": "w-general",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "موبايل من سنة 1994 اتسمى بعدها «أول موبايل ذكي حقيقي». اسمه إيه؟",
+        "en": "A 1994 phone was later called the first true smartphone. Which one?"
+      },
+      "a": {
+        "ar": "IBM Simon",
+        "en": "IBM Simon"
+      },
+      "x": [
+        {
+          "ar": "Nokia 9000",
+          "en": "Nokia 9000"
+        },
+        {
+          "ar": "BlackBerry 850",
+          "en": "BlackBerry 850"
+        },
+        {
+          "ar": "Motorola StarTAC",
+          "en": "Motorola StarTAC"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "IBM Simon",
+          "ev": [
+            "simply known as IBM Simon",
+            "released in 1994"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "IBM Simon",
+          "ev": [
+            "IBM Simon",
+            "first true smartphone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-021",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اخترع الويب (World Wide Web) وهو بيشتغل في سيرن؟",
+        "en": "Who invented the World Wide Web while working at CERN?"
+      },
+      "a": {
+        "ar": "تيم بيرنرز لي",
+        "en": "Tim Berners-Lee"
+      },
+      "x": [
+        {
+          "ar": "بيل جيتس",
+          "en": "Bill Gates"
+        },
+        {
+          "ar": "ستيف جوبز",
+          "en": "Steve Jobs"
+        },
+        {
+          "ar": "لاري بيدج",
+          "en": "Larry Page"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tim Berners-Lee",
+          "ev": [
+            "Tim Berners-Lee",
+            "inventor of the World Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-022",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أول رسالة SMS اتبعتت في التاريخ سنة 1992 كان مكتوب فيها إيه؟",
+        "en": "What did the very first text message, sent in 1992, say?"
+      },
+      "a": {
+        "ar": "Merry Christmas",
+        "en": "Merry Christmas"
+      },
+      "x": [
+        {
+          "ar": "Hello World",
+          "en": "Hello World"
+        },
+        {
+          "ar": "Can you hear me?",
+          "en": "Can you hear me?"
+        },
+        {
+          "ar": "Happy New Year",
+          "en": "Happy New Year"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SMS",
+          "ev": [
+            "Merry Christmas",
+            "1992"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-023",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كود الـ QR اتخترع سنة 1994 في أنهي دولة؟",
+        "en": "In which country was the QR code invented, in 1994?"
+      },
+      "a": {
+        "ar": "اليابان",
+        "en": "Japan"
+      },
+      "x": [
+        {
+          "ar": "كوريا الجنوبية",
+          "en": "South Korea"
+        },
+        {
+          "ar": "أمريكا",
+          "en": "The USA"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "QR code",
+          "ev": [
+            "1994",
+            "Denso Wave",
+            "Japanese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-024",
+      "cat": "w-general",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "كلمة «إيموجي» جاية من الكلمة الإنجليزية emotion.",
+        "en": "The word \"emoji\" comes from the English word \"emotion\"."
+      },
+      "a": false,
+      "note": {
+        "ar": "الكلمة يابانية: e يعني صورة وmoji يعني حرف.",
+        "en": "It is Japanese: e means picture and moji means character."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Emoji",
+          "ev": [
+            "picture",
+            "character",
+            "Japanese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-025",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم بلوتوث جاي من لقب ملك قديم من أنهي دولة؟",
+        "en": "The name Bluetooth comes from the nickname of a medieval king of which country?"
+      },
+      "a": {
+        "ar": "الدنمارك",
+        "en": "Denmark"
+      },
+      "x": [
+        {
+          "ar": "النرويج",
+          "en": "Norway"
+        },
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "فنلندا",
+          "en": "Finland"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bluetooth",
+          "ev": [
+            "Harald Bluetooth",
+            "10th century"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harald Bluetooth",
+          "ev": [
+            "Denmark",
+            "10th century king"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-026",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي كلمة كانت كلمة السنة عند قواميس أكسفورد سنة 2013؟",
+        "en": "Which word was Oxford Dictionaries' Word of the Year for 2013?"
+      },
+      "a": {
+        "ar": "Selfie",
+        "en": "Selfie"
+      },
+      "x": [
+        {
+          "ar": "Twerk",
+          "en": "Twerk"
+        },
+        {
+          "ar": "Vape",
+          "en": "Vape"
+        },
+        {
+          "ar": "Post-truth",
+          "en": "Post-truth"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Selfie",
+          "ev": [
+            "by 2013 the word selfie",
+            "word of the year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-027",
+      "cat": "w-general",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب مركبات المريخ دي حسب سنة هبوطها، من الأقدم للأحدث.",
+        "en": "Put these Mars rovers in order of landing, earliest first."
+      },
+      "items": [
+        {
+          "ar": "سوجورنر",
+          "en": "Sojourner",
+          "v": "1997"
+        },
+        {
+          "ar": "سبيريت",
+          "en": "Spirit",
+          "v": "2004"
+        },
+        {
+          "ar": "كيوريوسيتي",
+          "en": "Curiosity",
+          "v": "2012"
+        },
+        {
+          "ar": "برسيفيرانس",
+          "en": "Perseverance",
+          "v": "2021"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sojourner (rover)",
+          "ev": [
+            "Sojourner",
+            "1997"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Spirit (rover)",
+          "ev": [
+            "Spirit",
+            "2004"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Curiosity (rover)",
+          "ev": [
+            "landed on Aeolis Palus inside Gale Crater",
+            "August 6, 2012"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Perseverance (rover)",
+          "ev": [
+            "February 18, 2021",
+            "Jezero crater"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-028",
+      "cat": "w-general",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أول صورة لثقب أسود في التاريخ (2019) كانت لثقب في أنهي مجرة؟",
+        "en": "The first-ever picture of a black hole (2019) showed one in which galaxy?"
+      },
+      "a": {
+        "ar": "ميسييه 87",
+        "en": "Messier 87"
+      },
+      "x": [
+        {
+          "ar": "المرأة المسلسلة (أندروميدا)",
+          "en": "Andromeda"
+        },
+        {
+          "ar": "عباد الشمس",
+          "en": "Sunflower Galaxy"
+        },
+        {
+          "ar": "الدوامة",
+          "en": "Whirlpool Galaxy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Event Horizon Telescope",
+          "ev": [
+            "2019",
+            "Messier 87",
+            "first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-029",
+      "cat": "w-general",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "تلسكوب جيمس ويب الفضائي اتطلق سنة كام؟",
+        "en": "In which year was the James Webb Space Telescope launched?"
+      },
+      "a": 2021,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "James Webb Space Telescope",
+          "ev": [
+            "launched on 25 December 2021",
+            "Ariane 5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-030",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2023 مركبة «شاندرايان-3» هبطت جنب القطب الجنوبي للقمر. تابعة لأنهي دولة؟",
+        "en": "In 2023 the Chandrayaan-3 lander touched down near the Moon's south pole. Which country is it from?"
+      },
+      "a": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "x": [
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chandrayaan-3",
+          "ev": [
+            "India",
+            "south pole",
+            "2023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-031",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2009 في برلين، يوسين بولت جرى 100 متر في كام ثانية؟",
+        "en": "In Berlin in 2009, in how many seconds did Usain Bolt run the 100 m?"
+      },
+      "a": {
+        "ar": "9.58",
+        "en": "9.58"
+      },
+      "x": [
+        {
+          "ar": "9.69",
+          "en": "9.69"
+        },
+        {
+          "ar": "9.63",
+          "en": "9.63"
+        },
+        {
+          "ar": "9.72",
+          "en": "9.72"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Usain Bolt",
+          "ev": [
+            "9.58",
+            "Berlin",
+            "2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-032",
+      "cat": "w-general",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "سنة 2012 فيليكس بومجارتنر كسر حاجز الصوت وهو بيقع حر من الستراتوسفير.",
+        "en": "In 2012 Felix Baumgartner broke the speed of sound in free fall after jumping from the stratosphere."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Felix Baumgartner",
+          "ev": [
+            "first person to break the sound barrier",
+            "descent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-033",
+      "cat": "w-general",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتفتحت في يناير 2010.",
+          "en": "I opened in January 2010."
+        },
+        {
+          "ar": "موجودة في دبي.",
+          "en": "I am in Dubai."
+        },
+        {
+          "ar": "ارتفاعي 828 متر.",
+          "en": "I am 828 metres tall."
+        },
+        {
+          "ar": "اسمي جاي من اسم الشيخ خليفة بن زايد.",
+          "en": "My name honours Sheikh Khalifa bin Zayed."
+        }
+      ],
+      "a": {
+        "ar": "برج خليفة",
+        "en": "Burj Khalifa"
+      },
+      "x": [
+        {
+          "ar": "برج شنغهاي",
+          "en": "Shanghai Tower"
+        },
+        {
+          "ar": "تايبيه 101",
+          "en": "Taipei 101"
+        },
+        {
+          "ar": "أبراج بتروناس",
+          "en": "Petronas Towers"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "828 m",
+            "Dubai"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "January 2010",
+            "opened"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "Khalifa bin Zayed",
+            "named"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-034",
+      "cat": "w-general",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "سنة 2010 اتنقذ عمال مناجم محبوسين في شيلي بعد 69 يوم. كان عددهم كام؟",
+        "en": "In 2010 miners trapped in Chile were rescued after 69 days. How many were there?"
+      },
+      "a": 33,
+      "unit": {
+        "ar": "عامل",
+        "en": "miners"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2010 Copiapó mining accident",
+          "ev": [
+            "thirty-three men were trapped",
+            "rescued 69 days later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-035",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2012 سيرن أعلنت اكتشاف جسيم اسمه إيه؟",
+        "en": "In 2012 CERN announced the discovery of which particle?"
+      },
+      "a": {
+        "ar": "بوزون هيجز",
+        "en": "Higgs boson"
+      },
+      "x": [
+        {
+          "ar": "الجرافيتون",
+          "en": "Graviton"
+        },
+        {
+          "ar": "الكوارك القمّي",
+          "en": "Top quark"
+        },
+        {
+          "ar": "النيوترينو",
+          "en": "Neutrino"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Higgs boson",
+          "ev": [
+            "4 July 2012",
+            "discovery of a new particle",
+            "Higgs boson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-036",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2019 حريق ضخم ضرب أنهي كاتدرائية في باريس؟",
+        "en": "In 2019 a huge fire hit which cathedral in Paris?"
+      },
+      "a": {
+        "ar": "نوتردام",
+        "en": "Notre-Dame"
+      },
+      "x": [
+        {
+          "ar": "شارتر",
+          "en": "Chartres"
+        },
+        {
+          "ar": "ريمس",
+          "en": "Reims"
+        },
+        {
+          "ar": "أميان",
+          "en": "Amiens"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Notre-Dame de Paris",
+          "ev": [
+            "Notre-Dame",
+            "2019",
+            "fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-037",
+      "cat": "w-general",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في مارس 2021 سفينة حاويات عملاقة سدّت قناة السويس. اسمها إيه؟",
+        "en": "In March 2021 a giant container ship blocked the Suez Canal. What was its name?"
+      },
+      "a": {
+        "ar": "إيفر جيفن",
+        "en": "Ever Given"
+      },
+      "x": [
+        {
+          "ar": "إيفر إيس",
+          "en": "Ever Ace"
+        },
+        {
+          "ar": "إم إس سي زوي",
+          "en": "MSC Zoe"
+        },
+        {
+          "ar": "مارسك ألاباما",
+          "en": "Maersk Alabama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2021 Suez Canal obstruction",
+          "ev": [
+            "Ever Given",
+            "March 2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-038",
+      "cat": "w-general",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدورات الأوليمبية دي بسنة إقامتها، من الأقدم للأحدث.",
+        "en": "Put these Summer Olympics host cities in order of year, earliest first."
+      },
+      "items": [
+        {
+          "ar": "أثينا",
+          "en": "Athens",
+          "v": "2004"
+        },
+        {
+          "ar": "بكين",
+          "en": "Beijing",
+          "v": "2008"
+        },
+        {
+          "ar": "لندن",
+          "en": "London",
+          "v": "2012"
+        },
+        {
+          "ar": "ريو دي جانيرو",
+          "en": "Rio de Janeiro",
+          "v": "2016"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2004 Summer Olympics",
+          "ev": [
+            "held from 13 to 29 August 2004",
+            "Athens, Greece"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2008 Summer Olympics",
+          "ev": [
+            "held from 8 to 24 August 2008",
+            "Beijing, China"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2012 Summer Olympics",
+          "ev": [
+            "27 July to 12 August 2012",
+            "London"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2016 Summer Olympics",
+          "ev": [
+            "5 to 21 August 2016",
+            "Rio de Janeiro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-039",
+      "cat": "w-general",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش عاصمة بلده؟",
+        "en": "Which of these cities is not the capital of its country?"
+      },
+      "a": {
+        "ar": "إسطنبول",
+        "en": "Istanbul"
+      },
+      "x": [
+        {
+          "ar": "أنقرة",
+          "en": "Ankara"
+        },
+        {
+          "ar": "برازيليا",
+          "en": "Brasília"
+        },
+        {
+          "ar": "برن",
+          "en": "Bern"
+        }
+      ],
+      "why": {
+        "ar": "عاصمة تركيا أنقرة، وإسطنبول أكبر مدنها.",
+        "en": "Turkey's capital is Ankara; Istanbul is its largest city."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Turkey",
+          "ev": [
+            "capital",
+            "Ankara",
+            "Istanbul"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Brasília",
+          "ev": [
+            "federal capital of Brazil",
+            "Brasília"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bern",
+          "ev": [
+            "de facto capital",
+            "Switzerland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-040",
+      "cat": "w-general",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة نيجيريا؟",
+        "en": "What is the capital of Nigeria?"
+      },
+      "a": {
+        "ar": "أبوجا",
+        "en": "Abuja"
+      },
+      "x": [
+        {
+          "ar": "لاجوس",
+          "en": "Lagos"
+        },
+        {
+          "ar": "كانو",
+          "en": "Kano"
+        },
+        {
+          "ar": "إبادان",
+          "en": "Ibadan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abuja",
+          "ev": [
+            "is the capital city of Nigeria",
+            "Abuja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-041",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عملة تايلاند؟",
+        "en": "What is the currency of Thailand?"
+      },
+      "a": {
+        "ar": "البات",
+        "en": "Baht"
+      },
+      "x": [
+        {
+          "ar": "الرينجيت",
+          "en": "Ringgit"
+        },
+        {
+          "ar": "الروبية",
+          "en": "Rupiah"
+        },
+        {
+          "ar": "الدونج",
+          "en": "Dong"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Thai baht",
+          "ev": [
+            "currency of Thailand",
+            "baht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-042",
+      "cat": "w-general",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي تطبيق مش تابع لشركة ميتا؟",
+        "en": "Which of these apps does not belong to Meta?"
+      },
+      "a": {
+        "ar": "سناب شات",
+        "en": "Snapchat"
+      },
+      "x": [
+        {
+          "ar": "إنستجرام",
+          "en": "Instagram"
+        },
+        {
+          "ar": "واتساب",
+          "en": "WhatsApp"
+        },
+        {
+          "ar": "فيسبوك",
+          "en": "Facebook"
+        }
+      ],
+      "why": {
+        "ar": "إنستجرام وواتساب وفيسبوك تابعين لميتا، وسناب شات لشركة Snap.",
+        "en": "Instagram, WhatsApp and Facebook belong to Meta; Snapchat belongs to Snap Inc."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Snapchat",
+          "ev": [
+            "developed by Snap Inc.",
+            "Snapchat"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Instagram",
+          "ev": [
+            "social media platform owned by Meta",
+            "Instagram"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "WhatsApp",
+          "ev": [
+            "service owned by Meta",
+            "WhatsApp"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Facebook",
+          "ev": [
+            "social networking service owned by Meta Platforms",
+            "Facebook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-043",
+      "cat": "w-general",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين وصل لقمة إيفرست أول مرة سنة 1953 مع تنزينج نورجاي؟",
+        "en": "Who first reached the summit of Mount Everest in 1953, together with Tenzing Norgay?"
+      },
+      "a": {
+        "ar": "إدموند هيلاري",
+        "en": "Edmund Hillary"
+      },
+      "x": [
+        {
+          "ar": "جورج مالوري",
+          "en": "George Mallory"
+        },
+        {
+          "ar": "راينهولد ميسنر",
+          "en": "Reinhold Messner"
+        },
+        {
+          "ar": "إرنست شاكلتون",
+          "en": "Ernest Shackleton"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Everest",
+          "ev": [
+            "first ascent 29 May 1953",
+            "Edmund Hillary and Tenzing Norgay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-044",
+      "cat": "w-general",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "لعبة Pokémon GO نزلت سنة كام؟",
+        "en": "In which year was Pokémon GO released?"
+      },
+      "a": 2016,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pokémon Go",
+          "ev": [
+            "2016 mobile game",
+            "Niantic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-general-2-045",
+      "cat": "w-general",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "⛏️🧱🌳",
+      "q": {
+        "ar": "لعبة إيه دي؟",
+        "en": "Which game is this?"
+      },
+      "a": {
+        "ar": "ماينكرافت",
+        "en": "Minecraft"
+      },
+      "x": [
+        {
+          "ar": "روبلوكس",
+          "en": "Roblox"
+        },
+        {
+          "ar": "فورتنايت",
+          "en": "Fortnite"
+        },
+        {
+          "ar": "تيرايريا",
+          "en": "Terraria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Minecraft",
+          "ev": [
+            "Minecraft is a sandbox",
+            "Mojang"
+          ]
+        }
+      ]
+    }
+  ]
+}
