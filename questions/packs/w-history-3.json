@@ -1,0 +1,1372 @@
+{
+  "pack": "w-history-3",
+  "about": "",
+  "questions": [
+    {
+      "id": "w-history-3-001",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين من رواد أبولو 11 فضل في المدار حوالين القمر بينما زميليه نزلوا عليه؟",
+        "en": "Which Apollo 11 astronaut stayed in orbit around the Moon while his two crewmates landed?"
+      },
+      "a": {
+        "ar": "مايكل كولينز",
+        "en": "Michael Collins"
+      },
+      "x": [
+        {
+          "ar": "آلان شيبرد",
+          "en": "Alan Shepard"
+        },
+        {
+          "ar": "جيم لافيل",
+          "en": "Jim Lovell"
+        },
+        {
+          "ar": "جون جلين",
+          "en": "John Glenn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo 11",
+          "ev": [
+            "Michael Collins",
+            "command module pilot"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Apollo 11",
+          "ev": [
+            "Aldrin descended to the surface",
+            "Collins remained in lunar orbit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-002",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي كلبة كانت أول كائن حي يدور حوالين الأرض سنة 1957؟",
+        "en": "Which dog was the first animal to orbit the Earth, in 1957?"
+      },
+      "a": {
+        "ar": "لايكا",
+        "en": "Laika"
+      },
+      "x": [
+        {
+          "ar": "بيلكا",
+          "en": "Belka"
+        },
+        {
+          "ar": "ستريلكا",
+          "en": "Strelka"
+        },
+        {
+          "ar": "هاتشي",
+          "en": "Hachiko"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Laika",
+          "ev": [
+            "Laika",
+            "orbit",
+            "Sputnik 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-004",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول أمريكي دار حوالين الأرض في مركبة فضاء سنة 1962؟",
+        "en": "Who was the first American to orbit the Earth, in 1962?"
+      },
+      "a": {
+        "ar": "جون جلين",
+        "en": "John Glenn"
+      },
+      "x": [
+        {
+          "ar": "آلان شيبرد",
+          "en": "Alan Shepard"
+        },
+        {
+          "ar": "جوس جريسوم",
+          "en": "Gus Grissom"
+        },
+        {
+          "ar": "بَز ألدرين",
+          "en": "Buzz Aldrin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Project Mercury",
+          "ev": [
+            "John Glenn became the first American to orbit the Earth",
+            "February 20, 1962"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-008",
+      "cat": "w-history",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مركبة أبولو 13 نزلت على سطح القمر.",
+        "en": "Apollo 13 landed on the Moon."
+      },
+      "a": false,
+      "note": {
+        "ar": "انفجر خزان أكسجين فاتلغت المهمة ورجعوا بالسلامة.",
+        "en": "An oxygen tank exploded, the landing was abandoned and the crew returned safely."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo 13",
+          "ev": [
+            "oxygen tank",
+            "abort",
+            "Moon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-010",
+      "cat": "w-history",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما حملش بشر على متنه؟",
+        "en": "Which of these spacecraft never carried a human crew?"
+      },
+      "a": {
+        "ar": "سبوتنيك 1",
+        "en": "Sputnik 1"
+      },
+      "x": [
+        {
+          "ar": "فوستوك",
+          "en": "Vostok"
+        },
+        {
+          "ar": "جيميني",
+          "en": "Gemini"
+        },
+        {
+          "ar": "أبولو",
+          "en": "Apollo"
+        }
+      ],
+      "why": {
+        "ar": "سبوتنيك 1 قمر صناعي صغير؛ التلاتة التانيين حملوا رواد.",
+        "en": "Sputnik 1 was a small satellite; the other three carried astronauts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sputnik 1",
+          "ev": [
+            "Sputnik 1",
+            "was the first artificial Earth satellite"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vostok programme",
+          "ev": [
+            "six crewed spaceflights",
+            "placing the first human into space"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Project Gemini",
+          "ev": [
+            "sixteen astronauts flew on 10 crewed Gemini missions",
+            "Gemini"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Apollo program",
+          "ev": [
+            "Kennedy's goal was accomplished on the Apollo 11 mission",
+            "returning him safely to the Earth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-011",
+      "cat": "w-history",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مكوك فضاء؟",
+        "en": "Which of these was not a Space Shuttle orbiter?"
+      },
+      "a": {
+        "ar": "فوياجر",
+        "en": "Voyager"
+      },
+      "x": [
+        {
+          "ar": "كولومبيا",
+          "en": "Columbia"
+        },
+        {
+          "ar": "ديسكفري",
+          "en": "Discovery"
+        },
+        {
+          "ar": "إنديفور",
+          "en": "Endeavour"
+        }
+      ],
+      "why": {
+        "ar": "فوياجر مسبار فضائي من غير طاقم؛ التلاتة التانيين مكوكات.",
+        "en": "Voyager is an uncrewed probe; the other three were shuttle orbiters."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Voyager 1",
+          "ev": [
+            "Voyager 1 is a space probe launched by NASA on September 5, 1977",
+            "Voyager"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Space Shuttle Columbia",
+          "ev": [
+            "Columbia was the first of five Space Shuttle orbiters to fly in space",
+            "maiden flight"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Space Shuttle Discovery",
+          "ev": [
+            "Space Shuttle Discovery",
+            "is a retired American"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Space Shuttle Endeavour",
+          "ev": [
+            "Space Shuttle Endeavour",
+            "is a retired"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-012",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "أزمة الصواريخ الكوبية اللي كانت على حافة حرب نووية حصلت سنة كام؟",
+        "en": "In which year did the Cuban Missile Crisis happen?"
+      },
+      "a": 1962,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cuban Missile Crisis",
+          "ev": [
+            "13 day confrontation between the governments of the United States and the Soviet Union",
+            "1962"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-013",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث دي، اللي حصلت عند نهاية القرن، من الأقدم للأحدث.",
+        "en": "Put these turn-of-the-millennium events in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "توحيد ألمانيا",
+          "en": "German reunification",
+          "v": "1990"
+        },
+        {
+          "ar": "افتتاح نفق المانش",
+          "en": "The Channel Tunnel opens",
+          "v": "1994"
+        },
+        {
+          "ar": "تسليم هونج كونج للصين",
+          "en": "Hong Kong is handed to China",
+          "v": "1997"
+        },
+        {
+          "ar": "عملة اليورو بالأوراق والعملات",
+          "en": "Euro notes and coins arrive",
+          "v": "2002"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "German reunification",
+          "ev": [
+            "3 October 1990",
+            "reunification"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Channel Tunnel",
+          "ev": [
+            "6 May 1994",
+            "opened"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Handover of Hong Kong",
+          "ev": [
+            "1 July 1997",
+            "Hong Kong"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Euro",
+          "ev": [
+            "1 January 2002",
+            "banknotes and coins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-015",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول امرأة بقت رئيسة وزراء بريطانيا سنة 1979؟",
+        "en": "Who became Britain's first female prime minister in 1979?"
+      },
+      "a": {
+        "ar": "مارجريت تاتشر",
+        "en": "Margaret Thatcher"
+      },
+      "x": [
+        {
+          "ar": "تيريزا ماي",
+          "en": "Theresa May"
+        },
+        {
+          "ar": "إنديرا غاندي",
+          "en": "Indira Gandhi"
+        },
+        {
+          "ar": "جولدا مائير",
+          "en": "Golda Meir"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Margaret Thatcher",
+          "ev": [
+            "Margaret Thatcher",
+            "prime minister of the United Kingdom from 1979 to 1990"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Margaret Thatcher",
+          "ev": [
+            "Thatcher became the first female British prime minister",
+            "1979"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-016",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الرئيس الأمريكي اللي استقال سنة 1974؟",
+        "en": "Which US president resigned in 1974?"
+      },
+      "a": {
+        "ar": "ريتشارد نيكسون",
+        "en": "Richard Nixon"
+      },
+      "x": [
+        {
+          "ar": "ليندون جونسون",
+          "en": "Lyndon Johnson"
+        },
+        {
+          "ar": "جيرالد فورد",
+          "en": "Gerald Ford"
+        },
+        {
+          "ar": "جيمي كارتر",
+          "en": "Jimmy Carter"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Richard Nixon",
+          "ev": [
+            "Richard Nixon",
+            "resigned",
+            "1974"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-018",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "معبدي أبو سمبل اتنقلوا لمكان أعلى في ستينات القرن العشرين عشان ميغرقوش.",
+        "en": "The Abu Simbel temples were moved to higher ground in the 1960s to save them from flooding."
+      },
+      "a": true,
+      "note": {
+        "ar": "اتنقلوا بالكامل سنة 1968 عشان ميغرقوش.",
+        "en": "The whole complex was moved in 1968 so it would not be submerged."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abu Simbel temples",
+          "ev": [
+            "relocated in its entirety in 1968",
+            "higher ground"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-022",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "طيارة «الجامبو جت» الضخمة اتعملت في أنهي شركة؟",
+        "en": "The giant \"Jumbo Jet\" airliner was built by which company?"
+      },
+      "a": {
+        "ar": "بوينج",
+        "en": "Boeing"
+      },
+      "x": [
+        {
+          "ar": "إيرباص",
+          "en": "Airbus"
+        },
+        {
+          "ar": "لوكهيد",
+          "en": "Lockheed"
+        },
+        {
+          "ar": "فوكر",
+          "en": "Fokker"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Boeing 747",
+          "ev": [
+            "the 747 was the first airplane called a Jumbo Jet",
+            "Boeing 747"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-023",
+      "cat": "w-history",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتصنعت منّي 20 طيارة بس.",
+          "en": "Only 20 of me were ever built."
+        },
+        {
+          "ar": "اتوقفت عن الطيران سنة 2003.",
+          "en": "I stopped flying in 2003."
+        },
+        {
+          "ar": "كنت بطير أسرع من الصوت فوق المحيط.",
+          "en": "I flew faster than sound across the ocean."
+        },
+        {
+          "ar": "طيارة ركاب بريطانية فرنسية، ومنخاري بينزل وقت الهبوط.",
+          "en": "I am a British-French airliner with a nose that droops."
+        }
+      ],
+      "a": {
+        "ar": "كونكورد",
+        "en": "Concorde"
+      },
+      "x": [
+        {
+          "ar": "توبوليف تو-144",
+          "en": "Tupolev Tu-144"
+        },
+        {
+          "ar": "إيرباص A380",
+          "en": "Airbus A380"
+        },
+        {
+          "ar": "هندنبرج",
+          "en": "Hindenburg"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Concorde",
+          "ev": [
+            "twenty Concorde aircraft were built",
+            "Concorde"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Concorde",
+          "ev": [
+            "retired in 2003",
+            "27 years after commercial operations"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Concorde",
+          "ev": [
+            "droop nose",
+            "narrow fuselage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-024",
+      "cat": "w-history",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1931 في روسيا.",
+          "en": "I was born in 1931 in Russia."
+        },
+        {
+          "ar": "بقيت أمين عام الحزب الشيوعي سنة 1985.",
+          "en": "I became leader of the Communist Party in 1985."
+        },
+        {
+          "ar": "سياساتي اسمها «جلاسنوست» و«بيريسترويكا».",
+          "en": "My policies were called glasnost and perestroika."
+        },
+        {
+          "ar": "أخدت جايزة نوبل للسلام سنة 1990.",
+          "en": "I won the Nobel Peace Prize in 1990."
+        }
+      ],
+      "a": {
+        "ar": "ميخائيل جورباتشوف",
+        "en": "Mikhail Gorbachev"
+      },
+      "x": [
+        {
+          "ar": "نيكيتا خروتشوف",
+          "en": "Nikita Khrushchev"
+        },
+        {
+          "ar": "ليونيد بريجنيف",
+          "en": "Leonid Brezhnev"
+        },
+        {
+          "ar": "يوري أندروبوف",
+          "en": "Yuri Andropov"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mikhail Gorbachev",
+          "ev": [
+            "was born on 2 March 1931",
+            "Russian SFSR"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mikhail Gorbachev",
+          "ev": [
+            "general secretary of the Communist Party of the Soviet Union",
+            "from 1985"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mikhail Gorbachev",
+          "ev": [
+            "glasnost",
+            "perestroika"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mikhail Gorbachev",
+          "ev": [
+            "In October 1990, Gorbachev was awarded the Nobel Peace Prize",
+            "Gorbachev"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-027",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 1968 الأولمبياد اتعمل لأول مرة في أمريكا اللاتينية. في أنهي مدينة؟",
+        "en": "In 1968 the Olympics came to Latin America for the first time. In which city?"
+      },
+      "a": {
+        "ar": "مكسيكو سيتي",
+        "en": "Mexico City"
+      },
+      "x": [
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo"
+        },
+        {
+          "ar": "ميونخ",
+          "en": "Munich"
+        },
+        {
+          "ar": "روما",
+          "en": "Rome"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1968 Summer Olympics",
+          "ev": [
+            "held from 12 to 27 October 1968 in Mexico City",
+            "first Olympic Games to be staged in Latin America"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-028",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المدن دي بحسب سنة استضافتها للأولمبياد، من الأقدم.",
+        "en": "Put these Olympic host cities in order of the year they hosted, oldest first."
+      },
+      "items": [
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo",
+          "v": "1964"
+        },
+        {
+          "ar": "موسكو",
+          "en": "Moscow",
+          "v": "1980"
+        },
+        {
+          "ar": "برشلونة",
+          "en": "Barcelona",
+          "v": "1992"
+        },
+        {
+          "ar": "أتلانتا",
+          "en": "Atlanta",
+          "v": "1996"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1964 Summer Olympics",
+          "ev": [
+            "held from 10 to 24 October 1964 in Tokyo",
+            "Japan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1980 Summer Olympics",
+          "ev": [
+            "held from 19 July to 3 August 1980 in Moscow",
+            "Soviet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1992 Summer Olympics",
+          "ev": [
+            "held from 25 July to 9 August 1992 in Barcelona",
+            "Spain"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1996 Summer Olympics",
+          "ev": [
+            "held from July 19 to August 4, 1996 in Atlanta",
+            "Georgia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-029",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كأس العالم 2002 اتعمل في أنهي بلدين مع بعض؟",
+        "en": "Which two countries co-hosted the 2002 World Cup?"
+      },
+      "a": {
+        "ar": "كوريا الجنوبية واليابان",
+        "en": "South Korea and Japan"
+      },
+      "x": [
+        {
+          "ar": "أمريكا وكندا",
+          "en": "USA and Canada"
+        },
+        {
+          "ar": "إسبانيا والبرتغال",
+          "en": "Spain and Portugal"
+        },
+        {
+          "ar": "الصين وتايلاند",
+          "en": "China and Thailand"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2002 FIFA World Cup",
+          "ev": [
+            "held from 31 May to 30 June 2002",
+            "sites in South Korea and Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-032",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "لويز براون، أول طفلة أنابيب في العالم، اتولدت في الولايات المتحدة.",
+        "en": "Louise Brown, the world's first test-tube baby, was born in the United States."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولدت في إنجلترا سنة 1978.",
+        "en": "She was born in England in 1978."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Louise Brown",
+          "ev": [
+            "Louise Joy Brown",
+            "is an English woman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-033",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين أعلن سنة 1955 أول لقاح ناجح ضد شلل الأطفال؟",
+        "en": "Who announced the first successful polio vaccine in 1955?"
+      },
+      "a": {
+        "ar": "جوناس سالك",
+        "en": "Jonas Salk"
+      },
+      "x": [
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "ألكسندر فليمنج",
+          "en": "Alexander Fleming"
+        },
+        {
+          "ar": "إدوارد جينر",
+          "en": "Edward Jenner"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jonas Salk",
+          "ev": [
+            "Jonas Salk",
+            "polio",
+            "1955"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-034",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالمين اللي اقترحوا شكل الحلزون المزدوج للـDNA سنة 1953؟",
+        "en": "Which two scientists proposed the double-helix structure of DNA in 1953?"
+      },
+      "a": {
+        "ar": "فرانسيس كريك وجيمس واطسون",
+        "en": "Francis Crick and James D. Watson"
+      },
+      "x": [
+        {
+          "ar": "لويس باستير وروبرت كوخ",
+          "en": "Louis Pasteur and Robert Koch"
+        },
+        {
+          "ar": "جريجور مندل وتشارلز داروين",
+          "en": "Gregor Mendel and Charles Darwin"
+        },
+        {
+          "ar": "ماري كوري وهنري بيكريل",
+          "en": "Marie Curie and Henri Becquerel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+          "ev": [
+            "Francis Crick and James D. Watson",
+            "double helix",
+            "1953"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-035",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين عالم المحيطات الأمريكي اللي شارك في قيادة البعثة اللي لقت حطام تيتانيك سنة 1985؟",
+        "en": "Which American oceanographer co-led the 1985 expedition that found the wreck of the Titanic?"
+      },
+      "a": {
+        "ar": "روبرت بالارد",
+        "en": "Robert Ballard"
+      },
+      "x": [
+        {
+          "ar": "جاك كوستو",
+          "en": "Jacques Cousteau"
+        },
+        {
+          "ar": "ثور هيردال",
+          "en": "Thor Heyerdahl"
+        },
+        {
+          "ar": "دون والش",
+          "en": "Don Walsh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wreck of the Titanic",
+          "ev": [
+            "wreck was discovered by a joint French American expedition",
+            "Robert Ballard of the Woods Hole Oceanographic Institution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-037",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ناقلة النفط «إكسون فالديز» سببت سنة 1989 تسرب نفط ضخم قدام ساحل أنهي ولاية أمريكية؟",
+        "en": "The oil tanker Exxon Valdez caused a huge spill in 1989 off the coast of which US state?"
+      },
+      "a": {
+        "ar": "ألاسكا",
+        "en": "Alaska"
+      },
+      "x": [
+        {
+          "ar": "كاليفورنيا",
+          "en": "California"
+        },
+        {
+          "ar": "فلوريدا",
+          "en": "Florida"
+        },
+        {
+          "ar": "تكساس",
+          "en": "Texas"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Exxon Valdez oil spill",
+          "ev": [
+            "March 24, 1989 the spill occurred when Exxon Valdez",
+            "Tatitlek, Alaska"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-042",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين المعماري اللي صمم الهرم الزجاجي قدام متحف اللوفر في باريس؟",
+        "en": "Which architect designed the glass pyramid outside the Louvre in Paris?"
+      },
+      "a": {
+        "ar": "آي إم باي",
+        "en": "I. M. Pei"
+      },
+      "x": [
+        {
+          "ar": "نورمان فوستر",
+          "en": "Norman Foster"
+        },
+        {
+          "ar": "فرانك جيري",
+          "en": "Frank Gehry"
+        },
+        {
+          "ar": "رينزو بيانو",
+          "en": "Renzo Piano"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Louvre Pyramid",
+          "ev": [
+            "large glass and metal entrance way and skylight designed by the Chinese American architect I. M. Pei",
+            "Louvre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-043",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اتبنت برازيليا سنة 1960 عشان تبقى عاصمة جديدة لأنهي بلد؟",
+        "en": "Brasília was built as a brand-new capital, inaugurated in 1960, for which country?"
+      },
+      "a": {
+        "ar": "البرازيل",
+        "en": "Brazil"
+      },
+      "x": [
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        },
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brasília",
+          "ev": [
+            "Brasilia was built in 41 months and was officially inaugurated in 21 April 1960",
+            "Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-044",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "برج خليفة في دبي اتفتح رسمياً سنة كام؟",
+        "en": "In which year was the Burj Khalifa in Dubai officially opened?"
+      },
+      "a": 2010,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "4 January 2010",
+            "opened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-046",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "نيلسون مانديلا خرج من السجن سنة كام؟",
+        "en": "In which year was Nelson Mandela released from prison?"
+      },
+      "a": 1990,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nelson Mandela",
+          "ev": [
+            "released him in 1990",
+            "Mandela"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-047",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مهرجان وودستوك الموسيقي سنة 1969 اتعمل في أنهي ولاية أمريكية؟",
+        "en": "The 1969 Woodstock music festival took place in which US state?"
+      },
+      "a": {
+        "ar": "نيويورك",
+        "en": "New York"
+      },
+      "x": [
+        {
+          "ar": "كاليفورنيا",
+          "en": "California"
+        },
+        {
+          "ar": "تكساس",
+          "en": "Texas"
+        },
+        {
+          "ar": "فلوريدا",
+          "en": "Florida"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Woodstock",
+          "ev": [
+            "music festival held from August 15 to 18, 1969",
+            "Bethel, New York"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-048",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة أطلقت أول محطة فضاء في العالم، «ساليوت 1»، سنة 1971؟",
+        "en": "Which country launched the world's first space station, Salyut 1, in 1971?"
+      },
+      "a": {
+        "ar": "الاتحاد السوفيتي",
+        "en": "The Soviet Union"
+      },
+      "x": [
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Salyut 1",
+          "ev": [
+            "Salyut 1",
+            "first space station",
+            "Soviet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-049",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الرئيس الأمريكي اللي وعد سنة 1961 بإنزال إنسان على القمر قبل نهاية العقد؟",
+        "en": "Which US president promised in 1961 to land a man on the Moon before the decade was out?"
+      },
+      "a": {
+        "ar": "جون إف كينيدي",
+        "en": "John F. Kennedy"
+      },
+      "x": [
+        {
+          "ar": "ليندون جونسون",
+          "en": "Lyndon Johnson"
+        },
+        {
+          "ar": "دوايت أيزنهاور",
+          "en": "Dwight Eisenhower"
+        },
+        {
+          "ar": "هاري ترومان",
+          "en": "Harry Truman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo program",
+          "ev": [
+            "Kennedy",
+            "end of the decade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-050",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "فين اتعمل زفاف الأمير تشارلز والليدي ديانا سنة 1981؟",
+        "en": "Where was the 1981 wedding of Prince Charles and Lady Diana Spencer held?"
+      },
+      "a": {
+        "ar": "كاتدرائية سانت بول",
+        "en": "St Paul's Cathedral"
+      },
+      "x": [
+        {
+          "ar": "وستمنستر آبي",
+          "en": "Westminster Abbey"
+        },
+        {
+          "ar": "قلعة وندسور",
+          "en": "Windsor Castle"
+        },
+        {
+          "ar": "قصر باكنجهام",
+          "en": "Buckingham Palace"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wedding of Prince Charles and Lady Diana Spencer",
+          "ev": [
+            "St Paul's Cathedral",
+            "29 July 1981"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-052",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "نفق المانش بيربط إنجلترا بأنهي بلد؟",
+        "en": "The Channel Tunnel links England with which country?"
+      },
+      "a": {
+        "ar": "فرنسا",
+        "en": "France"
+      },
+      "x": [
+        {
+          "ar": "بلجيكا",
+          "en": "Belgium"
+        },
+        {
+          "ar": "هولندا",
+          "en": "The Netherlands"
+        },
+        {
+          "ar": "أيرلندا",
+          "en": "Ireland"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Channel Tunnel",
+          "ev": [
+            "connects Folkestone in the United Kingdom with Coquelles in northern France",
+            "France"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-055",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي وكالة فضاء أمريكية أرسلت رواد أبولو للقمر؟",
+        "en": "Which US agency sent the Apollo astronauts to the Moon?"
+      },
+      "a": {
+        "ar": "ناسا",
+        "en": "NASA"
+      },
+      "x": [
+        {
+          "ar": "إيسا",
+          "en": "ESA"
+        },
+        {
+          "ar": "روسكوسموس",
+          "en": "Roscosmos"
+        },
+        {
+          "ar": "جاكسا",
+          "en": "JAXA"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Apollo program",
+          "ev": [
+            "NASA",
+            "Apollo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-3-056",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول رئيس أمريكي من أصل أفريقي اتنتخب سنة 2008؟",
+        "en": "Who was elected in 2008 as the first African-American president of the United States?"
+      },
+      "a": {
+        "ar": "باراك أوباما",
+        "en": "Barack Obama"
+      },
+      "x": [
+        {
+          "ar": "كولن باول",
+          "en": "Colin Powell"
+        },
+        {
+          "ar": "جيسي جاكسون",
+          "en": "Jesse Jackson"
+        },
+        {
+          "ar": "كوندوليزا رايس",
+          "en": "Condoleezza Rice"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Barack Obama",
+          "ev": [
+            "Barack Obama",
+            "first African American"
+          ]
+        }
+      ]
+    }
+  ]
+}

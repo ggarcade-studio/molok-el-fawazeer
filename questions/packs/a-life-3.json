@@ -1,0 +1,1357 @@
+{
+  "pack": "a-life-3",
+  "about": "",
+  "questions": [
+    {
+      "id": "a-life-3-001",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مدينة الإسماعيلية اتسمّت على اسم مين؟",
+        "en": "Whom is the city of Ismailia named after?"
+      },
+      "a": {
+        "ar": "الخديوي إسماعيل",
+        "en": "Khedive Isma'il Pasha"
+      },
+      "x": [
+        {
+          "ar": "الخديوي توفيق",
+          "en": "Khedive Tawfik"
+        },
+        {
+          "ar": "سعيد باشا",
+          "en": "Said Pasha"
+        },
+        {
+          "ar": "محمد علي باشا",
+          "en": "Muhammad Ali Pasha"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ismailia",
+          "ev": [
+            "founded in 1863",
+            "Khedive Isma'il Pasha",
+            "after whom the city is named"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-002",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة مصرية بيقولوا عليها أكبر متحف مفتوح في العالم؟",
+        "en": "Which Egyptian city is called the world's greatest open-air museum?"
+      },
+      "a": {
+        "ar": "الأقصر",
+        "en": "Luxor"
+      },
+      "x": [
+        {
+          "ar": "أسوان",
+          "en": "Aswan"
+        },
+        {
+          "ar": "المنيا",
+          "en": "Minya"
+        },
+        {
+          "ar": "الجيزة",
+          "en": "Giza"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Luxor",
+          "ev": [
+            "Luxor",
+            "greatest open air museum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-003",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مدينة بيتقال عليها «مدينة الألف مئذنة»؟",
+        "en": "Which city is nicknamed the \"City of a Thousand Minarets\"?"
+      },
+      "a": {
+        "ar": "القاهرة",
+        "en": "Cairo"
+      },
+      "x": [
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "طنطا",
+          "en": "Tanta"
+        },
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo",
+          "ev": [
+            "titled the city of a thousand minaret",
+            "Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-005",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم مدينة المنصورة معناه إيه؟",
+        "en": "The name of the Delta city of Mansoura means what?"
+      },
+      "a": {
+        "ar": "المنتصرة",
+        "en": "The Victorious"
+      },
+      "x": [
+        {
+          "ar": "الحصينة",
+          "en": "The Fortified"
+        },
+        {
+          "ar": "الخضراء",
+          "en": "The Green"
+        },
+        {
+          "ar": "العالية",
+          "en": "The High"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mansoura, Egypt",
+          "ev": [
+            "the Victorious",
+            "is a city in Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-009",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "وسط البلد في القاهرة اتخطط في القرن التاسع عشر على الطراز الباريسي.",
+        "en": "Downtown Cairo was laid out in the 19th century in the style of Paris."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Downtown Cairo",
+          "ev": [
+            "Paris",
+            "Ismail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-010",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "العاصمة الإدارية الجديدة موجودة في الغرب من القاهرة.",
+        "en": "Egypt's New Administrative Capital lies to the west of Cairo."
+      },
+      "a": false,
+      "note": {
+        "ar": "بتتبني شرق القاهرة.",
+        "en": "It is being built to the east of Cairo."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The New Capital",
+          "ev": [
+            "45 kilometres",
+            "east of Cairo",
+            "New Capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-011",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "شرم الشيخ على ساحل البحر المتوسط.",
+        "en": "Sharm El-Sheikh is on the Mediterranean coast."
+      },
+      "a": false,
+      "note": {
+        "ar": "هي على البحر الأحمر، في جنوب سيناء.",
+        "en": "It is on the Red Sea, in southern Sinai."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sharm El Sheikh",
+          "ev": [
+            "Red Sea",
+            "Sinai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-014",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الخط الأول لمترو القاهرة بيمشي من حلوان لأنهي منطقة؟",
+        "en": "Cairo Metro's Line 1 runs from Helwan to which district?"
+      },
+      "a": {
+        "ar": "المرج",
+        "en": "El Marg"
+      },
+      "x": [
+        {
+          "ar": "شبرا الخيمة",
+          "en": "Shubra El Kheima"
+        },
+        {
+          "ar": "المعادي",
+          "en": "Maadi"
+        },
+        {
+          "ar": "إمبابة",
+          "en": "Imbaba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cairo Metro",
+          "ev": [
+            "Line 1",
+            "Helwan",
+            "El Marg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-015",
+      "cat": "a-life",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المدن دي من الأقدم للأحدث في التأسيس.",
+        "en": "Put these Egyptian cities in order of founding, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria",
+          "v": "331 BC"
+        },
+        {
+          "ar": "القاهرة",
+          "en": "Cairo",
+          "v": "969"
+        },
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said",
+          "v": "1859"
+        },
+        {
+          "ar": "مدينة 6 أكتوبر",
+          "en": "6th of October City",
+          "v": "1979"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alexandria",
+          "ev": [
+            "331 BC",
+            "Alexander the Great"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo",
+          "ev": [
+            "969",
+            "Fatimid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "established in 1859",
+            "building of the Suez Canal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "6th of October (city)",
+          "ev": [
+            "was established in 1979",
+            "Anwar Sadat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-016",
+      "cat": "a-life",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش على البحر المتوسط؟",
+        "en": "Which of these cities is not on the Mediterranean?"
+      },
+      "a": {
+        "ar": "السويس",
+        "en": "Suez"
+      },
+      "x": [
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria"
+        },
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "دمياط",
+          "en": "Damietta"
+        }
+      ],
+      "why": {
+        "ar": "السويس على البحر الأحمر؛ التلاتة التانيين على المتوسط.",
+        "en": "Suez is on the Red Sea; the other three are Mediterranean ports."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez",
+          "ev": [
+            "Suez",
+            "located on the north coast of the Gulf of Suez on the Red Sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexandria",
+          "ev": [
+            "largest city on the Mediterranean coast",
+            "founded in 331 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Port Said",
+          "ev": [
+            "along the coast of the Mediterranean Sea",
+            "northern mouth of the Suez Canal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Damietta",
+          "ev": [
+            "from the Mediterranean Sea",
+            "Damietta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-017",
+      "cat": "a-life",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مدينة في الدلتا؟",
+        "en": "Which of these is not a Nile Delta city?"
+      },
+      "a": {
+        "ar": "المنيا",
+        "en": "Minya"
+      },
+      "x": [
+        {
+          "ar": "طنطا",
+          "en": "Tanta"
+        },
+        {
+          "ar": "دمياط",
+          "en": "Damietta"
+        },
+        {
+          "ar": "الزقازيق",
+          "en": "Zagazig"
+        }
+      ],
+      "why": {
+        "ar": "المنيا في صعيد مصر؛ التلاتة التانيين في الدلتا.",
+        "en": "Minya is in Upper Egypt; the other three are in the Delta."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Minya, Egypt",
+          "ev": [
+            "Minya",
+            "is the capital of the Minya governorate in Upper Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tanta",
+          "ev": [
+            "Tanta is located in the center of the Nile Delta",
+            "Tanta"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Damietta",
+          "ev": [
+            "kilometres from the mouth of the eastern tributary of the Nile Delta",
+            "Damietta"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Zagazig",
+          "ev": [
+            "situated in the eastern part of the Nile Delta",
+            "Zagazig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-019",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "حديقة الأزهر في القاهرة اتعملت مكان إيه قبل كده؟",
+        "en": "Cairo's Al-Azhar Park was created on the site of what?"
+      },
+      "a": {
+        "ar": "مقلب قديم",
+        "en": "A landfill"
+      },
+      "x": [
+        {
+          "ar": "مقابر قديمة",
+          "en": "An old cemetery"
+        },
+        {
+          "ar": "مصنع مهجور",
+          "en": "An abandoned factory"
+        },
+        {
+          "ar": "بحيرة ناشفة",
+          "en": "A dried-up lake"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Azhar Park",
+          "ev": [
+            "historically used as a landfill",
+            "debris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-020",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "بدأ بنائي الفعلي سنة 2005.",
+          "en": "My actual construction began in 2005."
+        },
+        {
+          "ar": "افتتاحي اتأجّل أكتر من مرة.",
+          "en": "My opening was postponed several times."
+        },
+        {
+          "ar": "في القاعة الكبيرة جوايا تمثال ضخم لرمسيس التاني.",
+          "en": "A colossal statue of Ramesses II stands in my great hall."
+        },
+        {
+          "ar": "جوايا مجموعة توت عنخ آمون الكاملة.",
+          "en": "I hold the complete Tutankhamun collection."
+        }
+      ],
+      "a": {
+        "ar": "المتحف المصري الكبير",
+        "en": "The Grand Egyptian Museum"
+      },
+      "x": [
+        {
+          "ar": "المتحف المصري بالتحرير",
+          "en": "The Egyptian Museum in Tahrir"
+        },
+        {
+          "ar": "متحف الحضارة",
+          "en": "National Museum of Egyptian Civilization"
+        },
+        {
+          "ar": "متحف النوبة",
+          "en": "The Nubian Museum"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Grand Egyptian Museum",
+          "ev": [
+            "actual construction began in 2005",
+            "Grand Egyptian Museum"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Grand Egyptian Museum",
+          "ev": [
+            "opening has been postponed several times",
+            "Grand Egyptian Museum"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Grand Egyptian Museum",
+          "ev": [
+            "statue of pharaoh Ramesses II",
+            "atrium",
+            "Grand Egyptian Museum"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Grand Egyptian Museum",
+          "ev": [
+            "complete king Tutankhamun collection",
+            "5398 pieces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-024",
+      "cat": "a-life",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الجنيه المصري بينقسم لمية قرش.",
+        "en": "The Egyptian pound is divided into 100 piastres."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian pound",
+          "ev": [
+            "divided into 100 piastre",
+            "Egyptian pound"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-027",
+      "cat": "a-life",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد فيهم مش من الحلويات؟",
+        "en": "Which of these Egyptian foods is not a dessert?"
+      },
+      "a": {
+        "ar": "الطعمية",
+        "en": "Ta'meya (falafel)"
+      },
+      "x": [
+        {
+          "ar": "البسبوسة",
+          "en": "Basbousa"
+        },
+        {
+          "ar": "الكنافة",
+          "en": "Kunafa"
+        },
+        {
+          "ar": "أم علي",
+          "en": "Om Ali"
+        }
+      ],
+      "why": {
+        "ar": "الطعمية أكلة مالحة؛ التلاتة التانيين حلويات.",
+        "en": "Ta'meya is a savoury snack; the other three are desserts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Falafel",
+          "ev": [
+            "in Egypt it is typically prepared with fava beans",
+            "Falafel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Basbousa",
+          "ev": [
+            "sweet syrup soaked semolina dessert",
+            "Basbousa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Knafeh",
+          "ev": [
+            "dessert made with kadayif",
+            "soaked in a sweet sugar based syrup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Om Ali",
+          "ev": [
+            "Om Ali",
+            "dessert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-029",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «فلاح» معناها إيه؟",
+        "en": "The word \"fellah\", common in Egypt, means what?"
+      },
+      "a": {
+        "ar": "مزارع",
+        "en": "A farmer"
+      },
+      "x": [
+        {
+          "ar": "صياد",
+          "en": "A fisherman"
+        },
+        {
+          "ar": "تاجر",
+          "en": "A merchant"
+        },
+        {
+          "ar": "حداد",
+          "en": "A blacksmith"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fellah",
+          "ev": [
+            "is a farmer or agriculture",
+            "Middle East and North Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-030",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المشربية في بيوت القاهرة القديمة هي إيه؟",
+        "en": "In old Cairene architecture, what is a mashrabiya?"
+      },
+      "a": {
+        "ar": "شباك خشب مخرّم",
+        "en": "Carved wood latticework"
+      },
+      "x": [
+        {
+          "ar": "سقف قبة",
+          "en": "A domed roof"
+        },
+        {
+          "ar": "بوابة حديد",
+          "en": "An iron gate"
+        },
+        {
+          "ar": "سلم رخام",
+          "en": "A marble staircase"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mashrabiya",
+          "ev": [
+            "type of projecting oriel window enclosed with carved wood latticework",
+            "Mashrabiya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-031",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المراكب الشراعية الخشب اللي في النيل اسمها إيه؟",
+        "en": "What are the traditional wooden sailboats of the Nile called?"
+      },
+      "a": {
+        "ar": "فلوكة",
+        "en": "Felucca"
+      },
+      "x": [
+        {
+          "ar": "دهو",
+          "en": "Dhow"
+        },
+        {
+          "ar": "جندول",
+          "en": "Gondola"
+        },
+        {
+          "ar": "جانك",
+          "en": "Junk"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Felucca",
+          "ev": [
+            "felucca",
+            "traditional wooden sailing boat",
+            "Nile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-032",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مصر اتسمّت «هوليوود الشرق» بسبب إيه؟",
+        "en": "Egypt was once called the \"Hollywood of the East\" because of what?"
+      },
+      "a": {
+        "ar": "السينما",
+        "en": "Its film industry"
+      },
+      "x": [
+        {
+          "ar": "الموسيقى",
+          "en": "Its music"
+        },
+        {
+          "ar": "الفنادق",
+          "en": "Its hotels"
+        },
+        {
+          "ar": "الرياضة",
+          "en": "Its sports"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cinema of Egypt",
+          "ev": [
+            "Hollywood of the East",
+            "film industry",
+            "Cairo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-033",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "القطن المصري مشهور بإيه؟",
+        "en": "Egyptian cotton is prized for what?"
+      },
+      "a": {
+        "ar": "ألياف طويلة جدًا",
+        "en": "Long fibers"
+      },
+      "x": [
+        {
+          "ar": "ألوانه الطبيعية",
+          "en": "Its natural colours"
+        },
+        {
+          "ar": "مقاومته للنار",
+          "en": "Its fire resistance"
+        },
+        {
+          "ar": "مرونته",
+          "en": "Its stretchiness"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gossypium barbadense",
+          "ev": [
+            "long fibers",
+            "Egyptian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-035",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي رواية دي لنجيب محفوظ؟",
+        "en": "Which of these novels is by Naguib Mahfouz?"
+      },
+      "a": {
+        "ar": "زقاق المدق",
+        "en": "Midaq Alley"
+      },
+      "x": [
+        {
+          "ar": "زينب",
+          "en": "Zaynab"
+        },
+        {
+          "ar": "عودة الروح",
+          "en": "Return of the Spirit"
+        },
+        {
+          "ar": "أرض النفاق",
+          "en": "The Land of Hypocrisy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Midaq Alley (novel)",
+          "ev": [
+            "Midaq Alley",
+            "1947",
+            "Naguib Mahfouz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-037",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المعماري المصري حسن فتحي اشتهر بالبناء بأنهي خامة؟",
+        "en": "The Egyptian architect Hassan Fathy was famous for building with which material?"
+      },
+      "a": {
+        "ar": "الطوب اللبن",
+        "en": "Mud brick"
+      },
+      "x": [
+        {
+          "ar": "الرخام",
+          "en": "Marble"
+        },
+        {
+          "ar": "الزجاج",
+          "en": "Glass"
+        },
+        {
+          "ar": "الصلب",
+          "en": "Steel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hassan Fathy",
+          "ev": [
+            "notably mud brick construction",
+            "Fathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-039",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في بلبيس سنة 1935.",
+          "en": "I was born in Bilbeis in 1935."
+        },
+        {
+          "ar": "اشتغلت في مستشفى هيرفيلد في بريطانيا.",
+          "en": "I worked at Harefield Hospital in Britain."
+        },
+        {
+          "ar": "جراح قلب وعملت عمليات زرع قلب.",
+          "en": "I am a heart surgeon who performed transplants."
+        },
+        {
+          "ar": "أسست مركز القلب في أسوان.",
+          "en": "I founded a heart centre in Aswan."
+        }
+      ],
+      "a": {
+        "ar": "مجدي يعقوب",
+        "en": "Magdi Yacoub"
+      },
+      "x": [
+        {
+          "ar": "محمد غنيم",
+          "en": "Mohamed Ghoneim"
+        },
+        {
+          "ar": "أحمد زويل",
+          "en": "Ahmed Zewail"
+        },
+        {
+          "ar": "علي مصطفى مشرفة",
+          "en": "Ali Moustafa Mosharafa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Magdi Yacoub",
+          "ev": [
+            "Bilbeis",
+            "1935"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Magdi Yacoub",
+          "ev": [
+            "Harefield",
+            "heart"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Magdi Yacoub",
+          "ev": [
+            "aswan heart centre",
+            "Aswan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-040",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في المنيا سنة 1889.",
+          "en": "I was born in Minya in 1889."
+        },
+        {
+          "ar": "فقدت بصري وأنا طفل صغير.",
+          "en": "I lost my sight as a young child."
+        },
+        {
+          "ar": "كتبت سيرتي الذاتية في «الأيام».",
+          "en": "I wrote my autobiography, \"The Days\"."
+        },
+        {
+          "ar": "لقبي «عميد الأدب العربي».",
+          "en": "I am known as the \"Dean of Arabic Literature\"."
+        }
+      ],
+      "a": {
+        "ar": "طه حسين",
+        "en": "Taha Hussein"
+      },
+      "x": [
+        {
+          "ar": "توفيق الحكيم",
+          "en": "Tawfiq al-Hakim"
+        },
+        {
+          "ar": "عباس العقاد",
+          "en": "Abbas al-Aqqad"
+        },
+        {
+          "ar": "يحيى حقي",
+          "en": "Yahya Haqqi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Taha Hussein",
+          "ev": [
+            "Taha Hussein",
+            "Dean of Arabic Literature",
+            "1889"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taha Hussein",
+          "ev": [
+            "Taha Hussein was born",
+            "Minya Governorate",
+            "became blind"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Taha Hussein",
+          "ev": [
+            "best known for his autobiography",
+            "The Days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-041",
+      "cat": "a-life",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في محافظة الغربية سنة 1917.",
+          "en": "I was born in Gharbia Governorate in 1917."
+        },
+        {
+          "ar": "كنت أول ست تشتغل في هيئة التدريس بجامعة القاهرة.",
+          "en": "I was the first woman to hold a post at Cairo University."
+        },
+        {
+          "ar": "حصلت على دكتوراه في الإشعاع الذري.",
+          "en": "I earned a doctorate in atomic radiation."
+        },
+        {
+          "ar": "أنا أول عالمة ذرة مصرية.",
+          "en": "I am the first Egyptian woman nuclear physicist."
+        }
+      ],
+      "a": {
+        "ar": "سميرة موسى",
+        "en": "Sameera Moussa"
+      },
+      "x": [
+        {
+          "ar": "درية شفيق",
+          "en": "Doria Shafik"
+        },
+        {
+          "ar": "نوال السعداوي",
+          "en": "Nawal El Saadawi"
+        },
+        {
+          "ar": "هدى شعراوي",
+          "en": "Huda Sha'arawi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sameera Moussa",
+          "ev": [
+            "Sameera Moussa",
+            "she is the first female Egyptian",
+            "doctorate in atomic radiation"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sameera Moussa",
+          "ev": [
+            "Moussa was born in Egypt in Gharbia Governorate in 1917",
+            "Gharbia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sameera Moussa",
+          "ev": [
+            "first assistant professor",
+            "first woman to hold a university post"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-042",
+      "cat": "a-life",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين النحات اللي عمل تمثال «نهضة مصر» اللي دلوقتي قدام جامعة القاهرة؟",
+        "en": "Which sculptor made the \"Egypt's Awakening\" statue, now outside Cairo University?"
+      },
+      "a": {
+        "ar": "محمود مختار",
+        "en": "Mahmoud Mokhtar"
+      },
+      "x": [
+        {
+          "ar": "جمال السجيني",
+          "en": "Gamal El-Sagini"
+        },
+        {
+          "ar": "محمد حسن",
+          "en": "Mohamed Hassan"
+        },
+        {
+          "ar": "صلاح عبد الكريم",
+          "en": "Salah Abdel Karim"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mahmoud Mokhtar",
+          "ev": [
+            "outside Cairo University",
+            "Mahmoud Mokhtar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-046",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه هي «العيدية» اللي بياخدها الأطفال في العيد؟",
+        "en": "What is the \"eidiya\" that Egyptian children receive at Eid?"
+      },
+      "a": {
+        "ar": "فلوس",
+        "en": "Money"
+      },
+      "x": [
+        {
+          "ar": "لبس جديد",
+          "en": "New clothes"
+        },
+        {
+          "ar": "لعبة",
+          "en": "A toy"
+        },
+        {
+          "ar": "كحك",
+          "en": "Kahk biscuits"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eidiyah",
+          "ev": [
+            "in the form of money",
+            "children"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-047",
+      "cat": "a-life",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "قلعة قايتباي في الإسكندرية اتبنت مكان فنار الإسكندرية القديم.",
+        "en": "The Citadel of Qaitbay in Alexandria was built on the site of the ancient Lighthouse of Alexandria."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Citadel of Qaitbay",
+          "ev": [
+            "erected on the site of the former lighthouse of Alexandria",
+            "Qaitbay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-048",
+      "cat": "a-life",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مدينة الإنتاج الإعلامي في مصر موجودة في أنهي مدينة؟",
+        "en": "Egypt's Media Production City is located in which city?"
+      },
+      "a": {
+        "ar": "6 أكتوبر",
+        "en": "6th of October City"
+      },
+      "x": [
+        {
+          "ar": "العاشر من رمضان",
+          "en": "10th of Ramadan City"
+        },
+        {
+          "ar": "الشروق",
+          "en": "El Shorouk"
+        },
+        {
+          "ar": "العبور",
+          "en": "Obour"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian Media Production City",
+          "ev": [
+            "6th of October City",
+            "Media Production City"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-049",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الغردقة كبرت من قرية صغيرة لـإيه لحد ما بقت منتجع كبير؟",
+        "en": "Hurghada grew from a small what into a major resort?"
+      },
+      "a": {
+        "ar": "قرية صيادين",
+        "en": "Fishing village"
+      },
+      "x": [
+        {
+          "ar": "ميناء تجاري",
+          "en": "Trading port"
+        },
+        {
+          "ar": "قاعدة عسكرية",
+          "en": "Military base"
+        },
+        {
+          "ar": "مدينة صناعية",
+          "en": "Industrial town"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hurghada",
+          "ev": [
+            "Hurghada has grown from a small fishing village",
+            "resort destinations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-life-3-053",
+      "cat": "a-life",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "نجيب محفوظ كسب جايزة نوبل في أنهي مجال؟",
+        "en": "In which field did Naguib Mahfouz win the Nobel Prize?"
+      },
+      "a": {
+        "ar": "الأدب",
+        "en": "Literature"
+      },
+      "x": [
+        {
+          "ar": "السلام",
+          "en": "Peace"
+        },
+        {
+          "ar": "الكيمياء",
+          "en": "Chemistry"
+        },
+        {
+          "ar": "الطب",
+          "en": "Medicine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Naguib Mahfouz",
+          "ev": [
+            "Nobel Prize in Literature",
+            "Egyptian writer"
+          ]
+        }
+      ]
+    }
+  ]
+}
