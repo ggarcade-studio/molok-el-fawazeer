@@ -1,0 +1,1845 @@
+{
+  "pack": "w-science-3",
+  "about": "More science and nature: space, the body, animals, everyday physics and chemistry, and famous scientists.",
+  "questions": [
+    {
+      "id": "w-science-3-001",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أقرب كوكب للشمس هو أنهي كوكب؟",
+        "en": "Which planet is closest to the Sun?"
+      },
+      "a": {
+        "ar": "عطارد",
+        "en": "Mercury"
+      },
+      "x": [
+        {
+          "ar": "الزهرة",
+          "en": "Venus"
+        },
+        {
+          "ar": "المريخ",
+          "en": "Mars"
+        },
+        {
+          "ar": "الأرض",
+          "en": "Earth"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mercury (planet)",
+          "ev": [
+            "Mercury",
+            "closest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-002",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم المجرة اللي الأرض والمجموعة الشمسية جواها؟",
+        "en": "What is the name of the galaxy that contains Earth and the Solar System?"
+      },
+      "a": {
+        "ar": "درب التبانة",
+        "en": "The Milky Way"
+      },
+      "x": [
+        {
+          "ar": "أندروميدا",
+          "en": "Andromeda"
+        },
+        {
+          "ar": "الدوامة",
+          "en": "The Whirlpool"
+        },
+        {
+          "ar": "السومبريرو",
+          "en": "The Sombrero"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Milky Way",
+          "ev": [
+            "Milky Way",
+            "includes the Solar System"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-003",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كام كوكب في المجموعة الشمسية؟",
+        "en": "How many planets are in the Solar System?"
+      },
+      "a": {
+        "ar": "8",
+        "en": "8"
+      },
+      "x": [
+        {
+          "ar": "7",
+          "en": "7"
+        },
+        {
+          "ar": "9",
+          "en": "9"
+        },
+        {
+          "ar": "10",
+          "en": "10"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Solar System",
+          "ev": [
+            "eight planets",
+            "Solar System"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-004",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الشمس معظمها مكوّن من أنهي عنصر؟",
+        "en": "Which element makes up most of the Sun?"
+      },
+      "a": {
+        "ar": "الهيدروجين",
+        "en": "Hydrogen"
+      },
+      "x": [
+        {
+          "ar": "الحديد",
+          "en": "Iron"
+        },
+        {
+          "ar": "الكربون",
+          "en": "Carbon"
+        },
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sun",
+          "ev": [
+            "hydrogen",
+            "73%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-005",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أكبر قمر في المجموعة الشمسية كلها اسمه إيه؟",
+        "en": "What is the largest moon in the whole Solar System?"
+      },
+      "a": {
+        "ar": "جانيميد",
+        "en": "Ganymede"
+      },
+      "x": [
+        {
+          "ar": "تيتان",
+          "en": "Titan"
+        },
+        {
+          "ar": "كاليستو",
+          "en": "Callisto"
+        },
+        {
+          "ar": "يوروبا",
+          "en": "Europa"
+        }
+      ],
+      "note": {
+        "ar": "ده قمر المشتري، وأكبر كمان من عطارد.",
+        "en": "It orbits Jupiter and is even bigger than Mercury."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ganymede (moon)",
+          "ev": [
+            "Ganymede",
+            "largest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-006",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "العالم اللي اكتشف أكبر 4 أقمار للمشتري بالتلسكوب سنة 1610 هو مين؟",
+        "en": "Which scientist spotted Jupiter's four largest moons with a telescope in 1610?"
+      },
+      "a": {
+        "ar": "جاليليو جاليلي",
+        "en": "Galileo Galilei"
+      },
+      "x": [
+        {
+          "ar": "يوهانس كبلر",
+          "en": "Johannes Kepler"
+        },
+        {
+          "ar": "إدموند هالي",
+          "en": "Edmond Halley"
+        },
+        {
+          "ar": "إدوين هابل",
+          "en": "Edwin Hubble"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Galilean moons",
+          "ev": [
+            "1610",
+            "Galileo Galilei"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-007",
+      "cat": "w-science",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "اليوم على كوكب الزهرة أطول من سنته.",
+        "en": "A day on Venus is longer than a year on Venus."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Venus",
+          "ev": [
+            "243",
+            "224.7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-008",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اللي بيسبب المد والجزر في البحار؟",
+        "en": "What mainly causes the ocean tides?"
+      },
+      "a": {
+        "ar": "جاذبية القمر والشمس",
+        "en": "The gravity of the Moon and Sun"
+      },
+      "x": [
+        {
+          "ar": "الرياح القوية",
+          "en": "Strong winds"
+        },
+        {
+          "ar": "حرارة قاع البحر",
+          "en": "Heat from the seabed"
+        },
+        {
+          "ar": "دوران الأسماك",
+          "en": "Fish movement"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tide",
+          "ev": [
+            "gravitational",
+            "Moon",
+            "Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-009",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كام قمر للمريخ؟",
+        "en": "How many moons does Mars have?"
+      },
+      "a": {
+        "ar": "2",
+        "en": "2"
+      },
+      "x": [
+        {
+          "ar": "1",
+          "en": "1"
+        },
+        {
+          "ar": "4",
+          "en": "4"
+        },
+        {
+          "ar": "6",
+          "en": "6"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mars",
+          "ev": [
+            "two",
+            "Phobos",
+            "Deimos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-010",
+      "cat": "w-science",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الأرض بتلف حوالين الشمس في حوالي كام يوم؟",
+        "en": "About how many days does Earth take to orbit the Sun?"
+      },
+      "a": 365,
+      "unit": {
+        "ar": "يوم",
+        "en": "days"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Earth",
+          "ev": [
+            "365",
+            "days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-011",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "عمري حوالي 4.6 مليار سنة.",
+          "en": "I am about 4.6 billion years old."
+        },
+        {
+          "ar": "أنا مسئولة عن نحو 99.86% من كتلة المجموعة الشمسية.",
+          "en": "I hold about 99.86% of the Solar System's mass."
+        },
+        {
+          "ar": "قطري حوالي 109 أضعاف قطر الأرض.",
+          "en": "My diameter is about 109 times Earth's."
+        },
+        {
+          "ar": "أنا النجم اللي الأرض بتلف حواليه.",
+          "en": "I am the star that Earth orbits."
+        }
+      ],
+      "a": {
+        "ar": "الشمس",
+        "en": "The Sun"
+      },
+      "x": [
+        {
+          "ar": "سيريوس",
+          "en": "Sirius"
+        },
+        {
+          "ar": "بروكسيما قنطورس",
+          "en": "Proxima Centauri"
+        },
+        {
+          "ar": "النجم القطبي",
+          "en": "Polaris"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sun",
+          "ev": [
+            "109 times",
+            "99.86",
+            "4.6 billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-012",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر عضو في جسم الإنسان؟",
+        "en": "What is the largest organ of the human body?"
+      },
+      "a": {
+        "ar": "الجلد",
+        "en": "The skin"
+      },
+      "x": [
+        {
+          "ar": "الكبد",
+          "en": "The liver"
+        },
+        {
+          "ar": "الرئتين",
+          "en": "The lungs"
+        },
+        {
+          "ar": "المخ",
+          "en": "The brain"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Human skin",
+          "ev": [
+            "the skin is the largest organ",
+            "human body"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-013",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي خلايا في الدم بتحارب الميكروبات والعدوى؟",
+        "en": "Which blood cells fight germs and infection?"
+      },
+      "a": {
+        "ar": "كرات الدم البيضا",
+        "en": "White blood cells"
+      },
+      "x": [
+        {
+          "ar": "كرات الدم الحمرا",
+          "en": "Red blood cells"
+        },
+        {
+          "ar": "الصفائح الدموية",
+          "en": "Platelets"
+        },
+        {
+          "ar": "الهيموجلوبين",
+          "en": "Haemoglobin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "White blood cell",
+          "ev": [
+            "White blood cells",
+            "infection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-014",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كام حجرة في قلب الإنسان؟",
+        "en": "How many chambers does the human heart have?"
+      },
+      "a": {
+        "ar": "4",
+        "en": "4"
+      },
+      "x": [
+        {
+          "ar": "2",
+          "en": "2"
+        },
+        {
+          "ar": "3",
+          "en": "3"
+        },
+        {
+          "ar": "6",
+          "en": "6"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Heart",
+          "ev": [
+            "four chambers",
+            "heart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-015",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أصغر عظمة في جسم الإنسان؟",
+        "en": "What is the smallest bone in the human body?"
+      },
+      "a": {
+        "ar": "الرِّكاب (في الودن)",
+        "en": "The stapes (in the ear)"
+      },
+      "x": [
+        {
+          "ar": "الصيوان",
+          "en": "The pinna"
+        },
+        {
+          "ar": "الرضفة",
+          "en": "The kneecap"
+        },
+        {
+          "ar": "الزُّند",
+          "en": "The ulna"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stapes",
+          "ev": [
+            "stapes",
+            "smallest and lightest bone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-016",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الصبغة اللي بتدّي الجلد والشعر لونهم؟",
+        "en": "Which pigment gives skin and hair their colour?"
+      },
+      "a": {
+        "ar": "الميلانين",
+        "en": "Melanin"
+      },
+      "x": [
+        {
+          "ar": "الكلوروفيل",
+          "en": "Chlorophyll"
+        },
+        {
+          "ar": "الهيموجلوبين",
+          "en": "Haemoglobin"
+        },
+        {
+          "ar": "الكيراتين",
+          "en": "Keratin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Melanin",
+          "ev": [
+            "Melanin",
+            "skin",
+            "hair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-017",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جزء في المخ مسئول عن التوازن وتنسيق الحركة؟",
+        "en": "Which part of the brain coordinates movement and balance?"
+      },
+      "a": {
+        "ar": "المخيخ",
+        "en": "The cerebellum"
+      },
+      "x": [
+        {
+          "ar": "الحُصين",
+          "en": "The hippocampus"
+        },
+        {
+          "ar": "الفص الجبهي",
+          "en": "The frontal lobe"
+        },
+        {
+          "ar": "المهاد",
+          "en": "The thalamus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cerebellum",
+          "ev": [
+            "cerebellum",
+            "balance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-018",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام زوج من الضلوع في القفص الصدري للإنسان؟",
+        "en": "How many pairs of ribs does a human have?"
+      },
+      "a": 12,
+      "unit": {
+        "ar": "زوج",
+        "en": "pairs"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rib cage",
+          "ev": [
+            "12",
+            "pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-019",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "المعدة بتفرز حمض في الهضم.",
+        "en": "The stomach releases acid to help digest food."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gastric acid",
+          "ev": [
+            "hydrochloric acid",
+            "stomach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-020",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي عضو بيفرز الصفرا (العصارة الصفراوية)؟",
+        "en": "Which organ produces bile?"
+      },
+      "a": {
+        "ar": "الكبد",
+        "en": "The liver"
+      },
+      "x": [
+        {
+          "ar": "المعدة",
+          "en": "The stomach"
+        },
+        {
+          "ar": "الطحال",
+          "en": "The spleen"
+        },
+        {
+          "ar": "البنكرياس",
+          "en": "The pancreas"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Liver",
+          "ev": [
+            "bile",
+            "liver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-021",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أقسى مادة في جسم الإنسان؟",
+        "en": "What is the hardest substance in the human body?"
+      },
+      "a": {
+        "ar": "مينا الأسنان",
+        "en": "Tooth enamel"
+      },
+      "x": [
+        {
+          "ar": "عظمة الفخذ",
+          "en": "The thigh bone"
+        },
+        {
+          "ar": "عاج السن",
+          "en": "Dentin"
+        },
+        {
+          "ar": "الغضروف",
+          "en": "Cartilage"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tooth enamel",
+          "ev": [
+            "enamel",
+            "hardest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-022",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر طائر في العالم؟",
+        "en": "What is the largest bird in the world?"
+      },
+      "a": {
+        "ar": "النعامة",
+        "en": "The ostrich"
+      },
+      "x": [
+        {
+          "ar": "النسر",
+          "en": "The eagle"
+        },
+        {
+          "ar": "البجعة",
+          "en": "The swan"
+        },
+        {
+          "ar": "الإوزة",
+          "en": "The goose"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ostrich",
+          "ev": [
+            "ostrich",
+            "largest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-023",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الطائر اللي مابيطيرش وبيعوم، وعايش في نصف الكرة الجنوبي؟",
+        "en": "Which flightless bird swims and lives in the Southern Hemisphere?"
+      },
+      "a": {
+        "ar": "البطريق",
+        "en": "The penguin"
+      },
+      "x": [
+        {
+          "ar": "النورس",
+          "en": "The seagull"
+        },
+        {
+          "ar": "البجعة",
+          "en": "The swan"
+        },
+        {
+          "ar": "الصقر",
+          "en": "The falcon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Penguin",
+          "ev": [
+            "penguin",
+            "flightless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-024",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر أنواع القطط في العالم؟",
+        "en": "Which is the largest species of cat in the world?"
+      },
+      "a": {
+        "ar": "النمر",
+        "en": "The tiger"
+      },
+      "x": [
+        {
+          "ar": "الأسد",
+          "en": "The lion"
+        },
+        {
+          "ar": "الفهد",
+          "en": "The leopard"
+        },
+        {
+          "ar": "الجاكوار",
+          "en": "The jaguar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tiger",
+          "ev": [
+            "tiger",
+            "largest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-025",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الفراشة بتبدأ حياتها يرقة.",
+        "en": "A butterfly begins its life as a caterpillar."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Butterfly",
+          "ev": [
+            "caterpillar",
+            "pupa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-026",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم ابن الكنغر؟",
+        "en": "What is a baby kangaroo called?"
+      },
+      "a": {
+        "ar": "الجوي",
+        "en": "A joey"
+      },
+      "x": [
+        {
+          "ar": "الشبل",
+          "en": "A cub"
+        },
+        {
+          "ar": "الجرو",
+          "en": "A pup"
+        },
+        {
+          "ar": "العجل",
+          "en": "A calf"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kangaroo",
+          "ev": [
+            "joey",
+            "baby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-027",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي من الحيوانات دي من الثدييات وبيبيض؟",
+        "en": "Which of these mammals lays eggs?"
+      },
+      "a": {
+        "ar": "خُلد الماء (البلاتيبوس)",
+        "en": "The platypus"
+      },
+      "x": [
+        {
+          "ar": "الكنغر",
+          "en": "The kangaroo"
+        },
+        {
+          "ar": "القنفذ",
+          "en": "The hedgehog"
+        },
+        {
+          "ar": "القندس",
+          "en": "The beaver"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Platypus",
+          "ev": [
+            "platypus",
+            "lay eggs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-028",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر سحلية في العالم؟",
+        "en": "What is the largest lizard in the world?"
+      },
+      "a": {
+        "ar": "تنين كومودو",
+        "en": "The Komodo dragon"
+      },
+      "x": [
+        {
+          "ar": "الورل",
+          "en": "The monitor lizard"
+        },
+        {
+          "ar": "الإغوانا",
+          "en": "The iguana"
+        },
+        {
+          "ar": "الحرباء",
+          "en": "The chameleon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Komodo dragon",
+          "ev": [
+            "Komodo dragon",
+            "largest",
+            "lizard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-029",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "السمكة الدهبية ذاكرتها ثلاث ثواني بس.",
+        "en": "A goldfish's memory lasts only three seconds."
+      },
+      "a": false,
+      "note": {
+        "ar": "بتفتكر حاجات لشهور.",
+        "en": "Goldfish can remember things for months."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Goldfish",
+          "ev": [
+            "memory",
+            "months"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-030",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الحيوان اللي بياكل نباتات بس اسمه إيه؟",
+        "en": "What do we call an animal that eats only plants?"
+      },
+      "a": {
+        "ar": "آكل أعشاب",
+        "en": "A herbivore"
+      },
+      "x": [
+        {
+          "ar": "آكل لحوم",
+          "en": "A carnivore"
+        },
+        {
+          "ar": "آكل كل حاجة",
+          "en": "An omnivore"
+        },
+        {
+          "ar": "آكل حشرات",
+          "en": "An insectivore"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Herbivore",
+          "ev": [
+            "herbivore",
+            "plants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-031",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي حيوان من دول من الجرابيات (بيشيل صغاره في جراب)؟",
+        "en": "Which of these animals is a marsupial?"
+      },
+      "a": {
+        "ar": "الكوالا",
+        "en": "The koala"
+      },
+      "x": [
+        {
+          "ar": "الباندا",
+          "en": "The panda"
+        },
+        {
+          "ar": "الكسلان",
+          "en": "The sloth"
+        },
+        {
+          "ar": "الليمور",
+          "en": "The lemur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Koala",
+          "ev": [
+            "marsupial",
+            "koala"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-032",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي حيوان بر مدة حمله أطول حاجة؟",
+        "en": "Which land animal has the longest pregnancy?"
+      },
+      "a": {
+        "ar": "الفيل",
+        "en": "The elephant"
+      },
+      "x": [
+        {
+          "ar": "الزرافة",
+          "en": "The giraffe"
+        },
+        {
+          "ar": "وحيد القرن",
+          "en": "The rhinoceros"
+        },
+        {
+          "ar": "الدب القطبي",
+          "en": "The polar bear"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elephant",
+          "ev": [
+            "elephant",
+            "gestation",
+            "two years"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-033",
+      "cat": "w-science",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الميه بتغلي عند كام درجة مئوية على مستوى البحر؟",
+        "en": "At what temperature in degrees Celsius does water boil at sea level?"
+      },
+      "a": 100,
+      "unit": {
+        "ar": "درجة مئوية",
+        "en": "°C"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Boiling point",
+          "ev": [
+            "water",
+            "100 °C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-034",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي غاز بيتحط في بلالين الحفلات علشان تطير؟",
+        "en": "Which gas is put in party balloons to make them float?"
+      },
+      "a": {
+        "ar": "الهيليوم",
+        "en": "Helium"
+      },
+      "x": [
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "ثاني أكسيد الكربون",
+          "en": "Carbon dioxide"
+        },
+        {
+          "ar": "الكلور",
+          "en": "Chlorine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Helium",
+          "ev": [
+            "balloons",
+            "helium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-035",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "درجة الـ pH بتاعة الميه النقية كام؟",
+        "en": "What is the pH of pure water?"
+      },
+      "a": 7,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "PH",
+          "ev": [
+            "pure water has a ph of 7",
+            "neutral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-036",
+      "cat": "w-science",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي من دول مش غاز في درجة حرارة الغرفة؟",
+        "en": "Which of these is not a gas at room temperature?"
+      },
+      "a": {
+        "ar": "الزئبق",
+        "en": "Mercury"
+      },
+      "x": [
+        {
+          "ar": "الهيليوم",
+          "en": "Helium"
+        },
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "النيتروجين",
+          "en": "Nitrogen"
+        }
+      ],
+      "why": {
+        "ar": "الزئبق معدن سائل، والباقي غازات.",
+        "en": "Mercury is a liquid metal; the others are gases."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mercury (element)",
+          "ev": [
+            "liquid",
+            "room temperature"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Helium",
+          "ev": [
+            "helium",
+            "gas"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Oxygen",
+          "ev": [
+            "oxygen",
+            "gas"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nitrogen",
+          "ev": [
+            "nitrogen",
+            "gas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-037",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الصدا اللي بيظهر على الحديد هو أساسا إيه؟",
+        "en": "What is the rust that forms on iron mainly made of?"
+      },
+      "a": {
+        "ar": "أكاسيد الحديد",
+        "en": "Iron oxides"
+      },
+      "x": [
+        {
+          "ar": "كربونات الكالسيوم",
+          "en": "Calcium carbonate"
+        },
+        {
+          "ar": "كبريتات النحاس",
+          "en": "Copper sulphate"
+        },
+        {
+          "ar": "كلوريد الصوديوم",
+          "en": "Sodium chloride"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rust",
+          "ev": [
+            "iron oxides",
+            "rust"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-038",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي لون في الطيف المرئي ليه أطول طول موجي؟",
+        "en": "Which colour of visible light has the longest wavelength?"
+      },
+      "a": {
+        "ar": "الأحمر",
+        "en": "Red"
+      },
+      "x": [
+        {
+          "ar": "الأخضر",
+          "en": "Green"
+        },
+        {
+          "ar": "الأزرق",
+          "en": "Blue"
+        },
+        {
+          "ar": "البنفسجي",
+          "en": "Violet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Red",
+          "ev": [
+            "Red is the color at the long wavelength end",
+            "visible spectrum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-039",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "قوس قزح بيظهر لما ضوء الشمس بيعدي في قطرات الميه.",
+        "en": "A rainbow appears when sunlight passes through water droplets."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rainbow",
+          "ev": [
+            "sunlight",
+            "water droplets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-040",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه القوة اللي بتبطّأ الأجسام لما بتحتك بسطح؟",
+        "en": "Which force slows objects as they rub against a surface?"
+      },
+      "a": {
+        "ar": "الاحتكاك",
+        "en": "Friction"
+      },
+      "x": [
+        {
+          "ar": "الجاذبية",
+          "en": "Gravity"
+        },
+        {
+          "ar": "المغناطيسية",
+          "en": "Magnetism"
+        },
+        {
+          "ar": "الطفو",
+          "en": "Buoyancy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Friction",
+          "ev": [
+            "friction",
+            "force"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-041",
+      "cat": "w-science",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "كام عنصر كيميائي في الجدول الدوري؟",
+        "en": "How many chemical elements are in the periodic table?"
+      },
+      "a": 118,
+      "unit": {
+        "ar": "عنصر",
+        "en": "elements"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Periodic table",
+          "ev": [
+            "118",
+            "elements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-042",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الصوت بيسافر أسرع في الميه من الهوا.",
+        "en": "Sound travels faster through water than through air."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Speed of sound",
+          "ev": [
+            "faster",
+            "water",
+            "air"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-043",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الصبغة اللي بتخلي ورق الشجر أخضر؟",
+        "en": "Which pigment makes leaves green?"
+      },
+      "a": {
+        "ar": "الكلوروفيل",
+        "en": "Chlorophyll"
+      },
+      "x": [
+        {
+          "ar": "الهيموجلوبين",
+          "en": "Haemoglobin"
+        },
+        {
+          "ar": "الكيراتين",
+          "en": "Keratin"
+        },
+        {
+          "ar": "الكولاجين",
+          "en": "Collagen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chlorophyll",
+          "ev": [
+            "chlorophyll",
+            "green"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-044",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جزء من الذرة شحنته موجبة؟",
+        "en": "Which particle in an atom carries a positive charge?"
+      },
+      "a": {
+        "ar": "البروتون",
+        "en": "The proton"
+      },
+      "x": [
+        {
+          "ar": "الإلكترون",
+          "en": "The electron"
+        },
+        {
+          "ar": "النيوترون",
+          "en": "The neutron"
+        },
+        {
+          "ar": "الفوتون",
+          "en": "The photon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Proton",
+          "ev": [
+            "proton",
+            "positive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-045",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الغلاف الجوي للمريخ معظمه إيه؟",
+        "en": "What is Mars's thin atmosphere made mostly of?"
+      },
+      "a": {
+        "ar": "ثاني أكسيد الكربون",
+        "en": "Carbon dioxide"
+      },
+      "x": [
+        {
+          "ar": "النيتروجين",
+          "en": "Nitrogen"
+        },
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "الميثان",
+          "en": "Methane"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atmosphere of Mars",
+          "ev": [
+            "carbon dioxide",
+            "95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-046",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي وضع أول صورة للجدول الدوري للعناصر؟",
+        "en": "Which scientist created the first widely recognised periodic table?"
+      },
+      "a": {
+        "ar": "ديمتري مندليف",
+        "en": "Dmitri Mendeleev"
+      },
+      "x": [
+        {
+          "ar": "جون دالتون",
+          "en": "John Dalton"
+        },
+        {
+          "ar": "أنطوان لافوازييه",
+          "en": "Antoine Lavoisier"
+        },
+        {
+          "ar": "روبرت بويل",
+          "en": "Robert Boyle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dmitri Mendeleev",
+          "ev": [
+            "periodic table",
+            "Mendeleev"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-047",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين نشر سنة 1543 نظرية إن الأرض بتلف حوالين الشمس؟",
+        "en": "Who published in 1543 the model with the Sun at the centre?"
+      },
+      "a": {
+        "ar": "نيكولاس كوبرنيكوس",
+        "en": "Nicolaus Copernicus"
+      },
+      "x": [
+        {
+          "ar": "بطليموس",
+          "en": "Ptolemy"
+        },
+        {
+          "ar": "أرسطو",
+          "en": "Aristotle"
+        },
+        {
+          "ar": "تيخو براهي",
+          "en": "Tycho Brahe"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nicolaus Copernicus",
+          "ev": [
+            "Copernicus",
+            "1543",
+            "heliocentric"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-048",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي عالم مصري ساعد ناسا في اختيار مواقع هبوط رحلات أبولو على القمر؟",
+        "en": "Which Egyptian scientist helped NASA choose Apollo Moon landing sites?"
+      },
+      "a": {
+        "ar": "فاروق الباز",
+        "en": "Farouk El-Baz"
+      },
+      "x": [
+        {
+          "ar": "أحمد زويل",
+          "en": "Ahmed Zewail"
+        },
+        {
+          "ar": "مصطفى السيد",
+          "en": "Mostafa El-Sayed"
+        },
+        {
+          "ar": "علي مصطفى مشرفة",
+          "en": "Ali Moustafa Mosharafa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Farouk El-Baz",
+          "ev": [
+            "El-Baz",
+            "Apollo",
+            "landing sites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-049",
+      "cat": "w-science",
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في فرنسا سنة 1822.",
+          "en": "I was born in France in 1822."
+        },
+        {
+          "ar": "بدأت أدرس التخمّر وقلت إن الميكروبات هي اللي بتسبب فساد الحاجات.",
+          "en": "I studied fermentation and showed microbes cause spoilage."
+        },
+        {
+          "ar": "اخترعت طريقة بتسخّن اللبن علشان تقتل الميكروبات.",
+          "en": "I devised a heating method that kills germs in milk."
+        },
+        {
+          "ar": "اسمي اتحط على العملية دي، وطوّرت لقاح لداء الكلب.",
+          "en": "A process is named after me, and I developed a rabies vaccine."
+        }
+      ],
+      "a": {
+        "ar": "لويس باستير",
+        "en": "Louis Pasteur"
+      },
+      "x": [
+        {
+          "ar": "روبرت كوخ",
+          "en": "Robert Koch"
+        },
+        {
+          "ar": "جوزيف ليستر",
+          "en": "Joseph Lister"
+        },
+        {
+          "ar": "أنطوان لافوازييه",
+          "en": "Antoine Lavoisier"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Louis Pasteur",
+          "ev": [
+            "1822",
+            "France"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Louis Pasteur",
+          "ev": [
+            "pasteurization",
+            "rabies",
+            "vaccine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-3-050",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب العلماء دول بسنة ميلادهم، من الأسبق للأحدث.",
+        "en": "Order these scientists by the year they were born, earliest first."
+      },
+      "items": [
+        {
+          "ar": "يوهانس كبلر",
+          "en": "Johannes Kepler",
+          "v": "1571"
+        },
+        {
+          "ar": "إسحاق نيوتن",
+          "en": "Isaac Newton",
+          "v": "1643"
+        },
+        {
+          "ar": "مايكل فاراداي",
+          "en": "Michael Faraday",
+          "v": "1791"
+        },
+        {
+          "ar": "روزاليند فرانكلين",
+          "en": "Rosalind Franklin",
+          "v": "1920"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Johannes Kepler",
+          "ev": [
+            "1571",
+            "Kepler"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Isaac Newton",
+          "ev": [
+            "1643",
+            "Newton"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Michael Faraday",
+          "ev": [
+            "1791",
+            "Faraday"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rosalind Franklin",
+          "ev": [
+            "1920",
+            "Franklin"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1725 @@
+{
+  "pack": "a-proverbs-3",
+  "about": "Even more Egyptian proverbs: complete the saying, what it means, odd one out and emoji.",
+  "questions": [
+    {
+      "id": "a-proverbs-3-001",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الجار قبل ___»",
+        "en": "Finish the Egyptian proverb: \"The neighbour comes before the ___\""
+      },
+      "a": {
+        "ar": "الدار",
+        "en": "house"
+      },
+      "x": [
+        {
+          "ar": "الشغل",
+          "en": "job"
+        },
+        {
+          "ar": "السفر",
+          "en": "trip"
+        },
+        {
+          "ar": "الأكل",
+          "en": "food"
+        }
+      ],
+      "note": {
+        "ar": "يعني اختار جيرانك قبل ما تختار البيت.",
+        "en": "Meaning: pick your neighbours before you pick your house."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الجار قبل الدار",
+            "الجار قبل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-002",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الجوع ___»",
+        "en": "Finish the Egyptian proverb: \"Hunger is a ___\""
+      },
+      "a": {
+        "ar": "كافر",
+        "en": "disbeliever"
+      },
+      "x": [
+        {
+          "ar": "حلو",
+          "en": "sweet"
+        },
+        {
+          "ar": "صعب",
+          "en": "hard"
+        },
+        {
+          "ar": "نعمة",
+          "en": "blessing"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الجوع",
+            "كافر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-003",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي يصبر ___»",
+        "en": "Finish the Egyptian proverb: \"Whoever is patient will ___\""
+      },
+      "a": {
+        "ar": "ينول",
+        "en": "obtain"
+      },
+      "x": [
+        {
+          "ar": "يكسب",
+          "en": "win"
+        },
+        {
+          "ar": "يتعب",
+          "en": "tire"
+        },
+        {
+          "ar": "يضحك",
+          "en": "laugh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى يصبر",
+            "ينول"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-004",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «العلم في الصغر كالنقش على ___»",
+        "en": "Finish the Egyptian proverb: \"Learning in youth is like carving on ___\""
+      },
+      "a": {
+        "ar": "الحجر",
+        "en": "stone"
+      },
+      "x": [
+        {
+          "ar": "الرمل",
+          "en": "sand"
+        },
+        {
+          "ar": "الورق",
+          "en": "paper"
+        },
+        {
+          "ar": "الخشب",
+          "en": "wood"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "العلم عند الصغر",
+            "كالنقش على الحجر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-005",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «القرد في عين أمه ___»",
+        "en": "Finish the Egyptian proverb: \"The monkey in his mother's eye is a ___\""
+      },
+      "a": {
+        "ar": "غزال",
+        "en": "gazelle"
+      },
+      "x": [
+        {
+          "ar": "أسد",
+          "en": "lion"
+        },
+        {
+          "ar": "حصان",
+          "en": "horse"
+        },
+        {
+          "ar": "طاووس",
+          "en": "peacock"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي بيحبوك مابيشوفوش عيوبك.",
+        "en": "Meaning: those who love you do not see your flaws."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "القرد في عين",
+            "أمه غزال"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-006",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «تعلمني ___ أحسن من إنك تعطيني كل يوم سمكة»",
+        "en": "Finish the Egyptian proverb: \"Teaching me to ___ is better than giving me a fish every day\""
+      },
+      "a": {
+        "ar": "الصيد",
+        "en": "fish"
+      },
+      "x": [
+        {
+          "ar": "السباحة",
+          "en": "swim"
+        },
+        {
+          "ar": "الطبخ",
+          "en": "cook"
+        },
+        {
+          "ar": "البيع",
+          "en": "sell"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "تعلمني الصيد احسن من انك",
+            "تعطيني كل يوم سمكه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-007",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «أكبر منك بيوم يعرف عنك ___»",
+        "en": "Finish the Egyptian proverb: \"One day older than you knows a ___ more than you\""
+      },
+      "a": {
+        "ar": "بسنة",
+        "en": "year"
+      },
+      "x": [
+        {
+          "ar": "بشهر",
+          "en": "month"
+        },
+        {
+          "ar": "بأسبوع",
+          "en": "week"
+        },
+        {
+          "ar": "بعمر",
+          "en": "lifetime"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "أكبر منك بيوم",
+            "يعرف عنك بسنة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-008",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «إذا كان حبيبك ___ ماتلحسوش كله»",
+        "en": "Finish the Egyptian proverb: \"If your beloved is ___, do not lick it all up\""
+      },
+      "a": {
+        "ar": "عسل",
+        "en": "honey"
+      },
+      "x": [
+        {
+          "ar": "سكر",
+          "en": "sugar"
+        },
+        {
+          "ar": "حلوى",
+          "en": "candy"
+        },
+        {
+          "ar": "لبن",
+          "en": "milk"
+        }
+      ],
+      "note": {
+        "ar": "يعني ماتبالغش في استغلال اللي بيحبك.",
+        "en": "Meaning: do not take too much advantage of someone who loves you."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إذا كان حبيبك",
+            "عسل ماتلحسوش كله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-009",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اعمل الخير وارميه في ___»",
+        "en": "Finish the Egyptian proverb: \"Do good and throw it in the ___\""
+      },
+      "a": {
+        "ar": "البحر",
+        "en": "sea"
+      },
+      "x": [
+        {
+          "ar": "النار",
+          "en": "fire"
+        },
+        {
+          "ar": "الرمل",
+          "en": "sand"
+        },
+        {
+          "ar": "الشارع",
+          "en": "street"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اعمل الخير",
+            "وارميه البحر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-010",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «إذا كان الكلام من فضة فالسكوت من ___»",
+        "en": "Finish the Egyptian proverb: \"If speech is silver, silence is ___\""
+      },
+      "a": {
+        "ar": "ذهب",
+        "en": "gold"
+      },
+      "x": [
+        {
+          "ar": "نحاس",
+          "en": "copper"
+        },
+        {
+          "ar": "حديد",
+          "en": "iron"
+        },
+        {
+          "ar": "ألماس",
+          "en": "diamond"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "من فضة",
+            "فالسكوت من ذهب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-011",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «ابعد عن الشر و___»",
+        "en": "Finish the Egyptian proverb: \"Keep away from evil and ___ to it\""
+      },
+      "a": {
+        "ar": "غنيله",
+        "en": "sing"
+      },
+      "x": [
+        {
+          "ar": "اهرب",
+          "en": "run"
+        },
+        {
+          "ar": "قوله",
+          "en": "speak"
+        },
+        {
+          "ar": "اضحك",
+          "en": "laugh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إبعد عن",
+            "وغنيله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-012",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «أعز الولد ___»",
+        "en": "Finish the Egyptian proverb: \"The dearest child is the ___\""
+      },
+      "a": {
+        "ar": "ولد الولد",
+        "en": "grandchild"
+      },
+      "x": [
+        {
+          "ar": "الولد الكبير",
+          "en": "eldest child"
+        },
+        {
+          "ar": "الولد الصغير",
+          "en": "youngest child"
+        },
+        {
+          "ar": "ولد الجيران",
+          "en": "neighbour's child"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اعز الولد",
+            "ولد الولد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-013",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي تعرفه أحسن من اللي ___»",
+        "en": "Finish the Egyptian proverb: \"The one you know is better than the one you ___\""
+      },
+      "a": {
+        "ar": "ماتعرفهوش",
+        "en": "do not know"
+      },
+      "x": [
+        {
+          "ar": "بتحبه",
+          "en": "love"
+        },
+        {
+          "ar": "بتخاف منه",
+          "en": "fear"
+        },
+        {
+          "ar": "شفته قبل كده",
+          "en": "saw before"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى تعرفه احسن",
+            "من اللى ماتعرفهوش"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-014",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي نحبه نبلع له ___»",
+        "en": "Finish the Egyptian proverb: \"The one we love, we swallow ___ for\""
+      },
+      "a": {
+        "ar": "الزلط",
+        "en": "gravel"
+      },
+      "x": [
+        {
+          "ar": "الشوك",
+          "en": "thorns"
+        },
+        {
+          "ar": "الزجاج",
+          "en": "glass"
+        },
+        {
+          "ar": "الحديد",
+          "en": "iron"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي بنحبه بنسامحه، واللي بنكرهه بنحاسبه.",
+        "en": "Meaning: we forgive those we love and hold the rest to account."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي نحبه نبلع له الزلط",
+            "نحاسبه على الغلط"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-015",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي يتمنى شوفة حبيبه زي ___ اللي يستنى شوفة طبيبه»",
+        "en": "Finish the Egyptian proverb: \"He who longs to see his beloved is like the ___ who waits to see his doctor\""
+      },
+      "a": {
+        "ar": "المريض",
+        "en": "patient"
+      },
+      "x": [
+        {
+          "ar": "الغريب",
+          "en": "stranger"
+        },
+        {
+          "ar": "الجعان",
+          "en": "hungry man"
+        },
+        {
+          "ar": "المسافر",
+          "en": "traveller"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي يتمنى شوفة حبيبه",
+            "زي المريض اللي يستنى شوفة طبيبه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-016",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «ادّي العيش لـ___ ولو ياكل نصه»",
+        "en": "Finish the Egyptian proverb: \"Give the bread to its ___ even if he eats half\""
+      },
+      "a": {
+        "ar": "خبازه",
+        "en": "baker"
+      },
+      "x": [
+        {
+          "ar": "صاحبه",
+          "en": "owner"
+        },
+        {
+          "ar": "جاره",
+          "en": "neighbour"
+        },
+        {
+          "ar": "أهله",
+          "en": "family"
+        }
+      ],
+      "note": {
+        "ar": "يعني سيب الشغل للي بيفهم فيه.",
+        "en": "Meaning: leave the job to the one who knows it."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إدي العيش لخبازه",
+            "ولو ياكل نصه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-017",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الغاوي بينقّط بـ___»",
+        "en": "Finish the Egyptian proverb: \"He who is fond of it sprinkles money from his ___\""
+      },
+      "a": {
+        "ar": "طاقيته",
+        "en": "cap"
+      },
+      "x": [
+        {
+          "ar": "جيبه",
+          "en": "pocket"
+        },
+        {
+          "ar": "جلابيته",
+          "en": "robe"
+        },
+        {
+          "ar": "شنطته",
+          "en": "bag"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي بيحب حاجة بيدفع ثمنها.",
+        "en": "Meaning: whoever loves something pays for it."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الغاوى بنقط",
+            "بطاقيته"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-018",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «من بره هالله هالله ومن جوا ___»",
+        "en": "Finish the Egyptian proverb: \"From outside, wow, wow; from inside, ___\""
+      },
+      "a": {
+        "ar": "يعلم الله",
+        "en": "God knows"
+      },
+      "x": [
+        {
+          "ar": "يستر الله",
+          "en": "God conceals"
+        },
+        {
+          "ar": "يحفظ الله",
+          "en": "God protects"
+        },
+        {
+          "ar": "يهدي الله",
+          "en": "God guides"
+        }
+      ],
+      "note": {
+        "ar": "يعني الشكل حلو بس الله أعلم بالباطن.",
+        "en": "Meaning: it looks good outside, but God knows what is inside."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "من بره هالله هالله",
+            "ومن جوا يعلم الله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-019",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «الباب اللي يجيلك منه ___ سدّه واستريح»",
+        "en": "Finish the Egyptian proverb: \"The door the ___ comes from, shut it and rest\""
+      },
+      "a": {
+        "ar": "الريح",
+        "en": "wind"
+      },
+      "x": [
+        {
+          "ar": "الحر",
+          "en": "heat"
+        },
+        {
+          "ar": "الصوت",
+          "en": "noise"
+        },
+        {
+          "ar": "الدخان",
+          "en": "smoke"
+        }
+      ],
+      "note": {
+        "ar": "يعني ابعد عن اللي بيجيلك منه المشاكل.",
+        "en": "Meaning: stay away from whatever brings you trouble."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الباب إللي يجيلك منه",
+            "الريح سده واستريح"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-020",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اجري يا ابن آدم جري الوحوش، غير ___ لن تحوش»",
+        "en": "Finish the Egyptian proverb: \"Run like the beasts, son of Adam: you will not gain more than your ___\""
+      },
+      "a": {
+        "ar": "رزقك",
+        "en": "share"
+      },
+      "x": [
+        {
+          "ar": "عمرك",
+          "en": "life"
+        },
+        {
+          "ar": "حظك",
+          "en": "luck"
+        },
+        {
+          "ar": "مالك",
+          "en": "money"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "جرى الوحوش",
+            "غير رزقك لن تحوش"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-021",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «في الوش ___ والقفا سلاية»",
+        "en": "Finish the Egyptian proverb: \"To your face a ___, behind your back a thorn\""
+      },
+      "a": {
+        "ar": "مراية",
+        "en": "mirror"
+      },
+      "x": [
+        {
+          "ar": "وردة",
+          "en": "rose"
+        },
+        {
+          "ar": "شمس",
+          "en": "sun"
+        },
+        {
+          "ar": "ضحكة",
+          "en": "smile"
+        }
+      ],
+      "note": {
+        "ar": "يعني بيبان لك الحب وبعدين ينافقك من ورا.",
+        "en": "Meaning: friendly to your face, a hypocrite behind your back."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "في الوش مرايه",
+            "والقفا سلاية"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-022",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «لو السما حتمطر ___ كانت غيمت عجين»",
+        "en": "Finish the Egyptian proverb: \"If the sky were to rain ___, it would have clouded up with dough\""
+      },
+      "a": {
+        "ar": "زلابية",
+        "en": "zalabia"
+      },
+      "x": [
+        {
+          "ar": "بسبوسة",
+          "en": "basbousa"
+        },
+        {
+          "ar": "كنافة",
+          "en": "kunafa"
+        },
+        {
+          "ar": "بلح",
+          "en": "dates"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "لو السماء حتمطر زلابية",
+            "كانت غيمت عجين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-023",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي ما يطول قطف العنب بيقول ___»",
+        "en": "Finish the Egyptian proverb: \"He who cannot reach to pick the grapes says they are ___\""
+      },
+      "a": {
+        "ar": "حامض",
+        "en": "sour"
+      },
+      "x": [
+        {
+          "ar": "مُرّ",
+          "en": "bitter"
+        },
+        {
+          "ar": "فاسد",
+          "en": "rotten"
+        },
+        {
+          "ar": "ناشف",
+          "en": "dry"
+        }
+      ],
+      "note": {
+        "ar": "يعني بيقلل من اللي مش قادر عليه.",
+        "en": "Meaning: he belittles what he cannot have."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي ما يطول قطف العنب",
+            "بقول حامض"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-024",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «من طلع من داره ___ مقداره»",
+        "en": "Finish the Egyptian proverb: \"He who leaves his home, his standing ___\""
+      },
+      "a": {
+        "ar": "اتقل",
+        "en": "grows heavy"
+      },
+      "x": [
+        {
+          "ar": "اتغيّر",
+          "en": "changes"
+        },
+        {
+          "ar": "زاد",
+          "en": "increases"
+        },
+        {
+          "ar": "ضاع",
+          "en": "is lost"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "من طلع من",
+            "داره إتقل مقداره"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-025",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «لما تتكحّل ___ يكون السوق خرب»",
+        "en": "Finish the Egyptian proverb: \"By the time the ___ puts on kohl, the market is ruined\""
+      },
+      "a": {
+        "ar": "العمشة",
+        "en": "squint-eyed woman"
+      },
+      "x": [
+        {
+          "ar": "الحولة",
+          "en": "cross-eyed woman"
+        },
+        {
+          "ar": "العروسة",
+          "en": "bride"
+        },
+        {
+          "ar": "العجوزة",
+          "en": "old woman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "لما تتكحل العمشه",
+            "يكون السوق خرب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-026",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «اللي ما يعرف ___ يشويه»",
+        "en": "Finish the Egyptian proverb: \"He who does not know the ___ grills it\""
+      },
+      "a": {
+        "ar": "الصقر",
+        "en": "falcon"
+      },
+      "x": [
+        {
+          "ar": "النسر",
+          "en": "eagle"
+        },
+        {
+          "ar": "الحمامة",
+          "en": "dove"
+        },
+        {
+          "ar": "البومة",
+          "en": "owl"
+        }
+      ],
+      "note": {
+        "ar": "يعني اللي مايعرفش قيمة حاجة بيستهين بيها.",
+        "en": "Meaning: whoever does not know a thing's worth treats it cheaply."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي ما يعرف الصقر يشويه",
+            "الذي لا يعرف الشيء"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-027",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل المثل: «كل فولة مسوسة لها ___ أعور»",
+        "en": "Finish the Egyptian proverb: \"Every wormy bean has a one-eyed ___\""
+      },
+      "a": {
+        "ar": "كيّال",
+        "en": "measurer"
+      },
+      "x": [
+        {
+          "ar": "بياع",
+          "en": "seller"
+        },
+        {
+          "ar": "زبون",
+          "en": "customer"
+        },
+        {
+          "ar": "تاجر",
+          "en": "trader"
+        }
+      ],
+      "note": {
+        "ar": "يعني لكل حاجة وحشة حد يناسبها.",
+        "en": "Meaning: every bad thing finds someone to match it."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "كل فولة مسوسة",
+            "لها كيال اعور"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-028",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«أصوم أصوم وأفطر على بصلة» بتتقال لمين؟",
+        "en": "Who is the proverb \"I fast and fast and break my fast on an onion\" said of?"
+      },
+      "a": {
+        "ar": "اللي بيتعب كتير وياخد مقابل ضئيل",
+        "en": "Someone who works hard for a tiny reward"
+      },
+      "x": [
+        {
+          "ar": "اللي بيصوم من غير أكل",
+          "en": "Someone who fasts without eating"
+        },
+        {
+          "ar": "اللي بيحب البصل",
+          "en": "Someone who loves onions"
+        },
+        {
+          "ar": "اللي بيوفر في الأكل",
+          "en": "Someone who saves on food"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "أصوم أصوم وافطر على بصلة",
+            "ضئيل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-029",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه معنى المثل «اضرب المربوط يخاف السايب»؟",
+        "en": "What does the proverb \"Beat the tied one so the loose one is afraid\" mean?"
+      },
+      "a": {
+        "ar": "لما حد يتعاقب، غيره يرتعب",
+        "en": "When one is punished, others get scared"
+      },
+      "x": [
+        {
+          "ar": "الحيوان المربوط أضعف",
+          "en": "A tied animal is weaker"
+        },
+        {
+          "ar": "اللي بيضرب بيندم",
+          "en": "Whoever hits will regret it"
+        },
+        {
+          "ar": "السايب أحسن من المربوط",
+          "en": "Loose is better than tied"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اضرب المربوط يخاف السايب",
+            "يرتعب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-030",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "«اللي يعوزه البيت يحرم على الجامع» معناه إيه؟",
+        "en": "What does the proverb \"What the house needs is forbidden to the collector\" mean?"
+      },
+      "a": {
+        "ar": "أهل بيتك أولى بفلوسك",
+        "en": "Your own household comes first"
+      },
+      "x": [
+        {
+          "ar": "الجامع محتاج تبرعات",
+          "en": "The mosque needs donations"
+        },
+        {
+          "ar": "البيت لازم يتصلح الأول",
+          "en": "The house must be repaired first"
+        },
+        {
+          "ar": "الضرايب لازم تتدفع",
+          "en": "Taxes must be paid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللى يعوزه البيت يحرم على الجامع",
+            "اهل بيت"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-031",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه معنى «اللي عنده دم أحسن من اللي عنده فلوس»؟",
+        "en": "What does \"Better the one who has blood than the one who has money\" mean?"
+      },
+      "a": {
+        "ar": "اللي يشعر من حوله أحسن من الغني",
+        "en": "The considerate beats the wealthy"
+      },
+      "x": [
+        {
+          "ar": "القريب أحسن من الغريب",
+          "en": "A relative beats a stranger"
+        },
+        {
+          "ar": "الصحة أحسن من الفلوس",
+          "en": "Health is better than money"
+        },
+        {
+          "ar": "الغني أحسن من الفقير",
+          "en": "The rich beat the poor"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي عنده دم أحسن من اللي عنده فلوس",
+            "يشعر من حوله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-032",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«اللي يخاف من العفريت يطلعله» معناه إيه؟",
+        "en": "What does \"Whoever fears the ghoul, it appears to him\" mean?"
+      },
+      "a": {
+        "ar": "اللي بيتجنب مواجهة مشكلة هتظهر له",
+        "en": "Dodge a problem and it comes back"
+      },
+      "x": [
+        {
+          "ar": "العفاريت بتحب الخايفين",
+          "en": "Ghouls love frightened people"
+        },
+        {
+          "ar": "الشجاع مابيخافش",
+          "en": "The brave are never afraid"
+        },
+        {
+          "ar": "الضلمة بتخوف",
+          "en": "Darkness is scary"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي يخاف من العفريت يطلعله",
+            "مواجهة مشكلة"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-033",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "«العروسة للعريس والجري للمتاعيس» معناه إيه؟",
+        "en": "What does \"The bride is for the groom; the running around is for the wretched\" mean?"
+      },
+      "a": {
+        "ar": "اهتم بالأساس وسيب الصغائر",
+        "en": "Focus on the essentials, leave trifles"
+      },
+      "x": [
+        {
+          "ar": "العروسة لازم تجري",
+          "en": "The bride must run"
+        },
+        {
+          "ar": "العريس هو المتعوس",
+          "en": "The groom is the unlucky one"
+        },
+        {
+          "ar": "الفرح للأغنيا بس",
+          "en": "Weddings are for the rich only"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "العروسة للعريس والجرى للمتاعيس",
+            "الصغائر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-034",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«اللي متحبش تشوف وشه يجي يوم وتتمنى تشوف قفاه» بتتقال لمين؟",
+        "en": "Who is \"The one whose face you hate, you will wish to see his back\" said to?"
+      },
+      "a": {
+        "ar": "اللي بيرفض ناس لأسباب سطحية",
+        "en": "Someone who rejects people over trifles"
+      },
+      "x": [
+        {
+          "ar": "اللي بيمشي ورا حد",
+          "en": "Someone who follows another"
+        },
+        {
+          "ar": "اللي بيحب يتفرج على الناس",
+          "en": "Someone who loves watching people"
+        },
+        {
+          "ar": "اللي بيستخبى من حد",
+          "en": "Someone who hides from another"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللي متحبش تشوف وشه",
+            "لاسباب سطحية"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-035",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "«ياعني على الشايب لما يدلع» بتتقال على مين؟",
+        "en": "Who is \"Poor old man when he acts spoiled\" said about?"
+      },
+      "a": {
+        "ar": "كبير بيتصابى",
+        "en": "An old man acting like a youth"
+      },
+      "x": [
+        {
+          "ar": "شاب بيتصرف زي الكبار",
+          "en": "A young man acting like his elders"
+        },
+        {
+          "ar": "عيّل مدلّع",
+          "en": "A spoiled child"
+        },
+        {
+          "ar": "راجل مريض",
+          "en": "A sick man"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ياعني علي الشايب",
+            "يتصابى"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-036",
+      "cat": "a-proverbs",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «طمعنجي بنى له بيت وفلسنجي سكن فيه» معناه إن الطماع بيبني وحد أفقر منه بيسكن.",
+        "en": "The proverb \"A greedy man built a house and a penniless man moved in\" says the greedy man's gain ends up with someone worse off."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "طمعنجى باناله بيت فلسنجى سكنله فيه",
+            "شخص اشقى منه وياخده منه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-037",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «علّم في المتبلّم يصبح ناسي» بيتقال لواحد بيتعلم بسرعة.",
+        "en": "The proverb \"Teach the dull one and he becomes forgetful\" is said of someone who learns quickly."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيتقال لللي مابيستفيدش ويكرر غلطاته.",
+        "en": "It is said of someone who gains nothing and repeats his mistakes."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "علم في المتبلم",
+            "يكرر اخطائه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-038",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «يا مستني السمنة من دهن النملة» بيتقال لمن بيستنى حاجة من واحد بخيل.",
+        "en": "The proverb \"You who wait for ghee from an ant's fat\" is said to someone expecting something from a miser."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا مستنى السمنة من دهن النملة",
+            "الشخص البخيل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-039",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "المثل «قالوا يا قاعدين يكفيكوا شر الجايين» بيتقال لما حد مستني ضيوف بفرحة.",
+        "en": "The proverb \"They said: you who sit at home, be spared the evil of those coming\" is said when guests are eagerly awaited."
+      },
+      "a": false,
+      "note": {
+        "ar": "بيتقال لما حد يخاف من اللي جاي عليه ومايعرفش نيته.",
+        "en": "It is said when someone fears arrivals whose purpose he does not know."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "قالو يا قاعدين يكفيكوا شر الجايّين",
+            "فيخاف الانسان من المجهول"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-040",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "تلات من الأمثال دي فيها حيوان. أنهي واحد مفيهوش؟",
+        "en": "Three of these proverbs mention an animal. Which one does not?"
+      },
+      "a": {
+        "ar": "العبد في التفكير والرب في التدبير",
+        "en": "Man thinks and God plans"
+      },
+      "x": [
+        {
+          "ar": "يرزق الديب العجوز بالنعجة السمينة",
+          "en": "The old wolf is granted the fat ewe"
+        },
+        {
+          "ar": "ياما جاب الغراب لأمه",
+          "en": "How much the raven brought his mother"
+        },
+        {
+          "ar": "زي القطط بسبع ترواح",
+          "en": "Like cats with seven lives"
+        }
+      ],
+      "why": {
+        "ar": "التلاتة التانيين فيهم ديب وغراب وقطط.",
+        "en": "The other three mention a wolf, a raven and cats."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "العبد في التفكير",
+            "والرب في التدبير"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يرزق الديب العجوز",
+            "بالنعجه السمينه"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "ياما جاب",
+            "الغراب لأمه"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "زى القطط",
+            "بسبع ترواح"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-041",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "تلات من الأمثال دي دعاء بالصبر. أنهي واحد مش كده؟",
+        "en": "Three of these sayings are prayers for patience. Which one is not?"
+      },
+      "a": {
+        "ar": "الغريب لو صح أحسن من ألف أخ",
+        "en": "A good stranger beats a thousand brothers"
+      },
+      "x": [
+        {
+          "ar": "يا صبر أيوب",
+          "en": "O patience of Job"
+        },
+        {
+          "ar": "اللهم طولك يا روح",
+          "en": "Lord, lengthen my patience"
+        },
+        {
+          "ar": "يا مصبر الوحش على الجحش",
+          "en": "O Lord who steels the beast to the donkey"
+        }
+      ],
+      "why": {
+        "ar": "التلاتة دعاء بالصبر على البلاء.",
+        "en": "The other three ask God for patience in hardship."
+      },
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "الغريب لو صح",
+            "أحسن من ألف أخ"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا صبر أيوب",
+            "الصبر"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اللهم طولك يا روح",
+            "الصبر"
+          ]
+        },
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "يا مصبر الوحش على الجحش",
+            "الصبر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-042",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🐱🗣️⬆️",
+      "q": {
+        "ar": "مثل مصري مشهور مستخبّي في إيموجي. إيه هو؟",
+        "en": "A well-known Egyptian proverb in emoji. Which?"
+      },
+      "a": {
+        "ar": "جبت سيرة القط طلع ينط",
+        "en": "I mentioned the cat and he jumped out"
+      },
+      "x": [
+        {
+          "ar": "الحما حمة ولو كانت ملكة",
+          "en": "A mother-in-law is one even if a queen"
+        },
+        {
+          "ar": "عشم إبليس في الجنة",
+          "en": "Iblis's hope of paradise"
+        },
+        {
+          "ar": "غالي والطلب رخيص",
+          "en": "Precious, and asked for cheap"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "جبت سيرة القط",
+            "طلع ينط"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-043",
+      "cat": "a-proverbs",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🫏🔗",
+      "q": {
+        "ar": "إيه المثل اللي الإيموجي دي بتقوله؟",
+        "en": "Which proverb do these emoji stand for?"
+      },
+      "a": {
+        "ar": "اربط الحمار مطرح ما يريد صاحبه",
+        "en": "Tie the donkey where its owner wants"
+      },
+      "x": [
+        {
+          "ar": "اقرع ونزهي",
+          "en": "Bald, and boasting"
+        },
+        {
+          "ar": "طور لاهي في برسيمه",
+          "en": "A bull lost in clover"
+        },
+        {
+          "ar": "ايش دخلك بيت عدوك",
+          "en": "What took you into your enemy's house?"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "اربط الحمار مطرح",
+            "مايريد صاحبه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-proverbs-3-044",
+      "cat": "a-proverbs",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🪡🌾",
+      "q": {
+        "ar": "الإيموجي دي بتقول أنهي مثل؟",
+        "en": "Which proverb are these emoji saying?"
+      },
+      "a": {
+        "ar": "إبرة في كومة قش",
+        "en": "A needle in a haystack"
+      },
+      "x": [
+        {
+          "ar": "يا ميه من تحت تبن",
+          "en": "Water from under straw"
+        },
+        {
+          "ar": "من طقطق إلى السلام عليكم",
+          "en": "From the clatter to the greeting"
+        },
+        {
+          "ar": "يا مآمنة للمية في الغربال",
+          "en": "You who trust water in a sieve"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "arq",
+          "title": "أمثال مصرية",
+          "ev": [
+            "إبرة في",
+            "كومة قش"
+          ]
+        }
+      ]
+    }
+  ]
+}
