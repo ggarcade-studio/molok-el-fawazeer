@@ -1,0 +1,1963 @@
+{
+  "pack": "w-tv-3",
+  "about": "TV in the streaming era: Netflix, HBO and Disney+ hits, anime, Korean dramas and big formats.",
+  "questions": [
+    {
+      "id": "w-tv-3-001",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "Duffer Brothers",
+            "2016"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "أول موسم نزل سنة 2016.",
+        "en": "The first season came out in 2016."
+      },
+      "q": {
+        "ar": "مين الأخوين اللي عملوا مسلسل Stranger Things؟",
+        "en": "Which brothers created Stranger Things?"
+      },
+      "a": {
+        "ar": "الأخوين دافر",
+        "en": "The Duffer Brothers"
+      },
+      "x": [
+        {
+          "ar": "الأخوين روسو",
+          "en": "The Russo Brothers"
+        },
+        {
+          "ar": "الأخوين كوين",
+          "en": "The Coen Brothers"
+        },
+        {
+          "ar": "الأخوين فاريلي",
+          "en": "The Farrelly Brothers"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-002",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Millie Bobby Brown",
+          "ev": [
+            "Millie Bobby Brown",
+            "Eleven"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثلة اللي بتلعب دور «إليفن» في Stranger Things؟",
+        "en": "Which actress plays Eleven in Stranger Things?"
+      },
+      "a": {
+        "ar": "ميلي بوبي براون",
+        "en": "Millie Bobby Brown"
+      },
+      "x": [
+        {
+          "ar": "سيدي سينك",
+          "en": "Sadie Sink"
+        },
+        {
+          "ar": "مايا هوك",
+          "en": "Maya Hawke"
+        },
+        {
+          "ar": "إيما مايرز",
+          "en": "Emma Myers"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-003",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wednesday (TV series)",
+          "ev": [
+            "stars Jenna Ortega as the titular character",
+            "Netflix"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثلة اللي بتلعب دور «وينزداي» في مسلسل Wednesday؟",
+        "en": "Which actress plays Wednesday Addams in the series Wednesday?"
+      },
+      "a": {
+        "ar": "جينا أورتيغا",
+        "en": "Jenna Ortega"
+      },
+      "x": [
+        {
+          "ar": "زندايا",
+          "en": "Zendaya"
+        },
+        {
+          "ar": "هانتر شيفر",
+          "en": "Hunter Schafer"
+        },
+        {
+          "ar": "سيدني سويني",
+          "en": "Sydney Sweeney"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-004",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wednesday (TV series)",
+          "ev": [
+            "directed by Tim Burton",
+            "executive producer"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين المخرج المشهور اللي أخرج حلقات من مسلسل Wednesday؟",
+        "en": "Which famous director directed episodes of Wednesday?"
+      },
+      "a": {
+        "ar": "تيم بورتون",
+        "en": "Tim Burton"
+      },
+      "x": [
+        {
+          "ar": "كريستوفر نولان",
+          "en": "Christopher Nolan"
+        },
+        {
+          "ar": "ويس أندرسون",
+          "en": "Wes Anderson"
+        },
+        {
+          "ar": "غييرمو ديل تورو",
+          "en": "Guillermo del Toro"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-005",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Witcher (TV series)",
+          "ev": [
+            "Andrzej Sapkowski",
+            "novels"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "المسلسل متاخد عن روايات الكاتب البولندي أندريه سابكوفسكي.",
+        "en": "It is based on the novels of the Polish writer Andrzej Sapkowski."
+      },
+      "q": {
+        "ar": "مسلسل The Witcher على Netflix متاخد عن لعبة فيديو.",
+        "en": "Netflix's The Witcher is based on a video game."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-3-006",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Last of Us (TV series)",
+          "ev": [
+            "Bella Ramsey",
+            "Ellie"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثلة اللي بتلعب دور «إيلي» في مسلسل The Last of Us؟",
+        "en": "Which actress plays Ellie in the TV series The Last of Us?"
+      },
+      "a": {
+        "ar": "بيلا رامزي",
+        "en": "Bella Ramsey"
+      },
+      "x": [
+        {
+          "ar": "دافني كين",
+          "en": "Dafne Keen"
+        },
+        {
+          "ar": "آنيا تايلور جوي",
+          "en": "Anya Taylor-Joy"
+        },
+        {
+          "ar": "إيزابيلا ميرسيد",
+          "en": "Isabela Merced"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-007",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Last of Us (TV series)",
+          "ev": [
+            "Cordyceps",
+            "fungal"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "العدوى في The Last of Us بتيجي من أنهي فطر؟",
+        "en": "In The Last of Us, the infection comes from which fungus?"
+      },
+      "a": {
+        "ar": "كورديسيبس",
+        "en": "Cordyceps"
+      },
+      "x": [
+        {
+          "ar": "بنسيليوم",
+          "en": "Penicillium"
+        },
+        {
+          "ar": "كانديدا",
+          "en": "Candida"
+        },
+        {
+          "ar": "أسبرجيلوس",
+          "en": "Aspergillus"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-008",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Mandalorian",
+          "ev": [
+            "Jon Favreau",
+            "Disney+"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين اللي عمل مسلسل The Mandalorian؟",
+        "en": "Who created The Mandalorian?"
+      },
+      "a": {
+        "ar": "جون فافرو",
+        "en": "Jon Favreau"
+      },
+      "x": [
+        {
+          "ar": "جورج لوكاس",
+          "en": "George Lucas"
+        },
+        {
+          "ar": "جيه جيه أبرامز",
+          "en": "J. J. Abrams"
+        },
+        {
+          "ar": "رايان جونسون",
+          "en": "Rian Johnson"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-009",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Mandalorian",
+          "ev": [
+            "Pedro Pascal",
+            "Din Djarin"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثل اللي بيلعب دور الماندالوريان «دين دجارين» في مسلسل The Mandalorian؟",
+        "en": "Which actor plays the title hero Din Djarin in The Mandalorian?"
+      },
+      "a": {
+        "ar": "بيدرو باسكال",
+        "en": "Pedro Pascal"
+      },
+      "x": [
+        {
+          "ar": "أوسكار آيزك",
+          "en": "Oscar Isaac"
+        },
+        {
+          "ar": "دييجو لونا",
+          "en": "Diego Luna"
+        },
+        {
+          "ar": "آدم درايفر",
+          "en": "Adam Driver"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-010",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "David Benioff",
+            "D. B. Weiss",
+            "HBO"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين اللي عملوا مسلسل Game of Thrones؟",
+        "en": "Who developed the series Game of Thrones?"
+      },
+      "a": {
+        "ar": "ديفيد بينيوف ودي. بي. وايس",
+        "en": "David Benioff and D. B. Weiss"
+      },
+      "x": [
+        {
+          "ar": "بيتر جاكسون وفران والش",
+          "en": "Peter Jackson and Fran Walsh"
+        },
+        {
+          "ar": "فينس جيليجان وبيتر جولد",
+          "en": "Vince Gilligan and Peter Gould"
+        },
+        {
+          "ar": "جوناثان نولان وليزا جوي",
+          "en": "Jonathan Nolan and Lisa Joy"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-011",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Better Call Saul",
+          "ev": [
+            "prequel",
+            "Breaking Bad"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Better Call Saul هو الجزء السابق (prequel) لأنهي مسلسل؟",
+        "en": "Better Call Saul is the prequel to which series?"
+      },
+      "a": {
+        "ar": "Breaking Bad",
+        "en": "Breaking Bad"
+      },
+      "x": [
+        {
+          "ar": "Ozark",
+          "en": "Ozark"
+        },
+        {
+          "ar": "Narcos",
+          "en": "Narcos"
+        },
+        {
+          "ar": "Fargo",
+          "en": "Fargo"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-012",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cillian Murphy",
+          "ev": [
+            "Cillian Murphy",
+            "Thomas Shelby"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثل اللي بيلعب «توماس شيلبي» في Peaky Blinders؟",
+        "en": "Which actor plays Thomas Shelby in Peaky Blinders?"
+      },
+      "a": {
+        "ar": "كيليان مورفي",
+        "en": "Cillian Murphy"
+      },
+      "x": [
+        {
+          "ar": "توم هاردي",
+          "en": "Tom Hardy"
+        },
+        {
+          "ar": "بينديكت كامبرباتش",
+          "en": "Benedict Cumberbatch"
+        },
+        {
+          "ar": "توم هيدلستون",
+          "en": "Tom Hiddleston"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-013",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "Tokyo",
+            "Berlin",
+            "cities"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "منهم طوكيو وبرلين ونايروبي ودنفر.",
+        "en": "They include Tokyo, Berlin, Nairobi and Denver."
+      },
+      "q": {
+        "ar": "أعضاء العصابة في Money Heist بيتسموا بأسماء إيه؟",
+        "en": "In Money Heist, the gang members go by the names of what?"
+      },
+      "a": {
+        "ar": "مدن",
+        "en": "Cities"
+      },
+      "x": [
+        {
+          "ar": "آلهة إغريقية",
+          "en": "Greek gods"
+        },
+        {
+          "ar": "رسّامين مشهورين",
+          "en": "Famous painters"
+        },
+        {
+          "ar": "كواكب",
+          "en": "Planets"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-014",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "first episode",
+            "Red Light, Green Light"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "إيه أول لعبة بتتلعب في مسلسل Squid Game؟",
+        "en": "What is the first game played in Squid Game?"
+      },
+      "a": {
+        "ar": "Red Light, Green Light",
+        "en": "Red Light, Green Light"
+      },
+      "x": [
+        {
+          "ar": "شد الحبل",
+          "en": "Tug of war"
+        },
+        {
+          "ar": "البلي",
+          "en": "Marbles"
+        },
+        {
+          "ar": "الجسر الزجاجي",
+          "en": "The glass bridge"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-015",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lee Jung-jae",
+          "ev": [
+            "Lee Jung-jae",
+            "numerous accolades including a Primetime Emmy Award"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lee Jung-jae",
+          "ev": [
+            "won the Primetime Emmy Award for Outstanding Lead Actor in a Drama Series in 2022",
+            "Squid Game"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثل الكوري اللي كسب جايزة إيمي سنة 2022 أحسن ممثل في دراما عن Squid Game؟",
+        "en": "Which actor won the 2022 Emmy for Best Lead Actor in a Drama for Squid Game?"
+      },
+      "a": {
+        "ar": "لي جونغ جاي",
+        "en": "Lee Jung-jae"
+      },
+      "x": [
+        {
+          "ar": "بارك هاي سو",
+          "en": "Park Hae-soo"
+        },
+        {
+          "ar": "وي ها-جون",
+          "en": "Wi Ha-joon"
+        },
+        {
+          "ar": "هيو سونغ تاي",
+          "en": "Heo Sung-tae"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-016",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "created and principally written by Peter Morgan",
+            "Netflix"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين اللي كتب مسلسل The Crown؟",
+        "en": "Who is the writer and creator of The Crown?"
+      },
+      "a": {
+        "ar": "بيتر مورغان",
+        "en": "Peter Morgan"
+      },
+      "x": [
+        {
+          "ar": "جوليان فيلوز",
+          "en": "Julian Fellowes"
+        },
+        {
+          "ar": "ستيفن نايت",
+          "en": "Steven Knight"
+        },
+        {
+          "ar": "سالي وينرايت",
+          "en": "Sally Wainwright"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-017",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Attack on Titan (TV series)",
+          "ev": [
+            "Wit Studio",
+            "2013"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي استوديو أنيميشن عمل أول موسم من أنمي Attack on Titan؟",
+        "en": "Which studio animated the first season of the Attack on Titan anime?"
+      },
+      "a": {
+        "ar": "Wit Studio",
+        "en": "Wit Studio"
+      },
+      "x": [
+        {
+          "ar": "Ufotable",
+          "en": "Ufotable"
+        },
+        {
+          "ar": "Madhouse",
+          "en": "Madhouse"
+        },
+        {
+          "ar": "Bones",
+          "en": "Bones"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-018",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "One Piece",
+          "ev": [
+            "captain of the Straw Hat Pirates",
+            "Luffy"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "اسم طاقم لوفي في أنمي One Piece إيه؟",
+        "en": "What is Luffy's crew called in One Piece?"
+      },
+      "a": {
+        "ar": "قراصنة قبعة القش",
+        "en": "The Straw Hat Pirates"
+      },
+      "x": [
+        {
+          "ar": "قراصنة الشعر الأحمر",
+          "en": "The Red Hair Pirates"
+        },
+        {
+          "ar": "قراصنة اللحية البيضاء",
+          "en": "The Whitebeard Pirates"
+        },
+        {
+          "ar": "قراصنة القلب",
+          "en": "The Heart Pirates"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-019",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Roronoa Zoro",
+          "ev": [
+            "three swords",
+            "Zoro"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين من طاقم One Piece بيحارب بتلات سيوف؟",
+        "en": "Which One Piece crewmate fights with three swords?"
+      },
+      "a": {
+        "ar": "زورو",
+        "en": "Zoro"
+      },
+      "x": [
+        {
+          "ar": "سانجي",
+          "en": "Sanji"
+        },
+        {
+          "ar": "أوسوب",
+          "en": "Usopp"
+        },
+        {
+          "ar": "نامي",
+          "en": "Nami"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-020",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Monkey D. Luffy",
+          "ev": [
+            "Gum-Gum Fruit",
+            "rubber"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أكل لوفي فاكهة غريبة بتخلّي جسمه إيه؟",
+        "en": "After eating a strange fruit, Luffy's body becomes what?"
+      },
+      "a": {
+        "ar": "مطاط بيتمطّ",
+        "en": "Stretchy like rubber"
+      },
+      "x": [
+        {
+          "ar": "نار",
+          "en": "Made of fire"
+        },
+        {
+          "ar": "شفاف",
+          "en": "Invisible"
+        },
+        {
+          "ar": "برق",
+          "en": "Made of lightning"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-021",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Naruto Uzumaki",
+          "ev": [
+            "Nine-Tailed",
+            "sealed"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "إيه الكائن المختوم جوه ناروتو في أنمي Naruto؟",
+        "en": "Which creature is sealed inside Naruto Uzumaki?"
+      },
+      "a": {
+        "ar": "الثعلب ذو الأذيال التسعة",
+        "en": "The Nine-Tailed Fox"
+      },
+      "x": [
+        {
+          "ar": "التنين ذو الثمانية رؤوس",
+          "en": "The eight-headed dragon"
+        },
+        {
+          "ar": "الثعبان العملاق",
+          "en": "The giant snake"
+        },
+        {
+          "ar": "الفهد الأسود",
+          "en": "The black panther"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-022",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Naruto",
+          "ev": [
+            "written and illustrated by Masashi Kishimoto",
+            "Naruto Uzumaki"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين كتب ورسم مانجا Naruto؟",
+        "en": "Who wrote and drew the manga Naruto?"
+      },
+      "a": {
+        "ar": "ماساشي كيشيموتو",
+        "en": "Masashi Kishimoto"
+      },
+      "x": [
+        {
+          "ar": "إييتشيرو أودا",
+          "en": "Eiichiro Oda"
+        },
+        {
+          "ar": "تايت كوبو",
+          "en": "Tite Kubo"
+        },
+        {
+          "ar": "أكيرا تورياما",
+          "en": "Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-023",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nezuko Kamado",
+          "ev": [
+            "bamboo",
+            "muzzle"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "إيه اللي بتحطه «نيزوكو» في بقها في أنمي Demon Slayer؟",
+        "en": "What does Nezuko wear in her mouth in Demon Slayer?"
+      },
+      "a": {
+        "ar": "كمامة من الخيزران",
+        "en": "A bamboo muzzle"
+      },
+      "x": [
+        {
+          "ar": "وشاح أحمر",
+          "en": "A red scarf"
+        },
+        {
+          "ar": "حلقة معدن",
+          "en": "A metal ring"
+        },
+        {
+          "ar": "قناع قماش",
+          "en": "A cloth mask"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-024",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Demon Slayer: Kimetsu no Yaiba",
+          "ev": [
+            "Ufotable",
+            "anime"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي استوديو عمل أنمي Demon Slayer؟",
+        "en": "Which studio animated the Demon Slayer anime?"
+      },
+      "a": {
+        "ar": "Ufotable",
+        "en": "Ufotable"
+      },
+      "x": [
+        {
+          "ar": "Wit Studio",
+          "en": "Wit Studio"
+        },
+        {
+          "ar": "Bones",
+          "en": "Bones"
+        },
+        {
+          "ar": "Madhouse",
+          "en": "Madhouse"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-025",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jujutsu Kaisen",
+          "ev": [
+            "Yuji Itadori",
+            "Sukuna",
+            "finger"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Jujutsu Kaisen، يوجي إيتادوري بيبلع إصبع مين؟",
+        "en": "In Jujutsu Kaisen, Yuji Itadori swallows the finger of which curse?"
+      },
+      "a": {
+        "ar": "سوكونا",
+        "en": "Sukuna"
+      },
+      "x": [
+        {
+          "ar": "Mahito",
+          "en": "Mahito"
+        },
+        {
+          "ar": "Jogo",
+          "en": "Jogo"
+        },
+        {
+          "ar": "Hanami",
+          "en": "Hanami"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-026",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Crash Landing on You",
+          "ev": [
+            "paraglid",
+            "North Korea"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Crash Landing on You، وريثة كورية جنوبية بتقع بالمظلة في أنهي بلد؟",
+        "en": "In Crash Landing on You, a South Korean heiress paraglides and lands in which country?"
+      },
+      "a": {
+        "ar": "كوريا الشمالية",
+        "en": "North Korea"
+      },
+      "x": [
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-027",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "All of Us Are Dead",
+          "ev": [
+            "zombie",
+            "high school"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الوباء بيبدأ فين في مسلسل All of Us Are Dead الكوري؟",
+        "en": "Where does the outbreak start in the Korean series All of Us Are Dead?"
+      },
+      "a": {
+        "ar": "مدرسة ثانوية",
+        "en": "A high school"
+      },
+      "x": [
+        {
+          "ar": "مستشفى",
+          "en": "A hospital"
+        },
+        {
+          "ar": "مول",
+          "en": "A shopping mall"
+        },
+        {
+          "ar": "سجن",
+          "en": "A prison"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-028",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bridgerton",
+          "ev": [
+            "Regency",
+            "London"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Bridgerton بيحصل في أنهي زمن ومكان؟",
+        "en": "Bridgerton is set among high society in which time and place?"
+      },
+      "a": {
+        "ar": "لندن في عصر الريجنسي",
+        "en": "Regency-era London"
+      },
+      "x": [
+        {
+          "ar": "باريس الفيكتورية",
+          "en": "Victorian Paris"
+        },
+        {
+          "ar": "نيويورك العشرينات",
+          "en": "1920s New York"
+        },
+        {
+          "ar": "إسبانيا في العصور الوسطى",
+          "en": "Medieval Spain"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-029",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chernobyl (miniseries)",
+          "ev": [
+            "Chernobyl",
+            "historical drama television miniseries",
+            "1986"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي مسلسل HBO سنة 2019 حكى عن كارثة المفاعل النووي سنة 1986؟",
+        "en": "Which 2019 HBO miniseries tells the story of the 1986 nuclear disaster?"
+      },
+      "a": {
+        "ar": "Chernobyl",
+        "en": "Chernobyl"
+      },
+      "x": [
+        {
+          "ar": "Band of Brothers",
+          "en": "Band of Brothers"
+        },
+        {
+          "ar": "Watchmen",
+          "en": "Watchmen"
+        },
+        {
+          "ar": "The Pacific",
+          "en": "The Pacific"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-030",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Crown (TV series)",
+          "ev": [
+            "Outstanding Drama Series",
+            "fourth season"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "73rd Primetime Emmy Awards",
+          "ev": [
+            "The Crown became the first drama series to sweep",
+            "Outstanding Drama Series"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي مسلسل خد إيمي أحسن مسلسل دراما سنة 2021؟",
+        "en": "Which series won the 2021 Emmy for Outstanding Drama Series?"
+      },
+      "a": {
+        "ar": "The Crown",
+        "en": "The Crown"
+      },
+      "x": [
+        {
+          "ar": "The Mandalorian",
+          "en": "The Mandalorian"
+        },
+        {
+          "ar": "Bridgerton",
+          "en": "Bridgerton"
+        },
+        {
+          "ar": "This Is Us",
+          "en": "This Is Us"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-031",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arcane (TV series)",
+          "ev": [
+            "Arcane",
+            "League of Legends",
+            "animated steampunk"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنمي Arcane على Netflix متاخد عن أنهي لعبة؟",
+        "en": "The Netflix animated series Arcane is based on which video game?"
+      },
+      "a": {
+        "ar": "League of Legends",
+        "en": "League of Legends"
+      },
+      "x": [
+        {
+          "ar": "Dota 2",
+          "en": "Dota 2"
+        },
+        {
+          "ar": "Overwatch",
+          "en": "Overwatch"
+        },
+        {
+          "ar": "Fortnite",
+          "en": "Fortnite"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-032",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Voice (franchise)",
+          "ev": [
+            "chair",
+            "blind auditions"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في مرحلة الاختيار الأعمى في The Voice، المدرب بيلفّ إيه لو عايز المتسابق؟",
+        "en": "In The Voice's blind auditions, what does a coach turn around to pick a singer?"
+      },
+      "a": {
+        "ar": "الكرسي بتاعه",
+        "en": "Their chair"
+      },
+      "x": [
+        {
+          "ar": "الميكروفون",
+          "en": "The microphone"
+        },
+        {
+          "ar": "الكاميرا",
+          "en": "The camera"
+        },
+        {
+          "ar": "الشاشة",
+          "en": "The screen"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-033",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stranger Things",
+          "ev": [
+            "1980s",
+            "Hawkins"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Stranger Things أحداثه في الثمانينات.",
+        "en": "Stranger Things is set in the 1980s."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-3-034",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Mandalorian",
+          "ev": [
+            "Return of the Jedi",
+            "after"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "المسلسل بيبدأ بعد الفيلم ده بخمس سنين.",
+        "en": "The story begins five years after that film."
+      },
+      "q": {
+        "ar": "أحداث The Mandalorian بتحصل بعد أحداث فيلم Return of the Jedi.",
+        "en": "The Mandalorian is set after the events of Return of the Jedi."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-3-035",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "Antena 3",
+            "Netflix"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "اتعرض الأول على قناة Antena 3 الإسبانية سنة 2017.",
+        "en": "It first aired on Spain's Antena 3 in 2017."
+      },
+      "q": {
+        "ar": "مسلسل Money Heist اتعرض لأول مرة على Netflix.",
+        "en": "Money Heist first aired on Netflix."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-3-036",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "best drama",
+            "making it the first non"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "Squid Game أول مسلسل مش ناطق بالإنجليزي يترشح لإيمي أحسن دراما.",
+        "en": "Squid Game was the first non-English-language series nominated for the Emmy for Outstanding Drama Series."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-3-037",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "Northern Ireland",
+            "Croatia",
+            "filmed"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "اتصوّر في أماكن حقيقية زي أيرلندا الشمالية وكرواتيا.",
+        "en": "It was shot in real locations such as Northern Ireland and Croatia."
+      },
+      "q": {
+        "ar": "مسلسل Game of Thrones اتصوّر كله في استوديوهات هوليوود.",
+        "en": "Game of Thrones was filmed entirely in Hollywood studios."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-3-039",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arcane (TV series)",
+          "ev": [
+            "first video game adaptation overall to win both Annie Awards and Primetime Emmy Awards",
+            "Arcane"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "Arcane كان أول اقتباس من لعبة فيديو يكسب جايزة آني وجايزة إيمي.",
+        "en": "Arcane was the first video game adaptation to win both an Annie Award and a Primetime Emmy."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-3-040",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jujutsu Kaisen",
+          "ev": [
+            "written and illustrated by Gege Akutami",
+            "Jujutsu Kaisen"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "هي مانجا أصلية كتبها ورسمها جيجي أكوتامي.",
+        "en": "It is an original manga written and drawn by Gege Akutami."
+      },
+      "q": {
+        "ar": "مانجا Jujutsu Kaisen متاخدة عن رواية يابانية.",
+        "en": "The manga Jujutsu Kaisen is based on a Japanese novel."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-3-042",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Breaking Bad",
+          "ev": [
+            "five seasons",
+            "2008"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Breaking Bad عمل كام موسم؟",
+        "en": "How many seasons did Breaking Bad run for?"
+      },
+      "a": 5,
+      "unit": {
+        "ar": "موسم",
+        "en": "seasons"
+      }
+    },
+    {
+      "id": "w-tv-3-043",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dark (TV series)",
+          "ev": [
+            "three seasons",
+            "2017"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Dark الألماني عمل كام موسم؟",
+        "en": "How many seasons did the German series Dark run for?"
+      },
+      "a": 3,
+      "unit": {
+        "ar": "مواسم",
+        "en": "seasons"
+      }
+    },
+    {
+      "id": "w-tv-3-044",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peaky Blinders",
+          "ev": [
+            "2013",
+            "Birmingham"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Bridgerton",
+          "ev": [
+            "2020",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wednesday (TV series)",
+          "ev": [
+            "2022",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Last of Us (TV series)",
+          "ev": [
+            "2023",
+            "HBO"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب المسلسلات دي من الأقدم للأحدث حسب أول عرض.",
+        "en": "Put these series in order of first release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "بيكي بلايندرز",
+          "en": "Peaky Blinders",
+          "v": "2013"
+        },
+        {
+          "ar": "بريدجرتون",
+          "en": "Bridgerton",
+          "v": "2020"
+        },
+        {
+          "ar": "وينزداي",
+          "en": "Wednesday",
+          "v": "2022"
+        },
+        {
+          "ar": "ذا لاست أوف أس",
+          "en": "The Last of Us",
+          "v": "2023"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-045",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "My Love from the Star",
+          "ev": [
+            "2013",
+            "SBS"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Guardian: The Lonely and Great God",
+          "ev": [
+            "2016",
+            "tvN"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Crash Landing on You",
+          "ev": [
+            "aired on tvN from December 14, 2019",
+            "February 16, 2020"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "Squid Game",
+            "September 17, 2021"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب المسلسلات الكورية دي من الأقدم للأحدث.",
+        "en": "Put these Korean series in order of first broadcast, oldest first."
+      },
+      "items": [
+        {
+          "ar": "حبيبي من نجمة تانية",
+          "en": "My Love from the Star",
+          "v": "2013"
+        },
+        {
+          "ar": "Goblin",
+          "en": "Goblin",
+          "v": "2016"
+        },
+        {
+          "ar": "Crash Landing on You",
+          "en": "Crash Landing on You",
+          "v": "2019"
+        },
+        {
+          "ar": "Squid Game",
+          "en": "Squid Game",
+          "v": "2021"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-046",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squid Game",
+          "ev": [
+            "is a South Korean",
+            "television series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Naruto",
+          "ev": [
+            "Naruto",
+            "Japanese manga series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "One Piece",
+          "ev": [
+            "One Piece",
+            "Japanese manga series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Demon Slayer: Kimetsu no Yaiba",
+          "ev": [
+            "Demon Slayer: Kimetsu no Yaiba",
+            "Japanese manga series"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي واحد فيهم مش أنمي؟",
+        "en": "Which of these is not an anime?"
+      },
+      "a": {
+        "ar": "Squid Game",
+        "en": "Squid Game"
+      },
+      "x": [
+        {
+          "ar": "Naruto",
+          "en": "Naruto"
+        },
+        {
+          "ar": "One Piece",
+          "en": "One Piece"
+        },
+        {
+          "ar": "Demon Slayer",
+          "en": "Demon Slayer"
+        }
+      ],
+      "why": {
+        "ar": "Squid Game مسلسل كوري بممثلين حقيقيين، والباقي أنمي ياباني.",
+        "en": "Squid Game is a Korean live-action series; the rest are Japanese anime."
+      }
+    },
+    {
+      "id": "w-tv-3-047",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bridgerton",
+          "ev": [
+            "created by Chris Van Dusen for Netflix",
+            "alternative history regency romance"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Game of Thrones",
+          "ev": [
+            "created by David Benioff",
+            "for HBO"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Succession (TV series)",
+          "ev": [
+            "created by English screenwriter Jesse Armstrong that aired for four seasons on HBO",
+            "Succession"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Euphoria (American TV series)",
+          "ev": [
+            "created and written by Sam Levinson for HBO",
+            "Euphoria"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي مسلسل فيهم مش من إنتاج HBO؟",
+        "en": "Which of these is not an HBO series?"
+      },
+      "a": {
+        "ar": "Bridgerton",
+        "en": "Bridgerton"
+      },
+      "x": [
+        {
+          "ar": "Game of Thrones",
+          "en": "Game of Thrones"
+        },
+        {
+          "ar": "Succession",
+          "en": "Succession"
+        },
+        {
+          "ar": "Euphoria",
+          "en": "Euphoria"
+        }
+      ],
+      "why": {
+        "en": "Bridgerton is a Netflix series; the rest are HBO.",
+        "ar": "Bridgerton من إنتاج Netflix، والباقي من HBO."
+      }
+    },
+    {
+      "id": "w-tv-3-048",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wednesday (TV series)",
+          "ev": [
+            "Wednesday is an American",
+            "Netflix"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Mandalorian",
+          "ev": [
+            "created by Jon Favreau",
+            "Disney+"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Loki (TV series)",
+          "ev": [
+            "created by Michael Waldron",
+            "Disney+"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "WandaVision",
+          "ev": [
+            "created by Jac Schaeffer",
+            "Disney+"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي مسلسل فيهم مش على Disney+؟",
+        "en": "Which of these is not a Disney+ series?"
+      },
+      "a": {
+        "ar": "Wednesday",
+        "en": "Wednesday"
+      },
+      "x": [
+        {
+          "ar": "The Mandalorian",
+          "en": "The Mandalorian"
+        },
+        {
+          "ar": "Loki",
+          "en": "Loki"
+        },
+        {
+          "ar": "WandaVision",
+          "en": "WandaVision"
+        }
+      ],
+      "why": {
+        "ar": "Wednesday من إنتاج Netflix، والباقي على Disney+.",
+        "en": "Wednesday is a Netflix series; the rest are on Disney+."
+      }
+    },
+    {
+      "id": "w-tv-3-049",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "a mysterious man known as the Professor",
+            "city names"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "led by the Professor",
+            "Royal Mint of Spain"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Money Heist",
+          "ev": [
+            "led by the Professor",
+            "Álvaro Morte"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "بخطط لسرقة كبيرة مع عصابة من 8 أفراد.",
+          "en": "I plan a huge robbery with a gang of eight."
+        },
+        {
+          "ar": "خطتي إننا نسرق دار سك العملة الإسبانية.",
+          "en": "My plan is to rob the Royal Mint of Spain."
+        },
+        {
+          "ar": "الممثل ألفارو مورتي هو اللي بيلعبني.",
+          "en": "The actor Álvaro Morte plays me."
+        },
+        {
+          "ar": "الناس بتناديني «البروفيسور».",
+          "en": "People call me \"The Professor\"."
+        }
+      ],
+      "a": {
+        "ar": "البروفيسور",
+        "en": "The Professor"
+      },
+      "x": [
+        {
+          "ar": "دنفر",
+          "en": "Denver"
+        },
+        {
+          "ar": "برلين",
+          "en": "Berlin"
+        },
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-050",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eren Yeager",
+          "ev": [
+            "Shiganshina",
+            "Mikasa",
+            "Armin"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Eren Yeager",
+          "ev": [
+            "Titan",
+            "protagonist"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "أنا من منطقة شيجانشينا، ورا الأسوار.",
+          "en": "I come from the Shiganshina district, behind the walls."
+        },
+        {
+          "ar": "أمي اتأكلت قدام عيني على إيد تايتن.",
+          "en": "My mother was eaten before my eyes by a Titan."
+        },
+        {
+          "ar": "صحابي ميكاسا وأرمين.",
+          "en": "My friends are Mikasa and Armin."
+        },
+        {
+          "ar": "أنا اللي بتحوّل لتايتن في Attack on Titan.",
+          "en": "I am the one who can turn into a Titan in Attack on Titan."
+        }
+      ],
+      "a": {
+        "ar": "إيرين ييجر",
+        "en": "Eren Yeager"
+      },
+      "x": [
+        {
+          "ar": "ليفاي أكرمان",
+          "en": "Levi Ackerman"
+        },
+        {
+          "ar": "أرمين أرلرت",
+          "en": "Armin Arlert"
+        },
+        {
+          "ar": "راينر براون",
+          "en": "Reiner Braun"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-3-051",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Grogu",
+          "ev": [
+            "Baby Yoda",
+            "The Mandalorian"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "عمري في المسلسل حوالي 50 سنة، بس شكلي رضيع.",
+          "en": "I am about 50 years old in the show, yet I look like a toddler."
+        },
+        {
+          "ar": "أنا أخضر وودني كبيرة.",
+          "en": "I am green with big ears."
+        },
+        {
+          "ar": "بستخدم القوة (the Force) ومعايا مندالوريان.",
+          "en": "I use the Force, and I travel with a Mandalorian."
+        },
+        {
+          "ar": "الناس بتسميني «بيبي يودا».",
+          "en": "People call me \"Baby Yoda\"."
+        }
+      ],
+      "a": {
+        "ar": "غروغو",
+        "en": "Grogu"
+      },
+      "x": [
+        {
+          "ar": "يودا",
+          "en": "Yoda"
+        },
+        {
+          "ar": "يادل",
+          "en": "Yaddle"
+        },
+        {
+          "ar": "ويكيت",
+          "en": "Wicket"
+        }
+      ]
+    }
+  ]
+}
