@@ -168,7 +168,7 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "مين اتلقّب بـ«أبو الطب» وفيه قسم الأطباء المشهور باسمه؟",
+        "ar": "مين اتلقّب بـ«أبو الطب»، وقسم الأطباء المشهور اتسمّى باسمه؟",
         "en": "Which ancient Greek physician is called the \"father of medicine\", and gave his name to the doctors' oath?"
       },
       "a": {
@@ -196,45 +196,7 @@
           "ev": [
             "Hippocrates",
             "father of medicine",
-            "oath"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-science-2-006",
-      "cat": "w-science",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "مين العالم الفارسي صاحب كتاب «القانون في الطب»؟",
-        "en": "Which Persian scholar wrote \"The Canon of Medicine\"?"
-      },
-      "a": {
-        "ar": "ابن سينا",
-        "en": "Avicenna (Ibn Sina)"
-      },
-      "x": [
-        {
-          "ar": "ابن الهيثم",
-          "en": "Ibn al-Haytham"
-        },
-        {
-          "ar": "ابن رشد",
-          "en": "Averroes (Ibn Rushd)"
-        },
-        {
-          "ar": "الخوارزمي",
-          "en": "Al-Khwarizmi"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Avicenna",
-          "ev": [
-            "Canon of Medicine",
-            "Avicenna"
+            "Hippocratic oath"
           ]
         }
       ]
@@ -439,7 +401,7 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "إيه الرمز الكيميائي لملح الطعام؟",
+        "ar": "إيه الصيغة الكيميائية لملح الطعام؟",
         "en": "What is the chemical formula of table salt?"
       },
       "a": {
@@ -668,7 +630,7 @@
     {
       "id": "w-science-2-018",
       "cat": "w-science",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مين العالم اللي قدّر محيط الكرة الأرضية بقياس الضل في الإسكندرية وأسوان؟",
@@ -737,8 +699,8 @@
           "title": "Pythagorean theorem",
           "ev": [
             "Pythagorean theorem",
-            "right triangle",
-            "hypotenuse"
+            "area of the square whose side is the hypotenuse",
+            "equal to the sum of the areas of the squares on the other two sides"
           ]
         }
       ]
@@ -776,7 +738,7 @@
           "title": "Hexagon",
           "ev": [
             "hexagon",
-            "six"
+            "six sided polygon"
           ]
         }
       ]
@@ -814,8 +776,16 @@
           "title": "Khamsin",
           "ev": [
             "Khamsin",
-            "Egypt",
-            "spring"
+            "local name for a dry hot wind in Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Khamsin",
+          "ev": [
+            "Arabic word for fifty",
+            "blow sporadically in Egypt",
+            "start of spring"
           ]
         }
       ]
@@ -853,7 +823,8 @@
           "title": "Cumulonimbus cloud",
           "ev": [
             "cumulonimbus",
-            "thunderstorms"
+            "thunderstorm",
+            "thunderheads"
           ]
         }
       ]
@@ -928,9 +899,8 @@
           "wiki": "en",
           "title": "Barometer",
           "ev": [
-            "barometer",
-            "atmospheric pressure",
-            "weather"
+            "a barometer is a scientific instrument that is used to measure air pressure",
+            "forecast short term changes in the weather"
           ]
         }
       ]
@@ -977,7 +947,7 @@
     {
       "id": "w-science-2-026",
       "cat": "w-science",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مقياس «سافير-سيمبسون» بيصنّف قوة أنهي ظاهرة جوية؟",
@@ -1009,44 +979,6 @@
             "Saffir–Simpson",
             "hurricanes",
             "categories"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-science-2-027",
-      "cat": "w-science",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي هي أكبر صحراء حارة في العالم؟",
-        "en": "Which is the largest hot desert in the world?"
-      },
-      "a": {
-        "ar": "الصحراء الكبرى",
-        "en": "The Sahara"
-      },
-      "x": [
-        {
-          "ar": "صحراء جوبي",
-          "en": "The Gobi"
-        },
-        {
-          "ar": "صحراء كالاهاري",
-          "en": "The Kalahari"
-        },
-        {
-          "ar": "الربع الخالي",
-          "en": "The Empty Quarter"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sahara",
-          "ev": [
-            "Sahara",
-            "largest hot desert"
           ]
         }
       ]
@@ -1176,8 +1108,7 @@
           "title": "Waggle dance",
           "ev": [
             "honey bee",
-            "waggle dance",
-            "food"
+            "direction and distance to patches of flowers"
           ]
         }
       ]
@@ -1197,6 +1128,14 @@
         "en": "Bats can see, and they also use echolocation to find their way in the dark."
       },
       "src": [
+        {
+          "wiki": "en",
+          "title": "Bat",
+          "ev": [
+            "no species is truly blind",
+            "microbats"
+          ]
+        },
         {
           "wiki": "en",
           "title": "Bat",
@@ -1222,8 +1161,8 @@
           "wiki": "en",
           "title": "Parity of zero",
           "ev": [
-            "zero",
-            "even number"
+            "zero is an even number",
+            "its parity"
           ]
         }
       ]
@@ -1239,16 +1178,16 @@
       },
       "a": false,
       "note": {
-        "ar": "الدم أحمر دايمًا؛ الأوردة بس بتبان زرقا من تحت الجلد.",
-        "en": "Blood is always red; veins just look blue through the skin."
+        "ar": "الدم أحمر دايمًا: أحمر فاتح لما فيه أكسجين، وأغمق لما الأكسجين يقل.",
+        "en": "Blood is always red: bright red with oxygen, darker red without it."
       },
       "src": [
         {
           "wiki": "en",
           "title": "Blood",
           "ev": [
-            "deoxygenated",
-            "red"
+            "red when its hemoglobin is oxygenated",
+            "dark red when it is deoxygenated"
           ]
         }
       ]
@@ -1297,8 +1236,16 @@
           "wiki": "en",
           "title": "Fibonacci sequence",
           "ev": [
-            "Fibonacci",
-            "21"
+            "successive Fibonacci numbers",
+            "13 and 21"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fibonacci sequence",
+          "ev": [
+            "sum of the two elements that precede it",
+            "Fibonacci"
           ]
         }
       ]
@@ -1334,8 +1281,8 @@
       "d": 2,
       "type": "num",
       "q": {
-        "ar": "في أنهي سنة اتعملت أول عملية زرع قلب ناجحة لإنسان؟",
-        "en": "In which year was the first successful human heart transplant performed?"
+        "ar": "في أنهي سنة اتعملت أول عملية زرع قلب من إنسان لإنسان؟",
+        "en": "In which year was the first human-to-human heart transplant performed?"
       },
       "a": 1967,
       "note": {
@@ -1347,8 +1294,8 @@
           "wiki": "en",
           "title": "Christiaan Barnard",
           "ev": [
-            "1967",
-            "heart transplant"
+            "human to human heart transplant",
+            "1967"
           ]
         }
       ]
@@ -1568,7 +1515,7 @@
           "title": "Aorta",
           "ev": [
             "aorta",
-            "artery"
+            "main and largest artery"
           ]
         },
         {
@@ -1625,16 +1572,16 @@
         }
       ],
       "why": {
-        "ar": "الكالسيوم معدن، والباقي فيتامينات.",
-        "en": "Calcium is a mineral; the others are vitamins."
+        "ar": "الكالسيوم عنصر معدني، والباقي فيتامينات.",
+        "en": "Calcium is a mineral element; the others are vitamins."
       },
       "src": [
         {
           "wiki": "en",
           "title": "Calcium",
           "ev": [
-            "calcium",
-            "mineral"
+            "calcium is a chemical element",
+            "atomic number 20"
           ]
         },
         {
@@ -1699,8 +1646,8 @@
           "wiki": "en",
           "title": "Microscope",
           "ev": [
-            "microscope",
-            "small"
+            "microscope is a laboratory",
+            "too small to be seen"
           ]
         },
         {
@@ -1765,16 +1712,16 @@
           "wiki": "en",
           "title": "Prime number",
           "ev": [
-            "prime number",
-            "composite"
+            "prime number or a prime is a natural number greater than 1",
+            "two smaller natural numbers"
           ]
         },
         {
           "wiki": "en",
           "title": "Prime number",
           "ev": [
-            "prime number",
-            "divisors"
+            "composite numbers of dots",
+            "8 9 10"
           ]
         }
       ]
@@ -1939,8 +1886,8 @@
       "type": "who",
       "clues": [
         {
-          "ar": "مفيش حد قدر يكتبني كاملة، أرقامي مبتخلصش.",
-          "en": "No one can write me out in full; my digits never end."
+          "ar": "محدش قدر يكتب كل أرقامي، عمرها ما بتخلص.",
+          "en": "No one can write out all my digits; they never end."
         },
         {
           "ar": "أنا رقم غير نسبي، مش ممكن أتكتب ككسر عادي.",
