@@ -69,8 +69,8 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "أنهي شركة صينية هي الشركة الأم لتيك توك؟",
-        "en": "Which Chinese company is TikTok's parent company?"
+        "ar": "أنهي شركة صينية هي اللي عملت تيك توك؟",
+        "en": "Which Chinese company created TikTok?"
       },
       "a": {
         "ar": "بايت دانس",
@@ -95,8 +95,8 @@
           "wiki": "en",
           "title": "TikTok",
           "ev": [
-            "its parent company Beijing-based ByteDance",
-            "owned by founders"
+            "ByteDance created TikTok",
+            "Douyin"
           ]
         }
       ]
@@ -146,8 +146,8 @@
       "d": 1,
       "type": "num",
       "q": {
-        "ar": "أول ما تويتر ظهر، التغريدة كان أقصى طولها كام حرف؟",
-        "en": "When Twitter began, how many characters could a tweet have at most?"
+        "ar": "لحد سنة 2017، التغريدة على تويتر كان أقصى طولها كام حرف؟",
+        "en": "Until 2017, how many characters could a tweet have at most?"
       },
       "a": 140,
       "unit": {
@@ -173,7 +173,7 @@
     {
       "id": "w-general-2-006",
       "cat": "w-general",
-      "d": 2,
+      "d": 1,
       "type": "order",
       "q": {
         "ar": "رتّب المنتجات دي من الأقدم للأحدث.",
@@ -290,7 +290,7 @@
           "en": "In 2008 I published a paper describing digital money with no banks."
         },
         {
-          "ar": "سنة 2009 اشتغلت أول نسخة من البرنامج.",
+          "ar": "سنة 2009 طلّعت أول نسخة من البرنامج.",
           "en": "In 2009 I launched the first version of the software."
         },
         {
@@ -331,52 +331,6 @@
           "ev": [
             "pseudonym of Satoshi Nakamoto",
             "began in 2009"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-009",
-      "cat": "w-general",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "اسم جوجل جاي من كلمة «جوجول». الرقم ده شكله إيه؟",
-        "en": "Google's name comes from \"googol\". How big is that number?"
-      },
-      "a": {
-        "ar": "100 صفر",
-        "en": "One hundred zeros"
-      },
-      "x": [
-        {
-          "ar": "10 أصفار",
-          "en": "Ten zeros"
-        },
-        {
-          "ar": "1000 صفر",
-          "en": "One thousand zeros"
-        },
-        {
-          "ar": "مليون صفر",
-          "en": "One million zeros"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Googol",
-          "ev": [
-            "followed by one hundred zeros",
-            "googol"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Google",
-          "ev": [
-            "googol",
-            "misspelling"
           ]
         }
       ]
@@ -437,45 +391,6 @@
             "relationship between the brothers",
             "Adolf created Adidas",
             "Rudolf established Puma"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-012",
-      "cat": "w-general",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "شركة نينتندو بدأت سنة 1889 بتصنع إيه؟",
-        "en": "In 1889 Nintendo started out making what?"
-      },
-      "a": {
-        "ar": "ورق لعب",
-        "en": "Playing cards"
-      },
-      "x": [
-        {
-          "ar": "ساعات",
-          "en": "Watches"
-        },
-        {
-          "ar": "راديوهات",
-          "en": "Radios"
-        },
-        {
-          "ar": "صابون",
-          "en": "Soap"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Nintendo",
-          "ev": [
-            "1889",
-            "playing cards",
-            "hanafuda"
           ]
         }
       ]
@@ -550,8 +465,16 @@
           "wiki": "en",
           "title": "Coca-Cola",
           "ev": [
-            "Confederate colonel John Stith Pemberton",
-            "John Pemberton wounded"
+            "John Pemberton",
+            "Confederate colonel John Stith Pemberton"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Coca-Cola",
+          "ev": [
+            "invented in the late 19th century by John Stith Pemberton in Atlanta",
+            "1888"
           ]
         }
       ]
@@ -597,14 +520,14 @@
     {
       "id": "w-general-2-016",
       "cat": "w-general",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "اسم سامسونج بالكوري معناه إيه؟",
         "en": "What does the name Samsung mean in Korean?"
       },
       "a": {
-        "ar": "ثلاث نجوم",
+        "ar": "تلات نجوم",
         "en": "Three stars"
       },
       "x": [
@@ -638,8 +561,8 @@
       "d": 1,
       "type": "tf",
       "q": {
-        "ar": "شركة تيسلا للعربيات اتسمت على اسم العالم نيكولا تيسلا.",
-        "en": "The car company Tesla is named after the scientist Nikola Tesla."
+        "ar": "شركة تيسلا للعربيات اتسمت على اسم المخترع نيكولا تيسلا.",
+        "en": "The car company Tesla is named after the inventor Nikola Tesla."
       },
       "a": true,
       "src": [
@@ -776,82 +699,6 @@
       ]
     },
     {
-      "id": "w-general-2-021",
-      "cat": "w-general",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين اخترع الويب (World Wide Web) وهو بيشتغل في سيرن؟",
-        "en": "Who invented the World Wide Web while working at CERN?"
-      },
-      "a": {
-        "ar": "تيم بيرنرز لي",
-        "en": "Tim Berners-Lee"
-      },
-      "x": [
-        {
-          "ar": "بيل جيتس",
-          "en": "Bill Gates"
-        },
-        {
-          "ar": "ستيف جوبز",
-          "en": "Steve Jobs"
-        },
-        {
-          "ar": "لاري بيدج",
-          "en": "Larry Page"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Tim Berners-Lee",
-          "ev": [
-            "Tim Berners-Lee",
-            "inventor of the World Wide Web"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-022",
-      "cat": "w-general",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أول رسالة SMS اتبعتت في التاريخ سنة 1992 كان مكتوب فيها إيه؟",
-        "en": "What did the very first text message, sent in 1992, say?"
-      },
-      "a": {
-        "ar": "Merry Christmas",
-        "en": "Merry Christmas"
-      },
-      "x": [
-        {
-          "ar": "Hello World",
-          "en": "Hello World"
-        },
-        {
-          "ar": "Can you hear me?",
-          "en": "Can you hear me?"
-        },
-        {
-          "ar": "Happy New Year",
-          "en": "Happy New Year"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "SMS",
-          "ev": [
-            "Merry Christmas",
-            "1992"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-general-2-023",
       "cat": "w-general",
       "d": 2,
@@ -922,8 +769,8 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "اسم بلوتوث جاي من لقب ملك قديم من أنهي دولة؟",
-        "en": "The name Bluetooth comes from the nickname of a medieval king of which country?"
+        "ar": "اسم بلوتوث جاي من لقب ملك من القرن العاشر. كان ملك أنهي دولة؟",
+        "en": "The name Bluetooth comes from the nickname of a 10th-century king. Which country was he king of?"
       },
       "a": {
         "ar": "الدنمارك",
@@ -931,8 +778,8 @@
       },
       "x": [
         {
-          "ar": "النرويج",
-          "en": "Norway"
+          "ar": "أيسلندا",
+          "en": "Iceland"
         },
         {
           "ar": "السويد",
@@ -1036,16 +883,16 @@
           "wiki": "en",
           "title": "Sojourner (rover)",
           "ev": [
-            "Sojourner",
-            "1997"
+            "Mars Pathfinder landed on July 4, 1997",
+            "Sojourner"
           ]
         },
         {
           "wiki": "en",
           "title": "Spirit (rover)",
           "ev": [
-            "Spirit",
-            "2004"
+            "Spirit landed successfully",
+            "January 4, 2004"
           ]
         },
         {
@@ -1226,74 +1073,6 @@
       ]
     },
     {
-      "id": "w-general-2-033",
-      "cat": "w-general",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتفتحت في يناير 2010.",
-          "en": "I opened in January 2010."
-        },
-        {
-          "ar": "موجودة في دبي.",
-          "en": "I am in Dubai."
-        },
-        {
-          "ar": "ارتفاعي 828 متر.",
-          "en": "I am 828 metres tall."
-        },
-        {
-          "ar": "اسمي جاي من اسم الشيخ خليفة بن زايد.",
-          "en": "My name honours Sheikh Khalifa bin Zayed."
-        }
-      ],
-      "a": {
-        "ar": "برج خليفة",
-        "en": "Burj Khalifa"
-      },
-      "x": [
-        {
-          "ar": "برج شنغهاي",
-          "en": "Shanghai Tower"
-        },
-        {
-          "ar": "تايبيه 101",
-          "en": "Taipei 101"
-        },
-        {
-          "ar": "أبراج بتروناس",
-          "en": "Petronas Towers"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Burj Khalifa",
-          "ev": [
-            "828 m",
-            "Dubai"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Burj Khalifa",
-          "ev": [
-            "January 2010",
-            "opened"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Burj Khalifa",
-          "ev": [
-            "Khalifa bin Zayed",
-            "named"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-general-2-034",
       "cat": "w-general",
       "d": 2,
@@ -1435,131 +1214,6 @@
       ]
     },
     {
-      "id": "w-general-2-038",
-      "cat": "w-general",
-      "d": 1,
-      "type": "order",
-      "q": {
-        "ar": "رتّب الدورات الأوليمبية دي بسنة إقامتها، من الأقدم للأحدث.",
-        "en": "Put these Summer Olympics host cities in order of year, earliest first."
-      },
-      "items": [
-        {
-          "ar": "أثينا",
-          "en": "Athens",
-          "v": "2004"
-        },
-        {
-          "ar": "بكين",
-          "en": "Beijing",
-          "v": "2008"
-        },
-        {
-          "ar": "لندن",
-          "en": "London",
-          "v": "2012"
-        },
-        {
-          "ar": "ريو دي جانيرو",
-          "en": "Rio de Janeiro",
-          "v": "2016"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2004 Summer Olympics",
-          "ev": [
-            "held from 13 to 29 August 2004",
-            "Athens, Greece"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "2008 Summer Olympics",
-          "ev": [
-            "held from 8 to 24 August 2008",
-            "Beijing, China"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "2012 Summer Olympics",
-          "ev": [
-            "27 July to 12 August 2012",
-            "London"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "2016 Summer Olympics",
-          "ev": [
-            "5 to 21 August 2016",
-            "Rio de Janeiro"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-039",
-      "cat": "w-general",
-      "d": 2,
-      "type": "odd",
-      "q": {
-        "ar": "مين فيهم مش عاصمة بلده؟",
-        "en": "Which of these cities is not the capital of its country?"
-      },
-      "a": {
-        "ar": "إسطنبول",
-        "en": "Istanbul"
-      },
-      "x": [
-        {
-          "ar": "أنقرة",
-          "en": "Ankara"
-        },
-        {
-          "ar": "برازيليا",
-          "en": "Brasília"
-        },
-        {
-          "ar": "برن",
-          "en": "Bern"
-        }
-      ],
-      "why": {
-        "ar": "عاصمة تركيا أنقرة، وإسطنبول أكبر مدنها.",
-        "en": "Turkey's capital is Ankara; Istanbul is its largest city."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Turkey",
-          "ev": [
-            "capital",
-            "Ankara",
-            "Istanbul"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Brasília",
-          "ev": [
-            "federal capital of Brazil",
-            "Brasília"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Bern",
-          "ev": [
-            "de facto capital",
-            "Switzerland"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-general-2-040",
       "cat": "w-general",
       "d": 3,
@@ -1629,74 +1283,8 @@
           "wiki": "en",
           "title": "Thai baht",
           "ev": [
-            "currency of Thailand",
+            "is the official currency of Thailand",
             "baht"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-042",
-      "cat": "w-general",
-      "d": 1,
-      "type": "odd",
-      "q": {
-        "ar": "أنهي تطبيق مش تابع لشركة ميتا؟",
-        "en": "Which of these apps does not belong to Meta?"
-      },
-      "a": {
-        "ar": "سناب شات",
-        "en": "Snapchat"
-      },
-      "x": [
-        {
-          "ar": "إنستجرام",
-          "en": "Instagram"
-        },
-        {
-          "ar": "واتساب",
-          "en": "WhatsApp"
-        },
-        {
-          "ar": "فيسبوك",
-          "en": "Facebook"
-        }
-      ],
-      "why": {
-        "ar": "إنستجرام وواتساب وفيسبوك تابعين لميتا، وسناب شات لشركة Snap.",
-        "en": "Instagram, WhatsApp and Facebook belong to Meta; Snapchat belongs to Snap Inc."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Snapchat",
-          "ev": [
-            "developed by Snap Inc.",
-            "Snapchat"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Instagram",
-          "ev": [
-            "social media platform owned by Meta",
-            "Instagram"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "WhatsApp",
-          "ev": [
-            "service owned by Meta",
-            "WhatsApp"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Facebook",
-          "ev": [
-            "social networking service owned by Meta Platforms",
-            "Facebook"
           ]
         }
       ]
@@ -1716,8 +1304,8 @@
       },
       "x": [
         {
-          "ar": "جورج مالوري",
-          "en": "George Mallory"
+          "ar": "روالد أموندسن",
+          "en": "Roald Amundsen"
         },
         {
           "ar": "راينهولد ميسنر",
@@ -1756,45 +1344,6 @@
           "ev": [
             "2016 mobile game",
             "Niantic"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-general-2-045",
-      "cat": "w-general",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "⛏️🧱🌳",
-      "q": {
-        "ar": "لعبة إيه دي؟",
-        "en": "Which game is this?"
-      },
-      "a": {
-        "ar": "ماينكرافت",
-        "en": "Minecraft"
-      },
-      "x": [
-        {
-          "ar": "روبلوكس",
-          "en": "Roblox"
-        },
-        {
-          "ar": "فورتنايت",
-          "en": "Fortnite"
-        },
-        {
-          "ar": "تيرايريا",
-          "en": "Terraria"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Minecraft",
-          "ev": [
-            "Minecraft is a sandbox",
-            "Mojang"
           ]
         }
       ]

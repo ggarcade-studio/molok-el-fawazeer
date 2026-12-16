@@ -246,89 +246,13 @@
       ]
     },
     {
-      "id": "a-music-3-007",
-      "cat": "a-music",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "محمد منير درس إيه في جامعة حلوان؟",
-        "en": "What did Mohamed Mounir study at Helwan University?"
-      },
-      "a": {
-        "ar": "التصوير",
-        "en": "Photography"
-      },
-      "x": [
-        {
-          "ar": "الموسيقى",
-          "en": "Music"
-        },
-        {
-          "ar": "الحقوق",
-          "en": "Law"
-        },
-        {
-          "ar": "الهندسة",
-          "en": "Engineering"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mohamed Mounir",
-          "ev": [
-            "studied photography",
-            "Helwan University"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-music-3-008",
-      "cat": "a-music",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "لقب «الكينج» عند محمد منير جاي من أنهي ألبوم ومسرحية؟",
-        "en": "Mohamed Mounir's nickname \"El King\" refers to which album and play?"
-      },
-      "a": {
-        "ar": "الملك هو الملك",
-        "en": "El Malek Howwa El Malek"
-      },
-      "x": [
-        {
-          "ar": "طعم البيوت",
-          "en": "Ta'm El Beyout"
-        },
-        {
-          "ar": "يا أهل العرب وطرب",
-          "en": "Ya Ahl El Arab We Tarab"
-        },
-        {
-          "ar": "علّموني عينيكي",
-          "en": "Alemony Eneeki"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mohamed Mounir",
-          "ev": [
-            "known by his fans as El King",
-            "El Malek Howwa El Malek"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-music-3-009",
       "cat": "a-music",
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "أغنية ويجز اللي نزلت في مارس 2020 وبقت نشيد فترة الحظر هي إيه؟",
-        "en": "Which Wegz song, released in March 2020, became an anthem of the lockdown?"
+        "ar": "أغنية ويجز اللي نزلت في مارس 2020 مع بداية الحظر هي إيه؟",
+        "en": "Which Wegz song was released in March 2020, as the Covid lockdowns began?"
       },
       "a": {
         "ar": "دورك جي",
@@ -336,16 +260,16 @@
       },
       "x": [
         {
-          "ar": "البخت",
-          "en": "El Bakht"
+          "ar": "سالني",
+          "en": "Saleny"
         },
         {
           "ar": "باظت",
           "en": "Bazeet"
         },
         {
-          "ar": "الغسالة",
-          "en": "El Ghasala"
+          "ar": "لقطه",
+          "en": "Laqtta"
         }
       ],
       "src": [
@@ -363,7 +287,7 @@
     {
       "id": "a-music-3-010",
       "cat": "a-music",
-      "d": 1,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "ويجز ومروان بابلو الاتنين من أنهي مدينة؟",
@@ -402,82 +326,6 @@
           "ev": [
             "Egyptian rapper from Alexandria",
             "trap"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-music-3-011",
-      "cat": "a-music",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت سنة 1998 في الإسكندرية، وكبرت في حي الورديان.",
-          "en": "I was born in 1998 in Alexandria and grew up in the Al Wardian district."
-        },
-        {
-          "ar": "سنة 2018 طلّعت أغنية «TNT» وبقيت من رواد التراب في مصر.",
-          "en": "In 2018 I released \"TNT\" and became a pioneer of Egyptian trap."
-        },
-        {
-          "ar": "أغنيتي «دورك جي» بقت نشيد الحظر سنة 2020.",
-          "en": "My song \"Dorak Gai\" became the lockdown anthem in 2020."
-        },
-        {
-          "ar": "اسمي الحقيقي أحمد علي شحات، والاسم الفني ويجز.",
-          "en": "My real name is Ahmed Ali Shahat, and my stage name is Wegz."
-        }
-      ],
-      "a": {
-        "ar": "ويجز",
-        "en": "Wegz"
-      },
-      "x": [
-        {
-          "ar": "مروان بابلو",
-          "en": "Marwan Pablo"
-        },
-        {
-          "ar": "مروان موسى",
-          "en": "Marwan Moussa"
-        },
-        {
-          "ar": "أبيوسف",
-          "en": "Abyusif"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Wegz",
-          "ev": [
-            "born on 11 September 1998 in Alexandria",
-            "Al Wardian"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Wegz",
-          "ev": [
-            "In 2018 he released TNT",
-            "pioneer of the Egyptian trap sound"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Wegz",
-          "ev": [
-            "11 March 2020",
-            "Wegz released Dorak Gai"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Wegz",
-          "ev": [
-            "born Ahmed Ali Shahat",
-            "Wegz"
           ]
         }
       ]
@@ -613,44 +461,6 @@
           "ev": [
             "Sout El Horeya",
             "Hany Adel of the band Wust El Balad"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-music-3-016",
-      "cat": "a-music",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "أغنية كايروكي «يا الميدان» رجّعت أنهي مطربة كبيرة بعد غياب 20 سنة؟",
-        "en": "Cairokee's \"Ya El Midan\" brought which veteran singer back after a 20-year break?"
-      },
-      "a": {
-        "ar": "عايدة الأيوبي",
-        "en": "Aida El Ayoubi"
-      },
-      "x": [
-        {
-          "ar": "ميادة الحناوي",
-          "en": "Mayada El Hennawy"
-        },
-        {
-          "ar": "روبي",
-          "en": "Ruby"
-        },
-        {
-          "ar": "أنغام",
-          "en": "Angham"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairokee",
-          "ev": [
-            "Ya El Midan",
-            "return of veteran singer Aida El Ayoubi"
           ]
         }
       ]
@@ -793,72 +603,6 @@
       ]
     },
     {
-      "id": "a-music-3-021",
-      "cat": "a-music",
-      "d": 2,
-      "type": "order",
-      "q": {
-        "ar": "رتّب الفايزين بـ Arab Idol حسب سنة الفوز، من الأقدم للأحدث.",
-        "en": "Put these Arab Idol winners in order of the year they won, earliest first."
-      },
-      "items": [
-        {
-          "ar": "كارمن سليمان",
-          "en": "Carmen Suleiman",
-          "v": "2012"
-        },
-        {
-          "ar": "محمد عساف",
-          "en": "Mohammed Assaf",
-          "v": "2013"
-        },
-        {
-          "ar": "حازم شريف",
-          "en": "Hazem Shareef",
-          "v": "2014"
-        },
-        {
-          "ar": "يعقوب شاهين",
-          "en": "Yacoub Shaheen",
-          "v": "2017"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Arab Idol",
-          "ev": [
-            "Carmen Suleiman from Egypt was crowned the winner of the first season",
-            "March 2012"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Arab Idol",
-          "ev": [
-            "Mohammed Assaf from Palestine was crowned the winner of the second season",
-            "June 2013"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Arab Idol",
-          "ev": [
-            "Hazem Shareef from Syria was crowned the winner of the third season",
-            "13 December 2014"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Arab Idol",
-          "ev": [
-            "Yacoub Shaheen from Palestine was crowned the winner of the fourth season",
-            "25 February 2017"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-music-3-022",
       "cat": "a-music",
       "d": 1,
@@ -899,7 +643,7 @@
     {
       "id": "a-music-3-023",
       "cat": "a-music",
-      "d": 2,
+      "d": 3,
       "type": "mc",
       "q": {
         "ar": "برنامج «ذا فويس أحلى صوت» نسخة عربية من أنهي برنامج؟",
@@ -953,12 +697,12 @@
           "en": "Betghib Betrouh"
         },
         {
-          "ar": "أخاصمك آه",
-          "en": "Akhasmak Ah"
+          "ar": "يا مرايتي",
+          "en": "Ya Merayti"
         },
         {
-          "ar": "نور العين",
-          "en": "Nour El Ain"
+          "ar": "أسعد واحدة",
+          "en": "Asaad Wahda"
         }
       ],
       "src": [
@@ -1020,7 +764,7 @@
         "en": "Who wrote Khaled's 1996 hit \"Aïcha\"?"
       },
       "a": {
-        "ar": "جان جاك جولدمان",
+        "ar": "جان جاك غولدمان",
         "en": "Jean-Jacques Goldman"
       },
       "x": [
@@ -1351,82 +1095,6 @@
       ]
     },
     {
-      "id": "a-music-3-034",
-      "cat": "a-music",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "بدأنا سنة 2003 كفرقة بتغني بالإنجليزي.",
-          "en": "We started in 2003 as a band singing in English."
-        },
-        {
-          "ar": "اشتهرنا بعد 2011 بأغنية «صوت الحرية».",
-          "en": "We became famous after 2011 with \"Sout El Horeya\"."
-        },
-        {
-          "ar": "أغنيتنا «يا الميدان» رجّعت عايدة الأيوبي بعد غياب.",
-          "en": "Our song \"Ya El Midan\" brought Aida El Ayoubi back."
-        },
-        {
-          "ar": "أول ألبوم لينا «مطلوب زعيم» سنة 2011.",
-          "en": "Our first album is \"Matloob Zaeem\", from 2011."
-        }
-      ],
-      "a": {
-        "ar": "كايروكي",
-        "en": "Cairokee"
-      },
-      "x": [
-        {
-          "ar": "مشروع ليلى",
-          "en": "Mashrou' Leila"
-        },
-        {
-          "ar": "وسط البلد",
-          "en": "Wust El Balad"
-        },
-        {
-          "ar": "مسار إجباري",
-          "en": "Massar Egbari"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Cairokee",
-          "ev": [
-            "Cairokee is an Egyptian rock",
-            "officially launched in 2003"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Cairokee",
-          "ev": [
-            "first major hit",
-            "Sout El Horeya"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Cairokee",
-          "ev": [
-            "Ya El Midan",
-            "Aida El Ayoubi"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Cairokee",
-          "ev": [
-            "first album Matloob Zaeem",
-            "June 2011"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-music-3-035",
       "cat": "a-music",
       "d": 2,
@@ -1598,16 +1266,16 @@
       },
       "x": [
         {
-          "ar": "دورك جي",
-          "en": "Dorak Gai"
+          "ar": "باظت",
+          "en": "Bazeet"
         },
         {
           "ar": "الغسالة",
           "en": "El Ghasala"
         },
         {
-          "ar": "باظت",
-          "en": "Bazeet"
+          "ar": "لقطه",
+          "en": "Laqtta"
         }
       ],
       "src": [
@@ -1617,45 +1285,6 @@
           "ev": [
             "in February 2022 Wegz released El Bakht",
             "luck"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-music-3-040",
-      "cat": "a-music",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "👧🏠",
-      "q": {
-        "ar": "أغنية مهرجانات إيه دي؟",
-        "en": "Which mahraganat song is this?"
-      },
-      "a": {
-        "ar": "بنت الجيران",
-        "en": "Bent El Geran"
-      },
-      "x": [
-        {
-          "ar": "دورك جي",
-          "en": "Dorak Gai"
-        },
-        {
-          "ar": "الغسالة",
-          "en": "El Ghasala"
-        },
-        {
-          "ar": "باظت",
-          "en": "Bazeet"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mahraganat",
-          "ev": [
-            "Bent El Geran",
-            "the neighbor's daughter"
           ]
         }
       ]
