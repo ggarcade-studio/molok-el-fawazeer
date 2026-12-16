@@ -1,14 +1,17 @@
 "use client";
 
-// A game on one phone: it goes round the table, and each player gets a
-// question of their own. No clock; knowing the answer is what scores.
+// A game on one phone, played one of two ways. Pass the phone: it goes round
+// the table, and each player gets a question of their own. One judge: the
+// judge holds the phone and reads each question out, everyone else answers out
+// loud, and the judge gives the points to whoever got it right. No clock;
+// knowing the answer is what scores.
 
 import Link from "next/link";
 import { useState } from "react";
 import { drop } from "@/lib/http";
 import { fiftyFifty, judge, present, scoreAnswer, solve, stage, type Staged } from "@/lib/engine";
 import { play } from "@/lib/sound";
-import { readStored, writeStored } from "@/lib/storage";
+import { readStored, useStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
 import { DEAL_PART, DEFAULT_SETTINGS, MAX_PLAYERS, type Answer, type GameSettings, type Question } from "@/lib/types";
 import { Board, type Stamp } from "./Board";
@@ -21,6 +24,9 @@ import { SettingsForm } from "./SettingsForm";
 import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
 
 const TURN_CHOICES = [10, 20, 30, 40];
+
+/** Pass the phone round the table, or one judge reads and the others answer out loud. */
+type PartyMode = "pass" | "judge";
 
 interface LocalPlayer {
   name: string;
@@ -42,6 +48,10 @@ interface Game {
   correct: boolean;
   delta: number;
   cut: number[]; // options a 50:50 took away this turn
+  mode: PartyMode;
+  judge: string; // one-judge games: the judge's name (the judge does not score)
+  winners: number[]; // one-judge games: the players the judge says got it right
+  showKey: boolean; // one-judge games: the answer is showing on the judge's phone
 }
 
 export function LocalGame() {
@@ -59,6 +69,8 @@ export function LocalGame() {
     return ["", ""];
   });
   const [game, setGame] = useState<Game | null>(null);
+  const mode: PartyMode = useStored("party-mode") === "judge" ? "judge" : "pass";
+  const judgeName = useStored("party-judge") ?? "";
   const [error, setError] = useState(false);
   const crew = useCrew(settings.cats, settings.types);
   useWakeLock(stage_ === "play");
@@ -68,7 +80,8 @@ export function LocalGame() {
     setStage("dealing");
     try {
       // A long game is dealt in parts (src/lib/deal.ts), each with the ids already dealt, so none repeats.
-      const total = names.length * turns;
+      // One judge: that many questions for the table. Pass the phone: that many each.
+      const total = mode === "judge" ? turns : names.length * turns;
       const questions: Question[] = [];
       for (let part = 0; questions.length < total && part < Math.ceil(total / DEAL_PART) + 2; part++) {
         const res = await fetch("/api/deal", {
@@ -93,14 +106,14 @@ export function LocalGame() {
         questions.push(...dealt.slice(0, total - questions.length));
       }
       // Everyone gets the same number of turns, even if the library ran short.
-      const usable = questions.slice(0, Math.floor(questions.length / names.length) * names.length);
+      const usable = mode === "judge" ? questions : questions.slice(0, Math.floor(questions.length / names.length) * names.length);
       if (!usable.length) throw new Error("no questions");
       writeStored("party-names", JSON.stringify(names));
       setGame({
         players: names.map((name, i) => ({ name: name.trim() || fill(t.playerN, { n: i + 1 }), color: i, score: 0, streak: 0, fifty: 1 })),
         questions: usable,
         index: 0,
-        step: "pass",
+        step: mode === "judge" ? "ask" : "pass",
         s: stage(usable[0]),
         clue: 0,
         locked: false,
@@ -108,6 +121,10 @@ export function LocalGame() {
         correct: false,
         delta: 0,
         cut: [],
+        mode,
+        judge: judgeName.trim() || t.judgeDefault,
+        winners: [],
+        showKey: false,
       });
       setStage("play");
     } catch {
@@ -122,9 +139,27 @@ export function LocalGame() {
       <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col px-4 pb-10">
         <TopBar />
         <h1 className="display mt-2 text-5xl text-mango">{t.partyTitle}</h1>
-        <p className="mt-1 mb-6 opacity-80">{t.partyRule}</p>
+        <p className="mt-1 mb-6 opacity-80">{mode === "judge" ? t.partyJudgeRule : t.partyRule}</p>
 
         <div className="flex flex-col gap-6">
+          <fieldset>
+            <legend className="display mb-2 text-xl">{t.partyModeTitle}</legend>
+            <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t.partyModeTitle}>
+              {(["pass", "judge"] as const).map((m) => (
+                <button key={m} type="button" role="radio" aria-checked={mode === m} className="chip" data-party-mode={m} onClick={() => writeStored("party-mode", m)}>
+                  <span aria-hidden>{m === "pass" ? "📱" : "🧑‍⚖️"}</span>
+                  {m === "pass" ? t.partyModePass : t.partyModeJudge}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+
+          {mode === "judge" && (
+            <label className="flex flex-col gap-2">
+              <span className="display text-xl">{t.judgeName}</span>
+              <input className="field" value={judgeName} maxLength={16} placeholder={t.judgeDefault} onChange={(e) => writeStored("party-judge", e.target.value)} />
+            </label>
+          )}
           <fieldset>
             <legend className="display mb-2 text-xl">
               {t.playersTitle}{" "}
@@ -165,8 +200,8 @@ export function LocalGame() {
           </fieldset>
 
           <fieldset>
-            <legend className="display mb-2 text-xl">{t.turnsTitle}</legend>
-            <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t.turnsTitle}>
+            <legend className="display mb-2 text-xl">{mode === "judge" ? t.lengthTitle : t.turnsTitle}</legend>
+            <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={mode === "judge" ? t.lengthTitle : t.turnsTitle}>
               {TURN_CHOICES.map((n) => (
                 <button key={n} type="button" role="radio" aria-checked={turns === n} className="chip min-w-12 justify-center" onClick={() => setTurns(n)}>
                   {n}
@@ -213,6 +248,16 @@ export function LocalGame() {
         </div>
       </main>
     );
+  }
+
+  // ---------- one judge ----------
+  if (game.mode === "judge") {
+    const finish = () => {
+      play("win");
+      void crew.refresh();
+      setStage("over");
+    };
+    return <JudgeTurn game={game} setGame={setGame} crew={crew.crew} finish={finish} quit={() => setStage("setup")} />;
   }
 
   // ---------- a turn ----------
@@ -357,6 +402,146 @@ export function LocalGame() {
               <button type="button" className="btn btn-mango btn-big w-full" onClick={next}>
                 {lastTurn ? t.finalResults : t.nextTurn}
               </button>
+            }
+          />
+        )}
+      </footer>
+    </main>
+  );
+}
+
+/**
+ * One-judge play: the judge's phone shows the question (and its choices, or
+ * the things to order) to read out, keeps the answer hidden until the judge
+ * wants to check it (the phone may be shown round for a photo), and asks who
+ * got it right. Everyone the judge picks earns the question's points.
+ */
+function JudgeTurn({ game, setGame, crew, finish, quit }: { game: Game; setGame: (game: Game) => void; crew: string; finish: () => void; quit: () => void }) {
+  const { t, sayQ } = useLang();
+  const type = game.s.q.type;
+  const revealed = game.step === "reveal";
+  const q = present(game.s, { key: `judge:${game.index}`, mode: "all", showOptions: true, gone: [], clue: revealed ? 99 : game.clue, img: game.s.q.img ?? null });
+  const sol = solve(game.s);
+  const last = game.index + 1 >= game.questions.length;
+  const names = game.winners.map((i) => game.players[i].name);
+
+  const toggle = (i: number) => {
+    play("tap");
+    setGame({ ...game, winners: game.winners.includes(i) ? game.winners.filter((w) => w !== i) : [...game.winners, i] });
+  };
+
+  const award = () => {
+    const points = q.points;
+    const players = game.players.map((p, i) => (game.winners.includes(i) ? { ...p, score: p.score + points, streak: p.streak + 1 } : { ...p, streak: 0 }));
+    play(game.winners.length ? "right" : "wrong");
+    setGame({ ...game, players, step: "reveal", delta: game.winners.length ? points : 0, showKey: true });
+    // Remember it for this crew, so it does not come up again.
+    void fetch("/api/seen", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ crew, ids: [game.s.q.id], results: [] }) })
+      .then(drop)
+      .catch(() => {});
+  };
+
+  const next = () => {
+    if (last) return finish();
+    const index = game.index + 1;
+    play("ask");
+    setGame({ ...game, index, step: "ask", s: stage(game.questions[index]), clue: 0, winners: [], showKey: false, delta: 0 });
+  };
+
+  return (
+    <main className="mx-auto flex h-dvh w-full max-w-3xl flex-col gap-2 p-2 sm:p-3">
+      <header className="flex items-center justify-between gap-2">
+        <button type="button" className="icon-btn text-xl" aria-label={t.quit} onClick={quit}>
+          <Close />
+        </button>
+        <p className="min-w-0 truncate text-sm font-bold" data-progress>
+          {fill(t.questionOf, { i: game.index + 1, n: game.questions.length })}
+          <span className="opacity-70"> · {fill(t.judgedBy, { name: game.judge })}</span>
+        </p>
+        <div className="flex items-center gap-2">
+          <QuestionLangToggle />
+          <SoundToggle />
+        </div>
+      </header>
+
+      <ul className="flex gap-2 overflow-x-auto pb-1">
+        {game.players.map((p, i) => (
+          <li key={i} className={`player-chip ${revealed && game.winners.includes(i) ? "player-chip-turn" : ""}`} data-player={p.name}>
+            <Avatar name={p.name} color={p.color} />
+            <span>{p.name}</span>
+            <span className="tabular-nums" dir="ltr" data-score>
+              {p.score}
+            </span>
+          </li>
+        ))}
+      </ul>
+
+      <div className="min-h-0 flex-1">
+        <Board key={q.key} q={q} sol={revealed ? sol : null} clock={null} stamp={null} banner={revealed ? (names.length ? `👑 ${names.join(" · ")}` : t.nobody) : null} big />
+      </div>
+
+      <footer className="flex flex-col gap-1 pb-1.5">
+        <div className="flex min-h-11 items-center justify-between gap-3">
+          {revealed ? (
+            <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
+              <span className={game.delta > 0 ? "text-mint" : "opacity-70"} dir="ltr">
+                {game.delta > 0 ? `+${game.delta}` : "0"}
+              </span>
+            </p>
+          ) : (
+            <button type="button" className="tag tag-ink min-w-0 text-start" aria-pressed={game.showKey} data-judge-key={game.showKey ? "" : undefined} onClick={() => setGame({ ...game, showKey: !game.showKey })}>
+              <span className="truncate">{game.showKey ? `${t.judgeKey}: ${sayQ(sol.text)}` : `👁 ${t.judgeReveal}`}</span>
+            </button>
+          )}
+          {!revealed && type === "who" && game.clue < q.clueCount - 1 && (
+            <button
+              type="button"
+              className="btn btn-royal btn-small flex-none"
+              onClick={() => {
+                play("clue");
+                setGame({ ...game, clue: game.clue + 1 });
+              }}
+            >
+              {t.nextClue}
+            </button>
+          )}
+        </div>
+        {revealed ? (
+          <Dock
+            key={`${q.key}:reveal`}
+            q={q}
+            sol={sol}
+            mine={null}
+            onAnswer={() => {}}
+            footer={
+              <button type="button" className="btn btn-mango btn-big w-full" onClick={next}>
+                {last ? t.finalResults : t.next}
+              </button>
+            }
+          />
+        ) : (
+          <Dock
+            key={q.key}
+            q={q}
+            sol={null}
+            mine={null}
+            onAnswer={() => {}}
+            readOnly
+            panel={
+              <div className="flex flex-col gap-2" role="group" aria-label={type === "num" ? t.judgeWhoClosest : t.judgeWho}>
+                <p className="text-center font-bold">{type === "num" ? t.judgeWhoClosest : t.judgeWho}</p>
+                <div className="flex flex-wrap justify-center gap-2">
+                  {game.players.map((p, i) => (
+                    <button key={i} type="button" className="chip" aria-pressed={game.winners.includes(i)} data-winner={p.name} onClick={() => toggle(i)}>
+                      <Avatar name={p.name} color={p.color} />
+                      {p.name}
+                    </button>
+                  ))}
+                </div>
+                <button type="button" className="btn btn-mango btn-big w-full" onClick={award}>
+                  {game.winners.length ? t.judgeGive : t.nobody}
+                </button>
+              </div>
             }
           />
         )}

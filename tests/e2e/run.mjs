@@ -1342,6 +1342,42 @@ test("one phone: turns go round, right answers score, and the crew remembers the
   equal(page.problems, [], "errors on screen");
 });
 
+test("one phone, one judge: the judge reads out, the others answer out loud, and the judge gives the points", async () => {
+  const page = await open("/en/party", { viewport: PHONE });
+  await page.locator('[data-party-mode="judge"]').click();
+  await page.getByText("One person holds the phone and reads each question out loud").waitFor();
+  await page.getByLabel("Who is the judge?").fill("Hamada");
+  await page.getByLabel("Player 1").fill("Mokhtar");
+  await page.getByLabel("Player 2").fill("Salma");
+  await page.getByRole("radio", { name: "10", exact: true }).click();
+  await page.locator('[data-type="mc"]').click();
+  await page.getByRole("button", { name: "Start the game" }).click();
+  await page.locator(".qcard").waitFor();
+  await page.getByText("Judge: Hamada").waitFor();
+  assert(await fits(page), "the judge's screen should fit one phone");
+  // The answer stays hidden until the judge wants to check it.
+  equal(await page.locator("[data-judge-key]").count(), 0, "the answer before the judge asks for it");
+  await page.getByRole("button", { name: /Show the answer/ }).click();
+  await page.locator("[data-judge-key]").waitFor();
+  // Mokhtar got it: he earns the question's points, Salma nothing.
+  const points = Number(await page.locator(".qcard .tag-mango").textContent());
+  await page.locator('[data-winner="Mokhtar"]').click();
+  await page.getByRole("button", { name: "Give the points" }).click();
+  await page.locator(".qcard").getByText("👑 Mokhtar").waitFor();
+  equal(Number(await page.locator('[data-player="Mokhtar"] [data-score]').textContent()), points, "Mokhtar's points");
+  equal(Number(await page.locator('[data-player="Salma"] [data-score]').textContent()), 0, "Salma's points");
+  assert(await fits(page), "the reveal should fit one phone");
+  // Nobody gets the rest; the judge is not in the standings.
+  for (let i = 1; i < 10; i++) {
+    await page.getByRole("button", { name: "Next", exact: true }).click();
+    await page.getByRole("button", { name: "Nobody got it" }).click();
+  }
+  await page.getByRole("button", { name: "Results" }).click();
+  await page.getByRole("heading", { name: "Mokhtar is the king of trivia!" }).waitFor();
+  equal(await page.locator(".confetti").count(), 1, "confetti");
+  equal(page.problems, [], "errors on screen");
+});
+
 test("one phone: 'who am I?' gives clues on request, each for fewer points", async () => {
   if (!TYPES.includes("who")) return;
   const page = await open("/en/party", { viewport: PHONE });

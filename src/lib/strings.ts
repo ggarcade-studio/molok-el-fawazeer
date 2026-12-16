@@ -238,6 +238,16 @@ const ar = {
   nextTurn: "اللي بعده",
   finalResults: "النتيجة",
   quit: "اخرج من اللعبة",
+  partyModeTitle: "هتلعبوا إزاي؟",
+  partyModePass: "الموبايل يلف",
+  partyModeJudge: "حكم واحد",
+  partyJudgeRule: "واحد ماسك الموبايل ويقرا الأسئلة بصوت عالي، والباقي يجاوبوا. الحكم يدّي النقط لكل اللي جاوب صح.",
+  judgeName: "مين الحكم؟",
+  judgeDefault: "الحكم",
+  judgeReveal: "اعرض الإجابة",
+  judgeWho: "مين جاوب صح؟",
+  judgeWhoClosest: "مين أقرب واحد؟",
+  judgeGive: "ادّي النقط",
   turnOf: "دور {i} من {n}",
 };
 
@@ -470,6 +480,16 @@ const en: typeof ar = {
   nextTurn: "Next player",
   finalResults: "Results",
   quit: "Quit the game",
+  partyModeTitle: "How will you play?",
+  partyModePass: "Pass the phone",
+  partyModeJudge: "One judge",
+  partyJudgeRule: "One person holds the phone and reads each question out loud; everyone else answers, and the judge gives the points to whoever got it right.",
+  judgeName: "Who is the judge?",
+  judgeDefault: "The judge",
+  judgeReveal: "Show the answer",
+  judgeWho: "Who got it right?",
+  judgeWhoClosest: "Who was closest?",
+  judgeGive: "Give the points",
   turnOf: "Turn {i} of {n}",
 };
 

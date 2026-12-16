@@ -18,7 +18,7 @@ A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian c
 - **No shared crowns.** A tie for first place at the end is played off with one "closest number" question between the tied players.
 - **Teams or everyone for themselves.** Two to four teams, picked in the lobby. When everyone answers a team earns its members' average, so uneven teams stay fair; on the buzzer one member answers for the team.
 - **A big screen if you have one.** Open the room's screen link on a TV or laptop: the invite in the lobby, then each question, who buzzed, the answer and the standings. It is optional; phones show everything too.
-- **One phone works too.** Pass it around: everyone gets questions of their own, 10 to 40 each.
+- **One phone works too, two ways.** *Pass the phone*: everyone gets questions of their own, 10 to 40 each. *One judge*: the judge holds the phone and reads each question out (the answer stays hidden until they want to check it), everyone else answers out loud, and the judge taps who got it right; the judge does not score.
 - **Online rooms without accounts.** A four-letter code, a QR code and a link. Late arrivals can join mid-game, a refresh puts you back in your seat, and the host can pause, skip ahead, remove players or end the game.
 - **The server keeps the secrets.** The right answer never reaches a browser before the reveal: options stay hidden until they are yours to pick from, clues arrive one at a time, and photos are served under random addresses so a file name cannot give them away. The server runs the clock, the buzzer order and the scoring.
 - **A wrong question can be pulled on the spot.** The host's flag button at the reveal removes the question from play for good.
