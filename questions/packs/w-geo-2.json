@@ -662,52 +662,12 @@
       ]
     },
     {
-      "id": "w-geo-2-018",
-      "cat": "w-geo",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي مضيق بيوصل البحر الأحمر بخليج عدن؟",
-        "en": "Which strait connects the Red Sea to the Gulf of Aden?"
-      },
-      "a": {
-        "ar": "باب المندب",
-        "en": "Bab-el-Mandeb"
-      },
-      "x": [
-        {
-          "ar": "هرمز",
-          "en": "Hormuz"
-        },
-        {
-          "ar": "البوسفور",
-          "en": "The Bosphorus"
-        },
-        {
-          "ar": "مالاكا",
-          "en": "Malacca"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Bab-el-Mandeb",
-          "ev": [
-            "Bab el-Mandeb",
-            "strait",
-            "Gulf of Aden",
-            "Red Sea"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-geo-2-019",
       "cat": "w-geo",
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "أنهي بحر شاطئه هو أخفض نقطة على اليابسة في العالم؟",
+        "ar": "شاطئ أنهي بحر هو أخفض نقطة على اليابسة في العالم؟",
         "en": "Whose shore is the lowest point on dry land on Earth?"
       },
       "a": {
@@ -1095,7 +1055,7 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "معبد أنجكور وات الضخم موجود في أنهي دولة؟",
+        "ar": "معبد أنكور وات الضخم موجود في أنهي دولة؟",
         "en": "The huge temple complex of Angkor Wat is in which country?"
       },
       "a": {
@@ -1948,8 +1908,8 @@
           "en": "Hawaii"
         },
         {
-          "ar": "المحيط",
-          "en": "Pacific"
+          "ar": "الكاريبي",
+          "en": "Caribbean"
         }
       ],
       "src": [
@@ -2185,31 +2145,6 @@
           "ev": [
             "financial capital of India",
             "Maharashtra"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-geo-2-055",
-      "cat": "w-geo",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "سويسرا ليها ساحل على البحر.",
-        "en": "Switzerland has a sea coast."
-      },
-      "a": false,
-      "note": {
-        "ar": "سويسرا دولة حبيسة ومحاطة بدول تانية.",
-        "en": "Switzerland is landlocked, surrounded by other countries."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Switzerland",
-          "ev": [
-            "Switzerland",
-            "landlocked country"
           ]
         }
       ]

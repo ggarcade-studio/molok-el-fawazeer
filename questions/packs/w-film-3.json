@@ -12,7 +12,7 @@
         "en": "Who directed The Avengers (2012)?"
       },
       "a": {
-        "ar": "جوس ويدون",
+        "ar": "جوس ويدن",
         "en": "Joss Whedon"
       },
       "x": [
@@ -50,7 +50,7 @@
         "en": "Who directed Guardians of the Galaxy (2014)?"
       },
       "a": {
-        "ar": "جيمس جان",
+        "ar": "جيمس غان",
         "en": "James Gunn"
       },
       "x": [
@@ -220,8 +220,8 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "مين بتلعب دور بلاك ويدو في أفلام مارفل؟",
-        "en": "Who plays Black Widow in the Marvel films?"
+        "ar": "مين لعبت دور بلاك ويدو في أفلام مارفل؟",
+        "en": "Who played Black Widow in the Marvel films?"
       },
       "a": {
         "ar": "سكارليت جوهانسون",
@@ -379,7 +379,7 @@
         "en": "Disney's Tangled (2010) retells which fairy tale?"
       },
       "a": {
-        "ar": "راپونزل",
+        "ar": "رابونزل",
         "en": "Rapunzel"
       },
       "x": [
@@ -451,7 +451,7 @@
       "d": 3,
       "type": "mc",
       "q": {
-        "ar": "فيلم Howl's Moving Castle من جيبلي مأخود عن رواية لأنهي كاتبة؟",
+        "ar": "مين مؤلف الرواية اللي اتعمل عنها فيلم جيبلي Howl's Moving Castle؟",
         "en": "Studio Ghibli's Howl's Moving Castle is based on a novel by which author?"
       },
       "a": {
@@ -527,8 +527,8 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "أنهي فيلم هندي الأجواء خد أوسكار أحسن فيلم عن أفلام سنة 2008؟",
-        "en": "Which film, set largely in Mumbai, won Best Picture for 2008's films?"
+        "ar": "أنهي فيلم خد أوسكار أحسن فيلم عن أفلام سنة 2008؟",
+        "en": "Which film won Best Picture for 2008's films?"
       },
       "a": {
         "ar": "Slumdog Millionaire",
@@ -554,44 +554,6 @@
           "title": "81st Academy Awards",
           "ev": [
             "Slumdog Millionaire won eight awards",
-            "Best Picture"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-3-016",
-      "cat": "w-film",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي فيلم خد أوسكار أحسن فيلم عن أفلام سنة 2022؟",
-        "en": "Which film won Best Picture for 2022's films?"
-      },
-      "a": {
-        "ar": "Everything Everywhere All at Once",
-        "en": "Everything Everywhere All at Once"
-      },
-      "x": [
-        {
-          "ar": "Top Gun: Maverick",
-          "en": "Top Gun: Maverick"
-        },
-        {
-          "ar": "The Banshees of Inisherin",
-          "en": "The Banshees of Inisherin"
-        },
-        {
-          "ar": "Avatar: The Way of Water",
-          "en": "Avatar: The Way of Water"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "95th Academy Awards",
-          "ev": [
-            "Everything Everywhere All at Once won seven awards",
             "Best Picture"
           ]
         }
@@ -812,7 +774,7 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "أنهي أغنية لويز خليفة وتشارلي بوث بتتسمع في نهاية فيلم Furious 7؟",
+        "ar": "أنهي أغنية ويز خليفة وتشارلي بوث بتتسمع في نهاية فيلم Furious 7؟",
         "en": "Which song by Wiz Khalifa and Charlie Puth plays at the end of Furious 7?"
       },
       "a": {
@@ -851,8 +813,8 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "مين بيلعب دور إيثان هانت في أفلام Mission: Impossible؟",
-        "en": "Who plays Ethan Hunt in the Mission: Impossible films?"
+        "ar": "مين لعب دور إيثان هانت في أفلام Mission: Impossible؟",
+        "en": "Who played Ethan Hunt in the Mission: Impossible films?"
       },
       "a": {
         "ar": "توم كروز",
@@ -1064,7 +1026,7 @@
       "type": "mc",
       "q": {
         "ar": "مين لعب دور بول أتريديس في Dune؟",
-        "en": "Who plays Paul Atreides in Dune?"
+        "en": "Who played Paul Atreides in the 2021 film Dune?"
       },
       "a": {
         "ar": "تيموثي شالاميه",
@@ -1191,7 +1153,7 @@
           "en": "Dev Patel"
         },
         {
-          "ar": "رِز أحمد",
+          "ar": "ريز أحمد",
           "en": "Riz Ahmed"
         },
         {
@@ -1300,45 +1262,6 @@
           "ev": [
             "She is voiced mainly by Idina Menzel",
             "Elsa"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-film-3-035",
-      "cat": "w-film",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "إيما ستون خدت أوسكار أحسن ممثلة عن أنهي فيلم؟",
-        "en": "Emma Stone won the Best Actress Oscar for which film?"
-      },
-      "a": {
-        "ar": "La La Land",
-        "en": "La La Land"
-      },
-      "x": [
-        {
-          "ar": "Poor Things",
-          "en": "Poor Things"
-        },
-        {
-          "ar": "The Favourite",
-          "en": "The Favourite"
-        },
-        {
-          "ar": "Birdman",
-          "en": "Birdman"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Emma Stone",
-          "ev": [
-            "Emma Stone",
-            "La La Land",
-            "Academy Award for Best Actress"
           ]
         }
       ]
@@ -1551,8 +1474,8 @@
       },
       "a": false,
       "note": {
-        "ar": "اترشح لأحسن فيلم، بس الأوسكار الكبير راح لأحسن ممثل.",
-        "en": "It was nominated for Best Picture, but its big win was Best Actor."
+        "ar": "اترشح لأحسن فيلم بس ماخدهوش؛ خد أوسكار أحسن ممثل.",
+        "en": "It was nominated for Best Picture but did not win it; it won Best Actor."
       },
       "src": [
         {
@@ -1829,73 +1752,6 @@
       ]
     },
     {
-      "id": "w-film-3-051",
-      "cat": "w-film",
-      "d": 2,
-      "type": "odd",
-      "q": {
-        "ar": "أنهي فيلم من دول مكسبش أوسكار أحسن فيلم؟",
-        "en": "Which of these films did not win the Best Picture Oscar?"
-      },
-      "a": {
-        "ar": "Inception",
-        "en": "Inception"
-      },
-      "x": [
-        {
-          "ar": "Argo",
-          "en": "Argo"
-        },
-        {
-          "ar": "The Artist",
-          "en": "The Artist"
-        },
-        {
-          "ar": "The King's Speech",
-          "en": "The King's Speech"
-        }
-      ],
-      "why": {
-        "ar": "Inception اترشح بس مكسبش؛ الباقي كسبوه.",
-        "en": "Inception was nominated but did not win; the others did."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Inception",
-          "ev": [
-            "Inception",
-            "Best Picture",
-            "Best Cinematography"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Argo (2012 film)",
-          "ev": [
-            "won three",
-            "Best Picture"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "The Artist (film)",
-          "ev": [
-            "won five",
-            "Best Picture"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "The King's Speech",
-          "ev": [
-            "The King's Speech won the Academy Award for Best Picture",
-            "Best Director (Hooper)"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-film-3-052",
       "cat": "w-film",
       "d": 2,
@@ -1931,8 +1787,8 @@
           "wiki": "en",
           "title": "Your Name",
           "ev": [
-            "Shinkai delivered his initial film proposal to Toho",
-            "Your Name"
+            "is a 2016 anime",
+            "produced by CoMix Wave Films"
           ]
         },
         {
@@ -2298,44 +2154,6 @@
       ]
     },
     {
-      "id": "w-film-3-058",
-      "cat": "w-film",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم الفيلم: Spider-Man: No Way ___",
-        "en": "Complete the film title: Spider-Man: No Way ___"
-      },
-      "a": {
-        "ar": "Home",
-        "en": "Home"
-      },
-      "x": [
-        {
-          "ar": "Out",
-          "en": "Out"
-        },
-        {
-          "ar": "Back",
-          "en": "Back"
-        },
-        {
-          "ar": "Far",
-          "en": "Far"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Spider-Man: No Way Home",
-          "ev": [
-            "Spider-Man: No Way Home is a 2021 American superhero film",
-            "Marvel Comics"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-film-3-059",
       "cat": "w-film",
       "d": 1,
@@ -2390,16 +2208,16 @@
       },
       "x": [
         {
-          "ar": "Madagascar",
-          "en": "Madagascar"
+          "ar": "Cars",
+          "en": "Cars"
         },
         {
-          "ar": "Rio",
-          "en": "Rio"
+          "ar": "Up",
+          "en": "Up"
         },
         {
-          "ar": "Zootopia",
-          "en": "Zootopia"
+          "ar": "Finding Nemo",
+          "en": "Finding Nemo"
         }
       ],
       "src": [
