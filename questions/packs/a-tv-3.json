@@ -43,7 +43,7 @@
     {
       "id": "a-tv-3-002",
       "cat": "a-tv",
-      "d": 2,
+      "d": 1,
       "type": "mc",
       "q": {
         "ar": "مسلسل «ما وراء الطبيعة» مأخوذ من سلسلة روايات لمين؟",
@@ -112,241 +112,6 @@
           "ev": [
             "Ahmed Amin as Refaat Ismail",
             "hematologist"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-004",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "الدكتور رفعت إسماعيل في «ما وراء الطبيعة» شغلته إيه؟",
-        "en": "What is Dr. Refaat Ismail's job in Paranormal?"
-      },
-      "a": {
-        "ar": "دكتور أمراض دم",
-        "en": "A hematologist (blood doctor)"
-      },
-      "x": [
-        {
-          "ar": "جرّاح قلب",
-          "en": "A heart surgeon"
-        },
-        {
-          "ar": "دكتور أعصاب",
-          "en": "A neurologist"
-        },
-        {
-          "ar": "دكتور نفسي",
-          "en": "A psychiatrist"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "Refaat Ismail",
-            "hematologist"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-005",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "num",
-      "q": {
-        "ar": "مسلسل «ما وراء الطبيعة» اتعرض على نتفليكس لأول مرة في سنة كام؟",
-        "en": "In which year did Paranormal first premiere on Netflix?"
-      },
-      "a": 2020,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "November 5, 2020",
-            "Netflix"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-006",
-      "cat": "a-tv",
-      "d": 3,
-      "type": "tf",
-      "q": {
-        "ar": "مسلسل «ما وراء الطبيعة» كان أول برنامج مصري يدخل قايمة أعلى 10 على نتفليكس عالمياً.",
-        "en": "Paranormal was the first Egyptian programme to reach Netflix's worldwide top 10."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "became the first Egyptian program to reach",
-            "Netflix's worldwide top 10"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-007",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "أنا مسلسل مصري، حلقاتي ست حلقات بس.",
-          "en": "I am an Egyptian series with only six episodes."
-        },
-        {
-          "ar": "اتعرضت على نتفليكس في نوفمبر سنة 2020.",
-          "en": "I premiered on Netflix in November 2020."
-        },
-        {
-          "ar": "أنا مقتبس من سلسلة روايات للكاتب أحمد خالد توفيق.",
-          "en": "I am adapted from a book series by the writer Ahmed Khaled Tawfik."
-        },
-        {
-          "ar": "بطلي دكتور شكّاك في الخوارق اسمه رفعت إسماعيل.",
-          "en": "My hero is a sceptical doctor named Refaat Ismail."
-        }
-      ],
-      "a": {
-        "ar": "ما وراء الطبيعة",
-        "en": "Paranormal (Ma Wara El Tabi'a)"
-      },
-      "x": [
-        {
-          "ar": "لعبة نيوتن",
-          "en": "Newton's Cradle"
-        },
-        {
-          "ar": "الاختيار",
-          "en": "El Ekhteyar"
-        },
-        {
-          "ar": "جراند أوتيل",
-          "en": "Grand Hotel"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "first season consists of six standalone episodes",
-            "urban legend"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "November 5, 2020",
-            "Netflix"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "Ahmed Khaled Tawfik",
-            "book series"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Paranormal (TV series)",
-          "ev": [
-            "Refaat Ismail",
-            "cynical Egyptian hematologist"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-008",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم المسلسل: «ما وراء ___»",
-        "en": "Complete the series title: \"Ma Wara El ___\" (Beyond the ...)"
-      },
-      "a": {
-        "ar": "الطبيعة",
-        "en": "Tabi'a (nature)"
-      },
-      "x": [
-        {
-          "ar": "العقل",
-          "en": "El Aql (the mind)"
-        },
-        {
-          "ar": "الزمن",
-          "en": "El Zaman (time)"
-        },
-        {
-          "ar": "الحياة",
-          "en": "El Hayah (life)"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "ما وراء الطبيعة (مسلسل)",
-          "ev": [
-            "ما وراء الطبيعة",
-            "رعب خارق للطبيعة",
-            "احمد خالد توفيق"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-009",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "emoji",
-      "emoji": "👻🔮",
-      "q": {
-        "ar": "أنهي مسلسل مصري ده؟",
-        "en": "Which Egyptian series is this?"
-      },
-      "a": {
-        "ar": "ما وراء الطبيعة",
-        "en": "Paranormal"
-      },
-      "x": [
-        {
-          "ar": "لهفة",
-          "en": "Lahfa"
-        },
-        {
-          "ar": "سلسال الدم",
-          "en": "Selsal El Dam"
-        },
-        {
-          "ar": "ريح المدام",
-          "en": "Rih El Madam"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "ما وراء الطبيعة (مسلسل)",
-          "ev": [
-            "ما وراء الطبيعة",
-            "رعب خارق للطبيعة",
-            "مصري"
           ]
         }
       ]
@@ -594,68 +359,9 @@
       ]
     },
     {
-      "id": "a-tv-3-017",
-      "cat": "a-tv",
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "أمير كرارة بدأ شهرته وهو بيقدّم أنهي برنامج سنة 2003؟",
-        "en": "Amir Karara first made his name in 2003 presenting which programme?"
-      },
-      "a": {
-        "ar": "ستار ميكر",
-        "en": "Star Maker"
-      },
-      "x": [
-        {
-          "ar": "ستار أكاديمي",
-          "en": "Star Academy"
-        },
-        {
-          "ar": "أراب أيدول",
-          "en": "Arab Idol"
-        },
-        {
-          "ar": "سوبر ستار",
-          "en": "Superstar"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "كانت بدايته الحقيقية",
-            "تقديمه لبرنامج ستار ميكر عام 2003"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-018",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "أمير كرارة اتولد في سنة كام؟",
-        "en": "In which year was Amir Karara born?"
-      },
-      "a": 1977,
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "10 اكتوبر 1977",
-            "ممثل"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-019",
       "cat": "a-tv",
-      "d": 2,
+      "d": 1,
       "type": "mc",
       "q": {
         "ar": "مين اللي بتعمل دور البطولة قدّام رياض الخولي في مسلسل «سلسال الدم»؟",
@@ -687,44 +393,6 @@
             "سلسال الدم",
             "عبلة كامل",
             "رياض الخولي"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-020",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم المسلسل: «سلسال ___»",
-        "en": "Complete the series title: \"Selsal El ___\" (Chain of ...)"
-      },
-      "a": {
-        "ar": "الدم",
-        "en": "Dam (blood)"
-      },
-      "x": [
-        {
-          "ar": "الذهب",
-          "en": "Dahab (gold)"
-        },
-        {
-          "ar": "الدموع",
-          "en": "Domou' (tears)"
-        },
-        {
-          "ar": "الحرير",
-          "en": "Harir (silk)"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "سلسال الدم (مسلسل)",
-          "ev": [
-            "سلسال الدم",
-            "مسلسل مصري"
           ]
         }
       ]
@@ -847,84 +515,6 @@
       ]
     },
     {
-      "id": "a-tv-3-024",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "👊🔥",
-      "q": {
-        "ar": "أنهي مسلسل ده؟",
-        "en": "Which series is this?"
-      },
-      "a": {
-        "ar": "ضرب نار",
-        "en": "Darb Nar"
-      },
-      "x": [
-        {
-          "ar": "ملوك الجدعنة",
-          "en": "Moluk El Gad'ana"
-        },
-        {
-          "ar": "جعفر العمدة",
-          "en": "Gaafar El Omda"
-        },
-        {
-          "ar": "الحصان الأسود",
-          "en": "El Hossan El Aswad"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "ضرب نار (مسلسل)",
-          "ev": [
-            "ضرب نار",
-            "ياسمين عبد العزيز"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-025",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "🐴⬛",
-      "q": {
-        "ar": "المسلسل ده اسمه إيه؟",
-        "en": "Name this series."
-      },
-      "a": {
-        "ar": "الحصان الأسود",
-        "en": "El Hossan El Aswad"
-      },
-      "x": [
-        {
-          "ar": "ضرب نار",
-          "en": "Darb Nar"
-        },
-        {
-          "ar": "نسر الصعيد",
-          "en": "Nesr El Saeed"
-        },
-        {
-          "ar": "ريح المدام",
-          "en": "Rih El Madam"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "الحصان الأسود (مسلسل)",
-          "ev": [
-            "الحصان الاسود هو مسلسل",
-            "من تاليف محمد سليمان عبد المالك"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-026",
       "cat": "a-tv",
       "d": 3,
@@ -1035,31 +625,6 @@
             "البيت بيتي",
             "مسلسل رعب كوميدي",
             "منصه شاهد"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-029",
-      "cat": "a-tv",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "مسلسل «البيت بيتي» بتاع منصة شاهد فيه كام حلقة؟",
-        "en": "How many episodes does the Shahid series \"El Beit Beiti\" have?"
-      },
-      "a": 10,
-      "unit": {
-        "ar": "حلقات",
-        "en": "episodes"
-      },
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "البيت بيتي (مسلسل)",
-          "ev": [
-            "البيت بيتي",
-            "يتكون من 10 حلقات"
           ]
         }
       ]
@@ -1306,73 +871,6 @@
       ]
     },
     {
-      "id": "a-tv-3-034",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "odd",
-      "q": {
-        "ar": "تلات برامج مواهب، ومسلسل واحد. مين المسلسل؟",
-        "en": "Three of these are talent shows and one is a series. Which is the series?"
-      },
-      "a": {
-        "ar": "ريح المدام",
-        "en": "Rih El Madam"
-      },
-      "x": [
-        {
-          "ar": "أراب أيدول",
-          "en": "Arab Idol"
-        },
-        {
-          "ar": "أرابز غوت تالنت",
-          "en": "Arabs Got Talent"
-        },
-        {
-          "ar": "ستار أكاديمي",
-          "en": "Star Academy"
-        }
-      ],
-      "why": {
-        "ar": "«ريح المدام» مسلسل كوميدي؛ التلاتة التانيين برامج مواهب.",
-        "en": "\"Rih El Madam\" is a comedy series; the other three are talent shows."
-      },
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "ريح المدام (مسلسل)",
-          "ev": [
-            "ريح المدام",
-            "كوميدي",
-            "انتج في عام 2017"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Arab Idol",
-          "ev": [
-            "Arab Idol is an Arabic television show",
-            "British show Pop Idol"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Arabs Got Talent",
-          "ev": [
-            "is an Arab reality television talent show",
-            "MBC 1"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "ستار أكاديمي",
-          "ev": [
-            "ستار اكاديمي هو برنامج",
-            "مسابقات"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-035",
       "cat": "a-tv",
       "d": 2,
@@ -1416,8 +914,8 @@
       "d": 3,
       "type": "mc",
       "q": {
-        "ar": "«أراب أيدول» جه بعد أنهي برنامج مواهب غنايي عربي قديم؟",
-        "en": "Arab Idol is the successor to which earlier Arabic singing-contest show?"
+        "ar": "قبل «أراب أيدول» كان فيه نسخة عربية تانية من برنامج «آيدول». اسمها إيه؟",
+        "en": "Before Arab Idol, there was another Arabic version of the Idol format. What was it called?"
       },
       "a": {
         "ar": "سوبر ستار",
@@ -1433,8 +931,8 @@
           "en": "The Voice"
         },
         {
-          "ar": "ألحان وشباب",
-          "en": "Alhan wa Shabab"
+          "ar": "أرابز غوت تالنت",
+          "en": "Arabs Got Talent"
         }
       ],
       "src": [
@@ -1547,159 +1045,6 @@
       ]
     },
     {
-      "id": "a-tv-3-040",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت سنة 1980 وخرّيج المعهد العالي للسينما.",
-          "en": "I was born in 1980 and graduated from the Higher Cinema Institute."
-        },
-        {
-          "ar": "أول بطولة منفردة ليّ كانت فيلم «اتش دبور» سنة 2008.",
-          "en": "My first solo lead was the 2008 film \"H Dabour\"."
-        },
-        {
-          "ar": "بقدّم أغاني هيب هوب وراب من سنة 2005.",
-          "en": "I have performed hip-hop and rap songs since 2005."
-        },
-        {
-          "ar": "بقدّم شخصية «الكبير» في مسلسل «الكبير أوي».",
-          "en": "I play \"El Kabeer\" in the series \"El Kabeer Awi\"."
-        }
-      ],
-      "a": {
-        "ar": "أحمد مكي",
-        "en": "Ahmed Mekky"
-      },
-      "x": [
-        {
-          "ar": "أحمد فهمي",
-          "en": "Ahmed Fahmy"
-        },
-        {
-          "ar": "أحمد حلمي",
-          "en": "Ahmed Helmy"
-        },
-        {
-          "ar": "هشام ماجد",
-          "en": "Hesham Maged"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أحمد مكي",
-          "ev": [
-            "19 يونيو 1980",
-            "المعهد العالي للسينما"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أحمد مكي",
-          "ev": [
-            "اول بطولة منفردة له عام 2008",
-            "اتش دبور"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أحمد مكي",
-          "ev": [
-            "اغاني من نوع هيب هوب الراب",
-            "منذ عام 2005"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أحمد مكي",
-          "ev": [
-            "مسلسل الكبير اوي",
-            "احمد الجندي"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-041",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت يوم 10 أكتوبر سنة 1977.",
-          "en": "I was born on 10 October 1977."
-        },
-        {
-          "ar": "بدأت شهرتي الحقيقية بتقديم برنامج «ستار ميكر» سنة 2003.",
-          "en": "My real start was presenting the show \"Star Maker\" in 2003."
-        },
-        {
-          "ar": "عملت مسلسلات زي «كلبش» و«الطبال» و«حواري بوخارست».",
-          "en": "I did series like \"Kalabsh\", \"El Tabbal\" and \"Hawari Bukharest\"."
-        },
-        {
-          "ar": "بطل فيلم «هروب اضطراري» و«حرب كرموز».",
-          "en": "I star in the films \"Hoorob Edterari\" and \"Harb Karmouz\"."
-        }
-      ],
-      "a": {
-        "ar": "أمير كرارة",
-        "en": "Amir Karara"
-      },
-      "x": [
-        {
-          "ar": "أحمد عز",
-          "en": "Ahmed Ezz"
-        },
-        {
-          "ar": "أحمد السقا",
-          "en": "Ahmed El-Sakka"
-        },
-        {
-          "ar": "محمد رمضان",
-          "en": "Mohamed Ramadan"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "10 اكتوبر 1977",
-            "ممثل"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "كانت بدايته الحقيقية",
-            "تقديمه لبرنامج ستار ميكر عام 2003"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "كلبش",
-            "الطبال",
-            "حواري بوخارست"
-          ]
-        },
-        {
-          "wiki": "ar",
-          "title": "أمير كرارة",
-          "ev": [
-            "هروب اضطراري",
-            "حرب كرموز"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-042",
       "cat": "a-tv",
       "d": 3,
@@ -1797,65 +1142,6 @@
       ]
     },
     {
-      "id": "a-tv-3-045",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أحمد أمين، دكتور رفعت في «ما وراء الطبيعة»، قدّم وشارك في أنهي برنامج تلفزيوني؟",
-        "en": "Ahmed Amin, Dr. Refaat in Paranormal, presented and acted in which TV show?"
-      },
-      "a": {
-        "ar": "البلاتوه",
-        "en": "El Balatoh"
-      },
-      "x": [
-        {
-          "ar": "البرنامج",
-          "en": "Al Bernameg"
-        },
-        {
-          "ar": "ستار أكاديمي",
-          "en": "Star Academy"
-        },
-        {
-          "ar": "أراب أيدول",
-          "en": "Arab Idol"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أحمد أمين (ممثل)",
-          "ev": [
-            "برنامج البلاتوه",
-            "مقدما وممثلا"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-046",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "أحمد أمين اشتهر الأول بفيديوهات قصيرة على الإنترنت اسمها «30 ثانية».",
-        "en": "Ahmed Amin first became famous through short internet videos called \"30 Seconds\"."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أحمد أمين (ممثل)",
-          "ev": [
-            "فيديوهات 30 ثانية",
-            "2015"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-047",
       "cat": "a-tv",
       "d": 2,
@@ -1889,27 +1175,6 @@
           "ev": [
             "منذ عام 2011",
             "رامز قلب الاسد"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-048",
-      "cat": "a-tv",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "رامز جلال اتولد في سنة كام؟",
-        "en": "In which year was Ramez Galal born?"
-      },
-      "a": 1973,
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "رامز جلال",
-          "ev": [
-            "20 ابريل 1973",
-            "ممثل ومقدم برامج"
           ]
         }
       ]
@@ -2032,65 +1297,6 @@
       ]
     },
     {
-      "id": "a-tv-3-052",
-      "cat": "a-tv",
-      "d": 3,
-      "type": "tf",
-      "q": {
-        "ar": "أغنية «قصة شتا» لدنيا سمير غانم حققت رقم قياسي في عدد المشاهدات سنة 2014.",
-        "en": "Donia Samir Ghanem's song \"Qessat Shita\" set a viewing record in 2014."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "دنيا سمير غانم",
-          "ev": [
-            "اغنيه قصه شتا",
-            "رقما قياسيا في عام 2014"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-053",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين بطل مسلسل «جعفر العمدة» في رمضان 2023؟",
-        "en": "Who stars in the Ramadan 2023 series \"Gaafar El Omda\"?"
-      },
-      "a": {
-        "ar": "محمد رمضان",
-        "en": "Mohamed Ramadan"
-      },
-      "x": [
-        {
-          "ar": "أحمد السقا",
-          "en": "Ahmed El-Sakka"
-        },
-        {
-          "ar": "أحمد العوضي",
-          "en": "Ahmed El Awady"
-        },
-        {
-          "ar": "عمرو سعد",
-          "en": "Amr Saad"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "جعفر العمدة",
-          "ev": [
-            "جعفر العمده هو مسلسل دراما مصري",
-            "بطوله محمد رمضان"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-tv-3-054",
       "cat": "a-tv",
       "d": 1,
@@ -2162,27 +1368,6 @@
           "ev": [
             "broadcast worldwide on MBC 1",
             "Arab Idol season 1"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-tv-3-056",
-      "cat": "a-tv",
-      "d": 1,
-      "type": "tf",
-      "q": {
-        "ar": "مسلسل «الكبير أوي» بطولة أحمد مكي.",
-        "en": "The series \"El Kabeer Awi\" stars Ahmed Mekky."
-      },
-      "a": true,
-      "src": [
-        {
-          "wiki": "ar",
-          "title": "أحمد مكي",
-          "ev": [
-            "حلقات مسلسل الكبير اوي",
-            "احمد الجندي"
           ]
         }
       ]
