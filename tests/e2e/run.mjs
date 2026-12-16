@@ -813,7 +813,9 @@ test("online: the 50:50 takes two wrong answers off your phone only", async () =
   const full = byId.get(q.id);
   assert(!(await host.getByRole("button", { name: full.a.en, exact: true }).isDisabled()), "the right answer stays");
   equal(await guest.locator(".opts .opt-gone").count(), 0, "the other phone keeps all four");
-  assert(await host.getByRole("button", { name: /^50:50/ }).isHidden(), "it is used up for this question");
+  const used = host.getByRole("button", { name: /^50:50/ });
+  assert(await used.isDisabled(), "it is used up for this question");
+  equal(await used.getAttribute("aria-pressed"), "true", "and shown as in play");
   await tapAnswer(host, q, "right");
   await act(code, guest.seat, "answer", { answer: answerFor(guest.feed.view.q, "wrong") });
   await host.locator(".stamp").waitFor();
@@ -898,6 +900,48 @@ test("online: a tie at the top is played off with one closest-number question", 
   equal(await stampText(host), "Closest!", "the stamp");
   await skip(code, host);
   await host.getByRole("heading", { name: "Hamada is the king of trivia!" }).waitFor();
+});
+
+test("online: the help bar shows every tool with what is left, and a peek and extra time work", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"], joker: true, fifty: true, time: true, peek: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const q = await start(code, host);
+  const bar = host.getByRole("group", { name: "Help tools" });
+  await bar.waitFor();
+  for (const [name, left] of [["Double ×2", 2], ["50:50", 1], ["Extra time", 1], ["Peek", 1]]) {
+    const tool = bar.getByRole("button", { name: new RegExp(`^${name.replace(/[×]/g, ".")} · ${left} left$`) });
+    assert(await tool.isEnabled(), `${name} can be used`);
+  }
+  assert(await fits(host), "the help bar should fit one phone screen");
+  // Mokhtar answers first; Hamada peeks and sees his pick counted on that option.
+  const guestPick = answerFor(q, "wrong");
+  await act(code, guest.seat, "answer", { answer: guestPick });
+  await bar.getByRole("button", { name: /^Peek/ }).click();
+  const option = host.locator("footer .dock .opt").nth(guestPick);
+  await option.getByText("👀 1").waitFor();
+  equal(await host.locator("footer .dock .peek-count").count(), 4, "a count on every option");
+  equal(await guest.locator(".peek-count").count(), 0, "nobody else sees the peek");
+  // Extra time: ten more seconds of Hamada's own.
+  await bar.getByRole("button", { name: /^Extra time/ }).click();
+  await until(() => host.feed.view.yours.extraUntil === host.feed.view.deadline + 10_000, "Hamada's own deadline");
+  equal(await bar.getByRole("button", { name: /^Extra time/ }).getAttribute("aria-pressed"), "true", "extra time shown as running");
+  await tapAnswer(host, q, "right");
+  equal(await stampText(host), "Right!", "the stamp");
+  equal(host.problems, [], "errors on screen");
+});
+
+test("online: equal scores share first place, and both wear the crown", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const q = await start(code, host);
+  await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+  await act(code, guest.seat, "answer", { answer: answerFor(q, "right") });
+  await phase(host, "reveal");
+  await act(code, host.seat, "stop");
+  await host.getByRole("heading", { name: /It's a tie/ }).waitFor();
+  equal(await host.locator('ol li[data-place="1"]').count(), 2, "both in first place");
+  equal(await host.locator("ol li svg").count(), 2, "both crowned");
+  equal(host.problems, [], "errors on screen");
 });
 
 test("online: a question nobody answers ends with the time, and says so", async () => {

@@ -18,6 +18,7 @@ import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } fr
 import { Close } from "./Icons";
 import { Avatar, Confetti, ConfirmButton, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName, useWakeLock } from "./Parts";
 import { shareLinkFor } from "@/lib/share";
+import { HelpBar, type HelpTool } from "./HelpBar";
 import { useLang } from "./Providers";
 import { SettingsForm, SettingsSummary } from "./SettingsForm";
 import { Invite, useShareLink } from "./ShareQr";
@@ -473,6 +474,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         }
         picks={revealed ? picksOf(view) : undefined}
         guesses={revealed ? guessesOf(view) : undefined}
+        peek={asking ? view.yours.peek : null}
         footer={pauseRow}
       />
     );
@@ -536,46 +538,63 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     );
   } else if (asking && q) {
     const acted = view.yours.answer !== null || view.yours.locked || view.buzz?.by === view.you || me?.out;
-    // A 50:50 once there are options in front of you and before you have answered.
-    const canFifty = view.settings.fifty && Boolean(q.options) && view.yours.answer === null && view.yours.cut.length === 0 && !view.tiebreak && (q.mode === "all" || view.buzz?.by === view.you);
-    const fiftyButton = canFifty && (
-      <button
-        type="button"
-        className="btn btn-small btn-royal"
-        disabled={view.yours.fifty <= 0}
-        onClick={() => {
+    const mineBuzz = view.buzz?.by === view.you;
+    const judgingThis = q.type === "say" && view.judge === view.you;
+    // Still able to answer this question: on the buzzer, once it is yours.
+    const answering = !watching && view.yours.answer === null && (q.mode === "all" ? q.type !== "who" || view.yours.locked : mineBuzz);
+    const hasChoices = Boolean(q.options) || q.type === "tf";
+    const tools: HelpTool[] = [];
+    if (view.settings.joker && !q.wager && !judgingThis) {
+      tools.push({
+        key: "double",
+        left: view.yours.jokers,
+        ready: !acted && !watching && (view.yours.jokers > 0 || jokerOn),
+        on: jokerOn || view.yours.armed,
+        use: () => {
+          setArmed(jokerOn ? null : q.key);
+          play("double");
+        },
+      });
+    }
+    if (view.settings.fifty && q.options && !view.tiebreak) {
+      tools.push({
+        key: "fifty",
+        left: view.yours.fifty,
+        ready: answering && view.yours.fifty > 0 && view.yours.cut.length === 0,
+        on: view.yours.cut.length > 0,
+        use: () => {
           play("double");
           send("fifty");
-        }}
-      >
-        {t.fifty}
-        <span className="text-xs font-semibold opacity-75">{fill(t.fiftyLeft, { n: view.yours.fifty })}</span>
-      </button>
-    );
-    if (fiftyButton && acted) {
-      status = fiftyButton;
-    } else if (!acted && view.settings.joker && !q.wager && !(q.type === "say" && view.judge === view.you) && !watching) {
-      status = (
-        <span className="flex flex-wrap gap-2">
-        <button
-          type="button"
-          className={`btn btn-small ${jokerOn ? "btn-mango" : "btn-royal"}`}
-          aria-pressed={jokerOn}
-          disabled={view.yours.jokers <= 0}
-          title={t.jokerHint}
-          onClick={() => {
-            setArmed(jokerOn ? null : q.key);
-            play("double");
-          }}
-        >
-          {t.joker} ×2
-          <span className="text-xs font-semibold opacity-75">{fill(t.jokersLeft, { n: view.yours.jokers })}</span>
-        </button>
-        {fiftyButton}
-        </span>
-      );
-    } else if (fiftyButton) {
-      status = fiftyButton;
+        },
+      });
+    }
+    if (view.settings.time && !judgingThis) {
+      tools.push({
+        key: "time",
+        left: view.yours.extra,
+        ready: answering && view.yours.extra > 0 && view.yours.extraUntil === 0,
+        on: view.yours.extraUntil > 0,
+        use: () => {
+          play("double");
+          send("time");
+        },
+      });
+    }
+    if (view.settings.peek && q.mode === "all" && hasChoices && !view.tiebreak) {
+      tools.push({
+        key: "peek",
+        left: view.yours.peeks,
+        ready: answering && view.yours.peeks > 0 && !view.yours.peek,
+        on: Boolean(view.yours.peek),
+        use: () => {
+          play("double");
+          send("peek");
+        },
+      });
+    }
+    // The help tools while there is something to use them on; then who is still answering.
+    if (!acted || tools.some((tool) => tool.ready)) {
+      status = <HelpBar tools={tools} />;
     } else if (acted) {
       status = (
         <p className="min-w-0 text-sm font-semibold" role="status">
@@ -657,7 +676,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
             key={q.key}
             q={q}
             sol={view.sol}
-            clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
+            clock={asking ? { deadline: Math.max(view.deadline, view.yours.extraUntil) - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
             reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null}
             stamp={stampFor(view)}
             banner={cardBanner}

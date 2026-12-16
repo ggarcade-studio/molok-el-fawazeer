@@ -105,6 +105,8 @@ export interface GameSettings {
   pick: boolean; // last place picks the next category
   wager: boolean; // secret bet on the last question
   fifty: boolean; // one 50:50 per player per game
+  time: boolean; // one "extra time" per player per game
+  peek: boolean; // one peek at how the others answered, per player per game
   show: boolean; // a show round said out loud, the players taking turns to judge, in games of 20 questions or more
 }
 
@@ -120,12 +122,17 @@ export const DEFAULT_SETTINGS: GameSettings = {
   pick: true,
   wager: true,
   fifty: true,
+  time: true,
+  peek: true,
   show: true,
 };
 export const SECOND_CHOICES = [15, 20, 30];
 export const TEAM_CHOICES = [0, 2, 3, 4];
 export const MAX_PLAYERS = 10;
 export const JOKERS_PER_GAME = 2;
+/** "Extra time": this much more for one player when everyone answers, and this much more after a buzz. */
+export const EXTRA_MS = 10_000;
+export const EXTRA_BUZZ_MS = 5000;
 /** A one-phone game is dealt this many questions at a time at most (see src/lib/deal.ts). */
 export const DEAL_PART = 60;
 
@@ -253,6 +260,12 @@ export interface RoomView {
     /** 50:50s left, and the options this one removed for you. */
     fifty: number;
     cut: number[];
+    /** "Extra time" left this game, and this player's own deadline once it is used on this question. */
+    extra: number;
+    extraUntil: number;
+    /** Peeks left this game, and once used on this question how the others' answers so far split: one count per option (true then false for true or false). */
+    peeks: number;
+    peek: number[] | null;
     /** A show-round prompt's judge sees the answer to judge by, if there is one. */
     judge: { key: Bi | null } | null;
   };
