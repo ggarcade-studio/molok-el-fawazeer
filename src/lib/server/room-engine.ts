@@ -123,6 +123,8 @@ export interface Live {
   fx: "zoom" | "blur" | null;
   /** A tie-break: only these players answer. */
   tiebreak: string[] | null;
+  /** A show-round prompt: the player who judges it (and does not buzz on it). */
+  judge: string | null;
 }
 
 /** What the clock does next, and when. */
@@ -407,6 +409,7 @@ export function viewFor(room: Room, pid: string): RoomView {
     span: asking ? live.span : room.span,
     buzz: asking && live.buzzBy ? { by: live.buzzBy, until: live.buzzUntil } : null,
     tiebreak: (asking || revealed) && live.tiebreak ? live.tiebreak : null,
+    judge: (asking || revealed) && live.judge ? (asking ? rulerOf(room) : live.judge) : null,
     nextAt: room.nextAt,
     hold: room.hold,
     now: Date.now(),
@@ -437,8 +440,8 @@ export function viewFor(room: Room, pid: string): RoomView {
       maxBet: maxBet(me?.score ?? 0),
       fifty: me?.fifty ?? 0,
       cut: me?.cut ?? [],
-      // In the show round the host judges, and only the host sees what to judge by.
-      judge: asking && live.s.q.type === "say" && me && pid === room.hostId ? { key: (live.s.q.a as Bi | undefined) ?? null } : null,
+      // A show-round prompt's judge, and only they, sees what to judge by.
+      judge: asking && live.s.q.type === "say" && me && pid === rulerOf(room) ? { key: (live.s.q.a as Bi | undefined) ?? null } : null,
     },
   };
 }
@@ -614,7 +617,7 @@ function isShowRound(room: Room): boolean {
   return room.settings.show && rounds >= 4 && room.round === Math.floor(rounds / 2) && room.players.size >= 2;
 }
 
-/** A round said out loud: the host judges, everyone else buzzes. */
+/** A round said out loud: for each prompt one player judges (see judgeFor) and everyone else buzzes. */
 function openShowRound(room: Room): boolean {
   const prompts = showRound(library(), showPrompts, { game: room.game, used: room.used });
   if (prompts.length < 3) return false;
@@ -734,6 +737,7 @@ function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = nul
     img: key ? `/api/img/${key}` : null,
     fx: key ? (Math.random() < 0.5 ? "zoom" : "blur") : null,
     tiebreak,
+    judge: q.type === "say" ? judgeFor(room) : null,
   };
   room.sol = null;
   room.paused = false;
@@ -901,8 +905,31 @@ function settleIfReady(room: Room) {
 
 // ---- the buzzer ----
 
-/** Who may buzz: everyone here, except the host in the show round, who judges it. */
-const mayBuzz = (room: Room) => present_(room).filter((p) => !(room.live?.s.q.type === "say" && p.id === room.hostId));
+/** Who may buzz: everyone here, except a show-round prompt's judge. */
+const mayBuzz = (room: Room) => present_(room).filter((p) => !(room.live?.judge && p.id === room.live.judge));
+
+/**
+ * Who judges a show-round prompt: the players take turns, host included, in
+ * the order they joined, so nobody sits out more than their share. A new game
+ * starts the turns one place further along.
+ */
+function judgeFor(room: Room): string {
+  const here = present_(room);
+  if (!here.length) return room.hostId;
+  return here[(room.qIndex + room.game) % here.length].id;
+}
+
+/**
+ * Who rules on the answer being said out loud: the prompt's judge, or the host
+ * when the judge has left (and is not the one answering), so a prompt never
+ * waits on someone who is gone.
+ */
+function rulerOf(room: Room): string | null {
+  const live = room.live;
+  if (!live?.judge) return null;
+  if ((room.players.get(live.judge)?.streams ?? 0) > 0) return live.judge;
+  return room.hostId !== live.buzzBy ? room.hostId : null;
+}
 
 function buzzMissed(room: Room, pid: string, answer: Answer | null) {
   const live = room.live;
@@ -1097,8 +1124,8 @@ export function act(room: Room, body: Record<string, unknown>) {
     case "buzz": {
       if (room.phase !== "question" || !live || live.mode !== "buzz") return;
       if (live.buzzBy || player.out || now > live.stepAt + GRACE_MS) return;
-      // The show round's judge does not buzz.
-      if (live.s.q.type === "say" && isHost) return;
+      // A show-round prompt's judge does not buzz on it.
+      if (live.judge === player.id) return;
       live.buzzBy = player.id;
       live.pausedLeft = Math.max(0, live.stepAt - now);
       // Singing a line or naming three takes longer than picking an option.
@@ -1109,9 +1136,9 @@ export function act(room: Room, body: Record<string, unknown>) {
       break;
     }
     case "rule": {
-      // The host's call on a show-round answer said out loud.
-      if (!isHost) throw new RoomError("forbidden", 403);
+      // The judge's call on a show-round answer said out loud.
       if (room.phase !== "question" || !live || live.s.q.type !== "say" || !live.buzzBy) return;
+      if (rulerOf(room) !== player.id) throw new RoomError("forbidden", 403);
       if (typeof body.verdict !== "boolean") throw new RoomError("bad-request");
       const speaker = room.players.get(live.buzzBy);
       if (!speaker) return;
@@ -1136,7 +1163,7 @@ export function act(room: Room, body: Record<string, unknown>) {
     }
     case "answer": {
       if (room.phase !== "question" || !live) return;
-      if (live.s.q.type === "say") return; // said out loud, judged by the host
+      if (live.s.q.type === "say") return; // said out loud, and the judge rules on it
       if (live.tiebreak && !live.tiebreak.includes(player.id)) return;
       if (typeof body.answer === "number" && player.cut.includes(body.answer)) throw new RoomError("bad-request");
       if (live.mode === "buzz") {

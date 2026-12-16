@@ -32,7 +32,7 @@ export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id ===
  *  odd    find the odd one out        who    "who am I?", clues one at a time
  *  fill   complete the proverb/title  emoji  a title spelled in emoji
  *  pic    name what is in a photo
- *  say    the show round: buzz, say it out loud, the host judges
+ *  say    the show round: buzz, say it out loud, a player judges
  *         (not in the library; made up fresh for each game)
  */
 export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic" | "say";
@@ -105,7 +105,7 @@ export interface GameSettings {
   pick: boolean; // last place picks the next category
   wager: boolean; // secret bet on the last question
   fifty: boolean; // one 50:50 per player per game
-  show: boolean; // a show round the host judges, in games of 20 questions or more
+  show: boolean; // a show round said out loud, the players taking turns to judge, in games of 20 questions or more
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -232,6 +232,8 @@ export interface RoomView {
   buzz: { by: string; until: number } | null;
   /** A tie at the top: the players playing it off. */
   tiebreak: string[] | null;
+  /** A show-round prompt: who judges it, the one player who sees its answer and does not buzz on it. */
+  judge: string | null;
   nextAt: number;
   hold: boolean;
   now: number;
@@ -249,7 +251,7 @@ export interface RoomView {
     /** 50:50s left, and the options this one removed for you. */
     fifty: number;
     cut: number[];
-    /** The show round's judge (the host) sees the answer to judge by, if there is one. */
+    /** A show-round prompt's judge sees the answer to judge by, if there is one. */
     judge: { key: Bi | null } | null;
   };
 }

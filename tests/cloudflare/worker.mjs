@@ -257,7 +257,7 @@ check("local: the buzzer: options only for whoever buzzed, a wrong answer costs 
   for (const phone of phones) await phone.close();
 });
 
-check("local: the show round comes halfway through, and the host judges what is said out loud", async () => {
+check("local: the show round comes halfway through, and the players take turns to judge what is said out loud", async () => {
   const { code, phones } = await room(["Hamada", "Mokhtar"]);
   const [host, guest] = phones;
   host.send({ type: "settings", ...PLAIN, questions: 20, show: true, types: ["tf"] });
@@ -278,12 +278,15 @@ check("local: the show round comes halfway through, and the host judges what is 
   }
   const say = await guest.stateWhen((s) => s.phase === "question" && s.q?.type === "say", 8000);
   equal(say.round, 2, "the middle round of four");
-  guest.send({ type: "buzz" });
-  await host.stateWhen((s) => s.buzz?.by === guest.seat.pid);
-  const before = host.state.players.find((p) => p.id === guest.seat.pid).score;
-  host.send({ type: "rule", verdict: true });
-  const shown = await host.stateWhen((s) => s.phase === "reveal");
-  assert(shown.players.find((p) => p.id === guest.seat.pid).score > before, "the host's yes scores");
+  // One of the two judges this prompt; the other buzzes and says it out loud.
+  const [judge, speaker] = say.judge === host.seat.pid ? [host, guest] : [guest, host];
+  assert(say.judge === host.seat.pid || say.judge === guest.seat.pid, "a player judges the prompt");
+  speaker.send({ type: "buzz" });
+  await judge.stateWhen((s) => s.buzz?.by === speaker.seat.pid);
+  const before = judge.state.players.find((p) => p.id === speaker.seat.pid).score;
+  judge.send({ type: "rule", verdict: true });
+  const shown = await judge.stateWhen((s) => s.phase === "reveal");
+  assert(shown.players.find((p) => p.id === speaker.seat.pid).score > before, "the judge's yes scores");
   for (const phone of phones) await phone.close();
 });
 

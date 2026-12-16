@@ -811,7 +811,7 @@ test("online: the 50:50 takes two wrong answers off your phone only", async () =
   equal(host.problems, [], "errors on screen");
 });
 
-test("online: the show round, judged by the host from their phone", async () => {
+test("online: the show round, the players taking turns to judge from their phones", async () => {
   const { code, host } = await hostRoom({ settings: { types: ["mc"], questions: 20, show: true }, viewport: PHONE });
   const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
   let q = await start(code, host);
@@ -830,24 +830,35 @@ test("online: the show round, judged by the host from their phone", async () => 
   await until(() => host.feed.view.cat === "x-show", "the show round");
   await host.locator(".interlude").getByText("Show round").waitFor();
   if (host.feed.view.phase === "intro") await skip(code, host);
-  q = await question(host);
-  equal(q.type, "say", "a show-round prompt");
-  await host.locator(".say-big").waitFor();
-  await guest.locator(".say-big").waitFor();
-  // The host judges and does not buzz; the guest buzzes and says it out loud.
-  await host.getByText("You're the judge").waitFor();
-  equal(await host.getByRole("button", { name: "BUZZ!" }).count(), 0, "the judge has no buzzer");
-  if (q.kind === "backwards") await host.locator("[data-judge-key]").waitFor();
-  await guest.getByRole("button", { name: "BUZZ!" }).click();
-  await guest.getByText("Say it out loud!").waitFor();
-  await host.getByText("Mokhtar is answering. Right or wrong?").waitFor();
-  assert(await fits(host), "the judge's screen should fit one phone");
-  const before = guest.feed.view.players.find((p) => p.id === guest.seat.pid).score;
-  await host.getByRole("button", { name: "Right", exact: true }).click();
-  await guest.locator(".stamp").waitFor();
-  equal(await stampText(guest), "Right!", "the guest's stamp");
-  await until(() => guest.feed.view.players.find((p) => p.id === guest.seat.pid).score === before + 100, "the points for the guest");
-  assert(await fits(guest), "the reveal should fit one phone screen");
+  // Two prompts: one judged by each player, so the host plays one of them.
+  const names = { [host.seat.pid]: "Hamada", [guest.seat.pid]: "Mokhtar" };
+  const judged = [];
+  for (let prompt = 0; prompt < 2; prompt++) {
+    q = await question(host, prompt ? q.key : null);
+    equal(q.type, "say", "a show-round prompt");
+    const judgeId = host.feed.view.judge;
+    judged.push(judgeId);
+    const [judge, speaker] = judgeId === host.seat.pid ? [host, guest] : [guest, host];
+    await judge.locator(".say-big").waitFor();
+    await speaker.locator(".say-big").waitFor();
+    // The judge does not buzz; the other player buzzes and says it out loud.
+    await judge.getByText("You're the judge").waitFor();
+    equal(await judge.getByRole("button", { name: "BUZZ!" }).count(), 0, "the judge has no buzzer");
+    await speaker.locator(".qcard").getByText(`Judge: ${names[judgeId]}`).waitFor();
+    if (q.kind === "backwards") await judge.locator("[data-judge-key]").waitFor();
+    await speaker.getByRole("button", { name: "BUZZ!" }).click();
+    await speaker.getByText("Say it out loud!").waitFor();
+    await judge.getByText(`${names[speaker.seat.pid]} is answering. Right or wrong?`).waitFor();
+    assert(await fits(judge), "the judge's screen should fit one phone");
+    const before = speaker.feed.view.players.find((p) => p.id === speaker.seat.pid).score;
+    await judge.getByRole("button", { name: "Right", exact: true }).click();
+    await speaker.locator(".stamp").waitFor();
+    equal(await stampText(speaker), "Right!", "the speaker's stamp");
+    await until(() => speaker.feed.view.players.find((p) => p.id === speaker.seat.pid).score === before + 100, "the points for the speaker");
+    assert(await fits(speaker), "the reveal should fit one phone screen");
+    await skip(code, host);
+  }
+  equal(new Set(judged).size, 2, "each player judged one prompt, the host included");
   equal(host.problems, [], "errors on the host's screen");
   equal(guest.problems, [], "errors on the guest's screen");
 });

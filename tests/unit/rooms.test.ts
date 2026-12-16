@@ -557,40 +557,51 @@ describe("a tie at the top", () => {
 });
 
 describe("the show round", () => {
-  it("comes halfway through a longer game, and the host judges what is said out loud", async () => {
+  it("comes halfway through a longer game, and the players take turns to judge what is said out loud", async () => {
     const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], questions: 20, show: true });
     await begin(r);
     await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
     expect(r.host.view).toMatchObject({ round: 2, rounds: 4 });
     if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
-    const [host, a, b] = r.seats;
     const kinds: string[] = [];
+    const judges: string[] = [];
     for (let i = 0; i < 5; i++) {
       const { question } = peek(r.code)!;
       kinds.push(question.kind!);
+      // This prompt's judge, the same on every phone; the other two play it.
+      const judgeId = r.host.view.judge!;
+      judges.push(judgeId);
+      const judge = r.seats.find((s) => s.pid === judgeId)!;
+      const [a, b] = r.seats.filter((s) => s !== judge);
+      for (const seat of r.seats) expect(seat.view.judge).toBe(judgeId);
       expect(a.view.q).toMatchObject({ type: "say", mode: "buzz", kind: question.kind, options: null });
       // Only the judge sees what to judge by.
       expect(a.view.yours.judge).toBeNull();
-      expect(host.view.yours.judge).toEqual({ key: question.a ?? null });
+      expect(b.view.yours.judge).toBeNull();
+      expect(judge.view.yours.judge).toEqual({ key: question.a ?? null });
       if (question.kind === "backwards") expect(JSON.stringify(a.view)).not.toContain((question.a as { en: string }).en);
       // The judge does not buzz, and nobody types an answer.
-      host.send("buzz");
-      expect(host.view.buzz).toBeNull();
+      judge.send("buzz");
+      expect(judge.view.buzz).toBeNull();
       a.send("answer", { answer: true });
       expect(a.view.phase).toBe("question");
       const before = [me(a).score, me(b).score];
       a.send("buzz");
       expect(errorCode(() => a.send("rule", { verdict: true }))).toBe("forbidden");
-      host.send("rule", { verdict: false });
+      expect(errorCode(() => b.send("rule", { verdict: true }))).toBe("forbidden");
+      judge.send("rule", { verdict: false });
       expect(me(a)).toMatchObject({ out: true, score: before[0] - 50 });
       expect(a.view.phase).toBe("question"); // open to the others
       b.send("buzz");
-      host.send("rule", { verdict: true });
+      judge.send("rule", { verdict: true });
       expect(b.view.phase).toBe("reveal");
       expect(me(b).score).toBe(before[1] + 100);
       await tick(REVEAL_MS + 50);
     }
     expect(kinds.sort()).toEqual(["backwards", "backwards", "song", "song", "three"]);
+    // Everyone judged, the host included, and nobody judged twice in a row.
+    expect(new Set(judges)).toEqual(new Set(r.seats.map((s) => s.pid)));
+    for (let i = 1; i < judges.length; i++) expect(judges[i]).not.toBe(judges[i - 1]);
     // Made up fresh: nothing from the show round is remembered as seen.
     expect([...getCrew("main").seen.keys()].some((id) => id.startsWith("show-"))).toBe(false);
   });
@@ -601,10 +612,35 @@ describe("the show round", () => {
     await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
     if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
     const { question } = peek(r.code)!;
-    r.seats[1].send("buzz");
+    const speaker = r.seats.find((s) => s.pid !== r.host.view.judge)!;
+    speaker.send("buzz");
     expect(r.host.view.buzz!.until - r.host.view.now).toBe(question.kind === "backwards" ? ANSWER_MS : ANSWER_MS * 1.5);
     await tick(ANSWER_MS * 1.5 + 500);
-    expect(me(r.seats[1]).out).toBe(true);
+    expect(me(speaker).out).toBe(true);
+  });
+
+  it("lets the host rule when a prompt's judge has left, so the round goes on", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"], questions: 20, show: true });
+    await begin(r);
+    await playUntil(r, () => r.host.view.cat === "x-show", () => "right");
+    if (r.host.view.phase === "intro") await tick(INTRO_MS + 50);
+    // Play on until a prompt is judged by someone other than the host.
+    while (r.host.view.judge === r.host.pid) {
+      const speaker = r.seats.find((s) => s.pid !== r.host.pid)!;
+      speaker.send("buzz");
+      r.host.send("rule", { verdict: true });
+      await tick(REVEAL_MS + 50);
+    }
+    const judge = r.seats.find((s) => s.pid === r.host.view.judge)!;
+    const speaker = r.seats.find((s) => s !== judge && s !== r.host)!;
+    expect(errorCode(() => r.host.send("rule", { verdict: true }))).not.toBe("forbidden"); // nothing to rule on yet
+    judge.leaveFeed();
+    expect(r.host.view.judge).toBe(r.host.pid);
+    expect(r.host.view.yours.judge).not.toBeNull(); // the host now sees what to judge by
+    speaker.send("buzz");
+    const before = me(speaker).score;
+    r.host.send("rule", { verdict: true });
+    expect(me(speaker).score).toBe(before + 100);
   });
 
   it("is left out of a ten-question game, and when switched off", async () => {

@@ -175,6 +175,7 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
   let banner: string | null = null;
   if (view.tiebreak && (asking || revealed)) banner = fill(t.tiebreak, { names: view.players.filter((p) => view.tiebreak!.includes(p.id)).map((p) => p.name).join(" · ") });
   else if (asking && view.buzz) banner = fill(t.answering, { name: view.players.find((p) => p.id === view.buzz!.by)?.name ?? "" });
+  else if (asking && q?.type === "say" && view.judge) banner = fill(t.judgedBy, { name: view.players.find((p) => p.id === view.judge)?.name ?? "" });
   else if (asking && q?.mode === "buzz") banner = q.gone.length ? t.stole : t.hiddenOptions;
   else if (revealed && q?.mode === "buzz") {
     const winner = view.players.find((p) => p.correct === true);

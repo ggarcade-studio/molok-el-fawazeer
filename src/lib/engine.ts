@@ -445,7 +445,7 @@ const READABLE_AR = /^[\u0621-\u064A ]{3,14}$/;
 const READABLE_EN = /^[A-Za-z ]{3,14}$/;
 
 /**
- * Five prompts said out loud and judged by the host: names to read backwards
+ * Five prompts said out loud, the players taking turns to judge: names to read backwards
  * (well-known names from the library's picture questions, so the answer is
  * certain), songs to sing with a given word, and three things to name.
  */

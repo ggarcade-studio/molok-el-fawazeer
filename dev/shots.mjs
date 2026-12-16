@@ -171,7 +171,7 @@ try {
   await buzz.page.locator(".dock .clock").waitFor();
   await shot(buzz.page, "13-someone-buzzed.jpg");
 
-  // 5b. A 50:50, and the show round with the host as judge.
+  // 5b. A 50:50, and the show round on the phone of the player judging it.
   const fifty = await game("all", ["mc"], { fifty: true });
   await start(fifty);
   await fifty.page.getByRole("button", { name: /50:50|حذف إجابتين/ }).click();
@@ -190,7 +190,14 @@ try {
     await act(show.code, show.seat, "next");
     await sleep(200);
   }
-  await act(show.code, show.others[1], "buzz");
+  // The players take turns to judge: play on until it is the host's turn.
+  for (let i = 0; i < 6 && !(await show.page.getByText("إنت الحكم").count()); i++) {
+    for (const seat of show.others) await act(show.code, seat, "buzz"); // the judge's buzz does not count
+    for (const seat of show.others) await act(show.code, seat, "rule", { verdict: true }).catch(() => {}); // only the judge's does
+    await act(show.code, show.seat, "next");
+    await sleep(600);
+  }
+  for (const seat of show.others) await act(show.code, seat, "buzz");
   await show.page.locator(".dock-note", { hasText: "صح ولا غلط" }).waitFor();
   await shot(show.page, "18-show-round-judge.jpg");
 
