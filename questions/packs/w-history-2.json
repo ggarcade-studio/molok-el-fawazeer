@@ -70,11 +70,10 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Vladimir Lenin",
+          "title": "October Revolution",
           "ev": [
-            "Bolshevik",
-            "1917",
-            "Lenin"
+            "led by Vladimir Lenin",
+            "Bolsheviks"
           ]
         }
       ]
@@ -239,7 +238,7 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "انهيار البورصة سنة 1929 بدأ الكساد الكبير، وكان في أنهي بلد؟",
+        "ar": "انهيار البورصة سنة 1929 كان بداية الكساد الكبير. حصل في أنهي بلد؟",
         "en": "The 1929 stock market crash that opened the Great Depression happened in which country?"
       },
       "a": {
@@ -265,8 +264,8 @@
           "wiki": "en",
           "title": "Wall Street Crash of 1929",
           "ev": [
-            "1929",
-            "United States"
+            "major stock market crash in the United States",
+            "worldwide Great Depression"
           ]
         }
       ]
@@ -306,45 +305,6 @@
             "Fascist",
             "Prime Minister of Italy",
             "Mussolini"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-009",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين أول إنسان طلع الفضاء سنة 1961؟",
-        "en": "Who was the first human to travel into space, in 1961?"
-      },
-      "a": {
-        "ar": "يوري جاجارين",
-        "en": "Yuri Gagarin"
-      },
-      "x": [
-        {
-          "ar": "نيل أرمسترونج",
-          "en": "Neil Armstrong"
-        },
-        {
-          "ar": "جون جلين",
-          "en": "John Glenn"
-        },
-        {
-          "ar": "أليكسي ليونوف",
-          "en": "Alexei Leonov"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Yuri Gagarin",
-          "ev": [
-            "first human",
-            "1961",
-            "Gagarin"
           ]
         }
       ]
@@ -466,44 +426,6 @@
       ]
     },
     {
-      "id": "w-history-2-014",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين اللي أمّم شركة قناة السويس سنة 1956؟",
-        "en": "Who nationalised the Suez Canal Company in 1956?"
-      },
-      "a": {
-        "ar": "جمال عبد الناصر",
-        "en": "Gamal Abdel Nasser"
-      },
-      "x": [
-        {
-          "ar": "محمد نجيب",
-          "en": "Mohamed Naguib"
-        },
-        {
-          "ar": "أنور السادات",
-          "en": "Anwar Sadat"
-        },
-        {
-          "ar": "الملك فاروق",
-          "en": "King Farouk"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Suez Crisis",
-          "ev": [
-            "Nasser",
-            "nationalised"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-2-015",
       "cat": "w-history",
       "d": 2,
@@ -613,85 +535,8 @@
           "wiki": "en",
           "title": "Wright brothers",
           "ev": [
-            "1903",
-            "Kitty Hawk"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-018",
-      "cat": "w-history",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "مين اكتشف البنسلين سنة 1928؟",
-        "en": "Who discovered penicillin in 1928?"
-      },
-      "a": {
-        "ar": "ألكسندر فليمنج",
-        "en": "Alexander Fleming"
-      },
-      "x": [
-        {
-          "ar": "لويس باستير",
-          "en": "Louis Pasteur"
-        },
-        {
-          "ar": "إدوارد جينر",
-          "en": "Edward Jenner"
-        },
-        {
-          "ar": "روبرت كوخ",
-          "en": "Robert Koch"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Penicillin",
-          "ev": [
-            "Alexander Fleming",
-            "1928"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-019",
-      "cat": "w-history",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين اكتشف مقبرة توت عنخ آمون سنة 1922؟",
-        "en": "Who discovered the tomb of Tutankhamun in 1922?"
-      },
-      "a": {
-        "ar": "هوارد كارتر",
-        "en": "Howard Carter"
-      },
-      "x": [
-        {
-          "ar": "جان فرانسوا شامبليون",
-          "en": "Jean-François Champollion"
-        },
-        {
-          "ar": "فلندرز بتري",
-          "en": "Flinders Petrie"
-        },
-        {
-          "ar": "أوجست مارييت",
-          "en": "Auguste Mariette"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Howard Carter",
-          "ev": [
-            "Tutankhamun",
-            "1922",
-            "Howard Carter"
+            "December 17, 1903",
+            "south of Kitty Hawk, North Carolina"
           ]
         }
       ]
@@ -702,8 +547,8 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "هجوم بيرل هاربر سنة 1941 حصل في أنهي ولاية أمريكية؟",
-        "en": "The 1941 attack on Pearl Harbor took place in which US state?"
+        "ar": "بيرل هاربر اللي اتهاجمت سنة 1941 موجودة في أنهي ولاية أمريكية؟",
+        "en": "Pearl Harbor, attacked by Japan in 1941, is in which US state?"
       },
       "a": {
         "ar": "هاواي",
@@ -728,8 +573,9 @@
           "wiki": "en",
           "title": "Attack on Pearl Harbor",
           "ev": [
-            "Hawaii",
-            "7 December 1941"
+            "Pearl Harbor",
+            "Territory of Hawaii",
+            "surprise military strike"
           ]
         }
       ]
@@ -776,10 +622,10 @@
     {
       "id": "w-history-2-022",
       "cat": "w-history",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
-        "ar": "مين اتسمّى «أبو الأتراك» ومؤسس جمهورية تركيا سنة 1923؟",
+        "ar": "مين اللي أسس جمهورية تركيا سنة 1923 واتلقّب «أتاتورك» (أبو الأتراك)؟",
         "en": "Who founded the Republic of Turkey in 1923 and took the name Atatürk?"
       },
       "a": {
@@ -818,8 +664,8 @@
       "d": 1,
       "type": "tf",
       "q": {
-        "ar": "الحرب العالمية الأولى خلصت سنة 1918.",
-        "en": "The First World War ended in 1918."
+        "ar": "القتال في الحرب العالمية الأولى وقف سنة 1918.",
+        "en": "Fighting in the First World War stopped in 1918."
       },
       "a": true,
       "src": [
@@ -827,11 +673,15 @@
           "wiki": "en",
           "title": "World War I",
           "ev": [
-            "1918",
+            "11 November 1918",
             "Armistice"
           ]
         }
-      ]
+      ],
+      "note": {
+        "en": "The armistice took effect on 11 November 1918; the Treaty of Versailles came in 1919.",
+        "ar": "الهدنة بدأت يوم 11 نوفمبر 1918، ومعاهدة فرساي جت سنة 1919."
+      }
     },
     {
       "id": "w-history-2-024",
@@ -854,31 +704,6 @@
           "ev": [
             "Braunau am Inn",
             "Austria"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-025",
-      "cat": "w-history",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "الاتحاد السوفيتي هو أول دولة وصلت بإنسان للفضاء.",
-        "en": "The Soviet Union was the first country to send a human into space."
-      },
-      "a": true,
-      "note": {
-        "ar": "يوري جاجارين طلع الفضاء في 12 أبريل 1961.",
-        "en": "Yuri Gagarin flew on 12 April 1961."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Yuri Gagarin",
-          "ev": [
-            "Soviet",
-            "first human"
           ]
         }
       ]
@@ -910,20 +735,32 @@
       "d": 2,
       "type": "tf",
       "q": {
-        "ar": "مصر بقت جمهورية سنة 1953.",
-        "en": "Egypt became a republic in 1953."
+        "ar": "مصر اتعلنت جمهورية سنة 1953.",
+        "en": "Egypt was declared a republic in 1953."
       },
       "a": true,
       "src": [
         {
           "wiki": "en",
-          "title": "History of Egypt under the Muhammad Ali dynasty",
+          "title": "Mohamed Naguib",
           "ev": [
-            "1953",
-            "republic"
+            "1st President of Egypt",
+            "18 June 1953"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Egyptian revolution of 1952",
+          "ev": [
+            "Kingdom of Egypt becomes the Republic of Egypt",
+            "1953"
           ]
         }
-      ]
+      ],
+      "note": {
+        "en": "Mohamed Naguib became the first president of Egypt on 18 June 1953.",
+        "ar": "محمد نجيب بقى أول رئيس لمصر يوم 18 يونيو 1953."
+      }
     },
     {
       "id": "w-history-2-028",
@@ -968,48 +805,6 @@
       ]
     },
     {
-      "id": "w-history-2-030",
-      "cat": "w-history",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "أول طيران بمحرك للأخوين رايت كان في سنة كام؟",
-        "en": "In what year did the Wright brothers make their first powered flight?"
-      },
-      "a": 1903,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Wright brothers",
-          "ev": [
-            "1903",
-            "Kitty Hawk"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-031",
-      "cat": "w-history",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "انهيار وول ستريت الكبير حصل في سنة كام؟",
-        "en": "In what year did the Wall Street Crash take place?"
-      },
-      "a": 1929,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Wall Street Crash of 1929",
-          "ev": [
-            "1929",
-            "October"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-history-2-032",
       "cat": "w-history",
       "d": 1,
@@ -1026,27 +821,6 @@
           "ev": [
             "1945",
             "Japan"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-033",
-      "cat": "w-history",
-      "d": 2,
-      "type": "num",
-      "q": {
-        "ar": "كارثة تشيرنوبيل حصلت في سنة كام؟",
-        "en": "In what year was the Chernobyl disaster?"
-      },
-      "a": 1986,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Chernobyl disaster",
-          "ev": [
-            "1986",
-            "26 April"
           ]
         }
       ]
@@ -1411,7 +1185,7 @@
           "en": "I was born in 1874 and served twice as my country's prime minister."
         },
         {
-          "ar": "كنت صحفي وكاتب وخدت جايزة نوبل في الأدب سنة 1953.",
+          "ar": "كنت كاتب وخدت جايزة نوبل في الأدب سنة 1953.",
           "en": "I was also a writer and won the Nobel Prize in Literature in 1953."
         },
         {
@@ -1419,7 +1193,7 @@
           "en": "I was known for flashing a V-for-victory sign."
         },
         {
-          "ar": "قُدت بريطانيا أيام الحرب العالمية التانية.",
+          "ar": "قدت بريطانيا أيام الحرب العالمية التانية.",
           "en": "I led Britain through the Second World War."
         }
       ],
@@ -1446,114 +1220,8 @@
           "wiki": "en",
           "title": "Winston Churchill",
           "ev": [
-            "1874",
-            "Nobel Prize in Literature"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-041",
-      "cat": "w-history",
-      "d": 1,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت سنة 1934 في الاتحاد السوفيتي.",
-          "en": "I was born in 1934 in the Soviet Union."
-        },
-        {
-          "ar": "كنت طيار مقاتل قبل الشهرة.",
-          "en": "I was a fighter pilot before I was famous."
-        },
-        {
-          "ar": "يوم 12 أبريل 1961 لفيت حوالين الأرض.",
-          "en": "On 12 April 1961 I orbited the Earth."
-        },
-        {
-          "ar": "أنا أول إنسان في الفضاء.",
-          "en": "I was the first human in space."
-        }
-      ],
-      "a": {
-        "ar": "يوري جاجارين",
-        "en": "Yuri Gagarin"
-      },
-      "x": [
-        {
-          "ar": "أليكسي ليونوف",
-          "en": "Alexei Leonov"
-        },
-        {
-          "ar": "جيرمان تيتوف",
-          "en": "Gherman Titov"
-        },
-        {
-          "ar": "نيل أرمسترونج",
-          "en": "Neil Armstrong"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Yuri Gagarin",
-          "ev": [
-            "1934",
-            "12 April 1961"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-042",
-      "cat": "w-history",
-      "d": 2,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "اتولدت في إنجلترا سنة 1874.",
-          "en": "I was born in England in 1874."
-        },
-        {
-          "ar": "اشتغلت في مصر سنين طويلة.",
-          "en": "I spent many years working in Egypt."
-        },
-        {
-          "ar": "سنة 1922 فتحت باب مدفن في وادي الملوك.",
-          "en": "In 1922 I opened a sealed tomb in the Valley of the Kings."
-        },
-        {
-          "ar": "لقيت كنز توت عنخ آمون.",
-          "en": "I found the treasure of Tutankhamun."
-        }
-      ],
-      "a": {
-        "ar": "هوارد كارتر",
-        "en": "Howard Carter"
-      },
-      "x": [
-        {
-          "ar": "فلندرز بتري",
-          "en": "Flinders Petrie"
-        },
-        {
-          "ar": "لورد كارنارفون",
-          "en": "Lord Carnarvon"
-        },
-        {
-          "ar": "زاهي حواس",
-          "en": "Zahi Hawass"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Howard Carter",
-          "ev": [
-            "1874",
-            "Valley of the Kings",
-            "Tutankhamun",
-            "1922"
+            "Nobel Prize in Literature in 1953",
+            "returned to office"
           ]
         }
       ]
@@ -1615,7 +1283,7 @@
           "en": "Silent"
         },
         {
-          "ar": "العالمية",
+          "ar": "الشاملة",
           "en": "Total"
         },
         {
@@ -1666,87 +1334,8 @@
           "wiki": "en",
           "title": "Iron Curtain",
           "ev": [
-            "Iron Curtain",
-            "Churchill"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-046",
-      "cat": "w-history",
-      "d": 2,
-      "type": "emoji",
-      "emoji": "🛰️🇷🇺",
-      "q": {
-        "ar": "إيه الحاجة اللي اتطلقت سنة 1957؟",
-        "en": "What was launched in 1957?"
-      },
-      "a": {
-        "ar": "القمر الصناعي سبوتنيك",
-        "en": "Sputnik 1"
-      },
-      "x": [
-        {
-          "ar": "أبولو 11",
-          "en": "Apollo 11"
-        },
-        {
-          "ar": "فوستوك 1",
-          "en": "Vostok 1"
-        },
-        {
-          "ar": "تلسكوب هابل",
-          "en": "Hubble Space Telescope"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sputnik 1",
-          "ev": [
-            "1957",
-            "satellite",
-            "Sputnik 1"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-history-2-048",
-      "cat": "w-history",
-      "d": 2,
-      "type": "emoji",
-      "emoji": "☢️🏭",
-      "q": {
-        "ar": "أنهي كارثة دي؟",
-        "en": "Which disaster is this?"
-      },
-      "a": {
-        "ar": "تشيرنوبيل",
-        "en": "Chernobyl"
-      },
-      "x": [
-        {
-          "ar": "هيروشيما",
-          "en": "Hiroshima"
-        },
-        {
-          "ar": "ثري مايل آيلاند",
-          "en": "Three Mile Island"
-        },
-        {
-          "ar": "بوبال",
-          "en": "Bhopal"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Chernobyl disaster",
-          "ev": [
-            "Chernobyl",
-            "nuclear"
+            "political boundary dividing Europe",
+            "Iron Curtain"
           ]
         }
       ]

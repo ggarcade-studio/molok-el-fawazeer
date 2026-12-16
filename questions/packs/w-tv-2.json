@@ -8,7 +8,7 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "البطل سبونج بوب ساكن في أنهي مدينة؟",
+        "ar": "سبونج بوب ساكن في أنهي مدينة؟",
         "en": "Where does SpongeBob SquarePants live?"
       },
       "a": {
@@ -84,7 +84,7 @@
       "d": 1,
       "type": "mc",
       "q": {
-        "ar": "اسم الحيوان الأليف بتاع بطل بوكيمون «آش» اللي دايمًا معاه إيه؟",
+        "ar": "إيه هو البوكيمون المشهور اللي دايمًا مع «آش»، بطل بوكيمون؟",
         "en": "Which Pokémon is Ash Ketchum's famous partner?"
       },
       "a": {
@@ -234,10 +234,10 @@
     {
       "id": "w-tv-2-007",
       "cat": "w-tv",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
-        "ar": "المسلسل الكرتوني «توم وجيري» من إنتاج مين؟",
+        "ar": "مين اللي عمل المسلسل الكرتوني «توم وجيري»؟",
         "en": "Who created the cartoon Tom and Jerry?"
       },
       "a": {
@@ -302,8 +302,8 @@
           "wiki": "en",
           "title": "Scooby-Doo (character)",
           "ev": [
-            "Great Dane",
-            "Scooby"
+            "male Great Dane",
+            "Shaggy Rogers"
           ]
         }
       ]
@@ -314,7 +314,7 @@
       "d": 3,
       "type": "mc",
       "q": {
-        "ar": "مسلسل «هجوم العمالقة» (Attack on Titan) كاتبه ورسامه المانجا مين؟",
+        "ar": "مين اللي كتب ورسم المانجا بتاعة «هجوم العمالقة» (Attack on Titan)؟",
         "en": "Who wrote and drew the manga Attack on Titan?"
       },
       "a": {
@@ -323,7 +323,7 @@
       },
       "x": [
         {
-          "ar": "إيشيرو أودا",
+          "ar": "إييتشيرو أودا",
           "en": "Eiichiro Oda"
         },
         {
@@ -493,8 +493,8 @@
           "wiki": "en",
           "title": "Family Guy",
           "ev": [
-            "Peter Griffin",
-            "Stewie"
+            "father Peter Griffin",
+            "Lois Griffin"
           ]
         }
       ]
@@ -569,7 +569,7 @@
           "wiki": "en",
           "title": "The Masked Singer",
           "ev": [
-            "South Korea",
+            "originated from the South Korean program",
             "King of Mask Singer"
           ]
         }
@@ -594,7 +594,7 @@
           "en": "Namekian"
         },
         {
-          "ar": "فريزا",
+          "ar": "جنس فريزا",
           "en": "Frieza's race"
         },
         {
@@ -721,33 +721,8 @@
           "wiki": "en",
           "title": "Bugs Bunny",
           "ev": [
-            "carrot",
-            "Bugs"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-tv-2-021",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "tf",
-      "q": {
-        "ar": "سبونج بوب شخصية مبنية على إسفنجة بحر.",
-        "en": "SpongeBob SquarePants is a sea sponge."
-      },
-      "a": true,
-      "note": {
-        "ar": "وبيطلع من بيت على شكل أناناسة.",
-        "en": "He lives in a pineapple house."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "SpongeBob SquarePants",
-          "ev": [
-            "sea sponge",
-            "Bikini Bottom"
+            "carrot chomping rabbit",
+            "munching on the carrots"
           ]
         }
       ]
@@ -796,33 +771,8 @@
           "wiki": "en",
           "title": "Pokémon (TV series)",
           "ev": [
-            "Japan",
-            "Pokémon"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-tv-2-024",
-      "cat": "w-tv",
-      "d": 2,
-      "type": "tf",
-      "q": {
-        "ar": "برنامج «Big Brother» أصله أمريكي.",
-        "en": "Big Brother began as an American show."
-      },
-      "a": false,
-      "note": {
-        "ar": "بدأ في هولندا سنة 1999.",
-        "en": "It began in the Netherlands in 1999."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Big Brother (franchise)",
-          "ev": [
-            "Netherlands",
-            "Big Brother"
+            "Japanese anime television series",
+            "premiered on TV Tokyo in April 1997"
           ]
         }
       ]
@@ -842,8 +792,8 @@
           "wiki": "en",
           "title": "The Simpsons",
           "ev": [
-            "Springfield",
-            "set"
+            "fictional American town called Springfield",
+            "The Simpsons takes place"
           ]
         }
       ]
@@ -884,8 +834,8 @@
           "wiki": "en",
           "title": "SpongeBob SquarePants",
           "ev": [
-            "1999",
-            "Nickelodeon"
+            "first aired as a sneak peek",
+            "May 1, 1999"
           ]
         }
       ]
@@ -1064,7 +1014,7 @@
           "v": "1964"
         },
         {
-          "ar": "Who Wants to Be a Millionaire?",
+          "ar": "Who Wants to Be a Millionaire? (UK)",
           "en": "Who Wants to Be a Millionaire? (UK)",
           "v": "1998"
         },
@@ -1250,7 +1200,7 @@
           "wiki": "en",
           "title": "Dragon Ball",
           "ev": [
-            "Japanese",
+            "Japanese media franchise",
             "Akira Toriyama"
           ]
         },
@@ -1505,46 +1455,8 @@
           "wiki": "en",
           "title": "Who Wants to Be a Millionaire?",
           "ev": [
-            "Millionaire",
-            "game show"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-tv-2-041",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "fill",
-      "q": {
-        "ar": "كمّل اسم الأنمي: «Dragon ___»",
-        "en": "Complete the anime title: \"Dragon ___\""
-      },
-      "a": {
-        "ar": "Ball",
-        "en": "Ball"
-      },
-      "x": [
-        {
-          "ar": "Fire",
-          "en": "Fire"
-        },
-        {
-          "ar": "Quest",
-          "en": "Quest"
-        },
-        {
-          "ar": "Sword",
-          "en": "Sword"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Dragon Ball",
-          "ev": [
-            "Dragon Ball",
-            "Akira Toriyama"
+            "Who Wants to Be a Millionaire?",
+            "game show franchise"
           ]
         }
       ]
@@ -1581,8 +1493,8 @@
           "wiki": "en",
           "title": "Teenage Mutant Ninja Turtles",
           "ev": [
-            "Turtles",
-            "Ninja"
+            "Teenage Mutant Ninja Turtles",
+            "Kevin Eastman"
           ]
         }
       ]
@@ -1602,8 +1514,8 @@
       },
       "x": [
         {
-          "ar": "Giant",
-          "en": "Giant"
+          "ar": "Demon",
+          "en": "Demon"
         },
         {
           "ar": "Kyoto",
@@ -1621,45 +1533,6 @@
           "ev": [
             "Attack on Titan",
             "manga"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-tv-2-044",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "emoji",
-      "emoji": "🧽🍍",
-      "q": {
-        "ar": "ده مسلسل كرتون ساكن تحت البحر. إيه هو؟",
-        "en": "Which undersea cartoon is this?"
-      },
-      "a": {
-        "ar": "سبونج بوب",
-        "en": "SpongeBob SquarePants"
-      },
-      "x": [
-        {
-          "ar": "باتريك",
-          "en": "Patrick Star"
-        },
-        {
-          "ar": "دورا",
-          "en": "Dora the Explorer"
-        },
-        {
-          "ar": "ميكي ماوس",
-          "en": "Mickey Mouse"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "SpongeBob SquarePants",
-          "ev": [
-            "pineapple",
-            "sponge"
           ]
         }
       ]
@@ -1711,7 +1584,7 @@
       "type": "emoji",
       "emoji": "🏝️🔥",
       "q": {
-        "ar": "ناس محبوسة على جزيرة وبيصوّتوا يطردوا بعض. إيه البرنامج؟",
+        "ar": "ناس عالقة على جزيرة وبيصوّتوا يطردوا بعض. إيه البرنامج؟",
         "en": "Contestants stranded on an island vote each other out. Which show is this?"
       },
       "a": {
@@ -1737,9 +1610,8 @@
           "wiki": "en",
           "title": "Survivor (franchise)",
           "ev": [
-            "Survivor",
-            "reality",
-            "island"
+            "Survivor is a reality television",
+            "deliberately marooned"
           ]
         }
       ]
