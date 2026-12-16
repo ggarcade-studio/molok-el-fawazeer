@@ -1,0 +1,1601 @@
+{
+  "pack": "w-music-2",
+  "about": "World pop music: KATSEYE and the Dream Academy, K-pop, Latin pop, classic hits, film and stage music, and a few instruments and genres.",
+  "questions": [
+    {
+      "id": "w-music-2-001",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الفرقة KATSEYE اتكوّنت من شركتين اشتركوا في برنامج Dream Academy. مين هما؟",
+        "en": "Which two companies joined forces on Dream Academy to create KATSEYE?"
+      },
+      "a": {
+        "ar": "هايب وجيفن ريكوردز",
+        "en": "Hybe and Geffen Records"
+      },
+      "x": [
+        {
+          "ar": "جي واي بي وريبابليك",
+          "en": "JYP and Republic"
+        },
+        {
+          "ar": "إس إم وأتلانتيك",
+          "en": "SM and Atlantic"
+        },
+        {
+          "ar": "واي جي وإنترسكوب",
+          "en": "YG and Interscope"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "Dream Academy",
+            "a collaboration between Hybe and Geffen Records"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-002",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم أول سينجل طلّعته KATSEYE سنة 2024؟",
+        "en": "What was the title of the first single KATSEYE released, in 2024?"
+      },
+      "a": {
+        "ar": "Debut",
+        "en": "Debut"
+      },
+      "x": [
+        {
+          "ar": "Touch",
+          "en": "Touch"
+        },
+        {
+          "ar": "Gnarly",
+          "en": "Gnarly"
+        },
+        {
+          "ar": "Gabriela",
+          "en": "Gabriela"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "debuted in June 2024 with the single",
+            "Debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-003",
+      "cat": "w-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "فرقة البنات KATSEYE ظهرت لأول مرة في سنة كام؟",
+        "en": "In what year did the girl group KATSEYE debut?"
+      },
+      "a": 2024,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "debuted in",
+            "June 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-004",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم برنامج المسابقات سنة 2023 اللي اتختار منه أعضاء KATSEYE؟",
+        "en": "What was the name of the 2023 reality competition that picked the members of KATSEYE?"
+      },
+      "a": {
+        "ar": "Dream Academy",
+        "en": "Dream Academy"
+      },
+      "x": [
+        {
+          "ar": "Girls Planet 999",
+          "en": "Girls Planet 999"
+        },
+        {
+          "ar": "Produce 101",
+          "en": "Produce 101"
+        },
+        {
+          "ar": "Boys Planet",
+          "en": "Boys Planet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "formed through the 2023 reality",
+            "competition series Dream Academy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-005",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "كل أعضاء KATSEYE جايين من كوريا الجنوبية.",
+        "en": "All the members of KATSEYE come from South Korea."
+      },
+      "a": false,
+      "note": {
+        "ar": "الأعضاء من الفلبين وكوريا الجنوبية وسويسرا وأمريكا.",
+        "en": "The members come from the Philippines, South Korea, Switzerland and the United States."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "members from the Philippines, South Korea,",
+            "Switzerland and the United States"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-006",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتكوّنت من مسابقة اسمها Dream Academy سنة 2023.",
+          "en": "I was formed through a competition called Dream Academy in 2023."
+        },
+        {
+          "ar": "قصة تكويني اتعرضت في وثائقي على نتفليكس.",
+          "en": "My formation was told in a Netflix documentary."
+        },
+        {
+          "ar": "أنا فرقة بنات من ستة أعضاء ومقري لوس أنجلوس.",
+          "en": "I am a girl group of six members, based in Los Angeles."
+        },
+        {
+          "ar": "اسمي بيتكتب بحروف كابيتال، وأول سينجل ليا اسمه Debut.",
+          "en": "My name is written in capitals, and my first single is called \"Debut\"."
+        }
+      ],
+      "a": {
+        "ar": "KATSEYE",
+        "en": "KATSEYE"
+      },
+      "x": [
+        {
+          "ar": "BLACKPINK",
+          "en": "BLACKPINK"
+        },
+        {
+          "ar": "NewJeans",
+          "en": "NewJeans"
+        },
+        {
+          "ar": "Little Mix",
+          "en": "Little Mix"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "2023 reality competition series Dream Academy",
+            "Netflix docuseries"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "girl group formed in 2024 based in Los Angeles",
+            "six members"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "debuted in June 2024 with the single",
+            "Debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-007",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة KATSEYE مقرها في أنهي مدينة؟",
+        "en": "Which city is the girl group KATSEYE based in?"
+      },
+      "a": {
+        "ar": "لوس أنجلوس",
+        "en": "Los Angeles"
+      },
+      "x": [
+        {
+          "ar": "سيول",
+          "en": "Seoul"
+        },
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo"
+        },
+        {
+          "ar": "نيويورك",
+          "en": "New York City"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "girl group formed in 2024",
+            "based in Los Angeles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-008",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية من دول بتاعة فرقة KATSEYE؟",
+        "en": "Which of these songs is by KATSEYE?"
+      },
+      "a": {
+        "ar": "Touch",
+        "en": "Touch"
+      },
+      "x": [
+        {
+          "ar": "Cupid",
+          "en": "Cupid"
+        },
+        {
+          "ar": "Super Shy",
+          "en": "Super Shy"
+        },
+        {
+          "ar": "Pink Venom",
+          "en": "Pink Venom"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Katseye",
+          "ev": [
+            "second single",
+            "Touch",
+            "released on July 26"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-009",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فرقة كورية بنات أعضاؤها جيسو وجيني وروزيه وليسا؟",
+        "en": "Which K-pop girl group has the members Jisoo, Jennie, Rosé and Lisa?"
+      },
+      "a": {
+        "ar": "بلاك بينك",
+        "en": "BLACKPINK"
+      },
+      "x": [
+        {
+          "ar": "توايس",
+          "en": "TWICE"
+        },
+        {
+          "ar": "ريد فيلفيت",
+          "en": "Red Velvet"
+        },
+        {
+          "ar": "آيف",
+          "en": "IVE"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "BLACKPINK",
+            "South Korean girl group formed by YG Entertainment",
+            "Jisoo",
+            "Jennie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-010",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية لـ ساي كانت أول فيديو على يوتيوب يوصل مليار مشاهدة؟",
+        "en": "Which song by Psy was the first YouTube video to reach a billion views?"
+      },
+      "a": {
+        "ar": "Gangnam Style",
+        "en": "Gangnam Style"
+      },
+      "x": [
+        {
+          "ar": "Gentleman",
+          "en": "Gentleman"
+        },
+        {
+          "ar": "Daddy",
+          "en": "Daddy"
+        },
+        {
+          "ar": "Hangover",
+          "en": "Hangover"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gangnam Style",
+          "ev": [
+            "Gangnam Style",
+            "first YouTube video to reach a billion views"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-011",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المغني اللي غنّى «Despacito» مع داديه يانكي؟",
+        "en": "Which singer released \"Despacito\" together with Daddy Yankee?"
+      },
+      "a": {
+        "ar": "لويس فونسي",
+        "en": "Luis Fonsi"
+      },
+      "x": [
+        {
+          "ar": "إنريكي إغليسياس",
+          "en": "Enrique Iglesias"
+        },
+        {
+          "ar": "ريكي مارتن",
+          "en": "Ricky Martin"
+        },
+        {
+          "ar": "مالوما",
+          "en": "Maluma"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Despacito",
+          "ev": [
+            "recorded by Puerto Rican singer Luis Fonsi",
+            "featuring Puerto Rican rapper Daddy Yankee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-012",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شاكيرا اتولدت في أنهي بلد؟",
+        "en": "Which country was Shakira born in?"
+      },
+      "a": {
+        "ar": "كولومبيا",
+        "en": "Colombia"
+      },
+      "x": [
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shakira",
+          "ev": [
+            "was born on 2 February 1977 in Barranquilla",
+            "Colombia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-013",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "باد باني، نجم الريجيتون، من أنهي مكان؟",
+        "en": "Reggaeton star Bad Bunny comes from which place?"
+      },
+      "a": {
+        "ar": "بورتوريكو",
+        "en": "Puerto Rico"
+      },
+      "x": [
+        {
+          "ar": "كوبا",
+          "en": "Cuba"
+        },
+        {
+          "ar": "جمهورية الدومينيكان",
+          "en": "Dominican Republic"
+        },
+        {
+          "ar": "بنما",
+          "en": "Panama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bad Bunny",
+          "ev": [
+            "was born on March 10,",
+            "1994 in Bayamón, Puerto Rico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-014",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة البيتلز اتكوّنت في أنهي مدينة إنجليزية؟",
+        "en": "The Beatles were formed in which English city?"
+      },
+      "a": {
+        "ar": "ليفربول",
+        "en": "Liverpool"
+      },
+      "x": [
+        {
+          "ar": "مانشستر",
+          "en": "Manchester"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        },
+        {
+          "ar": "برمنجهام",
+          "en": "Birmingham"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Beatles",
+          "ev": [
+            "formed in Liverpool",
+            "in 1960"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-015",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ريانا من أنهي بلد؟",
+        "en": "Which country is Rihanna from?"
+      },
+      "a": {
+        "ar": "بربادوس",
+        "en": "Barbados"
+      },
+      "x": [
+        {
+          "ar": "جامايكا",
+          "en": "Jamaica"
+        },
+        {
+          "ar": "ترينيداد وتوباجو",
+          "en": "Trinidad and Tobago"
+        },
+        {
+          "ar": "هايتي",
+          "en": "Haiti"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rihanna",
+          "ev": [
+            "ambassador by the government of Barbados",
+            "national hero of Barbados"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-016",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "برونو مارز اسمه الحقيقي إيه؟",
+        "en": "What is Bruno Mars's real name?"
+      },
+      "a": {
+        "ar": "بيتر جين هرنانديز",
+        "en": "Peter Gene Hernandez"
+      },
+      "x": [
+        {
+          "ar": "جون ميتشل",
+          "en": "John Mitchell"
+        },
+        {
+          "ar": "برونو هرنانديز",
+          "en": "Bruno Hernandez"
+        },
+        {
+          "ar": "مارك دانييلز",
+          "en": "Mark Daniels"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bruno Mars",
+          "ev": [
+            "Peter Gene Hernandez",
+            "known professionally as Bruno Mars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-017",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Let It Go» جاية من أنهي فيلم ديزني؟",
+        "en": "\"Let It Go\" comes from which Disney film?"
+      },
+      "a": {
+        "ar": "Frozen",
+        "en": "Frozen"
+      },
+      "x": [
+        {
+          "ar": "Moana",
+          "en": "Moana"
+        },
+        {
+          "ar": "Tangled",
+          "en": "Tangled"
+        },
+        {
+          "ar": "Encanto",
+          "en": "Encanto"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Let It Go",
+          "ev": [
+            "is a song from Walt Disney Animation Studios",
+            "Frozen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-018",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كريس مارتن هو المغني الرئيسي في أنهي فرقة؟",
+        "en": "Chris Martin is the lead vocalist of which band?"
+      },
+      "a": {
+        "ar": "كولدبلاي",
+        "en": "Coldplay"
+      },
+      "x": [
+        {
+          "ar": "يو تو",
+          "en": "U2"
+        },
+        {
+          "ar": "إماجين دراجونز",
+          "en": "Imagine Dragons"
+        },
+        {
+          "ar": "ميوز",
+          "en": "Muse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coldplay",
+          "ev": [
+            "Coldplay",
+            "vocalist and pianist Chris Martin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-019",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الملحن اللي عمل موسيقى فيلم Star Wars؟",
+        "en": "Who composed the music for the film Star Wars?"
+      },
+      "a": {
+        "ar": "جون ويليامز",
+        "en": "John Williams"
+      },
+      "x": [
+        {
+          "ar": "هانز زيمر",
+          "en": "Hans Zimmer"
+        },
+        {
+          "ar": "إنيو موريكونه",
+          "en": "Ennio Morricone"
+        },
+        {
+          "ar": "داني إلفمان",
+          "en": "Danny Elfman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Star Wars (soundtrack)",
+          "ev": [
+            "soundtrack album to the 1977 film Star Wars",
+            "composed and conducted by John Williams"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-020",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كتب موسيقى وكلمات المسرحية الغنائية Hamilton؟",
+        "en": "Who wrote the music and lyrics of the stage musical Hamilton?"
+      },
+      "a": {
+        "ar": "لين مانويل ميراندا",
+        "en": "Lin-Manuel Miranda"
+      },
+      "x": [
+        {
+          "ar": "أندرو لويد ويبر",
+          "en": "Andrew Lloyd Webber"
+        },
+        {
+          "ar": "ستيفن سوندهايم",
+          "en": "Stephen Sondheim"
+        },
+        {
+          "ar": "بنج باسك",
+          "en": "Benj Pasek"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hamilton (musical)",
+          "ev": [
+            "with music, lyrics, and a",
+            "book by Lin-Manuel Miranda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-021",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "نوع الموسيقى «الجاز» بدأ في أنهي مدينة؟",
+        "en": "The music genre jazz began in which city?"
+      },
+      "a": {
+        "ar": "نيو أورليانز",
+        "en": "New Orleans"
+      },
+      "x": [
+        {
+          "ar": "شيكاجو",
+          "en": "Chicago"
+        },
+        {
+          "ar": "نيويورك",
+          "en": "New York City"
+        },
+        {
+          "ar": "ممفيس",
+          "en": "Memphis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jazz",
+          "ev": [
+            "music genre that originated in the",
+            "African-American communities of New Orleans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-022",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية «Wannabe» كانت أول سينجل لأنهي فرقة بنات؟",
+        "en": "\"Wannabe\" was the debut single of which girl group?"
+      },
+      "a": {
+        "ar": "سبايس جيرلز",
+        "en": "Spice Girls"
+      },
+      "x": [
+        {
+          "ar": "ليتل ميكس",
+          "en": "Little Mix"
+        },
+        {
+          "ar": "جيرلز ألاود",
+          "en": "Girls Aloud"
+        },
+        {
+          "ar": "أول سانتس",
+          "en": "All Saints"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wannabe",
+          "ev": [
+            "Wannabe",
+            "debut single by the British girl group the Spice Girls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-023",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أغنية Macarena الشهيرة بتاعة ثنائي «Los del Río»، هما من أنهي بلد؟",
+        "en": "The famous \"Macarena\" is by the duo Los del Río. Which country are they from?"
+      },
+      "a": {
+        "ar": "إسبانيا",
+        "en": "Spain"
+      },
+      "x": [
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        },
+        {
+          "ar": "كوبا",
+          "en": "Cuba"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Macarena",
+          "ev": [
+            "Spain",
+            "Los del Río",
+            "Macarena"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-024",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "جاستن بيبر اتشاف على يوتيوب قبل ما يبقى نجم.",
+        "en": "Justin Bieber was discovered on YouTube before he became a star."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Justin Bieber",
+          "ev": [
+            "Scooter Braun discovered",
+            "him on YouTube"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-025",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "بيلي آيليش كتبت وسجلت أغانيها الأولى مع أخوها فينياس.",
+        "en": "Billie Eilish made her early songs together with her brother Finneas."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Billie Eilish",
+          "ev": [
+            "Ocean Eyes",
+            "written and produced by her brother Finneas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-026",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "أغنية «Despacito» كلماتها بالإنجليزي.",
+        "en": "The words of \"Despacito\" are in English."
+      },
+      "a": false,
+      "note": {
+        "ar": "الأغنية باللغة الإسبانية.",
+        "en": "It is a Spanish-language song."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Despacito",
+          "ev": [
+            "Spanish-language",
+            "song"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-027",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "موسيقى الهيب هوب بدأت في لوس أنجلوس.",
+        "en": "Hip hop music began in Los Angeles."
+      },
+      "a": false,
+      "note": {
+        "ar": "بدأت في حي برونكس في نيويورك.",
+        "en": "It began in the Bronx, New York."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hip-hop",
+          "ev": [
+            "emerged from block",
+            "the Bronx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-028",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مايكل جاكسون بدأ يغني وهو طفل في فرقة جاكسون 5.",
+        "en": "Michael Jackson began singing as a child in the group The Jackson 5."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Jackson",
+          "ev": [
+            "public debut at age six as the",
+            "lead singer of the Jackson 5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-029",
+      "cat": "w-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "مايكل جاكسون مات في سنة كام؟",
+        "en": "In what year did Michael Jackson die?"
+      },
+      "a": 2009,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Jackson",
+          "ev": [
+            "June 25, 2009",
+            "King of Pop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-030",
+      "cat": "w-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "الحفلة اللي بتتحسب بداية الهيب هوب في برونكس كانت في سنة كام؟",
+        "en": "In what year was the Bronx party that is often marketed as the birth of hip hop?"
+      },
+      "a": 1973,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hip-hop",
+          "ev": [
+            "August 11, 1973",
+            "birth of hip hop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-031",
+      "cat": "w-music",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "فرقة البيتلز اتفرقت في سنة كام؟",
+        "en": "In what year did The Beatles break up?"
+      },
+      "a": 1970,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Beatles",
+          "ev": [
+            "break-up of the Beatles",
+            "in 1970"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-032",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الهيتات دي حسب سنة الإصدار، من الأقدم للأحدث.",
+        "en": "Put these hit songs in order of release, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Imagine",
+          "en": "Imagine",
+          "v": "1971"
+        },
+        {
+          "ar": "Wannabe",
+          "en": "Wannabe",
+          "v": "1996"
+        },
+        {
+          "ar": "Gangnam Style",
+          "en": "Gangnam Style",
+          "v": "2012"
+        },
+        {
+          "ar": "Despacito",
+          "en": "Despacito",
+          "v": "2017"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Imagine (song)",
+          "ev": [
+            "Imagine",
+            "11 October 1971"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wannabe",
+          "ev": [
+            "debut single by the British girl group the Spice Girls",
+            "26 June 1996"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gangnam Style",
+          "ev": [
+            "2012",
+            "Psy"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Despacito",
+          "ev": [
+            "January 13, 2017",
+            "Luis Fonsi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-033",
+      "cat": "w-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش عضو في فرقة البيتلز؟",
+        "en": "Which of these was not a member of The Beatles?"
+      },
+      "a": {
+        "ar": "ميك جاجر",
+        "en": "Mick Jagger"
+      },
+      "x": [
+        {
+          "ar": "جون لينون",
+          "en": "John Lennon"
+        },
+        {
+          "ar": "بول مكارتني",
+          "en": "Paul McCartney"
+        },
+        {
+          "ar": "رينجو ستار",
+          "en": "Ringo Starr"
+        }
+      ],
+      "why": {
+        "ar": "ميك جاجر المغني الرئيسي في رولينج ستونز.",
+        "en": "Mick Jagger is the lead singer of The Rolling Stones."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mick Jagger",
+          "ev": [
+            "lead singer",
+            "Rolling Stones"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Beatles",
+          "ev": [
+            "John Lennon",
+            "Paul McCartney",
+            "George Harrison",
+            "Ringo Starr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-034",
+      "cat": "w-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من بريطانيا؟",
+        "en": "Which of these singers is not British?"
+      },
+      "a": {
+        "ar": "ريانا",
+        "en": "Rihanna"
+      },
+      "x": [
+        {
+          "ar": "أديل",
+          "en": "Adele"
+        },
+        {
+          "ar": "إد شيران",
+          "en": "Ed Sheeran"
+        },
+        {
+          "ar": "هاري ستايلز",
+          "en": "Harry Styles"
+        }
+      ],
+      "why": {
+        "ar": "ريانا من بربادوس، والتلاتة التانيين إنجليز.",
+        "en": "Rihanna is from Barbados; the other three are English."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rihanna",
+          "ev": [
+            "ambassador by the government of Barbados",
+            "national hero of Barbados"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Adele",
+          "ev": [
+            "is an English",
+            "singer and songwriter"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ed Sheeran",
+          "ev": [
+            "is an",
+            "English singer-songwriter"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harry Styles",
+          "ev": [
+            "is an",
+            "English singer-songwriter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-035",
+      "cat": "w-music",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش فرقة كورية؟",
+        "en": "Which of these is not a South Korean group?"
+      },
+      "a": {
+        "ar": "Maroon 5",
+        "en": "Maroon 5"
+      },
+      "x": [
+        {
+          "ar": "BLACKPINK",
+          "en": "BLACKPINK"
+        },
+        {
+          "ar": "BTS",
+          "en": "BTS"
+        },
+        {
+          "ar": "Stray Kids",
+          "en": "Stray Kids"
+        }
+      ],
+      "why": {
+        "ar": "Maroon 5 فرقة أمريكية، والباقيين من كوريا الجنوبية.",
+        "en": "Maroon 5 is an American band; the others are from South Korea."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maroon 5",
+          "ev": [
+            "Maroon 5 is an",
+            "American pop rock band"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "is a South",
+            "Korean girl group"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "BTS",
+          "ev": [
+            "BTS",
+            "South Korean",
+            "boy band"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stray Kids",
+          "ev": [
+            "is a South Korean boy",
+            "band formed by JYP Entertainment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-036",
+      "cat": "w-music",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في جاري بولاية إنديانا وكنت الثامن في عيلة من عشرة أطفال.",
+          "en": "I was born in Gary, Indiana, the eighth of ten children."
+        },
+        {
+          "ar": "بدأت غنا وأنا عندي ست سنين مع إخواتي.",
+          "en": "I started singing at the age of six with my brothers."
+        },
+        {
+          "ar": "ألبومي «Thriller» سنة 1982 بقى من أنجح الألبومات في التاريخ.",
+          "en": "My 1982 album \"Thriller\" became one of the best-selling albums ever."
+        },
+        {
+          "ar": "ناس كتير بتقولي «ملك البوب».",
+          "en": "Many people call me the \"King of Pop\"."
+        }
+      ],
+      "a": {
+        "ar": "مايكل جاكسون",
+        "en": "Michael Jackson"
+      },
+      "x": [
+        {
+          "ar": "برنس",
+          "en": "Prince"
+        },
+        {
+          "ar": "جاستن تيمبرليك",
+          "en": "Justin Timberlake"
+        },
+        {
+          "ar": "ستيفي وندر",
+          "en": "Stevie Wonder"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Jackson",
+          "ev": [
+            "eighth of 10 children",
+            "Jackson 5"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Michael Jackson",
+          "ev": [
+            "Thriller",
+            "1982"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Michael Jackson",
+          "ev": [
+            "dubbed the King",
+            "of Pop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-037",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اسمي الحقيقي ستيفاني جيرمانوتا.",
+          "en": "My real name is Stefani Germanotta."
+        },
+        {
+          "ar": "اتولدت في نيويورك سنة 1986.",
+          "en": "I was born in New York City in 1986."
+        },
+        {
+          "ar": "جمهوري بيقولي «Mother Monster».",
+          "en": "My fans call me \"Mother Monster\"."
+        },
+        {
+          "ar": "غنيت «Shallow» مع برادلي كوبر.",
+          "en": "I sang \"Shallow\" with Bradley Cooper."
+        }
+      ],
+      "a": {
+        "ar": "ليدي غاغا",
+        "en": "Lady Gaga"
+      },
+      "x": [
+        {
+          "ar": "كاتي بيري",
+          "en": "Katy Perry"
+        },
+        {
+          "ar": "بينك",
+          "en": "Pink"
+        },
+        {
+          "ar": "أريانا جراندي",
+          "en": "Ariana Grande"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lady Gaga",
+          "ev": [
+            "Stefani Joanne Angelina Germanotta",
+            "1986"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lady Gaga",
+          "ev": [
+            "fans call her",
+            "Mother Monster"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shallow (Lady Gaga and Bradley Cooper song)",
+          "ev": [
+            "Shallow is a song performed by American singer Lady Gaga and American actor",
+            "Bradley Cooper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-038",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية ريكي مارتن: «Livin' la Vida ___»",
+        "en": "Complete the Ricky Martin song title: \"Livin' la Vida ___\""
+      },
+      "a": {
+        "ar": "Loca",
+        "en": "Loca"
+      },
+      "x": [
+        {
+          "ar": "Linda",
+          "en": "Linda"
+        },
+        {
+          "ar": "Buena",
+          "en": "Buena"
+        },
+        {
+          "ar": "Rica",
+          "en": "Rica"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Livin' la Vida Loca",
+          "ev": [
+            "Livin' la Vida Loca",
+            "song recorded by Puerto Rican singer Ricky Martin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-039",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية سيندي لوبر: «Girls Just Want to Have ___»",
+        "en": "Complete the Cyndi Lauper song title: \"Girls Just Want to Have ___\""
+      },
+      "a": {
+        "ar": "Fun",
+        "en": "Fun"
+      },
+      "x": [
+        {
+          "ar": "Love",
+          "en": "Love"
+        },
+        {
+          "ar": "Dinner",
+          "en": "Dinner"
+        },
+        {
+          "ar": "Time",
+          "en": "Time"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Girls Just Want to Have Fun",
+          "ev": [
+            "Girls Just Want to Have Fun is a song",
+            "made famous in 1983 by the American singer-songwriter Cyndi Lauper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-040",
+      "cat": "w-music",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "☂️🌧️",
+      "q": {
+        "ar": "أغنية إيه دي لريانا؟",
+        "en": "Which Rihanna song is this?"
+      },
+      "a": {
+        "ar": "Umbrella",
+        "en": "Umbrella"
+      },
+      "x": [
+        {
+          "ar": "Diamonds",
+          "en": "Diamonds"
+        },
+        {
+          "ar": "Work",
+          "en": "Work"
+        },
+        {
+          "ar": "Disturbia",
+          "en": "Disturbia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Umbrella (song)",
+          "ev": [
+            "Umbrella is a song",
+            "by Barbadian singer Rihanna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-2-041",
+      "cat": "w-music",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🔥🌧️",
+      "q": {
+        "ar": "أغنية إيه دي لأديل؟",
+        "en": "Which Adele song is this?"
+      },
+      "a": {
+        "ar": "Set Fire to the Rain",
+        "en": "Set Fire to the Rain"
+      },
+      "x": [
+        {
+          "ar": "Someone Like You",
+          "en": "Someone Like You"
+        },
+        {
+          "ar": "Easy on Me",
+          "en": "Easy on Me"
+        },
+        {
+          "ar": "Skyfall",
+          "en": "Skyfall"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Set Fire to the Rain",
+          "ev": [
+            "Set Fire to the Rain is a",
+            "song recorded by English singer-songwriter Adele"
+          ]
+        }
+      ]
+    }
+  ]
+}
