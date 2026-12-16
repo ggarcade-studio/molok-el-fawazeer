@@ -1,0 +1,1376 @@
+{
+  "pack": "a-tv-3",
+  "about": "Modern Egyptian and Arab TV: Paranormal on Netflix, Ramadan series since 2013, comedy sitcoms, talent shows and the stars behind them.",
+  "questions": [
+    {
+      "id": "a-tv-3-001",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «ما وراء الطبيعة» كان أول مسلسل مصري أصلي على أنهي منصة؟",
+        "en": "Paranormal (Ma Wara El Tabi'a) was the first original Egyptian series on which platform?"
+      },
+      "a": {
+        "ar": "نتفليكس",
+        "en": "Netflix"
+      },
+      "x": [
+        {
+          "ar": "شاهد",
+          "en": "Shahid"
+        },
+        {
+          "ar": "واتش إت",
+          "en": "Watch It"
+        },
+        {
+          "ar": "أوسن بلس",
+          "en": "OSN+"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Paranormal (TV series)",
+          "ev": [
+            "Netflix's first original Egyptian Arabic-language series",
+            "premiered on Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-002",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «ما وراء الطبيعة» مأخوذ من سلسلة روايات لمين؟",
+        "en": "Paranormal is based on the book series of which writer?"
+      },
+      "a": {
+        "ar": "أحمد خالد توفيق",
+        "en": "Ahmed Khaled Tawfik"
+      },
+      "x": [
+        {
+          "ar": "أحمد مراد",
+          "en": "Ahmed Mourad"
+        },
+        {
+          "ar": "علاء الأسواني",
+          "en": "Alaa Al Aswany"
+        },
+        {
+          "ar": "يوسف زيدان",
+          "en": "Youssef Zeidan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Paranormal (TV series)",
+          "ev": [
+            "Ahmed Khaled Tawfik",
+            "best selling supernatural book series"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-003",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بيعمل دور الدكتور رفعت إسماعيل في مسلسل «ما وراء الطبيعة»؟",
+        "en": "Who plays Dr. Refaat Ismail in Paranormal?"
+      },
+      "a": {
+        "ar": "أحمد أمين",
+        "en": "Ahmed Amin"
+      },
+      "x": [
+        {
+          "ar": "محمد فراج",
+          "en": "Mohamed Farrag"
+        },
+        {
+          "ar": "هشام ماجد",
+          "en": "Hesham Maged"
+        },
+        {
+          "ar": "أحمد داود",
+          "en": "Ahmed Dawood"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Paranormal (TV series)",
+          "ev": [
+            "Ahmed Amin as Refaat Ismail",
+            "hematologist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-010",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بتعمل دور «لهفة» في المسلسل الكوميدي بنفس الاسم؟",
+        "en": "Who plays Lahfa in the comedy series of the same name?"
+      },
+      "a": {
+        "ar": "دنيا سمير غانم",
+        "en": "Donia Samir Ghanem"
+      },
+      "x": [
+        {
+          "ar": "ياسمين عبد العزيز",
+          "en": "Yasmine Abdulaziz"
+        },
+        {
+          "ar": "مي عمر",
+          "en": "Mai Omar"
+        },
+        {
+          "ar": "غادة عادل",
+          "en": "Ghada Adel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "لهفة (مسلسل)",
+          "ev": [
+            "لهفة",
+            "دنيا سمير غانم",
+            "رمضان 2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-011",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المغنية اللي بطلة مسلسل «رمضان كريم» سنة 2017؟",
+        "en": "Which singer stars in the 2017 series \"Ramadan Karim\"?"
+      },
+      "a": {
+        "ar": "روبي",
+        "en": "Ruby"
+      },
+      "x": [
+        {
+          "ar": "نانسي عجرم",
+          "en": "Nancy Ajram"
+        },
+        {
+          "ar": "شيرين",
+          "en": "Sherine"
+        },
+        {
+          "ar": "أنغام",
+          "en": "Angham"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "رمضان كريم (مسلسل)",
+          "ev": [
+            "رمضان كريم",
+            "روبي",
+            "كريم السبكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-012",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل «رمضان كريم» من إنتاج كريم السبكي وخالد السبكي.",
+        "en": "The series \"Ramadan Karim\" was produced by Karim El Sebky and Khaled El Sebky."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "رمضان كريم (مسلسل)",
+          "ev": [
+            "رمضان كريم",
+            "انتاج كريم السبكي",
+            "خالد السبكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-013",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بيعمل دور الظابط زين في مسلسل «نسر الصعيد»؟",
+        "en": "Who plays the police officer Zein in the series \"Nesr El Saeed\" (The Eagle of Upper Egypt)?"
+      },
+      "a": {
+        "ar": "محمد رمضان",
+        "en": "Mohamed Ramadan"
+      },
+      "x": [
+        {
+          "ar": "أحمد السقا",
+          "en": "Ahmed El-Sakka"
+        },
+        {
+          "ar": "أمير كرارة",
+          "en": "Amir Karara"
+        },
+        {
+          "ar": "أحمد عز",
+          "en": "Ahmed Ezz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "نسر الصعيد (مسلسل)",
+          "ev": [
+            "ضابط الشرطة زين",
+            "محمد رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-014",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل «موسى» اللي اتعرض في رمضان 2021 من إخراج محمد سامي.",
+        "en": "The Ramadan 2021 series \"Moussa\" was directed by Mohamed Sami."
+      },
+      "a": false,
+      "note": {
+        "ar": "المسلسل من إخراج محمد سلامة.",
+        "en": "It was directed by Mohamed Salama."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "موسى (مسلسل)",
+          "ev": [
+            "رمضان",
+            "2021",
+            "اخراج محمد سلامة",
+            "محمد رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-015",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطل مسلسل «الحصان الأسود» اللي اتعرض في رمضان 2017؟",
+        "en": "Who is the star of the series \"El Hossan El Aswad\" (The Black Horse), shown in Ramadan 2017?"
+      },
+      "a": {
+        "ar": "أحمد السقا",
+        "en": "Ahmed El-Sakka"
+      },
+      "x": [
+        {
+          "ar": "كريم عبد العزيز",
+          "en": "Karim Abdel Aziz"
+        },
+        {
+          "ar": "أحمد عز",
+          "en": "Ahmed Ezz"
+        },
+        {
+          "ar": "يوسف الشريف",
+          "en": "Youssef El Sherif"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الحصان الأسود (مسلسل)",
+          "ev": [
+            "الحصان الاسود",
+            "احمد السقا",
+            "2017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-016",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سيد «بوخارست» في مسلسل «حواري بوخارست» كان بيلعب أنهي رياضة؟",
+        "en": "What sport does Sayed \"Bukharest\" play in the series \"Hawari Bukharest\"?"
+      },
+      "a": {
+        "ar": "جودو",
+        "en": "Judo"
+      },
+      "x": [
+        {
+          "ar": "الملاكمة",
+          "en": "Boxing"
+        },
+        {
+          "ar": "المصارعة",
+          "en": "Wrestling"
+        },
+        {
+          "ar": "الكاراتيه",
+          "en": "Karate"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "حواري بوخارست (مسلسل)",
+          "ev": [
+            "لاعب جودو",
+            "السيدة زينب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-019",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بتعمل دور البطولة قدّام رياض الخولي في مسلسل «سلسال الدم»؟",
+        "en": "Which actress stars opposite Riad El Khouly in the Upper Egyptian series \"Selsal El Dam\"?"
+      },
+      "a": {
+        "ar": "عبلة كامل",
+        "en": "Abla Kamel"
+      },
+      "x": [
+        {
+          "ar": "يسرا",
+          "en": "Yousra"
+        },
+        {
+          "ar": "ميرفت أمين",
+          "en": "Mervat Amin"
+        },
+        {
+          "ar": "إلهام شاهين",
+          "en": "Elham Shahin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "سلسال الدم (مسلسل)",
+          "ev": [
+            "سلسال الدم",
+            "عبلة كامل",
+            "رياض الخولي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-021",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطل مسلسل «ريح المدام» الكوميدي سنة 2017؟",
+        "en": "Who is the lead of the 2017 comedy series \"Rih El Madam\"?"
+      },
+      "a": {
+        "ar": "أحمد فهمي",
+        "en": "Ahmed Fahmy"
+      },
+      "x": [
+        {
+          "ar": "هشام ماجد",
+          "en": "Hesham Maged"
+        },
+        {
+          "ar": "شيكو",
+          "en": "Shiko"
+        },
+        {
+          "ar": "أحمد مكي",
+          "en": "Ahmed Mekky"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ريح المدام (مسلسل)",
+          "ev": [
+            "ريح المدام",
+            "احمد فهمي",
+            "اكرم حسني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-022",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بيقدم دور «صابر المداح» في المسلسل الشهير بنفس الاسم؟",
+        "en": "Who plays the title role in the series \"El Maddah\"?"
+      },
+      "a": {
+        "ar": "حمادة هلال",
+        "en": "Hamada Helal"
+      },
+      "x": [
+        {
+          "ar": "مصطفى شعبان",
+          "en": "Mostafa Shaaban"
+        },
+        {
+          "ar": "عمرو سعد",
+          "en": "Amr Saad"
+        },
+        {
+          "ar": "أحمد العوضي",
+          "en": "Ahmed El Awady"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "المداح (مسلسل)",
+          "ev": [
+            "المداح",
+            "حماده هلال",
+            "رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-023",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بيشارك ياسمين عبد العزيز البطولة في مسلسل «ضرب نار»؟",
+        "en": "Who stars opposite Yasmine Abdulaziz in the series \"Darb Nar\"?"
+      },
+      "a": {
+        "ar": "أحمد العوضي",
+        "en": "Ahmed El Awady"
+      },
+      "x": [
+        {
+          "ar": "أحمد السقا",
+          "en": "Ahmed El-Sakka"
+        },
+        {
+          "ar": "عمرو يوسف",
+          "en": "Amr Youssef"
+        },
+        {
+          "ar": "أمير كرارة",
+          "en": "Amir Karara"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ضرب نار (مسلسل)",
+          "ev": [
+            "ضرب نار",
+            "ياسمين عبد العزيز",
+            "احمد العوضي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-026",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج مسلسل «لعبة نيوتن» وكتبه كمان؟",
+        "en": "Who both wrote and directed the series \"Newton's Cradle\"?"
+      },
+      "a": {
+        "ar": "تامر محسن",
+        "en": "Tamer Mohsen"
+      },
+      "x": [
+        {
+          "ar": "محمد سامي",
+          "en": "Mohamed Sami"
+        },
+        {
+          "ar": "مروان حامد",
+          "en": "Marwan Hamed"
+        },
+        {
+          "ar": "كاملة أبو ذكري",
+          "en": "Kamla Abu Zekry"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "لعبة نيوتن (مسلسل)",
+          "ev": [
+            "اخراج وتاليف تامر محسن",
+            "لعبه نيوتن"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-027",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «تحت الوصاية» اتكتب بقلم مين؟",
+        "en": "Who wrote the series \"Taht El Wesaya\" (Under Guardianship) together with Sherine Diab?"
+      },
+      "a": {
+        "ar": "خالد دياب",
+        "en": "Khaled Diab"
+      },
+      "x": [
+        {
+          "ar": "أحمد مراد",
+          "en": "Ahmed Mourad"
+        },
+        {
+          "ar": "تامر محسن",
+          "en": "Tamer Mohsen"
+        },
+        {
+          "ar": "محمد سامي",
+          "en": "Mohamed Sami"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "تحت الوصاية (مسلسل)",
+          "ev": [
+            "تاليف شيرين دياب وخالد دياب",
+            "مني زكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-028",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «البيت بيتي» الرعب الكوميدي اتعرض أول مرة على أنهي منصة؟",
+        "en": "On which platform was the horror-comedy series \"El Beit Beiti\" first shown?"
+      },
+      "a": {
+        "ar": "شاهد",
+        "en": "Shahid"
+      },
+      "x": [
+        {
+          "ar": "نتفليكس",
+          "en": "Netflix"
+        },
+        {
+          "ar": "واتش إت",
+          "en": "Watch It"
+        },
+        {
+          "ar": "أمازون برايم",
+          "en": "Amazon Prime"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "البيت بيتي (مسلسل)",
+          "ev": [
+            "البيت بيتي",
+            "مسلسل رعب كوميدي",
+            "منصه شاهد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-030",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج مسلسل «عفاريت عدلي علام» اللي عمل بطولته عادل إمام؟",
+        "en": "Who directed \"Afareet Adly Allam\", the series starring Adel Emam?"
+      },
+      "a": {
+        "ar": "رامي إمام",
+        "en": "Rami Imam"
+      },
+      "x": [
+        {
+          "ar": "محمد سامي",
+          "en": "Mohamed Sami"
+        },
+        {
+          "ar": "أحمد خالد موسى",
+          "en": "Ahmed Khaled Moussa"
+        },
+        {
+          "ar": "كاملة أبو ذكري",
+          "en": "Kamla Abu Zekry"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "عفاريت عدلي علام (مسلسل)",
+          "ev": [
+            "المسلسل من بطوله عادل امام",
+            "واخراج رامي امام"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-031",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات دي حسب سنة عرضها في رمضان، من الأقدم للأحدث.",
+        "en": "Put these series in order of their Ramadan broadcast, oldest first."
+      },
+      "items": [
+        {
+          "ar": "سلسال الدم",
+          "en": "Selsal El Dam",
+          "v": "2013"
+        },
+        {
+          "ar": "لهفة",
+          "en": "Lahfa",
+          "v": "2015"
+        },
+        {
+          "ar": "رمضان كريم",
+          "en": "Ramadan Karim",
+          "v": "2017"
+        },
+        {
+          "ar": "موسى",
+          "en": "Moussa",
+          "v": "2021"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "سلسال الدم (مسلسل)",
+          "ev": [
+            "سلسال الدم",
+            "عام 2013"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "لهفة (مسلسل)",
+          "ev": [
+            "لهفة",
+            "رمضان 2015"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "رمضان كريم (مسلسل)",
+          "ev": [
+            "رمضان كريم",
+            "رمضان 1438",
+            "2017"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "موسى (مسلسل)",
+          "ev": [
+            "موسى",
+            "رمضان",
+            "2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-032",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات دي حسب سنة العرض، من الأقدم للأحدث.",
+        "en": "Put these series in order of broadcast year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "حواري بوخارست",
+          "en": "Hawari Bukharest",
+          "v": "2015"
+        },
+        {
+          "ar": "الحصان الأسود",
+          "en": "El Hossan El Aswad",
+          "v": "2017"
+        },
+        {
+          "ar": "المداح",
+          "en": "El Maddah",
+          "v": "2021"
+        },
+        {
+          "ar": "تحت الوصاية",
+          "en": "Taht El Wesaya",
+          "v": "2023"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "حواري بوخارست (مسلسل)",
+          "ev": [
+            "حواري بوخاريست",
+            "رمضان 2015"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الحصان الأسود (مسلسل)",
+          "ev": [
+            "الحصان الاسود",
+            "عرض سنة 2017"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "المداح (مسلسل)",
+          "ev": [
+            "المداح هو مسلسل تلفزيوني مصر مصري عرض في شهر رمضان عام 1442",
+            "12 ابريل 2021"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "تحت الوصاية (مسلسل)",
+          "ev": [
+            "تحت الوصاية",
+            "رمضان 1444",
+            "2023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-033",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "تلات مسلسلات مصرية كوميدية، ومسلسل واحد تركي. مين التركي؟",
+        "en": "Three of these are Egyptian comedies and one is a Turkish series. Which is the Turkish one?"
+      },
+      "a": {
+        "ar": "نور",
+        "en": "Noor"
+      },
+      "x": [
+        {
+          "ar": "لهفة",
+          "en": "Lahfa"
+        },
+        {
+          "ar": "ريح المدام",
+          "en": "Rih El Madam"
+        },
+        {
+          "ar": "الكبير أوي",
+          "en": "El Kabeer Awi"
+        }
+      ],
+      "why": {
+        "ar": "«نور» مسلسل تركي أصله «Gümüş»؛ والتلاتة التانيين مصريين.",
+        "en": "\"Noor\" is a Turkish series (original title Gümüş); the other three are Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "نور (مسلسل)",
+          "ev": [
+            "مسلسل تلفزيوني تركي",
+            "gumus"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "لهفة (مسلسل)",
+          "ev": [
+            "لهفة",
+            "مسلسل كوميديا",
+            "مصري"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "ريح المدام (مسلسل)",
+          "ev": [
+            "ريح المدام",
+            "كوميدي",
+            "انتج في عام 2017"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "أحمد مكي",
+          "ev": [
+            "مسلسل الكبير اوي",
+            "احمد الجندي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-035",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج «أراب أيدول» بيتصوّر في أنهي مدينة؟",
+        "en": "In which city is \"Arab Idol\" recorded?"
+      },
+      "a": {
+        "ar": "بيروت",
+        "en": "Beirut"
+      },
+      "x": [
+        {
+          "ar": "القاهرة",
+          "en": "Cairo"
+        },
+        {
+          "ar": "دبي",
+          "en": "Dubai"
+        },
+        {
+          "ar": "عمّان",
+          "en": "Amman"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "recorded in Beirut",
+            "Lebanon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-036",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "قبل «أراب أيدول» كان فيه نسخة عربية تانية من برنامج «آيدول». اسمها إيه؟",
+        "en": "Before Arab Idol, there was another Arabic version of the Idol format. What was it called?"
+      },
+      "a": {
+        "ar": "سوبر ستار",
+        "en": "Superstar"
+      },
+      "x": [
+        {
+          "ar": "ستار أكاديمي",
+          "en": "Star Academy"
+        },
+        {
+          "ar": "ذا فويس",
+          "en": "The Voice"
+        },
+        {
+          "ar": "أرابز غوت تالنت",
+          "en": "Arabs Got Talent"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "successor to a previous pan-Arab rendition of the Idol series",
+            "Superstar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-037",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين من الممثلين دول كان واحد من لجنة تحكيم برنامج «أرابز غوت تالنت»؟",
+        "en": "Which of these actors has been a judge on \"Arabs Got Talent\"?"
+      },
+      "a": {
+        "ar": "أحمد حلمي",
+        "en": "Ahmed Helmy"
+      },
+      "x": [
+        {
+          "ar": "أحمد مكي",
+          "en": "Ahmed Mekky"
+        },
+        {
+          "ar": "محمد هنيدي",
+          "en": "Mohamed Henedy"
+        },
+        {
+          "ar": "كريم عبد العزيز",
+          "en": "Karim Abdel Aziz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arabs Got Talent",
+          "ev": [
+            "Ahmed Helmy",
+            "Egyptian actor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-038",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد مكي عمل أول بطولة منفردة ليه في فيلم إيه سنة 2008؟",
+        "en": "In which 2008 film did Ahmed Mekky get his first solo starring role?"
+      },
+      "a": {
+        "ar": "اتش دبور",
+        "en": "H Dabour"
+      },
+      "x": [
+        {
+          "ar": "طير إنت",
+          "en": "Tayr Enta"
+        },
+        {
+          "ar": "لا تراجع ولا استسلام",
+          "en": "La Tarajo' wala Estislam"
+        },
+        {
+          "ar": "الكبير أوي",
+          "en": "El Kabeer Awi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أحمد مكي",
+          "ev": [
+            "اول بطولة منفردة له عام 2008",
+            "اتش دبور"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-039",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "مسلسل «نسر الصعيد» اتعرض في رمضان سنة كام؟",
+        "en": "In which year's Ramadan was \"Nesr El Saeed\" shown?"
+      },
+      "a": 2018,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "نسر الصعيد (مسلسل)",
+          "ev": [
+            "نسر الصعيد",
+            "رمضان عام 1439",
+            "2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-042",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "ياسمين عبد العزيز ظهرت أول مرة في إعلان لأنهي شركة سنة 1995؟",
+        "en": "Yasmine Abdulaziz first appeared in a 1995 advert for which company?"
+      },
+      "a": {
+        "ar": "ماندولين",
+        "en": "Mandolin"
+      },
+      "x": [
+        {
+          "ar": "بيبسي",
+          "en": "Pepsi"
+        },
+        {
+          "ar": "جهينة",
+          "en": "Juhayna"
+        },
+        {
+          "ar": "فودافون",
+          "en": "Vodafone"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ياسمين عبد العزيز",
+          "ev": [
+            "اول اعلان لها كان اعلان لشركة ماندولين",
+            "بعام 1995"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-043",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "رامز جلال اتخرّج في أنهي معهد سنة 1995؟",
+        "en": "Which institute did Ramez Galal graduate from in 1995?"
+      },
+      "a": {
+        "ar": "المعهد العالي للفنون المسرحية",
+        "en": "The Higher Institute of Dramatic Arts"
+      },
+      "x": [
+        {
+          "ar": "المعهد العالي للسينما",
+          "en": "The Higher Cinema Institute"
+        },
+        {
+          "ar": "كلية الفنون الجميلة",
+          "en": "The Faculty of Fine Arts"
+        },
+        {
+          "ar": "المعهد العالي للموسيقى العربية",
+          "en": "The Higher Institute of Arab Music"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "رامز جلال",
+          "ev": [
+            "المعهد العالي للفنون المسرحية",
+            "1995"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-044",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "الجزء التاني من «الكبير أوي» اتعرض في رمضان سنة كام؟",
+        "en": "In which year's Ramadan was part two of \"El Kabeer Awi\" shown?"
+      },
+      "a": 2011,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الكبير أوي (مسلسل)",
+          "ev": [
+            "وعرضت في رمضان 2011 كجزء ثاني",
+            "احمد مكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-047",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "برامج المقالب بتاعة رامز جلال بدأت سنة 2011 بأنهي برنامج؟",
+        "en": "Ramez Galal's prank shows began in 2011 with which show?"
+      },
+      "a": {
+        "ar": "رامز قلب الأسد",
+        "en": "Ramez Qalb El Asad"
+      },
+      "x": [
+        {
+          "ar": "رامز عنخ آمون",
+          "en": "Ramez Ankh Amoun"
+        },
+        {
+          "ar": "رامز قرش البحر",
+          "en": "Ramez Qersh El Bahr"
+        },
+        {
+          "ar": "رامز واكل الجو",
+          "en": "Ramez Wakel El Gaw"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "رامز جلال",
+          "ev": [
+            "منذ عام 2011",
+            "رامز قلب الاسد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-049",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مسلسل من رمضان 2021 بطولة مصطفى شعبان وعمرو سعد؟",
+        "en": "Which Ramadan 2021 series stars Mostafa Shaaban and Amr Saad?"
+      },
+      "a": {
+        "ar": "ملوك الجدعنة",
+        "en": "Moluk El Gad'ana"
+      },
+      "x": [
+        {
+          "ar": "المداح",
+          "en": "El Maddah"
+        },
+        {
+          "ar": "موسى",
+          "en": "Moussa"
+        },
+        {
+          "ar": "لعبة نيوتن",
+          "en": "Newton's Cradle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ملوك الجدعنة (مسلسل)",
+          "ev": [
+            "ملوك الجدعنة",
+            "بطولة مصطفى شعبان",
+            "عمرو سعد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-050",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كتب وأخرج مسلسل «جعفر العمدة» اللي بطله محمد رمضان؟",
+        "en": "Who wrote and directed \"Gaafar El Omda\", starring Mohamed Ramadan?"
+      },
+      "a": {
+        "ar": "محمد سامي",
+        "en": "Mohamed Sami"
+      },
+      "x": [
+        {
+          "ar": "مروان حامد",
+          "en": "Marwan Hamed"
+        },
+        {
+          "ar": "تامر محسن",
+          "en": "Tamer Mohsen"
+        },
+        {
+          "ar": "أحمد خالد موسى",
+          "en": "Ahmed Khaled Moussa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "جعفر العمدة",
+          "ev": [
+            "جعفر العمدة",
+            "تاليف واخراج محمد سامي",
+            "محمد رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-051",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطلة مسلسل «كامل العدد» اللي اتعرض على شاهد؟",
+        "en": "Who stars in \"Kamel El Adad\", the series shown on Shahid?"
+      },
+      "a": {
+        "ar": "دينا الشربيني",
+        "en": "Dina El Sherbiny"
+      },
+      "x": [
+        {
+          "ar": "منى زكي",
+          "en": "Mona Zaki"
+        },
+        {
+          "ar": "نيللي كريم",
+          "en": "Nelly Karim"
+        },
+        {
+          "ar": "منة شلبي",
+          "en": "Menna Shalabi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "كامل العدد (مسلسل)",
+          "ev": [
+            "كامل العدد",
+            "منصة شاهد",
+            "دينا الشربيني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-054",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بطل مسلسل «موسى» في رمضان 2021؟",
+        "en": "Who stars in the Ramadan 2021 series \"Moussa\"?"
+      },
+      "a": {
+        "ar": "محمد رمضان",
+        "en": "Mohamed Ramadan"
+      },
+      "x": [
+        {
+          "ar": "حمادة هلال",
+          "en": "Hamada Helal"
+        },
+        {
+          "ar": "مصطفى شعبان",
+          "en": "Mostafa Shaaban"
+        },
+        {
+          "ar": "ياسمين عبد العزيز",
+          "en": "Yasmine Abdulaziz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "موسى (مسلسل)",
+          "ev": [
+            "موسي هو مسلسل تلفزيوني مصر",
+            "بطوله محمد رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-3-055",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج «أراب أيدول» بيتذاع على أنهي قناة؟",
+        "en": "On which channel is \"Arab Idol\" broadcast?"
+      },
+      "a": {
+        "ar": "إم بي سي",
+        "en": "MBC"
+      },
+      "x": [
+        {
+          "ar": "سي بي سي",
+          "en": "CBC"
+        },
+        {
+          "ar": "دريم",
+          "en": "Dream"
+        },
+        {
+          "ar": "الجزيرة",
+          "en": "Al Jazeera"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Arab Idol",
+          "ev": [
+            "broadcast worldwide on MBC 1",
+            "Arab Idol season 1"
+          ]
+        }
+      ]
+    }
+  ]
+}

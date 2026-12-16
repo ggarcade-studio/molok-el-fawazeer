@@ -1,0 +1,2333 @@
+{
+  "pack": "w-geo-2",
+  "about": "World geography: capitals, rivers, mountains, deserts, seas and landmarks.",
+  "questions": [
+    {
+      "id": "w-geo-2-001",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة سويسرا؟",
+        "en": "What is the capital of Switzerland?"
+      },
+      "a": {
+        "ar": "برن",
+        "en": "Bern"
+      },
+      "x": [
+        {
+          "ar": "زيورخ",
+          "en": "Zurich"
+        },
+        {
+          "ar": "جنيف",
+          "en": "Geneva"
+        },
+        {
+          "ar": "بازل",
+          "en": "Basel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bern",
+          "ev": [
+            "Bern",
+            "de facto capital",
+            "Switzerland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-002",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة نيوزيلندا؟",
+        "en": "What is the capital of New Zealand?"
+      },
+      "a": {
+        "ar": "ويلينجتون",
+        "en": "Wellington"
+      },
+      "x": [
+        {
+          "ar": "أوكلاند",
+          "en": "Auckland"
+        },
+        {
+          "ar": "كرايستشيرش",
+          "en": "Christchurch"
+        },
+        {
+          "ar": "هاميلتون",
+          "en": "Hamilton"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wellington",
+          "ev": [
+            "Wellington",
+            "capital city of New Zealand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-003",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة ميانمار؟",
+        "en": "What is the capital of Myanmar?"
+      },
+      "a": {
+        "ar": "نايبيداو",
+        "en": "Naypyidaw"
+      },
+      "x": [
+        {
+          "ar": "يانجون",
+          "en": "Yangon"
+        },
+        {
+          "ar": "ماندالاي",
+          "en": "Mandalay"
+        },
+        {
+          "ar": "باجو",
+          "en": "Bago"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Naypyidaw",
+          "ev": [
+            "Naypyidaw",
+            "capital and third-largest city of Myanmar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-004",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة باكستان؟",
+        "en": "What is the capital of Pakistan?"
+      },
+      "a": {
+        "ar": "إسلام آباد",
+        "en": "Islamabad"
+      },
+      "x": [
+        {
+          "ar": "كراتشي",
+          "en": "Karachi"
+        },
+        {
+          "ar": "لاهور",
+          "en": "Lahore"
+        },
+        {
+          "ar": "راولبندي",
+          "en": "Rawalpindi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Islamabad",
+          "ev": [
+            "Islamabad",
+            "is the capital city of Pakistan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-005",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة تنزانيا؟",
+        "en": "What is the capital of Tanzania?"
+      },
+      "a": {
+        "ar": "دودوما",
+        "en": "Dodoma"
+      },
+      "x": [
+        {
+          "ar": "دار السلام",
+          "en": "Dar es Salaam"
+        },
+        {
+          "ar": "أروشا",
+          "en": "Arusha"
+        },
+        {
+          "ar": "زنجبار",
+          "en": "Zanzibar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dodoma",
+          "ev": [
+            "Dodoma",
+            "is the capital city of Tanzania"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-006",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهر هو أطول نهر في أوروبا؟",
+        "en": "Which river is the longest in Europe?"
+      },
+      "a": {
+        "ar": "الفولجا",
+        "en": "The Volga"
+      },
+      "x": [
+        {
+          "ar": "الدنيبر",
+          "en": "The Dnieper"
+        },
+        {
+          "ar": "الراين",
+          "en": "The Rhine"
+        },
+        {
+          "ar": "الدون",
+          "en": "The Don"
+        }
+      ],
+      "note": {
+        "ar": "الفولجا بيعدّي في روسيا.",
+        "en": "The Volga runs through Russia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Volga",
+          "ev": [
+            "Volga",
+            "longest river in Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-007",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهر بيعدّي في وسط باريس؟",
+        "en": "Which river flows through the middle of Paris?"
+      },
+      "a": {
+        "ar": "نهر السين",
+        "en": "The Seine"
+      },
+      "x": [
+        {
+          "ar": "نهر اللوار",
+          "en": "The Loire"
+        },
+        {
+          "ar": "نهر الرون",
+          "en": "The Rhône"
+        },
+        {
+          "ar": "نهر الجارون",
+          "en": "The Garonne"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seine",
+          "ev": [
+            "bridges in Paris across the Seine",
+            "Pont Neuf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-008",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "نهر إيه بيعدّي في بودابست عاصمة المجر؟",
+        "en": "Which river runs through Budapest, the capital of Hungary?"
+      },
+      "a": {
+        "ar": "الدانوب",
+        "en": "Danube"
+      },
+      "x": [
+        {
+          "ar": "الراين",
+          "en": "The Rhine"
+        },
+        {
+          "ar": "الإلبه",
+          "en": "The Elbe"
+        },
+        {
+          "ar": "الفيستولا",
+          "en": "The Vistula"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Budapest",
+          "ev": [
+            "Danube flows through Budapest",
+            "Black Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-009",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "نهر المسيسيبي بيصب في إيه؟",
+        "en": "Into what body of water does the Mississippi River empty?"
+      },
+      "a": {
+        "ar": "خليج المكسيك",
+        "en": "The Gulf of Mexico"
+      },
+      "x": [
+        {
+          "ar": "المحيط الهادي",
+          "en": "The Pacific Ocean"
+        },
+        {
+          "ar": "البحر الكاريبي",
+          "en": "The Caribbean Sea"
+        },
+        {
+          "ar": "خليج هدسون",
+          "en": "Hudson Bay"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mississippi River",
+          "ev": [
+            "Lower Mississippi",
+            "flows from the Ohio to the Gulf of Mexico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-010",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهر هو أطول نهر في الصين؟",
+        "en": "Which river is the longest in China?"
+      },
+      "a": {
+        "ar": "اليانغتسي",
+        "en": "The Yangtze"
+      },
+      "x": [
+        {
+          "ar": "النهر الأصفر",
+          "en": "The Yellow River"
+        },
+        {
+          "ar": "نهر اللؤلؤ",
+          "en": "The Pearl River"
+        },
+        {
+          "ar": "نهر هيلونغ (آمور)",
+          "en": "The Amur River"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yangtze",
+          "ev": [
+            "The Yangtze River",
+            "longest river of China"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-011",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أعلى جبل في أمريكا الجنوبية؟",
+        "en": "What is the highest mountain in South America?"
+      },
+      "a": {
+        "ar": "أكونكاجوا",
+        "en": "Aconcagua"
+      },
+      "x": [
+        {
+          "ar": "كوتوباكسي",
+          "en": "Cotopaxi"
+        },
+        {
+          "ar": "هواسكاران",
+          "en": "Huascarán"
+        },
+        {
+          "ar": "فيتز روي",
+          "en": "Fitz Roy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aconcagua",
+          "ev": [
+            "Aconcagua",
+            "highest mountain outside Asia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-012",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي سلسلة جبال هي أطول سلسلة جبال قارية في العالم؟",
+        "en": "Which mountain range is the longest continental range in the world?"
+      },
+      "a": {
+        "ar": "الأنديز",
+        "en": "The Andes"
+      },
+      "x": [
+        {
+          "ar": "الهيمالايا",
+          "en": "The Himalayas"
+        },
+        {
+          "ar": "الألب",
+          "en": "The Alps"
+        },
+        {
+          "ar": "الروكي",
+          "en": "The Rockies"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Andes",
+          "ev": [
+            "Andes",
+            "longest continental mountain range in the world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-013",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "صحرا أتاكاما اللي بتتوصف إنها من أنشف صحاري العالم موجودة في أنهي دولة؟",
+        "en": "The Atacama, one of the driest deserts on Earth, is mostly in which country?"
+      },
+      "a": {
+        "ar": "تشيلي",
+        "en": "Chile"
+      },
+      "x": [
+        {
+          "ar": "بيرو",
+          "en": "Peru"
+        },
+        {
+          "ar": "بوليفيا",
+          "en": "Bolivia"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atacama Desert",
+          "ev": [
+            "Atacama Desert",
+            "driest nonpolar desert in the world",
+            "Chile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-014",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر جزيرة في العالم (من غير القارات)؟",
+        "en": "What is the largest island in the world, not counting continents?"
+      },
+      "a": {
+        "ar": "جرينلاند",
+        "en": "Greenland"
+      },
+      "x": [
+        {
+          "ar": "مدغشقر",
+          "en": "Madagascar"
+        },
+        {
+          "ar": "بورنيو",
+          "en": "Borneo"
+        },
+        {
+          "ar": "غينيا الجديدة",
+          "en": "New Guinea"
+        }
+      ],
+      "note": {
+        "ar": "جرينلاند تابعة لمملكة الدنمارك.",
+        "en": "Greenland is part of the Kingdom of Denmark."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Greenland",
+          "ev": [
+            "Greenland",
+            "largest non-continental island"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-015",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "جزيرة كريت أكبر جزر أنهي دولة؟",
+        "en": "Crete is the largest island of which country?"
+      },
+      "a": {
+        "ar": "اليونان",
+        "en": "Greece"
+      },
+      "x": [
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "تركيا",
+          "en": "Turkey"
+        },
+        {
+          "ar": "قبرص",
+          "en": "Cyprus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Crete",
+          "ev": [
+            "Crete",
+            "largest and most populous",
+            "Greece"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-016",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "تسمانيا ولاية جزيرة تابعة لأنهي دولة؟",
+        "en": "Tasmania is an island state of which country?"
+      },
+      "a": {
+        "ar": "أستراليا",
+        "en": "Australia"
+      },
+      "x": [
+        {
+          "ar": "نيوزيلندا",
+          "en": "New Zealand"
+        },
+        {
+          "ar": "كندا",
+          "en": "Canada"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tasmania",
+          "ev": [
+            "Tasmania",
+            "located",
+            "Australian mainland",
+            "Bass Strait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-017",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مضيق جبل طارق بيفصل إسبانيا عن أنهي دولة؟",
+        "en": "The Strait of Gibraltar separates Spain from which country?"
+      },
+      "a": {
+        "ar": "المغرب",
+        "en": "Morocco"
+      },
+      "x": [
+        {
+          "ar": "الجزائر",
+          "en": "Algeria"
+        },
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        },
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Strait of Gibraltar",
+          "ev": [
+            "The strait lies in the territorial waters of Morocco, Spain",
+            "connects the Atlantic Ocean to the Mediterranean Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-019",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شاطئ أنهي بحر هو أخفض نقطة على اليابسة في العالم؟",
+        "en": "Whose shore is the lowest point on dry land on Earth?"
+      },
+      "a": {
+        "ar": "البحر الميت",
+        "en": "Dead Sea"
+      },
+      "x": [
+        {
+          "ar": "البحر الأحمر",
+          "en": "The Red Sea"
+        },
+        {
+          "ar": "البحر الأسود",
+          "en": "The Black Sea"
+        },
+        {
+          "ar": "بحيرة طبريا",
+          "en": "The Sea of Galilee"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dead Sea",
+          "ev": [
+            "Dead Sea",
+            "lake's surface",
+            "lowest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-020",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي بحيرة هي أكبر بحيرة في العالم من حيث المساحة، مع إن اسمها بحر؟",
+        "en": "Which lake is the largest in the world by area, even though its name says sea?"
+      },
+      "a": {
+        "ar": "بحر قزوين",
+        "en": "The Caspian Sea"
+      },
+      "x": [
+        {
+          "ar": "بحر آرال",
+          "en": "The Aral Sea"
+        },
+        {
+          "ar": "بحر سالتون",
+          "en": "The Salton Sea"
+        },
+        {
+          "ar": "بحيرة طبريا",
+          "en": "The Sea of Galilee"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Caspian Sea",
+          "ev": [
+            "The Caspian Sea",
+            "world's largest inland body of water",
+            "largest lake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-021",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أكبر بحيرة في أفريقيا؟",
+        "en": "What is the largest lake in Africa?"
+      },
+      "a": {
+        "ar": "بحيرة فيكتوريا",
+        "en": "Lake Victoria"
+      },
+      "x": [
+        {
+          "ar": "بحيرة تنجانيقا",
+          "en": "Lake Tanganyika"
+        },
+        {
+          "ar": "بحيرة ملاوي",
+          "en": "Lake Malawi"
+        },
+        {
+          "ar": "بحيرة تشاد",
+          "en": "Lake Chad"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lake Victoria",
+          "ev": [
+            "Lake Victoria",
+            "Africa's largest lake by area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-022",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي بحيرة هي أعمق بحيرة في العالم؟",
+        "en": "Which lake is the deepest in the world?"
+      },
+      "a": {
+        "ar": "بحيرة بايكال",
+        "en": "Lake Baikal"
+      },
+      "x": [
+        {
+          "ar": "بحيرة سوبيريور",
+          "en": "Lake Superior"
+        },
+        {
+          "ar": "بحيرة هورون",
+          "en": "Lake Huron"
+        },
+        {
+          "ar": "بحيرة تنجانيقا",
+          "en": "Lake Tanganyika"
+        }
+      ],
+      "note": {
+        "ar": "بايكال في سيبيريا.",
+        "en": "Baikal is in Siberia, Russia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lake Baikal",
+          "ev": [
+            "Lake Baikal",
+            "the deepest lake in the world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-023",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شلالات نياجرا على الحدود بين كندا وأنهي دولة؟",
+        "en": "Niagara Falls lies on the border between Canada and which country?"
+      },
+      "a": {
+        "ar": "الولايات المتحدة",
+        "en": "The United States"
+      },
+      "x": [
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Niagara Falls",
+          "ev": [
+            "Canada",
+            "United States",
+            "international bridges"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-024",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "شلالات فيكتوريا على الحدود بين زامبيا وأنهي دولة؟",
+        "en": "Victoria Falls lies on the border between Zambia and which country?"
+      },
+      "a": {
+        "ar": "زيمبابوي",
+        "en": "Zimbabwe"
+      },
+      "x": [
+        {
+          "ar": "كينيا",
+          "en": "Kenya"
+        },
+        {
+          "ar": "أنجولا",
+          "en": "Angola"
+        },
+        {
+          "ar": "بوتسوانا",
+          "en": "Botswana"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Victoria Falls",
+          "ev": [
+            "is a waterfall on the Zambezi River",
+            "border between Zambia and Zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-025",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "شلالات أنجل، أعلى شلالات في العالم، موجودة في أنهي دولة؟",
+        "en": "Angel Falls, the world's highest waterfall, is in which country?"
+      },
+      "a": {
+        "ar": "فنزويلا",
+        "en": "Venezuela"
+      },
+      "x": [
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        },
+        {
+          "ar": "بيرو",
+          "en": "Peru"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Angel Falls",
+          "ev": [
+            "Angel Falls",
+            "is a waterfall in Venezuela"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-026",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الكولوسيوم الشهير موجود في أنهي مدينة؟",
+        "en": "In which city is the famous Colosseum?"
+      },
+      "a": {
+        "ar": "روما",
+        "en": "Rome"
+      },
+      "x": [
+        {
+          "ar": "فلورنسا",
+          "en": "Florence"
+        },
+        {
+          "ar": "ميلانو",
+          "en": "Milan"
+        },
+        {
+          "ar": "نابولي",
+          "en": "Naples"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Colosseum",
+          "ev": [
+            "Colosseum",
+            "elliptical amphitheatre in the centre of the city of Rome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-027",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كنيسة ساجرادا فاميليا بتاعة جاودي موجودة في أنهي مدينة؟",
+        "en": "In which city is Gaudí's Sagrada Família?"
+      },
+      "a": {
+        "ar": "برشلونة",
+        "en": "Barcelona"
+      },
+      "x": [
+        {
+          "ar": "مدريد",
+          "en": "Madrid"
+        },
+        {
+          "ar": "إشبيلية",
+          "en": "Seville"
+        },
+        {
+          "ar": "فالنسيا",
+          "en": "Valencia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sagrada Família",
+          "ev": [
+            "or simply Sagrada Família",
+            "Catholic",
+            "Barcelona"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-028",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مدينة البتراء الأثرية الوردية موجودة في أنهي دولة؟",
+        "en": "In which country is the ancient rose-coloured city of Petra?"
+      },
+      "a": {
+        "ar": "الأردن",
+        "en": "Jordan"
+      },
+      "x": [
+        {
+          "ar": "سوريا",
+          "en": "Syria"
+        },
+        {
+          "ar": "السعودية",
+          "en": "Saudi Arabia"
+        },
+        {
+          "ar": "لبنان",
+          "en": "Lebanon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "Petra",
+            "southern Jordan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-029",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "معبد أنكور وات الضخم موجود في أنهي دولة؟",
+        "en": "The huge temple complex of Angkor Wat is in which country?"
+      },
+      "a": {
+        "ar": "كمبوديا",
+        "en": "Cambodia"
+      },
+      "x": [
+        {
+          "ar": "تايلاند",
+          "en": "Thailand"
+        },
+        {
+          "ar": "فيتنام",
+          "en": "Vietnam"
+        },
+        {
+          "ar": "ميانمار",
+          "en": "Myanmar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Angkor Wat",
+          "ev": [
+            "Theravada Buddhist temple complex",
+            "Siem Reap, Cambodia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-030",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "تمثال المسيح الفادي الشهير واقف فوق أنهي مدينة؟",
+        "en": "Christ the Redeemer statue stands over which city?"
+      },
+      "a": {
+        "ar": "ريو دي جانيرو",
+        "en": "Rio de Janeiro"
+      },
+      "x": [
+        {
+          "ar": "ساو باولو",
+          "en": "São Paulo"
+        },
+        {
+          "ar": "بوينس آيرس",
+          "en": "Buenos Aires"
+        },
+        {
+          "ar": "سانتياجو",
+          "en": "Santiago"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Christ the Redeemer (statue)",
+          "ev": [
+            "Art Deco statue of Jesus",
+            "Rio de Janeiro, Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-031",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "جسر البوابة الذهبية (Golden Gate) في أنهي مدينة؟",
+        "en": "In which city is the Golden Gate Bridge?"
+      },
+      "a": {
+        "ar": "سان فرانسيسكو",
+        "en": "San Francisco"
+      },
+      "x": [
+        {
+          "ar": "لوس أنجلوس",
+          "en": "Los Angeles"
+        },
+        {
+          "ar": "نيويورك",
+          "en": "New York"
+        },
+        {
+          "ar": "سياتل",
+          "en": "Seattle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Golden Gate Bridge",
+          "ev": [
+            "San Francisco Golden Gate Bridge is a suspension bridge",
+            "San Francisco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-032",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة من دول دي في قارتين، أفريقيا وآسيا؟",
+        "en": "Which of these countries lies in both Africa and Asia?"
+      },
+      "a": {
+        "ar": "مصر",
+        "en": "Egypt"
+      },
+      "x": [
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        },
+        {
+          "ar": "ليبيا",
+          "en": "Libya"
+        },
+        {
+          "ar": "السودان",
+          "en": "Sudan"
+        }
+      ],
+      "note": {
+        "ar": "سيناء هي الجزء الآسيوي من مصر.",
+        "en": "The Sinai Peninsula is Egypt's part in Asia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egypt",
+          "ev": [
+            "Egypt",
+            "northeast corner of Africa",
+            "southwest corner of Asia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-033",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة من دول دي ملهاش أي ساحل على البحر؟",
+        "en": "Which of these countries has no sea coast at all?"
+      },
+      "a": {
+        "ar": "إثيوبيا",
+        "en": "Ethiopia"
+      },
+      "x": [
+        {
+          "ar": "كينيا",
+          "en": "Kenya"
+        },
+        {
+          "ar": "الصومال",
+          "en": "Somalia"
+        },
+        {
+          "ar": "إريتريا",
+          "en": "Eritrea"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ethiopia",
+          "ev": [
+            "Ethiopia",
+            "landlocked country"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-034",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "قناة بنما بتوصل المحيط الأطلنطي بالمحيط الهادي.",
+        "en": "The Panama Canal connects the Atlantic and Pacific Oceans."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Panama Canal",
+          "ev": [
+            "Panama Canal",
+            "connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-035",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "خط الطول الصفر (غرينتش) بيعدّي في باريس.",
+        "en": "The prime meridian, zero degrees longitude, passes through Paris."
+      },
+      "a": false,
+      "note": {
+        "ar": "الخط ماشي في مرصد غرينتش الملكي.",
+        "en": "The line runs through the Royal Observatory at Greenwich."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Prime meridian",
+          "ev": [
+            "Greenwich",
+            "Royal Observatory"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Greenwich",
+          "ev": [
+            "giving its name to",
+            "Greenwich Mean Time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-036",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "القارة القطبية الجنوبية (أنتاركتيكا) بتتصنف صحرا.",
+        "en": "Antarctica is classed as a desert."
+      },
+      "a": true,
+      "note": {
+        "ar": "هي أكبر صحرا باردة في العالم.",
+        "en": "It is the world's largest cold desert."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Desert",
+          "ev": [
+            "Antarctica is the world's largest cold desert",
+            "98"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-037",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "قناة بنما اتفتحت للملاحة في أنهي سنة؟",
+        "en": "In what year did the Panama Canal open?"
+      },
+      "a": 1914,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Panama Canal",
+          "ev": [
+            "Panama Canal",
+            "inauguration on 15 August 1914"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-038",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "جبل فوجي في اليابان ارتفاعه كام متر؟",
+        "en": "How high is Mount Fuji in Japan, in metres?"
+      },
+      "a": 3776,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mount Fuji",
+          "ev": [
+            "Mount Fuji",
+            "3776",
+            "tall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-039",
+      "cat": "w-geo",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "محيط الكرة الأرضية عند خط الاستواء حوالي كام كيلومتر؟",
+        "en": "About how long is the Earth's circumference at the equator, in kilometres?"
+      },
+      "a": 40075,
+      "unit": {
+        "ar": "كم",
+        "en": "km"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Equator",
+          "ev": [
+            "circumference",
+            "40075",
+            "km"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-040",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المباني والمعالم دي من الأقدم للأحدث.",
+        "en": "Put these landmarks in order of completion, oldest first."
+      },
+      "items": [
+        {
+          "ar": "الكولوسيوم",
+          "en": "The Colosseum",
+          "v": "80 AD"
+        },
+        {
+          "ar": "برج إيفل",
+          "en": "The Eiffel Tower",
+          "v": "1889"
+        },
+        {
+          "ar": "إمباير ستيت",
+          "en": "The Empire State Building",
+          "v": "1931"
+        },
+        {
+          "ar": "برج خليفة",
+          "en": "The Burj Khalifa",
+          "v": "2010"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Colosseum",
+          "ev": [
+            "Colosseum",
+            "completed in AD 80"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Eiffel Tower",
+          "ev": [
+            "Eiffel Tower",
+            "completed in 1889"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Empire State Building",
+          "ev": [
+            "Empire State Building",
+            "opened thirteen and a half months afterward on May 1, 1931"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Burj Khalifa",
+          "ev": [
+            "Burj Khalifa",
+            "officially opened on 4 January 2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-041",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي مدينة من دول مش عاصمة دولة أفريقية؟",
+        "en": "Which of these cities is not the capital of an African country?"
+      },
+      "a": {
+        "ar": "ليما",
+        "en": "Lima"
+      },
+      "x": [
+        {
+          "ar": "نيروبي",
+          "en": "Nairobi"
+        },
+        {
+          "ar": "أكرا",
+          "en": "Accra"
+        },
+        {
+          "ar": "داكار",
+          "en": "Dakar"
+        }
+      ],
+      "why": {
+        "ar": "ليما عاصمة بيرو في أمريكا الجنوبية.",
+        "en": "Lima is the capital of Peru, in South America."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lima",
+          "ev": [
+            "Lima",
+            "capital and largest city of Peru"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nairobi",
+          "ev": [
+            "Nairobi",
+            "capital and largest city of Kenya"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Accra",
+          "ev": [
+            "Accra",
+            "capital and largest city of Ghana"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dakar",
+          "ev": [
+            "Dakar",
+            "capital and largest city of Senegal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-042",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي عاصمة من دول مش في آسيا؟",
+        "en": "Which of these capitals is not in Asia?"
+      },
+      "a": {
+        "ar": "لشبونة",
+        "en": "Lisbon"
+      },
+      "x": [
+        {
+          "ar": "سيول",
+          "en": "Seoul"
+        },
+        {
+          "ar": "طهران",
+          "en": "Tehran"
+        },
+        {
+          "ar": "جاكرتا",
+          "en": "Jakarta"
+        }
+      ],
+      "why": {
+        "ar": "لشبونة عاصمة البرتغال في أوروبا.",
+        "en": "Lisbon is the capital of Portugal, in Europe."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lisbon",
+          "ev": [
+            "Lisbon",
+            "most populous city of Portugal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Seoul",
+          "ev": [
+            "Seoul",
+            "capital and largest city of South Korea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tehran",
+          "ev": [
+            "chose Tehran as the capital of Iran in 1786",
+            "Tehran"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jakarta",
+          "ev": [
+            "Jakarta",
+            "became the capital of the unitary republic in 1950",
+            "Indonesian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-043",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد فيهم مش سلسلة جبال؟",
+        "en": "Which of these is not a mountain range?"
+      },
+      "a": {
+        "ar": "الصحرا الكبرى",
+        "en": "Sahara"
+      },
+      "x": [
+        {
+          "ar": "البرانس",
+          "en": "Pyrenees"
+        },
+        {
+          "ar": "الألب",
+          "en": "Alps"
+        },
+        {
+          "ar": "الأطلس",
+          "en": "Atlas"
+        }
+      ],
+      "why": {
+        "ar": "الصحرا الكبرى صحرا مش جبال.",
+        "en": "The Sahara is a desert, not a mountain range."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sahara",
+          "ev": [
+            "Sahara",
+            "is a desert spanning North Africa"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pyrenees",
+          "ev": [
+            "mountain range",
+            "Spanish Pyrenees and French Pyrenees"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alps",
+          "ev": [
+            "highest portion of the range",
+            "Alps"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Atlas Mountains",
+          "ev": [
+            "Atlas Mountains",
+            "mountain range in the Maghreb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-044",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي بحيرة فيهم مش من البحيرات العظمى في أمريكا الشمالية؟",
+        "en": "Which of these lakes is not one of the Great Lakes of North America?"
+      },
+      "a": {
+        "ar": "بحيرة تيتيكاكا",
+        "en": "Lake Titicaca"
+      },
+      "x": [
+        {
+          "ar": "بحيرة سوبيريور",
+          "en": "Lake Superior"
+        },
+        {
+          "ar": "بحيرة ميتشيجان",
+          "en": "Lake Michigan"
+        },
+        {
+          "ar": "بحيرة إيري",
+          "en": "Lake Erie"
+        }
+      ],
+      "why": {
+        "ar": "تيتيكاكا في أمريكا الجنوبية.",
+        "en": "Lake Titicaca is in South America."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Lakes",
+          "ev": [
+            "The five lakes are",
+            "Ontario"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lake Titicaca",
+          "ev": [
+            "Titicaca",
+            "largest lake in South America"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-045",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة من دول دي من دول البلطيق التلاتة؟",
+        "en": "Which of these is one of the three Baltic states?"
+      },
+      "a": {
+        "ar": "إستونيا",
+        "en": "Estonia"
+      },
+      "x": [
+        {
+          "ar": "النرويج",
+          "en": "Norway"
+        },
+        {
+          "ar": "المجر",
+          "en": "Hungary"
+        },
+        {
+          "ar": "أوكرانيا",
+          "en": "Ukraine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Baltic states",
+          "ev": [
+            "Baltic states",
+            "term encompassing Estonia, Latvia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Estonia",
+          "ev": [
+            "Estonia",
+            "Baltic region of Northern Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-046",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مدينة اتبنت على أكتر من 100 جزيرة صغيرة.",
+          "en": "I am a city built on more than a hundred small islands."
+        },
+        {
+          "ar": "مفيش فيّ عربيات، الناس بتتحرك بالقوارب.",
+          "en": "There are no cars in my old centre; people get around by boat."
+        },
+        {
+          "ar": "شارعي الرئيسي هو القناة الكبرى.",
+          "en": "My main street is the Grand Canal."
+        },
+        {
+          "ar": "الجندول هو رمزي المشهور.",
+          "en": "The gondola is my famous symbol."
+        }
+      ],
+      "a": {
+        "ar": "البندقية (فينيسيا)",
+        "en": "Venice"
+      },
+      "x": [
+        {
+          "ar": "أمستردام",
+          "en": "Amsterdam"
+        },
+        {
+          "ar": "بروج",
+          "en": "Bruges"
+        },
+        {
+          "ar": "ستوكهولم",
+          "en": "Stockholm"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Venice",
+          "ev": [
+            "118 islands",
+            "archipelago"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Venice",
+          "ev": [
+            "Grand Canal",
+            "classic Venetian boat is the gondola"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-047",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا دولة جزر في جنوب آسيا.",
+          "en": "I am an island nation in South Asia."
+        },
+        {
+          "ar": "أنا تقريباً الأقل ارتفاعاً على سطح البحر في العالم.",
+          "en": "I am the lowest-lying country in the world."
+        },
+        {
+          "ar": "عاصمتي اسمها ماليه.",
+          "en": "My capital is Malé."
+        },
+        {
+          "ar": "أنا مشهورة بالمنتجعات والشواطئ الفخمة.",
+          "en": "I am famous for luxury beach resorts."
+        }
+      ],
+      "a": {
+        "ar": "المالديف",
+        "en": "The Maldives"
+      },
+      "x": [
+        {
+          "ar": "سيشل",
+          "en": "Seychelles"
+        },
+        {
+          "ar": "موريشيوس",
+          "en": "Mauritius"
+        },
+        {
+          "ar": "سريلانكا",
+          "en": "Sri Lanka"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maldives",
+          "ev": [
+            "archipelagic country",
+            "South Asia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Maldives",
+          "ev": [
+            "Maldives is the lowest country",
+            "natural ground levels"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Maldives",
+          "ev": [
+            "Maldives",
+            "Malé is the capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-048",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «مثلث ___» اللي بيقولوا إن السفن والطيارات بتختفي فيه.",
+        "en": "Complete the name: the \"___ Triangle\", where ships and planes are said to vanish."
+      },
+      "a": {
+        "ar": "برمودا",
+        "en": "Bermuda"
+      },
+      "x": [
+        {
+          "ar": "الأطلنطي",
+          "en": "Atlantic"
+        },
+        {
+          "ar": "هاواي",
+          "en": "Hawaii"
+        },
+        {
+          "ar": "الكاريبي",
+          "en": "Caribbean"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bermuda Triangle",
+          "ev": [
+            "vertices as Miami, San Juan",
+            "Bermuda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-049",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الرأس الشهير في جنوب أفريقيا: Cape of Good ___",
+        "en": "Complete the name of the famous South African cape: Cape of Good ___"
+      },
+      "a": {
+        "ar": "هوب (الأمل)",
+        "en": "Hope"
+      },
+      "x": [
+        {
+          "ar": "لاك (الحظ)",
+          "en": "Luck"
+        },
+        {
+          "ar": "فيث (الإيمان)",
+          "en": "Faith"
+        },
+        {
+          "ar": "هوم (البيت)",
+          "en": "Home"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cape of Good Hope",
+          "ev": [
+            "Cape of Good Hope",
+            "rocky headland",
+            "Cape Peninsula in South Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-050",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الأكروبوليس الشهير موجود في أنهي مدينة؟",
+        "en": "In which city is the famous Acropolis?"
+      },
+      "a": {
+        "ar": "أثينا",
+        "en": "Athens"
+      },
+      "x": [
+        {
+          "ar": "سالونيك",
+          "en": "Thessaloniki"
+        },
+        {
+          "ar": "إسطنبول",
+          "en": "Istanbul"
+        },
+        {
+          "ar": "القاهرة",
+          "en": "Cairo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Acropolis of Athens",
+          "ev": [
+            "ancient citadel located on a rocky outcrop",
+            "above the city of Athens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-051",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ساعة بيج بن الشهيرة في أنهي مدينة؟",
+        "en": "In which city is the famous Big Ben clock tower?"
+      },
+      "a": {
+        "ar": "لندن",
+        "en": "London"
+      },
+      "x": [
+        {
+          "ar": "مانشستر",
+          "en": "Manchester"
+        },
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "دبلن",
+          "en": "Dublin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Big Ben",
+          "ev": [
+            "Big Ben",
+            "clock tower",
+            "Palace of Westminster in London"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-052",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي محيط اتسمّى على اسم دولة آسيوية؟",
+        "en": "Which ocean is named after an Asian country?"
+      },
+      "a": {
+        "ar": "المحيط الهندي",
+        "en": "The Indian Ocean"
+      },
+      "x": [
+        {
+          "ar": "المحيط الأطلنطي",
+          "en": "The Atlantic Ocean"
+        },
+        {
+          "ar": "المحيط الهادي",
+          "en": "The Pacific Ocean"
+        },
+        {
+          "ar": "المحيط المتجمد الشمالي",
+          "en": "The Arctic Ocean"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Indian Ocean",
+          "ev": [
+            "The Indian Ocean is named after India",
+            "projects into it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-053",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نهر بيعدّي في بغداد؟",
+        "en": "Which river flows through Baghdad?"
+      },
+      "a": {
+        "ar": "نهر دجلة",
+        "en": "The Tigris"
+      },
+      "x": [
+        {
+          "ar": "نهر العاصي",
+          "en": "The Orontes"
+        },
+        {
+          "ar": "نهر السند",
+          "en": "The Indus"
+        },
+        {
+          "ar": "نهر الميكونغ",
+          "en": "The Mekong"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Baghdad",
+          "ev": [
+            "Baghdad",
+            "banks of the Tigris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-054",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مومباي هي عاصمة الهند.",
+        "en": "Mumbai is the capital of India."
+      },
+      "a": false,
+      "note": {
+        "ar": "العاصمة هي نيودلهي، ومومباي عاصمتها المالية.",
+        "en": "The capital is New Delhi; Mumbai is the financial capital."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "New Delhi",
+          "ev": [
+            "New Delhi",
+            "is the capital",
+            "India"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mumbai",
+          "ev": [
+            "financial capital of India",
+            "Maharashtra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-056",
+      "cat": "w-geo",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة فيتنام؟",
+        "en": "What is the capital of Vietnam?"
+      },
+      "a": {
+        "ar": "هانوي",
+        "en": "Hanoi"
+      },
+      "x": [
+        {
+          "ar": "هو تشي مينه",
+          "en": "Ho Chi Minh City"
+        },
+        {
+          "ar": "دا نانج",
+          "en": "Da Nang"
+        },
+        {
+          "ar": "هوي",
+          "en": "Huế"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hanoi",
+          "ev": [
+            "Hanoi",
+            "is the capital and second-most populous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-057",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي دولة في أمريكا الجنوبية اسمها معناه «خط الاستواء» بالإسباني؟",
+        "en": "Which South American country's name means \"the equator\" in Spanish?"
+      },
+      "a": {
+        "ar": "الإكوادور",
+        "en": "Ecuador"
+      },
+      "x": [
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        },
+        {
+          "ar": "بيرو",
+          "en": "Peru"
+        },
+        {
+          "ar": "بوليفيا",
+          "en": "Bolivia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ecuador",
+          "ev": [
+            "Ecuador",
+            "The country's name means literally \"Equator\" in the Spanish language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-058",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه عاصمة اليابان؟",
+        "en": "What is the capital of Japan?"
+      },
+      "a": {
+        "ar": "طوكيو",
+        "en": "Tokyo"
+      },
+      "x": [
+        {
+          "ar": "كيوتو",
+          "en": "Kyoto"
+        },
+        {
+          "ar": "أوساكا",
+          "en": "Osaka"
+        },
+        {
+          "ar": "يوكوهاما",
+          "en": "Yokohama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tokyo",
+          "ev": [
+            "Tokyo Metropolis",
+            "most populous city of Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-geo-2-059",
+      "cat": "w-geo",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحد فيهم مش محيط؟",
+        "en": "Which of these is not an ocean?"
+      },
+      "a": {
+        "ar": "البحر المتوسط",
+        "en": "The Mediterranean Sea"
+      },
+      "x": [
+        {
+          "ar": "المحيط الأطلنطي",
+          "en": "The Atlantic Ocean"
+        },
+        {
+          "ar": "المحيط الهادي",
+          "en": "The Pacific Ocean"
+        },
+        {
+          "ar": "المحيط المتجمد الشمالي",
+          "en": "The Arctic Ocean"
+        }
+      ],
+      "why": {
+        "ar": "البحر المتوسط بحر مش محيط.",
+        "en": "The Mediterranean is a sea, not an ocean."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mediterranean Sea",
+          "ev": [
+            "Mediterranean Sea",
+            "intercontinental sea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Atlantic Ocean",
+          "ev": [
+            "Atlantic Ocean is the second",
+            "Earth's surface"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pacific Ocean",
+          "ev": [
+            "Pacific Ocean is the largest and deepest",
+            "Earth"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Arctic Ocean",
+          "ev": [
+            "Arctic Ocean is the smallest and shallowest",
+            "coldest"
+          ]
+        }
+      ]
+    }
+  ]
+}

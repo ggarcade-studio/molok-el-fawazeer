@@ -1,0 +1,884 @@
+{
+  "pack": "a-film-3",
+  "about": "Modern Egyptian cinema since 2010: Welad Rizk, El Mamar, the Marwan Hamed and Ahmed Mourad films, Ahmed Helmy comedies, Hoorob Edterari, and the El Gouna and Cannes festivals.",
+  "questions": [
+    {
+      "id": "a-film-3-001",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج فيلم «ولاد رزق» سنة 2015؟",
+        "en": "Who directed the 2015 film \"Welad Rizk\" (Sons of Rizk)?"
+      },
+      "a": {
+        "ar": "طارق العريان",
+        "en": "Tarek El Eryan"
+      },
+      "x": [
+        {
+          "ar": "مروان حامد",
+          "en": "Marwan Hamed"
+        },
+        {
+          "ar": "بيتر ميمي",
+          "en": "Peter Mimi"
+        },
+        {
+          "ar": "محمد دياب",
+          "en": "Mohamed Diab"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق (فيلم)",
+          "ev": [
+            "ولاد رزق",
+            "من اخراج طارق العريان",
+            "احمد عز"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-004",
+      "cat": "a-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم «ولاد رزق» مأخوذ من فيلم أمريكي اسمه «المشتبه بهم المعتادون».",
+        "en": "The film \"Welad Rizk\" is adapted from the American film \"The Usual Suspects\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق (فيلم)",
+          "ev": [
+            "ماخوذه من الفيلم الامريكي المشتبه بهم المعتادون",
+            "1995"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-005",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أخرج فيلم «الممر»؟",
+        "en": "Who directed the film \"El Mamar\" (The Passage)?"
+      },
+      "a": {
+        "ar": "شريف عرفة",
+        "en": "Sherif Arafa"
+      },
+      "x": [
+        {
+          "ar": "طارق العريان",
+          "en": "Tarek El Eryan"
+        },
+        {
+          "ar": "مروان حامد",
+          "en": "Marwan Hamed"
+        },
+        {
+          "ar": "أحمد خالد موسى",
+          "en": "Ahmed Khaled Moussa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الممر (فيلم)",
+          "ev": [
+            "الممر هو فيلم",
+            "اخراج وتاليف شريف عرفه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-006",
+      "cat": "a-film",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأفلام دي حسب سنة نزولها، من الأقدم للأحدث.",
+        "en": "Put these films in order of release year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "بلبل حيران",
+          "en": "Bolbol Hayran",
+          "v": "2010"
+        },
+        {
+          "ar": "ولاد رزق",
+          "en": "Welad Rizk",
+          "v": "2015"
+        },
+        {
+          "ar": "الممر",
+          "en": "El Mamar",
+          "v": "2019"
+        },
+        {
+          "ar": "ولاد رزق 3",
+          "en": "Welad Rizk 3",
+          "v": "2024"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "بلبل حيران (فيلم)",
+          "ev": [
+            "بلبل حيران",
+            "فيلم من انتاج 2010"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق (فيلم)",
+          "ev": [
+            "ولاد رزق",
+            "16 يوليو عام 2015"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الممر (فيلم)",
+          "ev": [
+            "الممر هو فيلم",
+            "من انتاج سنه 2019"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق 3 (فيلم)",
+          "ev": [
+            "ولاد رزق 3",
+            "12 يونيو 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-019",
+      "cat": "a-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي لعب بطولة فيلم «عبده موتة»؟",
+        "en": "Who plays the title character in the film \"Abdo Mouta\"?"
+      },
+      "a": {
+        "ar": "محمد رمضان",
+        "en": "Mohamed Ramadan"
+      },
+      "x": [
+        {
+          "ar": "أحمد السقا",
+          "en": "Ahmed El-Sakka"
+        },
+        {
+          "ar": "أحمد عز",
+          "en": "Ahmed Ezz"
+        },
+        {
+          "ar": "أمير كرارة",
+          "en": "Amir Karara"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "عبده موتة (فيلم)",
+          "ev": [
+            "عبده موته",
+            "البلطجي عبده",
+            "محمد رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-021",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم «الفيل الأزرق 2» أخرجه نفس مخرج الأول. مين هو؟",
+        "en": "The sequel \"The Blue Elephant 2\" has the same director as the first film. Who is he?"
+      },
+      "a": {
+        "ar": "مروان حامد",
+        "en": "Marwan Hamed"
+      },
+      "x": [
+        {
+          "ar": "شريف عرفة",
+          "en": "Sherif Arafa"
+        },
+        {
+          "ar": "طارق العريان",
+          "en": "Tarek El Eryan"
+        },
+        {
+          "ar": "خالد مرعي",
+          "en": "Khaled Marei"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Blue Elephant 2",
+          "ev": [
+            "directed by Marwan Hamed",
+            "sequel to the 2014"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-026",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «هيبتا» اللي في اسم الفيلم كلمة يونانية معناها إيه؟",
+        "en": "\"Hepta\", in the film's title, is a Greek word. What does it mean?"
+      },
+      "a": {
+        "ar": "سبعة",
+        "en": "Seven"
+      },
+      "x": [
+        {
+          "ar": "ستة",
+          "en": "Six"
+        },
+        {
+          "ar": "تلاتة",
+          "en": "Three"
+        },
+        {
+          "ar": "عشرة",
+          "en": "Ten"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "هيبتا (فيلم)",
+          "ev": [
+            "كلمه هيبتا",
+            "يونانيه تعني سبعه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-031",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فيلم «كيرة والجن» مأخوذ من أنهي رواية لأحمد مراد؟",
+        "en": "\"Kira & El Gin\" is based on which Ahmed Mourad novel?"
+      },
+      "a": {
+        "ar": "1919",
+        "en": "1919"
+      },
+      "x": [
+        {
+          "ar": "فيرتيجو",
+          "en": "Vertigo"
+        },
+        {
+          "ar": "تراب الماس",
+          "en": "Torab El Mas"
+        },
+        {
+          "ar": "الفيل الأزرق",
+          "en": "The Blue Elephant"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "كيرة والجن",
+          "ev": [
+            "الفيلم ماخوذ عن 1919",
+            "للكاتب احمد مراد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-033",
+      "cat": "a-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بيشارك كريم عبد العزيز البطولة في فيلم «كيرة والجن»؟",
+        "en": "Which star leads \"Kira & El Gin\" alongside Karim Abdel Aziz?"
+      },
+      "a": {
+        "ar": "أحمد عز",
+        "en": "Ahmed Ezz"
+      },
+      "x": [
+        {
+          "ar": "أحمد السقا",
+          "en": "Ahmed El-Sakka"
+        },
+        {
+          "ar": "أحمد حلمي",
+          "en": "Ahmed Helmy"
+        },
+        {
+          "ar": "أمير كرارة",
+          "en": "Amir Karara"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "كيرة والجن",
+          "ev": [
+            "كريم عبد العزيز و احمد عز",
+            "هند صبري"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-035",
+      "cat": "a-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "تلات أفلام أخرجها مروان حامد، وفيلم واحد أخرجه حد تاني. مين هو؟",
+        "en": "Marwan Hamed directed three of these films. Which one was directed by someone else?"
+      },
+      "a": {
+        "ar": "هيبتا",
+        "en": "Hepta"
+      },
+      "x": [
+        {
+          "ar": "الفيل الأزرق",
+          "en": "The Blue Elephant"
+        },
+        {
+          "ar": "الأصليين",
+          "en": "Al Asliyeen"
+        },
+        {
+          "ar": "تراب الماس",
+          "en": "Torab El Mas"
+        }
+      ],
+      "why": {
+        "ar": "«هيبتا» من إخراج هادي الباجوري.",
+        "en": "\"Hepta\" was directed by Hady El Bagoury."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "هيبتا (فيلم)",
+          "ev": [
+            "هيبتا هو فيلم",
+            "اخراج هادي الباجوري"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الفيل الأزرق (فيلم)",
+          "ev": [
+            "من اخراج مروان حامد",
+            "احمد مراد"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الأصليين (فيلم)",
+          "ev": [
+            "من اخراج مروان حامد",
+            "احمد مراد"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "تراب الماس (فيلم)",
+          "ev": [
+            "من اخراج مروان حامد",
+            "احمد مراد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-036",
+      "cat": "a-film",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "تلات أفلام بطلها أحمد عز، وفيلم واحد بطله حد تاني. مين هو؟",
+        "en": "Ahmed Ezz stars in three of these films. Which one stars someone else?"
+      },
+      "a": {
+        "ar": "هروب اضطراري",
+        "en": "Hoorob Edterari"
+      },
+      "x": [
+        {
+          "ar": "ولاد رزق",
+          "en": "Welad Rizk"
+        },
+        {
+          "ar": "ولاد رزق 2",
+          "en": "Welad Rizk 2"
+        },
+        {
+          "ar": "الممر",
+          "en": "El Mamar"
+        }
+      ],
+      "why": {
+        "ar": "«هروب اضطراري» بطولة أحمد السقا وأمير كرارة.",
+        "en": "\"Hoorob Edterari\" stars Ahmed El-Sakka and Amir Karara."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "هروب اضطراري (فيلم)",
+          "ev": [
+            "هروب اضطراري هو فلم",
+            "احمد السقا امير كراره"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق (فيلم)",
+          "ev": [
+            "ولاد رزق",
+            "الفيلم من بطوله احمد عز"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "ولاد رزق 2 (فيلم)",
+          "ev": [
+            "ولاد رزق 2",
+            "ومن بطوله احمد عز"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الممر (فيلم)",
+          "ev": [
+            "الممر هو فيلم",
+            "ومن بطوله احمد عز"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-038",
+      "cat": "a-film",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت يوم 18 نوفمبر سنة 1969.",
+          "en": "I was born on 18 November 1969."
+        },
+        {
+          "ar": "بدأت في التلفزيون بإخراج برنامج الأطفال «لعب عيال».",
+          "en": "I started in TV directing the children's show \"Lo'b Ayal\"."
+        },
+        {
+          "ar": "دخلت السينما بأفلام «الناظر» و«سهر الليالي»، وبعدها «عبود على الحدود» سنة 1999.",
+          "en": "I entered cinema with \"El Nazer\" and \"Sahar El Layali\", then \"Aboud Ala El Hodoud\" in 1999."
+        },
+        {
+          "ar": "من أفلامي «عسل إسود» و«بلبل حيران».",
+          "en": "My films include \"Asal Eswed\" and \"Bolbol Hayran\"."
+        }
+      ],
+      "a": {
+        "ar": "أحمد حلمي",
+        "en": "Ahmed Helmy"
+      },
+      "x": [
+        {
+          "ar": "أحمد مكي",
+          "en": "Ahmed Mekky"
+        },
+        {
+          "ar": "محمد هنيدي",
+          "en": "Mohamed Henedy"
+        },
+        {
+          "ar": "كريم عبد العزيز",
+          "en": "Karim Abdel Aziz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أحمد حلمي",
+          "ev": [
+            "18 نوفمبر 1969",
+            "ممثل"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "أحمد حلمي",
+          "ev": [
+            "كانت بدايته في التلفزيون",
+            "برنامج لعب عيال"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "أحمد حلمي",
+          "ev": [
+            "عبود علي الحدود 1999",
+            "شريف عرفه"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "بلبل حيران (فيلم)",
+          "ev": [
+            "ثالث عمل سينمايي يجمع بين احمد حلمي",
+            "عسل اسود"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-041",
+      "cat": "a-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كريم عبد العزيز ظهر لأول مرة وهو طفل في أنهي فيلم من بطولة عادل إمام وسعاد حسني؟",
+        "en": "Karim Abdel Aziz first appeared as a child in which film starring Adel Emam and Soad Hosny?"
+      },
+      "a": {
+        "ar": "المشبوه",
+        "en": "El Mashbouh"
+      },
+      "x": [
+        {
+          "ar": "الإرهاب والكباب",
+          "en": "El Irhab wal Kabab"
+        },
+        {
+          "ar": "الأفوكاتو",
+          "en": "El Avocato"
+        },
+        {
+          "ar": "خلي بالك من زوزو",
+          "en": "Khalli Balak min Zouzou"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "كريم عبد العزيز",
+          "ev": [
+            "اول عمل سينمايي له وهو طفل في فلم المشبوه",
+            "عادل امام",
+            "سعاد حسني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-042",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كريم عبد العزيز من عيلة فنية. مين أبوه المخرج؟",
+        "en": "Karim Abdel Aziz comes from a film family. Which director is his father?"
+      },
+      "a": {
+        "ar": "محمد عبد العزيز",
+        "en": "Mohamed Abdel Aziz"
+      },
+      "x": [
+        {
+          "ar": "حسين كمال",
+          "en": "Hussein Kamal"
+        },
+        {
+          "ar": "عاطف الطيب",
+          "en": "Atef El Tayeb"
+        },
+        {
+          "ar": "سمير سيف",
+          "en": "Samir Seif"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "كريم عبد العزيز",
+          "ev": [
+            "والده هو المخرج محمد عبد العزيز",
+            "عمر عبد العزيز"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-043",
+      "cat": "a-film",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أحمد السقا اتولد يوم 29 فبراير، يعني في سنة كبيسة.",
+        "en": "Ahmed El-Sakka was born on 29 February, a leap day."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أحمد السقا",
+          "ev": [
+            "29 فبراير 1968",
+            "ممثل مصر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-044",
+      "cat": "a-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد عز ظهر لأول مرة في كليب لأنهي مغنية؟",
+        "en": "Ahmed Ezz first appeared in a music video for which singer?"
+      },
+      "a": {
+        "ar": "أصالة",
+        "en": "Assala"
+      },
+      "x": [
+        {
+          "ar": "شيرين",
+          "en": "Sherine"
+        },
+        {
+          "ar": "نانسي عجرم",
+          "en": "Nancy Ajram"
+        },
+        {
+          "ar": "إليسا",
+          "en": "Elissa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أحمد عز (ممثل)",
+          "ev": [
+            "ظهر لاول مره مع المغنيه اصاله",
+            "لما جت عينك في عيني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-045",
+      "cat": "a-film",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "دنيا سمير غانم بدأت أدوار البطولة بعد ما قدّمها كوميديان في فيلم «يا أنا يا خالتي» سنة 2005. مين هو؟",
+        "en": "Donia Samir Ghanem moved into leading roles after a comedy star introduced her in the 2005 film \"Ya Ana Ya Khalty\". Who?"
+      },
+      "a": {
+        "ar": "محمد هنيدي",
+        "en": "Mohamed Henedy"
+      },
+      "x": [
+        {
+          "ar": "أحمد حلمي",
+          "en": "Ahmed Helmy"
+        },
+        {
+          "ar": "أحمد مكي",
+          "en": "Ahmed Mekky"
+        },
+        {
+          "ar": "محمد سعد",
+          "en": "Mohamed Saad"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "دنيا سمير غانم",
+          "ev": [
+            "محمد هنيدي",
+            "يا انا يا خالتي",
+            "صدر عام 2005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-046",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين رجل الأعمال اللي شارك في تأسيس مهرجان الجونة السينمائي سنة 2017؟",
+        "en": "Which businessman co-founded the El Gouna Film Festival in 2017?"
+      },
+      "a": {
+        "ar": "نجيب ساويرس",
+        "en": "Naguib Sawiris"
+      },
+      "x": [
+        {
+          "ar": "حسن علام",
+          "en": "Hassan Allam"
+        },
+        {
+          "ar": "أحمد بهجت",
+          "en": "Ahmed Bahgat"
+        },
+        {
+          "ar": "محمد السويدي",
+          "en": "Mohamed El-Sewedy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "El Gouna Film Festival",
+          "ev": [
+            "co-founded in 2017 by Egyptian telecom billionaire",
+            "Naguib Sawiris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-048",
+      "cat": "a-film",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مهرجان الجونة السينمائي بيتعمل كل سنة في مدينة الإسكندرية.",
+        "en": "The El Gouna Film Festival is held every year in the city of Alexandria."
+      },
+      "a": false,
+      "note": {
+        "ar": "المهرجان بيتعمل في الجونة، المنتجع على البحر الأحمر.",
+        "en": "It is held in El Gouna, a Red Sea resort."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "El Gouna Film Festival",
+          "ev": [
+            "annual film festival held in the Red Sea resort city of El Gouna",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-049",
+      "cat": "a-film",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيلم مصري من إخراج أبو بكر شوقي اتنافس على السعفة الذهبية في كان سنة 2018؟",
+        "en": "Which Egyptian film by Abu Bakr Shawky competed for the Palme d'Or at Cannes in 2018?"
+      },
+      "a": {
+        "ar": "يوم الدين",
+        "en": "Yomeddine"
+      },
+      "x": [
+        {
+          "ar": "ريش",
+          "en": "Feathers"
+        },
+        {
+          "ar": "اشتباك",
+          "en": "Clash"
+        },
+        {
+          "ar": "شيخ جاكسون",
+          "en": "Sheikh Jackson"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yomeddine",
+          "ev": [
+            "Yomeddine",
+            "directed by Abu Bakr Shawky",
+            "main competition of the 2018 Cannes Film Festival"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-film-3-052",
+      "cat": "a-film",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطل فيلم «الفيل الأزرق»؟",
+        "en": "Who stars in the film \"The Blue Elephant\"?"
+      },
+      "a": {
+        "ar": "كريم عبد العزيز",
+        "en": "Karim Abdel Aziz"
+      },
+      "x": [
+        {
+          "ar": "أحمد حلمي",
+          "en": "Ahmed Helmy"
+        },
+        {
+          "ar": "أحمد السقا",
+          "en": "Ahmed El-Sakka"
+        },
+        {
+          "ar": "محمد رمضان",
+          "en": "Mohamed Ramadan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الفيل الأزرق (فيلم)",
+          "ev": [
+            "الفيل الازرق هو فلم اثاره",
+            "ومن بطوله كريم عبد العزيز"
+          ]
+        }
+      ]
+    }
+  ]
+}
