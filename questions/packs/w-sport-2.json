@@ -1,0 +1,1902 @@
+{
+  "pack": "w-sport-2",
+  "about": "Modern sport beyond football: Formula 1, the NBA, tennis, the 2020 and 2024 Olympics, athletics, boxing, MMA, squash and handball.",
+  "questions": [
+    {
+      "id": "w-sport-2-001",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "لويس هاميلتون كسب أول بطولة عالم ليه سنة 2008 مع أنهي فريق؟",
+        "en": "Lewis Hamilton won his first F1 title in 2008 driving for which team?"
+      },
+      "a": {
+        "ar": "مكلارين",
+        "en": "McLaren"
+      },
+      "x": [
+        {
+          "ar": "مرسيدس",
+          "en": "Mercedes"
+        },
+        {
+          "ar": "فيراري",
+          "en": "Ferrari"
+        },
+        {
+          "ar": "ريد بول",
+          "en": "Red Bull"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2008 Formula One World Championship",
+          "ev": [
+            "Lewis Hamilton won the first of his seven world championship titles in 2008",
+            "in his second year of F1 participation"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2008 Formula One World Championship",
+          "ev": [
+            "most recent World Drivers' Championship win by the driver of a McLaren",
+            "2008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-002",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سيباستيان فيتل كسب 4 بطولات عالم ورا بعض من 2010 لـ 2013 مع أنهي فريق؟",
+        "en": "Sebastian Vettel won four straight world titles from 2010 to 2013 with which team?"
+      },
+      "a": {
+        "ar": "ريد بول",
+        "en": "Red Bull"
+      },
+      "x": [
+        {
+          "ar": "فيراري",
+          "en": "Ferrari"
+        },
+        {
+          "ar": "مكلارين",
+          "en": "McLaren"
+        },
+        {
+          "ar": "مرسيدس",
+          "en": "Mercedes"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sebastian Vettel",
+          "ev": [
+            "Vettel won four Formula One World Drivers' Championship titles",
+            "with Red Bull Racing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-003",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فريق كسب بطولة الصانعين في الفورمولا 1 كل سنة من 2014 لـ 2021؟",
+        "en": "Which team won the F1 Constructors' Championship every year from 2014 to 2021?"
+      },
+      "a": {
+        "ar": "مرسيدس",
+        "en": "Mercedes"
+      },
+      "x": [
+        {
+          "ar": "ريد بول",
+          "en": "Red Bull"
+        },
+        {
+          "ar": "فيراري",
+          "en": "Ferrari"
+        },
+        {
+          "ar": "مكلارين",
+          "en": "McLaren"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mercedes-Benz in Formula One",
+          "ev": [
+            "Mercedes",
+            "eight consecutive constructors titles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-004",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين السواق الألماني اللي كسب بطولة 2016 واعتزل بعدها بكام يوم؟",
+        "en": "Which German driver won the 2016 F1 title and retired days later?"
+      },
+      "a": {
+        "ar": "نيكو روزبرج",
+        "en": "Nico Rosberg"
+      },
+      "x": [
+        {
+          "ar": "سيباستيان فيتل",
+          "en": "Sebastian Vettel"
+        },
+        {
+          "ar": "نيكو هولكنبرج",
+          "en": "Nico Hülkenberg"
+        },
+        {
+          "ar": "ميكائيل شوماخر",
+          "en": "Michael Schumacher"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nico Rosberg",
+          "ev": [
+            "Rosberg",
+            "announced his retirement from motor racing",
+            "five days after clinching the title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-005",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ميكائيل شوماخر كسب بطولة العالم في الفورمولا 1 كام مرة؟",
+        "en": "How many Formula 1 world championships did Michael Schumacher win?"
+      },
+      "a": {
+        "ar": "7 مرات",
+        "en": "Seven"
+      },
+      "x": [
+        {
+          "ar": "5 مرات",
+          "en": "Five"
+        },
+        {
+          "ar": "6 مرات",
+          "en": "Six"
+        },
+        {
+          "ar": "9 مرات",
+          "en": "Nine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Schumacher",
+          "ev": [
+            "seven",
+            "World Drivers' Championship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-006",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مايكل جوردان كسب مع شيكاجو بولز بطولة الـ NBA كام مرة؟",
+        "en": "How many NBA championships did Michael Jordan win with the Chicago Bulls?"
+      },
+      "a": {
+        "ar": "6 مرات",
+        "en": "Six"
+      },
+      "x": [
+        {
+          "ar": "3 مرات",
+          "en": "Three"
+        },
+        {
+          "ar": "4 مرات",
+          "en": "Four"
+        },
+        {
+          "ar": "8 مرات",
+          "en": "Eight"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Jordan",
+          "ev": [
+            "six",
+            "NBA championships",
+            "Chicago Bulls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-007",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2016 ليبرون جيمس قاد أنهي فريق للقب الـ NBA بعد ما كان متأخر 3-1 قدام جولدن ستيت؟",
+        "en": "In 2016 LeBron James led which team to the NBA title after trailing the Warriors 3-1?"
+      },
+      "a": {
+        "ar": "كليفلاند كافالييرز",
+        "en": "Cleveland Cavaliers"
+      },
+      "x": [
+        {
+          "ar": "ميامي هيت",
+          "en": "Miami Heat"
+        },
+        {
+          "ar": "لوس أنجلوس ليكرز",
+          "en": "Los Angeles Lakers"
+        },
+        {
+          "ar": "بوسطن سلتيكس",
+          "en": "Boston Celtics"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2016 NBA Finals",
+          "ev": [
+            "the Warriors won three of the first four games and led 3–1",
+            "Cavaliers",
+            "bounced back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-009",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2019 أنهي فريق بقى أول فريق من برّه أمريكا يكسب بطولة الـ NBA؟",
+        "en": "In 2019, which team became the first from outside the United States to win the NBA title?"
+      },
+      "a": {
+        "ar": "تورونتو رابتورز",
+        "en": "Toronto Raptors"
+      },
+      "x": [
+        {
+          "ar": "ميامي هيت",
+          "en": "Miami Heat"
+        },
+        {
+          "ar": "يوتا جاز",
+          "en": "Utah Jazz"
+        },
+        {
+          "ar": "دنفر ناجتس",
+          "en": "Denver Nuggets"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2019 NBA Finals",
+          "ev": [
+            "Toronto Raptors defeated",
+            "first NBA team based outside the United States"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-010",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فريق كسب أول بطولة NBA في تاريخه سنة 2023؟",
+        "en": "Which team won the first NBA championship in its history in 2023?"
+      },
+      "a": {
+        "ar": "دنفر ناجتس",
+        "en": "Denver Nuggets"
+      },
+      "x": [
+        {
+          "ar": "ميامي هيت",
+          "en": "Miami Heat"
+        },
+        {
+          "ar": "بوسطن سلتيكس",
+          "en": "Boston Celtics"
+        },
+        {
+          "ar": "فينيكس صنز",
+          "en": "Phoenix Suns"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2023 NBA Finals",
+          "ev": [
+            "Denver Nuggets defeated",
+            "winning their first championship in franchise history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-011",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "كوبي براينت سجّل كام نقطة في ماتش واحد ضد تورونتو رابتورز سنة 2006؟",
+        "en": "How many points did Kobe Bryant score in a single game against the Toronto Raptors in 2006?"
+      },
+      "a": 81,
+      "unit": {
+        "ar": "نقطة",
+        "en": "points"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kobe Bryant",
+          "ev": [
+            "on January 22, 2006",
+            "81 points",
+            "Toronto Raptors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-012",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللاعب الإسباني اللي كسب بطولة أمريكا المفتوحة 2022 وده كان أول جراند سلام ليه؟",
+        "en": "Which Spaniard won the 2022 US Open, his first Grand Slam title?"
+      },
+      "a": {
+        "ar": "كارلوس ألكاراز",
+        "en": "Carlos Alcaraz"
+      },
+      "x": [
+        {
+          "ar": "رافائيل نادال",
+          "en": "Rafael Nadal"
+        },
+        {
+          "ar": "دانييل ميدفيديف",
+          "en": "Daniil Medvedev"
+        },
+        {
+          "ar": "كاسبر رود",
+          "en": "Casper Ruud"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 US Open – Men's singles",
+          "ev": [
+            "Carlos Alcaraz defeated Casper Ruud in the final",
+            "his first Grand Slam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-013",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أندي موراي بقى سنة 2013 أول بريطاني يكسب أنهي بطولة من 1936؟",
+        "en": "In 2013 Andy Murray became the first British man since 1936 to win which tournament?"
+      },
+      "a": {
+        "ar": "ويمبلدون",
+        "en": "Wimbledon"
+      },
+      "x": [
+        {
+          "ar": "الأستراليا المفتوحة",
+          "en": "Australian Open"
+        },
+        {
+          "ar": "رولان جاروس",
+          "en": "French Open"
+        },
+        {
+          "ar": "دورة إنديان ويلز",
+          "en": "Indian Wells"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Andy Murray",
+          "ev": [
+            "2013",
+            "Wimbledon",
+            "1936"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-014",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "نوفاك ديوكوفيتش كسب لقبه الـ 24 في الجراند سلام سنة 2023 في أنهي بطولة؟",
+        "en": "At which tournament did Novak Djokovic win his 24th Grand Slam singles title in 2023?"
+      },
+      "a": {
+        "ar": "أمريكا المفتوحة",
+        "en": "US Open"
+      },
+      "x": [
+        {
+          "ar": "ويمبلدون",
+          "en": "Wimbledon"
+        },
+        {
+          "ar": "الأستراليا المفتوحة",
+          "en": "Australian Open"
+        },
+        {
+          "ar": "رولان جاروس",
+          "en": "French Open"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2023 US Open – Men's singles",
+          "ev": [
+            "2023 US Open",
+            "24th",
+            "Novak Djokovic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-015",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "رافائيل نادال كسب نهائي أستراليا المفتوحة 2022 قدام مين؟",
+        "en": "Whom did Rafael Nadal beat in the 2022 Australian Open final?"
+      },
+      "a": {
+        "ar": "دانييل ميدفيديف",
+        "en": "Daniil Medvedev"
+      },
+      "x": [
+        {
+          "ar": "ألكسندر زفيريف",
+          "en": "Alexander Zverev"
+        },
+        {
+          "ar": "ستيفانوس تسيتسيباس",
+          "en": "Stefanos Tsitsipas"
+        },
+        {
+          "ar": "ماتيو بيريتيني",
+          "en": "Matteo Berrettini"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 Australian Open – Men's singles",
+          "ev": [
+            "Rafael Nadal defeated Daniil Medvedev",
+            "2022 Australian Open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-016",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2022 أنس جابر وصلت لنهائيين جراند سلام ورا بعض. أنهي بطولة كانت الأولى؟",
+        "en": "In 2022 Ons Jabeur reached two Grand Slam finals in a row. Which came first?"
+      },
+      "a": {
+        "ar": "ويمبلدون",
+        "en": "Wimbledon"
+      },
+      "x": [
+        {
+          "ar": "أمريكا المفتوحة",
+          "en": "US Open"
+        },
+        {
+          "ar": "رولان جاروس",
+          "en": "French Open"
+        },
+        {
+          "ar": "الأستراليا المفتوحة",
+          "en": "Australian Open"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ons Jabeur",
+          "ev": [
+            "two successive major finals at 2022 Wimbledon",
+            "and the 2022 US Open"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ons Jabeur",
+          "ev": [
+            "first African and Arab woman to contest a major final",
+            "singles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-017",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللاعبة البريطانية اللي كسبت أمريكا المفتوحة 2021 وهي جاية من التصفيات؟",
+        "en": "Which British player won the 2021 US Open after coming through qualifying?"
+      },
+      "a": {
+        "ar": "إيما رادوكانو",
+        "en": "Emma Raducanu"
+      },
+      "x": [
+        {
+          "ar": "ليلاه فرنانديز",
+          "en": "Leylah Fernandez"
+        },
+        {
+          "ar": "ناعومي أوساكا",
+          "en": "Naomi Osaka"
+        },
+        {
+          "ar": "سيرينا ويليامز",
+          "en": "Serena Williams"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Emma Raducanu",
+          "ev": [
+            "Raducanu",
+            "became the first qualifier",
+            "win a singles major title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-018",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "سيرينا ويليامز كسبت كام لقب جراند سلام فردي؟",
+        "en": "How many Grand Slam singles titles did Serena Williams win?"
+      },
+      "a": 23,
+      "unit": {
+        "ar": "لقب",
+        "en": "titles"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Serena Williams",
+          "ev": [
+            "including 23 Grand Slam",
+            "the most in the Open Era"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-019",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "روجر فيدرر عمره ما كسب بطولة فرنسا المفتوحة.",
+        "en": "Roger Federer never won the French Open."
+      },
+      "a": false,
+      "note": {
+        "ar": "كسبها سنة 2009 وكمّل بيها الجراند سلام الكامل.",
+        "en": "He won it in 2009, completing the career Grand Slam."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Roger Federer",
+          "ev": [
+            "Federer completed the",
+            "at the 2009 French Open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-020",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في الوثب العالي في أولمبياد طوكيو، اتفق القطري معتز برشم على تقسيم الذهبية مع مين؟",
+        "en": "In the Tokyo Olympic high jump, Qatar's Mutaz Barshim agreed to share gold with which Italian?"
+      },
+      "a": {
+        "ar": "جيانماركو تامبيري",
+        "en": "Gianmarco Tamberi"
+      },
+      "x": [
+        {
+          "ar": "مارسيل جاكوبس",
+          "en": "Marcell Jacobs"
+        },
+        {
+          "ar": "فيليبو توركي",
+          "en": "Filippo Tortu"
+        },
+        {
+          "ar": "ماسيمو ستانو",
+          "en": "Massimo Stano"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Athletics at the 2020 Summer Olympics – Men's high jump",
+          "ev": [
+            "Barshim",
+            "Tamberi",
+            "shared"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-021",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي رياضة ظهرت لأول مرة في الأولمبياد في طوكيو 2020؟",
+        "en": "Which sport made its Olympic debut at Tokyo 2020?"
+      },
+      "a": {
+        "ar": "التزلج على اللوح",
+        "en": "Skateboarding"
+      },
+      "x": [
+        {
+          "ar": "الريشة الطائرة",
+          "en": "Badminton"
+        },
+        {
+          "ar": "التايكوندو",
+          "en": "Taekwondo"
+        },
+        {
+          "ar": "الترياتلون",
+          "en": "Triathlon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2020 Summer Olympics",
+          "ev": [
+            "skateboarding",
+            "debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-022",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "رقص البريكنج كان رياضة أولمبية في باريس 2024.",
+        "en": "Breaking (breakdancing) was an Olympic sport at Paris 2024."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2024 Summer Olympics",
+          "ev": [
+            "breaking",
+            "debut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-023",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "حفل افتتاح أولمبياد باريس 2024 اتعمل على نهر السين مش جوه ملعب.",
+        "en": "The opening ceremony of Paris 2024 took place on the River Seine rather than in a stadium."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2024 Summer Olympics",
+          "ev": [
+            "opening ceremony was held outside of a stadium for the first time",
+            "Seine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-024",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العدّاء اللي ركض الماراثون في أقل من ساعتين في فيينا سنة 2019 (بشكل غير رسمي)؟",
+        "en": "Which runner ran a marathon in under two hours in Vienna in 2019, unofficially?"
+      },
+      "a": {
+        "ar": "إليود كيبشوجي",
+        "en": "Eliud Kipchoge"
+      },
+      "x": [
+        {
+          "ar": "كينينيسا بيكيلي",
+          "en": "Kenenisa Bekele"
+        },
+        {
+          "ar": "هيلي جيبرسيلاسي",
+          "en": "Haile Gebrselassie"
+        },
+        {
+          "ar": "مو فرح",
+          "en": "Mo Farah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eliud Kipchoge",
+          "ev": [
+            "Eliud Kipchoge",
+            "Vienna",
+            "2019",
+            "1:59:40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-025",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "«الرامبل إن ذا جانجل» سنة 1974 بين محمد علي كلاي وجورج فورمان اتعمل في أنهي مدينة؟",
+        "en": "The 1974 \"Rumble in the Jungle\" between Muhammad Ali and George Foreman was held in which city?"
+      },
+      "a": {
+        "ar": "كينشاسا",
+        "en": "Kinshasa"
+      },
+      "x": [
+        {
+          "ar": "لاجوس",
+          "en": "Lagos"
+        },
+        {
+          "ar": "نيروبي",
+          "en": "Nairobi"
+        },
+        {
+          "ar": "أكرا",
+          "en": "Accra"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Rumble in the Jungle",
+          "ev": [
+            "Rumble in the Jungle was a heavyweight championship boxing match",
+            "Kinshasa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-026",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب «قتال القرن» سنة 2015 على ماني باكياو؟",
+        "en": "Who beat Manny Pacquiao in the 2015 \"Fight of the Century\"?"
+      },
+      "a": {
+        "ar": "فلويد مايويذر",
+        "en": "Floyd Mayweather"
+      },
+      "x": [
+        {
+          "ar": "كانيلو ألفاريز",
+          "en": "Canelo Álvarez"
+        },
+        {
+          "ar": "أوسكار دي لا هويا",
+          "en": "Oscar De La Hoya"
+        },
+        {
+          "ar": "خوان مانويل ماركيز",
+          "en": "Juan Manuel Márquez"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Floyd Mayweather Jr. vs. Manny Pacquiao",
+          "ev": [
+            "Mayweather",
+            "unanimous decision",
+            "2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-027",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الملاكم اللي بقى أصغر بطل وزن ثقيل في التاريخ سنة 1986 وعمره 20 سنة؟",
+        "en": "Which boxer became the youngest heavyweight champion in history in 1986, aged 20?"
+      },
+      "a": {
+        "ar": "مايك تايسون",
+        "en": "Mike Tyson"
+      },
+      "x": [
+        {
+          "ar": "جورج فورمان",
+          "en": "George Foreman"
+        },
+        {
+          "ar": "إيفاندر هوليفيلد",
+          "en": "Evander Holyfield"
+        },
+        {
+          "ar": "لينوكس لويس",
+          "en": "Lennox Lewis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mike Tyson",
+          "ev": [
+            "Mike Tyson",
+            "youngest",
+            "heavyweight champion",
+            "1986"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-028",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الملاكم الأوكراني اللي بقى بطل الوزن الثقيل المُوحَّد سنة 2024 بعد ما هزم تايسون فيوري؟",
+        "en": "Which Ukrainian became undisputed heavyweight champion in 2024 by beating Tyson Fury?"
+      },
+      "a": {
+        "ar": "أولكسندر أوسيك",
+        "en": "Oleksandr Usyk"
+      },
+      "x": [
+        {
+          "ar": "أنتوني جوشوا",
+          "en": "Anthony Joshua"
+        },
+        {
+          "ar": "ديونتاي وايلدر",
+          "en": "Deontay Wilder"
+        },
+        {
+          "ar": "فلاديمير كليتشكو",
+          "en": "Wladimir Klitschko"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tyson Fury vs. Oleksandr Usyk",
+          "ev": [
+            "Tyson Fury vs Oleksandr Usyk billed as Ring of Fire",
+            "undisputed heavyweight championship it was scheduled"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tyson Fury vs. Oleksandr Usyk",
+          "ev": [
+            "Usyk won by split decision",
+            "Oleksandr Usyk vs Tyson Fury II"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-029",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "حبيب نورماجوميدوف اعتزل من غير أي هزيمة. كام انتصار كان سجله؟",
+        "en": "Khabib Nurmagomedov retired undefeated. How many wins did he finish with?"
+      },
+      "a": 29,
+      "unit": {
+        "ar": "انتصار",
+        "en": "wins"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khabib Nurmagomedov",
+          "ev": [
+            "29 wins and no losses",
+            "retired with an undefeated record"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-030",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي بقى أول مقاتل يمسك حزامين في UFC في وزنين مختلفين في نفس الوقت؟",
+        "en": "Who was the first UFC fighter to hold titles in two weight classes at the same time?"
+      },
+      "a": {
+        "ar": "كونور ماكجريجور",
+        "en": "Conor McGregor"
+      },
+      "x": [
+        {
+          "ar": "جون جونز",
+          "en": "Jon Jones"
+        },
+        {
+          "ar": "إسرائيل أديسانيا",
+          "en": "Israel Adesanya"
+        },
+        {
+          "ar": "حبيب نورماجوميدوف",
+          "en": "Khabib Nurmagomedov"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Conor McGregor",
+          "ev": [
+            "McGregor",
+            "becoming the first fighter to hold",
+            "two weight classes simultaneously"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-031",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "تايجر وودز رجع سنة 2019 وكسب لقبه الكبير الـ 15 بعد 11 سنة. في أنهي بطولة؟",
+        "en": "In 2019 Tiger Woods won his 15th major after an 11-year gap. At which tournament?"
+      },
+      "a": {
+        "ar": "الماسترز",
+        "en": "Masters"
+      },
+      "x": [
+        {
+          "ar": "بطولة أمريكا المفتوحة للجولف",
+          "en": "US Open"
+        },
+        {
+          "ar": "بطولة بريطانيا المفتوحة",
+          "en": "Open Championship"
+        },
+        {
+          "ar": "بطولة PGA",
+          "en": "PGA Championship"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tiger Woods",
+          "ev": [
+            "Masters",
+            "2019",
+            "15th major"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-032",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الإسكواش اتضاف لبرنامج أولمبياد لوس أنجلوس 2028.",
+        "en": "Squash was added to the programme of the 2028 Los Angeles Olympics."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squash (sport)",
+          "ev": [
+            "will be included in the Olympic Games starting in the 2028 Summer Olympics",
+            "Los Angeles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-033",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كام لاعب بيكون في ملعب فريق كرة اليد في نفس الوقت (بحارس المرمى)؟",
+        "en": "How many players per team are on the court at once in handball, goalkeeper included?"
+      },
+      "a": {
+        "ar": "7 لاعبين",
+        "en": "Seven"
+      },
+      "x": [
+        {
+          "ar": "5 لاعبين",
+          "en": "Five"
+        },
+        {
+          "ar": "6 لاعبين",
+          "en": "Six"
+        },
+        {
+          "ar": "9 لاعبين",
+          "en": "Nine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Handball",
+          "ev": [
+            "two teams of seven players",
+            "six court players plus one goalkeeper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-034",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب بطولة العالم لكرة اليد 2021 اللي اتعملت في مصر؟",
+        "en": "Who won the 2021 World Men's Handball Championship, held in Egypt?"
+      },
+      "a": {
+        "ar": "الدنمارك",
+        "en": "Denmark"
+      },
+      "x": [
+        {
+          "ar": "السويد",
+          "en": "Sweden"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2021 World Men's Handball Championship",
+          "ev": [
+            "Denmark",
+            "Sweden",
+            "final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-036",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "نيكو روزبرج وأبوه كيكي الاتنين كسبوا بطولة العالم للفورمولا 1.",
+        "en": "Nico Rosberg and his father Keke both won the Formula 1 world championship."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nico Rosberg",
+          "ev": [
+            "Keke",
+            "second father son pairing",
+            "both won World Drivers' Championships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-037",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب اللاعبين دول حسب سنة كسب ويمبلدون، من الأقدم للأحدث.",
+        "en": "Put these players in order of the year they won Wimbledon, earliest first."
+      },
+      "items": [
+        {
+          "ar": "رافائيل نادال",
+          "en": "Rafael Nadal",
+          "v": "2010"
+        },
+        {
+          "ar": "أندي موراي",
+          "en": "Andy Murray",
+          "v": "2013"
+        },
+        {
+          "ar": "روجر فيدرر",
+          "en": "Roger Federer",
+          "v": "2017"
+        },
+        {
+          "ar": "كارلوس ألكاراز",
+          "en": "Carlos Alcaraz",
+          "v": "2023"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2010 Wimbledon Championships – Men's singles",
+          "ev": [
+            "2010",
+            "Rafael Nadal"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2013 Wimbledon Championships – Men's singles",
+          "ev": [
+            "2013",
+            "Andy Murray"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2017 Wimbledon Championships – Men's singles",
+          "ev": [
+            "2017",
+            "Roger Federer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2023 Wimbledon Championships – Men's singles",
+          "ev": [
+            "Carlos Alcaraz defeated four-time defending champion Novak Djokovic",
+            "2023 Wimbledon Championships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-038",
+      "cat": "w-sport",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفرق دي حسب سنة كسب بطولة الـ NBA، من الأقدم للأحدث.",
+        "en": "Put these teams in order of the year they won the NBA title, earliest first."
+      },
+      "items": [
+        {
+          "ar": "سان أنطونيو سبيرز",
+          "en": "San Antonio Spurs",
+          "v": "2014"
+        },
+        {
+          "ar": "كليفلاند كافالييرز",
+          "en": "Cleveland Cavaliers",
+          "v": "2016"
+        },
+        {
+          "ar": "تورونتو رابتورز",
+          "en": "Toronto Raptors",
+          "v": "2019"
+        },
+        {
+          "en": "Golden State Warriors",
+          "ar": "جولدن ستيت ووريورز",
+          "v": "2022"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2014 NBA Finals",
+          "ev": [
+            "Spurs defeated the Heat 4",
+            "2014"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2016 NBA Finals",
+          "ev": [
+            "2016 NBA Finals was the NBA Finals championship series",
+            "Cleveland Cavaliers defeating the defending champion"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2019 NBA Finals",
+          "ev": [
+            "the first NBA team based outside",
+            "2019"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2022 NBA Finals",
+          "ev": [
+            "conclusion of 2022 NBA playoffs",
+            "Golden State Warriors defeated the Eastern Conference"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-039",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش فريق فورمولا 1؟",
+        "en": "Which of these is not a Formula 1 team?"
+      },
+      "a": {
+        "ar": "دوكاتي",
+        "en": "Ducati"
+      },
+      "x": [
+        {
+          "ar": "فيراري",
+          "en": "Ferrari"
+        },
+        {
+          "ar": "مكلارين",
+          "en": "McLaren"
+        },
+        {
+          "ar": "ويليامز",
+          "en": "Williams"
+        }
+      ],
+      "why": {
+        "ar": "دوكاتي بتشتهر بالموتوسيكلات وسباقات MotoGP.",
+        "en": "Ducati is known for motorcycles and MotoGP racing."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ducati",
+          "ev": [
+            "Ducati",
+            "is an Italian motorcycle manufacturing company"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Scuderia Ferrari",
+          "ev": [
+            "Ferrari",
+            "Formula One"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "McLaren",
+          "ev": [
+            "McLaren",
+            "Formula One"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Williams Racing",
+          "ev": [
+            "Williams",
+            "is a British Formula One team and constructor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-040",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين من دول مش من بطولات الجراند سلام الأربعة؟",
+        "en": "Which of these is not one of tennis's four Grand Slams?"
+      },
+      "a": {
+        "ar": "إنديان ويلز",
+        "en": "Indian Wells"
+      },
+      "x": [
+        {
+          "ar": "ويمبلدون",
+          "en": "Wimbledon"
+        },
+        {
+          "ar": "أمريكا المفتوحة",
+          "en": "US Open"
+        },
+        {
+          "ar": "رولان جاروس",
+          "en": "French Open"
+        }
+      ],
+      "why": {
+        "ar": "إنديان ويلز بطولة ماسترز كبيرة بس مش جراند سلام.",
+        "en": "Indian Wells is a major Masters event, not a Grand Slam."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Indian Wells Masters",
+          "ev": [
+            "Indian Wells",
+            "is an annual professional tennis tournament"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Grand Slam (tennis)",
+          "ev": [
+            "Wimbledon",
+            "US Open",
+            "French Open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-041",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مقاتل في UFC؟",
+        "en": "Which of these is not a UFC fighter?"
+      },
+      "a": {
+        "ar": "تايسون فيوري",
+        "en": "Tyson Fury"
+      },
+      "x": [
+        {
+          "ar": "حبيب نورماجوميدوف",
+          "en": "Khabib Nurmagomedov"
+        },
+        {
+          "ar": "إسرائيل أديسانيا",
+          "en": "Israel Adesanya"
+        },
+        {
+          "ar": "جون جونز",
+          "en": "Jon Jones"
+        }
+      ],
+      "why": {
+        "ar": "تايسون فيوري ملاكم، والتلاتة التانيين مقاتلين مختلطين في UFC.",
+        "en": "Fury is a boxer; the other three are UFC mixed martial artists."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tyson Fury",
+          "ev": [
+            "Tyson Luke Fury",
+            "is a British professional boxer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Khabib Nurmagomedov",
+          "ev": [
+            "mixed martial artist",
+            "UFC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Israel Adesanya",
+          "ev": [
+            "mixed martial artist",
+            "UFC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jon Jones",
+          "ev": [
+            "mixed martial artist",
+            "UFC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-042",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في هاسلت ببلجيكا، وأبويا هولندي كان سواق فورمولا 1 قبلي.",
+          "en": "I was born in Hasselt, Belgium, and my Dutch father was an F1 driver before me."
+        },
+        {
+          "ar": "بدأت في الفورمولا 1 وأنا عمري 17 سنة، وده أصغر سن في التاريخ ساعتها.",
+          "en": "I started in Formula 1 aged 17, the youngest ever at the time."
+        },
+        {
+          "ar": "كسبت بطولة العالم لأول مرة سنة 2021.",
+          "en": "I won my first world title in 2021."
+        },
+        {
+          "ar": "كسبت البطولة 4 سنين ورا بعض من 2021 لـ 2024 مع ريد بول.",
+          "en": "I won the title four years in a row, 2021 to 2024, with Red Bull."
+        }
+      ],
+      "a": {
+        "ar": "ماكس فيرشتابن",
+        "en": "Max Verstappen"
+      },
+      "x": [
+        {
+          "ar": "لويس هاميلتون",
+          "en": "Lewis Hamilton"
+        },
+        {
+          "ar": "شارل لوكلير",
+          "en": "Charles Leclerc"
+        },
+        {
+          "ar": "لاندو نوريس",
+          "en": "Lando Norris"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Max Verstappen",
+          "ev": [
+            "born in Hasselt",
+            "is the son of Dutch"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Max Verstappen",
+          "ev": [
+            "aged 17",
+            "Verstappen signed for Toro Rosso"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Max Verstappen",
+          "ev": [
+            "consecutively from F1 2021 to F1 2024",
+            "with Red Bull"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-043",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في أكرون بأوهايو سنة 1988.",
+          "en": "I was born in Akron, Ohio, in 1988."
+        },
+        {
+          "ar": "قدت جولدن ستيت ووريورز لأول بطولة ليهم من سنة 1975.",
+          "en": "I led the Golden State Warriors to their first championship since 1975."
+        },
+        {
+          "ar": "سنة 2016 بقيت أول لاعب يتاخد بالإجماع كأحسن لاعب في الموسم.",
+          "en": "In 2016 I became the first unanimous MVP."
+        },
+        {
+          "ar": "اشتهرت بالتصويبات الثلاثية.",
+          "en": "I am famous for my three-point shooting."
+        }
+      ],
+      "a": {
+        "ar": "ستيفن كاري",
+        "en": "Stephen Curry"
+      },
+      "x": [
+        {
+          "ar": "كيفن دورانت",
+          "en": "Kevin Durant"
+        },
+        {
+          "ar": "ليبرون جيمس",
+          "en": "LeBron James"
+        },
+        {
+          "ar": "جيمس هاردن",
+          "en": "James Harden"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stephen Curry",
+          "ev": [
+            "Akron",
+            "1988",
+            "Golden State Warriors"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stephen Curry",
+          "ev": [
+            "led the Warriors to their",
+            "first championship since 1975"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stephen Curry",
+          "ev": [
+            "unanimous",
+            "MVP",
+            "2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-044",
+      "cat": "w-sport",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتاخدت رقم 1 في درافت الـ NBA سنة 2003 وأنا طالع من الثانوي.",
+          "en": "I was the first overall pick in the 2003 NBA draft, straight from high school."
+        },
+        {
+          "ar": "اخترت قميص رقم 23 تكريم لمايكل جوردان.",
+          "en": "I chose the number 23 jersey in honor of Michael Jordan."
+        },
+        {
+          "ar": "سنة 2016 اتختارت بالإجماع أحسن لاعب في نهائي الـ NBA.",
+          "en": "In 2016 I was voted Finals MVP unanimously."
+        },
+        {
+          "ar": "لقبي «الملك جيمس».",
+          "en": "They call me \"King James\"."
+        }
+      ],
+      "a": {
+        "ar": "ليبرون جيمس",
+        "en": "LeBron James"
+      },
+      "x": [
+        {
+          "ar": "كيفن دورانت",
+          "en": "Kevin Durant"
+        },
+        {
+          "ar": "كوبي براينت",
+          "en": "Kobe Bryant"
+        },
+        {
+          "ar": "دوايت هوارد",
+          "en": "Dwight Howard"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "LeBron James",
+          "ev": [
+            "Cleveland Cavaliers selected James",
+            "first overall pick of the 2003 NBA draft"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "LeBron James",
+          "ev": [
+            "James chose jersey number 23",
+            "Michael Jordan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "LeBron James",
+          "ev": [
+            "nicknamed King James",
+            "all time leading scorer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2016 NBA Finals",
+          "ev": [
+            "LeBron James was unanimously voted the NBA Finals",
+            "most valuable player"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-045",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل جملة محمد علي كلاي المشهورة: «Float like a butterfly, sting like a ___»",
+        "en": "Finish Muhammad Ali's famous line: \"Float like a butterfly, sting like a ___\""
+      },
+      "a": {
+        "ar": "bee",
+        "en": "bee"
+      },
+      "x": [
+        {
+          "ar": "wasp",
+          "en": "wasp"
+        },
+        {
+          "ar": "snake",
+          "en": "snake"
+        },
+        {
+          "ar": "scorpion",
+          "en": "scorpion"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muhammad Ali",
+          "ev": [
+            "float like a butterfly",
+            "sting like a bee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-046",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "لقب مايكل جوردان المشهور: «Air ___»",
+        "en": "Michael Jordan's famous nickname: \"Air ___\""
+      },
+      "a": {
+        "ar": "Jordan",
+        "en": "Jordan"
+      },
+      "x": [
+        {
+          "ar": "Force",
+          "en": "Force"
+        },
+        {
+          "ar": "Max",
+          "en": "Max"
+        },
+        {
+          "ar": "Bull",
+          "en": "Bull"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Michael Jordan",
+          "ev": [
+            "Air Jordan",
+            "nickname"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-047",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🎾🍓",
+      "q": {
+        "ar": "أنهي بطولة تنس مشهورة بالفراولة والكريمة؟",
+        "en": "Which tennis tournament is famous for strawberries and cream?"
+      },
+      "a": {
+        "ar": "ويمبلدون",
+        "en": "Wimbledon"
+      },
+      "x": [
+        {
+          "ar": "أمريكا المفتوحة",
+          "en": "US Open"
+        },
+        {
+          "ar": "رولان جاروس",
+          "en": "French Open"
+        },
+        {
+          "ar": "الأستراليا المفتوحة",
+          "en": "Australian Open"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Championships, Wimbledon",
+          "ev": [
+            "Wimbledon",
+            "strawberries and cream are traditionally consumed at the tournament"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-sport-2-048",
+      "cat": "w-sport",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🏎️🐎",
+      "q": {
+        "ar": "أنهي فريق سباقات شعاره حصان بيرفع رجليه؟",
+        "en": "Which racing team has a prancing horse as its badge?"
+      },
+      "a": {
+        "ar": "فيراري",
+        "en": "Ferrari"
+      },
+      "x": [
+        {
+          "ar": "مكلارين",
+          "en": "McLaren"
+        },
+        {
+          "ar": "لامبورجيني",
+          "en": "Lamborghini"
+        },
+        {
+          "ar": "ريد بول",
+          "en": "Red Bull"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Scuderia Ferrari",
+          "ev": [
+            "Ferrari",
+            "prancing horse"
+          ]
+        }
+      ]
+    }
+  ]
+}
