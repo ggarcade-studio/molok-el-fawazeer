@@ -54,9 +54,9 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
       {!local && (
         <fieldset disabled={disabled}>
           <legend className="display mb-2 text-xl">{t.teamsTitle}</legend>
-          <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t.teamsTitle}>
+          <div className="seg classic:flex classic:flex-wrap molok:w-full classic:gap-2" role="radiogroup" aria-label={t.teamsTitle}>
             {TEAM_CHOICES.map((n) => (
-              <button key={n} type="button" role="radio" aria-checked={value.teams === n} className="chip" onClick={() => onChange({ teams: n })}>
+              <button key={n} type="button" role="radio" aria-checked={value.teams === n} className="segb molok:flex-1 molok:!px-2 molok:leading-tight c-chip" onClick={() => onChange({ teams: n })}>
                 {n === 0 ? t.teamsNone : fill(t.teamsN, { n })}
               </button>
             ))}
@@ -75,11 +75,11 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
                 role="radio"
                 aria-checked={value.questions === n}
                 aria-label={questionsLabel(n, lang)}
-                className="choice !px-2 text-center"
+                className="choice molok:!flex-col classic:!px-2 molok:!gap-0 molok:!px-1 text-center"
                 onClick={() => onChange({ questions: n })}
               >
                 <span className="display block text-3xl">{n}</span>
-                <span className="block text-xs leading-tight opacity-80">{fill(t.lengthHint, { m: minutesFor(n) })}</span>
+                <span className="block text-xs molok:font-bold leading-tight molok:text-ink-2 classic:opacity-80">{fill(t.lengthHint, { m: minutesFor(n) })}</span>
               </button>
             ))}
           </div>
@@ -115,9 +115,9 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
         <legend className="display mb-2 text-xl">{t.mixTitle}</legend>
         <div className="grid gap-2 sm:grid-cols-3" role="radiogroup" aria-label={t.mixTitle}>
           {MIX_IDS.map((id) => (
-            <button key={id} type="button" role="radio" aria-checked={value.mix === id} className="choice" onClick={() => onChange({ mix: id })}>
+            <button key={id} type="button" role="radio" aria-checked={value.mix === id} className="choice molok:!flex-col molok:!items-start molok:!gap-0" onClick={() => onChange({ mix: id })}>
               <span className="display block text-2xl">{MIX_TEXT[lang][id].name}</span>
-              <span className="block text-xs opacity-80">{MIX_TEXT[lang][id].hint}</span>
+              <span className="block text-xs molok:font-bold molok:text-ink-2 classic:opacity-80">{MIX_TEXT[lang][id].hint}</span>
             </button>
           ))}
         </div>
@@ -140,9 +140,9 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
       {!local && (
         <fieldset disabled={disabled}>
           <legend className="display mb-2 text-xl">{t.secondsTitle}</legend>
-          <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t.secondsTitle}>
+          <div className="seg classic:flex classic:flex-wrap classic:gap-2" role="radiogroup" aria-label={t.secondsTitle}>
             {SECOND_CHOICES.map((n) => (
-              <button key={n} type="button" role="radio" aria-checked={value.seconds === n} className="chip" onClick={() => onChange({ seconds: n })}>
+              <button key={n} type="button" role="radio" aria-checked={value.seconds === n} className="segb c-chip" onClick={() => onChange({ seconds: n })}>
                 {fill(t.secondsValue, { n })}
               </button>
             ))}
@@ -161,7 +161,7 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block font-bold">{help.name}</span>
-                  <span className="block text-xs opacity-75">{help.hint}</span>
+                  <span className="block text-xs molok:font-semibold molok:text-ink-2 classic:opacity-75">{help.hint}</span>
                 </span>
                 <span className="switch-knob" aria-hidden />
               </button>
@@ -178,7 +178,7 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
               <button key={twist.key} type="button" role="switch" aria-checked={value[twist.key]} aria-label={twist.name} className="switch" onClick={() => onChange({ [twist.key]: !value[twist.key] })}>
                 <span className="min-w-0 flex-1">
                   <span className="block font-bold">{twist.name}</span>
-                  <span className="block text-xs opacity-75">{twist.hint}</span>
+                  <span className="block text-xs molok:font-semibold molok:text-ink-2 classic:opacity-75">{twist.hint}</span>
                 </span>
                 <span className="switch-knob" aria-hidden />
               </button>
@@ -196,9 +196,9 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
 function StockLine({ stock }: { stock: { total: number; fresh: number } }) {
   const { t } = useLang();
   return (
-    <p className={`rounded-2xl px-4 py-3 text-sm font-semibold ${stock.total === 0 ? "bg-tomato text-ink" : "bg-plum"}`} role="status" data-stock={`${stock.fresh}/${stock.total}`}>
+    <p className={`panel classic:rounded-2xl classic:px-4 molok:!py-2 classic:py-3 text-sm molok:font-bold classic:font-semibold ${stock.total === 0 ? "molok:text-red-dk classic:bg-tomato classic:text-ink" : "classic:bg-plum"}`} role="status" data-stock={`${stock.fresh}/${stock.total}`}>
       {stock.total === 0 ? t.stockNone : fill(t.stockLine, { fresh: stock.fresh.toLocaleString("en-US"), total: stock.total.toLocaleString("en-US") })}
-      {stock.total > 0 && stock.fresh === 0 && <span className="block opacity-80">{t.stockDry}</span>}
+      {stock.total > 0 && stock.fresh === 0 && <span className="block molok:text-red-dk classic:opacity-80">{t.stockDry}</span>}
     </p>
   );
 }
@@ -234,14 +234,14 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
       <h2 className="display text-xl">{t.summaryTitle}</h2>
       <ul className="flex flex-wrap gap-2">
         {lines.map((line) => (
-          <li key={line} className="chip !min-h-9 !text-sm">
+          <li key={line} className="pill c-chip molok:!px-3 classic:!min-h-9 molok:!py-0.5 !text-sm">
             {line}
           </li>
         ))}
       </ul>
       {helps.some(([on]) => on) && (
         <>
-          <h3 className="font-bold">{t.helpTitle}</h3>
+          <h3 className="molok:font-extrabold molok:text-gold classic:font-bold">{t.helpTitle}</h3>
           <ul className="grid gap-2 sm:grid-cols-2" data-help-summary>
             {helps
               .filter(([on]) => on)
@@ -252,7 +252,7 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
                   </span>
                   <span className="min-w-0">
                     <b className="block">{name}</b>
-                    <span className="block text-xs opacity-75">{hint}</span>
+                    <span className="block text-xs molok:font-semibold molok:text-table-muted classic:opacity-75">{hint}</span>
                   </span>
                 </li>
               ))}
@@ -261,7 +261,7 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
       )}
       <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
         {twists.map(([on, name]) => (
-          <li key={name} className={on ? "" : "line-through opacity-45"}>
+          <li key={name} className={on ? "" : "molok:text-table-muted classic:line-through molok:line-through classic:opacity-45"}>
             {on ? "✓ " : ""}
             {name}
           </li>

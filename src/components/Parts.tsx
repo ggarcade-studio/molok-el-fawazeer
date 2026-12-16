@@ -14,8 +14,13 @@ import { useLang } from "./Providers";
 /** Ten player colours that hold their own on the purple background. */
 export const PLAYER_COLORS = ["#ffc42e", "#62ccf2", "#ff8a7a", "#45e0a0", "#c9a3ff", "#ff9f43", "#ff86cf", "#a5e86a", "#8fb2ff", "#f2e6c4"];
 
+// Seat and team colours as CSS: the classic theme uses the colours above and in TEAMS,
+// the Molok theme sets --seat-N and --team-N to its own (src/app/globals.css).
+export const seatColor = (i: number) => `var(--seat-${i % PLAYER_COLORS.length}, ${PLAYER_COLORS[i % PLAYER_COLORS.length]})`;
+export const teamColor = (t: number) => `var(--team-${t}, ${TEAMS[t]?.color ?? "currentColor"})`;
+
 export function Avatar({ name, color, large }: { name: string; color: number | string; large?: boolean }) {
-  const fill_ = typeof color === "string" ? color : PLAYER_COLORS[color % PLAYER_COLORS.length];
+  const fill_ = typeof color === "string" ? color : seatColor(color);
   return (
     <span className={`avatar ${large ? "avatar-lg" : ""}`} style={{ "--c": fill_ } as React.CSSProperties} aria-hidden>
       {name.trim().charAt(0).toUpperCase()}
@@ -38,7 +43,7 @@ export function ConfirmButton({ sure, onConfirm, className = "", label, children
   return (
     <button
       type="button"
-      className={`${className} ${armed ? "btn-mango" : ""}`}
+      className={`${className} ${armed ? "primary btn-mango" : ""}`}
       aria-label={armed ? sure : label}
       title={armed ? sure : label}
       onClick={() => {
@@ -63,7 +68,7 @@ export function Confetti() {
           style={
             {
               left: `${(i * 37) % 100}%`,
-              background: PLAYER_COLORS[i % PLAYER_COLORS.length],
+              background: seatColor(i),
               "--dur": `${2.4 + ((i * 13) % 20) / 10}s`,
               "--delay": `${((i * 7) % 15) / 10}s`,
               "--drift": `${((i * 29) % 30) - 15}vw`,
@@ -159,7 +164,7 @@ export function CategoryTag({ cat, className = "" }: { cat: string | null; class
   const category = categoryOf(cat);
   if (!category) return null;
   return (
-    <span className={`tag ${className}`}>
+    <span className={`pill tag ${className}`}>
       <span aria-hidden>{category.icon}</span>
       {say(category)}
     </span>
@@ -184,18 +189,18 @@ export function Standings({ rows, highlight, compact }: { rows: StandingRow[]; h
         <li
           key={row.key}
           data-place={places[i]}
-          className={`flex items-center gap-3 rounded-2xl px-3 ${compact ? "py-1" : "py-2"} ${places[i] === 1 ? "bg-milk text-ink" : "bg-ink/60"} ${row.key === highlight && places[i] !== 1 ? "shadow-[inset_0_0_0_2px_var(--color-mango)]" : ""}`}
+          className={`standing classic:flex classic:items-center classic:gap-3 classic:rounded-2xl classic:px-3 ${compact ? "molok:!py-1 classic:py-1" : "classic:py-2"} ${places[i] === 1 ? "standing-top classic:bg-milk classic:text-ink" : "classic:bg-ink/60"} ${row.key === highlight && places[i] !== 1 ? "standing-you classic:shadow-[inset_0_0_0_2px_var(--color-mango)]" : ""}`}
         >
-          <span className="display w-7 text-center text-2xl">{places[i] === 1 ? <Crown className="mx-auto text-mango-deep" /> : places[i]}</span>
+          <span className="rank c-display classic:w-7 classic:text-center classic:text-2xl">{places[i] === 1 ? <Crown className="molok:text-red-dk classic:mx-auto classic:text-mango-deep" /> : places[i]}</span>
           <Avatar name={row.name} color={row.color} large={!compact} />
           <span className="min-w-0 flex-1 truncate text-start font-bold">
             {row.name}
-            {row.note && <span className="ms-2 text-xs font-semibold opacity-70">{row.note}</span>}
+            {row.note && <span className="ms-2 text-xs molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-70">{row.note}</span>}
           </span>
           <span className="display text-2xl tabular-nums" dir="ltr">
             {formatNumber(row.score)}
           </span>
-          <span className="text-xs font-semibold opacity-70">{t.points}</span>
+          <span className="text-xs molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-70">{t.points}</span>
         </li>
       ))}
     </ol>
@@ -236,12 +241,12 @@ export function ReactionButton({ send, corner }: { send: (type: string, extra?: 
   return (
     <div className={corner ? "fixed end-4 bottom-4 z-20" : "relative flex-none"}>
       {open && (
-        <div className="absolute end-0 bottom-14 z-20 flex w-max max-w-[86vw] flex-wrap justify-end gap-2 rounded-2xl bg-ink p-2 shadow-[0_0_0_2px_var(--color-iris)]">
+        <div className="tray absolute end-0 bottom-14 z-20 flex w-max max-w-[86vw] flex-wrap justify-end gap-2 classic:rounded-2xl classic:bg-ink p-2 classic:shadow-[0_0_0_2px_var(--color-iris)]">
           {REACTIONS.map((emoji) => (
             <button
               key={emoji}
               type="button"
-              className="rounded-xl bg-plum px-3 py-2 text-lg font-bold"
+              className="rbtn classic:rounded-xl classic:bg-plum classic:px-3 classic:py-2 classic:text-lg molok:px-2 classic:font-bold"
               onClick={() => {
                 send("react", { emoji });
                 setOpen(false);

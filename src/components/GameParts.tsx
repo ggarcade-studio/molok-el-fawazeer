@@ -6,11 +6,11 @@
 
 import { formatNumber } from "@/lib/engine";
 import { fill } from "@/lib/strings";
-import { categoryOf, TEAMS, type RoomView } from "@/lib/types";
+import { categoryOf, type RoomView } from "@/lib/types";
 import type { Stamp } from "./Board";
 import type { Guess, Pick } from "./Dock";
 import { Check, Close } from "./Icons";
-import { Avatar, CategoryTag, Clock, Standings, useTeamName, type StandingRow } from "./Parts";
+import { Avatar, CategoryTag, Clock, Standings, teamColor, useTeamName, type StandingRow } from "./Parts";
 import { useLang } from "./Providers";
 
 /** At the reveal: who chose each option (or true/false). */
@@ -53,7 +53,7 @@ export function useStandings(view: RoomView): { players: StandingRow[]; teams: S
     .map((p) => ({ key: p.id, name: p.name, color: p.color, score: p.score, note: withTeams && p.team >= 0 ? teamName(p.team) : undefined }));
   const teams = withTeams
     ? view
-        .teamScores!.map((score, t) => ({ key: `team-${t}`, name: teamName(t), color: TEAMS[t].color, score }))
+        .teamScores!.map((score, t) => ({ key: `team-${t}`, name: teamName(t), color: teamColor(t), score }))
         .filter((_, t) => view.players.some((p) => p.team === t))
         .sort((a, b) => b.score - a.score)
     : null;
@@ -71,8 +71,8 @@ export function PlayerStrip({ view }: { view: RoomView }) {
       {view.settings.teams > 0 &&
         view.teamScores?.map((score, t) =>
           view.players.some((p) => p.team === t) ? (
-            <li key={`team-${t}`} className="player-chip" style={{ boxShadow: `inset 0 0 0 2px ${TEAMS[t].color}` }} data-team={t}>
-              <span className="ms-2 font-bold" style={{ color: TEAMS[t].color }}>
+            <li key={`team-${t}`} className="player-chip" style={{ boxShadow: `inset 0 0 0 2px ${teamColor(t)}` }} data-team={t}>
+              <span className="ms-2 font-bold" style={{ color: teamColor(t) }}>
                 {teamName(t)}
               </span>
               <span className="tabular-nums" dir="ltr">
@@ -85,23 +85,23 @@ export function PlayerStrip({ view }: { view: RoomView }) {
         const you = p.id === view.you;
         return (
           <li key={p.id} className={`player-chip ${you ? "player-chip-turn" : ""} ${p.online ? "" : "player-chip-out"}`} data-player={p.name}>
-            <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? TEAMS[p.team].color : p.color} />
+            <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? teamColor(p.team) : p.color} />
             <span>{p.name}</span>
             <span className="tabular-nums" dir="ltr" data-score>
               {formatNumber(p.score)}
             </span>
             {revealed ? (
               p.delta !== 0 ? (
-                <span className={`tabular-nums ${you ? "" : p.delta > 0 ? "text-mint" : "text-tomato"}`} dir="ltr" data-delta>
+                <span className={`tabular-nums ${p.delta > 0 ? "molok:text-cash-text" : "molok:text-red"} ${you ? "" : p.delta > 0 ? "classic:text-mint" : "classic:text-tomato"}`} dir="ltr" data-delta>
                   {p.delta > 0 ? `+${p.delta}` : p.delta}
                 </span>
               ) : (
-                p.correct === false && <Close className={you ? "" : "text-tomato"} />
+                p.correct === false && <Close className={`molok:text-red ${you ? "" : "classic:text-tomato"}`} />
               )
             ) : p.out ? (
-              <Close className={you ? "" : "text-tomato"} />
+              <Close className={`molok:text-red ${you ? "" : "classic:text-tomato"}`} />
             ) : (
-              p.answered && view.buzz?.by !== p.id && <Check className={you ? "text-ink" : "text-mint"} />
+              p.answered && view.buzz?.by !== p.id && <Check className={`molok:text-cash-text ${you ? "classic:text-ink" : "classic:text-mint"}`} />
             )}
           </li>
         );
@@ -123,8 +123,8 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
     return (
       <section className="interlude">
         <Clock deadline={view.pick.until - offset} span={view.span} />
-        <h2 className={`display text-mango ${big ? "text-5xl lg:text-7xl" : "text-4xl"}`}>{mine ? t.pickTitle : fill(t.pickWaiting, { name: picker?.name ?? "" })}</h2>
-        <p className="text-sm font-semibold opacity-75">{t.pickWhy}</p>
+        <h2 className={`display molok:text-red classic:text-mango ${big ? "text-5xl lg:text-7xl" : "text-4xl"}`}>{mine ? t.pickTitle : fill(t.pickWaiting, { name: picker?.name ?? "" })}</h2>
+        <p className="text-sm molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-75">{t.pickWhy}</p>
         {!mine && (
           <div className="mt-2 flex flex-wrap justify-center gap-2">
             {view.pick.choices.map((cat) => (
@@ -140,11 +140,11 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
     return (
       <section className="interlude">
         <Clock deadline={view.deadline - offset} span={view.span} />
-        <h2 className={`display text-mango ${title}`}>{t.wagerTitle}</h2>
+        <h2 className={`display molok:text-red classic:text-mango ${title}`}>{t.wagerTitle}</h2>
         <p className="font-bold">
           {t.wagerCat}: <CategoryTag cat={view.cat} className="text-base" />
         </p>
-        <p className="max-w-[40ch] text-sm font-semibold opacity-80">{t.wagerHint}</p>
+        <p className="max-w-[40ch] text-sm molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-80">{t.wagerHint}</p>
       </section>
     );
   }
@@ -152,8 +152,8 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
   if (view.phase === "scores") {
     return (
       <section className="interlude !justify-start overflow-y-auto">
-        <h2 className={`display text-mango ${big ? "text-5xl" : "text-3xl"}`}>{t.standingsTitle}</h2>
-        <p className="text-sm font-semibold opacity-75">{fill(t.afterRound, { n: view.round + 1 })}</p>
+        <h2 className={`display molok:text-red classic:text-mango ${big ? "text-5xl" : "text-3xl"}`}>{t.standingsTitle}</h2>
+        <p className="text-sm molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-75">{fill(t.afterRound, { n: view.round + 1 })}</p>
         <div className="w-full max-w-xl">
           <Standings rows={standings.teams ?? standings.players} highlight={view.you} compact={!big} />
         </div>
@@ -164,7 +164,7 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
   // The round's title card.
   return (
     <section className="interlude">
-      <p className="tag tag-mango text-base">{view.round === view.rounds - 1 ? t.lastRound : fill(t.roundN, { n: view.round + 1 })}</p>
+      <p className="ribbon tag tag-mango classic:text-base">{view.round === view.rounds - 1 ? t.lastRound : fill(t.roundN, { n: view.round + 1 })}</p>
       <p className="interlude-icon" aria-hidden>
         {category?.icon}
       </p>

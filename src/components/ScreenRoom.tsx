@@ -9,11 +9,11 @@ import { useEffect, useState } from "react";
 import { drop } from "@/lib/http";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
-import { MAX_PLAYERS, TEAMS, type RoomView } from "@/lib/types";
+import { MAX_PLAYERS, type RoomView } from "@/lib/types";
 import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
-import { Avatar, Confetti, FloatingReactions, NextIn, Standings, useWakeLock } from "./Parts";
+import { Avatar, Confetti, FloatingReactions, NextIn, Standings, teamColor, useWakeLock } from "./Parts";
 import { useLang } from "./Providers";
 import { Invite, MiniInvite } from "./ShareQr";
 import { Brand, LangSwitch, QuestionLangToggle, SoundToggle } from "./TopBar";
@@ -71,7 +71,7 @@ export function ScreenRoom({ code }: { code: string }) {
       <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center gap-5 px-4 text-center">
         <p className="display text-3xl">{refused ? t.screenRefused : lost ? t.reconnecting : t.loading}</p>
         {refused && (
-          <Link href={`/${lang}`} className="btn btn-mango">
+          <Link href={`/${lang}`} className="btn primary btn-mango">
             {t.home}
           </Link>
         )}
@@ -82,21 +82,21 @@ export function ScreenRoom({ code }: { code: string }) {
   return (
     <main className="mx-auto flex h-dvh w-full max-w-[110rem] flex-col gap-3 p-3 lg:p-5">
       {lost && (
-        <p className="fixed inset-x-0 top-0 z-50 bg-tomato py-1 text-center text-sm font-bold text-ink" role="status">
+        <p className="fixed inset-x-0 top-0 z-50 molok:border-b-2 classic:bg-tomato molok:border-ink molok:bg-red py-1 text-center text-sm font-bold molok:text-cream classic:text-ink" role="status">
           {t.reconnecting}
         </p>
       )}
       <header className="flex items-center justify-between gap-3">
         <Brand />
-        <p className="tag tag-ink text-sm">{t.screenBadge}</p>
+        <p className="pill tag gold tag-ink molok:!text-sm classic:text-sm">{t.screenBadge}</p>
         <div className="flex items-center gap-2">
           {view.phase !== "lobby" && view.phase !== "done" && (
             <p className="font-bold" data-progress>
               {fill(t.roundOf, { r: view.round + 1, n: view.rounds })}
-              {view.q && <span className="opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
+              {view.q && <span className="molok:text-table-muted classic:opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
             </p>
           )}
-          <span className="display rounded-xl bg-plum px-3 py-1 text-2xl tracking-widest" dir="ltr">
+          <span className="codechip c-display classic:rounded-xl classic:bg-plum classic:px-3 classic:py-1 text-2xl classic:tracking-widest" dir="ltr">
             {code}
           </span>
           <LangSwitch />
@@ -125,21 +125,21 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
           <Invite code={code} />
         </div>
         <section className="flex flex-col gap-4">
-          <h1 className="display text-6xl text-mango lg:text-7xl">{t.screenJoin}</h1>
-          <p className="text-xl font-semibold opacity-85">
-            <b className="text-mango">{format.name}:</b> {format.hint}
+          <h1 className="display text-6xl molok:text-gold classic:text-mango lg:text-7xl">{t.screenJoin}</h1>
+          <p className="text-xl font-semibold molok:text-on-table classic:opacity-85">
+            <b className="molok:text-gold classic:text-mango">{format.name}:</b> {format.hint}
           </p>
           <h2 className="display mt-2 text-2xl">
             {t.playersTitle}{" "}
-            <span className="opacity-60">
+            <span className="molok:text-table-muted classic:opacity-60">
               {view.players.length}/{MAX_PLAYERS}
             </span>
           </h2>
-          {view.players.length === 0 && <p className="opacity-70">{t.screenWaiting}</p>}
+          {view.players.length === 0 && <p className="molok:font-semibold molok:text-table-muted classic:opacity-70">{t.screenWaiting}</p>}
           <ul className="flex flex-wrap gap-3">
             {view.players.map((p) => (
-              <li key={p.id} className={`flex items-center gap-3 rounded-2xl bg-plum py-2 ps-2 pe-4 text-xl font-bold ${p.online ? "" : "opacity-50"}`}>
-                <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? TEAMS[p.team].color : p.color} large />
+              <li key={p.id} className={`standing classic:flex classic:items-center classic:gap-3 classic:rounded-2xl classic:bg-plum classic:py-2 classic:ps-2 classic:pe-4 text-xl molok:font-extrabold classic:font-bold ${p.online ? "" : "opacity-50"}`}>
+                <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? teamColor(p.team) : p.color} large />
                 {p.name}
               </li>
             ))}
@@ -155,7 +155,7 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
     return (
       <div className="mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col items-center justify-center gap-6 overflow-y-auto">
         <Confetti />
-        <h1 className="display text-center text-6xl text-mango lg:text-7xl">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
+        <h1 className="display text-center text-6xl molok:text-gold classic:text-mango lg:text-7xl">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
         {teams && <Standings rows={teams} />}
         <Standings rows={players} compact={Boolean(teams)} />
       </div>
@@ -208,7 +208,7 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
           </div>
         )}
         {asking && q?.mode === "all" && (
-          <p className="text-center font-bold opacity-80" role="status">
+          <p className="text-center font-bold molok:text-on-table classic:opacity-80" role="status">
             {fill(t.answeredCount, { n: view.players.filter((p) => p.answered).length, total: view.players.filter((p) => p.online).length })}
           </p>
         )}

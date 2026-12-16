@@ -520,6 +520,26 @@ test("home: both formats are offered before a room exists, each with a line on h
   equal(await all.getAttribute("aria-checked"), "false", "the other one released");
 });
 
+test("home: the Theme button switches between Classic and Molok at once, and the choice is remembered", async () => {
+  const page = await open("/en", { viewport: PHONE });
+  const theme = () => page.evaluate(() => document.documentElement.getAttribute("data-theme"));
+  const background = () => page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor);
+  equal(await theme(), null, "Classic by default");
+  const classic = await background();
+  await page.getByRole("button", { name: "Theme", exact: true }).click();
+  await page.getByRole("radio", { name: "Molok" }).click();
+  equal(await theme(), "molok", "Molok at once, without a reload");
+  assert((await background()) !== classic, "the page changes colour");
+  equal(await page.getByRole("radio", { name: "Molok" }).count(), 0, "the choices close");
+  await page.reload({ waitUntil: "networkidle" });
+  equal(await theme(), "molok", "remembered after a reload");
+  await page.getByRole("button", { name: "Theme", exact: true }).click();
+  equal(await page.getByRole("radio", { name: "Molok" }).getAttribute("aria-checked"), "true", "shown as the one chosen");
+  await page.getByRole("radio", { name: "Classic" }).click();
+  equal(await theme(), null, "back to Classic");
+  equal(await background(), classic, "with Classic's colours");
+});
+
 test("home: the chosen format makes that kind of room", async () => {
   for (const [name, format] of [
     [/Buzzer/, "buzz"],
@@ -597,9 +617,9 @@ test("online: creating a room from the home page leads to the name form, then th
   await page.getByRole("button", { name: "Join the room" }).click();
   await page.getByRole("button", { name: "Start the game" }).waitFor();
   const code = page.url().split("/").pop();
-  equal((await page.locator(".ticket-mango .display").first().textContent()).trim(), code, "the code on the invite");
+  equal((await page.locator(".bigcode").first().textContent()).trim(), code, "the code on the invite");
   assert((await page.getByRole("img", { name: "Room code" }).getAttribute("src")).startsWith("data:image/png"), "the invite QR code");
-  assert((await page.locator(".ticket", { hasText: "Got a big screen?" }).textContent()).includes(`/room/${code}/screen`), "the big-screen link");
+  assert((await page.locator(".panel", { hasText: "Got a big screen?" }).textContent()).includes(`/room/${code}/screen`), "the big-screen link");
   equal(page.problems, [], "errors on screen");
 });
 
@@ -1404,7 +1424,7 @@ test("one phone, one judge: the judge reads out, the others answer out loud, and
   await page.getByRole("button", { name: /Show the answer/ }).click();
   await page.locator("[data-judge-key]").waitFor();
   // Mokhtar got it: he earns the question's points, Salma nothing.
-  const points = Number(await page.locator(".qcard .tag-mango").textContent());
+  const points = Number(await page.locator(".qcard .pill.gold").textContent());
   await page.locator('[data-winner="Mokhtar"]').click();
   await page.getByRole("button", { name: "Give the points" }).click();
   await page.locator(".qcard").getByText("👑 Mokhtar").waitFor();

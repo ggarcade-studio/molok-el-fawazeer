@@ -138,15 +138,15 @@ export function LocalGame() {
     return (
       <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col px-4 pb-10">
         <TopBar />
-        <h1 className="display mt-2 text-5xl text-mango">{t.partyTitle}</h1>
-        <p className="mt-1 mb-6 opacity-80">{mode === "judge" ? t.partyJudgeRule : t.partyRule}</p>
+        <h1 className="display mt-2 text-5xl molok:text-gold classic:text-mango">{t.partyTitle}</h1>
+        <p className="mt-1 mb-6 molok:font-semibold molok:text-on-table classic:opacity-80">{mode === "judge" ? t.partyJudgeRule : t.partyRule}</p>
 
         <div className="flex flex-col gap-6">
           <fieldset>
             <legend className="display mb-2 text-xl">{t.partyModeTitle}</legend>
-            <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t.partyModeTitle}>
+            <div className="seg classic:flex classic:flex-wrap classic:gap-2" role="radiogroup" aria-label={t.partyModeTitle}>
               {(["pass", "judge"] as const).map((m) => (
-                <button key={m} type="button" role="radio" aria-checked={mode === m} className="chip" data-party-mode={m} onClick={() => writeStored("party-mode", m)}>
+                <button key={m} type="button" role="radio" aria-checked={mode === m} className="segb c-chip" data-party-mode={m} onClick={() => writeStored("party-mode", m)}>
                   <span aria-hidden>{m === "pass" ? "📱" : "🧑‍⚖️"}</span>
                   {m === "pass" ? t.partyModePass : t.partyModeJudge}
                 </button>
@@ -163,7 +163,7 @@ export function LocalGame() {
           <fieldset>
             <legend className="display mb-2 text-xl">
               {t.playersTitle}{" "}
-              <span className="opacity-60">
+              <span className="molok:text-table-muted classic:opacity-60">
                 {names.length}/{MAX_PLAYERS}
               </span>
             </legend>
@@ -193,7 +193,7 @@ export function LocalGame() {
               ))}
             </ul>
             {names.length < MAX_PLAYERS && (
-              <button type="button" className="btn btn-ghost btn-small mt-3" onClick={() => setNames([...names, ""])}>
+              <button type="button" className="btn ghost btn-ghost sm btn-small mt-3" onClick={() => setNames([...names, ""])}>
                 {t.addPlayer}
               </button>
             )}
@@ -201,9 +201,9 @@ export function LocalGame() {
 
           <fieldset>
             <legend className="display mb-2 text-xl">{mode === "judge" ? t.lengthTitle : t.turnsTitle}</legend>
-            <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={mode === "judge" ? t.lengthTitle : t.turnsTitle}>
+            <div className="seg classic:flex classic:flex-wrap classic:gap-2" role="radiogroup" aria-label={mode === "judge" ? t.lengthTitle : t.turnsTitle}>
               {TURN_CHOICES.map((n) => (
-                <button key={n} type="button" role="radio" aria-checked={turns === n} className="chip min-w-12 justify-center" onClick={() => setTurns(n)}>
+                <button key={n} type="button" role="radio" aria-checked={turns === n} className="segb c-chip classic:min-w-12 molok:min-w-14 classic:justify-center" onClick={() => setTurns(n)}>
                   {n}
                 </button>
               ))}
@@ -215,11 +215,11 @@ export function LocalGame() {
           <CrewPicker {...crew} />
 
           {error && (
-            <p className="font-semibold text-tomato" role="alert">
+            <p className="panel classic:font-semibold molok:!py-2 molok:font-bold molok:text-red-dk classic:text-tomato" role="alert">
               {t.dealFailed}
             </p>
           )}
-          <button type="button" className="btn btn-mango btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={stage_ === "dealing" || crew.state?.stock.total === 0} onClick={start}>
+          <button type="button" className="btn primary btn-mango big btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={stage_ === "dealing" || crew.state?.stock.total === 0} onClick={start}>
             {stage_ === "dealing" ? t.dealing : t.start}
           </button>
         </div>
@@ -236,13 +236,13 @@ export function LocalGame() {
       <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 pb-10">
         <TopBar />
         <Confetti />
-        <h1 className="display mt-6 mb-5 text-center text-5xl text-mango">{tie ? t.tie : fill(t.winner, { name: ranked[0].name })}</h1>
+        <h1 className="display mt-6 mb-5 text-center text-5xl molok:text-gold classic:text-mango">{tie ? t.tie : fill(t.winner, { name: ranked[0].name })}</h1>
         <Standings rows={ranked} />
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
-          <button type="button" className="btn btn-mango btn-big" onClick={start}>
+          <button type="button" className="btn primary btn-mango big btn-big" onClick={start}>
             {t.anotherGame}
           </button>
-          <Link href={`/${lang}`} className="btn btn-ghost">
+          <Link href={`/${lang}`} className="btn ghost btn-ghost">
             {t.home}
           </Link>
         </div>
@@ -337,16 +337,16 @@ export function LocalGame() {
         <div className="flex min-h-11 items-center justify-between gap-3">
           {revealed && (
             <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
-              <span className={game.delta > 0 ? "text-mint" : "opacity-70"} dir="ltr">
+              <span className={game.delta > 0 ? "pill cash molok:!text-lg classic:text-mint" : "molok:text-table-muted classic:opacity-70"} dir="ltr">
                 {game.delta > 0 ? `+${game.delta}` : "0"}
               </span>
-              {player.streak > 1 && <span className="ms-3 font-sans text-base font-semibold opacity-80">{fill(t.inARow, { n: player.streak })}</span>}
+              {player.streak > 1 && <span className="ms-3 font-sans text-base font-semibold molok:text-table-muted classic:opacity-80">{fill(t.inARow, { n: player.streak })}</span>}
             </p>
           )}
           {game.step === "ask" && q.options && !game.cut.length && (
             <button
               type="button"
-              className="btn btn-royal btn-small"
+              className="btn sm btn-royal btn-small"
               disabled={player.fifty <= 0}
               onClick={() => {
                 play("double");
@@ -356,13 +356,13 @@ export function LocalGame() {
               }}
             >
               {t.fifty}
-              <span className="text-xs font-semibold opacity-75">{fill(t.fiftyLeft, { n: player.fifty })}</span>
+              <span className="text-xs font-semibold molok:text-ink-2 classic:opacity-75">{fill(t.fiftyLeft, { n: player.fifty })}</span>
             </button>
           )}
           {game.step === "ask" && type === "who" && !game.locked && game.clue < q.clueCount - 1 && (
             <button
               type="button"
-              className="btn btn-royal btn-small"
+              className="btn sm btn-royal btn-small"
               onClick={() => {
                 play("clue");
                 setGame({ ...game, clue: game.clue + 1 });
@@ -376,7 +376,7 @@ export function LocalGame() {
           <div className="dock">
             <button
               type="button"
-              className="btn btn-mango btn-big min-h-20 w-full"
+              className="btn primary btn-mango big btn-big min-h-20 w-full"
               onClick={() => {
                 play("ask");
                 setGame({ ...game, step: "ask" });
@@ -399,7 +399,7 @@ export function LocalGame() {
               setGame({ ...game, locked: true });
             }}
             footer={
-              <button type="button" className="btn btn-mango btn-big w-full" onClick={next}>
+              <button type="button" className="btn primary btn-mango big btn-big w-full" onClick={next}>
                 {lastTurn ? t.finalResults : t.nextTurn}
               </button>
             }
@@ -456,7 +456,7 @@ function JudgeTurn({ game, setGame, crew, finish, quit }: { game: Game; setGame:
         </button>
         <p className="min-w-0 truncate text-sm font-bold" data-progress>
           {fill(t.questionOf, { i: game.index + 1, n: game.questions.length })}
-          <span className="opacity-70"> · {fill(t.judgedBy, { name: game.judge })}</span>
+          <span className="molok:text-table-muted classic:opacity-70"> · {fill(t.judgedBy, { name: game.judge })}</span>
         </p>
         <div className="flex items-center gap-2">
           <QuestionLangToggle />
@@ -484,19 +484,19 @@ function JudgeTurn({ game, setGame, crew, finish, quit }: { game: Game; setGame:
         <div className="flex min-h-11 items-center justify-between gap-3">
           {revealed ? (
             <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
-              <span className={game.delta > 0 ? "text-mint" : "opacity-70"} dir="ltr">
+              <span className={game.delta > 0 ? "pill cash molok:!text-lg classic:text-mint" : "molok:text-table-muted classic:opacity-70"} dir="ltr">
                 {game.delta > 0 ? `+${game.delta}` : "0"}
               </span>
             </p>
           ) : (
-            <button type="button" className="tag tag-ink min-w-0 text-start" aria-pressed={game.showKey} data-judge-key={game.showKey ? "" : undefined} onClick={() => setGame({ ...game, showKey: !game.showKey })}>
+            <button type="button" className="m-btn tag sm tag-ink min-w-0 text-start" aria-pressed={game.showKey} data-judge-key={game.showKey ? "" : undefined} onClick={() => setGame({ ...game, showKey: !game.showKey })}>
               <span className="truncate">{game.showKey ? `${t.judgeKey}: ${sayQ(sol.text)}` : `👁 ${t.judgeReveal}`}</span>
             </button>
           )}
           {!revealed && type === "who" && game.clue < q.clueCount - 1 && (
             <button
               type="button"
-              className="btn btn-royal btn-small flex-none"
+              className="btn sm btn-royal btn-small flex-none"
               onClick={() => {
                 play("clue");
                 setGame({ ...game, clue: game.clue + 1 });
@@ -514,7 +514,7 @@ function JudgeTurn({ game, setGame, crew, finish, quit }: { game: Game; setGame:
             mine={null}
             onAnswer={() => {}}
             footer={
-              <button type="button" className="btn btn-mango btn-big w-full" onClick={next}>
+              <button type="button" className="btn primary btn-mango big btn-big w-full" onClick={next}>
                 {last ? t.finalResults : t.next}
               </button>
             }
@@ -538,7 +538,7 @@ function JudgeTurn({ game, setGame, crew, finish, quit }: { game: Game; setGame:
                     </button>
                   ))}
                 </div>
-                <button type="button" className="btn btn-mango btn-big w-full" onClick={award}>
+                <button type="button" className="btn primary btn-mango big btn-big w-full" onClick={award}>
                   {game.winners.length ? t.judgeGive : t.nobody}
                 </button>
               </div>

@@ -69,25 +69,25 @@ export function CrewPicker({ crew, state, refresh, choose }: ReturnType<typeof u
 
   const stock = state?.stock;
   return (
-    <section className="ticket" aria-label={t.crewTitle}>
+    <section className="panel ticket" aria-label={t.crewTitle}>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        <label htmlFor="crew" className="display text-2xl">
+        <label htmlFor="crew" className="display text-2xl molok:text-red">
           {t.crewTitle}
         </label>
         <select id="crew" className="field !w-auto min-w-32 flex-1 !py-1 font-bold" value={state?.crews.some((c) => c.id === crew) ? crew : "main"} onChange={(e) => choose(e.target.value)}>
           {(state?.crews ?? [{ id: "main", name: "", seen: 0 }]).map((c) => (
-            <option key={c.id} value={c.id} className="bg-plum">
+            <option key={c.id} value={c.id} className="classic:bg-plum">
               {c.name || t.crewDefault}
             </option>
           ))}
         </select>
       </div>
       {stock && (
-        <p className="mt-2 font-bold text-mango" role="status" data-stock={`${stock.fresh}/${stock.total}`}>
+        <p className="mt-2 font-bold molok:text-cash-text classic:text-mango" role="status" data-stock={`${stock.fresh}/${stock.total}`}>
           {fill(t.crewStock, { fresh: stock.fresh.toLocaleString("en-US"), total: stock.total.toLocaleString("en-US") })}
         </p>
       )}
-      <p className="mt-1 text-sm opacity-75">{t.crewHint}</p>
+      <p className="mt-1 text-sm molok:font-semibold molok:text-ink-2 classic:opacity-75">{t.crewHint}</p>
       {adding ? (
         <form className="mt-3 flex gap-2" onSubmit={add}>
           <input className="field min-w-0 flex-1" value={name} maxLength={24} autoFocus placeholder={t.crewNamePlaceholder} aria-label={t.crewNamePlaceholder} onChange={(e) => setName(e.target.value)} />
@@ -97,15 +97,15 @@ export function CrewPicker({ crew, state, refresh, choose }: ReturnType<typeof u
         </form>
       ) : (
         <div className="mt-3 flex flex-wrap gap-2">
-          <button type="button" className="btn btn-ghost btn-small" onClick={() => setAdding(true)}>
+          <button type="button" className="btn ghost btn-ghost sm btn-small" onClick={() => setAdding(true)}>
             {t.crewNew}
           </button>
           {state?.crews.find((c) => c.id === crew)?.seen ? (
-            <ConfirmButton className="btn btn-ghost btn-small" sure={t.crewResetConfirm} onConfirm={reset}>
+            <ConfirmButton className="btn ghost btn-ghost sm btn-small" sure={t.crewResetConfirm} onConfirm={reset}>
               {t.crewReset}
             </ConfirmButton>
           ) : (
-            <button type="button" className="btn btn-ghost btn-small" disabled>
+            <button type="button" className="btn ghost btn-ghost sm btn-small" disabled>
               {t.crewReset}
             </button>
           )}

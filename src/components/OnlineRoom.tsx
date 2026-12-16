@@ -11,16 +11,17 @@ import { drop } from "@/lib/http";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
-import { categoryOf, MAX_PLAYERS, TEAMS, type Answer, type GameSettings, type RoomView } from "@/lib/types";
+import { categoryOf, MAX_PLAYERS, type Answer, type GameSettings, type RoomView } from "@/lib/types";
 import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } from "./GameParts";
 import { Close } from "./Icons";
-import { Avatar, Confetti, ConfirmButton, FloatingReactions, NextIn, ReactionButton, Standings, useTeamName, useWakeLock } from "./Parts";
+import { Avatar, Confetti, ConfirmButton, FloatingReactions, NextIn, ReactionButton, Standings, teamColor, useTeamName, useWakeLock } from "./Parts";
 import { shareLinkFor } from "@/lib/share";
 import { HelpBar, type HelpTool } from "./HelpBar";
 import { useLang } from "./Providers";
 import { SettingsForm, SettingsSummary } from "./SettingsForm";
+import { ThemeChoices } from "./ThemeSwitch";
 import { Invite, useShareLink } from "./ShareQr";
 import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
 import { useRoom, type Seat } from "./useRoom";
@@ -132,8 +133,8 @@ export function OnlineRoom({ code }: { code: string }) {
         <TopBar />
         {status === "name" ? (
           <form onSubmit={join} className="mt-10 flex flex-col gap-3">
-            <h1 className="display text-5xl text-mango">{t.nameTitle}</h1>
-            <p className="opacity-80">{fill(t.nameHint, { code })}</p>
+            <h1 className="display text-5xl molok:text-gold classic:text-mango">{t.nameTitle}</h1>
+            <p className="molok:font-semibold molok:text-on-table classic:opacity-80">{fill(t.nameHint, { code })}</p>
             <input
               className="field mt-2 text-lg"
               value={name}
@@ -146,23 +147,23 @@ export function OnlineRoom({ code }: { code: string }) {
               onChange={(e) => setName(e.target.value)}
             />
             {nameError && (
-              <p className="font-semibold text-tomato" role="alert">
+              <p className="panel classic:font-semibold molok:!py-2 molok:font-bold molok:text-red-dk classic:text-tomato" role="alert">
                 {t.badName}
               </p>
             )}
-            <button type="submit" className="btn btn-mango btn-big mt-2" disabled={joining}>
+            <button type="submit" className="btn primary btn-mango big btn-big mt-2" disabled={joining}>
               {joining ? t.joining : t.joinRoom}
             </button>
           </form>
         ) : message ? (
           <div className="mt-16 flex flex-col items-start gap-5">
             <p className="display text-3xl leading-snug">{message}</p>
-            <Link href={`/${lang}`} className="btn btn-mango">
+            <Link href={`/${lang}`} className="btn primary btn-mango">
               {t.home}
             </Link>
           </div>
         ) : (
-          <p className="mt-16 text-center opacity-70" role="status">
+          <p className="mt-16 text-center molok:font-semibold molok:text-table-muted classic:opacity-70" role="status">
             {lost ? t.reconnecting : t.loading}
           </p>
         )}
@@ -171,7 +172,7 @@ export function OnlineRoom({ code }: { code: string }) {
   }
 
   const banner = lost && (
-    <p className="fixed inset-x-0 top-0 z-50 bg-tomato py-1 text-center text-sm font-bold text-ink" role="status">
+    <p className="fixed inset-x-0 top-0 z-50 molok:border-b-2 classic:bg-tomato molok:border-ink molok:bg-red py-1 text-center text-sm font-bold molok:text-cream classic:text-ink" role="status">
       {t.reconnecting}
     </p>
   );
@@ -217,10 +218,10 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
   const format = FORMAT_TEXT[lang][view.format];
 
   const player = (p: RoomView["players"][number]) => (
-    <li key={p.id} className={`flex items-center gap-3 rounded-2xl bg-plum px-3 py-2 ${p.online ? "" : "opacity-50"}`} data-player={p.name}>
-      <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? TEAMS[p.team].color : p.color} large />
-      <span className="min-w-0 flex-1 truncate font-bold">{p.name}</span>
-      <span className="text-xs font-semibold opacity-70">{p.id === view.hostId ? t.hostBadge : p.id === view.you ? t.youBadge : p.online ? "" : t.offline}</span>
+    <li key={p.id} className={`standing classic:flex classic:items-center classic:gap-3 classic:rounded-2xl classic:bg-plum classic:px-3 classic:py-2 ${p.id === view.you ? "standing-top" : ""} ${p.online ? "" : "opacity-50"}`} data-player={p.name}>
+      <Avatar name={p.name} color={view.settings.teams && p.team >= 0 ? teamColor(p.team) : p.color} large />
+      <span className="min-w-0 flex-1 truncate molok:font-extrabold classic:font-bold">{p.name}</span>
+      <span className="text-xs molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-70">{p.id === view.hostId ? t.hostBadge : p.id === view.you ? t.youBadge : p.online ? "" : t.offline}</span>
       {isHost && p.id !== view.you && (
         <button type="button" className="icon-btn h-9 w-9 flex-none" aria-label={`${t.kick} ${p.name}`} onClick={() => send("kick", { target: p.id })}>
           <Close />
@@ -235,20 +236,20 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
       <div className="grid gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:items-start">
         <div className="flex flex-col gap-4">
           <Invite code={code} />
-          <section className="ticket">
+          <section className="panel ticket">
             <h2 className="display text-2xl">{t.screenTitle}</h2>
-            <p className="mt-1 text-sm opacity-80">{t.screenHint}</p>
-            <p className="mt-2 text-sm font-bold break-all text-mango" dir="ltr">
+            <p className="mt-1 text-sm molok:font-semibold molok:text-ink-2 classic:opacity-80">{t.screenHint}</p>
+            <p className="mt-2 text-sm font-bold break-all molok:text-red classic:text-mango" dir="ltr">
               {screen.link.replace(/^https?:\/\//, "")}
             </p>
-            <a href={screenHref(lang, code)} target="_blank" rel="noreferrer" className="btn btn-royal btn-small mt-3">
+            <a href={screenHref(lang, code)} target="_blank" rel="noreferrer" className="btn sm btn-royal btn-small mt-3">
               {t.screenOpen}
             </a>
           </section>
         </div>
 
         <div className="flex flex-col gap-6">
-          <section className="ticket ticket-mango" data-format={view.format}>
+          <section className="panel ticket ticket-mango" data-format={view.format}>
             <h2 className="display text-3xl">{format.name}</h2>
             <p className="text-sm font-semibold">{format.hint}</p>
           </section>
@@ -256,20 +257,26 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
           <section>
             <h2 className="display mb-2 text-xl">
               {t.playersTitle}{" "}
-              <span className="opacity-60">
+              <span className="molok:text-table-muted classic:opacity-60">
                 {view.players.length}/{MAX_PLAYERS}
               </span>
             </h2>
             {view.settings.teams ? (
               <div className="grid gap-3 sm:grid-cols-2">
                 {Array.from({ length: view.settings.teams }, (_, team) => (
-                  <div key={team} className="rounded-3xl p-2" style={{ boxShadow: `inset 0 0 0 2px ${TEAMS[team].color}` }} data-team={team}>
+                  <div
+                    key={team}
+                    className="panel molok:!p-2 molok:border-t-8 molok:border-t-[color:var(--team)] classic:rounded-3xl classic:p-2 classic:shadow-[inset_0_0_0_2px_var(--team)]"
+                    style={{ "--team": teamColor(team) } as React.CSSProperties}
+                    data-team={team}
+                  >
                     <div className="mb-2 flex items-center justify-between gap-2 px-1">
-                      <h3 className="display text-xl" style={{ color: TEAMS[team].color }}>
+                      <h3 className="display text-xl molok:flex molok:items-center molok:gap-2 molok:text-red classic:text-[color:var(--team)]">
+                        <span className="hidden h-3.5 w-3.5 rounded-full bg-[var(--team)] shadow-[0_0_0_1.5px_var(--color-ink)] molok:inline-block" aria-hidden />
                         {teamName(team)}
                       </h3>
                       {me?.team !== team && (
-                        <button type="button" className="btn btn-small" onClick={() => send("team", { team })}>
+                        <button type="button" className="btn sm btn-small" onClick={() => send("team", { team })}>
                           {t.joinTeam}
                         </button>
                       )}
@@ -282,7 +289,7 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
               <ul className="grid gap-2 sm:grid-cols-2">{view.players.map(player)}</ul>
             )}
             {isHost && view.settings.teams > 0 && (
-              <button type="button" className="btn btn-ghost btn-small mt-3" onClick={() => send("shuffle")}>
+              <button type="button" className="btn ghost btn-ghost sm btn-small mt-3" onClick={() => send("shuffle")}>
                 {t.shuffleTeams}
               </button>
             )}
@@ -297,15 +304,15 @@ function Lobby({ view, code, send, leave }: { view: RoomView; code: string; send
           )}
 
           {isHost ? (
-            <button type="button" className="btn btn-mango btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={view.stock.total === 0} onClick={() => send("start")}>
+            <button type="button" className="btn primary btn-mango big btn-big sticky bottom-3 z-10 w-full sm:w-auto sm:self-start" disabled={view.stock.total === 0} onClick={() => send("start")}>
               {t.start}
             </button>
           ) : (
-            <p className="rounded-2xl bg-plum px-4 py-3 font-semibold" role="status">
+            <p className="panel classic:rounded-2xl classic:bg-plum classic:px-4 classic:py-3 molok:font-bold classic:font-semibold" role="status">
               {fill(t.waitingHost, { host: host?.name ?? "" })}
             </p>
           )}
-          <button type="button" className="btn btn-ghost btn-small self-start" onClick={leave}>
+          <button type="button" className="btn ghost btn-ghost sm btn-small self-start" onClick={leave}>
             {t.leave}
           </button>
         </div>
@@ -327,7 +334,7 @@ function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () =
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 pb-24">
       <TopBar />
       <Confetti />
-      <h1 className="display mt-6 mb-5 text-center text-5xl text-mango">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
+      <h1 className="display mt-6 mb-5 text-center text-5xl molok:text-gold classic:text-mango">{tie ? t.tie : fill(teams ? t.winnerTeam : t.winner, { name: top[0]?.name ?? "" })}</h1>
       {teams && (
         <div className="mb-5">
           <Standings rows={teams} />
@@ -337,7 +344,7 @@ function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () =
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
         {isHost ? (
           <>
-            <button type="button" className="btn btn-mango btn-big" onClick={() => send("start")}>
+            <button type="button" className="btn primary btn-mango big btn-big" onClick={() => send("start")}>
               {t.anotherGame}
             </button>
             <button type="button" className="btn btn-royal" onClick={() => send("lobby")}>
@@ -345,11 +352,11 @@ function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () =
             </button>
           </>
         ) : (
-          <p className="rounded-2xl bg-plum px-4 py-3 text-center font-semibold" role="status">
+          <p className="panel classic:rounded-2xl classic:bg-plum classic:px-4 classic:py-3 text-center molok:font-bold classic:font-semibold" role="status">
             {fill(t.waitingHostAgain, { host: host?.name ?? "" })}
           </p>
         )}
-        <button type="button" className="btn btn-ghost" onClick={leave}>
+        <button type="button" className="btn ghost btn-ghost" onClick={leave}>
           {t.leave}
         </button>
       </div>
@@ -395,7 +402,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     <span className="flex gap-2">
       {revealed && q && reported !== q.key && (
         <ConfirmButton
-          className="btn btn-ghost btn-small"
+          className="btn ghost btn-ghost sm btn-small"
           label={t.flag}
           sure={t.flagConfirm}
           onConfirm={() => {
@@ -406,10 +413,10 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
           🚩
         </ConfirmButton>
       )}
-      <button type="button" className="btn btn-ghost btn-small" onClick={() => send("hold")}>
+      <button type="button" className="btn ghost btn-ghost sm btn-small" onClick={() => send("hold")}>
         {view.hold ? t.resume : t.hold}
       </button>
-      <button type="button" className="btn btn-royal btn-small" onClick={() => send("next")}>
+      <button type="button" className="btn sm btn-royal btn-small" onClick={() => send("next")}>
         {t.next}
       </button>
     </span>
@@ -482,7 +489,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     dock = (
       <div className="dock">
         {view.pick.choices.map((cat) => (
-          <button key={cat} type="button" className="btn btn-big w-full" data-cat={cat} onClick={() => send("pick", { cat })}>
+          <button key={cat} type="button" className="btn big btn-big w-full" data-cat={cat} onClick={() => send("pick", { cat })}>
             <span aria-hidden>{categoryOf(cat)?.icon}</span>
             {say(categoryOf(cat))}
           </button>
@@ -501,7 +508,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
               <button
                 key={amount}
                 type="button"
-                className={`btn btn-big flex-col !gap-0 ${i === amounts.length - 1 ? "btn-mango" : i === 0 ? "btn-royal" : ""}`}
+                className={`btn big btn-big flex-col !gap-0 ${i === amounts.length - 1 ? "primary btn-mango" : i === 0 ? "ghost btn-royal" : ""}`}
                 data-bet={amount}
                 onClick={() => {
                   play("double");
@@ -515,7 +522,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
           </div>
         ) : (
           <>
-            <p className="display text-center text-3xl text-mango">{fill(t.betPlaced, { n: view.yours.bet })}</p>
+            <p className="display text-center text-3xl molok:text-gold classic:text-mango">{fill(t.betPlaced, { n: view.yours.bet })}</p>
             <p className="dock-note">{t.betWaiting}</p>
           </>
         )}
@@ -530,10 +537,10 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   if (revealed && me) {
     status = (
       <p className="display animate-pop text-2xl" aria-live="polite" data-mine>
-        <span className={me.delta > 0 ? "text-mint" : me.delta < 0 ? "text-tomato" : "opacity-70"} dir="ltr">
+        <span className={me.delta > 0 ? "pill cash molok:!text-lg classic:text-mint" : me.delta < 0 ? "pill red molok:!text-lg classic:text-tomato" : "molok:text-table-muted classic:opacity-70"} dir="ltr">
           {me.delta > 0 ? `+${me.delta}` : me.delta < 0 ? me.delta : me.correct === null && q?.mode === "all" ? t.noAnswer : ""}
         </span>
-        {me.streak > 1 && <span className="ms-3 font-sans text-base font-semibold opacity-80">{fill(t.inARow, { n: me.streak })}</span>}
+        {me.streak > 1 && <span className="ms-3 font-sans text-base font-semibold molok:text-table-muted classic:opacity-80">{fill(t.inARow, { n: me.streak })}</span>}
       </p>
     );
   } else if (asking && q) {
@@ -598,10 +605,10 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
     } else if (acted) {
       status = (
         <p className="min-w-0 text-sm font-semibold" role="status">
-          {view.yours.armed && <span className="me-2 font-bold text-mango">{t.jokerOn}</span>}
+          {view.yours.armed && <span className="me-2 font-bold molok:text-gold classic:text-mango">{t.jokerOn}</span>}
           {q.mode === "all" && (
             <>
-              {t.waitingOthers} <span className="opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
+              {t.waitingOthers} <span className="molok:text-table-muted classic:opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
             </>
           )}
         </p>
@@ -630,11 +637,11 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         </button>
         <p className="min-w-0 truncate text-sm font-bold" data-progress>
           {fill(t.roundOf, { r: view.round + 1, n: view.rounds })}
-          {q && <span className="opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
+          {q && <span className="molok:text-table-muted classic:opacity-70"> · {fill(t.questionOf, { i: view.qIndex + 1, n: view.perRound })}</span>}
         </p>
         <div className="flex items-center gap-2">
           {/* The room code: tap it for the QR code, the big-screen link and the host's controls. */}
-          <button type="button" className="btn btn-ghost btn-small display tracking-widest" dir="ltr" aria-label={`${t.invite} ${code}`} onClick={() => setMenu(true)}>
+          <button type="button" className="codechip c-btn btn-ghost btn-small c-display classic:tracking-widest" dir="ltr" aria-label={`${t.invite} ${code}`} onClick={() => setMenu(true)}>
             {code}
           </button>
           <QuestionLangToggle />
@@ -643,15 +650,19 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
       </header>
 
       {menu && (
-        <div className="fixed inset-0 z-50 grid place-items-center overflow-y-auto bg-ink/85 p-4" role="dialog" aria-modal="true" aria-label={t.invite} onClick={() => setMenu(false)}>
+        <div className="scrim classic:fixed classic:inset-0 classic:z-50 classic:grid classic:place-items-center classic:overflow-y-auto classic:bg-ink/85 classic:p-4" role="dialog" aria-modal="true" aria-label={t.invite} onClick={() => setMenu(false)}>
           <div className="flex w-full max-w-sm flex-col gap-3" onClick={(e) => e.stopPropagation()}>
             <Invite code={code} />
+            <div className="flex flex-wrap items-center justify-center gap-3" data-theme-menu>
+              <span className="font-bold">{t.themeTitle}</span>
+              <ThemeChoices />
+            </div>
             <a href={screenHref(lang, code)} target="_blank" rel="noreferrer" className="btn btn-royal">
               {t.screenOpen}
             </a>
             {isHost && (
               <ConfirmButton
-                className="btn btn-ghost"
+                className="btn ghost btn-ghost"
                 sure={t.stopConfirm}
                 onConfirm={() => {
                   send("stop");
@@ -661,7 +672,7 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
                 {t.stop}
               </ConfirmButton>
             )}
-            <button type="button" className="btn btn-big" autoFocus onClick={() => setMenu(false)}>
+            <button type="button" className="btn big btn-big" autoFocus onClick={() => setMenu(false)}>
               {t.close}
             </button>
           </div>
