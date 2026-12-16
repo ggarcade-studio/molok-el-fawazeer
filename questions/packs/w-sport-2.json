@@ -32,11 +32,18 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Lewis Hamilton",
+          "title": "2008 Formula One World Championship",
           "ev": [
-            "Hamilton won his maiden title",
-            "2008",
-            "McLaren"
+            "Lewis Hamilton won the first of his seven world championship titles in 2008",
+            "in his second year of F1 participation"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2008 Formula One World Championship",
+          "ev": [
+            "most recent World Drivers' Championship win by the driver of a McLaren",
+            "2008"
           ]
         }
       ]
@@ -728,10 +735,6 @@
           "en": "Massimo Stano"
         }
       ],
-      "note": {
-        "ar": "مارسيل جاكوبس كسب 100 متر في نفس الدورة.",
-        "en": "Marcell Jacobs won the 100 m at the same Games."
-      },
       "src": [
         {
           "wiki": "en",
@@ -1011,12 +1014,18 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Oleksandr Usyk",
+          "title": "Tyson Fury vs. Oleksandr Usyk",
           "ev": [
-            "Oleksandr Usyk",
-            "undisputed",
-            "Tyson Fury",
-            "2024"
+            "Tyson Fury vs Oleksandr Usyk billed as Ring of Fire",
+            "undisputed heavyweight championship it was scheduled"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tyson Fury vs. Oleksandr Usyk",
+          "ev": [
+            "Usyk won by split decision",
+            "Oleksandr Usyk vs Tyson Fury II"
           ]
         }
       ]
@@ -1049,7 +1058,7 @@
     {
       "id": "w-sport-2-030",
       "cat": "w-sport",
-      "d": 1,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "مين اللي بقى أول مقاتل يمسك حزامين في UFC في وزنين مختلفين في نفس الوقت؟",
@@ -1177,9 +1186,8 @@
           "wiki": "en",
           "title": "Handball",
           "ev": [
-            "seven",
-            "players",
-            "goalkeeper"
+            "two teams of seven players",
+            "six court players plus one goalkeeper"
           ]
         }
       ]
@@ -1219,31 +1227,6 @@
             "Denmark",
             "Sweden",
             "final"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-sport-2-035",
-      "cat": "w-sport",
-      "d": 1,
-      "type": "tf",
-      "q": {
-        "ar": "مايكل جوردان كسب بطولات الـ NBA مع لوس أنجلوس ليكرز.",
-        "en": "Michael Jordan won his NBA titles with the Los Angeles Lakers."
-      },
-      "a": false,
-      "note": {
-        "ar": "كسبها كلها مع شيكاجو بولز.",
-        "en": "He won them all with the Chicago Bulls."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Michael Jordan",
-          "ev": [
-            "Chicago Bulls",
-            "six NBA championships"
           ]
         }
       ]
@@ -1330,8 +1313,8 @@
           "wiki": "en",
           "title": "2023 Wimbledon Championships – Men's singles",
           "ev": [
-            "2023",
-            "Carlos Alcaraz"
+            "Carlos Alcaraz defeated four-time defending champion Novak Djokovic",
+            "2023 Wimbledon Championships"
           ]
         }
       ]
@@ -1362,9 +1345,9 @@
           "v": "2019"
         },
         {
-          "ar": "ميلووكي باكس",
-          "en": "Milwaukee Bucks",
-          "v": "2021"
+          "en": "Golden State Warriors",
+          "ar": "جولدن ستيت ووريورز",
+          "v": "2022"
         }
       ],
       "src": [
@@ -1372,8 +1355,8 @@
           "wiki": "en",
           "title": "2014 NBA Finals",
           "ev": [
-            "2014 NBA Finals was the NBA Finals championship series",
-            "San Antonio Spurs"
+            "Spurs defeated the Heat 4",
+            "2014"
           ]
         },
         {
@@ -1381,23 +1364,23 @@
           "title": "2016 NBA Finals",
           "ev": [
             "2016 NBA Finals was the NBA Finals championship series",
-            "Cleveland Cavaliers"
+            "Cleveland Cavaliers defeating the defending champion"
           ]
         },
         {
           "wiki": "en",
           "title": "2019 NBA Finals",
           "ev": [
-            "2019 NBA Finals was the NBA Finals championship series",
-            "Toronto Raptors"
+            "the first NBA team based outside",
+            "2019"
           ]
         },
         {
           "wiki": "en",
-          "title": "2021 NBA Finals",
+          "title": "2022 NBA Finals",
           "ev": [
-            "2021 NBA Finals was the NBA Finals championship series",
-            "Milwaukee Bucks"
+            "conclusion of 2022 NBA playoffs",
+            "Golden State Warriors defeated the Eastern Conference"
           ]
         }
       ]
@@ -1672,7 +1655,7 @@
           "en": "In 2016 I became the first unanimous MVP."
         },
         {
-          "ar": "مشهور بالتصويبات الثلاثية.",
+          "ar": "اشتهرت بالتصويبات الثلاثية.",
           "en": "I am famous for my three-point shooting."
         }
       ],

@@ -734,7 +734,7 @@
           "en": "Barcelona"
         },
         {
-          "ar": "سيفيا",
+          "ar": "إشبيلية",
           "en": "Sevilla"
         },
         {
@@ -1040,9 +1040,8 @@
           "wiki": "en",
           "title": "UEFA Euro 2020 final",
           "ev": [
-            "Italy",
-            "England",
-            "penalties"
+            "their last three takers all missed and Italy won 3",
+            "penalty shoot-out"
           ]
         }
       ]
@@ -1154,8 +1153,16 @@
           "wiki": "en",
           "title": "Spain national football team",
           "ev": [
-            "2010 FIFA World Cup",
-            "first"
+            "Spain also won the World Cup in 2010",
+            "won the UEFA Nations League in 2023"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2010 FIFA World Cup",
+          "ev": [
+            "the win gave Spain their first World Cup title",
+            "Iniesta"
           ]
         }
       ]
@@ -1219,34 +1226,34 @@
       "src": [
         {
           "wiki": "en",
-          "title": "2010 FIFA World Cup final",
+          "title": "Spain national football team",
           "ev": [
-            "final match of the 2010 FIFA World Cup",
-            "Spain"
+            "Spain also won the World Cup in 2010",
+            "won the UEFA Nations League in 2023"
           ]
         },
         {
           "wiki": "en",
-          "title": "2014 FIFA World Cup final",
+          "title": "2014 FIFA World Cup",
           "ev": [
-            "final match of the 2014 FIFA World Cup",
-            "Germany"
+            "Germany defeated Argentina 1",
+            "2014 FIFA World Cup final"
           ]
         },
         {
           "wiki": "en",
-          "title": "2018 FIFA World Cup final",
+          "title": "2018 FIFA World Cup",
           "ev": [
-            "final match of the 2018 FIFA World Cup",
-            "France"
+            "France won the match 4",
+            "2018"
           ]
         },
         {
           "wiki": "en",
-          "title": "2022 FIFA World Cup final",
+          "title": "2022 FIFA World Cup",
           "ev": [
-            "final match of the 2022 FIFA World Cup",
-            "Argentina"
+            "Argentina were crowned the champions after winning",
+            "2022 FIFA World Cup final"
           ]
         }
       ]
@@ -1254,7 +1261,7 @@
     {
       "id": "w-football-2-037",
       "cat": "w-football",
-      "d": 3,
+      "d": 2,
       "type": "order",
       "q": {
         "ar": "رتّب الفرق دي حسب سنة كسب دوري الأبطال، من الأقدم للأحدث.",
@@ -1262,24 +1269,24 @@
       },
       "items": [
         {
-          "ar": "تشيلسي",
           "en": "Chelsea",
+          "ar": "تشيلسي",
           "v": "2012"
         },
         {
-          "ar": "بايرن ميونخ",
-          "en": "Bayern Munich",
-          "v": "2013"
+          "en": "Real Madrid",
+          "ar": "ريال مدريد",
+          "v": "2014"
         },
         {
-          "ar": "برشلونة",
-          "en": "Barcelona",
-          "v": "2015"
-        },
-        {
-          "ar": "ليفربول",
           "en": "Liverpool",
+          "ar": "ليفربول",
           "v": "2019"
+        },
+        {
+          "en": "Manchester City",
+          "ar": "مانشستر سيتي",
+          "v": "2023"
         }
       ],
       "src": [
@@ -1287,32 +1294,32 @@
           "wiki": "en",
           "title": "2012 UEFA Champions League final",
           "ev": [
-            "2012 UEFA Champions League final",
-            "Chelsea"
+            "Chelsea won 4 3",
+            "2012"
           ]
         },
         {
           "wiki": "en",
-          "title": "2013 UEFA Champions League final",
+          "title": "2014 UEFA Champions League final",
           "ev": [
-            "2013 UEFA Champions League final was the final match",
-            "Bayern Munich"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "2015 UEFA Champions League final",
-          "ev": [
-            "2015 UEFA Champions League final was the final match",
-            "Barcelona"
+            "won the match 4 1 after extra time",
+            "2014"
           ]
         },
         {
           "wiki": "en",
           "title": "2019 UEFA Champions League final",
           "ev": [
-            "2019 UEFA Champions League final was the final match",
-            "Liverpool"
+            "Liverpool won the final 2 0",
+            "2019"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2023 UEFA Champions League final",
+          "ev": [
+            "2023",
+            "Manchester City won"
           ]
         }
       ]
@@ -1423,9 +1430,8 @@
           "wiki": "en",
           "title": "2022 FIFA World Cup",
           "ev": [
-            "Brazil",
-            "quarter-finals",
-            "Croatia"
+            "Croatia and Brazil ended 0",
+            "Croatia winning the shoot out 4 2"
           ]
         }
       ]
@@ -1515,7 +1521,7 @@
           "en": "I won the Golden Ball at the 2018 World Cup even though we lost the final."
         },
         {
-          "ar": "خدت الكرة الذهبية سنة 2018 ولاعب خط وسط.",
+          "ar": "خدت الكرة الذهبية سنة 2018 وأنا لاعب وسط.",
           "en": "I won the 2018 Ballon d'Or as a midfielder."
         }
       ],
