@@ -186,7 +186,7 @@ npm run check:deploy
 
 ### Deploying from GitHub (Workers Builds)
 
-Once Workers Builds is connected, every push to `main` deploys production, and every other branch gets a Preview at a workers.dev address with its own empty rooms.
+Workers Builds is connected to this repository: every push to `main` deploys production, and every other branch gets a Preview at a workers.dev address with its own empty rooms. Merging a pull request is a push to `main`, so a merge goes live within minutes. The build and deploy commands below must be set in the Worker's Builds settings: without the build command there is no `out/` folder to deploy, and without the migrations step a change that adds a table would reach the live site before its table.
 
 **Previews share one database**, `molok-el-fawazeer-preview`, bound in the `previews` block of `wrangler.jsonc`: never production's. Its tables are applied with a separate config, `wrangler.preview-migrations.jsonc`, which names the same database:
 
