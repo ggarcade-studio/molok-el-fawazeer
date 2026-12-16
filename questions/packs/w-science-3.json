@@ -190,8 +190,9 @@
           "wiki": "en",
           "title": "Ganymede (moon)",
           "ev": [
+            "largest and most massive moon in the solar system",
             "Ganymede",
-            "largest"
+            "larger than the planet Mercury"
           ]
         }
       ]
@@ -359,59 +360,6 @@
       ]
     },
     {
-      "id": "w-science-3-011",
-      "cat": "w-science",
-      "d": 1,
-      "type": "who",
-      "clues": [
-        {
-          "ar": "عمري حوالي 4.6 مليار سنة.",
-          "en": "I am about 4.6 billion years old."
-        },
-        {
-          "ar": "أنا مسئولة عن نحو 99.86% من كتلة المجموعة الشمسية.",
-          "en": "I hold about 99.86% of the Solar System's mass."
-        },
-        {
-          "ar": "قطري حوالي 109 أضعاف قطر الأرض.",
-          "en": "My diameter is about 109 times Earth's."
-        },
-        {
-          "ar": "أنا النجم اللي الأرض بتلف حواليه.",
-          "en": "I am the star that Earth orbits."
-        }
-      ],
-      "a": {
-        "ar": "الشمس",
-        "en": "The Sun"
-      },
-      "x": [
-        {
-          "ar": "سيريوس",
-          "en": "Sirius"
-        },
-        {
-          "ar": "بروكسيما قنطورس",
-          "en": "Proxima Centauri"
-        },
-        {
-          "ar": "النجم القطبي",
-          "en": "Polaris"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sun",
-          "ev": [
-            "109 times",
-            "99.86",
-            "4.6 billion"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-science-3-012",
       "cat": "w-science",
       "d": 1,
@@ -540,16 +488,16 @@
       },
       "x": [
         {
-          "ar": "الصيوان",
-          "en": "The pinna"
+          "ar": "المطرقة",
+          "en": "The malleus (hammer)"
         },
         {
-          "ar": "الرضفة",
-          "en": "The kneecap"
+          "ar": "السندان",
+          "en": "The incus (anvil)"
         },
         {
-          "ar": "الزُّند",
-          "en": "The ulna"
+          "ar": "عظمة العصعص",
+          "en": "The coccyx (tailbone)"
         }
       ],
       "src": [
@@ -578,16 +526,16 @@
       },
       "x": [
         {
-          "ar": "الكلوروفيل",
-          "en": "Chlorophyll"
+          "ar": "الإنسولين",
+          "en": "Insulin"
         },
         {
-          "ar": "الهيموجلوبين",
-          "en": "Haemoglobin"
+          "ar": "الميلاتونين",
+          "en": "Melatonin"
         },
         {
-          "ar": "الكيراتين",
-          "en": "Keratin"
+          "ar": "الكولاجين",
+          "en": "Collagen"
         }
       ],
       "src": [
@@ -718,7 +666,7 @@
           "wiki": "en",
           "title": "Liver",
           "ev": [
-            "bile",
+            "accessory digestive organ that produces bile",
             "liver"
           ]
         }
@@ -832,46 +780,10 @@
           "wiki": "en",
           "title": "Penguin",
           "ev": [
-            "penguin",
-            "flightless"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-science-3-024",
-      "cat": "w-science",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "إيه أكبر أنواع القطط في العالم؟",
-        "en": "Which is the largest species of cat in the world?"
-      },
-      "a": {
-        "ar": "النمر",
-        "en": "The tiger"
-      },
-      "x": [
-        {
-          "ar": "الأسد",
-          "en": "The lion"
-        },
-        {
-          "ar": "الفهد",
-          "en": "The leopard"
-        },
-        {
-          "ar": "الجاكوار",
-          "en": "The jaguar"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Tiger",
-          "ev": [
-            "tiger",
-            "largest"
+            "penguins are a group of flightless",
+            "semi aquatic sea bird",
+            "southern hemisphere",
+            "penguin"
           ]
         }
       ]
@@ -968,7 +880,7 @@
           "title": "Platypus",
           "ev": [
             "platypus",
-            "lay eggs"
+            "semiaquatic egg-laying mammal"
           ]
         }
       ]
@@ -979,8 +891,8 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "إيه أكبر سحلية في العالم؟",
-        "en": "What is the largest lizard in the world?"
+        "ar": "إيه أكبر سحلية حية في العالم؟",
+        "en": "What is the largest living lizard in the world?"
       },
       "a": {
         "ar": "تنين كومودو",
@@ -988,16 +900,16 @@
       },
       "x": [
         {
-          "ar": "الورل",
-          "en": "The monitor lizard"
-        },
-        {
           "ar": "الإغوانا",
           "en": "The iguana"
         },
         {
           "ar": "الحرباء",
           "en": "The chameleon"
+        },
+        {
+          "ar": "الوزغة",
+          "en": "The gecko"
         }
       ],
       "src": [
@@ -1006,8 +918,7 @@
           "title": "Komodo dragon",
           "ev": [
             "Komodo dragon",
-            "largest",
-            "lizard"
+            "largest extant species of lizard"
           ]
         }
       ]
@@ -1023,16 +934,16 @@
       },
       "a": false,
       "note": {
-        "ar": "بتفتكر حاجات لشهور.",
-        "en": "Goldfish can remember things for months."
+        "ar": "بتفتكر حاجات لشهور، وأحيانًا لسنة كاملة.",
+        "en": "They can remember things for months, even a year."
       },
       "src": [
         {
           "wiki": "en",
-          "title": "Goldfish",
+          "title": "Fish intelligence",
           "ev": [
-            "memory",
-            "months"
+            "goldfish remember the colour",
+            "one year after the last tube"
           ]
         }
       ]
@@ -1069,8 +980,8 @@
           "wiki": "en",
           "title": "Herbivore",
           "ev": [
-            "herbivore",
-            "plants"
+            "a herbivore is an animal",
+            "to feed on plant"
           ]
         }
       ]
@@ -1109,45 +1020,6 @@
           "ev": [
             "marsupial",
             "koala"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w-science-3-032",
-      "cat": "w-science",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "أنهي حيوان بر مدة حمله أطول حاجة؟",
-        "en": "Which land animal has the longest pregnancy?"
-      },
-      "a": {
-        "ar": "الفيل",
-        "en": "The elephant"
-      },
-      "x": [
-        {
-          "ar": "الزرافة",
-          "en": "The giraffe"
-        },
-        {
-          "ar": "وحيد القرن",
-          "en": "The rhinoceros"
-        },
-        {
-          "ar": "الدب القطبي",
-          "en": "The polar bear"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Elephant",
-          "ev": [
-            "elephant",
-            "gestation",
-            "two years"
           ]
         }
       ]
@@ -1209,8 +1081,8 @@
           "wiki": "en",
           "title": "Helium",
           "ev": [
-            "balloons",
-            "helium"
+            "helium",
+            "lifting gas in balloon"
           ]
         }
       ]
@@ -1272,8 +1144,8 @@
           "wiki": "en",
           "title": "Mercury (element)",
           "ev": [
-            "liquid",
-            "room temperature"
+            "only metallic element that is known to be liquid at standard temperature",
+            "mercury"
           ]
         },
         {
@@ -1438,31 +1310,6 @@
       ]
     },
     {
-      "id": "w-science-3-041",
-      "cat": "w-science",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "كام عنصر كيميائي في الجدول الدوري؟",
-        "en": "How many chemical elements are in the periodic table?"
-      },
-      "a": 118,
-      "unit": {
-        "ar": "عنصر",
-        "en": "elements"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Periodic table",
-          "ev": [
-            "118",
-            "elements"
-          ]
-        }
-      ]
-    },
-    {
       "id": "w-science-3-042",
       "cat": "w-science",
       "d": 2,
@@ -1516,8 +1363,8 @@
           "wiki": "en",
           "title": "Chlorophyll",
           "ev": [
-            "chlorophyll",
-            "green"
+            "chlorophyll is responsible for the green color",
+            "plants"
           ]
         }
       ]
@@ -1554,8 +1401,9 @@
           "wiki": "en",
           "title": "Proton",
           "ev": [
-            "proton",
-            "positive"
+            "proton is a stable subatomic particle",
+            "positive electric charge",
+            "proton"
           ]
         }
       ]
@@ -1604,8 +1452,8 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "مين العالم اللي وضع أول صورة للجدول الدوري للعناصر؟",
-        "en": "Which scientist created the first widely recognised periodic table?"
+        "ar": "مين العالم الروسي اللي قدّم الجدول الدوري للعناصر سنة 1869؟",
+        "en": "Which Russian chemist presented his periodic table of the elements in 1869?"
       },
       "a": {
         "ar": "ديمتري مندليف",
@@ -1630,8 +1478,9 @@
           "wiki": "en",
           "title": "Dmitri Mendeleev",
           "ev": [
-            "periodic table",
-            "Mendeleev"
+            "Mendeleev",
+            "extended version of the periodic table",
+            "6 March 1869"
           ]
         }
       ]
@@ -1768,9 +1617,16 @@
           "wiki": "en",
           "title": "Louis Pasteur",
           "ev": [
-            "pasteurization",
-            "rabies",
-            "vaccine"
+            "technique of treating milk and wine to stop bacterial contamination",
+            "pasteurization"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Louis Pasteur",
+          "ev": [
+            "discoveries of the principles of vaccination",
+            "fermentation"
           ]
         }
       ]
@@ -1791,14 +1647,14 @@
           "v": "1571"
         },
         {
-          "ar": "إسحاق نيوتن",
-          "en": "Isaac Newton",
-          "v": "1643"
-        },
-        {
           "ar": "مايكل فاراداي",
           "en": "Michael Faraday",
           "v": "1791"
+        },
+        {
+          "ar": "نيكولا تسلا",
+          "en": "Nikola Tesla",
+          "v": "1856"
         },
         {
           "ar": "روزاليند فرانكلين",
@@ -1811,32 +1667,32 @@
           "wiki": "en",
           "title": "Johannes Kepler",
           "ev": [
-            "1571",
-            "Kepler"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Isaac Newton",
-          "ev": [
-            "1643",
-            "Newton"
+            "Johannes Kepler",
+            "27 December 1571"
           ]
         },
         {
           "wiki": "en",
           "title": "Michael Faraday",
           "ev": [
-            "1791",
-            "Faraday"
+            "Michael Faraday",
+            "22 September 1791"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nikola Tesla",
+          "ev": [
+            "Nikola Tesla",
+            "10 July 1856"
           ]
         },
         {
           "wiki": "en",
           "title": "Rosalind Franklin",
           "ev": [
-            "1920",
-            "Franklin"
+            "Rosalind Elsie Franklin",
+            "25 July 1920"
           ]
         }
       ]
