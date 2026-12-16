@@ -1,0 +1,1821 @@
+{
+  "pack": "w-football-2",
+  "about": "World football, modern: World Cups 2014 to 2022, Euros, Champions League finals, Ballon d'Or winners, Messi, Ronaldo, Mbappé, Haaland and a few classic clubs.",
+  "questions": [
+    {
+      "id": "w-football-2-001",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب كأس العالم 2022 في قطر؟",
+        "en": "Who won the 2022 World Cup in Qatar?"
+      },
+      "a": {
+        "ar": "الأرجنتين",
+        "en": "Argentina"
+      },
+      "x": [
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "كرواتيا",
+          "en": "Croatia"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        }
+      ],
+      "note": {
+        "ar": "خلصت 3-3 وفازت الأرجنتين بالضربات الترجيحية.",
+        "en": "It ended 3-3 and Argentina won the shoot-out."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "Argentina were crowned the champions",
+            "penalties",
+            "3–3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-002",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب كأس العالم 2018 في روسيا؟",
+        "en": "Who won the 2018 World Cup in Russia?"
+      },
+      "a": {
+        "ar": "فرنسا",
+        "en": "France"
+      },
+      "x": [
+        {
+          "ar": "كرواتيا",
+          "en": "Croatia"
+        },
+        {
+          "ar": "بلجيكا",
+          "en": "Belgium"
+        },
+        {
+          "ar": "إنجلترا",
+          "en": "England"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup",
+          "ev": [
+            "France",
+            "Croatia",
+            "4–2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-003",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين سجّل هدف الفوز لألمانيا في نهائي كأس العالم 2014 ضد الأرجنتين؟",
+        "en": "Who scored Germany's winning goal in the 2014 World Cup final against Argentina?"
+      },
+      "a": {
+        "ar": "ماريو جوتزه",
+        "en": "Mario Götze"
+      },
+      "x": [
+        {
+          "ar": "توماس مولر",
+          "en": "Thomas Müller"
+        },
+        {
+          "ar": "توني كروس",
+          "en": "Toni Kroos"
+        },
+        {
+          "ar": "أندريه شورله",
+          "en": "André Schürrle"
+        }
+      ],
+      "note": {
+        "ar": "الهدف جه في الدقيقة 113.",
+        "en": "The goal came in the 113th minute."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2014 FIFA World Cup final",
+          "ev": [
+            "Götze",
+            "extra time",
+            "1–0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-004",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين خد جايزة أحسن لاعب (الكرة الذهبية) في كأس العالم 2022؟",
+        "en": "Who won the Golden Ball as best player of the 2022 World Cup?"
+      },
+      "a": {
+        "ar": "ليونيل ميسي",
+        "en": "Lionel Messi"
+      },
+      "x": [
+        {
+          "ar": "كيليان مبابي",
+          "en": "Kylian Mbappé"
+        },
+        {
+          "ar": "لوكا مودريتش",
+          "en": "Luka Modrić"
+        },
+        {
+          "ar": "أشرف حكيمي",
+          "en": "Achraf Hakimi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "Golden Ball",
+            "Messi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-005",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان هداف كأس العالم 2018 بـ 6 أهداف؟",
+        "en": "Who was top scorer at the 2018 World Cup with 6 goals?"
+      },
+      "a": {
+        "ar": "هاري كين",
+        "en": "Harry Kane"
+      },
+      "x": [
+        {
+          "ar": "كيليان مبابي",
+          "en": "Kylian Mbappé"
+        },
+        {
+          "ar": "روميلو لوكاكو",
+          "en": "Romelu Lukaku"
+        },
+        {
+          "ar": "أنطوان جريزمان",
+          "en": "Antoine Griezmann"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup",
+          "ev": [
+            "Harry Kane won",
+            "Golden Boot",
+            "with six"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-006",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب بطولة أمم أوروبا يورو 2016؟",
+        "en": "Who won Euro 2016?"
+      },
+      "a": {
+        "ar": "البرتغال",
+        "en": "Portugal"
+      },
+      "x": [
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "إسبانيا",
+          "en": "Spain"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        }
+      ],
+      "note": {
+        "ar": "كسبوا فرنسا 1-0 في الوقت الإضافي.",
+        "en": "They beat hosts France 1-0 after extra time."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2016",
+          "ev": [
+            "Portugal",
+            "won the tournament",
+            "France"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-007",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كسب يورو 2024 بعد ما هزم إنجلترا 2-1 في النهائي؟",
+        "en": "Who won Euro 2024 by beating England 2-1 in the final?"
+      },
+      "a": {
+        "ar": "إسبانيا",
+        "en": "Spain"
+      },
+      "x": [
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "البرتغال",
+          "en": "Portugal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2024",
+          "ev": [
+            "Spain",
+            "England",
+            "2–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-008",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الفريق الإنجليزي اللي هزمه ليفربول في نهائي دوري أبطال أوروبا 2019 في مدريد؟",
+        "en": "Which English club did Liverpool beat in the 2019 Champions League final in Madrid?"
+      },
+      "a": {
+        "ar": "توتنهام",
+        "en": "Tottenham Hotspur"
+      },
+      "x": [
+        {
+          "ar": "تشيلسي",
+          "en": "Chelsea"
+        },
+        {
+          "ar": "مانشستر سيتي",
+          "en": "Manchester City"
+        },
+        {
+          "ar": "أرسنال",
+          "en": "Arsenal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2019 UEFA Champions League final",
+          "ev": [
+            "Tottenham Hotspur",
+            "Madrid",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-009",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين سجّل هدف ريال مدريد الوحيد ضد ليفربول في نهائي دوري الأبطال 2022 في باريس؟",
+        "en": "Who scored Real Madrid's only goal against Liverpool in the 2022 Champions League final in Paris?"
+      },
+      "a": {
+        "ar": "فينيسيوس جونيور",
+        "en": "Vinícius Júnior"
+      },
+      "x": [
+        {
+          "ar": "كريم بنزيما",
+          "en": "Karim Benzema"
+        },
+        {
+          "ar": "رودريجو",
+          "en": "Rodrygo"
+        },
+        {
+          "ar": "فيدي فالفيردي",
+          "en": "Federico Valverde"
+        }
+      ],
+      "note": {
+        "ar": "هدف بنزيما اتلغى بعد مراجعة الفيديو.",
+        "en": "Benzema had a goal ruled out after a video review."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 UEFA Champions League final",
+          "ev": [
+            "Vinícius Júnior",
+            "1–0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-010",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مانشستر سيتي كسب دوري الأبطال لأول مرة سنة 2023 بعد ما هزم أنهي نادي في إسطنبول؟",
+        "en": "Manchester City won their first Champions League in 2023 by beating which club in Istanbul?"
+      },
+      "a": {
+        "ar": "إنتر ميلان",
+        "en": "Inter Milan"
+      },
+      "x": [
+        {
+          "ar": "ميلان",
+          "en": "AC Milan"
+        },
+        {
+          "ar": "يوفنتوس",
+          "en": "Juventus"
+        },
+        {
+          "ar": "نابولي",
+          "en": "Napoli"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2023 UEFA Champions League final",
+          "ev": [
+            "Manchester City",
+            "Inter Milan",
+            "Istanbul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-011",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين سجّل هدف التعادل لريال مدريد في الدقيقة 93 في نهائي دوري الأبطال 2014 ضد أتلتيكو؟",
+        "en": "Who scored Real Madrid's 93rd-minute equaliser in the 2014 Champions League final against Atlético?"
+      },
+      "a": {
+        "ar": "سيرجيو راموس",
+        "en": "Sergio Ramos"
+      },
+      "x": [
+        {
+          "ar": "جاريث بيل",
+          "en": "Gareth Bale"
+        },
+        {
+          "ar": "كريستيانو رونالدو",
+          "en": "Cristiano Ronaldo"
+        },
+        {
+          "ar": "أنخيل دي ماريا",
+          "en": "Ángel Di María"
+        }
+      ],
+      "note": {
+        "ar": "الماتش خلص 4-1 وده كان اللقب العاشر «لا ديسيما».",
+        "en": "Real won 4-1 for their tenth title, \"La Décima\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2014 UEFA Champions League final",
+          "ev": [
+            "Sergio Ramos",
+            "93rd minute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-012",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللاعب اللي كسر سيطرة ميسي ورونالدو على الكرة الذهبية سنة 2018؟",
+        "en": "Who broke the Messi-Ronaldo grip on the Ballon d'Or in 2018?"
+      },
+      "a": {
+        "ar": "لوكا مودريتش",
+        "en": "Luka Modrić"
+      },
+      "x": [
+        {
+          "ar": "أنطوان جريزمان",
+          "en": "Antoine Griezmann"
+        },
+        {
+          "ar": "كيليان مبابي",
+          "en": "Kylian Mbappé"
+        },
+        {
+          "ar": "رافائيل فاران",
+          "en": "Raphaël Varane"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 Ballon d'Or",
+          "ev": [
+            "Modrić",
+            "Messi",
+            "Ronaldo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-013",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين خد الكرة الذهبية سنة 2022؟",
+        "en": "Who won the Ballon d'Or in 2022?"
+      },
+      "a": {
+        "ar": "كريم بنزيما",
+        "en": "Karim Benzema"
+      },
+      "x": [
+        {
+          "ar": "ساديو ماني",
+          "en": "Sadio Mané"
+        },
+        {
+          "ar": "روبرت ليفاندوفسكي",
+          "en": "Robert Lewandowski"
+        },
+        {
+          "ar": "كيفن دي بروين",
+          "en": "Kevin De Bruyne"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 Ballon d'Or",
+          "ev": [
+            "Karim Benzema",
+            "won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-014",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "لقب «الكرة الذهبية» الثامن لميسي كان سنة كام؟",
+        "en": "In which year did Messi win his record eighth Ballon d'Or?"
+      },
+      "a": {
+        "ar": "2023",
+        "en": "2023"
+      },
+      "x": [
+        {
+          "ar": "2021",
+          "en": "2021"
+        },
+        {
+          "ar": "2022",
+          "en": "2022"
+        },
+        {
+          "ar": "2019",
+          "en": "2019"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2023 Ballon d'Or",
+          "ev": [
+            "Lionel Messi",
+            "eighth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-015",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نادي كسب الدوري الإنجليزي موسم 2015-16 بقيادة المدرب كلاوديو رانييري؟",
+        "en": "Which club won the 2015-16 Premier League under manager Claudio Ranieri?"
+      },
+      "a": {
+        "ar": "ليستر سيتي",
+        "en": "Leicester City"
+      },
+      "x": [
+        {
+          "ar": "توتنهام",
+          "en": "Tottenham Hotspur"
+        },
+        {
+          "ar": "ساوثهامبتون",
+          "en": "Southampton"
+        },
+        {
+          "ar": "وست هام",
+          "en": "West Ham United"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2015–16 Premier League",
+          "ev": [
+            "Leicester City",
+            "Claudio Ranieri were crowned champions for the first time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-016",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المدرب اللي قاد ليفربول للقب الدوري الإنجليزي موسم 2019-20 بعد 30 سنة؟",
+        "en": "Which manager led Liverpool to the 2019-20 Premier League title, their first in 30 years?"
+      },
+      "a": {
+        "ar": "يورجن كلوب",
+        "en": "Jürgen Klopp"
+      },
+      "x": [
+        {
+          "ar": "بيب جوارديولا",
+          "en": "Pep Guardiola"
+        },
+        {
+          "ar": "ماوريسيو بوكيتينو",
+          "en": "Mauricio Pochettino"
+        },
+        {
+          "ar": "برندن رودجرز",
+          "en": "Brendan Rodgers"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jürgen Klopp",
+          "ev": [
+            "Klopp",
+            "first league title triumph in 30 years"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-017",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المدرب اللي كسب مع ريال مدريد دوري الأبطال 3 مرات ورا بعض من 2016 لـ 2018؟",
+        "en": "Which manager won three Champions Leagues in a row with Real Madrid, from 2016 to 2018?"
+      },
+      "a": {
+        "ar": "زيدان",
+        "en": "Zidane"
+      },
+      "x": [
+        {
+          "ar": "كارلو أنشيلوتي",
+          "en": "Carlo Ancelotti"
+        },
+        {
+          "ar": "جوزيه مورينيو",
+          "en": "José Mourinho"
+        },
+        {
+          "ar": "بيب جوارديولا",
+          "en": "Pep Guardiola"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zinedine Zidane",
+          "ev": [
+            "Zidane",
+            "Champions League three consecutive times"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-018",
+      "cat": "w-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سنة 2017 برشلونة قلب الماتش بعد ما كان خسران 4-0 وكسب 6-1 على أنهي فريق؟",
+        "en": "In 2017 Barcelona came back from 4-0 down on aggregate and won 6-1 against which club?"
+      },
+      "a": {
+        "ar": "باريس سان جيرمان",
+        "en": "Paris Saint-Germain"
+      },
+      "x": [
+        {
+          "ar": "بايرن ميونخ",
+          "en": "Bayern Munich"
+        },
+        {
+          "ar": "ريال مدريد",
+          "en": "Real Madrid"
+        },
+        {
+          "ar": "يوفنتوس",
+          "en": "Juventus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2016–17 FC Barcelona season",
+          "ev": [
+            "Paris Saint-Germain",
+            "6–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-019",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ملعب سانتياجو برنابيو هو ملعب أنهي نادي؟",
+        "en": "The Santiago Bernabéu is the home stadium of which club?"
+      },
+      "a": {
+        "ar": "ريال مدريد",
+        "en": "Real Madrid"
+      },
+      "x": [
+        {
+          "ar": "برشلونة",
+          "en": "Barcelona"
+        },
+        {
+          "ar": "سيفيا",
+          "en": "Sevilla"
+        },
+        {
+          "ar": "فالنسيا",
+          "en": "Valencia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Santiago Bernabéu Stadium",
+          "ev": [
+            "Real Madrid",
+            "home stadium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-020",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيرلينج هالاند ساب بوروسيا دورتموند سنة 2022 وراح أنهي نادي؟",
+        "en": "Erling Haaland left Borussia Dortmund in 2022 to join which club?"
+      },
+      "a": {
+        "ar": "مانشستر سيتي",
+        "en": "Manchester City"
+      },
+      "x": [
+        {
+          "ar": "ريال مدريد",
+          "en": "Real Madrid"
+        },
+        {
+          "ar": "ليفربول",
+          "en": "Liverpool"
+        },
+        {
+          "ar": "برشلونة",
+          "en": "Barcelona"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Erling Haaland",
+          "ev": [
+            "Borussia Dortmund",
+            "2022 Haaland joined Manchester City"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-021",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "ليفاندوفسكي سجّل 41 هدف في الدوري الألماني موسم 2020-21 وكسر رقم أنهي لاعب؟",
+        "en": "In 2020-21 Lewandowski scored 41 Bundesliga goals, breaking whose record of 40?"
+      },
+      "a": {
+        "ar": "جيرد مولر",
+        "en": "Gerd Müller"
+      },
+      "x": [
+        {
+          "ar": "يورجن كلينسمان",
+          "en": "Jürgen Klinsmann"
+        },
+        {
+          "ar": "ميروسلاف كلوزه",
+          "en": "Miroslav Klose"
+        },
+        {
+          "ar": "كارل هاينز رومينيجه",
+          "en": "Karl-Heinz Rummenigge"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Robert Lewandowski",
+          "ev": [
+            "41 goals",
+            "Gerd Müller",
+            "40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-022",
+      "cat": "w-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ميسي سابَ برشلونة سنة 2021 وراح أنهي نادي؟",
+        "en": "Messi left Barcelona in 2021 for which club?"
+      },
+      "a": {
+        "ar": "باريس سان جيرمان",
+        "en": "Paris Saint-Germain"
+      },
+      "x": [
+        {
+          "ar": "مانشستر سيتي",
+          "en": "Manchester City"
+        },
+        {
+          "ar": "إنتر ميامي",
+          "en": "Inter Miami"
+        },
+        {
+          "ar": "يوفنتوس",
+          "en": "Juventus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lionel Messi",
+          "ev": [
+            "depart in 2021",
+            "Paris Saint-Germain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-023",
+      "cat": "w-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فريق هزمته البرازيل 3-1 في نهائي كوبا أمريكا 2019 على الماراكانا؟",
+        "en": "Brazil beat which team 3-1 in the 2019 Copa América final at the Maracanã?"
+      },
+      "a": {
+        "ar": "بيرو",
+        "en": "Peru"
+      },
+      "x": [
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "تشيلي",
+          "en": "Chile"
+        },
+        {
+          "ar": "كولومبيا",
+          "en": "Colombia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2019 Copa América",
+          "ev": [
+            "Brazil",
+            "Peru",
+            "3–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-024",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الأرجنتين كسبت نهائي كأس العالم 2014 ضد ألمانيا.",
+        "en": "Argentina won the 2014 World Cup final against Germany."
+      },
+      "a": false,
+      "note": {
+        "ar": "ألمانيا هي اللي كسبت 1-0 بعد وقت إضافي.",
+        "en": "Germany won 1-0 after extra time."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2014 FIFA World Cup final",
+          "ev": [
+            "1–0 victory for Germany",
+            "fourth World Cup title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-025",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "كأس العالم 2022 كان أول مونديال يتعمل في الشرق الأوسط.",
+        "en": "The 2022 World Cup was the first World Cup held in the Middle East."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "first World Cup",
+            "Middle East"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-026",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "تقنية الفيديو المساعد VAR اتستخدمت لأول مرة في كأس العالم سنة 2018.",
+        "en": "VAR was used at a World Cup for the first time in 2018."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup",
+          "ev": [
+            "video assistant referee",
+            "first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-027",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "ألمانيا عدّت من دور المجموعات في كأس العالم 2018.",
+        "en": "Germany got through the group stage at the 2018 World Cup."
+      },
+      "a": false,
+      "note": {
+        "ar": "ألمانيا حاملة اللقب خرجت من المجموعات لأول مرة من سنة 1938.",
+        "en": "The defending champions went out in the group stage for the first time since 1938."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup",
+          "ev": [
+            "Germany",
+            "eliminated",
+            "group stage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-028",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "إيطاليا ما اتأهلتش لكأس العالم 2022.",
+        "en": "Italy did not qualify for the 2022 World Cup."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Italy national football team",
+          "ev": [
+            "North Macedonia",
+            "failing to qualify for the World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-029",
+      "cat": "w-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "إنجلترا كسبت يورو 2020 بالضربات الترجيحية.",
+        "en": "England won Euro 2020 on penalties."
+      },
+      "a": false,
+      "note": {
+        "ar": "إيطاليا هي اللي كسبت بالترجيح على ملعب ويمبلي.",
+        "en": "Italy won the shoot-out at Wembley."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2020 final",
+          "ev": [
+            "Italy",
+            "England",
+            "penalties"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-030",
+      "cat": "w-football",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "رونالدو أول لاعب يسجل في 5 نسخ مختلفة من كأس العالم.",
+        "en": "Cristiano Ronaldo was the first man to score at five different World Cups."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cristiano Ronaldo",
+          "ev": [
+            "five",
+            "World Cups",
+            "score"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-031",
+      "cat": "w-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "إسبانيا كسبت يورو 2008 وكأس العالم 2010 ويورو 2012 ورا بعض.",
+        "en": "Spain won Euro 2008, the 2010 World Cup and Euro 2012 back to back."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spain national football team",
+          "ev": [
+            "Euro 2008",
+            "2010 FIFA World Cup",
+            "Euro 2012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-032",
+      "cat": "w-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "ميسي خد أول كرة ذهبية ليه سنة كام؟",
+        "en": "In which year did Messi win his first Ballon d'Or?"
+      },
+      "a": 2009,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2009 Ballon d'Or",
+          "ev": [
+            "was awarded to Lionel Messi",
+            "1 December 2009",
+            "the first of his"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-033",
+      "cat": "w-football",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "هالاند سجّل كام هدف في الدوري الإنجليزي موسم 2022-23؟",
+        "en": "How many Premier League goals did Haaland score in the 2022-23 season?"
+      },
+      "a": 36,
+      "unit": {
+        "ar": "هدف",
+        "en": "goals"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Erling Haaland",
+          "ev": [
+            "with 36 goals",
+            "record",
+            "Premier League season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-034",
+      "cat": "w-football",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "إسبانيا كسبت أول كأس عالم ليها سنة كام؟",
+        "en": "In which year did Spain win their first World Cup?"
+      },
+      "a": 2010,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Spain national football team",
+          "ev": [
+            "2010 FIFA World Cup",
+            "first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-035",
+      "cat": "w-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام منتخب شارك في يورو 2024؟",
+        "en": "How many teams took part in Euro 2024?"
+      },
+      "a": 24,
+      "unit": {
+        "ar": "منتخب",
+        "en": "teams"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UEFA Euro 2024",
+          "ev": [
+            "tournament involved 24 teams",
+            "Germany hosted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-036",
+      "cat": "w-football",
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الدول دي حسب سنة كسب كأس العالم، من الأقدم للأحدث.",
+        "en": "Put these World Cup winners in order of the year they won, earliest first."
+      },
+      "items": [
+        {
+          "ar": "إسبانيا",
+          "en": "Spain",
+          "v": "2010"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany",
+          "v": "2014"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France",
+          "v": "2018"
+        },
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina",
+          "v": "2022"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2010 FIFA World Cup final",
+          "ev": [
+            "final match of the 2010 FIFA World Cup",
+            "Spain"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2014 FIFA World Cup final",
+          "ev": [
+            "final match of the 2014 FIFA World Cup",
+            "Germany"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2018 FIFA World Cup final",
+          "ev": [
+            "final match of the 2018 FIFA World Cup",
+            "France"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup final",
+          "ev": [
+            "final match of the 2022 FIFA World Cup",
+            "Argentina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-037",
+      "cat": "w-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفرق دي حسب سنة كسب دوري الأبطال، من الأقدم للأحدث.",
+        "en": "Put these Champions League winners in order of the year they won, earliest first."
+      },
+      "items": [
+        {
+          "ar": "تشيلسي",
+          "en": "Chelsea",
+          "v": "2012"
+        },
+        {
+          "ar": "بايرن ميونخ",
+          "en": "Bayern Munich",
+          "v": "2013"
+        },
+        {
+          "ar": "برشلونة",
+          "en": "Barcelona",
+          "v": "2015"
+        },
+        {
+          "ar": "ليفربول",
+          "en": "Liverpool",
+          "v": "2019"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2012 UEFA Champions League final",
+          "ev": [
+            "2012 UEFA Champions League final",
+            "Chelsea"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2013 UEFA Champions League final",
+          "ev": [
+            "2013 UEFA Champions League final was the final match",
+            "Bayern Munich"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2015 UEFA Champions League final",
+          "ev": [
+            "2015 UEFA Champions League final was the final match",
+            "Barcelona"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2019 UEFA Champions League final",
+          "ev": [
+            "2019 UEFA Champions League final was the final match",
+            "Liverpool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-038",
+      "cat": "w-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب اللاعبين دول حسب سنة كسب الكرة الذهبية، من الأقدم للأحدث.",
+        "en": "Put these players in order of the year they won the Ballon d'Or, earliest first."
+      },
+      "items": [
+        {
+          "ar": "كريستيانو رونالدو",
+          "en": "Cristiano Ronaldo",
+          "v": "2008"
+        },
+        {
+          "ar": "ميسي",
+          "en": "Lionel Messi",
+          "v": "2012"
+        },
+        {
+          "ar": "لوكا مودريتش",
+          "en": "Luka Modrić",
+          "v": "2018"
+        },
+        {
+          "ar": "كريم بنزيما",
+          "en": "Karim Benzema",
+          "v": "2022"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2008 Ballon d'Or",
+          "ev": [
+            "2008",
+            "Cristiano Ronaldo",
+            "won"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2012 Ballon d'Or",
+          "ev": [
+            "2012",
+            "Lionel Messi",
+            "won"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2018 Ballon d'Or",
+          "ev": [
+            "2018",
+            "Modrić",
+            "won"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2022 Ballon d'Or",
+          "ev": [
+            "2022",
+            "Karim Benzema",
+            "won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-039",
+      "cat": "w-football",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما كانش في نصف نهائي كأس العالم 2022؟",
+        "en": "Which of these was not in the 2022 World Cup semi-finals?"
+      },
+      "a": {
+        "ar": "البرازيل",
+        "en": "Brazil"
+      },
+      "x": [
+        {
+          "ar": "الأرجنتين",
+          "en": "Argentina"
+        },
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        }
+      ],
+      "why": {
+        "ar": "البرازيل خرجت من ربع النهائي قدام كرواتيا.",
+        "en": "Brazil went out in the quarter-finals to Croatia."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2022 FIFA World Cup",
+          "ev": [
+            "Brazil",
+            "quarter-finals",
+            "Croatia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-040",
+      "cat": "w-football",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش حارس مرمى؟",
+        "en": "Which of these is not a goalkeeper?"
+      },
+      "a": {
+        "ar": "فيرجيل فان دايك",
+        "en": "Virgil van Dijk"
+      },
+      "x": [
+        {
+          "ar": "مانويل نوير",
+          "en": "Manuel Neuer"
+        },
+        {
+          "ar": "تيبو كورتوا",
+          "en": "Thibaut Courtois"
+        },
+        {
+          "ar": "أليسون",
+          "en": "Alisson"
+        }
+      ],
+      "why": {
+        "ar": "فان دايك مدافع، والتلاتة التانيين حراس مرمى.",
+        "en": "Van Dijk is a defender; the other three are goalkeepers."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Virgil van Dijk",
+          "ev": [
+            "Dutch professional",
+            "plays as a centre-back"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Manuel Neuer",
+          "ev": [
+            "German professional",
+            "plays as a goalkeeper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Thibaut Courtois",
+          "ev": [
+            "Belgian professional",
+            "plays as a goalkeeper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alisson Becker",
+          "ev": [
+            "Brazilian professional",
+            "plays as a goalkeeper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-041",
+      "cat": "w-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا كابتن منتخب كرواتيا في كأس العالم 2018.",
+          "en": "I captained Croatia at the 2018 World Cup."
+        },
+        {
+          "ar": "اتولدت في زادار سنة 1985 واتربيت في قرية صغيرة جنبها.",
+          "en": "I was born in Zadar in 1985 and raised in a small village nearby."
+        },
+        {
+          "ar": "خدت جايزة أحسن لاعب في كأس العالم 2018 رغم إننا خسرنا النهائي.",
+          "en": "I won the Golden Ball at the 2018 World Cup even though we lost the final."
+        },
+        {
+          "ar": "خدت الكرة الذهبية سنة 2018 ولاعب خط وسط.",
+          "en": "I won the 2018 Ballon d'Or as a midfielder."
+        }
+      ],
+      "a": {
+        "ar": "لوكا مودريتش",
+        "en": "Luka Modrić"
+      },
+      "x": [
+        {
+          "ar": "إيفان راكيتيتش",
+          "en": "Ivan Rakitić"
+        },
+        {
+          "ar": "ماريو ماندزوكيتش",
+          "en": "Mario Mandžukić"
+        },
+        {
+          "ar": "إيفان بيريشيتش",
+          "en": "Ivan Perišić"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Luka Modrić",
+          "ev": [
+            "born on 9 September 1985 in Zadar",
+            "raised in the hamlet"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Luka Modrić",
+          "ev": [
+            "Golden Ball",
+            "best player in 2018"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2018 Ballon d'Or",
+          "ev": [
+            "Modrić",
+            "won"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-042",
+      "cat": "w-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مهاجم نرويجي، وأبويا كان لاعب كرة هو كمان.",
+          "en": "I am a Norwegian striker, and my father was a footballer too."
+        },
+        {
+          "ar": "اتولدت في ليدز سنة 2000.",
+          "en": "I was born in Leeds in 2000."
+        },
+        {
+          "ar": "لعبت في بوروسيا دورتموند قبل ما أروح الدوري الإنجليزي سنة 2022.",
+          "en": "I played for Borussia Dortmund before moving to England in 2022."
+        },
+        {
+          "ar": "سجلت 36 هدف في موسم واحد من الدوري الإنجليزي 2022-23.",
+          "en": "I scored 36 league goals in the 2022-23 Premier League season."
+        }
+      ],
+      "a": {
+        "ar": "إيرلينج هالاند",
+        "en": "Erling Haaland"
+      },
+      "x": [
+        {
+          "ar": "كيليان مبابي",
+          "en": "Kylian Mbappé"
+        },
+        {
+          "ar": "هاري كين",
+          "en": "Harry Kane"
+        },
+        {
+          "ar": "فيكتور أوسيمين",
+          "en": "Victor Osimhen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Erling Haaland",
+          "ev": [
+            "born on 21 July 2000 in Leeds",
+            "his father"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Erling Haaland",
+          "ev": [
+            "with 36 goals",
+            "record",
+            "Premier League season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-043",
+      "cat": "w-football",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في روزاريو بالأرجنتين.",
+          "en": "I was born in Rosario, Argentina."
+        },
+        {
+          "ar": "سبت برشلونة سنة 2021 وروحت باريس.",
+          "en": "I left Barcelona for Paris in 2021."
+        },
+        {
+          "ar": "كسبت الكرة الذهبية 8 مرات لحد 2023.",
+          "en": "I won the Ballon d'Or eight times by 2023."
+        },
+        {
+          "ar": "قدت الأرجنتين لكأس العالم سنة 2022.",
+          "en": "I led Argentina to the 2022 World Cup title."
+        }
+      ],
+      "a": {
+        "ar": "ليونيل ميسي",
+        "en": "Lionel Messi"
+      },
+      "x": [
+        {
+          "ar": "نيمار",
+          "en": "Neymar"
+        },
+        {
+          "ar": "كريستيانو رونالدو",
+          "en": "Cristiano Ronaldo"
+        },
+        {
+          "ar": "سيرجيو أجويرو",
+          "en": "Sergio Agüero"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lionel Messi",
+          "ev": [
+            "was born on 24 June 1987",
+            "in Rosario"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lionel Messi",
+          "ev": [
+            "depart in 2021",
+            "Paris Saint-Germain"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lionel Messi",
+          "ev": [
+            "led Argentina to victory",
+            "2022 World Cup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lionel Messi",
+          "ev": [
+            "record eight time",
+            "Ballon d'Or winner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-044",
+      "cat": "w-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "أغنية ليفربول الشهيرة اسمها «You'll Never Walk ___»",
+        "en": "Liverpool's famous anthem is \"You'll Never Walk ___\""
+      },
+      "a": {
+        "ar": "Alone",
+        "en": "Alone"
+      },
+      "x": [
+        {
+          "ar": "Away",
+          "en": "Away"
+        },
+        {
+          "ar": "Apart",
+          "en": "Apart"
+        },
+        {
+          "ar": "Again",
+          "en": "Again"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "You'll Never Walk Alone",
+          "ev": [
+            "You'll Never Walk Alone",
+            "Liverpool",
+            "anthem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-045",
+      "cat": "w-football",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "شعار برشلونة «Més que un ___»",
+        "en": "Barcelona's motto is \"Més que un ___\" (More than a ___)"
+      },
+      "a": {
+        "ar": "club",
+        "en": "club"
+      },
+      "x": [
+        {
+          "ar": "team",
+          "en": "team"
+        },
+        {
+          "ar": "game",
+          "en": "game"
+        },
+        {
+          "ar": "city",
+          "en": "city"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "FC Barcelona",
+          "ev": [
+            "Més que un club",
+            "motto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-football-2-046",
+      "cat": "w-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐦🔴",
+      "q": {
+        "ar": "أنهي نادي شعاره طير اسمه «ليفر بيرد»؟",
+        "en": "Which club has the Liver Bird on its badge?"
+      },
+      "a": {
+        "ar": "ليفربول",
+        "en": "Liverpool"
+      },
+      "x": [
+        {
+          "ar": "مانشستر يونايتد",
+          "en": "Manchester United"
+        },
+        {
+          "ar": "أرسنال",
+          "en": "Arsenal"
+        },
+        {
+          "ar": "بايرن ميونخ",
+          "en": "Bayern Munich"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Liverpool F.C.",
+          "ev": [
+            "Liverpool",
+            "liver bird is the club's badge"
+          ]
+        }
+      ]
+    }
+  ]
+}
