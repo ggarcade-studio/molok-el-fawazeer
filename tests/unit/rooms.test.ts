@@ -3,7 +3,7 @@ import { getCrew, resetCrew } from "@/lib/server/crews";
 import { resetStats, tallyOf } from "@/lib/server/stats";
 import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
 import { readingMs } from "@/lib/engine";
-import { DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
+import { EXTRA_BUZZ_MS, EXTRA_MS, DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
 
 // Online rooms, driven the way browsers drive them: join, open the live feed,
 // send actions. The clock is faked so a whole game runs in milliseconds, and
@@ -839,6 +839,92 @@ describe("the final wager", () => {
     r.seats[1].send("answer", { answer: truth(r.code) });
     expect(me(r.host).score).toBe(before - 200);
     expect(me(r.seats[1]).delta).toBe(100); // no bet, plain points
+  });
+});
+
+describe("help tools: extra time and a peek", () => {
+  it("extra time gives one player ten more seconds of their own when everyone answers", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    const [host, guest] = r.seats;
+    const deadline = host.view.deadline;
+    expect(host.view.yours.extra).toBe(1);
+    host.send("time");
+    expect(host.view.yours).toMatchObject({ extra: 0, extraUntil: deadline + EXTRA_MS });
+    expect(guest.view.yours.extraUntil).toBe(0); // only theirs
+    host.send("time"); // once a game
+    expect(host.view.yours.extraUntil).toBe(deadline + EXTRA_MS);
+    guest.send("answer", { answer: wrong(r.code) });
+    // Past the shared clock, the question waits for the one with extra time.
+    await tick(deadline - Date.now() + 2000);
+    expect(host.view.phase).toBe("question");
+    host.send("answer", { answer: truth(r.code) });
+    expect(host.view.phase).toBe("reveal");
+    expect(me(host)).toMatchObject({ correct: true });
+  });
+
+  it("extra time runs out like the clock: no answer means no points", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });
+    await begin(r);
+    r.host.send("time");
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    await tick(r.host.view.yours.extraUntil - Date.now() + 1500);
+    expect(r.host.view.phase).toBe("reveal");
+    expect(me(r.host).correct).toBeNull();
+  });
+
+  it("extra time after a buzz adds five seconds to the answer", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc"] }, "buzz");
+    await begin(r);
+    r.seats[1].send("buzz");
+    const until = r.host.view.buzz!.until;
+    r.host.send("time"); // not the one answering
+    expect(r.host.view.buzz!.until).toBe(until);
+    r.seats[1].send("time");
+    expect(r.host.view.buzz!.until).toBe(until + EXTRA_BUZZ_MS);
+    await tick(until - Date.now() + 1000); // past the old limit, inside the new one
+    expect(r.host.view.buzz).toMatchObject({ by: r.seats[1].pid });
+    r.seats[1].send("answer", { answer: truth(r.code) });
+    expect(me(r.seats[1]).correct).toBe(true);
+  });
+
+  it("a peek shows how the others who answered split over the options, live, and only to that player", async () => {
+    const r = room(["Hamada", "Mokhtar", "Salma"], { types: ["mc"] });
+    await begin(r);
+    const [a, b, c] = r.seats;
+    const right = truth(r.code) as number;
+    const other = (right + 1) % 4;
+    a.send("answer", { answer: right });
+    expect(b.view.yours.peek).toBeNull();
+    b.send("peek");
+    expect(b.view.yours.peeks).toBe(0);
+    expect(b.view.yours.peek![right]).toBe(1);
+    expect(b.view.yours.peek!.reduce((x, y) => x + y, 0)).toBe(1);
+    expect(c.view.yours.peek).toBeNull(); // nobody else sees it
+    c.send("answer", { answer: other });
+    expect(b.view.yours.peek![other]).toBe(1); // it follows the answers as they come in
+    b.send("answer", { answer: right });
+    await tick(REVEAL_MS + 50);
+    expect(b.view.yours.peek).toBeNull(); // only for that question
+    b.send("peek"); // once a game
+    expect(b.view.yours.peek).toBeNull();
+  });
+
+  it("can be switched off, and leave the buzzer, numbers and a tie-break alone", async () => {
+    const off = room(["Hamada", "Mokhtar"], { types: ["mc"], time: false, peek: false });
+    await begin(off);
+    expect(off.host.view.yours).toMatchObject({ extra: 0, peeks: 0 });
+    off.host.send("time");
+    off.host.send("peek");
+    expect(off.host.view.yours).toMatchObject({ extraUntil: 0, peek: null });
+    const num = room(["Hamada", "Mokhtar"], { types: ["num"] });
+    await begin(num);
+    num.host.send("peek"); // nothing to split over
+    expect(num.host.view.yours.peek).toBeNull();
+    const buzz = room(["Hamada", "Mokhtar"], { types: ["mc"] }, "buzz");
+    await begin(buzz);
+    buzz.host.send("peek"); // a peek is for questions everyone answers
+    expect(buzz.host.view.yours.peeks).toBe(1);
   });
 });
 

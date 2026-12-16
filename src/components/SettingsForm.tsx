@@ -2,6 +2,7 @@
 
 import { fill, MIX_TEXT, questionsLabel, TYPE_TEXT } from "@/lib/strings";
 import { CATEGORIES, categoryOf, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
+import { HELP_FACE } from "./HelpBar";
 import { useLang } from "./Providers";
 
 interface Props {
@@ -36,11 +37,16 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
 
   const twists = [
     { key: "speed", name: t.twistSpeed, hint: t.twistSpeedHint },
-    { key: "joker", name: t.twistJoker, hint: t.twistJokerHint },
     { key: "pick", name: t.twistPick, hint: t.twistPickHint },
     { key: "wager", name: t.twistWager, hint: t.twistWagerHint },
-    { key: "fifty", name: t.twistFifty, hint: t.twistFiftyHint },
     { key: "show", name: t.twistShow, hint: t.twistShowHint },
+  ] as const;
+  // The help tools, each with the face it has on its button in the game.
+  const helps = [
+    { key: "joker", face: HELP_FACE.double, name: t.twistJoker, hint: t.twistJokerHint },
+    { key: "fifty", face: HELP_FACE.fifty, name: t.twistFifty, hint: t.twistFiftyHint },
+    { key: "time", face: HELP_FACE.time, name: t.twistTime, hint: t.twistTimeHint },
+    { key: "peek", face: HELP_FACE.peek, name: t.twistPeek, hint: t.twistPeekHint },
   ] as const;
 
   return (
@@ -146,6 +152,26 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
 
       {!local && (
         <fieldset disabled={disabled}>
+          <legend className="display mb-2 text-xl">{t.helpTitle}</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {helps.map((help) => (
+              <button key={help.key} type="button" role="switch" aria-checked={value[help.key]} aria-label={help.name} className="switch" data-help-setting={help.key} onClick={() => onChange({ [help.key]: !value[help.key] })}>
+                <span className="help-badge" dir="ltr" aria-hidden>
+                  {help.face}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-bold">{help.name}</span>
+                  <span className="block text-xs opacity-75">{help.hint}</span>
+                </span>
+                <span className="switch-knob" aria-hidden />
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {!local && (
+        <fieldset disabled={disabled}>
           <legend className="display mb-2 text-xl">{t.twistsTitle}</legend>
           <div className="grid gap-2 sm:grid-cols-2">
             {twists.map((twist) => (
@@ -193,11 +219,15 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
   ];
   const twists = [
     [value.speed, t.twistSpeed],
-    [value.joker, t.twistJoker],
     [value.pick, t.twistPick],
     [value.wager, t.twistWager],
-    [value.fifty, t.twistFifty],
     [value.show, t.twistShow],
+  ] as const;
+  const helps = [
+    [value.joker, HELP_FACE.double, t.twistJoker, t.twistJokerHint],
+    [value.fifty, HELP_FACE.fifty, t.twistFifty, t.twistFiftyHint],
+    [value.time, HELP_FACE.time, t.twistTime, t.twistTimeHint],
+    [value.peek, HELP_FACE.peek, t.twistPeek, t.twistPeekHint],
   ] as const;
   return (
     <section className="flex flex-col gap-3" aria-label={t.summaryTitle} data-summary>
@@ -209,6 +239,26 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
           </li>
         ))}
       </ul>
+      {helps.some(([on]) => on) && (
+        <>
+          <h3 className="font-bold">{t.helpTitle}</h3>
+          <ul className="grid gap-2 sm:grid-cols-2" data-help-summary>
+            {helps
+              .filter(([on]) => on)
+              .map(([, face, name, hint]) => (
+                <li key={name} className="flex items-center gap-2 text-sm">
+                  <span className="help-badge" dir="ltr" aria-hidden>
+                    {face}
+                  </span>
+                  <span className="min-w-0">
+                    <b className="block">{name}</b>
+                    <span className="block text-xs opacity-75">{hint}</span>
+                  </span>
+                </li>
+              ))}
+          </ul>
+        </>
+      )}
       <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
         {twists.map(([on, name]) => (
           <li key={name} className={on ? "" : "line-through opacity-45"}>

@@ -24,6 +24,8 @@ import {
   CATEGORY_IDS,
   DEFAULT_SETTINGS,
   FORMATS,
+  EXTRA_BUZZ_MS,
+  EXTRA_MS,
   JOKERS_PER_GAME,
   QUESTION_CHOICES,
   ROUND_SIZE,
@@ -102,6 +104,10 @@ export interface Player {
   bet: number | null;
   fifty: number; // 50:50s left this game
   cut: number[]; // options a 50:50 took off this player's phone
+  extra: number; // "extra time" left this game
+  extraUntil: number; // this question: their own deadline, once they took extra time
+  peeks: number; // peeks left this game
+  peeked: boolean; // this question: they are seeing how the others answered
 }
 
 /** The question on the table. */
@@ -331,6 +337,10 @@ export function joinRoom(room: Room, rawName: unknown): { pid: string; token: st
     bet: null,
     fifty: room.settings.fifty ? 1 : 0,
     cut: [],
+    extra: room.settings.time ? 1 : 0,
+    extraUntil: 0,
+    peeks: room.settings.peek ? 1 : 0,
+    peeked: false,
   };
   room.players.set(player.id, player);
   if (!room.hostId || !room.players.has(room.hostId)) room.hostId = player.id;
@@ -444,10 +454,27 @@ export function viewFor(room: Room, pid: string): RoomView {
       maxBet: maxBet(me?.score ?? 0),
       fifty: me?.fifty ?? 0,
       cut: me?.cut ?? [],
+      extra: me?.extra ?? 0,
+      extraUntil: me?.extraUntil ?? 0,
+      peeks: me?.peeks ?? 0,
+      peek: asking && me?.peeked ? peekOf(room, me.id) : null,
       // A show-round prompt's judge, and only they, sees what to judge by.
       judge: asking && live.s.q.type === "say" && me && pid === rulerOf(room) ? { key: (live.s.q.a as Bi | undefined) ?? null } : null,
     },
   };
+}
+
+/** How the other players who have answered so far split over the options (true then false for a true-or-false). */
+function peekOf(room: Room, pid: string): number[] {
+  const live = room.live!;
+  const slots = live.s.q.type === "tf" ? 2 : (live.s.options?.length ?? 0);
+  const counts = Array.from({ length: slots }, () => 0);
+  for (const p of room.players.values()) {
+    if (p.id === pid || p.answer === null) continue;
+    const at = live.s.q.type === "tf" ? (p.answer === true ? 0 : 1) : (p.answer as number);
+    if (Number.isInteger(at) && at >= 0 && at < slots) counts[at]++;
+  }
+  return counts;
 }
 
 // ---- live connections ----
@@ -581,6 +608,8 @@ function startGame(room: Room) {
     p.streak = 0;
     p.jokers = room.settings.joker ? JOKERS_PER_GAME : 0;
     p.fifty = room.settings.fifty ? 1 : 0;
+    p.extra = room.settings.time ? 1 : 0;
+    p.peeks = room.settings.peek ? 1 : 0;
     resetForQuestion(p);
     p.bet = null;
   }
@@ -599,6 +628,8 @@ function resetForQuestion(p: Player) {
   p.out = false;
   p.rank = null;
   p.cut = [];
+  p.extraUntil = 0;
+  p.peeked = false;
 }
 
 /** Who chooses the next category: the lowest scorer who is here (of the last team, with teams). */
@@ -766,10 +797,11 @@ function step(room: Room) {
     broadcast(room);
     return;
   }
-  // Anyone who committed to a "who am I?" at the last second still gets their time to pick.
-  const waiting = [...room.players.values()].filter((p) => p.lockedAt && p.answer === null && p.lockUntil > Date.now() && p.streams > 0);
+  // Anyone who committed to a "who am I?" at the last second, or took extra time, still gets their time to answer.
+  const ownDeadline = (p: Player) => Math.max(p.lockedAt ? p.lockUntil : 0, p.extraUntil || 0);
+  const waiting = [...room.players.values()].filter((p) => p.answer === null && ownDeadline(p) > Date.now() && p.streams > 0);
   if (live.mode === "all" && waiting.length) {
-    setTimer(room, Math.max(...waiting.map((p) => p.lockUntil)) - Date.now() + GRACE_MS, "reveal");
+    setTimer(room, Math.max(...waiting.map(ownDeadline)) - Date.now() + GRACE_MS, "reveal");
     return;
   }
   reveal(room);
@@ -990,7 +1022,7 @@ function applySettings(room: Room, input: Record<string, unknown>) {
     const types = QTYPES.filter((t) => (input.types as unknown[]).includes(t));
     next.types = types.length === QTYPES.length ? [] : types;
   }
-  for (const flag of ["speed", "joker", "pick", "wager", "fifty", "show"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
+  for (const flag of ["speed", "joker", "pick", "wager", "fifty", "time", "peek", "show"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
 
   const teamsChanged = next.teams !== room.settings.teams;
   room.settings = next;
@@ -998,6 +1030,8 @@ function applySettings(room: Room, input: Record<string, unknown>) {
   for (const p of room.players.values()) {
     p.jokers = next.joker ? JOKERS_PER_GAME : 0;
     p.fifty = next.fifty ? 1 : 0;
+    p.extra = next.time ? 1 : 0;
+    p.peeks = next.peek ? 1 : 0;
   }
   refreshStock(room);
 }
@@ -1170,6 +1204,37 @@ export function act(room: Room, body: Record<string, unknown>) {
       player.fifty--;
       break;
     }
+    case "time": {
+      // Extra time, once a game: ten more seconds of your own when everyone answers, five more after your buzz.
+      // (A room saved before these existed has no count: no extra time.)
+      if (room.phase !== "question" || !live || !room.settings.time || !(player.extra > 0)) return;
+      if (live.mode === "buzz") {
+        if (live.buzzBy !== player.id) return;
+        live.buzzUntil += EXTRA_BUZZ_MS;
+        setTimer(room, live.buzzUntil - now + GRACE_MS, "buzz", player.id);
+      } else {
+        if (player.answer !== null || (live.tiebreak && !live.tiebreak.includes(player.id))) return;
+        if (live.s.q.type === "who") {
+          if (!player.lockedAt) return;
+          player.lockUntil += EXTRA_MS;
+        } else {
+          if (now > live.stepAt + GRACE_MS) return;
+          player.extraUntil = Math.max(live.stepAt, now) + EXTRA_MS;
+        }
+      }
+      player.extra--;
+      break;
+    }
+    case "peek": {
+      // A peek, once a game: how the others who have answered so far split over the options.
+      if (room.phase !== "question" || !live || !room.settings.peek || !(player.peeks > 0) || player.peeked) return;
+      if (live.mode !== "all" || live.tiebreak || player.answer !== null) return;
+      if (!live.s.options && live.s.q.type !== "tf") return;
+      if (live.s.q.type === "who" && !player.lockedAt) return;
+      player.peeked = true;
+      player.peeks--;
+      break;
+    }
     case "answer": {
       if (room.phase !== "question" || !live) return;
       if (live.s.q.type === "say") return; // said out loud, and the judge rules on it
@@ -1187,7 +1252,7 @@ export function act(room: Room, body: Record<string, unknown>) {
       if (live.s.q.type === "who") {
         if (!player.lockedAt || now > player.lockUntil + GRACE_MS) return;
       } else {
-        if (now > live.stepAt + GRACE_MS) return;
+        if (now > Math.max(live.stepAt, player.extraUntil || 0) + GRACE_MS) return;
         arm(room, player, body.joker);
       }
       player.answer = body.answer;

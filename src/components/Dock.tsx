@@ -42,6 +42,8 @@ interface DockProps {
   guesses?: Guess[];
   /** Shown under the controls at the reveal (the countdown to the next question). */
   footer?: React.ReactNode;
+  /** A peek: how the others who answered so far split over the options (true then false). */
+  peek?: number[] | null;
   /** Shown under the controls all the time (a one-phone judge's "who got it right?"); the footer shows only after the reveal. */
   panel?: React.ReactNode;
   /** A big screen shows the choices but nobody taps them. */
@@ -63,7 +65,17 @@ function Picks({ list }: { list?: Pick[] }) {
   );
 }
 
-function Options({ q, sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "q" | "sol" | "mine" | "onAnswer" | "picks" | "readOnly">) {
+/** A peek's count on an option: how many of the others picked it so far. */
+function Peek({ n }: { n: number | undefined }) {
+  if (n === undefined) return null;
+  return (
+    <span className="peek-count" dir="ltr" aria-hidden>
+      👀 {n}
+    </span>
+  );
+}
+
+function Options({ q, sol, mine, onAnswer, picks, readOnly, peek }: Pick_<DockProps, "q" | "sol" | "mine" | "onAnswer" | "picks" | "readOnly" | "peek">) {
   const { sayQ: say, qattrs } = useLang();
   const options = q.options ?? [];
   const done = mine !== null || Boolean(sol) || Boolean(readOnly);
@@ -79,6 +91,7 @@ function Options({ q, sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "
           <button key={i} type="button" className={`btn opt ${label.length > 24 ? "opt-long" : ""} ${state}`} disabled={done || gone} aria-pressed={chosen} onClick={() => onAnswer(i)}>
             <span {...qattrs}>{label}</span>
             {sol && <Picks list={picks?.[String(i)]} />}
+            {!sol && peek && <Peek n={peek[i]} />}
           </button>
         );
       })}
@@ -89,7 +102,7 @@ function Options({ q, sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "
 // TypeScript's Pick, renamed because this file has a Pick of its own.
 type Pick_<T, K extends keyof T> = { [P in K]: T[P] };
 
-function TrueFalse({ sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "sol" | "mine" | "onAnswer" | "picks" | "readOnly">) {
+function TrueFalse({ sol, mine, onAnswer, picks, readOnly, peek }: Pick_<DockProps, "sol" | "mine" | "onAnswer" | "picks" | "readOnly" | "peek">) {
   const { t } = useLang();
   const done = mine !== null || Boolean(sol) || Boolean(readOnly);
   const button = (value: boolean) => {
@@ -101,6 +114,7 @@ function TrueFalse({ sol, mine, onAnswer, picks, readOnly }: Pick_<DockProps, "s
         {value ? <Check /> : <Close />}
         {value ? t.tfTrue : t.tfFalse}
         {sol && <Picks list={picks?.[String(value)]} />}
+        {!sol && peek && <Peek n={peek[value ? 0 : 1]} />}
       </button>
     );
   };
@@ -230,7 +244,7 @@ function useOpenFrom(at: number): boolean {
   return open;
 }
 
-export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, panel, readOnly, judge, tableJudge }: DockProps) {
+export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, panel, readOnly, judge, tableJudge, peek }: DockProps) {
   const { t, sayQ: say } = useLang();
   const buzzOpen = useOpenFrom(buzzer?.opensAt ?? 0);
   const options = isOptionType(q.type);
@@ -356,7 +370,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
       </button>
     );
   } else if (q.type === "tf") {
-    controls = <TrueFalse sol={null} mine={mine} onAnswer={onAnswer} />;
+    controls = <TrueFalse sol={null} mine={mine} onAnswer={onAnswer} peek={peek} />;
   } else if (q.type === "num") {
     controls =
       mine === null ? (
@@ -370,7 +384,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
   } else if (q.type === "order") {
     controls = Array.isArray(mine) ? <OrderGiven q={q} sol={null} mine={mine} /> : <OrderPicker q={q} onAnswer={onAnswer} />;
   } else {
-    controls = <Options q={q} sol={null} mine={mine} onAnswer={onAnswer} />;
+    controls = <Options q={q} sol={null} mine={mine} onAnswer={onAnswer} peek={peek} />;
     // You buzzed, or committed to a "who am I?": the clock is on you alone.
     const until = buzzer?.state === "mine" ? buzzer.until : q.type === "who" && locked && mine === null ? lockUntil : 0;
     if (until) {

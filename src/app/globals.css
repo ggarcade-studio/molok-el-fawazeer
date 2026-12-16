@@ -366,6 +366,108 @@
     box-shadow: inset 0 0 0 3px var(--color-ink);
   }
 
+  /* The help tools: one row above the answers, each with how many are left. */
+  .helpbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .help {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    min-height: 2.6rem;
+    min-width: 2.9rem;
+    padding: 0 0.75rem;
+    border-radius: 999px;
+    background: var(--color-royal);
+    color: var(--color-milk);
+    font-weight: 800;
+    box-shadow:
+      inset 0 0 0 2px rgb(255 246 224 / 0.16),
+      0 3px 0 var(--color-plum);
+    transition:
+      transform 0.08s,
+      background 0.15s;
+  }
+  .help-face {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    line-height: 1;
+  }
+  .help-name {
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  .help-left {
+    position: absolute;
+    top: -0.4rem;
+    inset-inline-end: -0.35rem;
+    display: grid;
+    place-items: center;
+    min-width: 1.25rem;
+    height: 1.25rem;
+    padding: 0 0.25rem;
+    border-radius: 999px;
+    background: var(--color-mango);
+    color: var(--color-ink);
+    font-size: 0.72rem;
+    font-weight: 800;
+    box-shadow: 0 0 0 2px var(--color-night);
+  }
+  .help[data-left="0"] .help-left {
+    background: var(--color-milk-deep);
+  }
+  .help[aria-pressed="true"] {
+    background: var(--color-mango);
+    color: var(--color-ink);
+    box-shadow: 0 3px 0 var(--color-mango-deep);
+  }
+  .help:disabled:not([aria-pressed="true"]) {
+    opacity: 0.4;
+  }
+  .help:active:not(:disabled) {
+    transform: translateY(2px);
+  }
+  /* Four help tools and the reactions share one row on a phone: the names show where there is room. */
+  @media (max-width: 459px) {
+    .help-name {
+      display: none;
+    }
+  }
+  /* A help tool's face beside its name in the lobby, as it looks in the game. */
+  .help-badge {
+    display: grid;
+    flex: none;
+    place-items: center;
+    min-width: 2.9rem;
+    height: 2.3rem;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    background: var(--color-royal);
+    color: var(--color-milk);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    box-shadow: inset 0 0 0 2px rgb(255 246 224 / 0.16);
+  }
+  /* A peek's count: a small tag on the corner of an option, so the option's text keeps its room. */
+  .peek-count {
+    position: absolute;
+    top: -0.5rem;
+    inset-inline-start: 0.6rem;
+    padding: 0 0.45rem;
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: var(--color-milk);
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.25rem;
+    white-space: nowrap;
+    box-shadow: 0 0 0 2px var(--color-mango);
+  }
+
   /* Choice chips (topics, round counts) and choice cards (decks). */
   .chip {
     display: inline-flex;
