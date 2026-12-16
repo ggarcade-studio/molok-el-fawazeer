@@ -1,0 +1,1801 @@
+{
+  "pack": "w-music-3",
+  "about": "Modern K-pop: NewJeans, aespa, IVE, LE SSERAFIM, TWICE, BTS and BLACKPINK solo hits, the newest groups, and a few classics.",
+  "questions": [
+    {
+      "id": "w-music-3-001",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة NewJeans اتكوّنت على إيد شركة فرعية تابعة لأنهي شركة؟",
+        "en": "NewJeans was formed by ADOR, a sub-label of which company?"
+      },
+      "a": {
+        "ar": "هايب",
+        "en": "Hybe"
+      },
+      "x": [
+        {
+          "ar": "إس إم",
+          "en": "SM"
+        },
+        {
+          "ar": "جي واي بي",
+          "en": "JYP"
+        },
+        {
+          "ar": "واي جي",
+          "en": "YG"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "formed by ADOR, a",
+            "sub-label of Hybe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-003",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم أول سينجل طلّعته NewJeans سنة 2022؟",
+        "en": "What was the first single NewJeans released, in 2022?"
+      },
+      "a": {
+        "ar": "Attention",
+        "en": "Attention"
+      },
+      "x": [
+        {
+          "ar": "Hype Boy",
+          "en": "Hype Boy"
+        },
+        {
+          "ar": "Cookie",
+          "en": "Cookie"
+        },
+        {
+          "ar": "Ditto",
+          "en": "Ditto"
+        }
+      ],
+      "note": {
+        "ar": "بعدها بقليل نزلت Hype Boy وCookie.",
+        "en": "Hype Boy and Cookie followed shortly after."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "released their first single",
+            "Attention",
+            "July 22, 2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-004",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة aespa بدأت سنة 2020 بأنهي أغنية؟",
+        "en": "Which single did aespa debut with in November 2020?"
+      },
+      "a": {
+        "ar": "Black Mamba",
+        "en": "Black Mamba"
+      },
+      "x": [
+        {
+          "ar": "Next Level",
+          "en": "Next Level"
+        },
+        {
+          "ar": "Savage",
+          "en": "Savage"
+        },
+        {
+          "ar": "Supernova",
+          "en": "Supernova"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "debuted on November 17, 2020 with the single",
+            "Black Mamba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-005",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة البنات aespa اتكوّنت على إيد أنهي شركة؟",
+        "en": "Which company formed the girl group aespa?"
+      },
+      "a": {
+        "ar": "إس إم إنترتينمنت",
+        "en": "SM Entertainment"
+      },
+      "x": [
+        {
+          "ar": "هايب",
+          "en": "Hybe"
+        },
+        {
+          "ar": "جي واي بي",
+          "en": "JYP Entertainment"
+        },
+        {
+          "ar": "واي جي",
+          "en": "YG Entertainment"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "a South Korean girl group",
+            "formed by SM Entertainment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-006",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "اسم فرقة IVE المقصود بيه أنهي عبارة بالإنجليزي؟",
+        "en": "The name of the girl group IVE is meant to evoke which English phrase?"
+      },
+      "a": {
+        "ar": "I have it",
+        "en": "I have it"
+      },
+      "x": [
+        {
+          "ar": "I love it",
+          "en": "I love it"
+        },
+        {
+          "ar": "I am here",
+          "en": "I am here"
+        },
+        {
+          "ar": "I give it",
+          "en": "I give it"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ive (group)",
+          "ev": [
+            "name is meant to evoke the English phrase",
+            "I have it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-007",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أول سينجل ألبوم لفرقة IVE سنة 2021 كان اسمه إيه؟",
+        "en": "What was the title of IVE's debut single album in December 2021?"
+      },
+      "a": {
+        "ar": "Eleven",
+        "en": "Eleven"
+      },
+      "x": [
+        {
+          "ar": "Love Dive",
+          "en": "Love Dive"
+        },
+        {
+          "ar": "After Like",
+          "en": "After Like"
+        },
+        {
+          "ar": "Kitsch",
+          "en": "Kitsch"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ive (group)",
+          "ev": [
+            "made their debut on December 1, 2021 with the single album",
+            "Eleven"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-008",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "اسم فرقة LE SSERAFIM هو إعادة ترتيب حروف أنهي جملة بالإنجليزي؟",
+        "en": "The name LE SSERAFIM is an anagram of which English phrase?"
+      },
+      "a": {
+        "ar": "I'm fearless",
+        "en": "I'm fearless"
+      },
+      "x": [
+        {
+          "ar": "I'm serious",
+          "en": "I'm serious"
+        },
+        {
+          "ar": "Less is more",
+          "en": "Less is more"
+        },
+        {
+          "ar": "Seraph in me",
+          "en": "Seraph in me"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Le Sserafim",
+          "ev": [
+            "name is an anagram of the phrase",
+            "I'm fearless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-009",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "LE SSERAFIM بدأت في مايو 2022 بأنهي ألبوم صغير (EP)؟",
+        "en": "Which EP did LE SSERAFIM debut with in May 2022?"
+      },
+      "a": {
+        "ar": "Fearless",
+        "en": "Fearless"
+      },
+      "x": [
+        {
+          "ar": "Antifragile",
+          "en": "Antifragile"
+        },
+        {
+          "ar": "Unforgiven",
+          "en": "Unforgiven"
+        },
+        {
+          "ar": "Easy",
+          "en": "Easy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Le Sserafim",
+          "ev": [
+            "debuted on May 2, 2022 with the extended play",
+            "Fearless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-010",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "اسم SEVENTEEN جاي من إن الفرقة عدد أعضائها 17.",
+        "en": "The name SEVENTEEN comes from the group having 17 members."
+      },
+      "a": false,
+      "note": {
+        "ar": "الاسم من عبارة «13 عضو، 3 فرق، فرقة واحدة».",
+        "en": "The name comes from \"13 members, 3 teams, 1 group\"."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seventeen (South Korean band)",
+          "ev": [
+            "name Seventeen is derived from the expression",
+            "13 members, 3 teams, 1 group"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-011",
+      "cat": "w-music",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "فرقة BLACKPINK ظهرت لأول مرة في سنة كام؟",
+        "en": "In what year did BLACKPINK debut?"
+      },
+      "a": 2016,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "debuted in August 2016",
+            "Square One"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-012",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية لـ BTS سنة 2020 كانت أول أغنية ليهم متسجلة بالإنجليزي بالكامل؟",
+        "en": "Which 2020 BTS single was the band's first song recorded fully in English?"
+      },
+      "a": {
+        "ar": "Dynamite",
+        "en": "Dynamite"
+      },
+      "x": [
+        {
+          "ar": "Fake Love",
+          "en": "Fake Love"
+        },
+        {
+          "ar": "Spring Day",
+          "en": "Spring Day"
+        },
+        {
+          "ar": "Boy With Luv",
+          "en": "Boy With Luv"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dynamite (BTS song)",
+          "ev": [
+            "Dynamite is a song recorded by South Korean boy band BTS",
+            "first song fully recorded in English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-013",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "بأغنية Dynamite بقت BTS أول فرقة كورية جنوبية كلها تطلع رقم 1 في قايمة Billboard Hot 100.",
+        "en": "With \"Dynamite\", BTS became the first all-South Korean act to top the Billboard Hot 100."
+      },
+      "a": true,
+      "note": {
+        "ar": "الأغنية نزلت في أغسطس 2020.",
+        "en": "The song came out in August 2020."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dynamite (BTS song)",
+          "ev": [
+            "Dynamite",
+            "first all South Korean act to top the Hot 100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-014",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين مغنية الراب الأمريكية اللي شاركت في أغنية Seven لـ جونغ كوك سنة 2023؟",
+        "en": "Which American rapper featured on Jungkook's 2023 single \"Seven\"?"
+      },
+      "a": {
+        "ar": "Latto",
+        "en": "Latto"
+      },
+      "x": [
+        {
+          "ar": "Doja Cat",
+          "en": "Doja Cat"
+        },
+        {
+          "ar": "Megan Thee Stallion",
+          "en": "Megan Thee Stallion"
+        },
+        {
+          "ar": "Nicki Minaj",
+          "en": "Nicki Minaj"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seven (Jung Kook song)",
+          "ev": [
+            "song by South Korean singer Jung Kook of BTS featuring American rapper Latto",
+            "July 14, 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-015",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين من BTS غنّى أغنية Like Crazy سنة 2023؟",
+        "en": "Which BTS member sang \"Like Crazy\" in 2023?"
+      },
+      "a": {
+        "ar": "جيمين",
+        "en": "Jimin"
+      },
+      "x": [
+        {
+          "ar": "جونغ كوك",
+          "en": "Jungkook"
+        },
+        {
+          "ar": "في",
+          "en": "V"
+        },
+        {
+          "ar": "جين",
+          "en": "Jin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Like Crazy (song)",
+          "ev": [
+            "song by South Korean singer Jimin of BTS",
+            "March 24, 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-016",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أغنية Like Crazy لـ جيمين كانت أول أغنية لمغنّي كوري جنوبي منفرد تبدأ في المركز الأول على Billboard Hot 100.",
+        "en": "Jimin's \"Like Crazy\" was the first single by a South Korean solo artist to debut at number one on the Billboard Hot 100."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Like Crazy (song)",
+          "ev": [
+            "Like Crazy",
+            "first by a South Korean solo artist to debut atop the Billboard Hot 100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-017",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "روزيه من BLACKPINK غنّت أغنية APT. مع أنهي نجم أمريكي؟",
+        "en": "Which American star sang \"APT.\" with Rosé of BLACKPINK?"
+      },
+      "a": {
+        "ar": "Bruno Mars",
+        "en": "Bruno Mars"
+      },
+      "x": [
+        {
+          "ar": "Ed Sheeran",
+          "en": "Ed Sheeran"
+        },
+        {
+          "ar": "The Weeknd",
+          "en": "The Weeknd"
+        },
+        {
+          "ar": "Harry Styles",
+          "en": "Harry Styles"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "APT. (song)",
+          "ev": [
+            "APT. is a song by",
+            "American singer-songwriter Bruno Mars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-018",
+      "cat": "w-music",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أغنية APT. فكرتها جاية من لعبة شرب كورية.",
+        "en": "The song \"APT.\" was inspired by a South Korean drinking game."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "APT. (song)",
+          "ev": [
+            "inspired by a South Korean drinking game",
+            "apateu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-019",
+      "cat": "w-music",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "أغنية APT. لـ روزيه وبرونو مارس نزلت في سنة كام؟",
+        "en": "In what year was \"APT.\" by Rosé and Bruno Mars released?"
+      },
+      "a": 2024,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "APT. (song)",
+          "ev": [
+            "released through The Black Label and",
+            "Atlantic Records on 18 October 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-020",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم أول سينجل ألبوم منفرد لـ ليسا من BLACKPINK سنة 2021؟",
+        "en": "What was the title of Lisa's debut solo single album in 2021?"
+      },
+      "a": {
+        "ar": "Lalisa",
+        "en": "Lalisa"
+      },
+      "x": [
+        {
+          "ar": "Alter Ego",
+          "en": "Alter Ego"
+        },
+        {
+          "ar": "Rockstar",
+          "en": "Rockstar"
+        },
+        {
+          "ar": "Born Again",
+          "en": "Born Again"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lisa (rapper)",
+          "ev": [
+            "In September 2021, Lisa released her debut single album",
+            "Lalisa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-021",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين من BLACKPINK طلّعت أغنية Solo سنة 2018؟",
+        "en": "Which BLACKPINK member released the solo single \"Solo\" in 2018?"
+      },
+      "a": {
+        "ar": "جيني",
+        "en": "Jennie"
+      },
+      "x": [
+        {
+          "ar": "ليسا",
+          "en": "Lisa"
+        },
+        {
+          "ar": "روزيه",
+          "en": "Rosé"
+        },
+        {
+          "ar": "جيسو",
+          "en": "Jisoo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jennie (singer)",
+          "ev": [
+            "In November 2018, Jennie released her debut single",
+            "Solo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-022",
+      "cat": "w-music",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "في 2023 بقيت أول فرقة آسيوية تكون النجم الرئيسي لمهرجان Coachella.",
+          "en": "In 2023 I became the first Asian act to headline Coachella."
+        },
+        {
+          "ar": "ألبومي Born Pink سنة 2022 كان أول ألبوم لفرقة بنات كورية يوصل رقم 1 على Billboard 200.",
+          "en": "My 2022 album Born Pink was the first by a K-pop girl group to top the Billboard 200."
+        },
+        {
+          "ar": "بدأت في أغسطس 2016 بسينجل ألبوم اسمه Square One، وشركتي YG.",
+          "en": "I debuted in August 2016 with a single album called Square One, under YG."
+        },
+        {
+          "ar": "أعضائي أربعة: جيسو وجيني وروزيه وليسا.",
+          "en": "My four members are Jisoo, Jennie, Rosé and Lisa."
+        }
+      ],
+      "a": {
+        "ar": "BLACKPINK",
+        "en": "BLACKPINK"
+      },
+      "x": [
+        {
+          "ar": "TWICE",
+          "en": "TWICE"
+        },
+        {
+          "ar": "aespa",
+          "en": "aespa"
+        },
+        {
+          "ar": "ITZY",
+          "en": "ITZY"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "first asian act to",
+            "headline Coachella in 2023"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Born Pink",
+          "ev": [
+            "first album by a K-pop girl group",
+            "to land atop the Billboard 200"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "debuted in August 2016",
+            "Square One"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Blackpink",
+          "ev": [
+            "formed by YG Entertainment",
+            "composed of four members",
+            "Jisoo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-023",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة TWICE اتكوّنت من أنهي برنامج تلفزيوني سنة 2015؟",
+        "en": "Which TV show formed the girl group TWICE in 2015?"
+      },
+      "a": {
+        "ar": "Sixteen",
+        "en": "Sixteen"
+      },
+      "x": [
+        {
+          "ar": "Produce 101",
+          "en": "Produce 101"
+        },
+        {
+          "ar": "Girls Planet 999",
+          "en": "Girls Planet 999"
+        },
+        {
+          "ar": "I-LAND",
+          "en": "I-LAND"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Twice",
+          "ev": [
+            "formed under the television program Sixteen",
+            "debuted on October 20, 2015"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-024",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة ENHYPEN اتكوّنت من أنهي برنامج سنة 2020؟",
+        "en": "Which 2020 survival show formed the boy band ENHYPEN?"
+      },
+      "a": {
+        "ar": "I-LAND",
+        "en": "I-LAND"
+      },
+      "x": [
+        {
+          "ar": "Boys Planet",
+          "en": "Boys Planet"
+        },
+        {
+          "ar": "Produce X 101",
+          "en": "Produce X 101"
+        },
+        {
+          "ar": "Mix Nine",
+          "en": "Mix Nine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Enhypen",
+          "ev": [
+            "formed through the 2020",
+            "survival competition show I-LAND"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-025",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم ENHYPEN جاي من أنهي علامة ترقيم؟",
+        "en": "The name ENHYPEN comes from which punctuation mark?"
+      },
+      "a": {
+        "ar": "الواصلة (-)",
+        "en": "The hyphen"
+      },
+      "x": [
+        {
+          "ar": "علامة التعجب",
+          "en": "The exclamation mark"
+        },
+        {
+          "ar": "علامة الاستفهام",
+          "en": "The question mark"
+        },
+        {
+          "ar": "الفاصلة",
+          "en": "The comma"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Enhypen",
+          "ev": [
+            "derives their name from the hyphen symbol",
+            "representing connection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-026",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة TXT بدأت في مارس 2019 بأنهي أغنية؟",
+        "en": "Which song was the lead single of TXT's debut in March 2019?"
+      },
+      "a": {
+        "ar": "Crown",
+        "en": "Crown"
+      },
+      "x": [
+        {
+          "ar": "Run Away",
+          "en": "Run Away"
+        },
+        {
+          "ar": "Blue Hour",
+          "en": "Blue Hour"
+        },
+        {
+          "ar": "Good Boy Gone Bad",
+          "en": "Good Boy Gone Bad"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tomorrow X Together",
+          "ev": [
+            "debuted on March 4, 2019 with the extended play",
+            "Crown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-027",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة ATEEZ اتكوّنت على إيد أنهي شركة؟",
+        "en": "Which company formed the boy band ATEEZ?"
+      },
+      "a": {
+        "ar": "KQ Entertainment",
+        "en": "KQ Entertainment"
+      },
+      "x": [
+        {
+          "ar": "Pledis Entertainment",
+          "en": "Pledis Entertainment"
+        },
+        {
+          "ar": "Cube Entertainment",
+          "en": "Cube Entertainment"
+        },
+        {
+          "ar": "FNC Entertainment",
+          "en": "FNC Entertainment"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ateez",
+          "ev": [
+            "formed by KQ Entertainment",
+            "debuted on October 24, 2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-028",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة ILLIT بدأت في مارس 2024 بأنهي أغنية؟",
+        "en": "Which single did ILLIT debut with in March 2024?"
+      },
+      "a": {
+        "ar": "Magnetic",
+        "en": "Magnetic"
+      },
+      "x": [
+        {
+          "ar": "Super Shy",
+          "en": "Super Shy"
+        },
+        {
+          "ar": "Sheesh",
+          "en": "Sheesh"
+        },
+        {
+          "ar": "Crown",
+          "en": "Crown"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Illit",
+          "ev": [
+            "debuted on March 25, 2024",
+            "debut single Magnetic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-029",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة البنات BABYMONSTER اتكوّنت على إيد أنهي شركة؟",
+        "en": "Which company formed the girl group BABYMONSTER?"
+      },
+      "a": {
+        "ar": "YG Entertainment",
+        "en": "YG Entertainment"
+      },
+      "x": [
+        {
+          "ar": "SM Entertainment",
+          "en": "SM Entertainment"
+        },
+        {
+          "ar": "JYP Entertainment",
+          "en": "JYP Entertainment"
+        },
+        {
+          "ar": "Hybe",
+          "en": "Hybe"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Babymonster",
+          "ev": [
+            "South Korean girl group",
+            "formed by YG Entertainment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-030",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة ITZY بدأت في فبراير 2019 بأنهي أغنية؟",
+        "en": "Which song did ITZY debut with in February 2019?"
+      },
+      "a": {
+        "ar": "Dalla Dalla",
+        "en": "Dalla Dalla"
+      },
+      "x": [
+        {
+          "ar": "Icy",
+          "en": "Icy"
+        },
+        {
+          "ar": "Wannabe",
+          "en": "Wannabe"
+        },
+        {
+          "ar": "Fancy",
+          "en": "Fancy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Itzy",
+          "ev": [
+            "debuted on February 12, 2019",
+            "lead single Dalla Dalla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-031",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "حرف الـ T في اسم NCT معناه إيه؟",
+        "en": "What does the \"T\" in the name NCT stand for?"
+      },
+      "a": {
+        "ar": "Technology",
+        "en": "Technology"
+      },
+      "x": [
+        {
+          "ar": "Team",
+          "en": "Team"
+        },
+        {
+          "ar": "Tour",
+          "en": "Tour"
+        },
+        {
+          "ar": "Talent",
+          "en": "Talent"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NCT (group)",
+          "ev": [
+            "initialism for Neo",
+            "Culture Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-032",
+      "cat": "w-music",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "فكرة فرقة NCT إن عدد أعضائها محدد وما بيزيدش.",
+        "en": "The concept behind NCT is a fixed line-up that never grows."
+      },
+      "a": false,
+      "note": {
+        "ar": "الفكرة إن الأعضاء بلا حدود.",
+        "en": "The concept is limitless members."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NCT (group)",
+          "ev": [
+            "concept of having",
+            "limitless members"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-033",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة Girls' Generation بدأت سنة 2007 بأنهي أغنية؟",
+        "en": "Which single did Girls' Generation debut with in 2007?"
+      },
+      "a": {
+        "ar": "Into the New World",
+        "en": "Into the New World"
+      },
+      "x": [
+        {
+          "ar": "Gee",
+          "en": "Gee"
+        },
+        {
+          "ar": "Genie",
+          "en": "Genie"
+        },
+        {
+          "ar": "Oh!",
+          "en": "Oh!"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Girls' Generation",
+          "ev": [
+            "debuted on August 5, 2007 with the single",
+            "Into the New World"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-034",
+      "cat": "w-music",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم فرقة EXO مأخوذ من أنهي كلمة؟",
+        "en": "EXO's name was taken from which word?"
+      },
+      "a": {
+        "ar": "exoplanet",
+        "en": "exoplanet"
+      },
+      "x": [
+        {
+          "ar": "exodus",
+          "en": "exodus"
+        },
+        {
+          "ar": "exotic",
+          "en": "exotic"
+        },
+        {
+          "ar": "exoskeleton",
+          "en": "exoskeleton"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Exo",
+          "ev": [
+            "finalized its name as EXO,",
+            "taken from the word exoplanet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-035",
+      "cat": "w-music",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "فرقة EXO بدأت سنة 2012 بكام عضو؟",
+        "en": "How many members did EXO debut with in 2012?"
+      },
+      "a": {
+        "ar": "12",
+        "en": "12"
+      },
+      "x": [
+        {
+          "ar": "9",
+          "en": "9"
+        },
+        {
+          "ar": "5",
+          "en": "5"
+        },
+        {
+          "ar": "7",
+          "en": "7"
+        }
+      ],
+      "note": {
+        "ar": "اتقسموا فرقتين: EXO-K وEXO-M.",
+        "en": "They were split into two units: EXO-K and EXO-M."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Exo",
+          "ev": [
+            "debuted with",
+            "twelve members"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-036",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفرق دي من الأقدم للأحدث حسب سنة الظهور الأول.",
+        "en": "Put these groups in order of debut year, oldest first."
+      },
+      "items": [
+        {
+          "ar": "BIGBANG",
+          "en": "BIGBANG",
+          "v": "2006"
+        },
+        {
+          "ar": "EXO",
+          "en": "EXO",
+          "v": "2012"
+        },
+        {
+          "ar": "ITZY",
+          "en": "ITZY",
+          "v": "2019"
+        },
+        {
+          "ar": "NewJeans",
+          "en": "NewJeans",
+          "v": "2022"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "BigBang (South Korean band)",
+          "ev": [
+            "debut album",
+            "Big Bang Vol.1",
+            "2006"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Exo",
+          "ev": [
+            "formed by SM Entertainment in",
+            "2011 and debuted in 2012"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Itzy",
+          "ev": [
+            "debuted on February",
+            "12, 2019"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "first single",
+            "July 22, 2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-037",
+      "cat": "w-music",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الفرق دي من الأقدم للأحدث حسب أول ظهور ليها.",
+        "en": "Put these groups in order of their debut, from the earliest to the most recent."
+      },
+      "items": [
+        {
+          "ar": "Girls' Generation",
+          "en": "Girls' Generation",
+          "v": "2007"
+        },
+        {
+          "ar": "TWICE",
+          "en": "TWICE",
+          "v": "2015"
+        },
+        {
+          "ar": "aespa",
+          "en": "aespa",
+          "v": "2020"
+        },
+        {
+          "ar": "ILLIT",
+          "en": "ILLIT",
+          "v": "2024"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Girls' Generation",
+          "ev": [
+            "debuted on August",
+            "5, 2007"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Twice",
+          "ev": [
+            "debuted on October",
+            "20, 2015"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "debuted on November",
+            "17, 2020"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Illit",
+          "ev": [
+            "debuted on March",
+            "25, 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-038",
+      "cat": "w-music",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي فرقة من دول مش تابعة لشركة هايب؟",
+        "en": "Which of these groups does not belong to Hybe?"
+      },
+      "a": {
+        "ar": "aespa",
+        "en": "aespa"
+      },
+      "x": [
+        {
+          "ar": "NewJeans",
+          "en": "NewJeans"
+        },
+        {
+          "ar": "LE SSERAFIM",
+          "en": "LE SSERAFIM"
+        },
+        {
+          "ar": "ILLIT",
+          "en": "ILLIT"
+        }
+      ],
+      "why": {
+        "ar": "NewJeans وLE SSERAFIM وILLIT شركاتهم فرعية من هايب، وaespa من SM.",
+        "en": "NewJeans, LE SSERAFIM and ILLIT come from Hybe sub-labels; aespa is from SM."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "formed by",
+            "SM Entertainment"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "formed by ADOR, a",
+            "sub-label of Hybe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Le Sserafim",
+          "ev": [
+            "formed by Source Music,",
+            "a sub-label of Hybe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Illit",
+          "ev": [
+            "formed by Belift Lab,",
+            "a sub-label of Hybe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-039",
+      "cat": "w-music",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي واحدة من دول فرقة أولاد، والباقي فرق بنات؟",
+        "en": "Which of these is a boy band, while the others are girl groups?"
+      },
+      "a": {
+        "ar": "ATEEZ",
+        "en": "ATEEZ"
+      },
+      "x": [
+        {
+          "ar": "aespa",
+          "en": "aespa"
+        },
+        {
+          "ar": "ITZY",
+          "en": "ITZY"
+        },
+        {
+          "ar": "IVE",
+          "en": "IVE"
+        }
+      ],
+      "why": {
+        "ar": "ATEEZ فرقة أولاد، والتلاتة التانيين فرق بنات.",
+        "en": "ATEEZ is a boy band; the other three are girl groups."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ateez",
+          "ev": [
+            "South Korean boy band",
+            "formed by KQ Entertainment"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "South Korean girl group",
+            "formed by SM Entertainment"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Itzy",
+          "ev": [
+            "South Korean girl group",
+            "formed by JYP Entertainment"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ive (group)",
+          "ev": [
+            "South Korean girl group",
+            "formed by Starship Entertainment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-040",
+      "cat": "w-music",
+      "d": 1,
+      "type": "emoji",
+      "q": {
+        "ar": "أغنية BTS إيه دي؟",
+        "en": "Which BTS song is this?"
+      },
+      "emoji": "🧈",
+      "a": {
+        "ar": "Butter",
+        "en": "Butter"
+      },
+      "x": [
+        {
+          "ar": "Dynamite",
+          "en": "Dynamite"
+        },
+        {
+          "ar": "Fake Love",
+          "en": "Fake Love"
+        },
+        {
+          "ar": "Life Goes On",
+          "en": "Life Goes On"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Butter (song)",
+          "ev": [
+            "Butter is a song recorded by South Korean boy band BTS",
+            "May 21, 2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-041",
+      "cat": "w-music",
+      "d": 2,
+      "type": "emoji",
+      "q": {
+        "ar": "أغنية BLACKPINK إيه دي؟",
+        "en": "Which BLACKPINK song is this?"
+      },
+      "emoji": "🩷🐍☠️",
+      "a": {
+        "ar": "Pink Venom",
+        "en": "Pink Venom"
+      },
+      "x": [
+        {
+          "ar": "How You Like That",
+          "en": "How You Like That"
+        },
+        {
+          "ar": "Kill This Love",
+          "en": "Kill This Love"
+        },
+        {
+          "ar": "Shut Down",
+          "en": "Shut Down"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pink Venom",
+          "ev": [
+            "Pink Venom is a song recorded by South Korean girl group Blackpink",
+            "August 19, 2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-042",
+      "cat": "w-music",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتكوّنت على إيد ADOR، شركة فرعية تابعة لهايب.",
+          "en": "I was formed by ADOR, a sub-label of Hybe."
+        },
+        {
+          "ar": "بدأت بخمس أعضاء، وموسيقاي فيها روح التسعينات والألفينات.",
+          "en": "I started with five members, and my sound recalls the 1990s and 2000s."
+        },
+        {
+          "ar": "أول سينجل ليا اسمه Attention في يوليو 2022.",
+          "en": "My first single, Attention, came out in July 2022."
+        },
+        {
+          "ar": "من أغانيا Hype Boy وCookie وDitto وOMG.",
+          "en": "My songs include Hype Boy, Cookie, Ditto and OMG."
+        }
+      ],
+      "a": {
+        "ar": "NewJeans",
+        "en": "NewJeans"
+      },
+      "x": [
+        {
+          "ar": "aespa",
+          "en": "aespa"
+        },
+        {
+          "ar": "IVE",
+          "en": "IVE"
+        },
+        {
+          "ar": "LE SSERAFIM",
+          "en": "LE SSERAFIM"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "formed by ADOR, a",
+            "sub-label of Hybe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "originally a quintet",
+            "reminiscent of the 1990s and 2000s"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "first single Attention",
+            "July 22, 2022"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "NewJeans",
+          "ev": [
+            "Hype Boy",
+            "Cookie",
+            "Ditto",
+            "OMG"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-043",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية aespa سنة 2021: Next ___",
+        "en": "Complete the title of aespa's 2021 single: Next ___"
+      },
+      "a": {
+        "ar": "Level",
+        "en": "Level"
+      },
+      "x": [
+        {
+          "ar": "Step",
+          "en": "Step"
+        },
+        {
+          "ar": "Move",
+          "en": "Move"
+        },
+        {
+          "ar": "Stage",
+          "en": "Stage"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aespa",
+          "ev": [
+            "third single",
+            "Next Level",
+            "May 2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-044",
+      "cat": "w-music",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم أغنية NewJeans: Hype ___",
+        "en": "Complete the title of the NewJeans song: Hype ___"
+      },
+      "a": {
+        "ar": "Boy",
+        "en": "Boy"
+      },
+      "x": [
+        {
+          "ar": "Girl",
+          "en": "Girl"
+        },
+        {
+          "ar": "Man",
+          "en": "Man"
+        },
+        {
+          "ar": "Queen",
+          "en": "Queen"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hype Boy",
+          "ev": [
+            "Hype Boy is a song by",
+            "the South Korean girl group NewJeans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-045",
+      "cat": "w-music",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "فيلم KPop Demon Hunters طلع سنة 2025 وهو فيلم تمثيل حقيقي مش رسوم متحركة.",
+        "en": "KPop Demon Hunters is a 2025 live-action film, not an animated one."
+      },
+      "a": false,
+      "note": {
+        "ar": "هو فيلم رسوم متحركة غنائي على نتفليكس.",
+        "en": "It is an animated musical film on Netflix."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "KPop Demon Hunters",
+          "ev": [
+            "is a 2025 American animated musical urban fantasy film",
+            "Netflix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-music-3-046",
+      "cat": "w-music",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي أغنية من فيلم KPop Demon Hunters كسبت أوسكار أحسن أغنية أصلية؟",
+        "en": "Which song from KPop Demon Hunters won the Oscar for Best Original Song?"
+      },
+      "a": {
+        "ar": "Golden",
+        "en": "Golden"
+      },
+      "x": [
+        {
+          "ar": "Soda Pop",
+          "en": "Soda Pop"
+        },
+        {
+          "ar": "Takedown",
+          "en": "Takedown"
+        },
+        {
+          "ar": "How It's Done",
+          "en": "How It's Done"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "KPop Demon Hunters",
+          "ev": [
+            "best original song",
+            "Golden",
+            "98th Academy Awards"
+          ]
+        }
+      ]
+    }
+  ]
+}
