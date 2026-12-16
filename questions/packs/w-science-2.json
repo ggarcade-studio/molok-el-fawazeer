@@ -1,0 +1,2012 @@
+{
+  "pack": "w-science-2",
+  "about": "Science and nature: medicine and the body, weather, maths and famous experiments.",
+  "questions": [
+    {
+      "id": "w-science-2-001",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي عضو في الجسم بيصفّي الدم وبيعمل البول؟",
+        "en": "Which organ filters the blood and produces urine?"
+      },
+      "a": {
+        "ar": "الكلى",
+        "en": "The kidneys"
+      },
+      "x": [
+        {
+          "ar": "الكبد",
+          "en": "The liver"
+        },
+        {
+          "ar": "الطحال",
+          "en": "The spleen"
+        },
+        {
+          "ar": "البنكرياس",
+          "en": "The pancreas"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kidney",
+          "ev": [
+            "kidney",
+            "urine",
+            "blood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-002",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي فيتامين جسمك بيصنّعه لما الجلد بياخد شمس؟",
+        "en": "Which vitamin does your skin make when it is in sunlight?"
+      },
+      "a": {
+        "ar": "فيتامين د",
+        "en": "Vitamin D"
+      },
+      "x": [
+        {
+          "ar": "فيتامين سي",
+          "en": "Vitamin C"
+        },
+        {
+          "ar": "فيتامين ب12",
+          "en": "Vitamin B12"
+        },
+        {
+          "ar": "فيتامين ك",
+          "en": "Vitamin K"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vitamin D",
+          "ev": [
+            "Vitamin D",
+            "sunlight",
+            "skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-003",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي طوّر أول تطعيم، ضد الجدري، سنة 1796؟",
+        "en": "Who developed the first vaccine, against smallpox, in 1796?"
+      },
+      "a": {
+        "ar": "إدوارد جينر",
+        "en": "Edward Jenner"
+      },
+      "x": [
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "روبرت كوخ",
+          "en": "Robert Koch"
+        },
+        {
+          "ar": "جوناس سالك",
+          "en": "Jonas Salk"
+        }
+      ],
+      "note": {
+        "ar": "جينر استخدم جدري البقر علشان يحمي الناس من الجدري.",
+        "en": "Jenner used cowpox to protect people from smallpox."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Edward Jenner",
+          "ev": [
+            "Jenner",
+            "smallpox",
+            "1796"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-004",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي اكتشف الأشعة السينية (X) سنة 1895؟",
+        "en": "Who discovered X-rays in 1895?"
+      },
+      "a": {
+        "ar": "فيلهلم رونتجن",
+        "en": "Wilhelm Röntgen"
+      },
+      "x": [
+        {
+          "ar": "ماري كوري",
+          "en": "Marie Curie"
+        },
+        {
+          "ar": "توماس إديسون",
+          "en": "Thomas Edison"
+        },
+        {
+          "ar": "نيكولا تيسلا",
+          "en": "Nikola Tesla"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wilhelm Röntgen",
+          "ev": [
+            "Röntgen",
+            "1895",
+            "X-ray"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-005",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اتلقّب بـ«أبو الطب» وفيه قسم الأطباء المشهور باسمه؟",
+        "en": "Which ancient Greek physician is called the \"father of medicine\", and gave his name to the doctors' oath?"
+      },
+      "a": {
+        "ar": "أبقراط",
+        "en": "Hippocrates"
+      },
+      "x": [
+        {
+          "ar": "جالينوس",
+          "en": "Galen"
+        },
+        {
+          "ar": "باراسيلسوس",
+          "en": "Paracelsus"
+        },
+        {
+          "ar": "أرسطو",
+          "en": "Aristotle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hippocrates",
+          "ev": [
+            "Hippocrates",
+            "father of medicine",
+            "oath"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-006",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم الفارسي صاحب كتاب «القانون في الطب»؟",
+        "en": "Which Persian scholar wrote \"The Canon of Medicine\"?"
+      },
+      "a": {
+        "ar": "ابن سينا",
+        "en": "Avicenna (Ibn Sina)"
+      },
+      "x": [
+        {
+          "ar": "ابن الهيثم",
+          "en": "Ibn al-Haytham"
+        },
+        {
+          "ar": "ابن رشد",
+          "en": "Averroes (Ibn Rushd)"
+        },
+        {
+          "ar": "الخوارزمي",
+          "en": "Al-Khwarizmi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Avicenna",
+          "ev": [
+            "Canon of Medicine",
+            "Avicenna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-007",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم الكندي اللي شارك في اكتشاف الإنسولين سنة 1921؟",
+        "en": "Which Canadian scientist co-discovered insulin in 1921?"
+      },
+      "a": {
+        "ar": "فريدريك بانتنج",
+        "en": "Frederick Banting"
+      },
+      "x": [
+        {
+          "ar": "ألكسندر فلمنج",
+          "en": "Alexander Fleming"
+        },
+        {
+          "ar": "جوناس سالك",
+          "en": "Jonas Salk"
+        },
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Frederick Banting",
+          "ev": [
+            "Banting",
+            "insulin",
+            "1921"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-008",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جزء في العين هو الحلقة الملونة اللي حوالين البؤبؤ؟",
+        "en": "Which part of the eye is the coloured ring around the pupil?"
+      },
+      "a": {
+        "ar": "القزحية",
+        "en": "The iris"
+      },
+      "x": [
+        {
+          "ar": "القرنية",
+          "en": "The cornea"
+        },
+        {
+          "ar": "الشبكية",
+          "en": "The retina"
+        },
+        {
+          "ar": "العدسة",
+          "en": "The lens"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iris (anatomy)",
+          "ev": [
+            "iris",
+            "pupil",
+            "coloured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-009",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "إيه أطول عضمة في جسم الإنسان؟",
+        "en": "What is the longest bone in the human body?"
+      },
+      "a": {
+        "ar": "عظمة الفخذ",
+        "en": "The femur (thigh bone)"
+      },
+      "x": [
+        {
+          "ar": "عظمة الساق (القصبة)",
+          "en": "The tibia (shin bone)"
+        },
+        {
+          "ar": "عظمة العضد",
+          "en": "The humerus"
+        },
+        {
+          "ar": "العمود الفقري",
+          "en": "The spine"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Femur",
+          "ev": [
+            "femur",
+            "longest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-010",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "النعجة «دولي» اتولدت سنة 1996. وإيه اللي خلّاها مشهورة؟",
+        "en": "Dolly the sheep, born in 1996, became famous for being what?"
+      },
+      "a": {
+        "ar": "أول حيوان ثديي اتستنسخ من خلية بالغة",
+        "en": "The first mammal cloned from an adult cell"
+      },
+      "x": [
+        {
+          "ar": "أكبر خروف في العالم",
+          "en": "The largest sheep ever"
+        },
+        {
+          "ar": "أول حيوان اتولد في معمل فضا",
+          "en": "The first animal born in space"
+        },
+        {
+          "ar": "أول حيوان اتحط فيه قلب صناعي",
+          "en": "The first animal given an artificial heart"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dolly (sheep)",
+          "ev": [
+            "Dolly",
+            "cloned",
+            "adult"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-011",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الراهب جريجور مندل اكتشف قوانين الوراثة من تجارب على أنهي نبات؟",
+        "en": "Gregor Mendel worked out the laws of heredity by experimenting on which plant?"
+      },
+      "a": {
+        "ar": "البازلاء",
+        "en": "Pea plants"
+      },
+      "x": [
+        {
+          "ar": "الطماطم",
+          "en": "Tomatoes"
+        },
+        {
+          "ar": "القمح",
+          "en": "Wheat"
+        },
+        {
+          "ar": "الورد",
+          "en": "Roses"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gregor Mendel",
+          "ev": [
+            "Mendel",
+            "pea plants",
+            "inheritance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-012",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه الرمز الكيميائي لملح الطعام؟",
+        "en": "What is the chemical formula of table salt?"
+      },
+      "a": {
+        "ar": "NaCl",
+        "en": "NaCl"
+      },
+      "x": [
+        {
+          "ar": "KCl",
+          "en": "KCl"
+        },
+        {
+          "ar": "NaOH",
+          "en": "NaOH"
+        },
+        {
+          "ar": "HCl",
+          "en": "HCl"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sodium chloride",
+          "ev": [
+            "sodium chloride",
+            "NaCl",
+            "table salt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-013",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ماري كوري سمّت عنصر «بولونيوم» على اسم أنهي بلد؟",
+        "en": "Marie Curie named the element polonium after which country?"
+      },
+      "a": {
+        "ar": "بولندا",
+        "en": "Poland"
+      },
+      "x": [
+        {
+          "ar": "فرنسا",
+          "en": "France"
+        },
+        {
+          "ar": "بولينيزيا",
+          "en": "Polynesia"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Polonium",
+          "ev": [
+            "polonium",
+            "Poland",
+            "Curie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-014",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في المعادلة E=mc²، حرف c معناه إيه؟",
+        "en": "In the equation E=mc², what does the c stand for?"
+      },
+      "a": {
+        "ar": "سرعة الضوء",
+        "en": "The speed of light"
+      },
+      "x": [
+        {
+          "ar": "سرعة الصوت",
+          "en": "The speed of sound"
+        },
+        {
+          "ar": "الحرارة النوعية",
+          "en": "Specific heat"
+        },
+        {
+          "ar": "الشحنة الكهربية",
+          "en": "Electric charge"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mass–energy equivalence",
+          "ev": [
+            "speed of light",
+            "E = mc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-015",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المعجّل الضخم «مصادم الهادرونات الكبير» بيشغّله أنهي مركز؟",
+        "en": "Which organisation runs the Large Hadron Collider?"
+      },
+      "a": {
+        "ar": "سيرن (CERN)",
+        "en": "CERN"
+      },
+      "x": [
+        {
+          "ar": "ناسا",
+          "en": "NASA"
+        },
+        {
+          "ar": "وكالة الفضاء الأوروبية",
+          "en": "The European Space Agency"
+        },
+        {
+          "ar": "معهد MIT",
+          "en": "MIT"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Large Hadron Collider",
+          "ev": [
+            "CERN",
+            "Large Hadron Collider"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-016",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "العالم داروين عمل رحلته الشهيرة على أنهي سفينة؟",
+        "en": "On which ship did Charles Darwin make his famous voyage?"
+      },
+      "a": {
+        "ar": "إتش إم إس بيجل",
+        "en": "HMS Beagle"
+      },
+      "x": [
+        {
+          "ar": "إتش إم إس إنديفور",
+          "en": "HMS Endeavour"
+        },
+        {
+          "ar": "ماي فلاور",
+          "en": "The Mayflower"
+        },
+        {
+          "ar": "إتش إم إس فيكتوري",
+          "en": "HMS Victory"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "Beagle",
+            "Darwin",
+            "voyage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-017",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي ربط التيار الكهربي بالبرق بتجربة الطيارة الورق والمفتاح؟",
+        "en": "Who is famous for the kite-and-key experiment with lightning?"
+      },
+      "a": {
+        "ar": "بنجامين فرانكلين",
+        "en": "Benjamin Franklin"
+      },
+      "x": [
+        {
+          "ar": "توماس إديسون",
+          "en": "Thomas Edison"
+        },
+        {
+          "ar": "أليساندرو فولتا",
+          "en": "Alessandro Volta"
+        },
+        {
+          "ar": "مايكل فاراداي",
+          "en": "Michael Faraday"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Benjamin Franklin",
+          "ev": [
+            "kite",
+            "lightning",
+            "Franklin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-018",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين العالم اللي قدّر محيط الكرة الأرضية بقياس الضل في الإسكندرية وأسوان؟",
+        "en": "Which scholar estimated the Earth's circumference using shadows in Alexandria and Syene (Aswan)?"
+      },
+      "a": {
+        "ar": "إراتوستينس",
+        "en": "Eratosthenes"
+      },
+      "x": [
+        {
+          "ar": "أرخميدس",
+          "en": "Archimedes"
+        },
+        {
+          "ar": "إقليدس",
+          "en": "Euclid"
+        },
+        {
+          "ar": "بطليموس",
+          "en": "Ptolemy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eratosthenes",
+          "ev": [
+            "Eratosthenes",
+            "Alexandria",
+            "Syene"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-019",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نظرية بتقول إن مربع الوتر في المثلث القايم = مجموع مربعي الضلعين التانيين؟",
+        "en": "Which theorem says that in a right triangle the square of the hypotenuse equals the sum of the squares of the other two sides?"
+      },
+      "a": {
+        "ar": "نظرية فيثاغورس",
+        "en": "The Pythagorean theorem"
+      },
+      "x": [
+        {
+          "ar": "نظرية إقليدس",
+          "en": "Euclid's theorem"
+        },
+        {
+          "ar": "نظرية فيرما",
+          "en": "Fermat's theorem"
+        },
+        {
+          "ar": "نظرية طاليس",
+          "en": "Thales' theorem"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pythagorean theorem",
+          "ev": [
+            "Pythagorean theorem",
+            "right triangle",
+            "hypotenuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-020",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الشكل السداسي (Hexagon) عدد أضلاعه كام؟",
+        "en": "How many sides does a hexagon have?"
+      },
+      "a": {
+        "ar": "6",
+        "en": "6"
+      },
+      "x": [
+        {
+          "ar": "5",
+          "en": "5"
+        },
+        {
+          "ar": "7",
+          "en": "7"
+        },
+        {
+          "ar": "8",
+          "en": "8"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hexagon",
+          "ev": [
+            "hexagon",
+            "six"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-021",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه اسم الريح الحارة المحمّلة بالتراب اللي بتهب على مصر في الربيع؟",
+        "en": "What is the hot, dusty spring wind that blows across Egypt called?"
+      },
+      "a": {
+        "ar": "الخماسين",
+        "en": "The khamsin"
+      },
+      "x": [
+        {
+          "ar": "الشبورة",
+          "en": "The shabura (fog)"
+        },
+        {
+          "ar": "النوّة",
+          "en": "The nawwa (storm)"
+        },
+        {
+          "ar": "السراب",
+          "en": "The mirage"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khamsin",
+          "ev": [
+            "Khamsin",
+            "Egypt",
+            "spring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-022",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نوع سحاب هو اللي بيجيب العواصف الرعدية؟",
+        "en": "Which type of cloud brings thunderstorms?"
+      },
+      "a": {
+        "ar": "الركامي المزني (Cumulonimbus)",
+        "en": "Cumulonimbus"
+      },
+      "x": [
+        {
+          "ar": "الرقيقي (Cirrus)",
+          "en": "Cirrus"
+        },
+        {
+          "ar": "الطبقي (Stratus)",
+          "en": "Stratus"
+        },
+        {
+          "ar": "الركامي (Cumulus)",
+          "en": "Cumulus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cumulonimbus cloud",
+          "ev": [
+            "cumulonimbus",
+            "thunderstorms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-023",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جهاز بيقيس سرعة الريح؟",
+        "en": "Which instrument measures wind speed?"
+      },
+      "a": {
+        "ar": "مقياس الرياح (Anemometer)",
+        "en": "An anemometer"
+      },
+      "x": [
+        {
+          "ar": "البارومتر",
+          "en": "A barometer"
+        },
+        {
+          "ar": "الهيجرومتر",
+          "en": "A hygrometer"
+        },
+        {
+          "ar": "الثيرمومتر",
+          "en": "A thermometer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Anemometer",
+          "ev": [
+            "anemometer",
+            "wind speed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-024",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جهاز بيقيس الضغط الجوي وبيساعد في توقّع الطقس؟",
+        "en": "Which instrument measures air pressure and helps forecast the weather?"
+      },
+      "a": {
+        "ar": "البارومتر",
+        "en": "A barometer"
+      },
+      "x": [
+        {
+          "ar": "الأنيمومتر",
+          "en": "An anemometer"
+        },
+        {
+          "ar": "الثيرمومتر",
+          "en": "A thermometer"
+        },
+        {
+          "ar": "الأميتر",
+          "en": "An ammeter"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Barometer",
+          "ev": [
+            "barometer",
+            "atmospheric pressure",
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-025",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي جهاز بيسجّل اهتزازات الأرض وقت الزلازل؟",
+        "en": "Which instrument records the ground shaking during an earthquake?"
+      },
+      "a": {
+        "ar": "السيزموجراف",
+        "en": "A seismograph"
+      },
+      "x": [
+        {
+          "ar": "الجالفانومتر",
+          "en": "A galvanometer"
+        },
+        {
+          "ar": "الأوسيلوسكوب",
+          "en": "An oscilloscope"
+        },
+        {
+          "ar": "التيلسكوب",
+          "en": "A telescope"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seismometer",
+          "ev": [
+            "seismograph",
+            "earthquake",
+            "ground"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-026",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مقياس «سافير-سيمبسون» بيصنّف قوة أنهي ظاهرة جوية؟",
+        "en": "The Saffir–Simpson scale rates the strength of which weather event?"
+      },
+      "a": {
+        "ar": "الأعاصير الحلزونية (Hurricanes)",
+        "en": "Hurricanes"
+      },
+      "x": [
+        {
+          "ar": "الزلازل",
+          "en": "Earthquakes"
+        },
+        {
+          "ar": "الأمطار",
+          "en": "Rainfall"
+        },
+        {
+          "ar": "الموجات الحارة",
+          "en": "Heat waves"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saffir–Simpson scale",
+          "ev": [
+            "Saffir–Simpson",
+            "hurricanes",
+            "categories"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-027",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي هي أكبر صحراء حارة في العالم؟",
+        "en": "Which is the largest hot desert in the world?"
+      },
+      "a": {
+        "ar": "الصحراء الكبرى",
+        "en": "The Sahara"
+      },
+      "x": [
+        {
+          "ar": "صحراء جوبي",
+          "en": "The Gobi"
+        },
+        {
+          "ar": "صحراء كالاهاري",
+          "en": "The Kalahari"
+        },
+        {
+          "ar": "الربع الخالي",
+          "en": "The Empty Quarter"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sahara",
+          "ev": [
+            "Sahara",
+            "largest hot desert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-028",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي شجرة هي الأطول في العالم؟",
+        "en": "Which tree species includes the tallest living trees in the world?"
+      },
+      "a": {
+        "ar": "السكويا الحمراء (Redwood)",
+        "en": "The coast redwood"
+      },
+      "x": [
+        {
+          "ar": "الباوباب",
+          "en": "The baobab"
+        },
+        {
+          "ar": "السكويا العملاقة",
+          "en": "The giant sequoia"
+        },
+        {
+          "ar": "شجرة البلوط",
+          "en": "The oak"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sequoia sempervirens",
+          "ev": [
+            "tallest",
+            "redwood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-029",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "تجربة «قطة شرودنجر» كانت تجربة حقيقية اتعملت في معمل.",
+        "en": "Schrödinger's cat was a real experiment carried out in a laboratory."
+      },
+      "a": false,
+      "note": {
+        "ar": "كانت تجربة تفكير على الورق بس، علشان يشرح فكرة في فيزياء الكم.",
+        "en": "It was only a thought experiment, made to explain an idea in quantum physics."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Schrödinger's cat",
+          "ev": [
+            "thought experiment",
+            "cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-030",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الصاعقة مبتضربش نفس المكان مرتين.",
+        "en": "Lightning never strikes the same place twice."
+      },
+      "a": false,
+      "note": {
+        "ar": "مبنى إمباير ستيت بيتضرب بصواعق كذا مرة في السنة.",
+        "en": "The Empire State Building is struck by lightning many times a year."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lightning",
+          "ev": [
+            "same place",
+            "Empire State Building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-031",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "في قلب الإعصار الحلزوني فيه «عين» هادية غالبًا.",
+        "en": "At the centre of a hurricane there is usually a calm \"eye\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tropical cyclone",
+          "ev": [
+            "eye",
+            "calm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-032",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "نحل العسل بيعمل «رقصة» علشان يعرّف باقي النحل مكان الأكل.",
+        "en": "Honey bees do a \"dance\" to tell the other bees where food is."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Waggle dance",
+          "ev": [
+            "honey bee",
+            "waggle dance",
+            "food"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-033",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الخفافيش عمي ومبتشوفش خالص.",
+        "en": "Bats are blind and cannot see at all."
+      },
+      "a": false,
+      "note": {
+        "ar": "الخفافيش بتشوف، وكمان بتستخدم صدى الصوت علشان تلاقي طريقها في الضلمة.",
+        "en": "Bats can see, and they also use echolocation to find their way in the dark."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bat",
+          "ev": [
+            "echolocation",
+            "vision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-034",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الصفر عدد زوجي.",
+        "en": "Zero is an even number."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Parity of zero",
+          "ev": [
+            "zero",
+            "even number"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-035",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "دم الإنسان بيبقى أزرق جوه الأوردة وبيحمر لما يتعرض للهوا.",
+        "en": "Human blood is blue inside the veins and turns red when it meets air."
+      },
+      "a": false,
+      "note": {
+        "ar": "الدم أحمر دايمًا؛ الأوردة بس بتبان زرقا من تحت الجلد.",
+        "en": "Blood is always red; veins just look blue through the skin."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Blood",
+          "ev": [
+            "deoxygenated",
+            "red"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-036",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "نقطة تجمّد الماء كام على مقياس فهرنهايت؟",
+        "en": "At what temperature, in degrees Fahrenheit, does water freeze?"
+      },
+      "a": 32,
+      "unit": {
+        "ar": "درجة",
+        "en": "degrees"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fahrenheit",
+          "ev": [
+            "32",
+            "freez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-037",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "في متتالية فيبوناتشي (1، 1، 2، 3، 5، 8، 13...) إيه الرقم اللي بعد 13؟",
+        "en": "In the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13...), what number comes after 13?"
+      },
+      "a": 21,
+      "note": {
+        "ar": "كل رقم هو مجموع الرقمين اللي قبله.",
+        "en": "Each number is the sum of the two before it."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fibonacci sequence",
+          "ev": [
+            "Fibonacci",
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-038",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "سرعة الضوء تقريبًا كام كيلومتر في الثانية؟",
+        "en": "Roughly how fast does light travel, in kilometres per second?"
+      },
+      "a": 300000,
+      "unit": {
+        "ar": "كم/ثانية",
+        "en": "km per second"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Speed of light",
+          "ev": [
+            "300,000",
+            "km/s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-039",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "في أنهي سنة اتعملت أول عملية زرع قلب ناجحة لإنسان؟",
+        "en": "In which year was the first successful human heart transplant performed?"
+      },
+      "a": 1967,
+      "note": {
+        "ar": "الدكتور كريستيان برنارد عملها في جنوب أفريقيا.",
+        "en": "Dr Christiaan Barnard performed it in South Africa."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Christiaan Barnard",
+          "ev": [
+            "1967",
+            "heart transplant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-040",
+      "cat": "w-science",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "درجة حرارة جسم الإنسان الطبيعية حوالي كام درجة مئوية؟",
+        "en": "What is normal human body temperature, roughly, in degrees Celsius?"
+      },
+      "a": 37,
+      "unit": {
+        "ar": "درجة مئوية",
+        "en": "°C"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Human body temperature",
+          "ev": [
+            "37",
+            "normal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-041",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "العدد الذري لعنصر الكربون كام؟",
+        "en": "What is the atomic number of carbon?"
+      },
+      "a": 6,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Carbon",
+          "ev": [
+            "carbon",
+            "atomic number 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-042",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الاكتشافات دي من الأقدم للأحدث.",
+        "en": "Put these medical discoveries in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "تطعيم الجدري",
+          "en": "The smallpox vaccine",
+          "v": "1796"
+        },
+        {
+          "ar": "الأشعة السينية",
+          "en": "X-rays",
+          "v": "1895"
+        },
+        {
+          "ar": "البنسلين",
+          "en": "Penicillin",
+          "v": "1928"
+        },
+        {
+          "ar": "شكل الـDNA الحلزوني",
+          "en": "The DNA double helix",
+          "v": "1953"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Edward Jenner",
+          "ev": [
+            "Jenner",
+            "1796"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wilhelm Röntgen",
+          "ev": [
+            "1895",
+            "X-ray"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Penicillin",
+          "ev": [
+            "1928",
+            "Fleming"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "DNA",
+          "ev": [
+            "1953",
+            "double helix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-043",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب العناصر دي حسب العدد الذري، من الأصغر للأكبر.",
+        "en": "Put these elements in order of atomic number, smallest first."
+      },
+      "items": [
+        {
+          "ar": "الهيليوم",
+          "en": "Helium",
+          "v": "2"
+        },
+        {
+          "ar": "الكربون",
+          "en": "Carbon",
+          "v": "6"
+        },
+        {
+          "ar": "الحديد",
+          "en": "Iron",
+          "v": "26"
+        },
+        {
+          "ar": "الذهب",
+          "en": "Gold",
+          "v": "79"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Helium",
+          "ev": [
+            "helium",
+            "atomic number 2"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Carbon",
+          "ev": [
+            "carbon",
+            "atomic number 6"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iron",
+          "ev": [
+            "iron",
+            "atomic number 26"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gold",
+          "ev": [
+            "gold",
+            "atomic number 79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-044",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش عضمة في جسم الإنسان؟",
+        "en": "Which of these is not a bone in the human body?"
+      },
+      "a": {
+        "ar": "الأورطي",
+        "en": "The aorta"
+      },
+      "x": [
+        {
+          "ar": "عظمة الفخذ",
+          "en": "Femur"
+        },
+        {
+          "ar": "عظمة الساق",
+          "en": "Tibia"
+        },
+        {
+          "ar": "عظمة العضد",
+          "en": "Humerus"
+        }
+      ],
+      "why": {
+        "ar": "الأورطي شريان كبير في القلب، والباقي عضم.",
+        "en": "The aorta is a large artery; the others are bones."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aorta",
+          "ev": [
+            "aorta",
+            "artery"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Femur",
+          "ev": [
+            "femur",
+            "bone"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tibia",
+          "ev": [
+            "tibia",
+            "bone"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Humerus",
+          "ev": [
+            "humerus",
+            "bone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-045",
+      "cat": "w-science",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش فيتامين؟",
+        "en": "Which of these is not a vitamin?"
+      },
+      "a": {
+        "ar": "الكالسيوم",
+        "en": "Calcium"
+      },
+      "x": [
+        {
+          "ar": "فيتامين أ",
+          "en": "Vitamin A"
+        },
+        {
+          "ar": "فيتامين سي",
+          "en": "Vitamin C"
+        },
+        {
+          "ar": "فيتامين ك",
+          "en": "Vitamin K"
+        }
+      ],
+      "why": {
+        "ar": "الكالسيوم معدن، والباقي فيتامينات.",
+        "en": "Calcium is a mineral; the others are vitamins."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Calcium",
+          "ev": [
+            "calcium",
+            "mineral"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vitamin A",
+          "ev": [
+            "Vitamin A",
+            "retinol"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vitamin C",
+          "ev": [
+            "Vitamin C",
+            "ascorbic acid"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Vitamin K",
+          "ev": [
+            "Vitamin K",
+            "coagulation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-046",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش جهاز لقياس الطقس؟",
+        "en": "Which of these is not a weather instrument?"
+      },
+      "a": {
+        "ar": "الميكروسكوب",
+        "en": "The microscope"
+      },
+      "x": [
+        {
+          "ar": "البارومتر",
+          "en": "Barometer"
+        },
+        {
+          "ar": "الأنيمومتر",
+          "en": "Anemometer"
+        },
+        {
+          "ar": "الثيرمومتر",
+          "en": "Thermometer"
+        }
+      ],
+      "why": {
+        "ar": "الميكروسكوب بيكبّر الحاجات الصغيرة؛ الباقي بيقيس الطقس.",
+        "en": "A microscope magnifies tiny things; the others measure weather."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Microscope",
+          "ev": [
+            "microscope",
+            "small"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Barometer",
+          "ev": [
+            "barometer",
+            "weather"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Anemometer",
+          "ev": [
+            "anemometer",
+            "wind"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Thermometer",
+          "ev": [
+            "thermometer",
+            "temperature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-047",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش عدد أولي؟",
+        "en": "Which of these is not a prime number?"
+      },
+      "a": {
+        "ar": "9",
+        "en": "9"
+      },
+      "x": [
+        {
+          "ar": "2",
+          "en": "2"
+        },
+        {
+          "ar": "5",
+          "en": "5"
+        },
+        {
+          "ar": "7",
+          "en": "7"
+        }
+      ],
+      "why": {
+        "ar": "9 = 3×3، والباقي مبيتقسمش غير على نفسه وعلى 1.",
+        "en": "9 = 3×3; the others divide only by themselves and 1."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Prime number",
+          "ev": [
+            "prime number",
+            "composite"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Prime number",
+          "ev": [
+            "prime number",
+            "divisors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-048",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في ألمانيا سنة 1879.",
+          "en": "I was born in Germany in 1879."
+        },
+        {
+          "ar": "خدت جايزة نوبل في الفيزياء سنة 1921.",
+          "en": "I won the Nobel Prize in Physics in 1921."
+        },
+        {
+          "ar": "نظريتي النسبية غيّرت فهمنا للزمن والجاذبية.",
+          "en": "My theory of relativity changed how we understand time and gravity."
+        },
+        {
+          "ar": "معادلتي المشهورة E=mc².",
+          "en": "My famous equation is E=mc²."
+        }
+      ],
+      "a": {
+        "ar": "ألبرت أينشتاين",
+        "en": "Albert Einstein"
+      },
+      "x": [
+        {
+          "ar": "إسحاق نيوتن",
+          "en": "Isaac Newton"
+        },
+        {
+          "ar": "نيلز بور",
+          "en": "Niels Bohr"
+        },
+        {
+          "ar": "ستيفن هوكينج",
+          "en": "Stephen Hawking"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Albert Einstein",
+          "ev": [
+            "Einstein",
+            "1879",
+            "Ulm"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Albert Einstein",
+          "ev": [
+            "Nobel Prize in Physics",
+            "1921"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Albert Einstein",
+          "ev": [
+            "relativity",
+            "theory"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mass–energy equivalence",
+          "ev": [
+            "E = mc",
+            "equivalence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-049",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في مدينة شروزبري في إنجلترا سنة 1809.",
+          "en": "I was born in Shrewsbury, England, in 1809."
+        },
+        {
+          "ar": "سافرت حوالين العالم على سفينة اسمها بيجل.",
+          "en": "I sailed around the world on a ship called the Beagle."
+        },
+        {
+          "ar": "زرت جزر جالاباجوس في رحلتي ولاحظت حيواناتها.",
+          "en": "On my voyage I visited the Galápagos Islands and studied their wildlife."
+        },
+        {
+          "ar": "كتابي «أصل الأنواع» نزل سنة 1859.",
+          "en": "My book On the Origin of Species came out in 1859."
+        }
+      ],
+      "a": {
+        "ar": "تشارلز داروين",
+        "en": "Charles Darwin"
+      },
+      "x": [
+        {
+          "ar": "جريجور مندل",
+          "en": "Gregor Mendel"
+        },
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "ألفريد والاس",
+          "en": "Alfred Russel Wallace"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "1809",
+            "Shrewsbury"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "Beagle",
+            "voyage"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "galapagos",
+            "voyage"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Charles Darwin",
+          "ev": [
+            "On the Origin of Species",
+            "1859"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-science-2-050",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "مفيش حد قدر يكتبني كاملة، أرقامي مبتخلصش.",
+          "en": "No one can write me out in full; my digits never end."
+        },
+        {
+          "ar": "أنا رقم غير نسبي، مش ممكن أتكتب ككسر عادي.",
+          "en": "I am irrational: I cannot be written as a simple fraction."
+        },
+        {
+          "ar": "أنا النسبة بين محيط الدايرة وقطرها.",
+          "en": "I am the ratio of a circle's circumference to its diameter."
+        },
+        {
+          "ar": "قيمتي تقريبًا 3.14.",
+          "en": "My value is about 3.14."
+        }
+      ],
+      "a": {
+        "ar": "باي (π)",
+        "en": "Pi (π)"
+      },
+      "x": [
+        {
+          "ar": "العدد e",
+          "en": "The number e"
+        },
+        {
+          "ar": "النسبة الذهبية",
+          "en": "The golden ratio"
+        },
+        {
+          "ar": "الجذر التربيعي لـ2",
+          "en": "The square root of 2"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pi",
+          "ev": [
+            "irrational",
+            "digits"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pi",
+          "ev": [
+            "irrational",
+            "number"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pi",
+          "ev": [
+            "circumference",
+            "diameter"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pi",
+          "ev": [
+            "3.14",
+            "approximately"
+          ]
+        }
+      ]
+    }
+  ]
+}
