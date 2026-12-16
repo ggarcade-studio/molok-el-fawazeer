@@ -1,0 +1,1787 @@
+{
+  "pack": "w-tv-2",
+  "about": "Cartoons, anime, game shows and reality TV from around the world.",
+  "questions": [
+    {
+      "id": "w-tv-2-001",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "البطل سبونج بوب ساكن في أنهي مدينة؟",
+        "en": "Where does SpongeBob SquarePants live?"
+      },
+      "a": {
+        "ar": "بيكيني بوتوم",
+        "en": "Bikini Bottom"
+      },
+      "x": [
+        {
+          "ar": "ريف أطلانطس",
+          "en": "Atlantic Reef"
+        },
+        {
+          "ar": "كورال سيتي",
+          "en": "Coral City"
+        },
+        {
+          "ar": "أوشن فيلدج",
+          "en": "Ocean Village"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "Bikini Bottom",
+            "underwater city"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-002",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي عمل مسلسل «عيلة سيمبسون» الكرتوني؟",
+        "en": "Who created the animated series The Simpsons?"
+      },
+      "a": {
+        "ar": "مات جرونينج",
+        "en": "Matt Groening"
+      },
+      "x": [
+        {
+          "ar": "سيث ماكفارلين",
+          "en": "Seth MacFarlane"
+        },
+        {
+          "ar": "والت ديزني",
+          "en": "Walt Disney"
+        },
+        {
+          "ar": "جون كريكفالسي",
+          "en": "John Kricfalusi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Simpsons",
+          "ev": [
+            "Matt Groening",
+            "created"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-003",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اسم الحيوان الأليف بتاع بطل بوكيمون «آش» اللي دايمًا معاه إيه؟",
+        "en": "Which Pokémon is Ash Ketchum's famous partner?"
+      },
+      "a": {
+        "ar": "بيكاتشو",
+        "en": "Pikachu"
+      },
+      "x": [
+        {
+          "ar": "تشارماندر",
+          "en": "Charmander"
+        },
+        {
+          "ar": "سكويرتل",
+          "en": "Squirtle"
+        },
+        {
+          "ar": "إيفي",
+          "en": "Eevee"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ash Ketchum",
+          "ev": [
+            "Pikachu",
+            "sole constant member"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-004",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "حلم ناروتو في الأنمي إنه يبقى إيه؟",
+        "en": "In the anime Naruto, what does the hero dream of becoming?"
+      },
+      "a": {
+        "ar": "هوكاجي",
+        "en": "The Hokage"
+      },
+      "x": [
+        {
+          "ar": "الشوجون",
+          "en": "The Shogun"
+        },
+        {
+          "ar": "أقوى ساموراي",
+          "en": "The strongest samurai"
+        },
+        {
+          "ar": "سيد الظلام",
+          "en": "Dark Lord"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Naruto",
+          "ev": [
+            "Hokage",
+            "village"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-005",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "هدف لوفي في أنمي ون بيس إنه يبقى إيه؟",
+        "en": "In the anime One Piece, what does Luffy want to become?"
+      },
+      "a": {
+        "ar": "ملك القراصنة",
+        "en": "King of the Pirates"
+      },
+      "x": [
+        {
+          "ar": "أقوى محارب",
+          "en": "The strongest warrior"
+        },
+        {
+          "ar": "أدميرال البحرية",
+          "en": "Admiral of the Navy"
+        },
+        {
+          "ar": "إمبراطور اليابان",
+          "en": "Emperor of Japan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Monkey D. Luffy",
+          "ev": [
+            "King of the Pirates",
+            "Straw Hat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-006",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الكرة السحرية الـ7 في دراجون بول لما تتجمع بتحقق إيه؟",
+        "en": "In Dragon Ball, what happens when all seven Dragon Balls are gathered?"
+      },
+      "a": {
+        "ar": "التنين بيحقق أمنية",
+        "en": "A dragon grants a wish"
+      },
+      "x": [
+        {
+          "ar": "الأرض بتتدمر",
+          "en": "Earth is destroyed"
+        },
+        {
+          "ar": "البطل بيتحول لعملاق",
+          "en": "The hero turns into a giant"
+        },
+        {
+          "ar": "بيتفتح باب لعالم تاني",
+          "en": "A door to another world opens"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dragon Ball",
+          "ev": [
+            "seven",
+            "Shenron",
+            "wish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-007",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "المسلسل الكرتوني «توم وجيري» من إنتاج مين؟",
+        "en": "Who created the cartoon Tom and Jerry?"
+      },
+      "a": {
+        "ar": "ويليام هانا وجوزيف باربيرا",
+        "en": "William Hanna and Joseph Barbera"
+      },
+      "x": [
+        {
+          "ar": "والت ديزني وأوب إيوركس",
+          "en": "Walt Disney and Ub Iwerks"
+        },
+        {
+          "ar": "تكس أفري وتشاك جونز",
+          "en": "Tex Avery and Chuck Jones"
+        },
+        {
+          "ar": "ماكس فليشر ودايف فليشر",
+          "en": "Max and Dave Fleischer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tom and Jerry",
+          "ev": [
+            "William Hanna",
+            "Joseph Barbera",
+            "1940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-008",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كلب سكوبي دو من أنهي فصيلة؟",
+        "en": "What breed of dog is Scooby-Doo?"
+      },
+      "a": {
+        "ar": "دانماركي كبير (Great Dane)",
+        "en": "Great Dane"
+      },
+      "x": [
+        {
+          "ar": "بوكسر",
+          "en": "Boxer"
+        },
+        {
+          "ar": "دوبرمان",
+          "en": "Doberman"
+        },
+        {
+          "ar": "لابرادور",
+          "en": "Labrador"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Scooby-Doo (character)",
+          "ev": [
+            "Great Dane",
+            "Scooby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-009",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «هجوم العمالقة» (Attack on Titan) كاتبه ورسامه المانجا مين؟",
+        "en": "Who wrote and drew the manga Attack on Titan?"
+      },
+      "a": {
+        "ar": "هاجيمي إيسياما",
+        "en": "Hajime Isayama"
+      },
+      "x": [
+        {
+          "ar": "إيشيرو أودا",
+          "en": "Eiichiro Oda"
+        },
+        {
+          "ar": "ماساشي كيشيموتو",
+          "en": "Masashi Kishimoto"
+        },
+        {
+          "ar": "أكيرا تورياما",
+          "en": "Akira Toriyama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Attack on Titan",
+          "ev": [
+            "Hajime Isayama",
+            "manga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-010",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في أنمي Death Note، اسم الطالب اللي بيلاقي الكراسة المميتة إيه؟",
+        "en": "In the anime Death Note, who is the student who finds the deadly notebook?"
+      },
+      "a": {
+        "ar": "لايت ياجامي",
+        "en": "Light Yagami"
+      },
+      "x": [
+        {
+          "ar": "إل لولايت",
+          "en": "L Lawliet"
+        },
+        {
+          "ar": "ريوك",
+          "en": "Ryuk"
+        },
+        {
+          "ar": "ميلو",
+          "en": "Mello"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Death Note",
+          "ev": [
+            "Light Yagami",
+            "notebook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-012",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج «Big Brother» فكرته جت من أنهي بلد؟",
+        "en": "Which country did the reality show Big Brother originate in?"
+      },
+      "a": {
+        "ar": "هولندا",
+        "en": "The Netherlands"
+      },
+      "x": [
+        {
+          "ar": "بريطانيا",
+          "en": "The United Kingdom"
+        },
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Big Brother (franchise)",
+          "ev": [
+            "Dutch",
+            "John de Mol",
+            "Netherlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-013",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أفاتار: «آخر سيد للهواء» البطل آنج من أنهي شعب؟",
+        "en": "In Avatar: The Last Airbender, Aang is the last survivor of which people?"
+      },
+      "a": {
+        "ar": "رهبان الهواء",
+        "en": "The Air Nomads"
+      },
+      "x": [
+        {
+          "ar": "قبيلة الماء",
+          "en": "The Water Tribe"
+        },
+        {
+          "ar": "أمة النار",
+          "en": "The Fire Nation"
+        },
+        {
+          "ar": "مملكة الأرض",
+          "en": "The Earth Kingdom"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aang",
+          "ev": [
+            "Air Nomads",
+            "last"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-014",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أب الأسرة في «فاميلي جاي» اسمه إيه؟",
+        "en": "What is the father in Family Guy called?"
+      },
+      "a": {
+        "ar": "بيتر جريفين",
+        "en": "Peter Griffin"
+      },
+      "x": [
+        {
+          "ar": "جلين كواجماير",
+          "en": "Glenn Quagmire"
+        },
+        {
+          "ar": "كليفلاند براون",
+          "en": "Cleveland Brown"
+        },
+        {
+          "ar": "ستان سميث",
+          "en": "Stan Smith"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Family Guy",
+          "ev": [
+            "Peter Griffin",
+            "Stewie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-015",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«دورا المستكشفة» صاحبها القرد اسمه إيه؟",
+        "en": "What is the name of Dora the Explorer's pet monkey?"
+      },
+      "a": {
+        "ar": "بوتس",
+        "en": "Boots"
+      },
+      "x": [
+        {
+          "ar": "سويبر",
+          "en": "Swiper"
+        },
+        {
+          "ar": "تشيكو",
+          "en": "Chico"
+        },
+        {
+          "ar": "جورج",
+          "en": "George"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dora the Explorer",
+          "ev": [
+            "Boots",
+            "monkey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-016",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "برنامج «The Masked Singer» أصله من أنهي بلد؟",
+        "en": "The Masked Singer is based on a format from which country?"
+      },
+      "a": {
+        "ar": "كوريا الجنوبية",
+        "en": "South Korea"
+      },
+      "x": [
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "بريطانيا",
+          "en": "The United Kingdom"
+        },
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Masked Singer",
+          "ev": [
+            "South Korea",
+            "King of Mask Singer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-017",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "في «دراجون بول»، اسم الجنس اللي جوكو منه إيه؟",
+        "en": "In Dragon Ball, what is Goku's alien race called?"
+      },
+      "a": {
+        "ar": "السايان",
+        "en": "Saiyan"
+      },
+      "x": [
+        {
+          "ar": "نامكيان",
+          "en": "Namekian"
+        },
+        {
+          "ar": "فريزا",
+          "en": "Frieza's race"
+        },
+        {
+          "ar": "ماجين",
+          "en": "Majin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Goku",
+          "ev": [
+            "Saiyan",
+            "Kakarot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-018",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في «ذا سيمبسونز»، هومر بيشتغل في أنهي مكان؟",
+        "en": "Where does Homer Simpson work?"
+      },
+      "a": {
+        "ar": "محطة نووية",
+        "en": "A nuclear power plant"
+      },
+      "x": [
+        {
+          "ar": "بنك",
+          "en": "A bank"
+        },
+        {
+          "ar": "مصنع دونات",
+          "en": "A donut factory"
+        },
+        {
+          "ar": "مدرسة",
+          "en": "A school"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Homer Simpson",
+          "ev": [
+            "nuclear power plant",
+            "safety inspector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-019",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«ميكي ماوس» أصله من استوديوهات مين؟",
+        "en": "Which studio created Mickey Mouse?"
+      },
+      "a": {
+        "ar": "والت ديزني",
+        "en": "Walt Disney"
+      },
+      "x": [
+        {
+          "ar": "وارنر براذرز",
+          "en": "Warner Bros."
+        },
+        {
+          "ar": "بيكسار",
+          "en": "Pixar"
+        },
+        {
+          "ar": "دريم ووركس",
+          "en": "DreamWorks"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mickey Mouse",
+          "ev": [
+            "Walt Disney",
+            "Ub Iwerks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-020",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شخصية «باجز باني» الأرنب بتحب تاكل إيه؟",
+        "en": "Which food is Bugs Bunny famous for chewing?"
+      },
+      "a": {
+        "ar": "جزر",
+        "en": "Carrots"
+      },
+      "x": [
+        {
+          "ar": "خس",
+          "en": "Lettuce"
+        },
+        {
+          "ar": "كرنب",
+          "en": "Cabbage"
+        },
+        {
+          "ar": "ذرة",
+          "en": "Corn"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bugs Bunny",
+          "ev": [
+            "carrot",
+            "Bugs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-021",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "سبونج بوب شخصية مبنية على إسفنجة بحر.",
+        "en": "SpongeBob SquarePants is a sea sponge."
+      },
+      "a": true,
+      "note": {
+        "ar": "وبيطلع من بيت على شكل أناناسة.",
+        "en": "He lives in a pineapple house."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "sea sponge",
+            "Bikini Bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-022",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "سكويدوارد في سبونج بوب هو في الحقيقة حبار.",
+        "en": "In SpongeBob, Squidward is really a squid."
+      },
+      "a": false,
+      "note": {
+        "ar": "سكويدوارد أخطبوط مش حبار.",
+        "en": "Squidward is an octopus, not a squid."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Squidward Tentacles",
+          "ev": [
+            "octopus",
+            "Squidward"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-023",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "أنمي بوكيمون اتعمل في الصين.",
+        "en": "The Pokémon anime was made in China."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتعمل في اليابان سنة 1997.",
+        "en": "It was made in Japan and first aired in 1997."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pokémon (TV series)",
+          "ev": [
+            "Japan",
+            "Pokémon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-024",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "برنامج «Big Brother» أصله أمريكي.",
+        "en": "Big Brother began as an American show."
+      },
+      "a": false,
+      "note": {
+        "ar": "بدأ في هولندا سنة 1999.",
+        "en": "It began in the Netherlands in 1999."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Big Brother (franchise)",
+          "ev": [
+            "Netherlands",
+            "Big Brother"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-025",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "«ذا سيمبسونز» بتحصل أحداثه في مدينة اسمها سبرينجفيلد.",
+        "en": "The Simpsons is set in a town called Springfield."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Simpsons",
+          "ev": [
+            "Springfield",
+            "set"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-026",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "«ذا سيمبسونز» اتعرض كمسلسل مستقل أول مرة في سنة كام؟",
+        "en": "In what year did The Simpsons first air as its own series?"
+      },
+      "a": 1989,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Simpsons",
+          "ev": [
+            "1989",
+            "Fox"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-027",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "مسلسل سبونج بوب بدأ يتعرض في سنة كام؟",
+        "en": "In what year did SpongeBob SquarePants first air?"
+      },
+      "a": 1999,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "1999",
+            "Nickelodeon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-029",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "عدد المواسم اللي اتعرضت من مسلسل «فريندز» كام؟",
+        "en": "How many seasons of Friends were made?"
+      },
+      "a": 10,
+      "unit": {
+        "ar": "مواسم",
+        "en": "seasons"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Friends",
+          "ev": [
+            "ten seasons",
+            "1994",
+            "2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-030",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات الكرتونية دي حسب أول عرض، من الأقدم للأحدث.",
+        "en": "Put these cartoons in order of first airing, oldest first."
+      },
+      "items": [
+        {
+          "ar": "عيلة فلينستون",
+          "en": "The Flintstones",
+          "v": "1960"
+        },
+        {
+          "ar": "سكوبي دو",
+          "en": "Scooby-Doo",
+          "v": "1969"
+        },
+        {
+          "ar": "ذا سيمبسونز",
+          "en": "The Simpsons",
+          "v": "1989"
+        },
+        {
+          "ar": "سبونج بوب",
+          "en": "SpongeBob SquarePants",
+          "v": "1999"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Flintstones",
+          "ev": [
+            "1960",
+            "premiered"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Scooby-Doo",
+          "ev": [
+            "1969",
+            "CBS"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Simpsons",
+          "ev": [
+            "1989",
+            "Fox"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "1999",
+            "Nickelodeon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-031",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأنميات دي حسب أول عرض، من الأقدم للأحدث.",
+        "en": "Put these anime in order of first airing, oldest first."
+      },
+      "items": [
+        {
+          "ar": "دراجون بول",
+          "en": "Dragon Ball",
+          "v": "1986"
+        },
+        {
+          "ar": "بوكيمون",
+          "en": "Pokémon",
+          "v": "1997"
+        },
+        {
+          "ar": "ناروتو",
+          "en": "Naruto",
+          "v": "2002"
+        },
+        {
+          "ar": "هجوم العمالقة",
+          "en": "Attack on Titan",
+          "v": "2013"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dragon Ball (TV series)",
+          "ev": [
+            "1986",
+            "Fuji TV"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pokémon (TV series)",
+          "ev": [
+            "1997",
+            "TV Tokyo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Naruto",
+          "ev": [
+            "2002",
+            "TV Tokyo"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Attack on Titan",
+          "ev": [
+            "2013",
+            "MBS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-032",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب البرامج دي حسب أول عرض، من الأقدم للأحدث.",
+        "en": "Put these TV shows in order of first airing, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Jeopardy!",
+          "en": "Jeopardy!",
+          "v": "1964"
+        },
+        {
+          "ar": "Who Wants to Be a Millionaire?",
+          "en": "Who Wants to Be a Millionaire? (UK)",
+          "v": "1998"
+        },
+        {
+          "ar": "Survivor (أمريكا)",
+          "en": "Survivor (US)",
+          "v": "2000"
+        },
+        {
+          "ar": "The Masked Singer (الكوري)",
+          "en": "The Masked Singer (Korean original)",
+          "v": "2015"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jeopardy!",
+          "ev": [
+            "1964",
+            "NBC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Who Wants to Be a Millionaire?",
+          "ev": [
+            "1998",
+            "ITV"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Survivor (American TV series)",
+          "ev": [
+            "2000",
+            "CBS"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Masked Singer",
+          "ev": [
+            "2015",
+            "South Korea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-033",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش أنمي ياباني؟",
+        "en": "Which of these is not a Japanese anime?"
+      },
+      "a": {
+        "ar": "فاميلي جاي",
+        "en": "Family Guy"
+      },
+      "x": [
+        {
+          "ar": "ناروتو",
+          "en": "Naruto"
+        },
+        {
+          "ar": "ون بيس",
+          "en": "One Piece"
+        },
+        {
+          "ar": "بوكيمون",
+          "en": "Pokémon"
+        }
+      ],
+      "why": {
+        "ar": "فاميلي جاي مسلسل كرتوني أمريكي.",
+        "en": "Family Guy is an American animated sitcom."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Family Guy",
+          "ev": [
+            "American",
+            "animated"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Naruto",
+          "ev": [
+            "Japanese",
+            "anime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-034",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش برنامج مسابقات؟",
+        "en": "Which of these is not a game show?"
+      },
+      "a": {
+        "ar": "فيوتشراما",
+        "en": "Futurama"
+      },
+      "x": [
+        {
+          "ar": "Jeopardy!",
+          "en": "Jeopardy!"
+        },
+        {
+          "ar": "Family Feud",
+          "en": "Family Feud"
+        },
+        {
+          "ar": "Wheel of Fortune",
+          "en": "Wheel of Fortune"
+        }
+      ],
+      "why": {
+        "ar": "فيوتشراما مسلسل كرتوني؛ الباقي برامج مسابقات.",
+        "en": "Futurama is an animated sitcom; the others are game shows."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Futurama",
+          "ev": [
+            "animated",
+            "sitcom"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jeopardy!",
+          "ev": [
+            "game show",
+            "quiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-035",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مسلسل كرتوني من إنتاج أمريكا؟",
+        "en": "Which of these cartoons is not American?"
+      },
+      "a": {
+        "ar": "دراجون بول",
+        "en": "Dragon Ball"
+      },
+      "x": [
+        {
+          "ar": "ذا سيمبسونز",
+          "en": "The Simpsons"
+        },
+        {
+          "ar": "سبونج بوب",
+          "en": "SpongeBob SquarePants"
+        },
+        {
+          "ar": "فاميلي جاي",
+          "en": "Family Guy"
+        }
+      ],
+      "why": {
+        "ar": "دراجون بول ياباني؛ الباقي أمريكي.",
+        "en": "Dragon Ball is Japanese; the others are American."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dragon Ball",
+          "ev": [
+            "Japanese",
+            "Akira Toriyama"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Simpsons",
+          "ev": [
+            "American",
+            "animated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-036",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش برنامج واقع (Reality TV)؟",
+        "en": "Which of these is not a reality show?"
+      },
+      "a": {
+        "ar": "توم وجيري",
+        "en": "Tom and Jerry"
+      },
+      "x": [
+        {
+          "ar": "Survivor",
+          "en": "Survivor"
+        },
+        {
+          "ar": "Big Brother",
+          "en": "Big Brother"
+        },
+        {
+          "ar": "Love Island",
+          "en": "Love Island"
+        }
+      ],
+      "why": {
+        "ar": "توم وجيري كرتون؛ الباقي برامج واقع.",
+        "en": "Tom and Jerry is a cartoon; the others are reality shows."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tom and Jerry",
+          "ev": [
+            "cartoon",
+            "Hanna"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Survivor (franchise)",
+          "ev": [
+            "reality",
+            "Survivor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-037",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا مخلوق أصفر ساكن تحت البحر.",
+          "en": "I am a yellow creature who lives under the sea."
+        },
+        {
+          "ar": "صاحبي المفضل نجم بحر اسمه باتريك.",
+          "en": "My best friend is a starfish called Patrick."
+        },
+        {
+          "ar": "بشتغل في مطعم «كرستي كراب» وببيع برجر.",
+          "en": "I work at the Krusty Krab, flipping burgers."
+        },
+        {
+          "ar": "بيتي أناناسة وأنا مربع الشكل.",
+          "en": "My home is a pineapple and my body is square."
+        }
+      ],
+      "a": {
+        "ar": "سبونج بوب",
+        "en": "SpongeBob SquarePants"
+      },
+      "x": [
+        {
+          "ar": "باتريك ستار",
+          "en": "Patrick Star"
+        },
+        {
+          "ar": "مستر كراب",
+          "en": "Mr. Krabs"
+        },
+        {
+          "ar": "ساندي",
+          "en": "Sandy Cheeks"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "Krusty Krab",
+            "Patrick Star",
+            "pineapple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-038",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا روبوت قطة جاي من القرن الـ22.",
+          "en": "I am a robot cat from the 22nd century."
+        },
+        {
+          "ar": "جيت أساعد ولد كسلان اسمه نوبيتا.",
+          "en": "I came to help a lazy boy named Nobita."
+        },
+        {
+          "ar": "في جيبي السحري أدوات غريبة.",
+          "en": "My four-dimensional pocket holds strange gadgets."
+        },
+        {
+          "ar": "أنا روبوت قطة من غير ودان، واسمي دورايمون.",
+          "en": "I am an earless robot cat, and my name is Doraemon."
+        }
+      ],
+      "a": {
+        "ar": "دورايمون",
+        "en": "Doraemon"
+      },
+      "x": [
+        {
+          "ar": "بيكاتشو",
+          "en": "Pikachu"
+        },
+        {
+          "ar": "ناروتو",
+          "en": "Naruto"
+        },
+        {
+          "ar": "شين تشان",
+          "en": "Shin-chan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Doraemon",
+          "ev": [
+            "Nobita",
+            "22nd century",
+            "Doraemon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-039",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا بقيت شهير من أنمي اتعمل سنة 1986.",
+          "en": "I became famous through an anime that began in 1986."
+        },
+        {
+          "ar": "أصلي من فضاء وبتحول لشكل أقوى لما بغضب.",
+          "en": "I am from outer space and turn into a stronger form when I rage."
+        },
+        {
+          "ar": "اسمي الأصلي كاكاروت.",
+          "en": "My birth name is Kakarot."
+        },
+        {
+          "ar": "بجمع الكور السحرية وبحارب فريزا.",
+          "en": "I collect the Dragon Balls and fight Frieza."
+        }
+      ],
+      "a": {
+        "ar": "جوكو",
+        "en": "Goku"
+      },
+      "x": [
+        {
+          "ar": "فيجيتا",
+          "en": "Vegeta"
+        },
+        {
+          "ar": "جوهان",
+          "en": "Gohan"
+        },
+        {
+          "ar": "كريلين",
+          "en": "Krillin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Goku",
+          "ev": [
+            "Kakarot",
+            "Saiyan",
+            "Frieza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-040",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم البرنامج: «Who Wants to Be a ___؟»",
+        "en": "Complete the show title: \"Who Wants to Be a ___?\""
+      },
+      "a": {
+        "ar": "Millionaire",
+        "en": "Millionaire"
+      },
+      "x": [
+        {
+          "ar": "Champion",
+          "en": "Champion"
+        },
+        {
+          "ar": "Genius",
+          "en": "Genius"
+        },
+        {
+          "ar": "Winner",
+          "en": "Winner"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Who Wants to Be a Millionaire?",
+          "ev": [
+            "Millionaire",
+            "game show"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-041",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم الأنمي: «Dragon ___»",
+        "en": "Complete the anime title: \"Dragon ___\""
+      },
+      "a": {
+        "ar": "Ball",
+        "en": "Ball"
+      },
+      "x": [
+        {
+          "ar": "Fire",
+          "en": "Fire"
+        },
+        {
+          "ar": "Quest",
+          "en": "Quest"
+        },
+        {
+          "ar": "Sword",
+          "en": "Sword"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dragon Ball",
+          "ev": [
+            "Dragon Ball",
+            "Akira Toriyama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-042",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «Teenage Mutant Ninja ___»",
+        "en": "Complete the title: \"Teenage Mutant Ninja ___\""
+      },
+      "a": {
+        "ar": "Turtles",
+        "en": "Turtles"
+      },
+      "x": [
+        {
+          "ar": "Rats",
+          "en": "Rats"
+        },
+        {
+          "ar": "Wolves",
+          "en": "Wolves"
+        },
+        {
+          "ar": "Sharks",
+          "en": "Sharks"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Teenage Mutant Ninja Turtles",
+          "ev": [
+            "Turtles",
+            "Ninja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-043",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «Attack on ___»",
+        "en": "Complete the anime title: \"Attack on ___\""
+      },
+      "a": {
+        "ar": "Titan",
+        "en": "Titan"
+      },
+      "x": [
+        {
+          "ar": "Giant",
+          "en": "Giant"
+        },
+        {
+          "ar": "Kyoto",
+          "en": "Kyoto"
+        },
+        {
+          "ar": "Dragon",
+          "en": "Dragon"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Attack on Titan",
+          "ev": [
+            "Attack on Titan",
+            "manga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-044",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🧽🍍",
+      "q": {
+        "ar": "ده مسلسل كرتون ساكن تحت البحر. إيه هو؟",
+        "en": "Which undersea cartoon is this?"
+      },
+      "a": {
+        "ar": "سبونج بوب",
+        "en": "SpongeBob SquarePants"
+      },
+      "x": [
+        {
+          "ar": "باتريك",
+          "en": "Patrick Star"
+        },
+        {
+          "ar": "دورا",
+          "en": "Dora the Explorer"
+        },
+        {
+          "ar": "ميكي ماوس",
+          "en": "Mickey Mouse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "SpongeBob SquarePants",
+          "ev": [
+            "pineapple",
+            "sponge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-045",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐱🐭",
+      "q": {
+        "ar": "كرتون قديم عن قطة وفار بيجروا ورا بعض. إيه هو؟",
+        "en": "Which classic cat-and-mouse cartoon is this?"
+      },
+      "a": {
+        "ar": "توم وجيري",
+        "en": "Tom and Jerry"
+      },
+      "x": [
+        {
+          "ar": "بينك بانثر",
+          "en": "The Pink Panther"
+        },
+        {
+          "ar": "ميكي ماوس",
+          "en": "Mickey Mouse"
+        },
+        {
+          "ar": "باجز باني",
+          "en": "Bugs Bunny"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tom and Jerry",
+          "ev": [
+            "Tom and Jerry",
+            "cat",
+            "mouse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-046",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🏝️🔥",
+      "q": {
+        "ar": "ناس محبوسة على جزيرة وبيصوّتوا يطردوا بعض. إيه البرنامج؟",
+        "en": "Contestants stranded on an island vote each other out. Which show is this?"
+      },
+      "a": {
+        "ar": "Survivor",
+        "en": "Survivor"
+      },
+      "x": [
+        {
+          "ar": "Big Brother",
+          "en": "Big Brother"
+        },
+        {
+          "ar": "The Bachelor",
+          "en": "The Bachelor"
+        },
+        {
+          "ar": "The Apprentice",
+          "en": "The Apprentice"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Survivor (franchise)",
+          "ev": [
+            "Survivor",
+            "reality",
+            "island"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-tv-2-047",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐕👻",
+      "q": {
+        "ar": "مسلسل كرتون إيه ده؟",
+        "en": "Which cartoon is this?"
+      },
+      "a": {
+        "ar": "سكوبي دو",
+        "en": "Scooby-Doo"
+      },
+      "x": [
+        {
+          "ar": "فلينستون",
+          "en": "The Flintstones"
+        },
+        {
+          "ar": "بينك بانثر",
+          "en": "The Pink Panther"
+        },
+        {
+          "ar": "توم وجيري",
+          "en": "Tom and Jerry"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Scooby-Doo",
+          "ev": [
+            "mystery",
+            "Scooby"
+          ]
+        }
+      ]
+    }
+  ]
+}

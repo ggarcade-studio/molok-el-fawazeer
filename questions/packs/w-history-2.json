@@ -1,0 +1,1755 @@
+{
+  "pack": "w-history-2",
+  "about": "The twentieth century in detail: world wars, revolutions, the Cold War, the space race and landmark discoveries.",
+  "questions": [
+    {
+      "id": "w-history-2-001",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اغتيال ولي عهد النمسا فرانز فرديناند سنة 1914 حصل في أنهي مدينة؟",
+        "en": "In which city was Archduke Franz Ferdinand assassinated in 1914?"
+      },
+      "a": {
+        "ar": "سراييفو",
+        "en": "Sarajevo"
+      },
+      "x": [
+        {
+          "ar": "فيينا",
+          "en": "Vienna"
+        },
+        {
+          "ar": "برلين",
+          "en": "Berlin"
+        },
+        {
+          "ar": "بلجراد",
+          "en": "Belgrade"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Assassination of Archduke Franz Ferdinand",
+          "ev": [
+            "Sarajevo",
+            "1914"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-002",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين قاد البلاشفة في الثورة الروسية سنة 1917؟",
+        "en": "Who led the Bolsheviks in the Russian Revolution of 1917?"
+      },
+      "a": {
+        "ar": "فلاديمير لينين",
+        "en": "Vladimir Lenin"
+      },
+      "x": [
+        {
+          "ar": "جوزيف ستالين",
+          "en": "Joseph Stalin"
+        },
+        {
+          "ar": "ليون تروتسكي",
+          "en": "Leon Trotsky"
+        },
+        {
+          "ar": "نيكولاي الثاني",
+          "en": "Nicholas II"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vladimir Lenin",
+          "ev": [
+            "Bolshevik",
+            "1917",
+            "Lenin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-003",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان رئيس وزراء بريطانيا في أغلب سنين الحرب العالمية التانية؟",
+        "en": "Who was Britain's prime minister for most of the Second World War?"
+      },
+      "a": {
+        "ar": "ونستون تشرشل",
+        "en": "Winston Churchill"
+      },
+      "x": [
+        {
+          "ar": "نيفيل تشامبرلين",
+          "en": "Neville Chamberlain"
+        },
+        {
+          "ar": "كليمنت أتلي",
+          "en": "Clement Attlee"
+        },
+        {
+          "ar": "ديفيد لويد جورج",
+          "en": "David Lloyd George"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Winston Churchill",
+          "ev": [
+            "1940",
+            "Prime Minister",
+            "Churchill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-004",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أول مدينة اتضربت بقنبلة ذرية سنة 1945 كانت إيه؟",
+        "en": "Which city was hit by the first atomic bomb used in war, in 1945?"
+      },
+      "a": {
+        "ar": "هيروشيما",
+        "en": "Hiroshima"
+      },
+      "x": [
+        {
+          "ar": "ناجازاكي",
+          "en": "Nagasaki"
+        },
+        {
+          "ar": "طوكيو",
+          "en": "Tokyo"
+        },
+        {
+          "ar": "أوساكا",
+          "en": "Osaka"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Atomic bombings of Hiroshima and Nagasaki",
+          "ev": [
+            "Hiroshima",
+            "6 August 1945"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-005",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إنزال قوات الحلفاء يوم D-Day سنة 1944 حصل على شواطئ أنهي منطقة فرنسية؟",
+        "en": "D-Day in 1944 saw Allied troops land on the beaches of which French region?"
+      },
+      "a": {
+        "ar": "نورماندي",
+        "en": "Normandy"
+      },
+      "x": [
+        {
+          "ar": "بريتاني",
+          "en": "Brittany"
+        },
+        {
+          "ar": "الريفييرا",
+          "en": "The Riviera"
+        },
+        {
+          "ar": "ألزاس",
+          "en": "Alsace"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Normandy landings",
+          "ev": [
+            "Normandy",
+            "6 June 1944"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-006",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المعاهدة اللي أنهت الحرب العالمية الأولى مع ألمانيا اتوقعت سنة 1919 في أنهي مكان؟",
+        "en": "The treaty that formally ended the First World War with Germany was signed in 1919 at which place?"
+      },
+      "a": {
+        "ar": "فرساي",
+        "en": "Versailles"
+      },
+      "x": [
+        {
+          "ar": "لوزان",
+          "en": "Lausanne"
+        },
+        {
+          "ar": "فيينا",
+          "en": "Vienna"
+        },
+        {
+          "ar": "يالطا",
+          "en": "Yalta"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Treaty of Versailles",
+          "ev": [
+            "1919",
+            "Germany",
+            "Versailles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-007",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "انهيار البورصة سنة 1929 بدأ الكساد الكبير، وكان في أنهي بلد؟",
+        "en": "The 1929 stock market crash that opened the Great Depression happened in which country?"
+      },
+      "a": {
+        "ar": "أمريكا",
+        "en": "The United States"
+      },
+      "x": [
+        {
+          "ar": "بريطانيا",
+          "en": "The United Kingdom"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        },
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wall Street Crash of 1929",
+          "ev": [
+            "1929",
+            "United States"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-008",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان زعيم الفاشيين في إيطاليا قبل وأثناء الحرب العالمية التانية؟",
+        "en": "Who led the Fascist government of Italy before and during the Second World War?"
+      },
+      "a": {
+        "ar": "بينيتو موسوليني",
+        "en": "Benito Mussolini"
+      },
+      "x": [
+        {
+          "ar": "جوزيبي جاريبالدي",
+          "en": "Giuseppe Garibaldi"
+        },
+        {
+          "ar": "فرانكو",
+          "en": "Francisco Franco"
+        },
+        {
+          "ar": "أنطونيو سالازار",
+          "en": "António Salazar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Benito Mussolini",
+          "ev": [
+            "Fascist",
+            "Prime Minister of Italy",
+            "Mussolini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-009",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين أول إنسان طلع الفضاء سنة 1961؟",
+        "en": "Who was the first human to travel into space, in 1961?"
+      },
+      "a": {
+        "ar": "يوري جاجارين",
+        "en": "Yuri Gagarin"
+      },
+      "x": [
+        {
+          "ar": "نيل أرمسترونج",
+          "en": "Neil Armstrong"
+        },
+        {
+          "ar": "جون جلين",
+          "en": "John Glenn"
+        },
+        {
+          "ar": "أليكسي ليونوف",
+          "en": "Alexei Leonov"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "first human",
+            "1961",
+            "Gagarin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-010",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أول قمر صناعي في التاريخ اسمه سبوتنيك، وأطلقته أنهي دولة؟",
+        "en": "Sputnik, the first artificial satellite, was launched by which country?"
+      },
+      "a": {
+        "ar": "الاتحاد السوفيتي",
+        "en": "The Soviet Union"
+      },
+      "x": [
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        },
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "ألمانيا",
+          "en": "Germany"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sputnik 1",
+          "ev": [
+            "Soviet Union",
+            "1957"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-011",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين قاد الثورة الشيوعية في الصين وأعلن الجمهورية الشعبية سنة 1949؟",
+        "en": "Who proclaimed the People's Republic of China in 1949?"
+      },
+      "a": {
+        "ar": "ماو تسي تونج",
+        "en": "Mao Zedong"
+      },
+      "x": [
+        {
+          "ar": "تشانج كاي تشيك",
+          "en": "Chiang Kai-shek"
+        },
+        {
+          "ar": "صن يات صن",
+          "en": "Sun Yat-sen"
+        },
+        {
+          "ar": "دينج شياو بينج",
+          "en": "Deng Xiaoping"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mao Zedong",
+          "ev": [
+            "1949",
+            "People's Republic of China",
+            "Mao Zedong"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-013",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ألمانيا اتقسمت بعد الحرب العالمية التانية لدولتين. اسم الدولة الشرقية كان إيه؟",
+        "en": "After the Second World War Germany was split into two states. What was the eastern one called?"
+      },
+      "a": {
+        "ar": "ألمانيا الديمقراطية",
+        "en": "East Germany"
+      },
+      "x": [
+        {
+          "ar": "بروسيا",
+          "en": "Prussia"
+        },
+        {
+          "ar": "النمسا",
+          "en": "Austria"
+        },
+        {
+          "ar": "ألمانيا الاتحادية",
+          "en": "West Germany"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "East Germany",
+          "ev": [
+            "1949",
+            "Soviet",
+            "East Germany"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-014",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي أمّم شركة قناة السويس سنة 1956؟",
+        "en": "Who nationalised the Suez Canal Company in 1956?"
+      },
+      "a": {
+        "ar": "جمال عبد الناصر",
+        "en": "Gamal Abdel Nasser"
+      },
+      "x": [
+        {
+          "ar": "محمد نجيب",
+          "en": "Mohamed Naguib"
+        },
+        {
+          "ar": "أنور السادات",
+          "en": "Anwar Sadat"
+        },
+        {
+          "ar": "الملك فاروق",
+          "en": "King Farouk"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suez Crisis",
+          "ev": [
+            "Nasser",
+            "nationalised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-015",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "كارثة تشيرنوبيل النووية سنة 1986 حصلت في أنهي جمهورية سوفيتية؟",
+        "en": "The 1986 Chernobyl disaster happened in which Soviet republic?"
+      },
+      "a": {
+        "ar": "أوكرانيا",
+        "en": "Ukraine"
+      },
+      "x": [
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        },
+        {
+          "ar": "بيلاروسيا",
+          "en": "Belarus"
+        },
+        {
+          "ar": "كازاخستان",
+          "en": "Kazakhstan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chernobyl disaster",
+          "ev": [
+            "1986",
+            "Ukrainian SSR",
+            "Ukraine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-016",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "السفينة «لوسيتانيا» اتغرقت سنة 1915 بغواصة من أنهي دولة؟",
+        "en": "The liner Lusitania was sunk by a submarine of which country in 1915?"
+      },
+      "a": {
+        "ar": "ألمانيا",
+        "en": "Germany"
+      },
+      "x": [
+        {
+          "ar": "اليابان",
+          "en": "Japan"
+        },
+        {
+          "ar": "إيطاليا",
+          "en": "Italy"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "RMS Lusitania",
+          "ev": [
+            "German submarine",
+            "Germany",
+            "7 May 1915"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-017",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الأخوين رايت عملوا أول طيران بمحرك سنة 1903 في أنهي مكان؟",
+        "en": "The Wright brothers made their first powered flight in 1903 near which place?"
+      },
+      "a": {
+        "ar": "كيتي هوك",
+        "en": "Kitty Hawk"
+      },
+      "x": [
+        {
+          "ar": "نيويورك",
+          "en": "New York"
+        },
+        {
+          "ar": "باريس",
+          "en": "Paris"
+        },
+        {
+          "ar": "لندن",
+          "en": "London"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wright brothers",
+          "ev": [
+            "1903",
+            "Kitty Hawk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-018",
+      "cat": "w-history",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اكتشف البنسلين سنة 1928؟",
+        "en": "Who discovered penicillin in 1928?"
+      },
+      "a": {
+        "ar": "ألكسندر فليمنج",
+        "en": "Alexander Fleming"
+      },
+      "x": [
+        {
+          "ar": "لويس باستير",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "إدوارد جينر",
+          "en": "Edward Jenner"
+        },
+        {
+          "ar": "روبرت كوخ",
+          "en": "Robert Koch"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Penicillin",
+          "ev": [
+            "Alexander Fleming",
+            "1928"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-019",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اكتشف مقبرة توت عنخ آمون سنة 1922؟",
+        "en": "Who discovered the tomb of Tutankhamun in 1922?"
+      },
+      "a": {
+        "ar": "هوارد كارتر",
+        "en": "Howard Carter"
+      },
+      "x": [
+        {
+          "ar": "جان فرانسوا شامبليون",
+          "en": "Jean-François Champollion"
+        },
+        {
+          "ar": "فلندرز بتري",
+          "en": "Flinders Petrie"
+        },
+        {
+          "ar": "أوجست مارييت",
+          "en": "Auguste Mariette"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "Tutankhamun",
+            "1922",
+            "Howard Carter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-020",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "هجوم بيرل هاربر سنة 1941 حصل في أنهي ولاية أمريكية؟",
+        "en": "The 1941 attack on Pearl Harbor took place in which US state?"
+      },
+      "a": {
+        "ar": "هاواي",
+        "en": "Hawaii"
+      },
+      "x": [
+        {
+          "ar": "كاليفورنيا",
+          "en": "California"
+        },
+        {
+          "ar": "ألاسكا",
+          "en": "Alaska"
+        },
+        {
+          "ar": "فلوريدا",
+          "en": "Florida"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Attack on Pearl Harbor",
+          "ev": [
+            "Hawaii",
+            "7 December 1941"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-021",
+      "cat": "w-history",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين كان زعيم الاتحاد السوفيتي أثناء الحرب العالمية التانية؟",
+        "en": "Who led the Soviet Union during the Second World War?"
+      },
+      "a": {
+        "ar": "جوزيف ستالين",
+        "en": "Joseph Stalin"
+      },
+      "x": [
+        {
+          "ar": "نيكيتا خروتشوف",
+          "en": "Nikita Khrushchev"
+        },
+        {
+          "ar": "ليونيد بريجنيف",
+          "en": "Leonid Brezhnev"
+        },
+        {
+          "ar": "فلاديمير لينين",
+          "en": "Vladimir Lenin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Joseph Stalin",
+          "ev": [
+            "Stalin",
+            "Operation Barbarossa",
+            "1941"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-022",
+      "cat": "w-history",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اتسمّى «أبو الأتراك» ومؤسس جمهورية تركيا سنة 1923؟",
+        "en": "Who founded the Republic of Turkey in 1923 and took the name Atatürk?"
+      },
+      "a": {
+        "ar": "مصطفى كمال",
+        "en": "Mustafa Kemal"
+      },
+      "x": [
+        {
+          "ar": "إسماعيل إينونو",
+          "en": "İsmet İnönü"
+        },
+        {
+          "ar": "السلطان عبد الحميد",
+          "en": "Sultan Abdul Hamid"
+        },
+        {
+          "ar": "أنور باشا",
+          "en": "Enver Pasha"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mustafa Kemal Atatürk",
+          "ev": [
+            "1923",
+            "Republic of Turkey",
+            "Mustafa Kemal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-023",
+      "cat": "w-history",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "الحرب العالمية الأولى خلصت سنة 1918.",
+        "en": "The First World War ended in 1918."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World War I",
+          "ev": [
+            "1918",
+            "Armistice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-024",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "هتلر اتولد في ألمانيا.",
+        "en": "Adolf Hitler was born in Germany."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتولد في النمسا، في بلدة براوناو.",
+        "en": "He was born in Austria, in the town of Braunau am Inn."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adolf Hitler",
+          "ev": [
+            "Braunau am Inn",
+            "Austria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-025",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الاتحاد السوفيتي هو أول دولة وصلت بإنسان للفضاء.",
+        "en": "The Soviet Union was the first country to send a human into space."
+      },
+      "a": true,
+      "note": {
+        "ar": "يوري جاجارين طلع الفضاء في 12 أبريل 1961.",
+        "en": "Yuri Gagarin flew on 12 April 1961."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "Soviet",
+            "first human"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-026",
+      "cat": "w-history",
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "اتفاقية الهدنة اللي أنهت الحرب العالمية الأولى اتوقعت جوه عربة قطار.",
+        "en": "The 1918 armistice that ended the First World War was signed inside a railway carriage."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Armistice of 11 November 1918",
+          "ev": [
+            "railway carriage",
+            "Compiègne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-027",
+      "cat": "w-history",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مصر بقت جمهورية سنة 1953.",
+        "en": "Egypt became a republic in 1953."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "History of Egypt under the Muhammad Ali dynasty",
+          "ev": [
+            "1953",
+            "republic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-028",
+      "cat": "w-history",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الحرب العالمية الأولى بدأت سنة كام؟",
+        "en": "In what year did the First World War begin?"
+      },
+      "a": 1914,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World War I",
+          "ev": [
+            "1914",
+            "28 July"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-029",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "الاتحاد السوفيتي انهار رسميًا في سنة كام؟",
+        "en": "In what year was the Soviet Union formally dissolved?"
+      },
+      "a": 1991,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dissolution of the Soviet Union",
+          "ev": [
+            "1991",
+            "26 December"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-030",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "أول طيران بمحرك للأخوين رايت كان في سنة كام؟",
+        "en": "In what year did the Wright brothers make their first powered flight?"
+      },
+      "a": 1903,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wright brothers",
+          "ev": [
+            "1903",
+            "Kitty Hawk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-031",
+      "cat": "w-history",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "انهيار وول ستريت الكبير حصل في سنة كام؟",
+        "en": "In what year did the Wall Street Crash take place?"
+      },
+      "a": 1929,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wall Street Crash of 1929",
+          "ev": [
+            "1929",
+            "October"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-032",
+      "cat": "w-history",
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "الحرب العالمية التانية خلصت سنة كام؟",
+        "en": "In what year did the Second World War end?"
+      },
+      "a": 1945,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World War II",
+          "ev": [
+            "1945",
+            "Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-033",
+      "cat": "w-history",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كارثة تشيرنوبيل حصلت في سنة كام؟",
+        "en": "In what year was the Chernobyl disaster?"
+      },
+      "a": 1986,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chernobyl disaster",
+          "ev": [
+            "1986",
+            "26 April"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-034",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث الكبيرة دي من الأقدم للأحدث.",
+        "en": "Put these big events of the century in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "بداية الحرب العالمية الأولى",
+          "en": "Start of the First World War",
+          "v": "1914"
+        },
+        {
+          "ar": "الثورة الروسية",
+          "en": "The Russian Revolution",
+          "v": "1917"
+        },
+        {
+          "ar": "انهيار وول ستريت",
+          "en": "The Wall Street Crash",
+          "v": "1929"
+        },
+        {
+          "ar": "بداية الحرب العالمية التانية",
+          "en": "Start of the Second World War",
+          "v": "1939"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World War I",
+          "ev": [
+            "1914",
+            "28 July"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Russian Revolution",
+          "ev": [
+            "1917",
+            "Bolshevik"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Wall Street Crash of 1929",
+          "ev": [
+            "1929",
+            "October"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "World War II",
+          "ev": [
+            "1939",
+            "Poland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-035",
+      "cat": "w-history",
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الإنجازات دي من الأقدم للأحدث.",
+        "en": "Put these achievements in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "أول طيران للأخوين رايت",
+          "en": "The Wright brothers' first flight",
+          "v": "1903"
+        },
+        {
+          "ar": "اكتشاف البنسلين",
+          "en": "The discovery of penicillin",
+          "v": "1928"
+        },
+        {
+          "ar": "إطلاق سبوتنيك",
+          "en": "The launch of Sputnik",
+          "v": "1957"
+        },
+        {
+          "ar": "أول إنسان في الفضاء",
+          "en": "The first human in space",
+          "v": "1961"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wright brothers",
+          "ev": [
+            "1903",
+            "Kitty Hawk"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Penicillin",
+          "ev": [
+            "1928",
+            "Alexander Fleming"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sputnik 1",
+          "ev": [
+            "1957",
+            "launched"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "1961",
+            "first human"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-036",
+      "cat": "w-history",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث دي من الأقدم للأحدث.",
+        "en": "Put these events in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "اكتشاف مقبرة توت عنخ آمون",
+          "en": "Discovery of Tutankhamun's tomb",
+          "v": "1922"
+        },
+        {
+          "ar": "استقلال الهند",
+          "en": "Indian independence",
+          "v": "1947"
+        },
+        {
+          "ar": "تأميم قناة السويس",
+          "en": "Nationalisation of the Suez Canal",
+          "v": "1956"
+        },
+        {
+          "ar": "كارثة تشيرنوبيل",
+          "en": "The Chernobyl disaster",
+          "v": "1986"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "1922",
+            "Tutankhamun"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Indian independence movement",
+          "ev": [
+            "1947",
+            "British"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Suez Company (1858–1997)",
+          "ev": [
+            "26 July 1956",
+            "Nasser",
+            "nationalizing"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Chernobyl disaster",
+          "ev": [
+            "1986",
+            "26 April"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-037",
+      "cat": "w-history",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ما كانش رئيس أمريكا؟",
+        "en": "Which of these was never a US president?"
+      },
+      "a": {
+        "ar": "ونستون تشرشل",
+        "en": "Winston Churchill"
+      },
+      "x": [
+        {
+          "ar": "فرانكلين روزفلت",
+          "en": "Franklin D. Roosevelt"
+        },
+        {
+          "ar": "هاري ترومان",
+          "en": "Harry S. Truman"
+        },
+        {
+          "ar": "دوايت أيزنهاور",
+          "en": "Dwight D. Eisenhower"
+        }
+      ],
+      "why": {
+        "ar": "تشرشل كان رئيس وزراء بريطانيا.",
+        "en": "Churchill was Britain's prime minister."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Winston Churchill",
+          "ev": [
+            "Prime Minister",
+            "United Kingdom"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harry S. Truman",
+          "ev": [
+            "33rd president",
+            "president"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-038",
+      "cat": "w-history",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش زعيم للاتحاد السوفيتي؟",
+        "en": "Which of these never led the Soviet Union?"
+      },
+      "a": {
+        "ar": "بينيتو موسوليني",
+        "en": "Benito Mussolini"
+      },
+      "x": [
+        {
+          "ar": "جوزيف ستالين",
+          "en": "Joseph Stalin"
+        },
+        {
+          "ar": "نيكيتا خروتشوف",
+          "en": "Nikita Khrushchev"
+        },
+        {
+          "ar": "ميخائيل جورباتشوف",
+          "en": "Mikhail Gorbachev"
+        }
+      ],
+      "why": {
+        "ar": "موسوليني كان زعيم إيطاليا.",
+        "en": "Mussolini ruled Italy."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Benito Mussolini",
+          "ev": [
+            "Italy",
+            "Prime Minister"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mikhail Gorbachev",
+          "ev": [
+            "Soviet Union",
+            "General Secretary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-039",
+      "cat": "w-history",
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش معركة من الحرب العالمية التانية؟",
+        "en": "Which of these was not a battle of the Second World War?"
+      },
+      "a": {
+        "ar": "واترلو",
+        "en": "Waterloo"
+      },
+      "x": [
+        {
+          "ar": "ستالينجراد",
+          "en": "Stalingrad"
+        },
+        {
+          "ar": "ميدواي",
+          "en": "Midway"
+        },
+        {
+          "ar": "العلمين",
+          "en": "El Alamein"
+        }
+      ],
+      "why": {
+        "ar": "واترلو كانت سنة 1815 ضد نابليون.",
+        "en": "Waterloo was fought in 1815 against Napoleon."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Battle of Waterloo",
+          "ev": [
+            "1815",
+            "Napoleon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Battle of Stalingrad",
+          "ev": [
+            "Second World War",
+            "1942"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-040",
+      "cat": "w-history",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1874 وبقيت رئيس وزراء بلدي مرتين.",
+          "en": "I was born in 1874 and served twice as my country's prime minister."
+        },
+        {
+          "ar": "كنت صحفي وكاتب وخدت جايزة نوبل في الأدب سنة 1953.",
+          "en": "I was also a writer and won the Nobel Prize in Literature in 1953."
+        },
+        {
+          "ar": "اشتهرت بإشارة النصر بصوابعي.",
+          "en": "I was known for flashing a V-for-victory sign."
+        },
+        {
+          "ar": "قُدت بريطانيا أيام الحرب العالمية التانية.",
+          "en": "I led Britain through the Second World War."
+        }
+      ],
+      "a": {
+        "ar": "ونستون تشرشل",
+        "en": "Winston Churchill"
+      },
+      "x": [
+        {
+          "ar": "نيفيل تشامبرلين",
+          "en": "Neville Chamberlain"
+        },
+        {
+          "ar": "كليمنت أتلي",
+          "en": "Clement Attlee"
+        },
+        {
+          "ar": "ديفيد لويد جورج",
+          "en": "David Lloyd George"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Winston Churchill",
+          "ev": [
+            "1874",
+            "Nobel Prize in Literature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-041",
+      "cat": "w-history",
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت سنة 1934 في الاتحاد السوفيتي.",
+          "en": "I was born in 1934 in the Soviet Union."
+        },
+        {
+          "ar": "كنت طيار مقاتل قبل الشهرة.",
+          "en": "I was a fighter pilot before I was famous."
+        },
+        {
+          "ar": "يوم 12 أبريل 1961 لفيت حوالين الأرض.",
+          "en": "On 12 April 1961 I orbited the Earth."
+        },
+        {
+          "ar": "أنا أول إنسان في الفضاء.",
+          "en": "I was the first human in space."
+        }
+      ],
+      "a": {
+        "ar": "يوري جاجارين",
+        "en": "Yuri Gagarin"
+      },
+      "x": [
+        {
+          "ar": "أليكسي ليونوف",
+          "en": "Alexei Leonov"
+        },
+        {
+          "ar": "جيرمان تيتوف",
+          "en": "Gherman Titov"
+        },
+        {
+          "ar": "نيل أرمسترونج",
+          "en": "Neil Armstrong"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yuri Gagarin",
+          "ev": [
+            "1934",
+            "12 April 1961"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-042",
+      "cat": "w-history",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في إنجلترا سنة 1874.",
+          "en": "I was born in England in 1874."
+        },
+        {
+          "ar": "اشتغلت في مصر سنين طويلة.",
+          "en": "I spent many years working in Egypt."
+        },
+        {
+          "ar": "سنة 1922 فتحت باب مدفن في وادي الملوك.",
+          "en": "In 1922 I opened a sealed tomb in the Valley of the Kings."
+        },
+        {
+          "ar": "لقيت كنز توت عنخ آمون.",
+          "en": "I found the treasure of Tutankhamun."
+        }
+      ],
+      "a": {
+        "ar": "هوارد كارتر",
+        "en": "Howard Carter"
+      },
+      "x": [
+        {
+          "ar": "فلندرز بتري",
+          "en": "Flinders Petrie"
+        },
+        {
+          "ar": "لورد كارنارفون",
+          "en": "Lord Carnarvon"
+        },
+        {
+          "ar": "زاهي حواس",
+          "en": "Zahi Hawass"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Howard Carter",
+          "ev": [
+            "1874",
+            "Valley of the Kings",
+            "Tutankhamun",
+            "1922"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-043",
+      "cat": "w-history",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل جملة روزفلت الشهيرة: «الحاجة الوحيدة اللي نخاف منها هي ___ نفسه».",
+        "en": "Complete Roosevelt's 1933 line: \"The only thing we have to fear is ___ itself.\""
+      },
+      "a": {
+        "ar": "الخوف",
+        "en": "fear"
+      },
+      "x": [
+        {
+          "ar": "الحرب",
+          "en": "war"
+        },
+        {
+          "ar": "الفقر",
+          "en": "poverty"
+        },
+        {
+          "ar": "الجوع",
+          "en": "hunger"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Franklin D. Roosevelt",
+          "ev": [
+            "only thing we have to fear",
+            "fear itself"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-044",
+      "cat": "w-history",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «الحرب ___» (الصراع بين أمريكا والاتحاد السوفيتي).",
+        "en": "Complete the name: the \"___ War\" between the US and the Soviet Union."
+      },
+      "a": {
+        "ar": "الباردة",
+        "en": "Cold"
+      },
+      "x": [
+        {
+          "ar": "الخفية",
+          "en": "Silent"
+        },
+        {
+          "ar": "العالمية",
+          "en": "Total"
+        },
+        {
+          "ar": "الطويلة",
+          "en": "Long"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cold War",
+          "ev": [
+            "Cold War",
+            "Soviet Union"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-045",
+      "cat": "w-history",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «الستار ___» (الاسم اللي سموا بيه الحد بين شرق وغرب أوروبا).",
+        "en": "Complete the term: the \"___ Curtain\" dividing Europe."
+      },
+      "a": {
+        "ar": "الحديدي",
+        "en": "Iron"
+      },
+      "x": [
+        {
+          "ar": "الذهبي",
+          "en": "Golden"
+        },
+        {
+          "ar": "الأحمر",
+          "en": "Red"
+        },
+        {
+          "ar": "الفولاذي",
+          "en": "Steel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iron Curtain",
+          "ev": [
+            "Iron Curtain",
+            "Churchill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-046",
+      "cat": "w-history",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🛰️🇷🇺",
+      "q": {
+        "ar": "إيه الحاجة اللي اتطلقت سنة 1957؟",
+        "en": "What was launched in 1957?"
+      },
+      "a": {
+        "ar": "القمر الصناعي سبوتنيك",
+        "en": "Sputnik 1"
+      },
+      "x": [
+        {
+          "ar": "أبولو 11",
+          "en": "Apollo 11"
+        },
+        {
+          "ar": "فوستوك 1",
+          "en": "Vostok 1"
+        },
+        {
+          "ar": "تلسكوب هابل",
+          "en": "Hubble Space Telescope"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sputnik 1",
+          "ev": [
+            "1957",
+            "satellite",
+            "Sputnik 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w-history-2-048",
+      "cat": "w-history",
+      "d": 2,
+      "type": "emoji",
+      "emoji": "☢️🏭",
+      "q": {
+        "ar": "أنهي كارثة دي؟",
+        "en": "Which disaster is this?"
+      },
+      "a": {
+        "ar": "تشيرنوبيل",
+        "en": "Chernobyl"
+      },
+      "x": [
+        {
+          "ar": "هيروشيما",
+          "en": "Hiroshima"
+        },
+        {
+          "ar": "ثري مايل آيلاند",
+          "en": "Three Mile Island"
+        },
+        {
+          "ar": "بوبال",
+          "en": "Bhopal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chernobyl disaster",
+          "ev": [
+            "Chernobyl",
+            "nuclear"
+          ]
+        }
+      ]
+    }
+  ]
+}
