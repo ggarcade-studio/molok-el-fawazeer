@@ -754,7 +754,10 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   equal((await guest.locator("[data-recap-score]").textContent()).trim(), "0 right of 10", "the guest's score in the list");
   await guest.locator(".recap summary").click();
   equal(await guest.locator('[data-recap="wrong"]').count(), 10, "every question is listed");
-  assert(await guest.locator(".recap").getByText(byId.get(q.id).a.en, { exact: true }).first().isVisible(), "with the right answer");
+  const answers = await guest.locator(".recap li b").allTextContents();
+  assert(answers.length === 10 && answers.every((a) => a.trim()), `with the right answer to each: ${answers.join(" | ")}`);
+  const last = byId.get(q.id).a; // a name, a number, true or false, or nothing for things to put in order
+  if (last?.en) equal(answers.at(-1).trim(), last.en, "the last question's answer");
   assert((await guest.locator(".recap").getByText(/^You said/).count()) > 0, "and what was said instead");
 
   await host.getByRole("button", { name: "Back to the room" }).click();
