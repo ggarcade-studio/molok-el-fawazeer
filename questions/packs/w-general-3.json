@@ -1194,8 +1194,8 @@
       "d": 1,
       "type": "num",
       "q": {
-        "ar": "حروف «برايل» للمكفوفين كل خانة فيها أقصى كام نقطة؟",
-        "en": "What is the most dots one Braille cell can have?"
+        "ar": "في كتابة برايل العادية للمكفوفين، الخانة الواحدة فيها أقصى كام نقطة؟",
+        "en": "In standard Braille, what is the most dots one cell can have?"
       },
       "a": 6,
       "unit": {
@@ -1242,28 +1242,41 @@
     },
     {
       "d": 1,
-      "type": "num",
+      "type": "mc",
       "q": {
         "ar": "في إسبانيا بياكلوا كام حباية عنب مع دقات نص الليل ليلة راس السنة؟",
         "en": "In Spain, how many grapes do people eat with the midnight chimes on New Year's Eve?"
       },
-      "a": 12,
-      "unit": {
-        "ar": "حباية",
-        "en": "grapes"
+      "a": {
+        "ar": "12",
+        "en": "12"
       },
       "src": [
         {
           "wiki": "en",
           "title": "Twelve Grapes",
           "ev": [
-            "12",
-            "twelve grapes"
+            "twelve grapes",
+            "New Year"
           ]
         }
       ],
       "cat": "w-general",
-      "id": "w-general-3-038"
+      "id": "w-general-3-038",
+      "x": [
+        {
+          "ar": "7",
+          "en": "7"
+        },
+        {
+          "ar": "10",
+          "en": "10"
+        },
+        {
+          "ar": "24",
+          "en": "24"
+        }
+      ]
     },
     {
       "d": 1,
@@ -2392,6 +2405,31 @@
       ],
       "cat": "w-general",
       "id": "w-general-3-062"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كوتشينة «التاروت» الكاملة فيها كام ورقة؟",
+        "en": "How many cards are in a full tarot deck?"
+      },
+      "a": 78,
+      "unit": {
+        "ar": "ورقة",
+        "en": "cards"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tarot",
+          "ev": [
+            "78 cards",
+            "trump"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-063"
     }
   ]
 }
