@@ -215,6 +215,45 @@
   }
 }
 
+/* ===================== Both looks ===================== */
+
+@layer components {
+  /* The key that presses a control: shown only where there is a mouse, and so a keyboard. */
+  .keycap {
+    display: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .keycap {
+      position: absolute;
+      top: 5px;
+      inset-inline-start: 6px;
+      display: grid;
+      place-items: center;
+      min-width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      background: rgb(0 0 0 / 0.1);
+      font: 700 11px/1 var(--font-sans);
+    }
+    .order-item {
+      position: relative;
+    }
+  }
+  .recap summary {
+    list-style: none;
+  }
+  .recap summary::-webkit-details-marker {
+    display: none;
+  }
+  .recap summary::after {
+    content: "▾";
+    transition: transform 0.15s;
+  }
+  .recap[open] summary::after {
+    transform: rotate(180deg);
+  }
+}
+
 /* ===================== Classic ===================== */
 
 @layer base {

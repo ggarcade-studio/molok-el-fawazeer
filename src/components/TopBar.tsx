@@ -93,7 +93,11 @@ export function QuestionLangPicker() {
 export function Brand() {
   const { lang, t } = useLang();
   return (
-    <Link href={`/${lang}`} className="brand c-display flex min-w-0 items-center gap-2 whitespace-nowrap classic:text-2xl classic:text-milk max-[420px]:classic:text-xl max-[420px]:molok:text-[25px]">
+    // The name in English is longer, and on a narrow phone it shares the bar with three buttons.
+    <Link
+      href={`/${lang}`}
+      className={`brand c-display flex min-w-0 items-center gap-2 whitespace-nowrap classic:text-2xl classic:text-milk max-[420px]:gap-1.5 ${lang === "ar" ? "max-[420px]:classic:text-xl max-[420px]:molok:text-[25px]" : "max-[420px]:classic:text-base max-[420px]:molok:text-[17px]"}`}
+    >
       <Crown className="molok:text-[0.8em] molok:text-gold classic:text-mango" />
       <span>{t.title}</span>
     </Link>
