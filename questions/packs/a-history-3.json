@@ -84,7 +84,7 @@
       "id": "a-history-3-003"
     },
     {
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "رمسيس التاني عمل واحدة من أقدم معاهدات السلام المعروفة مع مين؟",
@@ -243,7 +243,7 @@
       "id": "a-history-3-008"
     },
     {
-      "d": 3,
+      "d": 1,
       "type": "mc",
       "q": {
         "ar": "أنهي هرم زاويته بتتغير في نص الطريق لفوق؟",
@@ -401,11 +401,11 @@
       "id": "a-history-3-012"
     },
     {
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
-        "ar": "مين القائد الملقب بـ«الصقلي» اللي خطط مدينة القاهرة؟",
-        "en": "Which general, nicknamed \"the Sicilian\", laid out the city of Cairo?"
+        "ar": "مين القائد الفاطمي اللي خطط مدينة القاهرة؟",
+        "en": "Which Fatimid general laid out the city of Cairo?"
       },
       "a": {
         "ar": "جوهر الصقلي",
@@ -426,15 +426,6 @@
         }
       ],
       "src": [
-        {
-          "wiki": "en",
-          "title": "Jawhar (general)",
-          "ev": [
-            "Jawhar",
-            "al Siqilli",
-            "the Sicilian"
-          ]
-        },
         {
           "wiki": "en",
           "title": "Jawhar (general)",
@@ -487,45 +478,6 @@
       "id": "a-history-3-014"
     },
     {
-      "d": 3,
-      "type": "mc",
-      "q": {
-        "ar": "أول خط سكة حديد في مصر كان بيربط إسكندرية بأنهي مدينة في الأول؟",
-        "en": "Egypt's first railway line first linked Alexandria with which town?"
-      },
-      "a": {
-        "ar": "كفر الزيات",
-        "en": "Kafr el-Zayat"
-      },
-      "x": [
-        {
-          "ar": "طنطا",
-          "en": "Tanta"
-        },
-        {
-          "ar": "دمنهور",
-          "en": "Damanhur"
-        },
-        {
-          "ar": "بنها",
-          "en": "Banha"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Egyptian National Railways",
-          "ev": [
-            "Alexandria",
-            "Kafr",
-            "1854"
-          ]
-        }
-      ],
-      "cat": "a-history",
-      "id": "a-history-3-015"
-    },
-    {
       "d": 1,
       "type": "mc",
       "q": {
@@ -555,9 +507,8 @@
           "wiki": "en",
           "title": "Édouard Empain",
           "ev": [
-            "Heliopolis",
-            "Cairo",
-            "suburb"
+            "developing the town of Heliopolis",
+            "Empain"
           ]
         }
       ],
@@ -642,7 +593,7 @@
       "id": "a-history-3-018"
     },
     {
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "q": {
         "ar": "سد مأرب القديم المشهور موجود في أنهي بلد؟",
@@ -672,8 +623,8 @@
           "title": "Marib Dam",
           "ev": [
             "Marib Dam",
-            "Yemen",
-            "archaeological site"
+            "Governorate in Yemen",
+            "ancient dam"
           ]
         }
       ],
@@ -889,7 +840,7 @@
       "d": 3,
       "type": "tf",
       "q": {
-        "ar": "صاحب تمثال الحرية كان قبلها مقترح تمثال لفلاحة مصرية عند قناة السويس.",
+        "ar": "النحات اللي عمل تمثال الحرية كان قبلها مقترح تمثال على شكل فلاحة مصرية عند قناة السويس.",
         "en": "The sculptor of the Statue of Liberty had earlier proposed a statue of an Egyptian peasant woman at the Suez Canal."
       },
       "a": true,
@@ -968,9 +919,8 @@
           "wiki": "en",
           "title": "Egyptian National Railways",
           "ev": [
-            "first",
-            "Africa",
-            "railway"
+            "oldest railway system in Africa",
+            "Founded in 1854"
           ]
         }
       ],
@@ -1036,31 +986,6 @@
       "id": "a-history-3-031"
     },
     {
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "الهرم الأكبر فضل أعلى بناء عمله الإنسان لأكتر من كام سنة؟ (بالتقريب)",
-        "en": "The Great Pyramid was the tallest human-made structure for more than roughly how many years?"
-      },
-      "a": 3700,
-      "unit": {
-        "ar": "سنة",
-        "en": "years"
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Great Pyramid of Giza",
-          "ev": [
-            "3700 years",
-            "tallest"
-          ]
-        }
-      ],
-      "cat": "a-history",
-      "id": "a-history-3-032"
-    },
-    {
       "d": 2,
       "type": "num",
       "q": {
@@ -1090,8 +1015,8 @@
       "d": 2,
       "type": "num",
       "q": {
-        "ar": "المسلة الناقصة لو كانت خلصت كان طولها هيبقى حوالي كام متر؟",
-        "en": "If the Unfinished Obelisk had been completed, about how many metres tall would it have been?"
+        "ar": "المسلة الناقصة اللي في أسوان طولها حوالي كام متر؟",
+        "en": "About how many metres long is the Unfinished Obelisk in Aswan?"
       },
       "a": 42,
       "unit": {
@@ -1226,7 +1151,7 @@
           "v": "750"
         },
         {
-          "ar": "العثمانيين (الدولة)",
+          "ar": "الدولة العثمانية",
           "en": "The Ottoman state",
           "v": "c. 1299"
         }
@@ -1236,32 +1161,33 @@
           "wiki": "en",
           "title": "Rashidun Caliphate",
           "ev": [
-            "632",
-            "caliphate"
+            "632 CE",
+            "establishment of the Umayyad Caliphate in 661"
           ]
         },
         {
           "wiki": "en",
           "title": "Umayyad Caliphate",
           "ev": [
-            "661",
-            "caliphate"
+            "second Islamic caliphate",
+            "from 661 to 750"
           ]
         },
         {
           "wiki": "en",
           "title": "Abbasid Caliphate",
           "ev": [
-            "750",
-            "caliphate"
+            "third Islamic caliphate",
+            "rose to power in 750"
           ]
         },
         {
           "wiki": "en",
           "title": "Ottoman Empire",
           "ev": [
+            "Rise",
             "1299",
-            "empire"
+            "Anatolia"
           ]
         }
       ],
@@ -1335,11 +1261,11 @@
       "id": "a-history-3-038"
     },
     {
-      "d": 2,
+      "d": 3,
       "type": "order",
       "q": {
-        "ar": "رتّب الحاجات دي من الأقدم للأحدث.",
-        "en": "Put these in order, oldest first."
+        "ar": "رتّب الأحداث القديمة دي من الأقدم للأحدث.",
+        "en": "Put these moments from long ago in order, oldest first."
       },
       "items": [
         {
@@ -1374,18 +1300,18 @@
         },
         {
           "wiki": "en",
-          "title": "Carthage",
+          "title": "History of Carthage",
           "ev": [
-            "814",
-            "Carthage"
+            "foundation date of 814 BC",
+            "generally accepted"
           ]
         },
         {
           "wiki": "en",
           "title": "Baghdad",
           "ev": [
-            "762",
-            "established"
+            "Founded in 762",
+            "al-Mansur"
           ]
         },
         {
@@ -1458,8 +1384,8 @@
           "wiki": "en",
           "title": "Cairo Tower",
           "ev": [
-            "1961",
-            "opened"
+            "Built from 1956 to 1961",
+            "tower"
           ]
         }
       ],
@@ -1567,32 +1493,32 @@
           "wiki": "en",
           "title": "Petra",
           "ev": [
-            "capital",
-            "Nabataean"
+            "capital city of the Nabataean Kingdom",
+            "Petra"
           ]
         },
         {
           "wiki": "en",
           "title": "Tyre, Lebanon",
           "ev": [
-            "Phoenician",
-            "city"
+            "prominent Phoenician city",
+            "Bronze Age"
           ]
         },
         {
           "wiki": "en",
           "title": "Sidon",
           "ev": [
-            "Sidon",
-            "Phoenician"
+            "other Phoenician city states",
+            "Sidon"
           ]
         },
         {
           "wiki": "en",
           "title": "Byblos",
           "ev": [
-            "Byblos",
-            "Phoenician"
+            "The Phoenician City",
+            "papyrus"
           ]
         }
       ],
@@ -1603,7 +1529,7 @@
       "d": 3,
       "type": "odd",
       "q": {
-        "ar": "مين فيهم عمرها ما حكمت مصر كحاكمة؟",
+        "ar": "مين فيهم عمرها ما قعدت على عرش مصر كحاكمة؟",
         "en": "Which of these women never ruled Egypt in her own right?"
       },
       "a": {
@@ -1633,15 +1559,15 @@
           "wiki": "en",
           "title": "Nefertari",
           "ev": [
-            "Great Royal Wife",
-            "Ramesses"
+            "great royal wife of Pharaoh Ramesses II",
+            "Nefertari"
           ]
         },
         {
           "wiki": "en",
           "title": "Hatshepsut",
           "ev": [
-            "pharaoh",
+            "confirmed woman who ruled in her own right",
             "Egypt"
           ]
         },
@@ -1658,8 +1584,8 @@
           "wiki": "en",
           "title": "Sobekneferu",
           "ev": [
-            "pharaoh",
-            "Egypt"
+            "earliest confirmed woman to rule over Egypt",
+            "king"
           ]
         }
       ],
@@ -2015,11 +1941,11 @@
       "d": 1,
       "type": "fill",
       "q": {
-        "ar": "العمال اللي بنوا الأهرامات كانت حصتهم اليومية عيش و___.",
-        "en": "The pyramid builders' daily rations were bread and ___."
+        "ar": "كمّل: الأكل الأساسي عند المصريين القدماء كان العيش و___.",
+        "en": "Complete: the staple foods of the ancient Egyptians were bread and ___."
       },
       "a": {
-        "ar": "بيرة شعير",
+        "ar": "البيرة",
         "en": "beer"
       },
       "x": [
@@ -2043,14 +1969,6 @@
           "ev": [
             "bread and beer",
             "staples"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Egyptian pyramids",
-          "ev": [
-            "workers",
-            "pyramids"
           ]
         }
       ],
@@ -2293,7 +2211,7 @@
       "id": "a-history-3-059"
     },
     {
-      "d": 2,
+      "d": 3,
       "type": "odd",
       "q": {
         "ar": "مين فيهم ماكانش من خلفاء العباسيين؟",

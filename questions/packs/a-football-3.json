@@ -44,29 +44,16 @@
       "id": "a-football-3-002",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "tf",
       "q": {
-        "ar": "مصر كسبت نهائي أمم أفريقيا 2008 بهدف مقابل لا شيء على مين؟",
-        "en": "Egypt won the 2008 Africa Cup of Nations final 1–0 against which team?"
+        "ar": "مصر كسبت نهائي أمم أفريقيا 2008 على غانا.",
+        "en": "Egypt beat Ghana in the 2008 Africa Cup of Nations final."
       },
-      "a": {
-        "ar": "الكاميرون",
-        "en": "Cameroon"
+      "a": false,
+      "note": {
+        "ar": "النهائي ده كان قدام الكاميرون، وخلص 1-0.",
+        "en": "That final was against Cameroon, and ended 1-0."
       },
-      "x": [
-        {
-          "ar": "غانا",
-          "en": "Ghana"
-        },
-        {
-          "ar": "كوت ديفوار",
-          "en": "Ivory Coast"
-        },
-        {
-          "ar": "نيجيريا",
-          "en": "Nigeria"
-        }
-      ],
       "src": [
         {
           "wiki": "en",
@@ -371,7 +358,7 @@
     {
       "id": "a-football-3-009",
       "cat": "a-football",
-      "d": 2,
+      "d": 3,
       "type": "mc",
       "q": {
         "ar": "مين المهاجم المصري اللي لعب في إنجلترا لفولهام سنة 1911؟",
@@ -458,10 +445,10 @@
       "id": "a-football-3-011",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "fill",
       "q": {
-        "ar": "محمد صلاح اتولد في أنهي قرية في محافظة الغربية؟",
-        "en": "In which village of Gharbia governorate was Mohamed Salah born?"
+        "ar": "كمّل: محمد صلاح اتولد في قرية ___ في محافظة الغربية.",
+        "en": "Complete: Mohamed Salah was born in the village of ___ in Gharbia."
       },
       "a": {
         "ar": "نجريج",
@@ -496,29 +483,16 @@
       "id": "a-football-3-012",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "tf",
       "q": {
-        "ar": "ضربة جزاء صلاح في آخر دقيقة سنة 2017 وصّلت مصر لكأس العالم. كانت قدام مين؟",
-        "en": "Salah's last-minute penalty in 2017 sent Egypt to the World Cup. Who were the opponents?"
+        "ar": "ضربة جزاء صلاح في آخر دقيقة سنة 2017، اللي وصّلت مصر لكأس العالم، كانت قدام غانا.",
+        "en": "Salah's last-minute penalty in 2017 that sent Egypt to the World Cup was against Ghana."
       },
-      "a": {
-        "ar": "الكونغو",
-        "en": "Congo"
+      "a": false,
+      "note": {
+        "ar": "كانت قدام الكونغو.",
+        "en": "It was against Congo."
       },
-      "x": [
-        {
-          "ar": "غانا",
-          "en": "Ghana"
-        },
-        {
-          "ar": "أوغندا",
-          "en": "Uganda"
-        },
-        {
-          "ar": "مالي",
-          "en": "Mali"
-        }
-      ],
       "src": [
         {
           "wiki": "en",
@@ -963,44 +937,6 @@
       ]
     },
     {
-      "id": "a-football-3-024",
-      "cat": "a-football",
-      "d": 1,
-      "type": "mc",
-      "q": {
-        "ar": "مين المنتخب اللي كسب أمم أفريقيا 2019 اللي اتلعبت في مصر؟",
-        "en": "Which team won the 2019 Africa Cup of Nations, hosted by Egypt?"
-      },
-      "a": {
-        "ar": "الجزائر",
-        "en": "Algeria"
-      },
-      "x": [
-        {
-          "ar": "السنغال",
-          "en": "Senegal"
-        },
-        {
-          "ar": "نيجيريا",
-          "en": "Nigeria"
-        },
-        {
-          "ar": "تونس",
-          "en": "Tunisia"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "2019 Africa Cup of Nations",
-          "ev": [
-            "Algeria",
-            "winning their second title and first since 1990"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-football-3-025",
       "cat": "a-football",
       "d": 2,
@@ -1080,29 +1016,12 @@
       "id": "a-football-3-027",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "tf",
       "q": {
-        "ar": "مين اللي كسب مصر بضربات الترجيح في نهائي أمم أفريقيا 2021 اللي اتلعب أوائل 2022؟",
-        "en": "Who beat Egypt on penalties in the 2021 Africa Cup of Nations final, played in early 2022?"
+        "ar": "السنغال كسبت مصر بضربات الترجيح في نهائي أمم أفريقيا اللي اتلعب أوائل 2022.",
+        "en": "Senegal beat Egypt on penalties in the Africa Cup of Nations final played in early 2022."
       },
-      "a": {
-        "ar": "السنغال",
-        "en": "Senegal"
-      },
-      "x": [
-        {
-          "ar": "الكاميرون",
-          "en": "Cameroon"
-        },
-        {
-          "ar": "المغرب",
-          "en": "Morocco"
-        },
-        {
-          "ar": "كوت ديفوار",
-          "en": "Ivory Coast"
-        }
-      ],
+      "a": true,
       "src": [
         {
           "wiki": "en",
@@ -1149,27 +1068,6 @@
             "defeating defending champions South Africa",
             "2 0",
             "Egypt"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-football-3-029",
-      "cat": "a-football",
-      "d": 3,
-      "type": "num",
-      "q": {
-        "ar": "حسام حسن جاب كام جول في أمم أفريقيا 1998 لما شارك في صدارة الهدافين؟",
-        "en": "How many goals did Hossam Hassan score to share the top scorer spot at the 1998 Africa Cup of Nations?"
-      },
-      "a": 7,
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Hossam Hassan",
-          "ev": [
-            "joint top scorer of the 1998 Africa Cup of Nations",
-            "with 7 goals"
           ]
         }
       ]
@@ -1415,29 +1313,16 @@
       "id": "a-football-3-037",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "tf",
       "q": {
-        "ar": "مين أول منتخب عربي يكسب كأس آسيا، سنة 1980؟",
-        "en": "Which was the first Arab team to win the Asian Cup, in 1980?"
+        "ar": "السعودية هي أول منتخب عربي يكسب كأس آسيا.",
+        "en": "Saudi Arabia was the first Arab team to win the Asian Cup."
       },
-      "a": {
-        "ar": "الكويت",
-        "en": "Kuwait"
+      "a": false,
+      "note": {
+        "ar": "الكويت سبقتها وكسبت البطولة سنة 1980.",
+        "en": "Kuwait got there first, winning it in 1980."
       },
-      "x": [
-        {
-          "ar": "السعودية",
-          "en": "Saudi Arabia"
-        },
-        {
-          "ar": "العراق",
-          "en": "Iraq"
-        },
-        {
-          "ar": "قطر",
-          "en": "Qatar"
-        }
-      ],
       "src": [
         {
           "wiki": "en",
@@ -1491,30 +1376,13 @@
     {
       "id": "a-football-3-039",
       "cat": "a-football",
-      "d": 2,
-      "type": "mc",
+      "d": 3,
+      "type": "num",
       "q": {
-        "ar": "مين المهاجم القطري اللي سجل 9 أهداف في كأس آسيا 2019 وكان أحسن لاعب فيها؟",
-        "en": "Which Qatari striker scored nine goals at the 2019 Asian Cup and was its best player?"
+        "ar": "المهاجم القطري المعز علي سجل كام جول في كأس آسيا 2019؟",
+        "en": "How many goals did Qatar striker Almoez Ali score at the 2019 Asian Cup?"
       },
-      "a": {
-        "ar": "المعز علي",
-        "en": "Almoez Ali"
-      },
-      "x": [
-        {
-          "ar": "أكرم عفيف",
-          "en": "Akram Afif"
-        },
-        {
-          "ar": "حسن الهيدوس",
-          "en": "Hassan Al-Haydos"
-        },
-        {
-          "ar": "خلفان إبراهيم",
-          "en": "Khalfan Ibrahim"
-        }
-      ],
+      "a": 9,
       "src": [
         {
           "wiki": "en",
@@ -1530,44 +1398,6 @@
           "ev": [
             "Almoez Ali",
             "Qatar national team"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a-football-3-040",
-      "cat": "a-football",
-      "d": 2,
-      "type": "mc",
-      "q": {
-        "ar": "مين النجم الجزائري اللي بيتقال إنه اخترع «التمريرة العمياء»؟",
-        "en": "Which Algerian star is said to have invented the \"blind pass\"?"
-      },
-      "a": {
-        "ar": "لخضر بلومي",
-        "en": "Lakhdar Belloumi"
-      },
-      "x": [
-        {
-          "ar": "رابح ماجر",
-          "en": "Rabah Madjer"
-        },
-        {
-          "ar": "مصطفى دحلب",
-          "en": "Mustapha Dahleb"
-        },
-        {
-          "ar": "صالح عصاد",
-          "en": "Salah Assad"
-        }
-      ],
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Lakhdar Belloumi",
-          "ev": [
-            "Belloumi",
-            "he is said to have invented the blind pass"
           ]
         }
       ]
@@ -1614,29 +1444,12 @@
       "id": "a-football-3-042",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "tf",
       "q": {
-        "ar": "ملعب «محمد الخامس» المشهور موجود في أنهي مدينة مغربية؟",
-        "en": "The famous Stade Mohammed V is in which Moroccan city?"
+        "ar": "ملعب «محمد الخامس» المشهور موجود في الدار البيضاء.",
+        "en": "The famous Stade Mohammed V is in Casablanca."
       },
-      "a": {
-        "ar": "الدار البيضاء",
-        "en": "Casablanca"
-      },
-      "x": [
-        {
-          "ar": "الرباط",
-          "en": "Rabat"
-        },
-        {
-          "ar": "مراكش",
-          "en": "Marrakesh"
-        },
-        {
-          "ar": "طنجة",
-          "en": "Tangier"
-        }
-      ],
+      "a": true,
       "src": [
         {
           "wiki": "en",
@@ -1737,27 +1550,27 @@
       "id": "a-football-3-045",
       "cat": "a-football",
       "d": 1,
-      "type": "mc",
+      "type": "fill",
       "q": {
-        "ar": "أنهي نادي تونسي بيتلقب بنادي «الدم والذهب»؟",
-        "en": "Which Tunisian club is nicknamed \"the Blood and Gold\"?"
+        "ar": "كمّل: نادي الترجي التونسي بيتلقب بنادي «الدم و___».",
+        "en": "Complete: Espérance de Tunis is nicknamed the club of \"Blood and ___\"."
       },
       "a": {
-        "ar": "الترجي",
-        "en": "Espérance de Tunis"
+        "ar": "الدهب",
+        "en": "Gold"
       },
       "x": [
         {
-          "ar": "النادي الإفريقي",
-          "en": "Club Africain"
+          "ar": "النار",
+          "en": "Fire"
         },
         {
-          "ar": "النجم الساحلي",
-          "en": "Étoile du Sahel"
+          "ar": "المجد",
+          "en": "Glory"
         },
         {
-          "ar": "النادي الصفاقسي",
-          "en": "CS Sfaxien"
+          "ar": "الحديد",
+          "en": "Iron"
         }
       ],
       "src": [
@@ -1929,7 +1742,7 @@
     {
       "id": "a-football-3-049",
       "cat": "a-football",
-      "d": 2,
+      "d": 3,
       "type": "order",
       "q": {
         "ar": "رتّب المنتخبات العربية دي حسب أول مرة كسبت فيها أمم أفريقيا، من الأقدم للأحدث.",
@@ -1998,8 +1811,8 @@
       "d": 2,
       "type": "mc",
       "q": {
-        "ar": "الملعب اللي بيتمرن عليه الزمالك جوه النادي اسمه على اسم مين؟",
-        "en": "Zamalek's training ground inside the club is named after whom?"
+        "ar": "ملعب التدريب اللي جوه نادي الزمالك متسمّي على اسم مين؟",
+        "en": "Zamalek's training stadium inside the club is named after whom?"
       },
       "a": {
         "ar": "حلمي زامورا",
@@ -2033,30 +1846,13 @@
     {
       "id": "a-football-3-051",
       "cat": "a-football",
-      "d": 3,
-      "type": "mc",
+      "d": 2,
+      "type": "tf",
       "q": {
-        "ar": "ديربي «ميت عقبة» كان بيجمع الزمالك وأنهي نادي جاره؟",
-        "en": "The \"Mit Okba derby\" is between Zamalek and which neighbouring club?"
+        "ar": "الزمالك ونادي الترسانة كان بينهم ديربي اسمه «ديربي ميت عقبة».",
+        "en": "Zamalek and Tersana used to contest a match called the \"Mit Okba derby\"."
       },
-      "a": {
-        "ar": "الترسانة",
-        "en": "Tersana"
-      },
-      "x": [
-        {
-          "ar": "إنبي",
-          "en": "ENPPI"
-        },
-        {
-          "ar": "المقاولون العرب",
-          "en": "Al Mokawloon"
-        },
-        {
-          "ar": "السكة الحديد",
-          "en": "El Sekka El Hadid"
-        }
-      ],
+      "a": true,
       "src": [
         {
           "wiki": "en",
