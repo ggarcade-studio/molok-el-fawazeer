@@ -1,0 +1,2397 @@
+{
+  "pack": "w-general-3",
+  "about": "Things people argue about: money, words and languages, everyday inventions, logos, colours, numbers, games, art, books, myths and festivals.",
+  "questions": [
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "إيه العملة الرسمية في كوريا الجنوبية؟",
+        "en": "What is the currency of South Korea?"
+      },
+      "a": {
+        "ar": "الوون",
+        "en": "The won"
+      },
+      "x": [
+        {
+          "ar": "الين",
+          "en": "The yen"
+        },
+        {
+          "ar": "اليوان",
+          "en": "The yuan"
+        },
+        {
+          "ar": "البات",
+          "en": "The baht"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "South Korean won",
+          "ev": [
+            "currency",
+            "South Korea",
+            "won"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-001"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أقدم العملات المعدنية المعروفة اتسكت في مملكة قديمة اسمها إيه؟",
+        "en": "The oldest known coins were struck in which ancient kingdom?"
+      },
+      "a": {
+        "ar": "ليديا",
+        "en": "Lydia"
+      },
+      "x": [
+        {
+          "ar": "آشور",
+          "en": "Assyria"
+        },
+        {
+          "ar": "مقدونيا",
+          "en": "Macedon"
+        },
+        {
+          "ar": "كوش",
+          "en": "Kush"
+        }
+      ],
+      "note": {
+        "ar": "ليديا كانت في تركيا دلوقتي.",
+        "en": "Lydia was in what is now Turkey."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Coin",
+          "ev": [
+            "earliest coins",
+            "Lydia"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-002"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة salary (المرتب) بالإنجليزي جاية من كلمة لاتيني ليها علاقة بإيه؟",
+        "en": "The English word \"salary\" comes from a Latin word connected with what?"
+      },
+      "a": {
+        "ar": "الملح",
+        "en": "Salt"
+      },
+      "x": [
+        {
+          "ar": "الدهب",
+          "en": "Gold"
+        },
+        {
+          "ar": "القمح",
+          "en": "Wheat"
+        },
+        {
+          "ar": "الزيت",
+          "en": "Oil"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Salary",
+          "ev": [
+            "salarium",
+            "salt",
+            "Latin"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-003"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي اخترع لغة «الإسبرانتو» عشان تبقى لغة عالمية سهلة؟",
+        "en": "Who created Esperanto, meant to be an easy international language?"
+      },
+      "a": {
+        "ar": "لودفيك زامنهوف",
+        "en": "L. L. Zamenhof"
+      },
+      "x": [
+        {
+          "ar": "نعوم تشومسكي",
+          "en": "Noam Chomsky"
+        },
+        {
+          "ar": "صامويل مورس",
+          "en": "Samuel Morse"
+        },
+        {
+          "ar": "يوهان شلاير",
+          "en": "Johann Schleyer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Esperanto",
+          "ev": [
+            "Zamenhof",
+            "international",
+            "language"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-004"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "كلمة «روبوت» جاية من أنهي لغة؟",
+        "en": "The word \"robot\" comes from which language?"
+      },
+      "a": {
+        "ar": "التشيكي",
+        "en": "Czech"
+      },
+      "x": [
+        {
+          "ar": "الياباني",
+          "en": "Japanese"
+        },
+        {
+          "ar": "الألماني",
+          "en": "German"
+        },
+        {
+          "ar": "الروسي",
+          "en": "Russian"
+        }
+      ],
+      "note": {
+        "ar": "ظهرت في مسرحية لكارل تشابيك.",
+        "en": "It appeared in a play by Karel Čapek."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "R.U.R.",
+          "ev": [
+            "robot",
+            "Czech",
+            "Čapek"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-005"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ورق اللزق الأصفر الصغير Post-it طلع من صمغ كان «فاشل» عشان كان إيه؟",
+        "en": "The Post-it note grew out of a glue that \"failed\" because it was what?"
+      },
+      "a": {
+        "ar": "ضعيف وممكن يتشال ويتلزق تاني",
+        "en": "Weak and reusable"
+      },
+      "x": [
+        {
+          "ar": "ريحته وحشة",
+          "en": "Bad-smelling"
+        },
+        {
+          "ar": "بينشف بسرعة أوي",
+          "en": "Too quick to dry"
+        },
+        {
+          "ar": "لونه أسود",
+          "en": "Black"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Post-it note",
+          "ev": [
+            "low tack",
+            "reusable",
+            "adhesive"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-006"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "فكرة شريط اللزق «الفيلكرو» جت لمخترعه من إيه؟",
+        "en": "What gave the inventor of Velcro his idea?"
+      },
+      "a": {
+        "ar": "شوك نباتي مسك في هدومه وكلبه",
+        "en": "Burrs stuck to his clothes and dog"
+      },
+      "x": [
+        {
+          "ar": "رجلين البرص",
+          "en": "A gecko's feet"
+        },
+        {
+          "ar": "خيوط العنكبوت",
+          "en": "Spider silk"
+        },
+        {
+          "ar": "قشر السمك",
+          "en": "Fish scales"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "George de Mestral",
+          "ev": [
+            "burdock",
+            "dog",
+            "clothes"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-007"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "معجون اللعب Play-Doh كان في الأصل معمول لإيه؟",
+        "en": "What was Play-Doh originally made to do?"
+      },
+      "a": {
+        "ar": "ينضف ورق الحيطة",
+        "en": "Clean wallpaper"
+      },
+      "x": [
+        {
+          "ar": "يسد تسريب المواسير",
+          "en": "Plug leaking pipes"
+        },
+        {
+          "ar": "يلمّع الجزم",
+          "en": "Polish shoes"
+        },
+        {
+          "ar": "يعمل أطقم سنان",
+          "en": "Make false teeth"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Play-Doh",
+          "ev": [
+            "wallpaper",
+            "cleaner"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-008"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "دبدوب «تيدي بير» متسمي على اسم مين؟",
+        "en": "The teddy bear is named after whom?"
+      },
+      "a": {
+        "ar": "رئيس أمريكي",
+        "en": "A US president"
+      },
+      "x": [
+        {
+          "ar": "ملك إنجليزي",
+          "en": "A British king"
+        },
+        {
+          "ar": "صاحب مصنع ألماني",
+          "en": "A German factory owner"
+        },
+        {
+          "ar": "بطل قصة أطفال",
+          "en": "A storybook hero"
+        }
+      ],
+      "note": {
+        "ar": "هو تيودور روزفلت، وتيدي كان دلعه.",
+        "en": "Theodore Roosevelt, nicknamed Teddy."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Teddy bear",
+          "ev": [
+            "teddy bear was named",
+            "president",
+            "Theodore Roosevelt"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-009"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«الجينز» المشهور بالمسامير النحاس اتسجلت براءته باسم خياط ومعاه مين؟",
+        "en": "The riveted blue jeans were patented by a tailor together with which businessman?"
+      },
+      "a": {
+        "ar": "ليفي شتراوس",
+        "en": "Levi Strauss"
+      },
+      "x": [
+        {
+          "ar": "كالفين كلاين",
+          "en": "Calvin Klein"
+        },
+        {
+          "ar": "هاري لي",
+          "en": "Henry Lee"
+        },
+        {
+          "ar": "رالف لورين",
+          "en": "Ralph Lauren"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jacob W. Davis",
+          "ev": [
+            "Levi Strauss",
+            "patent",
+            "rivet"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-010"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "لعبة «السلم والتعبان» أصلها من أنهي بلد؟",
+        "en": "Snakes and Ladders comes originally from which country?"
+      },
+      "a": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "x": [
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "اليونان",
+          "en": "Greece"
+        },
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Snakes and ladders",
+          "ev": [
+            "ancient India",
+            "board game"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-011"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أول «بازل» معروف، عمله صانع خرايط إنجليزي، كان عبارة عن إيه؟",
+        "en": "The first known jigsaw puzzle, made by an English mapmaker, was what?"
+      },
+      "a": {
+        "ar": "خريطة",
+        "en": "A map"
+      },
+      "x": [
+        {
+          "ar": "صورة ملكة",
+          "en": "A queen's portrait"
+        },
+        {
+          "ar": "رسمة حصان",
+          "en": "A drawing of a horse"
+        },
+        {
+          "ar": "منظر بحر",
+          "en": "A seascape"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jigsaw puzzle",
+          "ev": [
+            "John Spilsbury",
+            "map"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-012"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "شعار الصندوق العالمي للطبيعة WWF عليه صورة أنهي حيوان؟",
+        "en": "Which animal is on the logo of the World Wide Fund for Nature (WWF)?"
+      },
+      "a": {
+        "ar": "الباندا",
+        "en": "The giant panda"
+      },
+      "x": [
+        {
+          "ar": "النمر",
+          "en": "The tiger"
+        },
+        {
+          "ar": "الفيل",
+          "en": "The elephant"
+        },
+        {
+          "ar": "الحوت",
+          "en": "The whale"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "World Wide Fund for Nature",
+          "ev": [
+            "logo",
+            "giant panda"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-013"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اسم شركة Google جاي من كلمة googol. دي إيه؟",
+        "en": "The name Google comes from the word \"googol\". What is a googol?"
+      },
+      "a": {
+        "ar": "رقم ضخم جداً",
+        "en": "A huge number"
+      },
+      "x": [
+        {
+          "ar": "نجمة بعيدة",
+          "en": "A distant star"
+        },
+        {
+          "ar": "نوع قرد",
+          "en": "A kind of monkey"
+        },
+        {
+          "ar": "لعبة أطفال",
+          "en": "A children's game"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Google",
+          "ev": [
+            "googol",
+            "misspelling",
+            "number"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-014"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الكائن اللي في شعار «ستاربكس» إيه؟",
+        "en": "What is the figure on the Starbucks logo?"
+      },
+      "a": {
+        "ar": "عروسة بحر بديلين",
+        "en": "A two-tailed siren"
+      },
+      "x": [
+        {
+          "ar": "ملكة فرعونية",
+          "en": "A pharaoh queen"
+        },
+        {
+          "ar": "إلهة القمح",
+          "en": "A grain goddess"
+        },
+        {
+          "ar": "ست فلاحة بتقطف بن",
+          "en": "A coffee picker"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Starbucks",
+          "ev": [
+            "logo",
+            "two-tailed",
+            "siren"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-016"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "اسم عربيات «فولكس فاجن» بالألماني معناه إيه؟",
+        "en": "What does the car name Volkswagen mean in German?"
+      },
+      "a": {
+        "ar": "عربية الشعب",
+        "en": "People's car"
+      },
+      "x": [
+        {
+          "ar": "العربية السريعة",
+          "en": "Fast car"
+        },
+        {
+          "ar": "عربية العيلة",
+          "en": "Family car"
+        },
+        {
+          "ar": "الحصان الحديد",
+          "en": "Iron horse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Volkswagen",
+          "ev": [
+            "Volkswagen",
+            "German words",
+            "people s car"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-017"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "اللون الأزرق الغالي «ألترامارين» كان بيتعمل زمان من طحن أنهي حجر؟",
+        "en": "The costly blue called ultramarine was once made by grinding which stone?"
+      },
+      "a": {
+        "ar": "اللازورد",
+        "en": "Lapis lazuli"
+      },
+      "x": [
+        {
+          "ar": "الفيروز",
+          "en": "Turquoise"
+        },
+        {
+          "ar": "الزمرد",
+          "en": "Emerald"
+        },
+        {
+          "ar": "الجمشت",
+          "en": "Amethyst"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ultramarine",
+          "ev": [
+            "lapis lazuli",
+            "grinding",
+            "pigment"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-018"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الصبغة الأرجواني الملكية المشهورة عند الفينيقيين كانت بتطلع من إيه؟",
+        "en": "The royal purple dye of the Phoenicians came from what?"
+      },
+      "a": {
+        "ar": "قواقع البحر",
+        "en": "Sea snails"
+      },
+      "x": [
+        {
+          "ar": "ورد البنفسج",
+          "en": "Violets"
+        },
+        {
+          "ar": "العنب الأسود",
+          "en": "Black grapes"
+        },
+        {
+          "ar": "حشرة صبار",
+          "en": "Cactus insects"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tyrian purple",
+          "ev": [
+            "sea snail",
+            "Phoenicia",
+            "dye"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-019"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "الحيوان القومي الرسمي لاسكتلندا إيه؟",
+        "en": "What is the national animal of Scotland?"
+      },
+      "a": {
+        "ar": "وحيد القرن الأسطوري (اليونيكورن)",
+        "en": "The unicorn"
+      },
+      "x": [
+        {
+          "ar": "الأسد",
+          "en": "The lion"
+        },
+        {
+          "ar": "الأيل",
+          "en": "The stag"
+        },
+        {
+          "ar": "النسر",
+          "en": "The eagle"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "National symbols of Scotland",
+          "ev": [
+            "unicorn",
+            "national animal"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-020"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الفنان اللي نحت تمثال «المفكر»؟",
+        "en": "Which sculptor made \"The Thinker\"?"
+      },
+      "a": {
+        "ar": "رودان",
+        "en": "Auguste Rodin"
+      },
+      "x": [
+        {
+          "ar": "دوناتيلو",
+          "en": "Donatello"
+        },
+        {
+          "ar": "برنيني",
+          "en": "Bernini"
+        },
+        {
+          "ar": "هنري مور",
+          "en": "Henry Moore"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Thinker",
+          "ev": [
+            "sculpture",
+            "Auguste Rodin"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-021"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "لوحة «الموجة العظيمة» المشهورة رسمها فنان من أنهي بلد؟",
+        "en": "The famous print \"The Great Wave\" was made by an artist from which country?"
+      },
+      "a": {
+        "ar": "اليابان",
+        "en": "Japan"
+      },
+      "x": [
+        {
+          "ar": "الصين",
+          "en": "China"
+        },
+        {
+          "ar": "كوريا",
+          "en": "Korea"
+        },
+        {
+          "ar": "هولندا",
+          "en": "The Netherlands"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Great Wave off Kanagawa",
+          "ev": [
+            "Japanese",
+            "Hokusai"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-022"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في مهرجان «لا توماتينا» في إسبانيا الناس بتحدف بعضها بإيه؟",
+        "en": "At Spain's La Tomatina festival, what do people throw at each other?"
+      },
+      "a": {
+        "ar": "طماطم",
+        "en": "Tomatoes"
+      },
+      "x": [
+        {
+          "ar": "برتقال",
+          "en": "Oranges"
+        },
+        {
+          "ar": "دقيق",
+          "en": "Flour"
+        },
+        {
+          "ar": "بيض",
+          "en": "Eggs"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "La Tomatina",
+          "ev": [
+            "throw",
+            "tomatoes",
+            "Buñol"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-023"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مهرجان «هولي» المشهور بالألوان جاي من أنهي بلد؟",
+        "en": "Holi, the festival of colours, comes from which country?"
+      },
+      "a": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "x": [
+        {
+          "ar": "تايلاند",
+          "en": "Thailand"
+        },
+        {
+          "ar": "البرازيل",
+          "en": "Brazil"
+        },
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Holi",
+          "ev": [
+            "Holi",
+            "originated in the ancient Indian subcontinent",
+            "festival of colours"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-024"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "يوم الخميس بالإنجليزي Thursday متسمي على إله من الأساطير الإسكندنافية. مين؟",
+        "en": "Thursday is named after which Norse god?"
+      },
+      "a": {
+        "ar": "ثور",
+        "en": "Thor"
+      },
+      "x": [
+        {
+          "ar": "أودين",
+          "en": "Odin"
+        },
+        {
+          "ar": "لوكي",
+          "en": "Loki"
+        },
+        {
+          "ar": "تير",
+          "en": "Tyr"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Thursday",
+          "ev": [
+            "named after",
+            "Thor"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-025"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "موسوعة «جينيس» بدأت فكرتها من خناقة على إيه؟",
+        "en": "The idea for the Guinness book of records came from an argument about what?"
+      },
+      "a": {
+        "ar": "أسرع طير صيد في أوروبا",
+        "en": "The fastest game bird in Europe"
+      },
+      "x": [
+        {
+          "ar": "أطول نهر في العالم",
+          "en": "The world's longest river"
+        },
+        {
+          "ar": "أقدم حانة في أيرلندا",
+          "en": "The oldest pub in Ireland"
+        },
+        {
+          "ar": "أقوى حصان سبق",
+          "en": "The strongest racehorse"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Guinness World Records",
+          "ev": [
+            "argument",
+            "fastest game bird",
+            "Europe"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-026"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "لعبة «سودوكو» اخترعها واحد ياباني.",
+        "en": "Sudoku was invented by a Japanese."
+      },
+      "a": false,
+      "note": {
+        "ar": "النسخة الحديثة عملها الأمريكي هوارد جارنز، واليابان هي اللي شهرتها وسمتها.",
+        "en": "The modern puzzle was designed by the American Howard Garns; Japan named it and made it popular."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sudoku",
+          "ev": [
+            "Howard Garns",
+            "Sudoku"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sudoku",
+          "ev": [
+            "Japan",
+            "Nikoli"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-027"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "لعبة «الداما الصيني» أصلها من الصين.",
+        "en": "Chinese checkers comes from China."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتخترعت في ألمانيا، والاسم كان دعاية.",
+        "en": "It was invented in Germany; the name was marketing."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chinese checkers",
+          "ev": [
+            "invented in Germany",
+            "1892"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Chinese checkers",
+          "ev": [
+            "Chinese checkers",
+            "marketing"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-028"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مهرجان «أكتوبر فيست» في ألمانيا بيبدأ عادةً في سبتمبر.",
+        "en": "Germany's Oktoberfest usually starts in September."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Oktoberfest",
+          "ev": [
+            "September",
+            "first Sunday in October"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-029"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "«الصندوق الأسود» في الطيارة لونه أسود فعلاً.",
+        "en": "An aircraft's \"black box\" really is black."
+      },
+      "a": false,
+      "note": {
+        "ar": "لونه برتقالي فاقع عشان يتلاقى بسهولة.",
+        "en": "It is bright orange so it can be found."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Flight recorder",
+          "ev": [
+            "black box",
+            "orange"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-030"
+    },
+    {
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "البلاستيك الفقاقيع Bubble Wrap كان متعمل في الأصل كورق حيطة.",
+        "en": "Bubble Wrap was first meant to be wallpaper."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bubble wrap",
+          "ev": [
+            "plastic wallpaper",
+            "1957"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-031"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "اسم اللون «البرتقالي» بالإنجليزي orange جه من اسم الفاكهة.",
+        "en": "In English, the colour orange got its name from the fruit."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Orange (colour)",
+          "ev": [
+            "named",
+            "fruit",
+            "orange"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-032"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "«سانتا كلوز» ما لبسش أحمر غير لما شركة كوكاكولا اخترعت له اللبس ده.",
+        "en": "Santa Claus only wore red once Coca-Cola invented the outfit for him."
+      },
+      "a": false,
+      "note": {
+        "ar": "كان بيترسم بالأحمر قبل إعلانات كوكاكولا بكتير.",
+        "en": "He was drawn in red well before the Coca-Cola adverts."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Santa Claus",
+          "ev": [
+            "Santa Claus was invented by the Coca Cola company",
+            "urban legend"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Santa Claus",
+          "ev": [
+            "Santa",
+            "red",
+            "Thomas Nast"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-033"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "لو جمعت الوشين المتقابلين في أي زهر طاولة عادي هيطلع 7.",
+        "en": "On a standard die, opposite faces add up to 7."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dice",
+          "ev": [
+            "opposite sides",
+            "add up to seven"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-034"
+    },
+    {
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "حروف «برايل» للمكفوفين كل خانة فيها أقصى كام نقطة؟",
+        "en": "What is the most dots one Braille cell can have?"
+      },
+      "a": 6,
+      "unit": {
+        "ar": "نقط",
+        "en": "dots"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Braille",
+          "ev": [
+            "6 dot cells",
+            "braille"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-035"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام ورقة في كوتشينة لعبة «أونو» العادية؟",
+        "en": "How many cards are in a standard Uno deck?"
+      },
+      "a": 108,
+      "unit": {
+        "ar": "ورقة",
+        "en": "cards"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Uno (card game)",
+          "ev": [
+            "108 cards",
+            "deck"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-037"
+    },
+    {
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "في إسبانيا بياكلوا كام حباية عنب مع دقات نص الليل ليلة راس السنة؟",
+        "en": "In Spain, how many grapes do people eat with the midnight chimes on New Year's Eve?"
+      },
+      "a": 12,
+      "unit": {
+        "ar": "حباية",
+        "en": "grapes"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Twelve Grapes",
+          "ev": [
+            "12",
+            "twelve grapes"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-038"
+    },
+    {
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأعداد دي من الأصغر للأكبر.",
+        "en": "Put these amounts in order, smallest first."
+      },
+      "items": [
+        {
+          "ar": "دستة",
+          "en": "A dozen",
+          "v": "12"
+        },
+        {
+          "ar": "«سكور» بالإنجليزي",
+          "en": "A score",
+          "v": "20"
+        },
+        {
+          "ar": "«جروس»",
+          "en": "A gross",
+          "v": "144"
+        },
+        {
+          "ar": "«الألفية» بالسنين",
+          "en": "The years in a millennium",
+          "v": "1000"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dozen",
+          "ev": [
+            "grouping of 12",
+            "dozen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Score (number)",
+          "ev": [
+            "20",
+            "twenty"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gross (unit)",
+          "ev": [
+            "144",
+            "dozen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Millennium",
+          "ev": [
+            "1000 years",
+            "millennium"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-040"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الحاجات دي حسب ظهورها، من الأقدم للأحدث.",
+        "en": "Put these inventions in order of appearance, oldest first."
+      },
+      "items": [
+        {
+          "ar": "القلم الجاف بتاع بيرو",
+          "en": "Biro's ballpoint pen",
+          "v": "1938"
+        },
+        {
+          "ar": "فرن الميكروويف",
+          "en": "The microwave oven",
+          "v": "1945"
+        },
+        {
+          "ar": "دمية باربي",
+          "en": "The Barbie doll",
+          "v": "1959"
+        },
+        {
+          "ar": "ورق Post-it في المحلات",
+          "en": "Post-it notes in shops",
+          "v": "1980"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "László Bíró",
+          "ev": [
+            "1938",
+            "ballpoint"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Microwave oven",
+          "ev": [
+            "1945",
+            "Percy Spencer"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Barbie",
+          "ev": [
+            "1959",
+            "doll"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Post-it note",
+          "ev": [
+            "1980",
+            "stores"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-041"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الكتب الخيالية دي من الأقدم للأحدث.",
+        "en": "Put these classic works of fiction in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "كبرياء وهوى",
+          "en": "Pride and Prejudice",
+          "v": "1813"
+        },
+        {
+          "ar": "عشرين ألف فرسخ تحت الماء",
+          "en": "Twenty Thousand Leagues Under the Seas",
+          "v": "1870"
+        },
+        {
+          "ar": "دراكولا",
+          "en": "Dracula",
+          "v": "1897"
+        },
+        {
+          "ar": "الأمير الصغير",
+          "en": "The Little Prince",
+          "v": "1943"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pride and Prejudice",
+          "ev": [
+            "published in 1813",
+            "novel of manners"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Twenty Thousand Leagues Under the Seas",
+          "ev": [
+            "1870",
+            "novel"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Dracula",
+          "ev": [
+            "1897",
+            "Stoker"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Little Prince",
+          "ev": [
+            "1943",
+            "novella"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-042"
+    },
+    {
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب اللغات المصطنعة والرموز دي من الأقدم للأحدث.",
+        "en": "Put these systems in order of invention, oldest first."
+      },
+      "items": [
+        {
+          "ar": "كتابة برايل",
+          "en": "Braille",
+          "v": "1824"
+        },
+        {
+          "ar": "شفرة مورس",
+          "en": "Morse code",
+          "v": "c. 1837"
+        },
+        {
+          "ar": "لغة الإسبرانتو",
+          "en": "Esperanto",
+          "v": "1887"
+        },
+        {
+          "ar": "الإيموجي",
+          "en": "Emoji",
+          "v": "1990s"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Braille",
+          "ev": [
+            "1824",
+            "braille code"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Morse code",
+          "ev": [
+            "1837",
+            "Morse"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Esperanto",
+          "ev": [
+            "1887",
+            "Zamenhof"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Emoji",
+          "ev": [
+            "1990s",
+            "emoji"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-044"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من حيوانات الأبراج الصينية؟",
+        "en": "Which of these is not an animal of the Chinese zodiac?"
+      },
+      "a": {
+        "ar": "القطة",
+        "en": "The cat"
+      },
+      "x": [
+        {
+          "ar": "التنين",
+          "en": "The dragon"
+        },
+        {
+          "ar": "الفار",
+          "en": "The rat"
+        },
+        {
+          "ar": "الخنزير",
+          "en": "The pig"
+        }
+      ],
+      "why": {
+        "ar": "القطة مش من الـ12 حيوان.",
+        "en": "The cat is not one of the twelve."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Chinese zodiac",
+          "ev": [
+            "Rat",
+            "Dragon",
+            "Pig"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-045"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي لغة من دول بتتكتب من الشمال لليمين؟",
+        "en": "Which of these languages is written left to right?"
+      },
+      "a": {
+        "ar": "الهندي",
+        "en": "Hindi"
+      },
+      "x": [
+        {
+          "ar": "العبري",
+          "en": "Hebrew"
+        },
+        {
+          "ar": "الأردو",
+          "en": "Urdu"
+        },
+        {
+          "ar": "الفارسي",
+          "en": "Persian"
+        }
+      ],
+      "why": {
+        "ar": "التلاتة التانيين بيتكتبوا من اليمين للشمال.",
+        "en": "The other three are written right to left."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Devanagari",
+          "ev": [
+            "left to right",
+            "abugida"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hebrew alphabet",
+          "ev": [
+            "right to left",
+            "Hebrew"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Urdu alphabet",
+          "ev": [
+            "right to left",
+            "Urdu"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Persian alphabet",
+          "ev": [
+            "right to left",
+            "Persian"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-046"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي لغة من دول مش من اللغات اللي أصلها لاتيني؟",
+        "en": "Which of these is not a Romance language (one descended from Latin)?"
+      },
+      "a": {
+        "ar": "الألماني",
+        "en": "German"
+      },
+      "x": [
+        {
+          "ar": "الإسباني",
+          "en": "Spanish"
+        },
+        {
+          "ar": "الإيطالي",
+          "en": "Italian"
+        },
+        {
+          "ar": "الروماني",
+          "en": "Romanian"
+        }
+      ],
+      "why": {
+        "ar": "الألماني لغة جرمانية.",
+        "en": "German is a Germanic language."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "German language",
+          "ev": [
+            "Germanic language",
+            "German"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Spanish language",
+          "ev": [
+            "Romance language",
+            "Spanish"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Italian language",
+          "ev": [
+            "Romance language",
+            "Italian"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Romanian language",
+          "ev": [
+            "Romance language",
+            "Romanian"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-047"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "أنهي حاجة من دول مش من اختراعات الصين القديمة المعروفة بـ«الأربعة العظيمة»؟",
+        "en": "Which of these is not one of ancient China's \"Four Great Inventions\"?"
+      },
+      "a": {
+        "ar": "الحرير",
+        "en": "Silk"
+      },
+      "x": [
+        {
+          "ar": "الورق",
+          "en": "Paper"
+        },
+        {
+          "ar": "البوصلة",
+          "en": "The compass"
+        },
+        {
+          "ar": "البارود",
+          "en": "Gunpowder"
+        }
+      ],
+      "why": {
+        "ar": "الأربعة هم الورق والبوصلة والبارود والطباعة.",
+        "en": "The four are paper, the compass, gunpowder and printing."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Four Great Inventions",
+          "ev": [
+            "compass",
+            "gunpowder",
+            "papermaking",
+            "printing"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-048"
+    },
+    {
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش من «الأخوات التسعة»، ربّات الفنون عند الإغريق؟",
+        "en": "Which of these was not one of the nine Muses of Greek myth?"
+      },
+      "a": {
+        "ar": "كاساندرا",
+        "en": "Cassandra"
+      },
+      "x": [
+        {
+          "ar": "كليو",
+          "en": "Clio"
+        },
+        {
+          "ar": "ثاليا",
+          "en": "Thalia"
+        },
+        {
+          "ar": "كاليوبي",
+          "en": "Calliope"
+        }
+      ],
+      "why": {
+        "ar": "كاساندرا عرّافة من طروادة، مش من ربّات الفنون.",
+        "en": "Cassandra was a Trojan prophetess, not a Muse."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Muses",
+          "ev": [
+            "Clio",
+            "Thalia",
+            "Calliope"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cassandra",
+          "ev": [
+            "Trojan priest",
+            "Apollo",
+            "prophecies"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-049"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "في الأساطير، كان ليّا أختين.",
+          "en": "In myth, I had two sisters."
+        },
+        {
+          "ar": "اللي بيبص لي بيتحول لحجر.",
+          "en": "Whoever looked at me turned to stone."
+        },
+        {
+          "ar": "البطل بيرسيوس قطع راسي.",
+          "en": "The hero Perseus cut off my head."
+        },
+        {
+          "ar": "شعري كله تعابين.",
+          "en": "My hair is made of snakes."
+        }
+      ],
+      "a": {
+        "ar": "ميدوسا",
+        "en": "Medusa"
+      },
+      "x": [
+        {
+          "ar": "باندورا",
+          "en": "Pandora"
+        },
+        {
+          "ar": "سيرسي",
+          "en": "Circe"
+        },
+        {
+          "ar": "هيرا",
+          "en": "Hera"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Medusa",
+          "ev": [
+            "Gorgon",
+            "sisters",
+            "stone"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Medusa",
+          "ev": [
+            "Perseus",
+            "head",
+            "snakes"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-050"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في فرنسا سنة 1809.",
+          "en": "I was born in France in 1809."
+        },
+        {
+          "ar": "وأنا طفل عيني اتصابت وبعدها فقدت البصر.",
+          "en": "As a child I injured an eye and later lost my sight."
+        },
+        {
+          "ar": "درست في معهد للمكفوفين في باريس.",
+          "en": "I studied at an institute for blind youth in Paris."
+        },
+        {
+          "ar": "اسمي على طريقة القراية باللمس.",
+          "en": "A way of reading by touch carries my name."
+        }
+      ],
+      "a": {
+        "ar": "لويس برايل",
+        "en": "Louis Braille"
+      },
+      "x": [
+        {
+          "ar": "لويس باستور",
+          "en": "Louis Pasteur"
+        },
+        {
+          "ar": "صامويل مورس",
+          "en": "Samuel Morse"
+        },
+        {
+          "ar": "فالنتين أوي",
+          "en": "Valentin Haüy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Louis Braille",
+          "ev": [
+            "1809",
+            "France"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Louis Braille",
+          "ev": [
+            "eye",
+            "blind",
+            "child"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Louis Braille",
+          "ev": [
+            "Institute for Blind Youth",
+            "Paris"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-051"
+    },
+    {
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا روائي فرنسي اتولدت في مدينة نانت.",
+          "en": "I am a French novelist born in Nantes."
+        },
+        {
+          "ar": "درست قانون قبل ما أسيبه للكتابة.",
+          "en": "I studied law before giving it up to write."
+        },
+        {
+          "ar": "بطل من أبطالي لف العالم عشان رهان.",
+          "en": "One of my heroes circles the globe for a bet."
+        },
+        {
+          "ar": "كتبت «رحلة إلى مركز الأرض».",
+          "en": "I wrote \"Journey to the Center of the Earth\"."
+        }
+      ],
+      "a": {
+        "ar": "جول فيرن",
+        "en": "Jules Verne"
+      },
+      "x": [
+        {
+          "ar": "ألكسندر دوما",
+          "en": "Alexandre Dumas"
+        },
+        {
+          "ar": "فيكتور هوجو",
+          "en": "Victor Hugo"
+        },
+        {
+          "ar": "هـ. ج. ويلز",
+          "en": "H. G. Wells"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jules Verne",
+          "ev": [
+            "born",
+            "Nantes",
+            "law"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Jules Verne",
+          "ev": [
+            "Journey to the Center of the Earth",
+            "Jules Verne"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Around the World in Eighty Days",
+          "ev": [
+            "Verne",
+            "wager"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-052"
+    },
+    {
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أنا طير أسطوري.",
+          "en": "I am a mythical bird."
+        },
+        {
+          "ar": "الإغريق ربطوني بالشمس.",
+          "en": "The Greeks linked me with the sun."
+        },
+        {
+          "ar": "عمري طويل جداً وبتجدد.",
+          "en": "I live very long and renew myself."
+        },
+        {
+          "ar": "بقوم من الرماد.",
+          "en": "I rise from the ashes."
+        }
+      ],
+      "a": {
+        "ar": "العنقاء",
+        "en": "The phoenix"
+      },
+      "x": [
+        {
+          "ar": "الرخ",
+          "en": "The roc"
+        },
+        {
+          "ar": "الجريفين",
+          "en": "The griffin"
+        },
+        {
+          "ar": "أبو الهول",
+          "en": "The sphinx"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Phoenix (mythology)",
+          "ev": [
+            "bird",
+            "sun",
+            "ashes",
+            "Greek"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-053"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "بنقول على نقطة ضعف حد إنها «كعب ___».",
+        "en": "A person's weak spot is called their \"___' heel\"."
+      },
+      "a": {
+        "ar": "أخيل",
+        "en": "Achilles"
+      },
+      "x": [
+        {
+          "ar": "هرقل",
+          "en": "Hercules"
+        },
+        {
+          "ar": "هيكتور",
+          "en": "Hector"
+        },
+        {
+          "ar": "أطلس",
+          "en": "Atlas"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Achilles' heel",
+          "ev": [
+            "weakness",
+            "Achilles",
+            "heel"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-054"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: «صندوق ___» اللي لما اتفتح طلعت منه كل الشرور.",
+        "en": "Complete: \"___'s box\", which let loose all the evils when opened."
+      },
+      "a": {
+        "ar": "باندورا",
+        "en": "Pandora"
+      },
+      "x": [
+        {
+          "ar": "ميداس",
+          "en": "Midas"
+        },
+        {
+          "ar": "هيلين",
+          "en": "Helen"
+        },
+        {
+          "ar": "أثينا",
+          "en": "Athena"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pandora's box",
+          "ev": [
+            "Pandora",
+            "evils",
+            "opened"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-055"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "اللي كل حاجة بيلمسها بتتحول دهب بيقولوا عنده «لمسة ___».",
+        "en": "Someone who turns everything to gold is said to have the \"___ touch\"."
+      },
+      "a": {
+        "ar": "ميداس",
+        "en": "Midas"
+      },
+      "x": [
+        {
+          "ar": "قارون",
+          "en": "Croesus"
+        },
+        {
+          "ar": "زيوس",
+          "en": "Zeus"
+        },
+        {
+          "ar": "أبولو",
+          "en": "Apollo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Midas",
+          "ev": [
+            "Midas touch",
+            "gold"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-056"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم رواية هيرمان ملفيل عن الحوت الأبيض: «موبي ___»",
+        "en": "Complete Herman Melville's white-whale novel: \"Moby-___\""
+      },
+      "a": {
+        "ar": "ديك",
+        "en": "Dick"
+      },
+      "x": [
+        {
+          "ar": "جاك",
+          "en": "Jack"
+        },
+        {
+          "ar": "بوب",
+          "en": "Bob"
+        },
+        {
+          "ar": "توم",
+          "en": "Tom"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Moby-Dick",
+          "ev": [
+            "Moby Dick",
+            "Herman Melville",
+            "whale"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-057"
+    },
+    {
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🫠🕰️🏜️",
+      "q": {
+        "ar": "أنهي لوحة مشهورة دي؟",
+        "en": "Which famous painting is this?"
+      },
+      "a": {
+        "ar": "إصرار الذاكرة لسلفادور دالي",
+        "en": "Dalí's The Persistence of Memory"
+      },
+      "x": [
+        {
+          "ar": "الصرخة",
+          "en": "The Scream"
+        },
+        {
+          "ar": "الليلة المرصعة بالنجوم",
+          "en": "The Starry Night"
+        },
+        {
+          "ar": "القبلة",
+          "en": "The Kiss"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Persistence of Memory",
+          "ev": [
+            "Dalí",
+            "melting",
+            "watches"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-058"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🤥🪵👦",
+      "q": {
+        "ar": "أنهي شخصية من الحكايات دي؟",
+        "en": "Which storybook character is this?"
+      },
+      "a": {
+        "ar": "بينوكيو",
+        "en": "Pinocchio"
+      },
+      "x": [
+        {
+          "ar": "بيتر بان",
+          "en": "Peter Pan"
+        },
+        {
+          "ar": "أوليفر تويست",
+          "en": "Oliver Twist"
+        },
+        {
+          "ar": "توم سوير",
+          "en": "Tom Sawyer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pinocchio",
+          "ev": [
+            "Pinocchio",
+            "wooden puppet",
+            "nose"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-059"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "👧🐇🕳️🎩",
+      "q": {
+        "ar": "الإيموجي دي لأنهي حكاية؟",
+        "en": "Which storybook adventure do these emoji spell out?"
+      },
+      "a": {
+        "ar": "أليس في بلاد العجائب",
+        "en": "Alice in Wonderland"
+      },
+      "x": [
+        {
+          "ar": "ذات الرداء الأحمر",
+          "en": "Little Red Riding Hood"
+        },
+        {
+          "ar": "ساحر أوز",
+          "en": "The Wizard of Oz"
+        },
+        {
+          "ar": "سنو وايت",
+          "en": "Snow White"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alice's Adventures in Wonderland",
+          "ev": [
+            "Wonderland",
+            "rabbit hole"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-060"
+    },
+    {
+      "d": 2,
+      "type": "emoji",
+      "emoji": "🧑‍🦱🪶🕯️☀️🌊",
+      "q": {
+        "ar": "أنهي أسطورة دي؟",
+        "en": "Which myth is this?"
+      },
+      "a": {
+        "ar": "إيكاروس",
+        "en": "Icarus"
+      },
+      "x": [
+        {
+          "ar": "بروميثيوس",
+          "en": "Prometheus"
+        },
+        {
+          "ar": "أورفيوس",
+          "en": "Orpheus"
+        },
+        {
+          "ar": "نرجس",
+          "en": "Narcissus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Icarus",
+          "ev": [
+            "Icarus",
+            "wax",
+            "sun"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-061"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "لعبة «سكرابل» بالإنجليزي فيها كام قطعة حروف؟",
+        "en": "How many tiles are in an English-language Scrabble set?"
+      },
+      "a": 100,
+      "unit": {
+        "ar": "قطعة",
+        "en": "tiles"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Scrabble",
+          "ev": [
+            "100 tiles",
+            "Scrabble"
+          ]
+        }
+      ],
+      "cat": "w-general",
+      "id": "w-general-3-062"
+    }
+  ]
+}
