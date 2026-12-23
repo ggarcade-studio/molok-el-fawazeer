@@ -506,57 +506,6 @@
       ]
     },
     {
-      "id": "a-football-3-013",
-      "cat": "a-football",
-      "d": 1,
-      "type": "odd",
-      "q": {
-        "ar": "أنهي نادي من دول ماالعبش فيه محمد صلاح؟",
-        "en": "Which of these clubs has Mohamed Salah never played for?"
-      },
-      "a": {
-        "ar": "يوفنتوس",
-        "en": "Juventus"
-      },
-      "x": [
-        {
-          "ar": "تشيلسي",
-          "en": "Chelsea"
-        },
-        {
-          "ar": "فيورنتينا",
-          "en": "Fiorentina"
-        },
-        {
-          "ar": "روما",
-          "en": "Roma"
-        }
-      ],
-      "why": {
-        "ar": "صلاح لعب لتشيلسي، واتعار لفيورنتينا وروما، لكن ماالعبش في يوفنتوس.",
-        "en": "Salah played for Chelsea and had loans to Fiorentina and Roma, but never played for Juventus."
-      },
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Mohamed Salah",
-          "ev": [
-            "he joined Chelsea",
-            "loans to ACF Fiorentina"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Mohamed Salah",
-          "ev": [
-            "Chelsea",
-            "Fiorentina",
-            "Roma"
-          ]
-        }
-      ]
-    },
-    {
       "id": "a-football-3-014",
       "cat": "a-football",
       "d": 2,
