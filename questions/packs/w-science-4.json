@@ -152,7 +152,7 @@
     {
       "id": "w-science-4-005",
       "cat": "w-science",
-      "d": 3,
+      "d": 2,
       "type": "tf",
       "src": [
         {
@@ -173,7 +173,7 @@
     {
       "id": "w-science-4-006",
       "cat": "w-science",
-      "d": 2,
+      "d": 3,
       "type": "mc",
       "src": [
         {
@@ -186,7 +186,7 @@
         }
       ],
       "q": {
-        "ar": "أنهي حيوان مشهور إنه لو اتقطعت رجله يقدر يطلّع واحدة جديدة؟",
+        "ar": "أنهي حيوان مشهور إنه لو رجله اتقطعت يقدر يطلّع واحدة جديدة؟",
         "en": "Which animal is famous for being able to regrow a lost leg?"
       },
       "a": {
@@ -578,7 +578,7 @@
     {
       "id": "w-science-4-018",
       "cat": "w-science",
-      "d": 2,
+      "d": 1,
       "type": "mc",
       "src": [
         {
@@ -813,7 +813,7 @@
     {
       "id": "w-science-4-024",
       "cat": "w-science",
-      "d": 2,
+      "d": 1,
       "type": "mc",
       "src": [
         {
@@ -897,7 +897,7 @@
         }
       ],
       "note": {
-        "ar": "دي خرافة؛ اللسان كله يقدر يحس بكل الأطعمة.",
+        "ar": "دي خرافة؛ اللسان كله يقدر يحس بكل الطعمات.",
         "en": "The \"tongue map\" is a myth."
       },
       "q": {
@@ -909,7 +909,7 @@
     {
       "id": "w-science-4-027",
       "cat": "w-science",
-      "d": 2,
+      "d": 1,
       "type": "mc",
       "src": [
         {
@@ -1181,7 +1181,7 @@
     {
       "id": "w-science-4-035",
       "cat": "w-science",
-      "d": 3,
+      "d": 2,
       "type": "tf",
       "src": [
         {
@@ -1231,7 +1231,7 @@
     {
       "id": "w-science-4-037",
       "cat": "w-science",
-      "d": 2,
+      "d": 3,
       "type": "mc",
       "src": [
         {
@@ -1254,8 +1254,8 @@
       },
       "x": [
         {
-          "ar": "أوزمنت",
-          "en": "Osmanthus"
+          "ar": "الكلوروفيل",
+          "en": "Chlorophyll"
         },
         {
           "ar": "أمبرجريس",
@@ -1270,7 +1270,7 @@
     {
       "id": "w-science-4-039",
       "cat": "w-science",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "src": [
         {
@@ -1360,8 +1360,8 @@
         }
       ],
       "q": {
-        "ar": "الآيس كريم المصاصة (أيس بوب) اخترعه بالصدفة واحد كان وقتها إيه؟",
-        "en": "The ice pop was invented by accident by someone who was then what?"
+        "ar": "مصاصة التلج (الأيس بوب) بيتقال إن اللي اخترعها بالصدفة كان وقتها إيه؟",
+        "en": "By the usual story, the ice pop was invented by accident by someone who was then what?"
       },
       "a": {
         "ar": "طفل عنده 11 سنة",
@@ -1369,7 +1369,7 @@
       },
       "x": [
         {
-          "ar": "ظابط",
+          "ar": "عسكري",
           "en": "A soldier"
         },
         {
@@ -1385,7 +1385,7 @@
     {
       "id": "w-science-4-042",
       "cat": "w-science",
-      "d": 2,
+      "d": 1,
       "type": "tf",
       "src": [
         {
@@ -1398,50 +1398,10 @@
         }
       ],
       "q": {
-        "ar": "مادة التيفال (التيفلون) اللي في الطاسات اتكتشفت بالصدفة.",
+        "ar": "مادة التيفلون اللي في طاسات التيفال اتكتشفت بالصدفة.",
         "en": "Teflon, used in non-stick pans, was discovered by accident."
       },
       "a": true
-    },
-    {
-      "id": "w-science-4-043",
-      "cat": "w-science",
-      "d": 1,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Isaac Newton",
-          "ev": [
-            "Newton",
-            "theory of gravitation",
-            "fall of an apple from a tree"
-          ]
-        }
-      ],
-      "emoji": "🍎🌳🤔",
-      "q": {
-        "ar": "أنهي عالم بيتقال إن تفاحة خلّته يفكّر في الجاذبية؟",
-        "en": "Which scientist is said to have been set thinking about gravity by an apple?"
-      },
-      "a": {
-        "ar": "إسحاق نيوتن",
-        "en": "Isaac Newton"
-      },
-      "x": [
-        {
-          "ar": "ألبرت أينشتاين",
-          "en": "Albert Einstein"
-        },
-        {
-          "ar": "جاليليو جاليلي",
-          "en": "Galileo Galilei"
-        },
-        {
-          "ar": "تشارلز داروين",
-          "en": "Charles Darwin"
-        }
-      ]
     },
     {
       "id": "w-science-4-044",
@@ -1492,7 +1452,7 @@
     {
       "id": "w-science-4-045",
       "cat": "w-science",
-      "d": 2,
+      "d": 1,
       "type": "fill",
       "src": [
         {
@@ -1567,45 +1527,6 @@
       ]
     },
     {
-      "id": "w-science-4-047",
-      "cat": "w-science",
-      "d": 2,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "DNA",
-          "ev": [
-            "DNA",
-            "double helix"
-          ]
-        }
-      ],
-      "emoji": "🧬2️⃣🌀",
-      "q": {
-        "ar": "الإيموجي دي بتقول إيه؟",
-        "en": "What do these emoji spell out?"
-      },
-      "a": {
-        "ar": "الحلزون المزدوج (DNA)",
-        "en": "The double helix of DNA"
-      },
-      "x": [
-        {
-          "ar": "الإعصار المزدوج",
-          "en": "A twin tornado"
-        },
-        {
-          "ar": "المجرة الحلزونية",
-          "en": "A spiral galaxy"
-        },
-        {
-          "ar": "السلم الموسيقي",
-          "en": "A musical scale"
-        }
-      ]
-    },
-    {
       "id": "w-science-4-048",
       "cat": "w-science",
       "d": 1,
@@ -1641,46 +1562,6 @@
         {
           "ar": "زخّة شهب",
           "en": "A meteor shower"
-        }
-      ]
-    },
-    {
-      "id": "w-science-4-049",
-      "cat": "w-science",
-      "d": 1,
-      "type": "emoji",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Photosynthesis",
-          "ev": [
-            "Photosynthesis",
-            "light energy",
-            "sunlight"
-          ]
-        }
-      ],
-      "emoji": "🌞🌿💧",
-      "q": {
-        "ar": "الإيموجي دي بتمثّل أنهي عملية في النبات؟",
-        "en": "Which plant process do these emoji show?"
-      },
-      "a": {
-        "ar": "البناء الضوئي",
-        "en": "Photosynthesis"
-      },
-      "x": [
-        {
-          "ar": "التخمير",
-          "en": "Fermentation"
-        },
-        {
-          "ar": "التبخّر",
-          "en": "Evaporation"
-        },
-        {
-          "ar": "الهضم",
-          "en": "Digestion"
         }
       ]
     },
@@ -1760,14 +1641,14 @@
           "wiki": "en",
           "title": "Periodic table",
           "ev": [
-            "118 elements are known",
-            "naturally on Earth"
+            "up to 118",
+            "first seven rows"
           ]
         }
       ],
       "q": {
-        "ar": "الجدول الدوري فيه كام عنصر معروف؟",
-        "en": "How many known elements are on the periodic table?"
+        "ar": "أول سبع صفوف في الجدول الدوري فيهم كام عنصر؟",
+        "en": "How many elements fill the first seven rows of the periodic table?"
       },
       "a": 118,
       "unit": {
@@ -1791,13 +1672,13 @@
         }
       ],
       "q": {
-        "ar": "القمر بعيد عن الأرض حوالي كام كيلومتر في المتوسط؟",
-        "en": "On average, about how many kilometres away is the Moon?"
+        "ar": "القمر بعيد عن الأرض حوالي كام ألف كيلومتر في المتوسط؟",
+        "en": "On average, about how many thousand kilometres away is the Moon?"
       },
-      "a": 384399,
+      "a": 384,
       "unit": {
-        "ar": "كم",
-        "en": "km"
+        "ar": "ألف كم",
+        "en": "thousand km"
       }
     },
     {
@@ -1810,8 +1691,8 @@
           "wiki": "en",
           "title": "Salamander",
           "ev": [
-            "Salamanders",
-            "amphibians"
+            "salamander",
+            "group of amphibians"
           ]
         },
         {
@@ -1940,10 +1821,11 @@
       "src": [
         {
           "wiki": "en",
-          "title": "Laika",
+          "title": "Yuri Gagarin",
           "ev": [
-            "3 November 1957",
-            "Sputnik 2"
+            "Gagarin",
+            "first successful crewed spaceflight",
+            "12 April 1961"
           ]
         },
         {
@@ -1977,9 +1859,9 @@
       },
       "items": [
         {
-          "ar": "الكلبة «لايكا» تطلع الفضاء",
-          "en": "Laika the dog flies to space",
-          "v": "1957"
+          "ar": "جاجارين أول إنسان في الفضاء",
+          "en": "Gagarin, the first human in space",
+          "v": "1961"
         },
         {
           "ar": "أول مشية في الفضاء",
@@ -2131,72 +2013,6 @@
       }
     },
     {
-      "id": "w-science-4-056",
-      "cat": "w-science",
-      "d": 1,
-      "type": "odd",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Whale",
-          "ev": [
-            "Whales",
-            "marine mammals"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Shark",
-          "ev": [
-            "Sharks",
-            "cartilaginous fishes"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Salmon",
-          "ev": [
-            "Salmon",
-            "ray-finned fish"
-          ]
-        },
-        {
-          "wiki": "en",
-          "title": "Tuna",
-          "ev": [
-            "Tuna",
-            "saltwater fish"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "مين فيهم مش سمك؟",
-        "en": "Which of these is not a fish?"
-      },
-      "a": {
-        "ar": "الحوت",
-        "en": "The whale"
-      },
-      "x": [
-        {
-          "ar": "القرش",
-          "en": "The shark"
-        },
-        {
-          "ar": "السلمون",
-          "en": "The salmon"
-        },
-        {
-          "ar": "التونة",
-          "en": "The tuna"
-        }
-      ],
-      "why": {
-        "ar": "الحوت من الثدييات وبيتنفس برئتين.",
-        "en": "The whale is a mammal and breathes with lungs."
-      }
-    },
-    {
       "id": "w-science-4-057",
       "cat": "w-science",
       "d": 3,
@@ -2236,7 +2052,7 @@
         }
       ],
       "q": {
-        "ar": "في علم النبات، مين فيهم مش من «التوتيات» (berry)؟",
+        "ar": "في علم النبات، مين فيهم ما بيتحسبش «berry»؟",
         "en": "In botany, which of these is not a true berry?"
       },
       "a": {
@@ -2258,7 +2074,7 @@
         }
       ],
       "why": {
-        "ar": "الفراولة مش توتة علمياً، رغم اسمها الإنجليزي.",
+        "ar": "الفراولة علمياً مش berry، رغم إن اسمها بالإنجليزي strawberry.",
         "en": "Despite its English name, a strawberry is not a botanical berry."
       }
     },
@@ -2355,8 +2171,8 @@
           "en": "I can go many days without drinking."
         },
         {
-          "ar": "على ضهري مخزن دهون.",
-          "en": "I carry a store of fat on my back."
+          "ar": "على ضهري سنام.",
+          "en": "I have a hump on my back."
         },
         {
           "ar": "بيسمّوني «سفينة الصحرا».",
