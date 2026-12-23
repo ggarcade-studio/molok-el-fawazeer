@@ -80,45 +80,6 @@
       ]
     },
     {
-      "id": "w-tv-4-003",
-      "cat": "w-tv",
-      "d": 1,
-      "type": "fill",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Sheldon Cooper",
-          "ev": [
-            "knock",
-            "Penny",
-            "three times"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "كمّل خبطة «شيلدون» المشهورة على الباب: «Knock knock knock, ___» (تلات مرات).",
-        "en": "Complete Sheldon's famous door knock: \"Knock knock knock, ___\" (three times)."
-      },
-      "a": {
-        "ar": "Penny",
-        "en": "Penny"
-      },
-      "x": [
-        {
-          "ar": "Leonard",
-          "en": "Leonard"
-        },
-        {
-          "ar": "Howard",
-          "en": "Howard"
-        },
-        {
-          "ar": "Amy",
-          "en": "Amy"
-        }
-      ]
-    },
-    {
       "id": "w-tv-4-004",
       "cat": "w-tv",
       "d": 2,
@@ -149,9 +110,8 @@
           "wiki": "en",
           "title": "Suits (American TV series)",
           "ev": [
-            "Mike Ross",
-            "law school",
-            "photographic memory"
+            "never having attended law school",
+            "Mike"
           ]
         }
       ],
@@ -161,7 +121,7 @@
       },
       "a": {
         "ar": "دخل كلية الحقوق",
-        "en": "Gone to law school"
+        "en": "Attended law school"
       },
       "x": [
         {
@@ -247,7 +207,7 @@
           "en": "I solve medical puzzles at a teaching hospital in New Jersey."
         },
         {
-          "ar": "أسلوبي مع المرضى زفت، وبقول إن الكل بيكدب.",
+          "ar": "أسلوبي مع المرضى وحش أوي، وبقول إن الكل بيكدب.",
           "en": "My bedside manner is awful, and I say everybody lies."
         },
         {
@@ -586,8 +546,8 @@
           "wiki": "en",
           "title": "The Fresh Prince of Bel-Air",
           "ev": [
-            "Will Smith",
-            "Bel-Air"
+            "stars Will Smith",
+            "Fresh Prince"
           ]
         }
       ],
@@ -624,10 +584,17 @@
           "wiki": "en",
           "title": "Courage the Cowardly Dog",
           "ev": [
-            "Courage the Cowardly Dog",
-            "Muriel",
-            "Eustace",
-            "Nowhere"
+            "Courage",
+            "Muriel and Eustace",
+            "middle of nowhere"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Courage the Cowardly Dog",
+          "ev": [
+            "refers to him as",
+            "stupid dog"
           ]
         }
       ],
@@ -807,7 +774,7 @@
           "title": "UFO Robot Grendizer",
           "ev": [
             "Duke Fleed",
-            "Daisuke"
+            "steal the Grendizer"
           ]
         }
       ],
@@ -1272,8 +1239,8 @@
           "en": "I lead the flock into mischief behind the farmer's back."
         },
         {
-          "ar": "أنا خروف، واسمي «شون».",
-          "en": "I am a sheep named Shaun."
+          "ar": "أنا خروف، والمسلسل على اسمي.",
+          "en": "I am a sheep, and the series carries my name."
         }
       ],
       "a": {
@@ -1311,7 +1278,7 @@
         }
       ],
       "q": {
-        "ar": "إيه أقرب صاحب لـ«مستر بين»؟",
+        "ar": "مين أقرب صاحب لـ«مستر بين»؟",
         "en": "Who is Mr. Bean's closest companion?"
       },
       "a": {
@@ -1705,53 +1672,15 @@
           "en": "İçerde"
         },
         {
-          "ar": "Kurtlar Vadisi",
+          "ar": "وادي الذئاب",
           "en": "Kurtlar Vadisi"
-        }
-      ]
-    },
-    {
-      "id": "w-tv-4-046",
-      "cat": "w-tv",
-      "d": 2,
-      "type": "mc",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Kuruluş: Osman",
-          "ev": [
-            "Burak Özçivit",
-            "Osman"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "مين الممثل التركي بطل مسلسل «المؤسس عثمان»؟",
-        "en": "Which Turkish actor stars in Kuruluş: Osman?"
-      },
-      "a": {
-        "ar": "بوراك أوزجيفيت",
-        "en": "Burak Özçivit"
-      },
-      "x": [
-        {
-          "ar": "إنجين ألتان دوزياتان",
-          "en": "Engin Altan Düzyatan"
-        },
-        {
-          "ar": "كيفانش تاتليتوج",
-          "en": "Kıvanç Tatlıtuğ"
-        },
-        {
-          "ar": "تشاتاي أولوسوي",
-          "en": "Çağatay Ulusoy"
         }
       ]
     },
     {
       "id": "w-tv-4-047",
       "cat": "w-tv",
-      "d": 3,
+      "d": 2,
       "type": "mc",
       "src": [
         {
@@ -1835,7 +1764,7 @@
     {
       "id": "w-tv-4-049",
       "cat": "w-tv",
-      "d": 2,
+      "d": 1,
       "type": "odd",
       "src": [
         {
@@ -2123,7 +2052,7 @@
         },
         {
           "ar": "كابتن ماجد",
-          "en": "Captain Majid",
+          "en": "Captain Majid (Captain Tsubasa)",
           "v": "1983"
         },
         {
@@ -2148,8 +2077,9 @@
           "wiki": "en",
           "title": "Boys Over Flowers (2009 TV series)",
           "ev": [
-            "Boys Over Flowers",
-            "2009 South Korean television series"
+            "is a 2009",
+            "South Korean television series",
+            "Lee Min-ho"
           ]
         },
         {
@@ -2164,8 +2094,9 @@
           "wiki": "en",
           "title": "Itaewon Class",
           "ev": [
+            "is a 2020",
             "Itaewon Class",
-            "2020 South Korean television series"
+            "Park Seo-joon"
           ]
         },
         {
@@ -2224,48 +2155,6 @@
         "en": "In How I Met Your Mother, in which year is Ted telling the story to his children?"
       },
       "a": 2030
-    },
-    {
-      "id": "w-tv-4-056",
-      "cat": "w-tv",
-      "d": 3,
-      "type": "num",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Simpson family",
-          "ev": [
-            "742 Evergreen Terrace",
-            "Springfield"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "بيت عيلة سيمبسون رقمه كام في شارع «Evergreen Terrace»؟",
-        "en": "What is the Simpsons' house number on Evergreen Terrace?"
-      },
-      "a": 742
-    },
-    {
-      "id": "w-tv-4-057",
-      "cat": "w-tv",
-      "d": 2,
-      "type": "num",
-      "src": [
-        {
-          "wiki": "en",
-          "title": "Tom and Jerry",
-          "ev": [
-            "114 Tom and Jerry shorts",
-            "Hanna and Barbera"
-          ]
-        }
-      ],
-      "q": {
-        "ar": "«هانا وباربرا» أخرجوا كام كرتون قصير من «توم وجيري» في الفترة الأولى (1940-1958)؟",
-        "en": "How many Tom and Jerry shorts did Hanna and Barbera direct in the first run, 1940 to 1958?"
-      },
-      "a": 114
     },
     {
       "id": "w-tv-4-058",
