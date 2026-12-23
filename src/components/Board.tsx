@@ -70,6 +70,10 @@ function Words({ text, first, shown }: { text: string; first: number; shown: num
   );
 }
 
+/** How far in a photo starts: fx-zoom's first frame in src/app/globals.css. */
+const ZOOM = 4.2;
+
+/** The photo of a picture question: zoomed in on one spot, then pulling out with the clock until all of it shows. */
 function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["clock"]; clear: boolean }) {
   const [failed, setFailed] = useState(false);
   const src = usePhoto(q.img);
@@ -82,16 +86,31 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
       </div>
     );
   }
-  const fx = !clear && timing && q.fx ? `fx-${q.fx} ${clock?.frozen ? "fx-frozen" : ""}` : "";
+  const zooming = !clear && timing && q.spot;
+  // A spot is a place on the photo; the frame crops the photo differently on every screen, so it is worked out here.
+  const aim = (img: HTMLImageElement) => {
+    const { offsetWidth: w, offsetHeight: h, naturalWidth: nw, naturalHeight: nh } = img;
+    if (!q.spot || !nw || !nh || !w || !h) return;
+    const pad = q.whole ? 0.05 * w : 0; // the paper around a flag (.pic-whole)
+    const sides = [(w - 2 * pad) / nw, (h - 2 * pad) / nh];
+    const scale = q.whole ? Math.min(...sides) : Math.max(...sides);
+    // Where the spot falls across the frame (0 to 1), then the origin that puts it in the middle of the zoomed-in view.
+    const origin = (frame: number, photo: number, at: number, anchor: number) => {
+      const centre = (pad + (frame - 2 * pad - photo * scale) * anchor + (at / 100) * photo * scale) / frame;
+      return `${100 * Math.min(1, Math.max(0, (centre - 0.5 / ZOOM) / (1 - 1 / ZOOM)))}%`;
+    };
+    img.style.transformOrigin = `${origin(w, nw, q.spot.x, 0.5)} ${origin(h, nh, q.spot.y, q.whole ? 0.5 : 0.22)}`;
+  };
   return (
     <div className={`pic ${q.whole ? "pic-whole" : ""}`}>
       <img
-        className={fx}
+        className={zooming ? `fx-zoom ${clock?.frozen ? "fx-frozen" : ""}` : ""}
         style={timing ? ({ "--dur": `${timing.dur}ms`, "--skip": `-${timing.skip}ms` } as React.CSSProperties) : undefined}
         src={src}
         alt=""
         decoding="async"
         draggable={false}
+        onLoad={(e) => aim(e.currentTarget)}
         onError={() => setFailed(true)}
       />
     </div>

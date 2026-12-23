@@ -59,6 +59,8 @@ export interface Question {
   clues?: Bi[];
   emoji?: string;
   img?: string;
+  /** Picture questions: good spots to start zoomed in on, [x, y] in percent of the photo (scripts/photo-spots.mjs). */
+  spots?: [number, number][];
   /** Picture questions: what is in the photo (singer, city, flag…). Show round: backwards, song or three. */
   kind?: string;
   /** Show round: the word or category shown big on the card. */
@@ -167,7 +169,8 @@ export interface PublicQuestion {
   clueCount: number;
   emoji: string | null;
   img: string | null;
-  fx: "zoom" | "blur" | null;
+  /** Where a photo starts zoomed in before it pulls out with the clock, in percent of the photo. The same on every phone. */
+  spot: { x: number; y: number } | null;
   /** Show the picture whole (a flag), not cropped to fill the frame. */
   whole: boolean;
   /** Show round: what kind of prompt, and the word or category shown big. */
