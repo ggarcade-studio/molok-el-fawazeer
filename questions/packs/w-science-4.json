@@ -1,0 +1,2386 @@
+{
+  "pack": "w-science-4",
+  "about": "Science and nature people enjoy: the body, animals, space, weather, the sea, food chemistry, everyday physics and inventions.",
+  "questions": [
+    {
+      "id": "w-science-4-001",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wombat",
+          "ev": [
+            "Wombat",
+            "cube-shaped"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي حيوان فضلاته بتطلع على شكل مكعبات؟",
+        "en": "Which animal produces cube-shaped droppings?"
+      },
+      "a": {
+        "ar": "الوومبات",
+        "en": "The wombat"
+      },
+      "x": [
+        {
+          "ar": "الكوالا",
+          "en": "The koala"
+        },
+        {
+          "ar": "الكسلان",
+          "en": "The sloth"
+        },
+        {
+          "ar": "القنفذ",
+          "en": "The hedgehog"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-002",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Flamingo",
+          "ev": [
+            "light pink to bright red",
+            "food supply"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "طيور الفلامنجو لونها وردي ليه؟",
+        "en": "Why are flamingos pink?"
+      },
+      "a": {
+        "ar": "من الأكل اللي بتاكله",
+        "en": "Because of their food supply"
+      },
+      "x": [
+        {
+          "ar": "من حرارة الشمس",
+          "en": "Because of sunburn"
+        },
+        {
+          "ar": "من ملوحة المية على الريش",
+          "en": "Salt water stains their feathers"
+        },
+        {
+          "ar": "عشان بتقف على رجل واحدة",
+          "en": "Because they stand on one leg"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-003",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Giraffe",
+          "ev": [
+            "lengthening of the cervical vertebrae",
+            "not from the addition of more vertebrae"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cervical vertebrae",
+          "ev": [
+            "Most mammals have seven cervical vertebrae",
+            "manatee"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "سبعة، بس فقرات الزرافة أطول بكتير.",
+        "en": "Seven, but the giraffe's are far longer."
+      },
+      "q": {
+        "ar": "رقبة الزرافة الطويلة فيها نفس عدد فقرات رقبة الإنسان.",
+        "en": "A giraffe's long neck has the same number of vertebrae as a human neck."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-004",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seahorse",
+          "ev": [
+            "pregnant male seahorse",
+            "seahorse"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في أنهي كائن بحري الذكر هو اللي بيحمل؟",
+        "en": "In which sea creature does the male get pregnant?"
+      },
+      "a": {
+        "ar": "حصان البحر",
+        "en": "The seahorse"
+      },
+      "x": [
+        {
+          "ar": "نجم البحر",
+          "en": "The starfish"
+        },
+        {
+          "ar": "الأخطبوط",
+          "en": "The octopus"
+        },
+        {
+          "ar": "السلحفاة البحرية",
+          "en": "The sea turtle"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-005",
+      "cat": "w-science",
+      "d": 3,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gentoo penguin",
+          "ev": [
+            "pile of stones",
+            "stones are jealously guarded"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "بطريق «الجنتو» بيبني عشه من الحصى، والحصوة عنده حاجة غالية.",
+        "en": "Gentoo penguins build nests from stones, and they prize their pebbles."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-006",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Axolotl",
+          "ev": [
+            "Axolotl",
+            "regenerate body parts, including limbs"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي حيوان مشهور إنه لو اتقطعت رجله يقدر يطلّع واحدة جديدة؟",
+        "en": "Which animal is famous for being able to regrow a lost leg?"
+      },
+      "a": {
+        "ar": "الأكسولوتل",
+        "en": "The axolotl"
+      },
+      "x": [
+        {
+          "ar": "الضفدعة البالغة",
+          "en": "The adult frog"
+        },
+        {
+          "ar": "السلحفاة",
+          "en": "The tortoise"
+        },
+        {
+          "ar": "التمساح",
+          "en": "The crocodile"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-007",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tardigrade",
+          "ev": [
+            "water bears",
+            "eight-legged"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tardigrade",
+          "ev": [
+            "most resilient animals",
+            "exposure to extreme temperatures"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tardigrade",
+          "ev": [
+            "Tardigrades",
+            "outer space"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "ممكن أعيش بعد ما أتعرّض للفضاء الخارجي.",
+          "en": "I can survive exposure to outer space."
+        },
+        {
+          "ar": "بتحمّل حرارة وبرد وضغط يموّتوا معظم الكائنات.",
+          "en": "I withstand heat, cold and pressure that would kill most life."
+        },
+        {
+          "ar": "عندي تمن رجلين ومحتاجين ميكروسكوب عشان تشوفوني كويس.",
+          "en": "I have eight legs, and it takes a microscope to see me well."
+        },
+        {
+          "ar": "اسمي المشهور «دب المية».",
+          "en": "My nickname is the water bear."
+        }
+      ],
+      "a": {
+        "ar": "التارديجراد (دب الماء)",
+        "en": "The tardigrade"
+      },
+      "x": [
+        {
+          "ar": "البرغوت",
+          "en": "The flea"
+        },
+        {
+          "ar": "الأميبا",
+          "en": "The amoeba"
+        },
+        {
+          "ar": "القرادة",
+          "en": "The tick"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-008",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Elephant",
+          "ev": [
+            "incapable of trotting, jumping",
+            "Elephants"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "الفيل ما يقدرش ينط خالص.",
+        "en": "Elephants cannot jump at all."
+      },
+      "q": {
+        "ar": "الفيل يقدر ينط عالي رغم تقله.",
+        "en": "Despite their weight, elephants can jump high."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-009",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Owl",
+          "ev": [
+            "Owls can rotate their heads",
+            "270°"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "البومة تقدر تلف راسها لحد كام درجة في الاتجاه الواحد تقريباً؟",
+        "en": "Up to about how many degrees can an owl turn its head in each direction?"
+      },
+      "a": 270,
+      "unit": {
+        "ar": "درجة",
+        "en": "degrees"
+      }
+    },
+    {
+      "id": "w-science-4-010",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Common ostrich",
+          "ev": [
+            "eyes are the largest of any land vertebrate",
+            "head"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "النعامة عينها أكبر من أي عين حيوان بري تاني.",
+        "en": "The ostrich has the largest eyes of any land animal."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-011",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hippopotamus",
+          "ev": [
+            "red-coloured sunscreen substance",
+            "blood sweat",
+            "hippo"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي حيوان بيفرز سائل أحمر بيحمي جلده من الشمس، والناس كانت فاكراه «عرق دم»؟",
+        "en": "Which animal oozes a red fluid that acts as sunscreen, once mistaken for \"blood sweat\"?"
+      },
+      "a": {
+        "ar": "فرس النهر",
+        "en": "The hippopotamus"
+      },
+      "x": [
+        {
+          "ar": "وحيد القرن",
+          "en": "The rhinoceros"
+        },
+        {
+          "ar": "الفيل",
+          "en": "The elephant"
+        },
+        {
+          "ar": "الجاموس",
+          "en": "The buffalo"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-012",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Polar bear",
+          "ev": [
+            "polar bear is white or yellowish-furred",
+            "black skin"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "تحت فرو الدب القطبي، جلده لونه إيه؟",
+        "en": "Under its fur, what colour is a polar bear's skin?"
+      },
+      "a": {
+        "ar": "أسود",
+        "en": "Black"
+      },
+      "x": [
+        {
+          "ar": "أبيض",
+          "en": "White"
+        },
+        {
+          "ar": "وردي",
+          "en": "Pink"
+        },
+        {
+          "ar": "أزرق",
+          "en": "Blue"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-013",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Butterfly",
+          "ev": [
+            "taste receptors are located on the palps and on the feet",
+            "feet"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الفراشة بتدوق الأكل بإيه؟",
+        "en": "What can a butterfly taste with?"
+      },
+      "a": {
+        "ar": "رجليها",
+        "en": "Its feet"
+      },
+      "x": [
+        {
+          "ar": "جناحاتها",
+          "en": "Its wings"
+        },
+        {
+          "ar": "عينيها",
+          "en": "Its eyes"
+        },
+        {
+          "ar": "ديلها",
+          "en": "Its tail end"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-014",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cat",
+          "ev": [
+            "no ability to taste sweetness",
+            "cats"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "القطط ما بتحسش بالحلو أصلاً.",
+        "en": "Cats cannot taste sweetness at all."
+      },
+      "q": {
+        "ar": "القطط بتحس بالطعم الحلو أقوى من البني آدمين.",
+        "en": "Cats taste sweetness more strongly than people do."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-015",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fingerprint",
+          "ev": [
+            "Australian koalas",
+            "unique prints"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fingerprint",
+          "ev": [
+            "fingerprints of a koala",
+            "a human"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الكوالا عندها بصمات صوابع شبه بصمات البني آدمين.",
+        "en": "Koalas have fingerprints much like human ones."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-016",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shark",
+          "ev": [
+            "teeth are replaced one at a time",
+            "months"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "سمك القرش بيغيّر سنانه باستمرار طول عمره.",
+        "en": "Sharks keep replacing their teeth all their lives."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-017",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Saturn",
+          "ev": [
+            "Saturn is the only planet",
+            "less dense than water"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي كوكب كثافته أقل من المية، يعني نظرياً كان هيعوم؟",
+        "en": "Which planet is less dense than water, so it would float in theory?"
+      },
+      "a": {
+        "ar": "زحل",
+        "en": "Saturn"
+      },
+      "x": [
+        {
+          "ar": "المشتري",
+          "en": "Jupiter"
+        },
+        {
+          "ar": "المريخ",
+          "en": "Mars"
+        },
+        {
+          "ar": "نبتون",
+          "en": "Neptune"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-018",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Olympus Mons",
+          "ev": [
+            "volcano",
+            "on Mars"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "البركان العملاق «أوليمبوس مونس» موجود على أنهي كوكب؟",
+        "en": "On which planet is the giant volcano Olympus Mons?"
+      },
+      "a": {
+        "ar": "المريخ",
+        "en": "Mars"
+      },
+      "x": [
+        {
+          "ar": "الزهرة",
+          "en": "Venus"
+        },
+        {
+          "ar": "عطارد",
+          "en": "Mercury"
+        },
+        {
+          "ar": "المشتري",
+          "en": "Jupiter"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-019",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Uranus",
+          "ev": [
+            "methane",
+            "cyan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Neptune",
+          "ev": [
+            "methane",
+            "blue"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي غاز بيدّي كوكبي أورانوس ونبتون لونهم المزرق؟",
+        "en": "Which gas gives Uranus and Neptune their bluish colour?"
+      },
+      "a": {
+        "ar": "الميثان",
+        "en": "Methane"
+      },
+      "x": [
+        {
+          "ar": "الأكسجين",
+          "en": "Oxygen"
+        },
+        {
+          "ar": "الكلور",
+          "en": "Chlorine"
+        },
+        {
+          "ar": "النيون",
+          "en": "Neon"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-020",
+      "cat": "w-science",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Uranus",
+          "ev": [
+            "William Herschel",
+            "1781"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Uranus",
+          "ev": [
+            "seventh planet from the Sun",
+            "Uranus"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Uranus",
+          "ev": [
+            "axial tilt",
+            "82.23°"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Uranus",
+          "ev": [
+            "ice giant",
+            "Uranus"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "اكتشفني «ويليام هيرشل» سنة 1781.",
+          "en": "William Herschel discovered me in 1781."
+        },
+        {
+          "ar": "أنا من الكواكب اللي بيقولوا عليها «عمالقة الجليد».",
+          "en": "I am one of the planets called ice giants."
+        },
+        {
+          "ar": "محوري مايل لدرجة إني بلف وأنا نايم على جنبي.",
+          "en": "I am tilted so far that I spin lying on my side."
+        },
+        {
+          "ar": "أنا الكوكب السابع من الشمس.",
+          "en": "I am the seventh planet from the Sun."
+        }
+      ],
+      "a": {
+        "ar": "أورانوس",
+        "en": "Uranus"
+      },
+      "x": [
+        {
+          "ar": "نبتون",
+          "en": "Neptune"
+        },
+        {
+          "ar": "زحل",
+          "en": "Saturn"
+        },
+        {
+          "ar": "بلوتو",
+          "en": "Pluto"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-021",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Comet tail",
+          "ev": [
+            "enormous tail",
+            "points away from the Sun"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "ديل الغاز بيتزق بعيد عن الشمس.",
+        "en": "The gas tail is pushed away from the Sun."
+      },
+      "q": {
+        "ar": "ديل المذنّب دايماً بيشاور ناحية الشمس.",
+        "en": "A comet's tail always points towards the Sun."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-022",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Moon",
+          "ev": [
+            "lunar ranging experiments",
+            "distance increases by"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "العكس: بيبعد حوالي 38 ملّي في السنة.",
+        "en": "The opposite: it drifts about 38 mm farther away each year."
+      },
+      "q": {
+        "ar": "القمر بيقرّب من الأرض حبة صغيرة كل سنة.",
+        "en": "The Moon moves a little closer to Earth every year."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-023",
+      "cat": "w-science",
+      "d": 3,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "International Space Station",
+          "ev": [
+            "every 93 minutes",
+            "orbits"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "محطة الفضاء الدولية بتلف حوالين الأرض كل كام دقيقة تقريباً؟",
+        "en": "About every how many minutes does the International Space Station circle the Earth?"
+      },
+      "a": 93,
+      "unit": {
+        "ar": "دقيقة",
+        "en": "minutes"
+      }
+    },
+    {
+      "id": "w-science-4-024",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ulnar nerve",
+          "ev": [
+            "electric shock-like sensation",
+            "This nerve"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ulnar nerve",
+          "ev": [
+            "funny bone",
+            "nerve"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "لما الكوع يتخبط وتيجي لسعة زي الكهربا، اللي اتخبط في الحقيقة إيه؟",
+        "en": "When you hit your \"funny bone\" and feel a jolt, what did you really hit?"
+      },
+      "a": {
+        "ar": "عصب",
+        "en": "A nerve"
+      },
+      "x": [
+        {
+          "ar": "عضمة صغيرة",
+          "en": "A small bone"
+        },
+        {
+          "ar": "وتر",
+          "en": "A tendon"
+        },
+        {
+          "ar": "شريان",
+          "en": "An artery"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-025",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nail (anatomy)",
+          "ev": [
+            "fingernails grow up to four times faster than toenails",
+            "fingernails"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "ضوافر الإيدين هي الأسرع.",
+        "en": "Fingernails grow faster."
+      },
+      "q": {
+        "ar": "ضوافر الرجلين بتطول أسرع من ضوافر الإيدين.",
+        "en": "Toenails grow faster than fingernails."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-026",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tongue map",
+          "ev": [
+            "myth",
+            "taste"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "دي خرافة؛ اللسان كله يقدر يحس بكل الأطعمة.",
+        "en": "The \"tongue map\" is a myth."
+      },
+      "q": {
+        "ar": "كل حتة في اللسان مخصصة لطعم واحد بس: طرف للحلو وآخر للمر.",
+        "en": "Each part of the tongue senses only one taste, such as sweet at the tip and bitter at the back."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-027",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Goose bumps",
+          "ev": [
+            "arrector pili",
+            "hair",
+            "pull the hair straight up"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "لما الجسم «يقشعر» من البرد، العضلات الصغيرة دي بتشد إيه؟",
+        "en": "When you get goose bumps, what are the tiny muscles pulling upright?"
+      },
+      "a": {
+        "ar": "الشعر",
+        "en": "The hairs"
+      },
+      "x": [
+        {
+          "ar": "الأوردة",
+          "en": "The veins"
+        },
+        {
+          "ar": "الضوافر",
+          "en": "The nails"
+        },
+        {
+          "ar": "الغدد العرقية",
+          "en": "The sweat glands"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-028",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Human brain",
+          "ev": [
+            "brain consumes up to 20%",
+            "energy used by the human body"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "المخ وزنه صغير، بس بيستهلك كام في المية تقريباً من طاقة الجسم؟",
+        "en": "The brain is small, but about what percentage of the body's energy does it use?"
+      },
+      "a": 20,
+      "unit": {
+        "ar": "%",
+        "en": "%"
+      }
+    },
+    {
+      "id": "w-science-4-029",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Human body",
+          "ev": [
+            "adult male body is about 60%",
+            "water"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "المية تقريباً كام في المية من وزن جسم الراجل البالغ؟",
+        "en": "About what percentage of an adult man's body weight is water?"
+      },
+      "a": 60,
+      "unit": {
+        "ar": "%",
+        "en": "%"
+      }
+    },
+    {
+      "id": "w-science-4-030",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Onion",
+          "ev": [
+            "syn-propanethial-S-oxide",
+            "eyes",
+            "releasing tears"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "البصل بيخلّينا نعيّط ليه؟",
+        "en": "Why does cutting onions make us cry?"
+      },
+      "a": {
+        "ar": "بيطلّع غاز بيهيّج العين",
+        "en": "It releases a gas that irritates the eyes"
+      },
+      "x": [
+        {
+          "ar": "قشرته فيها تراب",
+          "en": "Its skin holds dust"
+        },
+        {
+          "ar": "المية اللي فيه مالحة",
+          "en": "Its juice is salty"
+        },
+        {
+          "ar": "ريحته بتقفل المناخير",
+          "en": "Its smell blocks the nose"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-031",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Capsaicin",
+          "ev": [
+            "Capsaicin",
+            "chili peppers",
+            "hot"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "إيه المادة اللي بتخلّي الشطة حرّاقة؟",
+        "en": "Which substance makes chilli peppers hot?"
+      },
+      "a": {
+        "ar": "الكابسيسين",
+        "en": "Capsaicin"
+      },
+      "x": [
+        {
+          "ar": "الكافيين",
+          "en": "Caffeine"
+        },
+        {
+          "ar": "الجلوتين",
+          "en": "Gluten"
+        },
+        {
+          "ar": "النيكوتين",
+          "en": "Nicotine"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-032",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Food browning",
+          "ev": [
+            "Apples",
+            "enzymatic browning"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Food browning",
+          "ev": [
+            "oxidation",
+            "browning"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "التفاحة المقطوعة بتبقى بني ليه؟",
+        "en": "Why does a cut apple turn brown?"
+      },
+      "a": {
+        "ar": "بتتأكسد من الهوا",
+        "en": "Oxidation by the air"
+      },
+      "x": [
+        {
+          "ar": "السكر بيتحرق",
+          "en": "Its sugar burns"
+        },
+        {
+          "ar": "المية بتتبخر منها وبس",
+          "en": "It only dries out"
+        },
+        {
+          "ar": "بكتيريا السكينة",
+          "en": "Bacteria from the knife"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-033",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Menthol",
+          "ev": [
+            "menthol produces a cooling sensation",
+            "mint plants"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "إيه المادة اللي في النعناع بتدّي إحساس البرودة؟",
+        "en": "Which substance in mint gives the feeling of coolness?"
+      },
+      "a": {
+        "ar": "المنثول",
+        "en": "Menthol"
+      },
+      "x": [
+        {
+          "ar": "الكافيين",
+          "en": "Caffeine"
+        },
+        {
+          "ar": "الفانيلين",
+          "en": "Vanillin"
+        },
+        {
+          "ar": "الثيمول",
+          "en": "Thymol"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-034",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Honey",
+          "ev": [
+            "honey has an indefinite shelf life",
+            "beekeeper"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "العسل الطبيعي لو متخزّن صح ممكن يفضل صالح لمدد طويلة جداً.",
+        "en": "Properly stored honey can stay good for a very long time."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-035",
+      "cat": "w-science",
+      "d": 3,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Banana equivalent dose",
+          "ev": [
+            "bananas contain naturally occurring radioactive",
+            "potassium"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "بسبب البوتاسيوم-40، وكمية مش مقلقة خالص.",
+        "en": "It is from potassium-40, and nothing to worry about."
+      },
+      "q": {
+        "ar": "الموز فيه نسبة إشعاع طبيعية صغيرة جداً.",
+        "en": "Bananas are very slightly radioactive."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-036",
+      "cat": "w-science",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Snowflake",
+          "ev": [
+            "snowflake",
+            "six-fold radial symmetry"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "الشكل المعتاد سداسي: ست أفرع.",
+        "en": "The usual shape is six-sided."
+      },
+      "q": {
+        "ar": "ندفة التلج في الغالب ليها تمن أفرع.",
+        "en": "A snowflake usually has eight arms."
+      },
+      "a": false
+    },
+    {
+      "id": "w-science-4-037",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Petrichor",
+          "ev": [
+            "Petrichor",
+            "scent",
+            "rain falling on dry soil"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "ريحة التراب بعد أول مطرة ليها اسم علمي. إيه هو؟",
+        "en": "The smell of earth after the first rain has a name. What is it?"
+      },
+      "a": {
+        "ar": "بتريكور",
+        "en": "Petrichor"
+      },
+      "x": [
+        {
+          "ar": "أوزمنت",
+          "en": "Osmanthus"
+        },
+        {
+          "ar": "أمبرجريس",
+          "en": "Ambergris"
+        },
+        {
+          "ar": "بيروكسيد",
+          "en": "Peroxide"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-039",
+      "cat": "w-science",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Doppler effect",
+          "ev": [
+            "Doppler effect",
+            "siren to sound higher in pitch"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "صوت سرينة الإسعاف بيتغيّر لما تعدّي من جنبنا. الظاهرة دي اسمها إيه؟",
+        "en": "An ambulance siren changes pitch as it passes. What is this effect called?"
+      },
+      "a": {
+        "ar": "تأثير دوبلر",
+        "en": "The Doppler effect"
+      },
+      "x": [
+        {
+          "ar": "صدى الصوت",
+          "en": "An echo"
+        },
+        {
+          "ar": "تأثير الفراشة",
+          "en": "The butterfly effect"
+        },
+        {
+          "ar": "الرنين",
+          "en": "Resonance"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-040",
+      "cat": "w-science",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alfred Nobel",
+          "ev": [
+            "inventing dynamite",
+            "Nobel Prize"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "صاحب جوايز نوبل كان مشهور باختراع إيه؟",
+        "en": "The founder of the Nobel Prizes was famous for inventing what?"
+      },
+      "a": {
+        "ar": "الديناميت",
+        "en": "Dynamite"
+      },
+      "x": [
+        {
+          "ar": "التليفون",
+          "en": "The telephone"
+        },
+        {
+          "ar": "الطيارة",
+          "en": "The aeroplane"
+        },
+        {
+          "ar": "المصباح",
+          "en": "The light bulb"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-041",
+      "cat": "w-science",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Popsicle (brand)",
+          "ev": [
+            "11-year-old",
+            "Epperson",
+            "frozen to the stick"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الآيس كريم المصاصة (أيس بوب) اخترعه بالصدفة واحد كان وقتها إيه؟",
+        "en": "The ice pop was invented by accident by someone who was then what?"
+      },
+      "a": {
+        "ar": "طفل عنده 11 سنة",
+        "en": "An 11-year-old child"
+      },
+      "x": [
+        {
+          "ar": "ظابط",
+          "en": "A soldier"
+        },
+        {
+          "ar": "دكتور",
+          "en": "A doctor"
+        },
+        {
+          "ar": "بحّار",
+          "en": "A sailor"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-042",
+      "cat": "w-science",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Polytetrafluoroethylene",
+          "ev": [
+            "accidentally discovered in 1938",
+            "Plunkett"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مادة التيفال (التيفلون) اللي في الطاسات اتكتشفت بالصدفة.",
+        "en": "Teflon, used in non-stick pans, was discovered by accident."
+      },
+      "a": true
+    },
+    {
+      "id": "w-science-4-043",
+      "cat": "w-science",
+      "d": 1,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Isaac Newton",
+          "ev": [
+            "Newton",
+            "theory of gravitation",
+            "fall of an apple from a tree"
+          ]
+        }
+      ],
+      "emoji": "🍎🌳🤔",
+      "q": {
+        "ar": "أنهي عالم بيتقال إن تفاحة خلّته يفكّر في الجاذبية؟",
+        "en": "Which scientist is said to have been set thinking about gravity by an apple?"
+      },
+      "a": {
+        "ar": "إسحاق نيوتن",
+        "en": "Isaac Newton"
+      },
+      "x": [
+        {
+          "ar": "ألبرت أينشتاين",
+          "en": "Albert Einstein"
+        },
+        {
+          "ar": "جاليليو جاليلي",
+          "en": "Galileo Galilei"
+        },
+        {
+          "ar": "تشارلز داروين",
+          "en": "Charles Darwin"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-044",
+      "cat": "w-science",
+      "d": 1,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Eureka (word)",
+          "ev": [
+            "Eureka",
+            "Archimedes"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Eureka (word)",
+          "ev": [
+            "straight out of his bath",
+            "nude"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«أرشميدس» طلع من الحمّام وهو بيصرخ: «___!»",
+        "en": "Archimedes leapt out of his bath shouting \"___!\""
+      },
+      "a": {
+        "ar": "يوريكا",
+        "en": "Eureka"
+      },
+      "x": [
+        {
+          "ar": "هاللويا",
+          "en": "Hallelujah"
+        },
+        {
+          "ar": "برافو",
+          "en": "Bravo"
+        },
+        {
+          "ar": "جيرونيمو",
+          "en": "Geronimo"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-045",
+      "cat": "w-science",
+      "d": 2,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Butterfly effect",
+          "ev": [
+            "butterfly effect",
+            "tornado",
+            "flapping its wings"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«تأثير ___» بيقول إن حاجة صغيرة قوي ممكن تعمل نتيجة ضخمة بعدين.",
+        "en": "The \"___ effect\" says a tiny change can lead to a huge result later."
+      },
+      "a": {
+        "ar": "الفراشة",
+        "en": "Butterfly"
+      },
+      "x": [
+        {
+          "ar": "النحلة",
+          "en": "Bee"
+        },
+        {
+          "ar": "النملة",
+          "en": "Ant"
+        },
+        {
+          "ar": "العصفور",
+          "en": "Sparrow"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-046",
+      "cat": "w-science",
+      "d": 1,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Aurora",
+          "ev": [
+            "aurora borealis",
+            "northern lights"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الأضواء الملوّنة في سما القطب الشمالي اسمها «الشفق ___».",
+        "en": "The colourful lights in Arctic skies are called the Northern Lights, or aurora ___."
+      },
+      "a": {
+        "ar": "بورياليس",
+        "en": "Borealis"
+      },
+      "x": [
+        {
+          "ar": "الأسترالي",
+          "en": "Australis"
+        },
+        {
+          "ar": "الشمسي",
+          "en": "Solaris"
+        },
+        {
+          "ar": "القمري",
+          "en": "Lunaris"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-047",
+      "cat": "w-science",
+      "d": 2,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "DNA",
+          "ev": [
+            "DNA",
+            "double helix"
+          ]
+        }
+      ],
+      "emoji": "🧬2️⃣🌀",
+      "q": {
+        "ar": "الإيموجي دي بتقول إيه؟",
+        "en": "What do these emoji spell out?"
+      },
+      "a": {
+        "ar": "الحلزون المزدوج (DNA)",
+        "en": "The double helix of DNA"
+      },
+      "x": [
+        {
+          "ar": "الإعصار المزدوج",
+          "en": "A twin tornado"
+        },
+        {
+          "ar": "المجرة الحلزونية",
+          "en": "A spiral galaxy"
+        },
+        {
+          "ar": "السلم الموسيقي",
+          "en": "A musical scale"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-048",
+      "cat": "w-science",
+      "d": 1,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Solar eclipse",
+          "ev": [
+            "solar eclipse",
+            "Moon passes between Earth and the Sun"
+          ]
+        }
+      ],
+      "emoji": "☀️🌑🌍",
+      "q": {
+        "ar": "الإيموجي دي بتمثّل أنهي ظاهرة فلكية؟",
+        "en": "Which event in the sky do these emoji show?"
+      },
+      "a": {
+        "ar": "كسوف الشمس",
+        "en": "A solar eclipse"
+      },
+      "x": [
+        {
+          "ar": "خسوف القمر",
+          "en": "A lunar eclipse"
+        },
+        {
+          "ar": "المد والجزر",
+          "en": "The tides"
+        },
+        {
+          "ar": "زخّة شهب",
+          "en": "A meteor shower"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-049",
+      "cat": "w-science",
+      "d": 1,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Photosynthesis",
+          "ev": [
+            "Photosynthesis",
+            "light energy",
+            "sunlight"
+          ]
+        }
+      ],
+      "emoji": "🌞🌿💧",
+      "q": {
+        "ar": "الإيموجي دي بتمثّل أنهي عملية في النبات؟",
+        "en": "Which plant process do these emoji show?"
+      },
+      "a": {
+        "ar": "البناء الضوئي",
+        "en": "Photosynthesis"
+      },
+      "x": [
+        {
+          "ar": "التخمير",
+          "en": "Fermentation"
+        },
+        {
+          "ar": "التبخّر",
+          "en": "Evaporation"
+        },
+        {
+          "ar": "الهضم",
+          "en": "Digestion"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-050",
+      "cat": "w-science",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Electron",
+          "ev": [
+            "1897",
+            "J. J. Thomson"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Pluto",
+          "ev": [
+            "discovered in 1930",
+            "Pluto"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+          "ev": [
+            "1953",
+            "Watson"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Higgs boson",
+          "ev": [
+            "4 July 2012",
+            "discovery of a new particle"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب الاكتشافات دي من الأقدم للأحدث.",
+        "en": "Put these discoveries in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "الإلكترون",
+          "en": "The electron",
+          "v": "1897"
+        },
+        {
+          "ar": "بلوتو",
+          "en": "Pluto",
+          "v": "1930"
+        },
+        {
+          "ar": "شكل الحمض النووي (DNA)",
+          "en": "The structure of DNA",
+          "v": "1953"
+        },
+        {
+          "ar": "بوزون هيجز",
+          "en": "The Higgs boson",
+          "v": "2012"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-060",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Periodic table",
+          "ev": [
+            "118 elements are known",
+            "naturally on Earth"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "الجدول الدوري فيه كام عنصر معروف؟",
+        "en": "How many known elements are on the periodic table?"
+      },
+      "a": 118,
+      "unit": {
+        "ar": "عنصر",
+        "en": "elements"
+      }
+    },
+    {
+      "id": "w-science-4-061",
+      "cat": "w-science",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lunar distance",
+          "ev": [
+            "384,399",
+            "semi-major axis"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "القمر بعيد عن الأرض حوالي كام كيلومتر في المتوسط؟",
+        "en": "On average, about how many kilometres away is the Moon?"
+      },
+      "a": 384399,
+      "unit": {
+        "ar": "كم",
+        "en": "km"
+      }
+    },
+    {
+      "id": "w-science-4-051",
+      "cat": "w-science",
+      "d": 2,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Salamander",
+          "ev": [
+            "Salamanders",
+            "amphibians"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Crocodile",
+          "ev": [
+            "crocodile",
+            "semiaquatic reptile"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Snake",
+          "ev": [
+            "Snakes",
+            "limbless reptiles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Turtle",
+          "ev": [
+            "Turtles",
+            "reptiles"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش من الزواحف؟",
+        "en": "Which of these is not a reptile?"
+      },
+      "a": {
+        "ar": "السلمندر",
+        "en": "The salamander"
+      },
+      "x": [
+        {
+          "ar": "التمساح",
+          "en": "The crocodile"
+        },
+        {
+          "ar": "الثعبان",
+          "en": "The snake"
+        },
+        {
+          "ar": "السلحفاة",
+          "en": "The turtle"
+        }
+      ],
+      "why": {
+        "ar": "السلمندر من البرمائيات.",
+        "en": "The salamander is an amphibian."
+      }
+    },
+    {
+      "id": "w-science-4-052",
+      "cat": "w-science",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Stethoscope",
+          "ev": [
+            "stethoscope was invented",
+            "1816"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "William T. G. Morton",
+          "ev": [
+            "ether",
+            "1846"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Aspirin",
+          "ev": [
+            "acetylsalicylic acid",
+            "1897"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Kidney transplantation",
+          "ev": [
+            "successful kidney transplant",
+            "1954"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب الحاجات الطبية دي من الأقدم للأحدث.",
+        "en": "Put these medical milestones in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "اختراع السماعة الطبية",
+          "en": "The stethoscope is invented",
+          "v": "1816"
+        },
+        {
+          "ar": "أول عرض علني للتخدير بالإيثر",
+          "en": "Ether anaesthesia shown in public",
+          "v": "1846"
+        },
+        {
+          "ar": "باير تحضّر الأسبرين النقي",
+          "en": "Bayer makes pure aspirin",
+          "v": "1897"
+        },
+        {
+          "ar": "أول زرع كلى ناجح",
+          "en": "The first successful kidney transplant",
+          "v": "1954"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-053",
+      "cat": "w-science",
+      "d": 2,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Laika",
+          "ev": [
+            "3 November 1957",
+            "Sputnik 2"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexei Leonov",
+          "ev": [
+            "1965",
+            "spacewalk"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Voyager 1",
+          "ev": [
+            "Voyager 1",
+            "1977"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Curiosity (rover)",
+          "ev": [
+            "landed",
+            "August 6, 2012"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين حصل الأول؟ رتّب محطات الفضاء دي من الأقدم للأحدث.",
+        "en": "Which happened first? Order these space milestones from oldest to newest."
+      },
+      "items": [
+        {
+          "ar": "الكلبة «لايكا» تطلع الفضاء",
+          "en": "Laika the dog flies to space",
+          "v": "1957"
+        },
+        {
+          "ar": "أول مشية في الفضاء",
+          "en": "The first spacewalk",
+          "v": "1965"
+        },
+        {
+          "ar": "إطلاق المسبار «فوياجر 1»",
+          "en": "Voyager 1 is launched",
+          "v": "1977"
+        },
+        {
+          "ar": "مركبة «كيوريوسيتي» تنزل المريخ",
+          "en": "The Curiosity rover lands on Mars",
+          "v": "2012"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-054",
+      "cat": "w-science",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Philosophiæ Naturalis Principia Mathematica",
+          "ev": [
+            "Principia",
+            "first published in 1687"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "On the Origin of Species",
+          "ev": [
+            "published on",
+            "1859"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Special relativity",
+          "ev": [
+            "1905",
+            "special relativity"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Human Genome Project",
+          "ev": [
+            "completed in 2003",
+            "genome"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب من الأقدم للأحدث.",
+        "en": "Put these science milestones in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "كتاب «المبادئ» لنيوتن",
+          "en": "Newton's Principia",
+          "v": "1687"
+        },
+        {
+          "ar": "كتاب «أصل الأنواع» لداروين",
+          "en": "Darwin's On the Origin of Species",
+          "v": "1859"
+        },
+        {
+          "ar": "النسبية الخاصة لأينشتاين",
+          "en": "Einstein's special relativity",
+          "v": "1905"
+        },
+        {
+          "ar": "اكتمال مشروع الجينوم البشري",
+          "en": "The Human Genome Project is completed",
+          "v": "2003"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-055",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bronze",
+          "ev": [
+            "Bronze is an alloy",
+            "copper"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Iron",
+          "ev": [
+            "Iron is a chemical element",
+            "Fe"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Copper",
+          "ev": [
+            "Copper is a chemical element",
+            "Cu"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Silver",
+          "ev": [
+            "Silver is a chemical element",
+            "Ag"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش عنصر كيميائي؟",
+        "en": "Which of these is not a chemical element?"
+      },
+      "a": {
+        "ar": "البرونز",
+        "en": "Bronze"
+      },
+      "x": [
+        {
+          "ar": "الحديد",
+          "en": "Iron"
+        },
+        {
+          "ar": "النحاس",
+          "en": "Copper"
+        },
+        {
+          "ar": "الفضة",
+          "en": "Silver"
+        }
+      ],
+      "why": {
+        "ar": "البرونز سبيكة، أساسها نحاس وقصدير.",
+        "en": "Bronze is an alloy, mainly copper and tin."
+      }
+    },
+    {
+      "id": "w-science-4-056",
+      "cat": "w-science",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Whale",
+          "ev": [
+            "Whales",
+            "marine mammals"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shark",
+          "ev": [
+            "Sharks",
+            "cartilaginous fishes"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Salmon",
+          "ev": [
+            "Salmon",
+            "ray-finned fish"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tuna",
+          "ev": [
+            "Tuna",
+            "saltwater fish"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش سمك؟",
+        "en": "Which of these is not a fish?"
+      },
+      "a": {
+        "ar": "الحوت",
+        "en": "The whale"
+      },
+      "x": [
+        {
+          "ar": "القرش",
+          "en": "The shark"
+        },
+        {
+          "ar": "السلمون",
+          "en": "The salmon"
+        },
+        {
+          "ar": "التونة",
+          "en": "The tuna"
+        }
+      ],
+      "why": {
+        "ar": "الحوت من الثدييات وبيتنفس برئتين.",
+        "en": "The whale is a mammal and breathes with lungs."
+      }
+    },
+    {
+      "id": "w-science-4-057",
+      "cat": "w-science",
+      "d": 3,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Strawberry",
+          "ev": [
+            "garden strawberry",
+            "aggregate accessory fruit"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Banana",
+          "ev": [
+            "banana",
+            "botanically a berry"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tomato",
+          "ev": [
+            "tomato",
+            "edible berry"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Grape",
+          "ev": [
+            "grape",
+            "botanically a berry"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في علم النبات، مين فيهم مش من «التوتيات» (berry)؟",
+        "en": "In botany, which of these is not a true berry?"
+      },
+      "a": {
+        "ar": "الفراولة",
+        "en": "The strawberry"
+      },
+      "x": [
+        {
+          "ar": "الموز",
+          "en": "The banana"
+        },
+        {
+          "ar": "الطماطم",
+          "en": "The tomato"
+        },
+        {
+          "ar": "العنب",
+          "en": "The grape"
+        }
+      ],
+      "why": {
+        "ar": "الفراولة مش توتة علمياً، رغم اسمها الإنجليزي.",
+        "en": "Despite its English name, a strawberry is not a botanical berry."
+      }
+    },
+    {
+      "id": "w-science-4-058",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Heart",
+          "ev": [
+            "size of a closed fist",
+            "located between the lungs"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Heart",
+          "ev": [
+            "pumps blood",
+            "muscular organ"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "أنا عضلة ما بتاخدش أجازة.",
+          "en": "I am a muscle that never takes a holiday."
+        },
+        {
+          "ar": "حجمي تقريباً قد قبضة الإيد.",
+          "en": "I am about the size of a closed fist."
+        },
+        {
+          "ar": "مكاني في الصدر بين الرئتين.",
+          "en": "I sit in the chest between the lungs."
+        },
+        {
+          "ar": "بضخ الدم لكل الجسم.",
+          "en": "I pump blood around the whole body."
+        }
+      ],
+      "a": {
+        "ar": "القلب",
+        "en": "The heart"
+      },
+      "x": [
+        {
+          "ar": "المعدة",
+          "en": "The stomach"
+        },
+        {
+          "ar": "الكبد",
+          "en": "The liver"
+        },
+        {
+          "ar": "المخ",
+          "en": "The brain"
+        }
+      ]
+    },
+    {
+      "id": "w-science-4-059",
+      "cat": "w-science",
+      "d": 1,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Camel",
+          "ev": [
+            "Long eyelashes",
+            "nostrils that can close"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Camel",
+          "ev": [
+            "fatty deposits known as \"humps\"",
+            "camel"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "عندي رموش طويلة وأقدر أقفل مناخيري.",
+          "en": "I have long lashes and can close my nostrils."
+        },
+        {
+          "ar": "أقدر أستحمل أيام كتير من غير شرب.",
+          "en": "I can go many days without drinking."
+        },
+        {
+          "ar": "على ضهري مخزن دهون.",
+          "en": "I carry a store of fat on my back."
+        },
+        {
+          "ar": "بيسمّوني «سفينة الصحرا».",
+          "en": "I am called the ship of the desert."
+        }
+      ],
+      "a": {
+        "ar": "الجمل",
+        "en": "The camel"
+      },
+      "x": [
+        {
+          "ar": "الحمار",
+          "en": "The donkey"
+        },
+        {
+          "ar": "الحصان",
+          "en": "The horse"
+        },
+        {
+          "ar": "اللاما",
+          "en": "The llama"
+        }
+      ]
+    }
+  ]
+}
