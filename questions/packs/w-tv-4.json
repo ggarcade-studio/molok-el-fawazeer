@@ -1,0 +1,2262 @@
+{
+  "pack": "w-tv-4",
+  "about": "Sitcoms, series, cartoons, anime, Korean and Turkish dramas and talent shows.",
+  "questions": [
+    {
+      "id": "w-tv-4-001",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "How I Met Your Mother",
+          "ev": [
+            "Ted Mosby",
+            "architect"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«تيد موزبي» بطل How I Met Your Mother بيشتغل إيه في أول المسلسل؟",
+        "en": "What is Ted Mosby's job at the start of How I Met Your Mother?"
+      },
+      "a": {
+        "ar": "مهندس معماري",
+        "en": "An architect"
+      },
+      "x": [
+        {
+          "ar": "دكتور أسنان",
+          "en": "A dentist"
+        },
+        {
+          "ar": "محامي",
+          "en": "A lawyer"
+        },
+        {
+          "ar": "صحفي",
+          "en": "A journalist"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-002",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Big Bang Theory",
+          "ev": [
+            "Penny",
+            "waitress",
+            "aspiring actress"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في أول The Big Bang Theory، «بيني» الجارة كانت بتشتغل إيه وهي مستنية فرصة التمثيل؟",
+        "en": "At the start of The Big Bang Theory, what is Penny's day job while she hopes to act?"
+      },
+      "a": {
+        "ar": "ويترس في مطعم",
+        "en": "A waitress"
+      },
+      "x": [
+        {
+          "ar": "ممرضة",
+          "en": "A nurse"
+        },
+        {
+          "ar": "مدرّسة",
+          "en": "A teacher"
+        },
+        {
+          "ar": "سكرتيرة",
+          "en": "A secretary"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-004",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seinfeld",
+          "ev": [
+            "Seinfeld",
+            "a show about nothing"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Seinfeld مشهور بإنه «مسلسل عن ولا حاجة».",
+        "en": "Seinfeld is famous as \"a show about nothing\"."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-4-005",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Suits (American TV series)",
+          "ev": [
+            "never having attended law school",
+            "Mike"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في مسلسل Suits، «مايك روس» بيشتغل محامي من غير ما يكون عمل إيه؟",
+        "en": "In Suits, Mike Ross works as a lawyer without ever having done what?"
+      },
+      "a": {
+        "ar": "دخل كلية الحقوق",
+        "en": "Attended law school"
+      },
+      "x": [
+        {
+          "ar": "خلّص المدرسة الابتدائية",
+          "en": "Finished primary school"
+        },
+        {
+          "ar": "ركب طيارة",
+          "en": "Been on a plane"
+        },
+        {
+          "ar": "اتعلّم السواقة",
+          "en": "Learned to drive"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-006",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dexter (TV series)",
+          "ev": [
+            "bloodstain pattern analysis",
+            "Miami Metro Police"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«ديكستر» في المسلسل بيشتغل إيه في شرطة ميامي؟",
+        "en": "What is Dexter's job with the Miami police?"
+      },
+      "a": {
+        "ar": "محلل بقع الدم",
+        "en": "Bloodstain pattern analysis expert"
+      },
+      "x": [
+        {
+          "ar": "رسّام المشتبه فيهم",
+          "en": "Sketch artist"
+        },
+        {
+          "ar": "ظابط مرور",
+          "en": "Traffic officer"
+        },
+        {
+          "ar": "دكتور نفسي للظباط",
+          "en": "Police psychologist"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-007",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "House (TV series)",
+          "ev": [
+            "Dr. Gregory House",
+            "Hugh Laurie",
+            "Princeton–Plainsboro",
+            "New Jersey"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "House (TV series)",
+          "ev": [
+            "use a cane",
+            "narcotic dependency"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "بحل الألغاز الطبية في مستشفى تعليمي في نيوجيرسي.",
+          "en": "I solve medical puzzles at a teaching hospital in New Jersey."
+        },
+        {
+          "ar": "أسلوبي مع المرضى وحش أوي، وبقول إن الكل بيكدب.",
+          "en": "My bedside manner is awful, and I say everybody lies."
+        },
+        {
+          "ar": "بمشي بعكاز وباخد مسكنات طول الوقت.",
+          "en": "I walk with a cane and take painkillers all the time."
+        },
+        {
+          "ar": "«هيو لوري» بيلعب دوري، واسم المسلسل على اسمي.",
+          "en": "Hugh Laurie plays me, and the show carries my name."
+        }
+      ],
+      "a": {
+        "ar": "دكتور هاوس",
+        "en": "Dr House"
+      },
+      "x": [
+        {
+          "ar": "دكتور شيبرد",
+          "en": "Dr Shepherd"
+        },
+        {
+          "ar": "دكتور ستريندج",
+          "en": "Dr Strange"
+        },
+        {
+          "ar": "دكتور واتسون",
+          "en": "Dr Watson"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-008",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Vampire Diaries",
+          "ev": [
+            "Stefan",
+            "Damon",
+            "Salvatore"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في The Vampire Diaries، الأخين مصاصين الدماء «ستيفان» و«ديمون» من عيلة إيه؟",
+        "en": "In The Vampire Diaries, what is the family name of the vampire brothers Stefan and Damon?"
+      },
+      "a": {
+        "ar": "سالفاتوري",
+        "en": "Salvatore"
+      },
+      "x": [
+        {
+          "ar": "كالين",
+          "en": "Cullen"
+        },
+        {
+          "ar": "مايكلسون",
+          "en": "Mikaelson"
+        },
+        {
+          "ar": "وينشستر",
+          "en": "Winchester"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-009",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Desperate Housewives",
+          "ev": [
+            "Wisteria Lane",
+            "fictional town of Fairview"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "ستات Desperate Housewives ساكنين في شارع اسمه «___ لين».",
+        "en": "The women of Desperate Housewives live on a street called ___ Lane."
+      },
+      "a": {
+        "ar": "ويستيريا",
+        "en": "Wisteria"
+      },
+      "x": [
+        {
+          "ar": "ماجنوليا",
+          "en": "Magnolia"
+        },
+        {
+          "ar": "مابل",
+          "en": "Maple"
+        },
+        {
+          "ar": "روزوود",
+          "en": "Rosewood"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-010",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Black Mirror",
+          "ev": [
+            "Black Mirror",
+            "anthology series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Black Mirror",
+          "ev": [
+            "technology and media",
+            "contemporary social issues"
+          ]
+        }
+      ],
+      "emoji": "📱🖤🪞",
+      "q": {
+        "ar": "أنهي مسلسل كل حلقة فيه حكاية لوحدها عن الجانب الوحش للتكنولوجيا؟",
+        "en": "Which series tells a new story each episode about the dark side of technology?"
+      },
+      "a": {
+        "ar": "Black Mirror",
+        "en": "Black Mirror"
+      },
+      "x": [
+        {
+          "ar": "Dark",
+          "en": "Dark"
+        },
+        {
+          "ar": "Mr. Robot",
+          "en": "Mr. Robot"
+        },
+        {
+          "ar": "Westworld",
+          "en": "Westworld"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-011",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lupin (French TV series)",
+          "ev": [
+            "Omar Sy",
+            "Arsène Lupin"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثل الفرنسي بطل مسلسل Lupin على Netflix؟",
+        "en": "Which French actor stars in Netflix's Lupin?"
+      },
+      "a": {
+        "ar": "عمر سي",
+        "en": "Omar Sy"
+      },
+      "x": [
+        {
+          "ar": "جان رينو",
+          "en": "Jean Reno"
+        },
+        {
+          "ar": "طاهر رحيم",
+          "en": "Tahar Rahim"
+        },
+        {
+          "ar": "جاد المالح",
+          "en": "Gad Elmaleh"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-012",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Narcos",
+          "ev": [
+            "Pablo Escobar",
+            "Colombia"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أول مواسم مسلسل Narcos بتحكي عن أنهي تاجر مخدرات كولومبي مشهور؟",
+        "en": "The first seasons of Narcos follow which famous Colombian drug lord?"
+      },
+      "a": {
+        "ar": "بابلو إسكوبار",
+        "en": "Pablo Escobar"
+      },
+      "x": [
+        {
+          "ar": "إل تشابو",
+          "en": "El Chapo"
+        },
+        {
+          "ar": "آل كابوني",
+          "en": "Al Capone"
+        },
+        {
+          "ar": "فرانك لوكاس",
+          "en": "Frank Lucas"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-013",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Queen's Gambit (miniseries)",
+          "ev": [
+            "The Queen's Gambit",
+            "chess prodigy"
+          ]
+        }
+      ],
+      "emoji": "👧♟️👑",
+      "q": {
+        "ar": "أنهي مسلسل ده؟",
+        "en": "Which series is this?"
+      },
+      "a": {
+        "ar": "The Queen's Gambit",
+        "en": "The Queen's Gambit"
+      },
+      "x": [
+        {
+          "ar": "The Crown",
+          "en": "The Crown"
+        },
+        {
+          "ar": "Bridgerton",
+          "en": "Bridgerton"
+        },
+        {
+          "ar": "Reign",
+          "en": "Reign"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-014",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Modern Family",
+          "ev": [
+            "Modern Family",
+            "mockumentary sitcom"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مسلسل Modern Family متصوّر بشكل الفيلم الوثائقي، والشخصيات بتكلّم الكاميرا.",
+        "en": "Modern Family is shot mockumentary style, with characters talking to the camera."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-4-015",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Brooklyn Nine-Nine",
+          "ev": [
+            "Jake Peralta",
+            "Andy Samberg"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين بيلعب دور المحقق «جيك بيرالتا» في Brooklyn Nine-Nine؟",
+        "en": "Who plays detective Jake Peralta in Brooklyn Nine-Nine?"
+      },
+      "a": {
+        "ar": "آندي سامبرج",
+        "en": "Andy Samberg"
+      },
+      "x": [
+        {
+          "ar": "آدم ساندلر",
+          "en": "Adam Sandler"
+        },
+        {
+          "ar": "جونا هيل",
+          "en": "Jonah Hill"
+        },
+        {
+          "ar": "سيث روجن",
+          "en": "Seth Rogen"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-016",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Fresh Prince of Bel-Air",
+          "ev": [
+            "stars Will Smith",
+            "Fresh Prince"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين بطل المسلسل الكوميدي The Fresh Prince of Bel-Air؟",
+        "en": "Who is the star of the sitcom The Fresh Prince of Bel-Air?"
+      },
+      "a": {
+        "ar": "ويل سميث",
+        "en": "Will Smith"
+      },
+      "x": [
+        {
+          "ar": "إيدي ميرفي",
+          "en": "Eddie Murphy"
+        },
+        {
+          "ar": "مارتن لورانس",
+          "en": "Martin Lawrence"
+        },
+        {
+          "ar": "كريس روك",
+          "en": "Chris Rock"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-017",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Courage the Cowardly Dog",
+          "ev": [
+            "Courage",
+            "Muriel and Eustace",
+            "middle of nowhere"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Courage the Cowardly Dog",
+          "ev": [
+            "refers to him as",
+            "stupid dog"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "عايش في بيت ريفي في مكان اسمه «Nowhere».",
+          "en": "I live in a farmhouse in a place called Nowhere."
+        },
+        {
+          "ar": "صاحبتي ست عجوزة طيبة اسمها «ميوريل».",
+          "en": "My owner is a kind old lady called Muriel."
+        },
+        {
+          "ar": "«يوستاس» دايماً بيقول عليّ كلب غبي.",
+          "en": "Eustace keeps calling me a stupid dog."
+        },
+        {
+          "ar": "أنا كلب صغير بخاف من كل حاجة.",
+          "en": "I am a small dog who is scared of everything."
+        }
+      ],
+      "a": {
+        "ar": "Courage الكلب الجبان",
+        "en": "Courage the Cowardly Dog"
+      },
+      "x": [
+        {
+          "ar": "سكوبي دو",
+          "en": "Scooby-Doo"
+        },
+        {
+          "ar": "سنوبي",
+          "en": "Snoopy"
+        },
+        {
+          "ar": "بلوتو",
+          "en": "Pluto"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-018",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dexter's Laboratory",
+          "ev": [
+            "Dee Dee",
+            "sister"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في كرتون «معمل ديكستر»، مين اللي دايماً بتدخل المعمل وتبوّظ الدنيا؟",
+        "en": "In Dexter's Laboratory, who keeps barging into the lab and wrecking things?"
+      },
+      "a": {
+        "ar": "أخته دي دي",
+        "en": "His sister Dee Dee"
+      },
+      "x": [
+        {
+          "ar": "أمه",
+          "en": "His mum"
+        },
+        {
+          "ar": "جارته ماندي",
+          "en": "His neighbour Mandy"
+        },
+        {
+          "ar": "قطته",
+          "en": "His cat"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-019",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Powerpuff Girls",
+          "ev": [
+            "Blossom",
+            "Bubbles",
+            "Buttercup"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Velma Dinkley",
+          "ev": [
+            "Velma",
+            "Scooby-Doo"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش من فتيات القوة The Powerpuff Girls؟",
+        "en": "Which of these is not one of The Powerpuff Girls?"
+      },
+      "a": {
+        "ar": "فيلما",
+        "en": "Velma"
+      },
+      "x": [
+        {
+          "ar": "Blossom",
+          "en": "Blossom"
+        },
+        {
+          "ar": "Bubbles",
+          "en": "Bubbles"
+        },
+        {
+          "ar": "Buttercup",
+          "en": "Buttercup"
+        }
+      ],
+      "why": {
+        "ar": "«فيلما» من كرتون «سكوبي دو»؛ التلاتة التانيين فتيات القوة.",
+        "en": "Velma is from Scooby-Doo; the other three are the Powerpuff Girls."
+      }
+    },
+    {
+      "id": "w-tv-4-020",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ben 10",
+          "ev": [
+            "Omnitrix",
+            "shaped like a wristwatch",
+            "wristwatch"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«بن تن» بيتحوّل لكائنات فضائية بإيه؟",
+        "en": "What does Ben 10 use to turn into aliens?"
+      },
+      "a": {
+        "ar": "جهاز على شكل ساعة إيد",
+        "en": "A wristwatch-like device"
+      },
+      "x": [
+        {
+          "ar": "خاتم",
+          "en": "A ring"
+        },
+        {
+          "ar": "سيف",
+          "en": "A sword"
+        },
+        {
+          "ar": "نضارة",
+          "en": "A pair of glasses"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-021",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UFO Robot Grendizer",
+          "ev": [
+            "Duke Fleed",
+            "steal the Grendizer"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الأمير الفضائي اللي بيسوق «جرندايزر»؟",
+        "en": "Which alien prince pilots Grendizer?"
+      },
+      "a": {
+        "ar": "دوق فليد",
+        "en": "Duke Fleed"
+      },
+      "x": [
+        {
+          "ar": "كوجي كابوتو",
+          "en": "Koji Kabuto"
+        },
+        {
+          "ar": "الكابتن هارلوك",
+          "en": "Captain Harlock"
+        },
+        {
+          "ar": "أمورو راي",
+          "en": "Amuro Ray"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-022",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Case Closed",
+          "ev": [
+            "Shinichi Kudo",
+            "Conan Edogawa"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "المحقق «كونان» هو في الحقيقة شاب اتصغّر. إيه اسمه الأصلي في النسخة اليابانية؟",
+        "en": "Detective Conan is really a teenager who was shrunk. What is his original Japanese name?"
+      },
+      "a": {
+        "ar": "شينتشي كودو",
+        "en": "Shinichi Kudo"
+      },
+      "x": [
+        {
+          "ar": "كوجورو موري",
+          "en": "Kogoro Mouri"
+        },
+        {
+          "ar": "هيجي هاتوري",
+          "en": "Heiji Hattori"
+        },
+        {
+          "ar": "لايت ياغامي",
+          "en": "Light Yagami"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-023",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Slam Dunk (manga)",
+          "ev": [
+            "Slam Dunk",
+            "basketball team"
+          ]
+        }
+      ],
+      "emoji": "🧑‍🦰🏀🏫",
+      "q": {
+        "ar": "أنهي أنمي ده؟",
+        "en": "Which anime is this?"
+      },
+      "a": {
+        "ar": "Slam Dunk",
+        "en": "Slam Dunk"
+      },
+      "x": [
+        {
+          "ar": "Captain Tsubasa",
+          "en": "Captain Tsubasa"
+        },
+        {
+          "ar": "Haikyu!!",
+          "en": "Haikyu!!"
+        },
+        {
+          "ar": "Hajime no Ippo",
+          "en": "Hajime no Ippo"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-024",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hunter × Hunter",
+          "ev": [
+            "Gon Freecss",
+            "father",
+            "Hunter"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Hunter × Hunter، «جون» عايز يبقى «هنتر» عشان يدوّر على مين؟",
+        "en": "In Hunter × Hunter, Gon wants to become a Hunter to find whom?"
+      },
+      "a": {
+        "ar": "أبوه",
+        "en": "His father"
+      },
+      "x": [
+        {
+          "ar": "أمه",
+          "en": "His mother"
+        },
+        {
+          "ar": "أخته",
+          "en": "His sister"
+        },
+        {
+          "ar": "معلّمه",
+          "en": "His teacher"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-025",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "My Hero Academia",
+          "ev": [
+            "Izuku Midoriya",
+            "born without",
+            "Quirk"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في My Hero Academia، البطل «ميدوريا» اتولد من غير أي قوة خارقة.",
+        "en": "In My Hero Academia, the hero Midoriya was born without any superpower."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-4-026",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "One-Punch Man",
+          "ev": [
+            "Saitama",
+            "single punch"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "كمّل اسم الأنمي: «One ___ Man»، وبطله «سايتاما» بيكسب بضربة واحدة.",
+        "en": "Complete the anime title \"One ___ Man\", whose hero Saitama wins with a single hit."
+      },
+      "a": {
+        "ar": "Punch",
+        "en": "Punch"
+      },
+      "x": [
+        {
+          "ar": "Kick",
+          "en": "Kick"
+        },
+        {
+          "ar": "Shot",
+          "en": "Shot"
+        },
+        {
+          "ar": "Slap",
+          "en": "Slap"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-027",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fullmetal Alchemist",
+          "ev": [
+            "Alphonse's soul",
+            "suit of armor"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Fullmetal Alchemist، روح «ألفونس» أخو البطل متثبّتة في إيه؟",
+        "en": "In Fullmetal Alchemist, the soul of the hero's brother Alphonse is bound to what?"
+      },
+      "a": {
+        "ar": "درع حديد",
+        "en": "A suit of armor"
+      },
+      "x": [
+        {
+          "ar": "دمية قطن",
+          "en": "A cloth doll"
+        },
+        {
+          "ar": "تمثال حجر",
+          "en": "A stone statue"
+        },
+        {
+          "ar": "سيف",
+          "en": "A sword"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-028",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Usagi Tsukino",
+          "ev": [
+            "Sailor Moon",
+            "Luna",
+            "cat"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "أنا بنت مدرسة بتعيّط بسرعة وبتحب النوم والأكل.",
+          "en": "I am a schoolgirl who cries easily and loves sleeping and eating."
+        },
+        {
+          "ar": "قطة سودة بتتكلم اسمها «لونا» غيّرت حياتي.",
+          "en": "A talking black cat called Luna changed my life."
+        },
+        {
+          "ar": "بحارب الأشرار وأنا لابسة زي البحارة.",
+          "en": "I fight villains in a sailor uniform."
+        },
+        {
+          "ar": "اسمي الحركي مرتبط بالقمر.",
+          "en": "My heroine name is tied to the Moon."
+        }
+      ],
+      "a": {
+        "ar": "سيلور مون",
+        "en": "Sailor Moon"
+      },
+      "x": [
+        {
+          "ar": "ساكورا",
+          "en": "Sakura"
+        },
+        {
+          "ar": "هايدي",
+          "en": "Heidi"
+        },
+        {
+          "ar": "سالي",
+          "en": "Sally"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-029",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Phineas and Ferb",
+          "ev": [
+            "104 days",
+            "summer vacation"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أغنية بداية Phineas and Ferb بتقول إن أجازة الصيف كام يوم؟",
+        "en": "According to the Phineas and Ferb theme song, how many days long is summer vacation?"
+      },
+      "a": 104,
+      "unit": {
+        "ar": "يوم",
+        "en": "days"
+      }
+    },
+    {
+      "id": "w-tv-4-030",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Perry the Platypus",
+          "ev": [
+            "secret agent",
+            "platypus"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Phineas and Ferb، الحيوان الأليف «بيري» اللي بيشتغل عميل سري يبقى إيه؟",
+        "en": "In Phineas and Ferb, the pet Perry, a secret agent, is what animal?"
+      },
+      "a": {
+        "ar": "خُلد الماء (البلاتيبوس)",
+        "en": "A platypus"
+      },
+      "x": [
+        {
+          "ar": "قندس",
+          "en": "A beaver"
+        },
+        {
+          "ar": "بطة",
+          "en": "A duck"
+        },
+        {
+          "ar": "قنفذ",
+          "en": "A hedgehog"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-031",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gravity Falls",
+          "ev": [
+            "Dipper",
+            "Mabel",
+            "twin"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Gravity Falls، البطلين «ديبر» و«مايبل» يقربوا لبعض إيه؟",
+        "en": "In Gravity Falls, how are Dipper and Mabel related?"
+      },
+      "a": {
+        "ar": "توأم",
+        "en": "They are twins"
+      },
+      "x": [
+        {
+          "ar": "ولاد عم",
+          "en": "They are cousins"
+        },
+        {
+          "ar": "صحاب من المدرسة",
+          "en": "School friends"
+        },
+        {
+          "ar": "جيران",
+          "en": "Neighbours"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-032",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Adventure Time",
+          "ev": [
+            "Finn",
+            "Jake",
+            "dog"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في Adventure Time، «جيك» صاحب «فين» وأخوه بالتبني يبقى إيه؟",
+        "en": "In Adventure Time, what is Jake, Finn's best friend and adoptive brother?"
+      },
+      "a": {
+        "ar": "كلب",
+        "en": "A dog"
+      },
+      "x": [
+        {
+          "ar": "قط",
+          "en": "A cat"
+        },
+        {
+          "ar": "دب",
+          "en": "A bear"
+        },
+        {
+          "ar": "قرد",
+          "en": "A monkey"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-033",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "who",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shaun the Sheep",
+          "ev": [
+            "sheep",
+            "flock",
+            "farm"
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "ar": "ظهرت أول مرة في فيلم لـ«والاس وجروميت».",
+          "en": "I first appeared in a Wallace and Gromit film."
+        },
+        {
+          "ar": "مسلسلي من غير كلام خالص.",
+          "en": "My series has no spoken words."
+        },
+        {
+          "ar": "بقود القطيع في المزرعة في مقالب من ورا الفلاح.",
+          "en": "I lead the flock into mischief behind the farmer's back."
+        },
+        {
+          "ar": "أنا خروف، والمسلسل على اسمي.",
+          "en": "I am a sheep, and the series carries my name."
+        }
+      ],
+      "a": {
+        "ar": "الخروف شون",
+        "en": "Shaun the Sheep"
+      },
+      "x": [
+        {
+          "ar": "جروميت",
+          "en": "Gromit"
+        },
+        {
+          "ar": "تيمي",
+          "en": "Timmy"
+        },
+        {
+          "ar": "بيتزر",
+          "en": "Bitzer"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-034",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mr. Bean",
+          "ev": [
+            "Teddy",
+            "teddy bear"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين أقرب صاحب لـ«مستر بين»؟",
+        "en": "Who is Mr. Bean's closest companion?"
+      },
+      "a": {
+        "ar": "دبدوبه «تيدي»",
+        "en": "His teddy bear, Teddy"
+      },
+      "x": [
+        {
+          "ar": "كلبه «بيلي»",
+          "en": "His dog Billy"
+        },
+        {
+          "ar": "سمكته «جولدي»",
+          "en": "His fish Goldie"
+        },
+        {
+          "ar": "قطه «سكرابر»",
+          "en": "His cat Scrapper"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-035",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mr. Bean",
+          "ev": [
+            "Mini",
+            "Reliant"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "عربيته ميني صغيرة.",
+        "en": "He drives a Mini."
+      },
+      "q": {
+        "ar": "عربية «مستر بين» المشهورة فولكس فاجن بيتل صفرا.",
+        "en": "Mr. Bean's famous car is a yellow Volkswagen Beetle."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-4-036",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Masha and the Bear",
+          "ev": [
+            "Masha and the Bear",
+            "animated television series"
+          ]
+        }
+      ],
+      "emoji": "👧🐻",
+      "q": {
+        "ar": "الإيموجي دي بتقول أنهي كرتون؟",
+        "en": "Which cartoon do these emoji spell out?"
+      },
+      "a": {
+        "ar": "ماشا والدب",
+        "en": "Masha and the Bear"
+      },
+      "x": [
+        {
+          "ar": "ويني الدبدوب",
+          "en": "Winnie the Pooh"
+        },
+        {
+          "ar": "الدببة التلاتة",
+          "en": "We Bare Bears"
+        },
+        {
+          "ar": "يوجي بير",
+          "en": "Yogi Bear"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-037",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Peppa Pig",
+          "ev": [
+            "brother, George",
+            "two year old"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أخو «بيبا بيج» الصغير اسمه إيه؟",
+        "en": "What is the name of Peppa Pig's little brother?"
+      },
+      "a": {
+        "ar": "جورج",
+        "en": "George"
+      },
+      "x": [
+        {
+          "ar": "تشارلي",
+          "en": "Charlie"
+        },
+        {
+          "ar": "تيدي",
+          "en": "Teddy"
+        },
+        {
+          "ar": "أوليفر",
+          "en": "Oliver"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-038",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "fill",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Popeye",
+          "ev": [
+            "superhuman strength",
+            "attributed to spinach"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«باباي» قوته بتزيد أول ما ياكل ___.",
+        "en": "Popeye gets super strong as soon as he eats ___."
+      },
+      "a": {
+        "ar": "سبانخ",
+        "en": "Spinach"
+      },
+      "x": [
+        {
+          "ar": "ملوخية",
+          "en": "Molokhia"
+        },
+        {
+          "ar": "جزر",
+          "en": "Carrots"
+        },
+        {
+          "ar": "بروكلي",
+          "en": "Broccoli"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-039",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "The Smurfs",
+          "ev": [
+            "Peyo",
+            "Belgian"
+          ]
+        }
+      ],
+      "note": {
+        "ar": "رسمهم الفنان البلجيكي «بييو».",
+        "en": "They were created by the Belgian artist Peyo."
+      },
+      "q": {
+        "ar": "«السنافر» أصلهم من اليابان.",
+        "en": "The Smurfs originally come from Japan."
+      },
+      "a": false
+    },
+    {
+      "id": "w-tv-4-040",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Wile E. Coyote and the Road Runner",
+          "ev": [
+            "Acme Corporation",
+            "Wile E"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "«الكايوتي» بيشتري معدّاته العجيبة عشان يمسك «رود رنر» من شركة اسمها إيه؟",
+        "en": "Wile E. Coyote orders his gadgets to catch the Road Runner from which company?"
+      },
+      "a": {
+        "ar": "Acme",
+        "en": "Acme"
+      },
+      "x": [
+        {
+          "ar": "Globex",
+          "en": "Globex"
+        },
+        {
+          "ar": "Stark Industries",
+          "en": "Stark Industries"
+        },
+        {
+          "ar": "Initech",
+          "en": "Initech"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-041",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Boys Over Flowers (2009 TV series)",
+          "ev": [
+            "Lee Min-ho",
+            "Gu Jun-pyo"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين الممثل الكوري اللي لعب دور «جو جون بيو» في Boys Over Flowers؟",
+        "en": "Which Korean actor played Gu Jun-pyo in Boys Over Flowers?"
+      },
+      "a": {
+        "ar": "لي مين هو",
+        "en": "Lee Min-ho"
+      },
+      "x": [
+        {
+          "ar": "سونج جونج كي",
+          "en": "Song Joong-ki"
+        },
+        {
+          "ar": "هيون بين",
+          "en": "Hyun Bin"
+        },
+        {
+          "ar": "جونج يو",
+          "en": "Gong Yoo"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-042",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Vincenzo (TV series)",
+          "ev": [
+            "organized crime in Italy",
+            "mafia"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "بطل المسلسل الكوري Vincenzo محامي راجع من أنهي بلد بعد ما اشتغل مع المافيا؟",
+        "en": "The hero of the Korean drama Vincenzo is a mafia lawyer who returns from which country?"
+      },
+      "a": {
+        "ar": "إيطاليا",
+        "en": "Italy"
+      },
+      "x": [
+        {
+          "ar": "أمريكا",
+          "en": "The United States"
+        },
+        {
+          "ar": "روسيا",
+          "en": "Russia"
+        },
+        {
+          "ar": "المكسيك",
+          "en": "Mexico"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-043",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Extraordinary Attorney Woo",
+          "ev": [
+            "autism",
+            "whales"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "المحامية «وو يونج وو» في Extraordinary Attorney Woo بتعشق أنهي حيوان؟",
+        "en": "In Extraordinary Attorney Woo, the lawyer Woo Young-woo is obsessed with which animal?"
+      },
+      "a": {
+        "ar": "الحيتان",
+        "en": "Whales"
+      },
+      "x": [
+        {
+          "ar": "القطط",
+          "en": "Cats"
+        },
+        {
+          "ar": "البطاريق",
+          "en": "Penguins"
+        },
+        {
+          "ar": "الخيول",
+          "en": "Horses"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-044",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "tf",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kara Sevda",
+          "ev": [
+            "International Emmy",
+            "telenovela"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "المسلسل التركي «حب أعمى» (Kara Sevda) كسب جايزة «إيمي» الدولية.",
+        "en": "The Turkish series Endless Love (Kara Sevda) won an International Emmy."
+      },
+      "a": true
+    },
+    {
+      "id": "w-tv-4-045",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Çukur",
+          "ev": [
+            "Çukur",
+            "The Pit"
+          ]
+        }
+      ],
+      "emoji": "🕳️👨‍👦‍👦🔫",
+      "q": {
+        "ar": "أنهي مسلسل تركي اسمه معناه «الحفرة»؟",
+        "en": "Which Turkish series has a title meaning \"The Pit\"?"
+      },
+      "a": {
+        "ar": "Çukur",
+        "en": "Çukur"
+      },
+      "x": [
+        {
+          "ar": "Ezel",
+          "en": "Ezel"
+        },
+        {
+          "ar": "İçerde",
+          "en": "İçerde"
+        },
+        {
+          "ar": "وادي الذئاب",
+          "en": "Kurtlar Vadisi"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-047",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fatmagül'ün Suçu Ne?",
+          "ev": [
+            "Fatmagül Ketenci",
+            "Beren Saat"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين بطلة المسلسل التركي «فاطمة» (Fatmagül'ün Suçu Ne?)؟",
+        "en": "Who stars in the title role of the Turkish series Fatmagül?"
+      },
+      "a": {
+        "ar": "بيرين سات",
+        "en": "Beren Saat"
+      },
+      "x": [
+        {
+          "ar": "توبا بويوكستون",
+          "en": "Tuba Büyüküstün"
+        },
+        {
+          "ar": "هازال كايا",
+          "en": "Hazal Kaya"
+        },
+        {
+          "ar": "فهرية أفجين",
+          "en": "Fahriye Evcen"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-048",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "mc",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Susan Boyle",
+          "ev": [
+            "Susan Boyle",
+            "Britain's Got Talent"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Susan Boyle",
+          "ev": [
+            "I Dreamed a Dream",
+            "Boyle"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "أنهي متسابقة أبهرت العالم في Britain's Got Talent وهي بتغني «I Dreamed a Dream»؟",
+        "en": "Which contestant stunned the world on Britain's Got Talent singing \"I Dreamed a Dream\"?"
+      },
+      "a": {
+        "ar": "سوزان بويل",
+        "en": "Susan Boyle"
+      },
+      "x": [
+        {
+          "ar": "ليونا لويس",
+          "en": "Leona Lewis"
+        },
+        {
+          "ar": "أديل",
+          "en": "Adele"
+        },
+        {
+          "ar": "جيسي جيه",
+          "en": "Jessie J"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-049",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "One Direction",
+          "ev": [
+            "competition show The X Factor",
+            "One Direction"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "One Direction",
+          "ev": [
+            "Niall Horan",
+            "Zayn Malik",
+            "Harry Styles"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Justin Bieber",
+          "ev": [
+            "discovered him on YouTube",
+            "Scooter Braun"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم ما كانش في فرقة One Direction اللي اتكوّنت في The X Factor؟",
+        "en": "Which of these was not in One Direction, the band formed on The X Factor?"
+      },
+      "a": {
+        "ar": "جاستن بيبر",
+        "en": "Justin Bieber"
+      },
+      "x": [
+        {
+          "ar": "هاري ستايلز",
+          "en": "Harry Styles"
+        },
+        {
+          "ar": "زين مالك",
+          "en": "Zayn Malik"
+        },
+        {
+          "ar": "نايل هوران",
+          "en": "Niall Horan"
+        }
+      ],
+      "why": {
+        "ar": "«بيبر» مغني منفرد اتعرف من يوتيوب.",
+        "en": "Bieber is a solo singer who was discovered on YouTube."
+      }
+    },
+    {
+      "id": "w-tv-4-050",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "emoji",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Fear Factor",
+          "ev": [
+            "Fear Factor",
+            "stunt",
+            "dare game show"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Fear Factor",
+          "ev": [
+            "contestants",
+            "drink",
+            "stunt"
+          ]
+        }
+      ],
+      "emoji": "😱🪳🍽️",
+      "q": {
+        "ar": "أنهي برنامج متسابقينه بيعملوا مغامرات مرعبة وياكلوا حاجات مقرفة؟",
+        "en": "Which show has contestants face scary stunts and eat revolting things?"
+      },
+      "a": {
+        "ar": "Fear Factor",
+        "en": "Fear Factor"
+      },
+      "x": [
+        {
+          "ar": "MasterChef",
+          "en": "MasterChef"
+        },
+        {
+          "ar": "Survivor",
+          "en": "Survivor"
+        },
+        {
+          "ar": "The Amazing Race",
+          "en": "The Amazing Race"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-051",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Dexter's Laboratory",
+          "ev": [
+            "April 27, 1996",
+            "seasons aired"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "The Powerpuff Girls",
+          "ev": [
+            "premiered on November 18, 1998",
+            "Cartoon Network"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ben 10",
+          "ev": [
+            "2005",
+            "animated series titled Ben 10"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Gravity Falls",
+          "ev": [
+            "premiered on June 15, 2012",
+            "series"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب الكرتونات دي من الأقدم للأحدث.",
+        "en": "Put these cartoons in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "معمل ديكستر",
+          "en": "Dexter's Laboratory",
+          "v": "1996"
+        },
+        {
+          "ar": "فتيات القوة",
+          "en": "The Powerpuff Girls",
+          "v": "1998"
+        },
+        {
+          "ar": "Ben 10",
+          "en": "Ben 10",
+          "v": "2005"
+        },
+        {
+          "ar": "Gravity Falls",
+          "en": "Gravity Falls",
+          "v": "2012"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-052",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Seinfeld",
+          "ev": [
+            "originally aired on NBC",
+            "July 5, 1989"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Frasier",
+          "ev": [
+            "sitcom",
+            "September 16, 1993"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "How I Met Your Mother",
+          "ev": [
+            "September 19, 2005",
+            "series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Brooklyn Nine-Nine",
+          "ev": [
+            "premiered",
+            "September 17, 2013"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب المسلسلات الكوميدية دي من الأقدم للأحدث.",
+        "en": "Put these sitcoms in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Seinfeld",
+          "en": "Seinfeld",
+          "v": "1989"
+        },
+        {
+          "ar": "Frasier",
+          "en": "Frasier",
+          "v": "1993"
+        },
+        {
+          "ar": "How I Met Your Mother",
+          "en": "How I Met Your Mother",
+          "v": "2005"
+        },
+        {
+          "ar": "Brooklyn Nine-Nine",
+          "en": "Brooklyn Nine-Nine",
+          "v": "2013"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-053",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "UFO Robot Grendizer",
+          "ev": [
+            "first aired on Fuji TV",
+            "October 5, 1975"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Captain Tsubasa",
+          "ev": [
+            "anime television series",
+            "from 1983 to 1986"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Case Closed",
+          "ev": [
+            "premiered on January 8, 1996",
+            "anime"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Death Note",
+          "ev": [
+            "Madhouse",
+            "October 2006"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب الأنمي ده حسب أول عرض للمسلسل، من الأقدم.",
+        "en": "Put these anime series in order of first broadcast, oldest first."
+      },
+      "items": [
+        {
+          "ar": "جرندايزر",
+          "en": "Grendizer",
+          "v": "1975"
+        },
+        {
+          "ar": "كابتن ماجد",
+          "en": "Captain Majid (Captain Tsubasa)",
+          "v": "1983"
+        },
+        {
+          "ar": "المحقق كونان",
+          "en": "Detective Conan",
+          "v": "1996"
+        },
+        {
+          "ar": "Death Note",
+          "en": "Death Note",
+          "v": "2006"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-054",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "order",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Boys Over Flowers (2009 TV series)",
+          "ev": [
+            "is a 2009",
+            "South Korean television series",
+            "Lee Min-ho"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Descendants of the Sun",
+          "ev": [
+            "Descendants of the Sun",
+            "2016 South Korean television series"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Itaewon Class",
+          "ev": [
+            "is a 2020",
+            "Itaewon Class",
+            "Park Seo-joon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Extraordinary Attorney Woo",
+          "ev": [
+            "Extraordinary Attorney Woo",
+            "2022 South Korean television series"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "رتّب المسلسلات الكورية دي من الأقدم للأحدث.",
+        "en": "Put these Korean dramas in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "Boys Over Flowers",
+          "en": "Boys Over Flowers",
+          "v": "2009"
+        },
+        {
+          "ar": "Descendants of the Sun",
+          "en": "Descendants of the Sun",
+          "v": "2016"
+        },
+        {
+          "ar": "Itaewon Class",
+          "en": "Itaewon Class",
+          "v": "2020"
+        },
+        {
+          "ar": "Extraordinary Attorney Woo",
+          "en": "Extraordinary Attorney Woo",
+          "v": "2022"
+        }
+      ]
+    },
+    {
+      "id": "w-tv-4-055",
+      "cat": "w-tv",
+      "d": 3,
+      "type": "num",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "How I Met Your Mother",
+          "ev": [
+            "2030",
+            "Ted Mosby"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "في How I Met Your Mother، «تيد» بيحكي الحكاية لولاده في سنة كام؟",
+        "en": "In How I Met Your Mother, in which year is Ted telling the story to his children?"
+      },
+      "a": 2030
+    },
+    {
+      "id": "w-tv-4-058",
+      "cat": "w-tv",
+      "d": 2,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Looney Tunes",
+          "ev": [
+            "Bugs Bunny",
+            "Daffy Duck",
+            "Porky Pig"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Woody Woodpecker",
+          "ev": [
+            "Walter Lantz",
+            "Universal"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش من شخصيات Looney Tunes؟",
+        "en": "Which of these is not a Looney Tunes character?"
+      },
+      "a": {
+        "ar": "نقار الخشب «وودي»",
+        "en": "Woody Woodpecker"
+      },
+      "x": [
+        {
+          "ar": "باجز باني",
+          "en": "Bugs Bunny"
+        },
+        {
+          "ar": "دافي دك",
+          "en": "Daffy Duck"
+        },
+        {
+          "ar": "بوركي بيج",
+          "en": "Porky Pig"
+        }
+      ],
+      "why": {
+        "ar": "«وودي» من إنتاج «والتر لانتز» مع «يونيفرسال».",
+        "en": "Woody comes from Walter Lantz and Universal."
+      }
+    },
+    {
+      "id": "w-tv-4-059",
+      "cat": "w-tv",
+      "d": 1,
+      "type": "odd",
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Teletubbies",
+          "ev": [
+            "Tinky Winky",
+            "Dipsy",
+            "Po"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Elmo",
+          "ev": [
+            "Elmo",
+            "Sesame Street"
+          ]
+        }
+      ],
+      "q": {
+        "ar": "مين فيهم مش من «التليتابيز»؟",
+        "en": "Which of these is not one of the Teletubbies?"
+      },
+      "a": {
+        "ar": "إلمو",
+        "en": "Elmo"
+      },
+      "x": [
+        {
+          "ar": "تينكي وينكي",
+          "en": "Tinky Winky"
+        },
+        {
+          "ar": "ديبسي",
+          "en": "Dipsy"
+        },
+        {
+          "ar": "بو",
+          "en": "Po"
+        }
+      ],
+      "why": {
+        "ar": "«إلمو» من برنامج Sesame Street.",
+        "en": "Elmo is from Sesame Street."
+      }
+    }
+  ]
+}

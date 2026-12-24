@@ -1,0 +1,1746 @@
+{
+  "pack": "a-tv-4",
+  "about": "Classic Egyptian dramas and plays, children's and family shows, presenters, Syrian and Emirati series, and biography series.",
+  "questions": [
+    {
+      "id": "a-tv-4-001",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في «ليالي الحلمية»، مين العمدة اللي راح القاهرة عشان ياخد بتار أبوه من عيلة البدري؟",
+        "en": "In \"Layali El Helmiya\", which village mayor comes to Cairo to avenge his father on the Badry family?"
+      },
+      "a": {
+        "ar": "سليمان غانم",
+        "en": "Soliman Ghanem"
+      },
+      "x": [
+        {
+          "ar": "سليم البدري",
+          "en": "Selim El Badry"
+        },
+        {
+          "ar": "طه السماحي",
+          "en": "Taha El Samahi"
+        },
+        {
+          "ar": "ناجي السماحي",
+          "en": "Nagy El Samahi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ليالي الحلمية (مسلسل)",
+          "ev": [
+            "العمده سليمان غانم",
+            "للاخذ بثار والده من عايله البدري"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-002",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المخرج اللي عمل مع أسامة أنور عكاشة «ليالي الحلمية»؟",
+        "en": "Which director made \"Layali El Helmiya\" with writer Osama Anwar Okasha?"
+      },
+      "a": {
+        "ar": "إسماعيل عبد الحافظ",
+        "en": "Ismail Abdel Hafez"
+      },
+      "x": [
+        {
+          "ar": "يحيى العلمي",
+          "en": "Yehia El-Alamy"
+        },
+        {
+          "ar": "جمال عبد الحميد",
+          "en": "Gamal Abdel Hamid"
+        },
+        {
+          "ar": "إنعام محمد علي",
+          "en": "Inaam Mohamed Ali"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ليالي الحلمية (مسلسل)",
+          "ev": [
+            "من تاليف اسامه انور عكاشه",
+            "واخراج اسماعيل عبد الحافظ"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "إسماعيل عبد الحافظ",
+          "ev": [
+            "ثنايي لامع مع عكاشه",
+            "ليالي الحلميه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-003",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "سمير غانم وجورج سيدهم وشيرين أبطال أنهي مسرحية؟",
+        "en": "Samir Ghanem, George Sidhom and Sherine star in which play?"
+      },
+      "a": {
+        "ar": "المتزوجون",
+        "en": "El Motazawegoon (The Married Ones)"
+      },
+      "x": [
+        {
+          "ar": "العيال كبرت",
+          "en": "El Eyal Kebret"
+        },
+        {
+          "ar": "سيدتي الجميلة",
+          "en": "Sayedati El Gamila (My Fair Lady)"
+        },
+        {
+          "ar": "ريا وسكينة",
+          "en": "Raya we Sekina"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "المتزوجون (مسرحية)",
+          "ev": [
+            "المتزوجون مسرحيه",
+            "بطوله سمير غانم",
+            "جورج سيدهم و شيرين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-004",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين من دول ماكانش عضو في فرقة «ثلاثي أضواء المسرح»؟",
+        "en": "Which of these was not a member of the comedy trio \"Tholathy Adwaa El Masrah\"?"
+      },
+      "a": {
+        "ar": "عبد المنعم مدبولي",
+        "en": "Abdel Moneim Madbouly"
+      },
+      "x": [
+        {
+          "ar": "سمير غانم",
+          "en": "Samir Ghanem"
+        },
+        {
+          "ar": "جورج سيدهم",
+          "en": "George Sidhom"
+        },
+        {
+          "ar": "الضيف أحمد",
+          "en": "El Deif Ahmed"
+        }
+      ],
+      "why": {
+        "ar": "الفرقة كانت مكوّنة من سمير غانم وجورج سيدهم والضيف أحمد.",
+        "en": "The trio was Samir Ghanem, George Sidhom and El Deif Ahmed."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ثلاثي أضواء المسرح",
+          "ev": [
+            "بعد وفاه الضيف احمد قدم جورج وسمير",
+            "ثلاثي اضواء المسرح"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-005",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم مسرحية فؤاد المهندس: «سك على ___»",
+        "en": "Complete the name of Fouad El-Mohandes's play: \"Sok Ala ___\" (Lock up your ___)"
+      },
+      "a": {
+        "ar": "بناتك",
+        "en": "Banatak (daughters)"
+      },
+      "x": [
+        {
+          "ar": "بيبانك",
+          "en": "Bibanak (doors)"
+        },
+        {
+          "ar": "فلوسك",
+          "en": "Flousak (money)"
+        },
+        {
+          "ar": "أسرارك",
+          "en": "Asrarak (secrets)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "سك على بناتك (مسرحية)",
+          "ev": [
+            "سك علي بناتك مسرحيه مصريه كوميديه",
+            "بطوله فواد المهندس"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-006",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي وقفت قدام فؤاد المهندس في مسرحية «سيدتي الجميلة» في دور النشالة؟",
+        "en": "Who plays the pickpocket opposite Fouad El-Mohandes in the play \"Sayedati El Gamila\"?"
+      },
+      "a": {
+        "ar": "شويكار",
+        "en": "Shwikar"
+      },
+      "x": [
+        {
+          "ar": "سناء جميل",
+          "en": "Sanaa Gamil"
+        },
+        {
+          "ar": "سهير البابلي",
+          "en": "Soheir El-Bably"
+        },
+        {
+          "ar": "شادية",
+          "en": "Shadia"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "سيدتي الجميلة (مسرحية)",
+          "ev": [
+            "فتسرقه نشاله وهي شويكار",
+            "فواد المهندس"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-007",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل اسم مسرحية عادل إمام: «الواد سيد ___»",
+        "en": "Complete the name of Adel Emam's play: \"El Wad Sayed ___\""
+      },
+      "a": {
+        "ar": "الشغال",
+        "en": "El Shaghal (the servant)"
+      },
+      "x": [
+        {
+          "ar": "البواب",
+          "en": "El Bawwab (the doorman)"
+        },
+        {
+          "ar": "السواق",
+          "en": "El Sawwa' (the driver)"
+        },
+        {
+          "ar": "الطباخ",
+          "en": "El Tabbakh (the cook)"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الواد سيد الشغال (مسرحية)",
+          "ev": [
+            "الواد سيد الشغال هي مسرحيه",
+            "عادل امام"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-008",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثل اللي قاد فرقة الشباب في «مسرح مصر»؟",
+        "en": "Which actor headed the troupe of young comedians in \"Masrah Masr\"?"
+      },
+      "a": {
+        "ar": "أشرف عبد الباقي",
+        "en": "Ashraf Abdel Baky"
+      },
+      "x": [
+        {
+          "ar": "محمد صبحي",
+          "en": "Mohamed Sobhi"
+        },
+        {
+          "ar": "هاني رمزي",
+          "en": "Hany Ramzy"
+        },
+        {
+          "ar": "أحمد آدم",
+          "en": "Ahmed Adam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أشرف عبد الباقي",
+          "ev": [
+            "مسرح مصر",
+            "ويعد اشرف عبد الباقي السبب في شهره العديد من النجوم الشباب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-009",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "برنامج «مسرح مصر» كان اسمه في الأول «تياترو مصر».",
+        "en": "The show \"Masrah Masr\" was first called \"Teatro Masr\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "مسرح مصر (برنامج مسرحي)",
+          "ev": [
+            "تحت اسم تياترو مصر",
+            "تغيير الاسم الي مسرح مصر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-010",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثل الكوميدي اللي فضل سنين يقدّم «بوجي وطمطم» في رمضان، وكان صوت «بوجي»؟",
+        "en": "Which comic actor spent years on \"Bogy and Tamtam\" every Ramadan as the voice of Bogy?"
+      },
+      "a": {
+        "ar": "يونس شلبي",
+        "en": "Younes Shalaby"
+      },
+      "x": [
+        {
+          "ar": "سمير غانم",
+          "en": "Samir Ghanem"
+        },
+        {
+          "ar": "محمد هنيدي",
+          "en": "Mohamed Henedy"
+        },
+        {
+          "ar": "سعيد صالح",
+          "en": "Said Saleh"
+        }
+      ],
+      "note": {
+        "ar": "«طمطم» كانت بصوت هالة فاخر.",
+        "en": "Tamtam was voiced by Hala Fakher."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "يونس شلبي",
+          "ev": [
+            "قدم شلبي مسلسل الاطفال بوجي وطمطم",
+            "يونس"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "بوجي وطمطم (مسلسل)",
+          "ev": [
+            "بوجي يونس شلبي",
+            "طمطم هاله فاخر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-012",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في «عالم سمسم»، مين العروسة اللي عندها 4 سنين وبتسأل عن كل حاجة؟",
+        "en": "In \"Alam Simsim\", which puppet is four years old and asks about everything?"
+      },
+      "a": {
+        "ar": "خوخة",
+        "en": "Khokha"
+      },
+      "x": [
+        {
+          "ar": "فلفل",
+          "en": "Felfel"
+        },
+        {
+          "ar": "نمنم",
+          "en": "Nimnim"
+        },
+        {
+          "ar": "طمطم",
+          "en": "Tamtam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "عالم سمسم",
+          "ev": [
+            "خوخه عمرها 4 سنوات",
+            "تطرح الاسيله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-013",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثل اللي اشتهر بشخصية «زكية زكريا» في المقالب؟",
+        "en": "Which actor became famous as the prank character \"Zakeya Zakareya\"?"
+      },
+      "a": {
+        "ar": "إبراهيم نصر",
+        "en": "Ibrahim Nasr"
+      },
+      "x": [
+        {
+          "ar": "محمد نجم",
+          "en": "Mohamed Negm"
+        },
+        {
+          "ar": "يونس شلبي",
+          "en": "Younes Shalaby"
+        },
+        {
+          "ar": "المنتصر بالله",
+          "en": "El Montaser Bellah"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "إبراهيم نصر",
+          "ev": [
+            "ابراهيم نصر",
+            "اشتهر بتقديم شخصيه السيده زكيه زكريا"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-014",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي كان بيقدم برنامج «العلم والإيمان» على التلفزيون المصري؟",
+        "en": "Who presented \"Science and Faith\" (El Elm wel Eman) on Egyptian television?"
+      },
+      "a": {
+        "ar": "مصطفى محمود",
+        "en": "Dr. Mostafa Mahmoud"
+      },
+      "x": [
+        {
+          "ar": "أنيس منصور",
+          "en": "Anis Mansour"
+        },
+        {
+          "ar": "يوسف إدريس",
+          "en": "Youssef Idris"
+        },
+        {
+          "ar": "أحمد زويل",
+          "en": "Ahmed Zewail"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "العلم والإيمان (برنامج)",
+          "ev": [
+            "برنامج العلم والايمان",
+            "قدمه الراحل د مصطفي محمود"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-015",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين مقدمة برنامج «صاحبة السعادة»؟",
+        "en": "Who hosts the talk show \"Sahebat El Saada\"?"
+      },
+      "a": {
+        "ar": "إسعاد يونس",
+        "en": "Isaad Younis"
+      },
+      "x": [
+        {
+          "ar": "منى الشاذلي",
+          "en": "Mona El-Shazly"
+        },
+        {
+          "ar": "لميس الحديدي",
+          "en": "Lamis El Hadidi"
+        },
+        {
+          "ar": "وفاء الكيلاني",
+          "en": "Wafaa El Kilani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "صاحبة السعادة",
+          "ev": [
+            "برنامج تلفزيوني تقدمه اسعاد يونس",
+            "صاحبه السعاده"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-016",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي قدّم النسخة العربية من «من سيربح المليون» على MBC سنة 2000؟",
+        "en": "Who hosted the Arabic \"Who Wants to Be a Millionaire\" on MBC from 2000?"
+      },
+      "a": {
+        "ar": "جورج قرداحي",
+        "en": "George Kordahi"
+      },
+      "x": [
+        {
+          "ar": "طوني خليفة",
+          "en": "Tony Khalife"
+        },
+        {
+          "ar": "نيشان",
+          "en": "Neshan"
+        },
+        {
+          "ar": "طارق علام",
+          "en": "Tarek Allam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "من سيربح المليون؟",
+          "ev": [
+            "وابتدا عرضه في تاريخ 27 نوفمبر 2000",
+            "من تقديم الاعلامي اللبناني جورج قرداحي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-017",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "المسلسل الكرتوني الإماراتي «فريج» بتدور أحداثه في أبوظبي.",
+        "en": "The Emirati cartoon \"Freej\" is set in Abu Dhabi."
+      },
+      "a": false,
+      "note": {
+        "ar": "«فريج» عايشين في دبي.",
+        "en": "The women of \"Freej\" live in Dubai."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "فريج",
+          "ev": [
+            "اربع مواطنات مسنات",
+            "في مدينه دبي العصريه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-018",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "أول ما اتعرفت كان بشخصية «كارلوس» عازف الجيتار.",
+          "en": "I first became known as Carlos, a guitar player."
+        },
+        {
+          "ar": "اتولدت في دمشق سنة 1934.",
+          "en": "I was born in Damascus in 1934."
+        },
+        {
+          "ar": "اتعينت سفير لليونيسف للطفولة.",
+          "en": "I was made a UNICEF ambassador for children."
+        },
+        {
+          "ar": "الناس عرفتني باسم «غوّار الطوشة».",
+          "en": "People know me as Ghawwar El-Tosheh."
+        }
+      ],
+      "a": {
+        "ar": "دريد لحام",
+        "en": "Duraid Lahham"
+      },
+      "x": [
+        {
+          "ar": "ياسر العظمة",
+          "en": "Yasser Al-Azma"
+        },
+        {
+          "ar": "رفيق سبيعي",
+          "en": "Rafiq Sbeiei"
+        },
+        {
+          "ar": "نهاد قلعي",
+          "en": "Nihad Qali"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "دريد لحام",
+          "ev": [
+            "دريد لحام ولد 9 فبراير 1934",
+            "دمشق القديمه"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "دريد لحام",
+          "ev": [
+            "بشخصيه كارلوس",
+            "شخصيه غوار الطوشه"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "دريد لحام",
+          "ev": [
+            "سفير يونيسف",
+            "للطفوله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-019",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي مسلسل كوميدي سوري بتدور أحداثه في قرية فقيرة اسمها «أم الطنافس الفوقا»؟",
+        "en": "Which Syrian comedy is set in a poor village called Um El-Tanafes El-Fouqa?"
+      },
+      "a": {
+        "ar": "ضيعة ضايعة",
+        "en": "Day'a Day'a"
+      },
+      "x": [
+        {
+          "ar": "مرايا",
+          "en": "Maraya"
+        },
+        {
+          "ar": "صح النوم",
+          "en": "Sah El-Nom"
+        },
+        {
+          "ar": "باب الحارة",
+          "en": "Bab Al-Hara"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ضيعة ضايعة (مسلسل)",
+          "ev": [
+            "ضيعه ضايعه مسلسل سوري",
+            "قريه بسيطه وفقيره اسمها ام الطنافس الفوقا"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-020",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: مسلسل «الزير سالم» بيحكي عن حرب ___.",
+        "en": "Complete: the series \"Al-Zeer Salem\" tells the story of the War of ___."
+      },
+      "a": {
+        "ar": "البسوس",
+        "en": "al-Basus"
+      },
+      "x": [
+        {
+          "ar": "داحس والغبراء",
+          "en": "Dahis and al-Ghabra"
+        },
+        {
+          "ar": "الفِجار",
+          "en": "Fijar"
+        },
+        {
+          "ar": "ذي قار",
+          "en": "Dhi Qar"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الزير سالم (مسلسل)",
+          "ev": [
+            "الزير سالم",
+            "واحداث حرب البسوس"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-021",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي قام بدور البطولة في مسلسل «الزير سالم»؟",
+        "en": "Who played the title role in the series \"Al-Zeer Salem\"?"
+      },
+      "a": {
+        "ar": "سلوم حداد",
+        "en": "Salloum Haddad"
+      },
+      "x": [
+        {
+          "ar": "جمال سليمان",
+          "en": "Jamal Suliman"
+        },
+        {
+          "ar": "تيم حسن",
+          "en": "Taim Hassan"
+        },
+        {
+          "ar": "أيمن زيدان",
+          "en": "Ayman Zeidan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الزير سالم (مسلسل)",
+          "ev": [
+            "وقام بدور الزير سالم الفنان سلوم حداد",
+            "ممدوح عدوان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-022",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين النجم السوري صاحب فكرة وبطل سلسلة «مرايا» الساخرة؟",
+        "en": "Which Syrian star created and led the satirical series \"Maraya\" (Mirrors)?"
+      },
+      "a": {
+        "ar": "ياسر العظمة",
+        "en": "Yasser Al-Azma"
+      },
+      "x": [
+        {
+          "ar": "دريد لحام",
+          "en": "Duraid Lahham"
+        },
+        {
+          "ar": "أيمن زيدان",
+          "en": "Ayman Zeidan"
+        },
+        {
+          "ar": "باسم ياخور",
+          "en": "Bassem Yakhour"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "مرايا (مسلسل)",
+          "ev": [
+            "ارتبط مرايا باسم الفنان ياسر العظمه",
+            "ومودي ادوار البطوله"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-023",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "مسلسل «النهاية» ليوسف الشريف بتدور أحداثه في سنة كام؟",
+        "en": "In which year is Youssef El Sherif's series \"El Nehaya\" (The End) set?"
+      },
+      "a": 2120,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "النهاية (مسلسل)",
+          "ev": [
+            "من بطوله يوسف الشريف",
+            "المهندس زين في العام 2120"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-024",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل «نيللي وشريهان» (2016) بطولة نيللي وشريهان نفسهم.",
+        "en": "The 2016 series \"Nelly we Sherihan\" stars Nelly and Sherihan themselves."
+      },
+      "a": false,
+      "note": {
+        "ar": "البطولة للأختين دنيا وإيمي سمير غانم.",
+        "en": "It stars the sisters Donia and Amy Samir Ghanem."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "نيللي وشريهان (مسلسل)",
+          "ev": [
+            "دنيا سمير غانم دور فتاه تدعي نيللي",
+            "ايمي سمير غانم"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-025",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مسلسل «زيزينيا» ليحيى الفخراني بتدور أحداثه في أنهي مدينة؟",
+        "en": "Yehia El-Fakharany's series \"Zizinia\" is set in which city?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
+      "x": [
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "الإسماعيلية",
+          "en": "Ismailia"
+        },
+        {
+          "ar": "السويس",
+          "en": "Suez"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "زيزينيا (مسلسل)",
+          "ev": [
+            "في الاسكندريه في اربعينيات",
+            "بشر عامر عبد الظاهر"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-026",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "في «زيزينيا»، «بشر عامر عبد الظاهر» أمه يونانية.",
+        "en": "In \"Zizinia\", Beshr Amer Abdel Zaher has a Greek mother."
+      },
+      "a": false,
+      "note": {
+        "ar": "أمه إيطالية وأبوه مصري.",
+        "en": "His mother is Italian and his father Egyptian."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "زيزينيا (مسلسل)",
+          "ev": [
+            "بشر عامر عبد الظاهر",
+            "من ام ايطاليا ايطاليه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-027",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مسلسل «دهشة» ليحيى الفخراني مأخوذ عن مسرحية «هاملت» لشكسبير.",
+        "en": "Yehia El-Fakharany's series \"Dahsha\" is based on Shakespeare's \"Hamlet\"."
+      },
+      "a": false,
+      "note": {
+        "ar": "مأخوذ عن «الملك لير».",
+        "en": "It is based on \"King Lear\"."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "دهشة (مسلسل)",
+          "ev": [
+            "ماخوذ عن مسرحيه ل وليم شكسبير",
+            "بعنوان الملك لير"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-028",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "في مسلسل «ونوس»، الشخصية اللي بيلعبها يحيى الفخراني هي الشيطان.",
+        "en": "In the series \"Wanoos\", Yehia El-Fakharany's character is the Devil."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "ونوس (مسلسل)",
+          "ev": [
+            "ثم ياتي الشيطان الي اسرته",
+            "وهو ونوس"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-029",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطلة مسلسل «الوتد» في دور «فاطمة تعلبة»؟",
+        "en": "Who played Fatma Taalaba in the series \"El Watad\"?"
+      },
+      "a": {
+        "ar": "هدى سلطان",
+        "en": "Hoda Sultan"
+      },
+      "x": [
+        {
+          "ar": "أمينة رزق",
+          "en": "Amina Rizk"
+        },
+        {
+          "ar": "كريمة مختار",
+          "en": "Karima Mokhtar"
+        },
+        {
+          "ar": "سميحة أيوب",
+          "en": "Samiha Ayoub"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الوتد (مسلسل)",
+          "ev": [
+            "عايله فاطمه تعلبه هدي سلطان",
+            "احداث المسلسل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-030",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثلة اللي شاركت عادل إمام بطولة مسلسل «صاحب السعادة»؟",
+        "en": "Which actress starred opposite Adel Emam in the series \"Saheb El Saada\"?"
+      },
+      "a": {
+        "ar": "لبلبة",
+        "en": "Lebleba"
+      },
+      "x": [
+        {
+          "ar": "يسرا",
+          "en": "Yousra"
+        },
+        {
+          "ar": "إلهام شاهين",
+          "en": "Elham Shahin"
+        },
+        {
+          "ar": "ميرفت أمين",
+          "en": "Mervat Amin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "صاحب السعادة (مسلسل)",
+          "ev": [
+            "من بطوله عادل امام و لبلبه",
+            "صاحب السعاده"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-031",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في السيت كوم «تامر وشوقية»، مين اللي عملت دور «شوقية»؟",
+        "en": "In the sitcom \"Tamer we Shawkeya\", who played Shawkeya?"
+      },
+      "a": {
+        "ar": "مي كساب",
+        "en": "Mai Kassab"
+      },
+      "x": [
+        {
+          "ar": "إنجي وجدان",
+          "en": "Engy Wegdan"
+        },
+        {
+          "ar": "دنيا سمير غانم",
+          "en": "Donia Samir Ghanem"
+        },
+        {
+          "ar": "ياسمين عبد العزيز",
+          "en": "Yasmine Abdulaziz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "مي كساب",
+          "ev": [
+            "حصلت علي البطوله المطلقه في مسلسل تامر وشوقيه",
+            "مي كساب"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-032",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي شارك سوسن بدر بطولة مسلسل «أبو العروسة»؟",
+        "en": "Who stars opposite Sawsan Badr in the series \"Abu El Arousa\" (Father of the Bride)?"
+      },
+      "a": {
+        "ar": "سيد رجب",
+        "en": "Sayed Ragab"
+      },
+      "x": [
+        {
+          "ar": "بيومي فؤاد",
+          "en": "Bayoumi Fouad"
+        },
+        {
+          "ar": "صلاح عبد الله",
+          "en": "Salah Abdallah"
+        },
+        {
+          "ar": "لطفي لبيب",
+          "en": "Lotfy Labib"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أبو العروسة (مسلسل)",
+          "ev": [
+            "من بطوله سيد رجب",
+            "ابو العروسه"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-033",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي شارك هشام ماجد بطولة مسلسل «اللعبة»؟",
+        "en": "Who stars with Hesham Maged in the series \"El Lo'ba\" (The Game)?"
+      },
+      "a": {
+        "ar": "شيكو",
+        "en": "Chico"
+      },
+      "x": [
+        {
+          "ar": "أحمد فهمي",
+          "en": "Ahmed Fahmy"
+        },
+        {
+          "ar": "أكرم حسني",
+          "en": "Akram Hosny"
+        },
+        {
+          "ar": "محمد سلام",
+          "en": "Mohamed Sallam"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "اللعبة (مسلسل)",
+          "ev": [
+            "اللعبه مسلسل مصري من بطوله شيكو و هشام ماجد",
+            "ومن اخراج معتز التوني"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-034",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المذيع اللي اشتهر ببرنامج «كلام من دهب»؟",
+        "en": "Which presenter became famous for the show \"Kalam men Dahab\" (Words of Gold)?"
+      },
+      "a": {
+        "ar": "طارق علام",
+        "en": "Tarek Allam"
+      },
+      "x": [
+        {
+          "ar": "طارق حبيب",
+          "en": "Tarek Habib"
+        },
+        {
+          "ar": "شريف مدكور",
+          "en": "Sherif Madkour"
+        },
+        {
+          "ar": "سمير صبري",
+          "en": "Samir Sabry"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "طارق علام",
+          "ev": [
+            "واشتهر من خلال برنامجه كلام من ذهب",
+            "طارق علام"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-035",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المذيعة «ماما نجوى» كانت بتظهر مع أنهي عروسة شهيرة؟",
+        "en": "The presenter \"Mama Nagwa\" appeared with which famous puppet?"
+      },
+      "a": {
+        "ar": "بقلظ",
+        "en": "Boqloz"
+      },
+      "x": [
+        {
+          "ar": "أبلة فاهيتا",
+          "en": "Abla Fahita"
+        },
+        {
+          "ar": "فرافيرو",
+          "en": "Farafiro"
+        },
+        {
+          "ar": "شجيع السيما",
+          "en": "Shagee El Sima"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "نجوى إبراهيم",
+          "ev": [
+            "اللذان قدمتهما مع بقلظ",
+            "باسم ماما نجوي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-036",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: في كارتون «بكار»، العنزة اللي دايمًا معاه اسمها ___.",
+        "en": "Complete: in the cartoon \"Bakkar\", the boy's goat is called ___."
+      },
+      "a": {
+        "ar": "رشيدة",
+        "en": "Rashida"
+      },
+      "x": [
+        {
+          "ar": "سنية",
+          "en": "Saneya"
+        },
+        {
+          "ar": "مشمشة",
+          "en": "Meshmesha"
+        },
+        {
+          "ar": "نعيمة",
+          "en": "Naeema"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "بكار (مسلسل)",
+          "ev": [
+            "ومع عنزته رشيده",
+            "بكار هو طفل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-037",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: في «الكبير أوي»، الكبير عمدة قرية ___.",
+        "en": "Complete: in \"El Kabeer Awy\", El Kabeer is the mayor of the village of ___."
+      },
+      "a": {
+        "ar": "المزاريطة",
+        "en": "El Mazareeta"
+      },
+      "x": [
+        {
+          "ar": "ميت أبو غانم",
+          "en": "Mit Abu Ghanem"
+        },
+        {
+          "ar": "كفر دلهاب",
+          "en": "Kafr Delhab"
+        },
+        {
+          "ar": "ميت بدر حلاوة",
+          "en": "Mit Badr Halawa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الكبير أوي (مسلسل)",
+          "ev": [
+            "عمده قريه المزاريطه",
+            "ثلاثه توام"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-038",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطلة مسلسل «عايزة أتجوز» (2010)؟",
+        "en": "Who stars in the 2010 series \"Ayza Atgawez\" (I Want to Get Married)?"
+      },
+      "a": {
+        "ar": "هند صبري",
+        "en": "Hend Sabry"
+      },
+      "x": [
+        {
+          "ar": "منة شلبي",
+          "en": "Menna Shalabi"
+        },
+        {
+          "ar": "دنيا سمير غانم",
+          "en": "Donia Samir Ghanem"
+        },
+        {
+          "ar": "ياسمين عبد العزيز",
+          "en": "Yasmine Abdulaziz"
+        }
+      ],
+      "note": {
+        "ar": "المسلسل مأخوذ من مدونة لغادة عبد العال.",
+        "en": "The series grew out of a blog by Ghada Abdel Aal."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "عايزة أتجوز (مسلسل)",
+          "ev": [
+            "من اخراج رامي امام وبطوله هند صبري",
+            "تاليف غاده عبد العال"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "عايزة أتجوز (مسلسل)",
+          "ev": [
+            "المسلسل ماخوذ من مدونه",
+            "هند صبري"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-039",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي قامت بدور أم كلثوم في المسلسل اللي اتعرض سنة 1999؟",
+        "en": "Who played Umm Kulthum in the 1999 series about her life?"
+      },
+      "a": {
+        "ar": "صابرين",
+        "en": "Sabreen"
+      },
+      "x": [
+        {
+          "ar": "سهير رمزي",
+          "en": "Soheir Ramzy"
+        },
+        {
+          "ar": "آثار الحكيم",
+          "en": "Athar El-Hakim"
+        },
+        {
+          "ar": "فردوس عبد الحميد",
+          "en": "Ferdous Abdel Hamid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أم كلثوم (مسلسل)",
+          "ev": [
+            "وقام ببطولته صابرين",
+            "ادت شخصيه ام كلثوم"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-040",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "أحمد زكي هو اللي قام بدور طه حسين في مسلسل «الأيام».",
+        "en": "Ahmed Zaki played Taha Hussein in the series \"El Ayyam\" (The Days)."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "الأيام (مسلسل)",
+          "ev": [
+            "طه حسين",
+            "قام ببطوله المسلسل احمد زكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-041",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين الممثلة السورية اللي قامت بدور «أسمهان» في المسلسل اللي بيحمل اسمها؟",
+        "en": "Which Syrian actress played the singer Asmahan in the series named after her?"
+      },
+      "a": {
+        "ar": "سلاف فواخرجي",
+        "en": "Sulaf Fawakherji"
+      },
+      "x": [
+        {
+          "ar": "أمل عرفة",
+          "en": "Amal Arafa"
+        },
+        {
+          "ar": "سوزان نجم الدين",
+          "en": "Suzan Najm Aldeen"
+        },
+        {
+          "ar": "كندة علوش",
+          "en": "Kinda Alloush"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "سلاف فواخرجي",
+          "ev": [
+            "عن دورها في مسلسل اسمهان",
+            "افضل ممثله"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "أسمهان (مسلسل)",
+          "ev": [
+            "سلاف فواخرجي اسمهان",
+            "شخصيه المغنيه اسمهان"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-042",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي قامت بدور سعاد حسني في مسلسل «السندريلا» (2006)؟",
+        "en": "Who played Soad Hosny in the 2006 series \"El Cinderella\"?"
+      },
+      "a": {
+        "ar": "منى زكي",
+        "en": "Mona Zaki"
+      },
+      "x": [
+        {
+          "ar": "منة شلبي",
+          "en": "Menna Shalabi"
+        },
+        {
+          "ar": "حنان ترك",
+          "en": "Hanan Tork"
+        },
+        {
+          "ar": "غادة عادل",
+          "en": "Ghada Adel"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "السندريلا (مسلسل)",
+          "ev": [
+            "لسعاد حسني وهو من اخراج سمير سيف",
+            "وبطوله مني زكي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-044",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي قام بدور الملك فاروق في مسلسل «الملك فاروق» (2007)؟",
+        "en": "Who played King Farouk in the 2007 series \"El Malek Farouk\"?"
+      },
+      "a": {
+        "ar": "تيم حسن",
+        "en": "Taim Hassan"
+      },
+      "x": [
+        {
+          "ar": "جمال سليمان",
+          "en": "Jamal Suliman"
+        },
+        {
+          "ar": "عابد فهد",
+          "en": "Abed Fahd"
+        },
+        {
+          "ar": "خالد النبوي",
+          "en": "Khaled El Nabawy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "تيم حسن",
+          "ev": [
+            "وجسد شخصيه فاروق الاول",
+            "الملك فاروق",
+            "2007"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "تيم حسن",
+          "ev": [
+            "تيم حسن",
+            "ممثل سوريا"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-046",
+      "cat": "a-tv",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "في «خلي بالك من زيزي»، مين اللي بتعمل دور «زيزي»؟",
+        "en": "Who plays Zizi in the series \"Khally Balak Men Zizi\"?"
+      },
+      "a": {
+        "ar": "أمينة خليل",
+        "en": "Amina Khalil"
+      },
+      "x": [
+        {
+          "ar": "أسماء جلال",
+          "en": "Asmaa Galal"
+        },
+        {
+          "ar": "ريهام عبد الغفور",
+          "en": "Reham Abdel Ghafour"
+        },
+        {
+          "ar": "منة شلبي",
+          "en": "Menna Shalabi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "خلي بالك من زيزي (مسلسل)",
+          "ev": [
+            "خلي بالك من زيزي هو مسلسل",
+            "بطوله امينه خليل"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-047",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين بطلة مسلسل «فاتن أمل حربي» (رمضان 2022)؟",
+        "en": "Who stars in the Ramadan 2022 series \"Faten Amal Harby\"?"
+      },
+      "a": {
+        "ar": "نيللي كريم",
+        "en": "Nelly Karim"
+      },
+      "x": [
+        {
+          "ar": "منى زكي",
+          "en": "Mona Zaki"
+        },
+        {
+          "ar": "غادة عبد الرازق",
+          "en": "Ghada Abdel Razek"
+        },
+        {
+          "ar": "روبي",
+          "en": "Ruby"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "فاتن أمل حربي (مسلسل)",
+          "ev": [
+            "فاتن امل حربي",
+            "من بطوله نيللي كريم"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-048",
+      "cat": "a-tv",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في مسلسل «أشغال شقة»، هشام ماجد بيشتغل إيه؟",
+        "en": "In the series \"Ashghal Shaqqa\", what is Hesham Maged's character's job?"
+      },
+      "a": {
+        "ar": "طبيب شرعي",
+        "en": "A forensic doctor"
+      },
+      "x": [
+        {
+          "ar": "محامي",
+          "en": "A lawyer"
+        },
+        {
+          "ar": "ظابط شرطة",
+          "en": "A police officer"
+        },
+        {
+          "ar": "مهندس ديكور",
+          "en": "An interior designer"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "أشغال شقة (مسلسل)",
+          "ev": [
+            "حول طبيب شرعي يدعي حمدي عبد الرحيم",
+            "هشام ماجد"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tv-4-049",
+      "cat": "a-tv",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المسلسلات العربية دي حسب سنة أول عرض ليها.. الأقدم الأول.",
+        "en": "Order these Arabic series by the year they first aired, oldest first."
+      },
+      "items": [
+        {
+          "ar": "مرايا",
+          "en": "Maraya (Mirrors)",
+          "v": "1982"
+        },
+        {
+          "ar": "الوتد",
+          "en": "El Watad",
+          "v": "1996"
+        },
+        {
+          "ar": "الزير سالم",
+          "en": "Al-Zeer Salem",
+          "v": "2000"
+        },
+        {
+          "ar": "عمر",
+          "en": "Omar",
+          "v": "2012"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "مرايا (مسلسل)",
+          "ev": [
+            "عرض جزوه الاول عام 1982",
+            "مرايا"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الوتد (مسلسل)",
+          "ev": [
+            "الوتد مسلسل",
+            "انتاج عام 1996"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "الزير سالم (مسلسل)",
+          "ev": [
+            "لاول مره في رمضان من سنه 2000",
+            "الزير سالم"
+          ]
+        },
+        {
+          "wiki": "ar",
+          "title": "عمر (مسلسل)",
+          "ev": [
+            "عرض سنه 2012",
+            "عمر هو مسلسل"
+          ]
+        }
+      ]
+    }
+  ]
+}
