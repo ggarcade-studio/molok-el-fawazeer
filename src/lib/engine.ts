@@ -125,10 +125,17 @@ export function solve(s: Staged): Solution {
   };
 }
 
+/** Where this photo starts zoomed in: one of its good spots at random, so a photo that comes back starts somewhere else. */
+export function startSpot(q: Question): { x: number; y: number } {
+  const spots = q.spots ?? [];
+  const [x, y] = spots.length ? spots[Math.floor(Math.random() * spots.length)] : [30 + Math.random() * 40, 25 + Math.random() * 35];
+  return { x: Math.round(x), y: Math.round(y) };
+}
+
 /** What a browser may see of a question while it is being asked. */
 export function present(
   s: Staged,
-  o: { key: string; mode: Format; showOptions: boolean; gone?: number[]; clue?: number; img?: string | null; fx?: "zoom" | "blur" | null; wager?: boolean },
+  o: { key: string; mode: Format; showOptions: boolean; gone?: number[]; clue?: number; img?: string | null; spot?: PublicQuestion["spot"]; wager?: boolean },
 ): PublicQuestion {
   const q = s.q;
   const clue = o.clue ?? 0;
@@ -147,7 +154,7 @@ export function present(
     clueCount: q.type === "who" ? (q.clues ?? []).length : 0,
     emoji: q.emoji ?? null,
     img: o.img ?? null,
-    fx: o.fx ?? null,
+    spot: o.spot ?? null,
     whole: q.kind === "flag",
     kind: q.type === "say" ? (q.kind ?? null) : null,
     big: q.big ?? null,

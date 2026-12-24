@@ -106,6 +106,16 @@ describe("the question library", () => {
     }
   });
 
+  it("knows several places to start each photo from, spread apart", () => {
+    for (const q of questions.filter((q) => q.img)) {
+      expect(q.spots?.length ?? 0, `${q.id}: run npm run photos:fetch, photos:spots and questions:build`).toBeGreaterThanOrEqual(2);
+      for (const [i, [x, y]] of q.spots!.entries()) {
+        expect(x > 5 && x < 95 && y > 5 && y < 95, `${q.id}: ${x},${y}`).toBe(true);
+        for (const [x2, y2] of q.spots!.slice(i + 1)) expect(Math.hypot(x - x2, y - y2), q.id).toBeGreaterThan(18);
+      }
+    }
+  });
+
   it("can stage, present and solve every question without giving the answer away", () => {
     for (const q of questions) {
       const s = stage(q);
