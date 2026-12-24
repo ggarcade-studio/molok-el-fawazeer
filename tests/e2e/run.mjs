@@ -644,6 +644,7 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   await host.getByRole("switch", { name: "Mixed round" }).click();
   await host.locator('[role=switch][aria-label="Mixed round"][aria-checked=false]').waitFor();
   await host.getByRole("radio", { name: "40 questions" }).click();
+  await guest.locator("[data-summary]").getByText("40 questions").waitFor();
   equal(guest.feed.view.rounds, 8, "forty questions is eight rounds");
   // Narrowing the topics changes how many questions are on offer.
   const everything = await host.locator("p[data-stock]").getAttribute("data-stock");
