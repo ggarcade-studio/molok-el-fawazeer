@@ -633,9 +633,17 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   await guest.locator("[data-summary]").getByText("10 questions").waitFor();
   equal(await guest.locator("fieldset").count(), 0, "a guest's lobby has no settings form");
   equal(await guest.getByRole("button", { name: "Start the game" }).count(), 0, "a guest has no start button");
-  equal(await host.getByRole("radiogroup", { name: "How many questions" }).getByRole("radio").allTextContents().then((all) => all.map((s) => s.match(/^\d+/)[0])), ["10", "20", "30", "40"], "question counts on offer");
+  equal(await host.getByRole("radiogroup", { name: "How many questions" }).getByRole("radio").allTextContents().then((all) => all.map((s) => s.match(/^\d+/)[0])), ["10", "20", "30", "40", "50", "60", "80", "100"], "question counts on offer");
   await host.getByRole("radio", { name: "40 questions" }).click();
   await guest.locator("[data-summary]").getByText("40 questions").waitFor();
+  // A long game says that the help tools come more than once, on every phone it is chosen on.
+  equal(await host.locator("[data-help-sets]").count(), 0, "no such note for 40 questions");
+  await host.getByRole("radio", { name: "100 questions" }).click();
+  await host.locator("[data-help-sets]").getByText("3 times").waitFor();
+  await guest.locator("[data-summary]").getByText("100 questions").waitFor();
+  await host.getByRole("switch", { name: "Mixed round" }).click();
+  await host.locator('[role=switch][aria-label="Mixed round"][aria-checked=false]').waitFor();
+  await host.getByRole("radio", { name: "40 questions" }).click();
   equal(guest.feed.view.rounds, 8, "forty questions is eight rounds");
   // Narrowing the topics changes how many questions are on offer.
   const everything = await host.locator("p[data-stock]").getAttribute("data-stock");

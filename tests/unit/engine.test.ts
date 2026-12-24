@@ -19,13 +19,14 @@ import {
   secondsFor,
   seeded,
   solve,
+  specialRounds,
   stage,
   stockOf,
   validAnswer,
   WHO_POINTS,
 } from "@/lib/engine";
 import { library } from "@/lib/server/library";
-import { MIXES, QTYPES, type Bi, type Question } from "@/lib/types";
+import { helpSets, isHalfTime, MIXES, QTYPES, QUESTION_CHOICES, roundsOf, type Bi, type Question } from "@/lib/types";
 
 const pool = () => library();
 const one = (type: string, cat = "a-film") => pool().find((q) => q.type === type && q.cat === cat)!;
@@ -314,6 +315,69 @@ describe("choosing what to ask", () => {
     expect(offerCategories(pool(), { ...base, used: new Set(pool().map((q) => q.id)) })).toEqual([]);
   });
 
+  it("brings a category back only when the others have had as many turns, and never straight after itself", () => {
+    const base = { cats: [], types: [], seen: new Map<string, number>(), used: new Set<string>(), count: 1, per: 5 };
+    for (let seed = 1; seed <= 20; seed++) {
+      const played: string[] = [];
+      for (let round = 0; round < 12; round++) played.push(offerCategories(pool(), { ...base, played, rand: seeded(seed * 100 + round) })[0]);
+      for (const cat of ["a-film", "w-geo", "w-science"]) expect(played.filter((c) => c === cat)).toHaveLength(4);
+      for (let i = 1; i < played.length; i++) expect(played[i]).not.toBe(played[i - 1]);
+    }
+  });
+
+  it("offers an Arab topic and a world one whenever both are there", () => {
+    const many = ["a-film", "a-tv", "a-food", "a-geo", "a-music", "w-geo"].flatMap((cat) => pool().slice(0, 5).map((q, i) => ({ ...q, id: `${cat}-${i}`, cat })));
+    const base = { cats: [], types: [], played: [], seen: new Map<string, number>(), used: new Set<string>(), count: 3, per: 5 };
+    for (let seed = 1; seed <= 20; seed++) {
+      const offer = offerCategories(many, { ...base, rand: seeded(seed) });
+      expect(offer).toHaveLength(3);
+      expect(offer).toContain("w-geo");
+    }
+  });
+
+  it("puts every question of a mixed round on a topic of its own", () => {
+    const cats = ["a-film", "a-tv", "a-food", "w-geo", "w-music", "w-science"];
+    const many = cats.flatMap((cat) => pool().map((q, i) => ({ ...q, id: `${cat}-${i}`, cat })));
+    for (let seed = 1; seed <= 20; seed++) {
+      const round = pickRound(many, options({ cat: null, spread: true, rand: seeded(seed) }));
+      expect(new Set(round.map((q) => q.cat)).size).toBe(5);
+    }
+    // Fewer topics than questions: still a full round.
+    expect(pickRound(many, options({ cat: null, spread: true, cats: ["a-film", "w-geo"] }))).toHaveLength(5);
+  });
+
+  it("asks one question of a shape in a round, while there is anything else as hard", () => {
+    // Two of every three questions, at each difficulty, are of one shape.
+    const like = [1, 2, 3].flatMap((d) => pool().slice(0, 12).map((q, i) => ({ ...q, id: `x-${d}-${i}`, d: d as Question["d"], cat: "a-film", ...(i % 3 ? { set: "brand-country" } : {}) })));
+    for (let seed = 1; seed <= 20; seed++) expect(pickRound(like, options({ rand: seeded(seed) })).filter((q) => q.set).length).toBeLessThanOrEqual(1);
+    const all = like.map((q) => ({ ...q, set: "brand-country" }));
+    expect(pickRound(all, options())).toHaveLength(5);
+  });
+
+  it("spreads the special rounds through a game, and never on the first or last round", () => {
+    expect(specialRounds(2)).toEqual({ show: [], mixed: [] });
+    expect(specialRounds(4)).toEqual({ show: [2], mixed: [] });
+    expect(specialRounds(6)).toEqual({ show: [3], mixed: [1] });
+    expect(specialRounds(8)).toEqual({ show: [4], mixed: [2] });
+    expect(specialRounds(20)).toEqual({ show: [5, 10, 15], mixed: [3, 8, 13] });
+    for (const n of QUESTION_CHOICES) {
+      const rounds = roundsOf(n);
+      const { show, mixed } = specialRounds(rounds);
+      const all = [...show, ...mixed];
+      expect(new Set(all).size, `${n} questions`).toBe(all.length);
+      for (const r of all) expect(r > 0 && r < rounds - 1, `${n} questions: round ${r}`).toBe(true);
+      expect(all.length, `${n} questions: mostly ordinary rounds`).toBeLessThanOrEqual(rounds / 2);
+    }
+  });
+
+  it("gives more help tools, and a break, in a long game only", () => {
+    expect(QUESTION_CHOICES.map(helpSets)).toEqual([1, 1, 1, 1, 2, 2, 2, 3]);
+    const breaks = (rounds: number) => Array.from({ length: rounds }, (_, i) => i).filter((i) => isHalfTime(i, rounds));
+    expect(breaks(8)).toEqual([]);
+    expect(breaks(12)).toEqual([5]);
+    expect(breaks(20)).toEqual([9]);
+  });
+
   it("counts what fits the settings and what is still unseen", () => {
     const total = pool().length;
     expect(stockOf(pool(), [], [], new Map())).toEqual({ total, fresh: total });
@@ -368,6 +432,10 @@ describe("the show round", () => {
     const second = showRound(pool(), prompts, { game: 2, used, rand: seeded(2) });
     const names = [...first, ...second].filter((q) => q.kind === "backwards").map((q) => (q.a as Bi).en);
     expect(new Set(names).size).toBe(names.length);
+    // Nor a song word or a "name three", while there are others.
+    const said = [...first, ...second].filter((q) => q.kind !== "backwards").map((q) => q.id);
+    const enough = new Set(prompts.song.map((p) => p.en)).size >= 4 && new Set(prompts.three.map((p) => p.en)).size >= 2;
+    if (enough) expect(new Set(said).size).toBe(said.length);
     const shown = present(stage(first[0]), { key: "k", mode: "buzz", showOptions: false });
     expect(shown).toMatchObject({ type: "say", kind: first[0].kind, big: first[0].big, options: null });
     if (first[0].kind === "backwards") expect(JSON.stringify(shown)).not.toContain((first[0].a as Bi).en);

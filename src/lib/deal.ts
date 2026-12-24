@@ -30,7 +30,7 @@ export function dealHand(pool: readonly Question[], body: Record<string, unknown
   const dealt: Question[] = [];
   // Five at a time, so the difficulty rises and falls as it does online.
   while (dealt.length < n) {
-    const hand = pickRound(pool, { cat: null, n: Math.min(5, n - dealt.length), mix, cats, types, seen, used });
+    const hand = pickRound(pool, { cat: null, spread: true, n: Math.min(5, n - dealt.length), mix, cats, types, seen, used });
     if (!hand.length) break;
     for (const q of hand) {
       used.add(q.id);

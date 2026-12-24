@@ -23,7 +23,10 @@ export const CATEGORIES = categories as Category[];
 export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
 /** The show round is a round of its own, not a topic in the library. */
 export const SHOW_CATEGORY: Category = { id: "x-show", group: "world", icon: "🎤", ar: "جولة الشو", en: "Show round" };
-export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? (id === SHOW_CATEGORY.id ? SHOW_CATEGORY : null);
+/** A mixed round: five questions, each on a different topic. */
+export const MIX_CATEGORY: Category = { id: "x-mix", group: "world", icon: "🍹", ar: "جولة كوكتيل", en: "Mixed round" };
+const SPECIAL = [SHOW_CATEGORY, MIX_CATEGORY];
+export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? SPECIAL.find((c) => c.id === id) ?? null;
 
 /**
  * The ways of asking:
@@ -63,6 +66,8 @@ export interface Question {
   kind?: string;
   /** Show round: the word or category shown big on the card. */
   big?: Bi;
+  /** Questions of one shape ("which country is this brand from?") share a name, and a round asks one of them at most. */
+  set?: string;
   src: { wiki: string; title: string; rev?: number }[];
   at?: string;
 }
@@ -78,9 +83,14 @@ export const FORMATS: Format[] = ["all", "buzz"];
 
 /** Every round is five questions on one topic. */
 export const ROUND_SIZE = 5;
-/** How many questions a game asks: two to eight rounds. */
-export const QUESTION_CHOICES = [10, 20, 30, 40];
+/** How many questions a game asks: two to twenty rounds. */
+export const QUESTION_CHOICES = [10, 20, 30, 40, 50, 60, 80, 100];
 export const roundsOf = (questions: number) => Math.max(1, Math.round(questions / ROUND_SIZE));
+/** In a long game every help tool comes back: a set of them for every 40 questions. */
+export const helpSets = (questions: number) => Math.max(1, Math.ceil(questions / 40));
+/** A game this many rounds long stops for a break halfway. */
+export const BREAK_ROUNDS = 12;
+export const isHalfTime = (round: number, rounds: number) => rounds >= BREAK_ROUNDS && round + 1 === Math.floor(rounds / 2);
 /** About how long a game of this many questions takes, in minutes. */
 export const minutesFor = (questions: number) => Math.round((questions * 1.15) / 5) * 5;
 
@@ -95,7 +105,7 @@ export const MIX_IDS: Mix[] = ["easy", "normal", "hard"];
 
 export interface GameSettings {
   teams: number; // 0 = everyone for themselves, otherwise 2 to 4 teams
-  questions: number; // 10, 20, 30 or 40
+  questions: number; // one of QUESTION_CHOICES
   seconds: number; // for a four-option question; other types scale from it
   mix: Mix;
   cats: string[]; // empty = every category
@@ -104,10 +114,11 @@ export interface GameSettings {
   joker: boolean; // two doubles per player
   pick: boolean; // last place picks the next category
   wager: boolean; // secret bet on the last question
-  fifty: boolean; // one 50:50 per player per game
+  fifty: boolean; // one 50:50 per player per game (more in a long one, see helpSets)
   time: boolean; // one "extra time" per player per game
   peek: boolean; // one peek at how the others answered, per player per game
   show: boolean; // a show round said out loud, the players taking turns to judge, in games of 20 questions or more
+  mixed: boolean; // a round where every question is on a different topic, in games of 30 questions or more
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -125,6 +136,7 @@ export const DEFAULT_SETTINGS: GameSettings = {
   time: true,
   peek: true,
   show: true,
+  mixed: true,
 };
 export const SECOND_CHOICES = [15, 20, 30];
 export const TEAM_CHOICES = [0, 2, 3, 4];

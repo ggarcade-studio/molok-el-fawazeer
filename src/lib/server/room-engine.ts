@@ -14,6 +14,7 @@ import {
   secondsFor,
   solve,
   showRound,
+  specialRounds,
   stage,
   stockOf,
   streakBonus,
@@ -35,6 +36,9 @@ import {
   QTYPES,
   REACTIONS,
   SECOND_CHOICES,
+  helpSets,
+  isHalfTime,
+  MIX_CATEGORY,
   SHOW_CATEGORY,
   TEAM_CHOICES,
   type Answer,
@@ -322,7 +326,7 @@ export function joinRoom(room: Room, rawName: unknown): { pid: string; token: st
     team: smallestTeam(room),
     score: 0,
     streak: 0,
-    jokers: room.settings.joker ? JOKERS_PER_GAME : 0,
+    jokers: 0,
     streams: 0,
     answer: null,
     answeredAt: 0,
@@ -335,13 +339,14 @@ export function joinRoom(room: Room, rawName: unknown): { pid: string; token: st
     out: false,
     rank: null,
     bet: null,
-    fifty: room.settings.fifty ? 1 : 0,
+    fifty: 0,
     cut: [],
-    extra: room.settings.time ? 1 : 0,
+    extra: 0,
     extraUntil: 0,
-    peeks: room.settings.peek ? 1 : 0,
+    peeks: 0,
     peeked: false,
   };
+  giveHelps(room, player);
   room.players.set(player.id, player);
   if (!room.hostId || !room.players.has(room.hostId)) room.hostId = player.id;
   room.touchedAt = Date.now();
@@ -606,14 +611,21 @@ function startGame(room: Room) {
   for (const p of room.players.values()) {
     p.score = 0;
     p.streak = 0;
-    p.jokers = room.settings.joker ? JOKERS_PER_GAME : 0;
-    p.fifty = room.settings.fifty ? 1 : 0;
-    p.extra = room.settings.time ? 1 : 0;
-    p.peeks = room.settings.peek ? 1 : 0;
+    giveHelps(room, p);
     resetForQuestion(p);
     p.bet = null;
   }
   beginRound(room);
+}
+
+/** The help tools a player starts a game with: more of each in a long game. */
+function giveHelps(room: Room, p: Player) {
+  const { joker, fifty, time, peek, questions } = room.settings;
+  const sets = helpSets(questions);
+  p.jokers = joker ? JOKERS_PER_GAME * sets : 0;
+  p.fifty = fifty ? sets : 0;
+  p.extra = time ? sets : 0;
+  p.peeks = peek ? sets : 0;
 }
 
 function resetForQuestion(p: Player) {
@@ -646,10 +658,15 @@ function lastPlace(room: Room): Player | null {
   return pool.reduce((low, p) => (p.score <= low.score ? p : low), pool[0]);
 }
 
-/** The middle round of a game of four rounds or more, when the host has the show round on. */
+/** A show round is due, and the host has them on. */
 function isShowRound(room: Room): boolean {
-  const rounds = roundsOf(room.settings.questions);
-  return room.settings.show && rounds >= 4 && room.round === Math.floor(rounds / 2) && room.players.size >= 2;
+  return room.settings.show && room.players.size >= 2 && specialRounds(roundsOf(room.settings.questions)).show.includes(room.round);
+}
+
+/** A mixed round is due, the host has them on, and there are topics enough to mix. */
+function isMixedRound(room: Room): boolean {
+  const topics = room.settings.cats.length || CATEGORY_IDS.length;
+  return room.settings.mixed && topics >= ROUND_SIZE && specialRounds(roundsOf(room.settings.questions)).mixed.includes(room.round);
 }
 
 /** A round said out loud: for each prompt one player judges (see judgeFor) and everyone else buzzes. */
@@ -670,6 +687,7 @@ function openShowRound(room: Room): boolean {
 
 function beginRound(room: Room) {
   if (isShowRound(room) && openShowRound(room)) return;
+  if (isMixedRound(room)) return openRound(room, MIX_CATEGORY.id);
   const per = ROUND_SIZE;
   const choices = offerCategories(library(), { cats: room.settings.cats, types: room.settings.types, played: room.played, seen: seenBy(room), used: room.used, count: 3, per });
   if (!choices.length) return finish(room);
@@ -688,9 +706,11 @@ function beginRound(room: Room) {
 
 function openRound(room: Room, cat: string) {
   const per = ROUND_SIZE;
+  const mixed = cat === MIX_CATEGORY.id;
   room.pick = null;
   room.roundQs = pickRound(library(), {
-    cat,
+    cat: mixed ? null : cat,
+    spread: mixed,
     n: per,
     mix: room.settings.mix,
     cats: room.settings.cats,
@@ -701,7 +721,7 @@ function openRound(room: Room, cat: string) {
   });
   if (!room.roundQs.length) return finish(room);
   room.cat = cat;
-  room.played.push(cat);
+  if (!mixed) room.played.push(cat);
   for (const q of room.roundQs) {
     room.used.add(q.id);
     if (q.img) deps.warm(q.img);
@@ -722,7 +742,7 @@ function nextQuestion(room: Room) {
   const planned = room.roundQs[room.qIndex];
   if (planned.img && !deps.isWarm(planned.img)) {
     const others = (room.settings.types.length ? room.settings.types : QTYPES).filter((t) => t !== "pic");
-    const [swap] = pickRound(library(), { cat: room.cat, n: 1, mix: room.settings.mix, cats: room.settings.cats, types: others, seen: seenBy(room), used: room.used });
+    const [swap] = pickRound(library(), { cat: room.cat === MIX_CATEGORY.id ? null : room.cat, n: 1, mix: room.settings.mix, cats: room.settings.cats, types: others, seen: seenBy(room), used: room.used });
     if (swap) {
       room.roundQs[room.qIndex] = swap;
       room.used.add(swap.id);
@@ -909,6 +929,8 @@ function endRound(room: Room) {
   room.phase = "scores";
   room.live = null;
   room.sol = null;
+  // Halfway through a long game everyone gets a break: it waits for the host.
+  if (isHalfTime(room.round, roundsOf(room.settings.questions))) room.hold = true;
   pause(room, SCORES_MS);
   broadcast(room);
 }
@@ -1022,16 +1044,13 @@ function applySettings(room: Room, input: Record<string, unknown>) {
     const types = QTYPES.filter((t) => (input.types as unknown[]).includes(t));
     next.types = types.length === QTYPES.length ? [] : types;
   }
-  for (const flag of ["speed", "joker", "pick", "wager", "fifty", "time", "peek", "show"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
+  for (const flag of ["speed", "joker", "pick", "wager", "fifty", "time", "peek", "show", "mixed"] as const) if (typeof input[flag] === "boolean") next[flag] = input[flag] as boolean;
 
   const teamsChanged = next.teams !== room.settings.teams;
   room.settings = next;
   if (teamsChanged) dealTeams(room, false);
   for (const p of room.players.values()) {
-    p.jokers = next.joker ? JOKERS_PER_GAME : 0;
-    p.fifty = next.fifty ? 1 : 0;
-    p.extra = next.time ? 1 : 0;
-    p.peeks = next.peek ? 1 : 0;
+    giveHelps(room, p);
   }
   refreshStock(room);
 }

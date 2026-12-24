@@ -3,6 +3,7 @@
 // for online games and the browser uses them for a game on one phone.
 
 import {
+  CATEGORIES,
   isOptionType,
   MIXES,
   type Answer,
@@ -297,6 +298,8 @@ export interface PickOptions {
   used: Set<string>;
   /** The last one must suit a wager. */
   wagerLast?: boolean;
+  /** Every question on a topic of its own, as far as there are topics. */
+  spread?: boolean;
   rand?: Rand;
 }
 
@@ -345,7 +348,7 @@ export function pickRound(pool: readonly Question[], o: PickOptions): Question[]
     const want = levels[Math.min(levels.length - 1, Math.floor((slot * levels.length) / o.n))];
     const wager = Boolean(o.wagerLast) && slot === o.n - 1;
     const fits = (q: Question) => !taken.has(q.id) && (!wager || WAGER_TYPES.includes(q.type));
-    const inRound = (q: Question) => (o.cat === null ? inCats(q) : q.cat === o.cat);
+    const inRound = (q: Question) => (o.cat === null ? inCats(q) && !(o.spread && picked.some((p) => p.cat === q.cat)) : q.cat === o.cat);
     let choice: Question | null = null;
     // The usual case, found quickly: an unseen question of the wanted difficulty in
     // the round's own topic. It is exactly what the full search below would choose from.
@@ -377,8 +380,11 @@ export function pickRound(pool: readonly Question[], o: PickOptions): Question[]
         tier = oldest.filter((q) => q.d === want);
         if (!tier.length) tier = oldest;
       }
+      // One question of a shape is enough for a round ("which country is this brand from?").
+      const sets = new Set(picked.map((p) => p.set).filter(Boolean));
+      const unlike = sets.size ? tier.filter((q) => !q.set || !sets.has(q.set)) : tier;
       const byType = new Map<QType, Question[]>();
-      for (const q of tier) {
+      for (const q of unlike.length ? unlike : tier) {
         if (!byType.has(q.type)) byType.set(q.type, []);
         byType.get(q.type)!.push(q);
       }
@@ -409,12 +415,36 @@ export function offerCategories(
     any.add(q.cat);
     if (!o.seen.has(q.id)) fresh.set(q.cat, (fresh.get(q.cat) ?? 0) + 1);
   }
-  // A category already played this game comes back only when nothing else is left.
-  const unplayed = [...any].filter((cat) => !o.played.includes(cat));
+  // The ones played least this game: a category comes back only when nothing else
+  // is left, and never straight after itself.
+  const times = (cat: string) => o.played.filter((c) => c === cat).length;
+  const least = Math.min(...[...any].map(times));
+  let open = [...any].filter((cat) => times(cat) === least);
+  if (open.length > 1) open = open.filter((cat) => cat !== o.played.at(-1));
   const rank = (cat: string) => ((fresh.get(cat) ?? 0) >= o.per ? 0 : 1);
-  return shuffled(unplayed.length ? unplayed : [...any], rand)
-    .sort((a, b) => rank(a) - rank(b))
-    .slice(0, o.count);
+  const ranked = shuffled(open, rand).sort((a, b) => rank(a) - rank(b));
+  const offer = ranked.slice(0, o.count);
+  // A real choice: when both are in play, an Arab topic and a world one.
+  const group = (cat: string) => CATEGORIES.find((c) => c.id === cat)?.group;
+  if (offer.length > 1 && offer.every((cat) => group(cat) === group(offer[0]))) {
+    const last = offer[offer.length - 1];
+    const other = ranked.slice(o.count).find((cat) => group(cat) !== group(last) && rank(cat) === rank(last));
+    if (other) offer[offer.length - 1] = other;
+  }
+  return offer;
+}
+
+/**
+ * Which rounds of a game are special (counted from 0). The show round comes
+ * halfway through a game of four rounds or more, and a long game has one for
+ * every six rounds, evenly spread. A mixed round comes two rounds before each,
+ * in games of six rounds or more.
+ */
+export function specialRounds(rounds: number): { show: number[]; mixed: number[] } {
+  if (rounds < 4) return { show: [], mixed: [] };
+  const count = Math.max(1, Math.floor(rounds / 6));
+  const show = Array.from({ length: count }, (_, i) => Math.floor((rounds * (i + 1)) / (count + 1)));
+  return { show, mixed: rounds >= 6 ? show.map((round) => round - 2) : [] };
 }
 
 /** How many questions fit the settings, and how many of those are still unseen. */
@@ -472,8 +502,14 @@ export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { 
     pool.filter((q) => q.type === "pic" && q.d === 1 && ["flag", "footballer", "singer", "actor", "city"].includes(q.kind ?? "") && READABLE_AR.test((q.a as Bi).ar) && READABLE_EN.test((q.a as Bi).en)),
     rand,
   );
-  const songs = shuffled(prompts.song, rand);
-  const threes = shuffled(prompts.three, rand);
+  // A long game has several of these rounds: a word already sung does not come back.
+  const idOf = (kind: string, prompt: Bi) => `show-${kind}-${prompt.en.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+  const unused = (kind: string, list: Bi[]) => {
+    const left = list.filter((prompt) => !o.used.has(idOf(kind, prompt)));
+    return shuffled(left.length ? left : list, rand);
+  };
+  const songs = unused("song", prompts.song);
+  const threes = unused("three", prompts.three);
   const order = shuffled([...SHOW_PLAN], rand);
   const out: Question[] = [];
   order.forEach((kind, i) => {
@@ -488,8 +524,9 @@ export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { 
       const list = kind === "song" ? songs : threes;
       const prompt = list.shift();
       if (!prompt) return;
+      o.used.add(idOf(kind, prompt));
       const q = kind === "song" ? { ar: "غنّي حتة من أغنية فيها كلمة", en: "Sing a bit of a song with the word" } : { ar: "قول تلاتة:", en: "Name three:" };
-      out.push({ id, cat: "x-show", d: 1, type: "say", kind, q, big: prompt, src: [] });
+      out.push({ id: idOf(kind, prompt), cat: "x-show", d: 1, type: "say", kind, q, big: prompt, src: [] });
     }
   });
   return out;
