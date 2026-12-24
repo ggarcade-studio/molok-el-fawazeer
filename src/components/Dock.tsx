@@ -6,6 +6,7 @@
 
 import { useEffect, useState } from "react";
 import { formatNumber } from "@/lib/engine";
+import { useDockKeys } from "@/lib/keys";
 import { play } from "@/lib/sound";
 import { fill } from "@/lib/strings";
 import { isOptionType, type Answer, type Bi, type PublicQuestion, type Solution } from "@/lib/types";
@@ -65,6 +66,15 @@ function Picks({ list }: { list?: Pick[] }) {
   );
 }
 
+/** The key that presses a control, shown on it where there is a mouse and so a keyboard (see src/lib/keys.ts). */
+function Key({ k }: { k: string }) {
+  return (
+    <kbd className="keycap" dir="ltr" aria-hidden>
+      {k}
+    </kbd>
+  );
+}
+
 /** A peek's count on an option: how many of the others picked it so far. */
 function Peek({ n }: { n: number | undefined }) {
   if (n === undefined) return null;
@@ -88,7 +98,8 @@ function Options({ q, sol, mine, onAnswer, picks, readOnly, peek }: Pick_<DockPr
         const state = sol ? (right ? "opt-right opt-keep" : chosen ? "opt-wrong opt-keep" : "opt-dim") : gone ? "opt-gone opt-dim" : chosen ? "opt-mine opt-keep" : mine !== null ? "opt-dim" : readOnly ? "opt-keep" : "";
         const label = say(option);
         return (
-          <button key={i} type="button" className={`btn opt ${label.length > 24 ? "opt-long" : ""} ${state}`} disabled={done || gone} aria-pressed={chosen} onClick={() => onAnswer(i)}>
+          <button key={i} type="button" className={`btn opt ${label.length > 24 ? "opt-long" : ""} ${state}`} disabled={done || gone} aria-pressed={chosen} data-key={i + 1} onClick={() => onAnswer(i)}>
+            {!done && !gone && <Key k={String(i + 1)} />}
             <span {...qattrs}>{label}</span>
             {sol && <Picks list={picks?.[String(i)]} />}
             {!sol && peek && <Peek n={peek[i]} />}
@@ -110,7 +121,8 @@ function TrueFalse({ sol, mine, onAnswer, picks, readOnly, peek }: Pick_<DockPro
     const chosen = mine === value;
     const state = sol ? (right ? "opt-right opt-keep" : chosen ? "opt-wrong opt-keep" : "opt-dim") : chosen || readOnly ? "opt-keep" : mine !== null ? "opt-dim" : "";
     return (
-      <button type="button" className={`btn big btn-big opt ${value ? "btn-mango" : "btn-sky"} ${state}`} disabled={done} aria-pressed={chosen} onClick={() => onAnswer(value)}>
+      <button type="button" className={`btn big btn-big opt ${value ? "btn-mango" : "btn-sky"} ${state}`} disabled={done} aria-pressed={chosen} data-key={value ? 1 : 2} onClick={() => onAnswer(value)}>
+        {!done && <Key k={value ? "1" : "2"} />}
         {value ? <Check /> : <Close />}
         {value ? t.tfTrue : t.tfFalse}
         {sol && <Picks list={picks?.[String(value)]} />}
@@ -141,17 +153,17 @@ function NumberPad({ unit, onAnswer }: { unit: Bi | null; onAnswer: (answer: Ans
       </p>
       <div className="keypad">
         {["1", "2", "3", "4", "5", "6", "7", "8", "9"].map((d) => (
-          <button key={d} type="button" className="btn key" onClick={() => press(d)}>
+          <button key={d} type="button" className="btn key" data-key={d} onClick={() => press(d)}>
             {d}
           </button>
         ))}
-        <button type="button" className="btn ghost c-key m-key btn-royal" aria-label={t.numErase} onClick={() => setDigits((now) => now.slice(0, -1))}>
+        <button type="button" className="btn ghost c-key m-key btn-royal" aria-label={t.numErase} data-key="Backspace" onClick={() => setDigits((now) => now.slice(0, -1))}>
           ⌫
         </button>
-        <button type="button" className="btn key" onClick={() => press("0")}>
+        <button type="button" className="btn key" data-key="0" onClick={() => press("0")}>
           0
         </button>
-        <button type="button" className="btn primary key molok:!font-sans btn-mango !text-base" disabled={!digits} onClick={() => onAnswer(Number(digits))}>
+        <button type="button" className="btn primary key molok:!font-sans btn-mango !text-base" disabled={!digits} data-key="Enter" onClick={() => onAnswer(Number(digits))}>
           {t.numSend}
         </button>
       </div>
@@ -172,7 +184,8 @@ function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: An
       <p className="dock-note">{t.orderHint}</p>
       <div className="order-list">
         {items.map((item, i) => (
-          <button key={i} type="button" className="btn order-item" aria-pressed={seq.includes(i)} onClick={() => tap(i)}>
+          <button key={i} type="button" className="btn order-item" aria-pressed={seq.includes(i)} data-key={i + 1} onClick={() => tap(i)}>
+            <Key k={String(i + 1)} />
             <span className="order-rank">{seq.includes(i) ? seq.indexOf(i) + 1 : ""}</span>
             <span className="min-w-0 flex-1" {...qattrs}>
               {say(item)}
@@ -181,10 +194,10 @@ function OrderPicker({ q, onAnswer }: { q: PublicQuestion; onAnswer: (answer: An
         ))}
       </div>
       <div className="mx-auto flex w-full max-w-[30rem] gap-2">
-        <button type="button" className="btn ghost btn-ghost sm btn-small" disabled={!seq.length} onClick={() => setSeq([])}>
+        <button type="button" className="btn ghost btn-ghost sm btn-small" disabled={!seq.length} data-key="Backspace" onClick={() => setSeq([])}>
           {t.orderReset}
         </button>
-        <button type="button" className="btn primary btn-mango flex-1" disabled={seq.length !== items.length} onClick={() => onAnswer(seq)}>
+        <button type="button" className="btn primary btn-mango flex-1" disabled={seq.length !== items.length} data-key="Enter" onClick={() => onAnswer(seq)}>
           {t.orderSend}
         </button>
       </div>
@@ -247,6 +260,7 @@ function useOpenFrom(at: number): boolean {
 export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer, picks, guesses, footer, panel, readOnly, judge, tableJudge, peek }: DockProps) {
   const { t, sayQ: say } = useLang();
   const buzzOpen = useOpenFrom(buzzer?.opensAt ?? 0);
+  useDockKeys();
   const options = isOptionType(q.type);
 
   let controls: React.ReactNode = null;
@@ -337,7 +351,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
       note = t.buzzHint;
     } else if (buzzer.state === "open") {
       controls = (
-        <button type="button" className="buzzer" onClick={buzzer.onBuzz}>
+        <button type="button" className="buzzer" data-key=" " onClick={buzzer.onBuzz}>
           {t.buzz}
         </button>
       );
@@ -364,7 +378,7 @@ export function Dock({ q, sol, mine, onAnswer, locked, lockUntil, onLock, buzzer
     }
   } else if (q.type === "who" && !buzzer && !locked) {
     controls = (
-      <button type="button" className="btn primary btn-mango big btn-big min-h-20 w-full flex-col !gap-0" onClick={onLock}>
+      <button type="button" className="btn primary btn-mango big btn-big min-h-20 w-full flex-col !gap-0" data-key=" " onClick={onLock}>
         {t.whoKnow}
         <span className="font-sans text-sm font-bold classic:opacity-75">{fill(t.whoKnowHint, { n: q.points })}</span>
       </button>

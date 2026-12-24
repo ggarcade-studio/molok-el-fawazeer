@@ -6,6 +6,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { drop } from "@/lib/http";
+import { noteReveal } from "@/lib/recap";
 import { connectRoomSocket, sendOverSocket } from "@/lib/room-socket";
 import { play } from "@/lib/sound";
 import type { RoomEvent, RoomView } from "@/lib/types";
@@ -59,6 +60,7 @@ export function useRoom(code: string, seat: Seat | null, handlers: { onGone: () 
     const onEvent = (event: RoomEvent) => {
       if (event.type === "state") {
         soundsFor(viewRef.current, event.state);
+        noteReveal(event.state); // here and not in the page, which can miss an answer the host skips past
         viewRef.current = event.state;
         setOffset(event.state.now - Date.now());
         setViewState(event.state);

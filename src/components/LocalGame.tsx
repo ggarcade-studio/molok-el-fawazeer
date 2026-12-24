@@ -13,7 +13,7 @@ import { fiftyFifty, judge, present, scoreAnswer, solve, stage, type Staged } fr
 import { play } from "@/lib/sound";
 import { readStored, useStored, writeStored } from "@/lib/storage";
 import { fill } from "@/lib/strings";
-import { DEAL_PART, DEFAULT_SETTINGS, MAX_PLAYERS, type Answer, type GameSettings, type Question } from "@/lib/types";
+import { DEAL_PART, DEFAULT_SETTINGS, MAX_PLAYERS, QUESTION_CHOICES, type Answer, type GameSettings, type Question } from "@/lib/types";
 import { Board, type Stamp } from "./Board";
 import { CrewPicker, useCrew } from "./Crew";
 import { Dock } from "./Dock";
@@ -23,7 +23,8 @@ import { useLang } from "./Providers";
 import { SettingsForm } from "./SettingsForm";
 import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
 
-const TURN_CHOICES = [10, 20, 30, 40];
+/** Questions for each player when the phone goes round, and for the whole table with one judge. */
+const TURN_CHOICES = { pass: [10, 20, 30, 40], judge: QUESTION_CHOICES };
 
 /** Pass the phone round the table, or one judge reads and the others answer out loud. */
 type PartyMode = "pass" | "judge";
@@ -81,7 +82,7 @@ export function LocalGame() {
     try {
       // A long game is dealt in parts (src/lib/deal.ts), each with the ids already dealt, so none repeats.
       // One judge: that many questions for the table. Pass the phone: that many each.
-      const total = mode === "judge" ? turns : names.length * turns;
+      const total = mode === "judge" ? turns : names.length * Math.min(turns, Math.max(...TURN_CHOICES.pass));
       const questions: Question[] = [];
       for (let part = 0; questions.length < total && part < Math.ceil(total / DEAL_PART) + 2; part++) {
         const res = await fetch("/api/deal", {
@@ -94,7 +95,7 @@ export function LocalGame() {
             mix: settings.mix,
             n: Math.min(DEAL_PART, total - questions.length),
             from: questions.length,
-            used: questions.filter((q) => q.type !== "say").map((q) => q.id),
+            used: questions.map((q) => q.id),
           }),
         });
         if (!res.ok) {
@@ -202,8 +203,8 @@ export function LocalGame() {
           <fieldset>
             <legend className="display mb-2 text-xl">{mode === "judge" ? t.lengthTitle : t.turnsTitle}</legend>
             <div className="seg classic:flex classic:flex-wrap classic:gap-2" role="radiogroup" aria-label={mode === "judge" ? t.lengthTitle : t.turnsTitle}>
-              {TURN_CHOICES.map((n) => (
-                <button key={n} type="button" role="radio" aria-checked={turns === n} className="segb c-chip classic:min-w-12 molok:min-w-14 classic:justify-center" onClick={() => setTurns(n)}>
+              {TURN_CHOICES[mode].map((n) => (
+                <button key={n} type="button" role="radio" aria-checked={Math.min(turns, Math.max(...TURN_CHOICES[mode])) === n} className="segb c-chip classic:min-w-12 molok:min-w-14 classic:justify-center" onClick={() => setTurns(n)}>
                   {n}
                 </button>
               ))}

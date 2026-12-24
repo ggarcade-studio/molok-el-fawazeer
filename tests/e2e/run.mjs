@@ -24,7 +24,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", ".
 const NEXT = path.join(ROOT, "node_modules", "next", "dist", "bin", "next");
 const args = process.argv.slice(2);
 const CLOUDFLARE = args.includes("--cloudflare");
-const PORT = CLOUDFLARE ? 3211 : 3210;
+// --part=2/4 runs the second quarter of the tests on a port of its own, so the quarters can run side by side
+// (build once first: `npm run build`, then each part with --no-build).
+const [part, parts] = (args.find((a) => a.startsWith("--part="))?.slice(7) ?? "1/1").split("/").map(Number);
+const PORT = (CLOUDFLARE ? 3211 : 3210) + (part - 1) * 10;
 const BASE = `http://${CLOUDFLARE ? "127.0.0.1" : "localhost"}:${PORT}`;
 const only = args.find((a) => !a.startsWith("--"));
 const PHONE = { width: 390, height: 844 };
@@ -147,7 +150,7 @@ async function api(method, urlPath, body) {
   }
   return { status: res.status, json };
 }
-const newRoom = async (format = "all") => (await api("POST", "/api/rooms", { format })).json.code;
+const newRoom = async (format = "all", crew = undefined) => (await api("POST", "/api/rooms", { format, crew })).json.code;
 const joinApi = async (code, name) => (await api("POST", `/api/rooms/${code}/join`, { name })).json;
 const act = (code, seat, type, extra = {}) => api("POST", `/api/rooms/${code}/action`, { pid: seat.pid, token: seat.token, type, ...extra });
 
@@ -269,8 +272,8 @@ async function seatInBrowser(code, name, options = {}) {
 }
 
 /** A room with a browser as host. `settings` go on top of the plain defaults. */
-async function hostRoom({ format = "all", settings = {}, name = "Hamada", ...options } = {}) {
-  const code = await newRoom(format);
+async function hostRoom({ format = "all", settings = {}, name = "Hamada", crew, ...options } = {}) {
+  const code = await newRoom(format, crew);
   const host = await seatInBrowser(code, name, options);
   await act(code, host.seat, "settings", { ...PLAIN, ...settings });
   return { code, host };
@@ -540,6 +543,25 @@ test("home: the Theme button switches between Classic and Molok at once, and the
   equal(await background(), classic, "with Classic's colours");
 });
 
+test("home: on narrow phones the name and the buttons of the top bar never overlap, in either look or language", async () => {
+  for (const width of [360, 390]) {
+    for (const lang of ["ar", "en"]) {
+      const page = await open(`/${lang}`, { viewport: { width, height: 740 } });
+      for (const look of ["Classic", "Molok"]) {
+        await page.evaluate((on) => (on ? document.documentElement.setAttribute("data-theme", "molok") : document.documentElement.removeAttribute("data-theme")), look === "Molok");
+        await page.evaluate(() => document.fonts.ready);
+        const gap = await page.evaluate(() => {
+          const name = document.querySelector("header a span").getBoundingClientRect();
+          const buttons = [...document.querySelectorAll("header > div a, header > div button")].map((b) => b.getBoundingClientRect());
+          return Math.min(...buttons.map((b) => Math.max(b.left - name.right, name.left - b.right)));
+        });
+        assert(gap >= 2, `${look}, ${lang}, ${width} wide: ${gap.toFixed(1)}px between the name and the buttons`);
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${look}, ${lang}, ${width} wide: the page scrolls sideways`);
+      }
+    }
+  }
+});
+
 test("home: the chosen format makes that kind of room", async () => {
   for (const [name, format] of [
     [/Buzzer/, "buzz"],
@@ -633,7 +655,16 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   await guest.locator("[data-summary]").getByText("10 questions").waitFor();
   equal(await guest.locator("fieldset").count(), 0, "a guest's lobby has no settings form");
   equal(await guest.getByRole("button", { name: "Start the game" }).count(), 0, "a guest has no start button");
-  equal(await host.getByRole("radiogroup", { name: "How many questions" }).getByRole("radio").allTextContents().then((all) => all.map((s) => s.match(/^\d+/)[0])), ["10", "20", "30", "40"], "question counts on offer");
+  equal(await host.getByRole("radiogroup", { name: "How many questions" }).getByRole("radio").allTextContents().then((all) => all.map((s) => s.match(/^\d+/)[0])), ["10", "20", "30", "40", "50", "60", "80", "100"], "question counts on offer");
+  await host.getByRole("radio", { name: "40 questions" }).click();
+  await guest.locator("[data-summary]").getByText("40 questions").waitFor();
+  // A long game says that the help tools come more than once, on every phone it is chosen on.
+  equal(await host.locator("[data-help-sets]").count(), 0, "no such note for 40 questions");
+  await host.getByRole("radio", { name: "100 questions" }).click();
+  await host.locator("[data-help-sets]").getByText("times 3").waitFor();
+  await guest.locator("[data-summary]").getByText("100 questions").waitFor();
+  await host.getByRole("switch", { name: "Mixed round" }).click();
+  await host.locator('[role=switch][aria-label="Mixed round"][aria-checked=false]').waitFor();
   await host.getByRole("radio", { name: "40 questions" }).click();
   await guest.locator("[data-summary]").getByText("40 questions").waitFor();
   equal(guest.feed.view.rounds, 8, "forty questions is eight rounds");
@@ -724,8 +755,19 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   assert(rows[0].includes("Hamada") && rows[1].includes("Mokhtar"), `final order: ${rows.join(" | ")}`);
   equal(await host.locator(".confetti").count(), 1, "confetti for the winner");
 
-  // The crew has now seen those fifteen.
-  equal((await api("GET", "/api/crews")).json.crews[0].seen >= 15, true, "questions remembered as seen");
+  // The crew has now seen those ten.
+  equal((await api("GET", "/api/crews")).json.crews[0].seen >= 10, true, "questions remembered as seen");
+
+  // The final screen lists the game's questions: all right on one phone, all wrong with what was said on the other.
+  equal((await host.locator("[data-recap-score]").textContent()).trim(), "10 right of 10", "the host's score in the list");
+  equal((await guest.locator("[data-recap-score]").textContent()).trim(), "0 right of 10", "the guest's score in the list");
+  await guest.locator(".recap summary").click();
+  equal(await guest.locator('[data-recap="wrong"]').count(), 10, "every question is listed");
+  const answers = await guest.locator(".recap li b").allTextContents();
+  assert(answers.length === 10 && answers.every((a) => a.trim()), `with the right answer to each: ${answers.join(" | ")}`);
+  const last = byId.get(q.id).a; // a name, a number, true or false, or nothing for things to put in order
+  if (last?.en) equal(answers.at(-1).trim(), last.en, "the last question's answer");
+  assert((await guest.locator(".recap").getByText(/^You said/).count()) > 0, "and what was said instead");
 
   await host.getByRole("button", { name: "Back to the room" }).click();
   await host.getByRole("button", { name: "Start the game" }).waitFor();
@@ -822,18 +864,67 @@ test("online: a flag round shows each flag whole", async () => {
 });
 
 test("online: things to order can be tapped even when one name contains another", async () => {
-  // The games category has four ordering questions, one of them PlayStation, PlayStation 2, 3 and 4.
-  const { code, host } = await hostRoom({ settings: { cats: ["w-games"], types: ["order"] }, viewport: PHONE });
+  // One of the games category's ordering questions is PlayStation, PlayStation 2, 3 and 4. This crew has seen all the others, so it comes up first.
+  const crew = (await api("POST", "/api/crews", { name: "Order crew" })).json.crew.id;
+  const others = LIBRARY.filter((q) => q.cat === "w-games" && q.type === "order" && q.id !== "w-games-1-030").map((q) => q.id);
+  await api("POST", "/api/seen", { crew, ids: others });
+  const { code, host } = await hostRoom({ crew, settings: { cats: ["w-games"], types: ["order"] }, viewport: PHONE });
   let q = await start(code, host);
-  const asked = [];
-  for (let i = 0; i < 4; i++) {
-    asked.push(q.id);
-    await tapAnswer(host, q, "right");
-    equal(await stampText(host), "Right!", `${q.id}: the stamp`);
+  for (let i = 0; i < 5 && q.id !== "w-games-1-030"; i++) {
     await skip(code, host);
-    if (i < 3) q = await question(host, q.key);
+    await skip(code, host);
+    q = await question(host, q.key);
   }
-  assert(asked.includes("w-games-1-030"), `the PlayStation question should come up among ${asked.join(", ")}`);
+  equal(q.id, "w-games-1-030", "the PlayStation question comes up");
+  await tapAnswer(host, q, "right");
+  equal(await stampText(host), "Right!", "the stamp");
+});
+
+test("online: on a laptop the keys 1 to 4 answer, digits and Enter send a number, and Space buzzes", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["mc"] } });
+  await bot(code, "Mokhtar");
+  const q = await start(code, host);
+  await host.locator(".opts").waitFor();
+  equal(await host.locator(".opts .keycap").count(), 4, "each answer shows its key");
+  const key = String(q.options.findIndex((o) => o.en === byId.get(q.id).a.en) + 1);
+  await host.keyboard.press("5"); // no such answer: nothing happens
+  equal(await host.locator(".opt-mine").count(), 0, "nothing chosen yet");
+  await host.keyboard.press(key);
+  await until(() => host.feed.view.yours.answer === Number(key) - 1, "the key to send that answer");
+  equal(host.problems, [], "errors on screen");
+
+  const number = await hostRoom({ settings: { types: ["num"] }, name: "Salma" });
+  await bot(number.code, "Karim");
+  await start(number.code, number.host);
+  await number.host.locator(".keypad").waitFor();
+  for (const k of ["4", "7", "Backspace", "2"]) await number.host.keyboard.press(k);
+  equal((await number.host.locator(".num-display").textContent()).trim().slice(0, 2), "42", "the digits typed");
+  await number.host.keyboard.press("Enter");
+  await until(() => number.host.feed.view.yours.answer === 42, "Enter to send the number");
+
+  const buzz = await hostRoom({ format: "buzz", settings: { types: ["mc"] }, name: "Mona" });
+  await bot(buzz.code, "Ali");
+  await start(buzz.code, buzz.host);
+  await buzz.host.locator(".buzzer[data-key]").waitFor({ timeout: 15000 });
+  await buzz.host.keyboard.press("Space");
+  await until(() => buzz.host.feed.view.buzz?.by === buzz.host.seat.pid, "Space to buzz");
+});
+
+test("home: a closed tab finds its way back to the room, until you leave it", async () => {
+  const { code, host } = await hostRoom({ viewport: PHONE });
+  await host.goto(`${BASE}/en`, { waitUntil: "networkidle" });
+  const back = host.locator("[data-back-to-room]");
+  await back.waitFor();
+  assert((await back.textContent()).includes(code), "the room it goes back to");
+  await back.click();
+  await host.waitForURL(`**/en/room/${code}`);
+  await host.getByRole("button", { name: "Start the game" }).waitFor();
+  equal(await lobbyNames(host), ["Hamada"], "in the same seat, not a second one");
+  await host.getByRole("button", { name: "Leave" }).click();
+  await host.waitForURL("**/en");
+  await host.waitForLoadState("networkidle");
+  equal(await back.count(), 0, "no way back once you have left");
+  equal(host.problems, [], "errors on screen");
 });
 
 test("online: the 50:50 takes two wrong answers off your phone only", async () => {
@@ -972,7 +1063,7 @@ test("online: equal scores share first place, and both wear the crown", async ()
   await act(code, host.seat, "stop");
   await host.getByRole("heading", { name: /It's a tie/ }).waitFor();
   equal(await host.locator('ol li[data-place="1"]').count(), 2, "both in first place");
-  equal(await host.locator("ol li svg").count(), 2, "both crowned");
+  equal(await host.locator("ol li[data-place] svg").count(), 2, "both crowned");
   equal(host.problems, [], "errors on screen");
 });
 
@@ -1505,7 +1596,7 @@ let failed = 0;
 try {
   await startServer();
   await startBrowser();
-  const chosen = tests.filter((t) => !only || t.name.includes(only));
+  const chosen = tests.filter((t, i) => (!only || t.name.includes(only)) && Math.floor((i * parts) / tests.length) === part - 1);
   console.log(`Running ${chosen.length} end-to-end tests against ${BASE} (${LIBRARY.length} questions, types: ${TYPES.join(", ")})\n`);
   for (const t of chosen) {
     const started = Date.now();
