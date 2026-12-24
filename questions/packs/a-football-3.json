@@ -1,0 +1,1855 @@
+{
+  "pack": "a-football-3",
+  "about": "Africa Cup finals and heroes, Egyptian players and their nicknames, Arab national teams, the Asian Cup, the 2022 World Cup and Arab derbies.",
+  "questions": [
+    {
+      "id": "a-football-3-001",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي جاب هدف مصر في نهائي أمم أفريقيا 2008؟",
+        "en": "Who scored Egypt's goal in the 2008 Africa Cup of Nations final?"
+      },
+      "a": {
+        "ar": "محمد أبو تريكة",
+        "en": "Mohamed Aboutrika"
+      },
+      "x": [
+        {
+          "ar": "محمد زيدان",
+          "en": "Mohamed Zidan"
+        },
+        {
+          "ar": "عمرو زكي",
+          "en": "Amr Zaki"
+        },
+        {
+          "ar": "عماد متعب",
+          "en": "Emad Moteab"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Aboutrika",
+          "ev": [
+            "Aboutrika",
+            "he also scored the winning goal to help Egypt win the 2008 Africa Cup of Nations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-002",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "مصر كسبت نهائي أمم أفريقيا 2008 على غانا.",
+        "en": "Egypt beat Ghana in the 2008 Africa Cup of Nations final."
+      },
+      "a": false,
+      "note": {
+        "ar": "النهائي ده كان قدام الكاميرون، وخلص 1-0.",
+        "en": "That final was against Cameroon, and ended 1-0."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2008 Africa Cup of Nations final",
+          "ev": [
+            "Egypt defeated Cameroon 1 0",
+            "sixth title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-003",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي جاب هدف الفوز لمصر على غانا في نهائي أمم أفريقيا 2010؟",
+        "en": "Who scored Egypt's winner against Ghana in the 2010 Africa Cup of Nations final?"
+      },
+      "a": {
+        "ar": "جدو",
+        "en": "Gedo"
+      },
+      "x": [
+        {
+          "ar": "عماد متعب",
+          "en": "Emad Moteab"
+        },
+        {
+          "ar": "محمد زيدان",
+          "en": "Mohamed Zidan"
+        },
+        {
+          "ar": "أحمد حسن",
+          "en": "Ahmed Hassan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "محمد ناجي (جدو)",
+          "ev": [
+            "سجل هدف الفوز في نهايي كاس الامم الافريقيه علي منتخب غانا",
+            "هداف البطوله"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2010 Africa Cup of Nations",
+          "ev": [
+            "top scorer",
+            "Gedo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-004",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المصري اللي اتاختار أحسن لاعب في أمم أفريقيا 2006 و2010؟",
+        "en": "Which Egyptian was named best player of the Africa Cup of Nations in both 2006 and 2010?"
+      },
+      "a": {
+        "ar": "أحمد حسن",
+        "en": "Ahmed Hassan"
+      },
+      "x": [
+        {
+          "ar": "محمد أبو تريكة",
+          "en": "Mohamed Aboutrika"
+        },
+        {
+          "ar": "عصام الحضري",
+          "en": "Essam El Hadary"
+        },
+        {
+          "ar": "محمد زيدان",
+          "en": "Mohamed Zidan"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Hassan (footballer, born 1975)",
+          "ev": [
+            "Ahmed Hassan",
+            "he was named best player of the tournament",
+            "a feat he repeated in 2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-005",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد حسن لعب لأنهي نادي بلجيكي قبل ما يرجع مصر للأهلي؟",
+        "en": "Which Belgian club did Ahmed Hassan play for before coming home to Al Ahly?"
+      },
+      "a": {
+        "ar": "أندرلخت",
+        "en": "Anderlecht"
+      },
+      "x": [
+        {
+          "ar": "كلوب بروج",
+          "en": "Club Brugge"
+        },
+        {
+          "ar": "ستاندار لييج",
+          "en": "Standard Liège"
+        },
+        {
+          "ar": "جنك",
+          "en": "Genk"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Hassan (footballer, born 1975)",
+          "ev": [
+            "he chose to move to",
+            "Anderlecht",
+            "Belgian first division champions"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ahmed Hassan (footballer, born 1975)",
+          "ev": [
+            "move to Egyptian club Al Ahly",
+            "Ahmed Hassan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-006",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي سجل ضربة الجزاء المشهورة لمصر قدام هولندا في كأس العالم 1990؟",
+        "en": "Who scored Egypt's famous penalty against the Netherlands at the 1990 World Cup?"
+      },
+      "a": {
+        "ar": "مجدي عبد الغني",
+        "en": "Magdi Abdelghani"
+      },
+      "x": [
+        {
+          "ar": "حسام حسن",
+          "en": "Hossam Hassan"
+        },
+        {
+          "ar": "جمال عبد الحميد",
+          "en": "Gamal Abdelhamid"
+        },
+        {
+          "ar": "طاهر أبو زيد",
+          "en": "Taher Abouzeid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Magdi Abdelghani",
+          "ev": [
+            "Abdelghani",
+            "he scored a penalty against",
+            "Netherlands",
+            "1990 FIFA World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-007",
+      "cat": "a-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "كنت هداف أمم أفريقيا 1959 وأنا لاعب.",
+          "en": "As a player, I was top scorer of the 1959 Africa Cup of Nations."
+        },
+        {
+          "ar": "كسبت مع الزمالك بطولة أفريقيا للأندية سنة 1993 وأنا مدرب.",
+          "en": "As a coach, I won Africa's champions' cup with Zamalek in 1993."
+        },
+        {
+          "ar": "وصلت بمنتخب مصر لكأس العالم 1990.",
+          "en": "I took Egypt to the 1990 World Cup."
+        },
+        {
+          "ar": "وكسبت مع مصر أمم أفريقيا 1998.",
+          "en": "And I won the 1998 Africa Cup of Nations with Egypt."
+        }
+      ],
+      "a": {
+        "ar": "محمود الجوهري",
+        "en": "Mahmoud El-Gohary"
+      },
+      "x": [
+        {
+          "ar": "حسن شحاتة",
+          "en": "Hassan Shehata"
+        },
+        {
+          "ar": "طه إسماعيل",
+          "en": "Taha Ismail"
+        },
+        {
+          "ar": "أنور سلامة",
+          "en": "Anwar Salama"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1959 African Cup of Nations",
+          "ev": [
+            "Mahmoud El Gohary",
+            "top scorer of this edition"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El-Gohary",
+          "ev": [
+            "with Zamalek SC",
+            "1993 African Cup of Champions Clubs"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El-Gohary",
+          "ev": [
+            "qualified for the FIFA World Cup in 1990",
+            "Under his leadership"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mahmoud El-Gohary",
+          "ev": [
+            "Africa Cup of Nations in 1998",
+            "El Gohary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-008",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين المعلق الرياضي اللي كانوا بيلقبوه «شيخ المعلقين»؟",
+        "en": "Which commentator was known as the \"Sheikh of Commentators\"?"
+      },
+      "a": {
+        "ar": "محمد لطيف",
+        "en": "Mohamed Latif"
+      },
+      "x": [
+        {
+          "ar": "ميمي الشربيني",
+          "en": "Mimi El Sherbini"
+        },
+        {
+          "ar": "مدحت شلبي",
+          "en": "Medhat Shalaby"
+        },
+        {
+          "ar": "حمادة إمام",
+          "en": "Hamada Emam"
+        }
+      ],
+      "note": {
+        "ar": "وكان لاعب في الزمالك ومنتخب مصر، ولعب كأس العالم 1934.",
+        "en": "He also played for Zamalek and Egypt, and was at the 1934 World Cup."
+      },
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "محمد لطيف",
+          "ev": [
+            "محمد لطيف",
+            "وكان يلقب بشيخ المعلقين"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-009",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين المهاجم المصري اللي لعب في إنجلترا لفولهام سنة 1911؟",
+        "en": "Which Egyptian forward played in England for Fulham back in 1911?"
+      },
+      "a": {
+        "ar": "حسين حجازي",
+        "en": "Hussein Hegazi"
+      },
+      "x": [
+        {
+          "ar": "مختار التتش",
+          "en": "Mokhtar El Tetsh"
+        },
+        {
+          "ar": "عبد الرحمن فوزي",
+          "en": "Abdelrahman Fawzy"
+        },
+        {
+          "ar": "علي الحسني",
+          "en": "Ali El Hassani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hussein Hegazi",
+          "ev": [
+            "Dulwich Hamlet",
+            "Fulham",
+            "1911",
+            "in his only Football League appearance for Fulham"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hussein Hegazi",
+          "ev": [
+            "Hussein Hegazi",
+            "Egyptian international"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-010",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "محمود حسن لاعب منتخب مصر مشهور باسم لاعب فرنسي. أنهي اسم؟",
+        "en": "Egypt winger Mahmoud Hassan is known by the name of which French player?"
+      },
+      "a": {
+        "ar": "تريزيجيه",
+        "en": "Trezeguet"
+      },
+      "x": [
+        {
+          "ar": "زيزو",
+          "en": "Zizou"
+        },
+        {
+          "ar": "ريبيري",
+          "en": "Ribéry"
+        },
+        {
+          "ar": "أنيلكا",
+          "en": "Anelka"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Trézéguet (Egyptian footballer)",
+          "ev": [
+            "nickname is taken from the French former footballer David Trezeguet",
+            "Mahmoud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-011",
+      "cat": "a-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: محمد صلاح اتولد في قرية ___ في محافظة الغربية.",
+        "en": "Complete: Mohamed Salah was born in the village of ___ in Gharbia."
+      },
+      "a": {
+        "ar": "نجريج",
+        "en": "Nagrig"
+      },
+      "x": [
+        {
+          "ar": "ميت أبو الكوم",
+          "en": "Mit Abu El Kom"
+        },
+        {
+          "ar": "شبرا ملس",
+          "en": "Shubra Malas"
+        },
+        {
+          "ar": "دنشواي",
+          "en": "Denshawai"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "born on 15 June 1992 in Nagrig",
+            "Gharbia Governorate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-012",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "ضربة جزاء صلاح في آخر دقيقة سنة 2017، اللي وصّلت مصر لكأس العالم، كانت قدام غانا.",
+        "en": "Salah's last-minute penalty in 2017 that sent Egypt to the World Cup was against Ghana."
+      },
+      "a": false,
+      "note": {
+        "ar": "كانت قدام الكونغو.",
+        "en": "It was against Congo."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Salah",
+          "ev": [
+            "victory over Congo",
+            "penalty in the last minute",
+            "first World Cup finals since the 1990"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-014",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين حارس مصر اللي أخد جايزة رجل المباراة في أول ماتش لينا في كأس العالم 2018؟",
+        "en": "Which Egyptian goalkeeper was named man of the match in Egypt's opening game at the 2018 World Cup?"
+      },
+      "a": {
+        "ar": "محمد الشناوي",
+        "en": "Mohamed El Shenawy"
+      },
+      "x": [
+        {
+          "ar": "شريف إكرامي",
+          "en": "Sherif Ekramy"
+        },
+        {
+          "ar": "محمد عواد",
+          "en": "Mohamed Awad"
+        },
+        {
+          "ar": "أحمد الشناوي",
+          "en": "Ahmed El Shenawy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed El Shenawy",
+          "ev": [
+            "El Shenawy",
+            "Man of the Match in the first match",
+            "several saves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-015",
+      "cat": "a-football",
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "عصام الحضري كان عنده كام سنة لما لعب في كأس العالم 2018؟",
+        "en": "How old was Essam El Hadary when he played at the 2018 World Cup?"
+      },
+      "a": 45,
+      "note": {
+        "ar": "وفي الماتش ده صد ضربة جزاء قدام السعودية.",
+        "en": "In that match, against Saudi Arabia, he saved a penalty."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Essam El Hadary",
+          "ev": [
+            "2018 World Cup",
+            "At the age of 45 years and 161 days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-016",
+      "cat": "a-football",
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🚜⚽",
+      "q": {
+        "ar": "أنهي مهاجم مصري كان لقبه على اسم الآلة دي؟",
+        "en": "Which Egyptian striker was nicknamed after this machine?"
+      },
+      "a": {
+        "ar": "عمرو زكي",
+        "en": "Amr Zaki"
+      },
+      "x": [
+        {
+          "ar": "عماد متعب",
+          "en": "Emad Moteab"
+        },
+        {
+          "ar": "ميدو",
+          "en": "Mido"
+        },
+        {
+          "ar": "عمرو جمال",
+          "en": "Amr Gamal"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Zaki",
+          "ev": [
+            "fans nicknamed him the Bulldozer",
+            "Zaki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-017",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نادي إنجليزي استعار عمرو زكي من الزمالك سنة 2008؟",
+        "en": "Which English club took Amr Zaki on loan from Zamalek in 2008?"
+      },
+      "a": {
+        "ar": "ويجان",
+        "en": "Wigan Athletic"
+      },
+      "x": [
+        {
+          "ar": "بولتون",
+          "en": "Bolton Wanderers"
+        },
+        {
+          "ar": "ستوك سيتي",
+          "en": "Stoke City"
+        },
+        {
+          "ar": "ميدلسبره",
+          "en": "Middlesbrough"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Amr Zaki",
+          "ev": [
+            "22 July 2008",
+            "Wigan Athletic completed a one year loan deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-018",
+      "cat": "a-football",
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي جاب هدفين مصر الاتنين في كأس العالم 1934؟",
+        "en": "Who scored both of Egypt's goals at the 1934 World Cup?"
+      },
+      "a": {
+        "ar": "عبد الرحمن فوزي",
+        "en": "Abdelrahman Fawzy"
+      },
+      "x": [
+        {
+          "ar": "مختار التتش",
+          "en": "Mokhtar El Tetsh"
+        },
+        {
+          "ar": "محمد لطيف",
+          "en": "Mohamed Latif"
+        },
+        {
+          "ar": "إسماعيل رأفت",
+          "en": "Ismail Raafat"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abdelrahman Fawzy",
+          "ev": [
+            "the first African footballer to score at the World Cup",
+            "scored twice for Egypt",
+            "1934"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Abdelrahman Fawzy",
+          "ev": [
+            "Abdelrahman Fawzy",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-019",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أحمد حجازي راح سنة 2017 من الأهلي لأنهي نادي إنجليزي؟",
+        "en": "In 2017 Ahmed Hegazi left Al Ahly for which English club?"
+      },
+      "a": {
+        "ar": "وست بروميتش",
+        "en": "West Bromwich Albion"
+      },
+      "x": [
+        {
+          "ar": "هال سيتي",
+          "en": "Hull City"
+        },
+        {
+          "ar": "ساوثهامبتون",
+          "en": "Southampton"
+        },
+        {
+          "ar": "ليستر سيتي",
+          "en": "Leicester City"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ahmed Hegazi",
+          "ev": [
+            "17 July 2017",
+            "joined Premier League",
+            "West Bromwich Albion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-020",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "رمضان صبحي خرج من الأهلي سنة 2016 لأنهي نادي إنجليزي؟",
+        "en": "Which English club did Ramadan Sobhi join from Al Ahly in 2016?"
+      },
+      "a": {
+        "ar": "ستوك سيتي",
+        "en": "Stoke City"
+      },
+      "x": [
+        {
+          "ar": "سندرلاند",
+          "en": "Sunderland"
+        },
+        {
+          "ar": "أستون فيلا",
+          "en": "Aston Villa"
+        },
+        {
+          "ar": "فولهام",
+          "en": "Fulham"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ramadan Sobhi",
+          "ev": [
+            "July 2016",
+            "he joined English side Stoke City"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-021",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "حازم إمام احترف في أنهي نادي إيطالي؟",
+        "en": "Which Italian club did Hazem Emam play for?"
+      },
+      "a": {
+        "ar": "أودينيزي",
+        "en": "Udinese"
+      },
+      "x": [
+        {
+          "ar": "بارما",
+          "en": "Parma"
+        },
+        {
+          "ar": "بولونيا",
+          "en": "Bologna"
+        },
+        {
+          "ar": "ليتشي",
+          "en": "Lecce"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "حازم إمام",
+          "ev": [
+            "انضم الي نادي اودينيزي",
+            "الزمالك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-022",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "محمد زيدان، ابن بورسعيد، كسب الدوري الألماني مع أنهي نادي؟",
+        "en": "Port Said-born Mohamed Zidan won the German league with which club?"
+      },
+      "a": {
+        "ar": "بوروسيا دورتموند",
+        "en": "Borussia Dortmund"
+      },
+      "x": [
+        {
+          "ar": "هامبورج",
+          "en": "Hamburg"
+        },
+        {
+          "ar": "فيردر بريمن",
+          "en": "Werder Bremen"
+        },
+        {
+          "ar": "ماينز",
+          "en": "Mainz"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mohamed Zidan",
+          "ev": [
+            "Zidan left Borussia Dortmund",
+            "crowned champions of the Bundesliga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-023",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين لاعب الأهلي اللي جمهوره لقبه «الزئبقي»؟",
+        "en": "Which Al Ahly player did the fans nickname \"the Mercurial\"?"
+      },
+      "a": {
+        "ar": "محمد بركات",
+        "en": "Mohamed Barakat"
+      },
+      "x": [
+        {
+          "ar": "محمد شوقي",
+          "en": "Mohamed Shawky"
+        },
+        {
+          "ar": "حسام عاشور",
+          "en": "Hossam Ashour"
+        },
+        {
+          "ar": "أحمد فتحي",
+          "en": "Ahmed Fathy"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "محمد بركات",
+          "ev": [
+            "بركات",
+            "اطلق عليه جمهوره لقب الزئبقي",
+            "النادي الاهلي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-025",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين صاحب الهدف الوحيد في نهائي أمم أفريقيا 2019؟",
+        "en": "Who scored the only goal of the 2019 Africa Cup of Nations final?"
+      },
+      "a": {
+        "ar": "بغداد بونجاح",
+        "en": "Baghdad Bounedjah"
+      },
+      "x": [
+        {
+          "ar": "رياض محرز",
+          "en": "Riyad Mahrez"
+        },
+        {
+          "ar": "يوسف بلايلي",
+          "en": "Youcef Belaïli"
+        },
+        {
+          "ar": "إسلام سليماني",
+          "en": "Islam Slimani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2019 Africa Cup of Nations final",
+          "ev": [
+            "only goal of the match",
+            "Baghdad Bounedjah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-026",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي جاب هدف مصر في نهائي أمم أفريقيا 2017؟",
+        "en": "Who scored Egypt's goal in the 2017 Africa Cup of Nations final?"
+      },
+      "a": {
+        "ar": "محمد النني",
+        "en": "Mohamed Elneny"
+      },
+      "x": [
+        {
+          "ar": "محمد صلاح",
+          "en": "Mohamed Salah"
+        },
+        {
+          "ar": "عبد الله السعيد",
+          "en": "Abdallah El Said"
+        },
+        {
+          "ar": "محمود كهربا",
+          "en": "Mahmoud Kahraba"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2017 Africa Cup of Nations final",
+          "ev": [
+            "took a 1 0 lead on a goal by Mohamed Elneny",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-027",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "السنغال كسبت مصر بضربات الترجيح في نهائي أمم أفريقيا اللي اتلعب أوائل 2022.",
+        "en": "Senegal beat Egypt on penalties in the Africa Cup of Nations final played in early 2022."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2021 Africa Cup of Nations final",
+          "ev": [
+            "won 4 2 by Senegal on penalties",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-028",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مصر كسبت نهائي أمم أفريقيا 1998 2-0 على مين؟",
+        "en": "Egypt beat which team 2–0 in the 1998 Africa Cup of Nations final?"
+      },
+      "a": {
+        "ar": "جنوب أفريقيا",
+        "en": "South Africa"
+      },
+      "x": [
+        {
+          "ar": "غانا",
+          "en": "Ghana"
+        },
+        {
+          "ar": "الكاميرون",
+          "en": "Cameroon"
+        },
+        {
+          "ar": "كوت ديفوار",
+          "en": "Ivory Coast"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1998 African Cup of Nations",
+          "ev": [
+            "defeating defending champions South Africa",
+            "2 0",
+            "Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-030",
+      "cat": "a-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل لقب منتخب العراق: «أسود ___»",
+        "en": "Complete Iraq's nickname: \"Lions of ___\""
+      },
+      "a": {
+        "ar": "الرافدين",
+        "en": "Mesopotamia"
+      },
+      "x": [
+        {
+          "ar": "الأطلس",
+          "en": "the Atlas"
+        },
+        {
+          "ar": "قاسيون",
+          "en": "Qasioun"
+        },
+        {
+          "ar": "الصحراء",
+          "en": "the Desert"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Iraq national football team",
+          "ev": [
+            "nicknamed the Lions of Mesopotamia",
+            "Iraq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-031",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي منتخب عربي مشهور بلقب «النشامى»؟",
+        "en": "Which Arab national team is nicknamed \"Al-Nashama\" (the Chivalrous Ones)?"
+      },
+      "a": {
+        "ar": "الأردن",
+        "en": "Jordan"
+      },
+      "x": [
+        {
+          "ar": "البحرين",
+          "en": "Bahrain"
+        },
+        {
+          "ar": "سلطنة عمان",
+          "en": "Oman"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jordan national football team",
+          "ev": [
+            "Nicknamed Al Nashama",
+            "Jordan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-032",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي منتخب خليجي لقبه «الأبيض»؟",
+        "en": "Which Gulf national team is nicknamed \"the Whites\" (Al-Abyad)?"
+      },
+      "a": {
+        "ar": "الإمارات",
+        "en": "United Arab Emirates"
+      },
+      "x": [
+        {
+          "ar": "قطر",
+          "en": "Qatar"
+        },
+        {
+          "ar": "الكويت",
+          "en": "Kuwait"
+        },
+        {
+          "ar": "البحرين",
+          "en": "Bahrain"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "United Arab Emirates national football team",
+          "ev": [
+            "United Arab Emirates is known",
+            "Al Abyad",
+            "the Whites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-034",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "«فرسان المتوسط» لقب أنهي منتخب عربي؟",
+        "en": "\"The Mediterranean Knights\" is the nickname of which Arab national team?"
+      },
+      "a": {
+        "ar": "ليبيا",
+        "en": "Libya"
+      },
+      "x": [
+        {
+          "ar": "لبنان",
+          "en": "Lebanon"
+        },
+        {
+          "ar": "تونس",
+          "en": "Tunisia"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Libya national football team",
+          "ev": [
+            "the Mediterranean Knights first game",
+            "Libya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-035",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "منتخب «الفدائي» بيمثل أنهي بلد؟",
+        "en": "The national team nicknamed \"Al-Fidai\" represents which country?"
+      },
+      "a": {
+        "ar": "فلسطين",
+        "en": "Palestine"
+      },
+      "x": [
+        {
+          "ar": "لبنان",
+          "en": "Lebanon"
+        },
+        {
+          "ar": "اليمن",
+          "en": "Yemen"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Palestine national football team",
+          "ev": [
+            "the Palestinian team is known by various nicknames",
+            "Palestinian Fedayeen"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Palestine national football team",
+          "ev": [
+            "Palestine",
+            "national football team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-036",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي منتخب عربي لقبه «المرابطون»؟",
+        "en": "Which Arab national team is nicknamed \"Les Mourabitounes\"?"
+      },
+      "a": {
+        "ar": "موريتانيا",
+        "en": "Mauritania"
+      },
+      "x": [
+        {
+          "ar": "جزر القمر",
+          "en": "Comoros"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco"
+        },
+        {
+          "ar": "جيبوتي",
+          "en": "Djibouti"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "ar",
+          "title": "منتخب موريتانيا لكرة القدم",
+          "ev": [
+            "الملقب باسم الدوله المرابطيه المرابطون",
+            "ممثل موريتانيا الرسمي"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-037",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "السعودية هي أول منتخب عربي يكسب كأس آسيا.",
+        "en": "Saudi Arabia was the first Arab team to win the Asian Cup."
+      },
+      "a": false,
+      "note": {
+        "ar": "الكويت سبقتها وكسبت البطولة سنة 1980.",
+        "en": "Kuwait got there first, winning it in 1980."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "AFC Asian Cup",
+          "ev": [
+            "Kuwait",
+            "becoming the first Arab",
+            "to win the championship in 1980"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-038",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين صاحب ضربة الرأس اللي كسبت نهائي كأس آسيا 2007؟",
+        "en": "Whose header won the 2007 Asian Cup final?"
+      },
+      "a": {
+        "ar": "يونس محمود",
+        "en": "Younis Mahmoud"
+      },
+      "x": [
+        {
+          "ar": "نشأت أكرم",
+          "en": "Nashat Akram"
+        },
+        {
+          "ar": "هوار ملا محمد",
+          "en": "Hawar Mulla Mohammed"
+        },
+        {
+          "ar": "ياسر القحطاني",
+          "en": "Yasser Al-Qahtani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "2007 AFC Asian Cup final",
+          "ev": [
+            "Younis Mahmoud header",
+            "sealing the victory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-039",
+      "cat": "a-football",
+      "d": 3,
+      "type": "num",
+      "q": {
+        "ar": "المهاجم القطري المعز علي سجل كام جول في كأس آسيا 2019؟",
+        "en": "How many goals did Qatar striker Almoez Ali score at the 2019 Asian Cup?"
+      },
+      "a": 9,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Almoez Ali",
+          "ev": [
+            "2019 Asian Cup, he scored a record nine goals",
+            "best player"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Almoez Ali",
+          "ev": [
+            "Almoez Ali",
+            "Qatar national team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-041",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي نادي قطري كسب دوري أبطال آسيا سنة 2011؟",
+        "en": "Which Qatari club won the 2011 AFC Champions League?"
+      },
+      "a": {
+        "ar": "السد",
+        "en": "Al Sadd"
+      },
+      "x": [
+        {
+          "ar": "الدحيل",
+          "en": "Al-Duhail"
+        },
+        {
+          "ar": "الريان",
+          "en": "Al-Rayyan"
+        },
+        {
+          "ar": "الغرافة",
+          "en": "Al-Gharafa"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al Sadd SC",
+          "ev": [
+            "they won the 2011 AFC Champions League",
+            "Al Sadd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-042",
+      "cat": "a-football",
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "ملعب «محمد الخامس» المشهور موجود في الدار البيضاء.",
+        "en": "The famous Stade Mohammed V is in Casablanca."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casablanca derby",
+          "ev": [
+            "rivals Raja CA and Wydad AC",
+            "Stade Mohamed V"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Stade Mohammed V",
+          "ev": [
+            "Casablanca",
+            "Morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-043",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "ديربي الدار البيضاء بيجمع الرجاء وأنهي نادي؟",
+        "en": "The Casablanca derby is between Raja and which club?"
+      },
+      "a": {
+        "ar": "الوداد",
+        "en": "Wydad"
+      },
+      "x": [
+        {
+          "ar": "الجيش الملكي",
+          "en": "AS FAR"
+        },
+        {
+          "ar": "الفتح الرباطي",
+          "en": "Fath Union Sport"
+        },
+        {
+          "ar": "المغرب الفاسي",
+          "en": "MAS Fez"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Casablanca derby",
+          "ev": [
+            "Casablanca rivals Raja CA and Wydad AC",
+            "derby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-044",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ديربي تونس العاصمة بيجمع الترجي وأنهي نادي؟",
+        "en": "The Tunis derby is between Espérance and which club?"
+      },
+      "a": {
+        "ar": "النادي الإفريقي",
+        "en": "Club Africain"
+      },
+      "x": [
+        {
+          "ar": "النجم الساحلي",
+          "en": "Étoile du Sahel"
+        },
+        {
+          "ar": "النادي الصفاقسي",
+          "en": "CS Sfaxien"
+        },
+        {
+          "ar": "النادي البنزرتي",
+          "en": "CA Bizertin"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tunis derby",
+          "ev": [
+            "Club Africain",
+            "Esperance Sportive de Tunis",
+            "derby"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-045",
+      "cat": "a-football",
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: نادي الترجي التونسي بيتلقب بنادي «الدم و___».",
+        "en": "Complete: Espérance de Tunis is nicknamed the club of \"Blood and ___\"."
+      },
+      "a": {
+        "ar": "الدهب",
+        "en": "Gold"
+      },
+      "x": [
+        {
+          "ar": "النار",
+          "en": "Fire"
+        },
+        {
+          "ar": "المجد",
+          "en": "Glory"
+        },
+        {
+          "ar": "الحديد",
+          "en": "Iron"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Espérance Sportive de Tunis",
+          "ev": [
+            "Esperance",
+            "the Blood and Gold club",
+            "nicknamed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-046",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين المغربي اللي أخد لقب أحسن لاعب في أفريقيا سنة 1998؟",
+        "en": "Which Moroccan was named African Footballer of the Year in 1998?"
+      },
+      "a": {
+        "ar": "مصطفى حجي",
+        "en": "Mustapha Hadji"
+      },
+      "x": [
+        {
+          "ar": "نور الدين نيبت",
+          "en": "Noureddine Naybet"
+        },
+        {
+          "ar": "صلاح الدين بصير",
+          "en": "Salaheddine Bassir"
+        },
+        {
+          "ar": "يوسف شيبو",
+          "en": "Youssef Chippo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mustapha Hadji",
+          "ev": [
+            "Hadji",
+            "African footballer of the year 1998"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-047",
+      "cat": "a-football",
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في مونتريال في كندا.",
+          "en": "I was born in Montreal, Canada."
+        },
+        {
+          "ar": "بدأت الكورة في ناشئين الوداد.",
+          "en": "I started out in the Wydad youth teams."
+        },
+        {
+          "ar": "كسبت جايزة «زامورا» لأحسن حارس في الدوري الإسباني وأنا في إشبيلية.",
+          "en": "At Sevilla I won La Liga's Zamora Trophy for goalkeepers."
+        },
+        {
+          "ar": "صديت ضربتين ترجيح قدام إسبانيا في كأس العالم 2022.",
+          "en": "I saved two penalties against Spain at the 2022 World Cup."
+        }
+      ],
+      "a": {
+        "ar": "ياسين بونو",
+        "en": "Yassine Bounou"
+      },
+      "x": [
+        {
+          "ar": "منير المحمدي",
+          "en": "Munir Mohamedi"
+        },
+        {
+          "ar": "أحمد رضا التكناوتي",
+          "en": "Ahmed Reda Tagnaouti"
+        },
+        {
+          "ar": "بادو الزاكي",
+          "en": "Badou Zaki"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Yassine Bounou",
+          "ev": [
+            "was born in Montreal",
+            "to Moroccan parents"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yassine Bounou",
+          "ev": [
+            "youth career in Morocco playing for Wydad",
+            "Bounou began"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yassine Bounou",
+          "ev": [
+            "Zamora Trophy",
+            "2021 22 La Liga"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Yassine Bounou",
+          "ev": [
+            "two saves during the round of 16 penalty shoot out against Spain",
+            "2022 FIFA World Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-048",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين اللي جاب بالرأس هدف المغرب قدام البرتغال في ربع نهائي كأس العالم 2022؟",
+        "en": "Whose header gave Morocco victory over Portugal in the 2022 World Cup quarter-final?"
+      },
+      "a": {
+        "ar": "يوسف النصيري",
+        "en": "Youssef En-Nesyri"
+      },
+      "x": [
+        {
+          "ar": "حكيم زياش",
+          "en": "Hakim Ziyech"
+        },
+        {
+          "ar": "سفيان بوفال",
+          "en": "Sofiane Boufal"
+        },
+        {
+          "ar": "أشرف حكيمي",
+          "en": "Achraf Hakimi"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Youssef En-Nesyri",
+          "ev": [
+            "quarter final match against Portugal",
+            "En Nesyri",
+            "jumped",
+            "to score the lone goal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-049",
+      "cat": "a-football",
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب المنتخبات العربية دي حسب أول مرة كسبت فيها أمم أفريقيا، من الأقدم للأحدث.",
+        "en": "Order these Arab teams by their first Africa Cup of Nations title, earliest first."
+      },
+      "items": [
+        {
+          "ar": "السودان",
+          "en": "Sudan",
+          "v": "1970"
+        },
+        {
+          "ar": "المغرب",
+          "en": "Morocco",
+          "v": "1976"
+        },
+        {
+          "ar": "الجزائر",
+          "en": "Algeria",
+          "v": "1990"
+        },
+        {
+          "ar": "تونس",
+          "en": "Tunisia",
+          "v": "2004"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "1970 African Cup of Nations",
+          "ev": [
+            "Sudan won its first championship",
+            "1970"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "1976 African Cup of Nations",
+          "ev": [
+            "Morocco won its first championship",
+            "1976"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2019 Africa Cup of Nations final",
+          "ev": [
+            "second Africa Cup of Nations title",
+            "first since 1990"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "2004 African Cup of Nations",
+          "ev": [
+            "Tunisia won the title for the first time",
+            "2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-050",
+      "cat": "a-football",
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "ملعب التدريب اللي جوه نادي الزمالك متسمّي على اسم مين؟",
+        "en": "Zamalek's training stadium inside the club is named after whom?"
+      },
+      "a": {
+        "ar": "حلمي زامورا",
+        "en": "Helmy Zamora"
+      },
+      "x": [
+        {
+          "ar": "حنفي بسطان",
+          "en": "Hanafy Bastan"
+        },
+        {
+          "ar": "يكن حسين",
+          "en": "Yakan Hussein"
+        },
+        {
+          "ar": "نور الدالي",
+          "en": "Nour El Daly"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zamalek SC",
+          "ev": [
+            "players train in Helmy Zamora stadium",
+            "Zamalek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-051",
+      "cat": "a-football",
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الزمالك ونادي الترسانة كان بينهم ديربي اسمه «ديربي ميت عقبة».",
+        "en": "Zamalek and Tersana used to contest a match called the \"Mit Okba derby\"."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zamalek SC",
+          "ev": [
+            "Mit Okba derby is a football match between Zamalek and Tersana",
+            "Giza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-football-3-052",
+      "cat": "a-football",
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«ستاد برج العرب» موجود قرب أنهي مدينة مصرية؟",
+        "en": "Borg El Arab Stadium is near which Egyptian city?"
+      },
+      "a": {
+        "ar": "الإسكندرية",
+        "en": "Alexandria"
+      },
+      "x": [
+        {
+          "ar": "بورسعيد",
+          "en": "Port Said"
+        },
+        {
+          "ar": "الإسماعيلية",
+          "en": "Ismailia"
+        },
+        {
+          "ar": "السويس",
+          "en": "Suez"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Borg El Arab Stadium",
+          "ev": [
+            "Amreya",
+            "25 km west of Alexandria"
+          ]
+        }
+      ]
+    }
+  ]
+}

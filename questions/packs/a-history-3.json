@@ -1,0 +1,2280 @@
+{
+  "pack": "a-history-3",
+  "about": "Everyday life and famous firsts: gods and workers of ancient Egypt, the ancient Near East, Arab scholars and travellers, Cairo landmarks and modern pioneers.",
+  "questions": [
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "الإلهة سخمت، إلهة الحرب عند المصريين القدماء، كان ليها راس إيه؟",
+        "en": "Sekhmet, the ancient Egyptian warrior goddess, had the head of what?"
+      },
+      "a": {
+        "ar": "لبؤة",
+        "en": "A lioness"
+      },
+      "x": [
+        {
+          "ar": "صقر",
+          "en": "A falcon"
+        },
+        {
+          "ar": "كوبرا",
+          "en": "A cobra"
+        },
+        {
+          "ar": "فرس نهر",
+          "en": "A hippopotamus"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sekhmet",
+          "ev": [
+            "lioness",
+            "goddess"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-002"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "المصريين القدماء كانوا بيسمّوا بلدهم «كِمِت». معناها إيه؟",
+        "en": "The ancient Egyptians called their land \"Kemet\". What does it mean?"
+      },
+      "a": {
+        "ar": "الأرض السودا",
+        "en": "The black land"
+      },
+      "x": [
+        {
+          "ar": "أرض الدهب",
+          "en": "The land of gold"
+        },
+        {
+          "ar": "بلد الشمس",
+          "en": "The land of the sun"
+        },
+        {
+          "ar": "هبة النهر",
+          "en": "The gift of the river"
+        }
+      ],
+      "note": {
+        "ar": "نسبة للطمي الغامق اللي كان النيل بيسيبه.",
+        "en": "After the dark soil left behind by the Nile."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Names of Egypt",
+          "ev": [
+            "km t",
+            "black",
+            "soils"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-003"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "رمسيس التاني عمل واحدة من أقدم معاهدات السلام المعروفة مع مين؟",
+        "en": "Ramesses II made one of the oldest known peace treaties with which people?"
+      },
+      "a": {
+        "ar": "الحيثيين",
+        "en": "The Hittites"
+      },
+      "x": [
+        {
+          "ar": "الآشوريين",
+          "en": "The Assyrians"
+        },
+        {
+          "ar": "الفرس",
+          "en": "The Persians"
+        },
+        {
+          "ar": "الإغريق",
+          "en": "The Greeks"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian–Hittite peace treaty",
+          "ev": [
+            "oldest",
+            "peace treaty",
+            "Hittite"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-004"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "وحدة قياس «الذراع» المصرية القديمة كانت مبنية على طول إيه؟",
+        "en": "The ancient Egyptian cubit was based on the length of what?"
+      },
+      "a": {
+        "ar": "الدراع من الكوع لأطراف الصوابع",
+        "en": "The forearm, elbow to fingertips"
+      },
+      "x": [
+        {
+          "ar": "قدم الملك",
+          "en": "The king's foot"
+        },
+        {
+          "ar": "خطوة الجمل",
+          "en": "A camel's stride"
+        },
+        {
+          "ar": "عود القمح",
+          "en": "A stalk of wheat"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cubit",
+          "ev": [
+            "elbow",
+            "tip of the middle finger"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-006"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "حسب المؤرخ هيرودوت، أهل البيت في مصر القديمة كانوا بيعملوا إيه لما قطتهم تموت؟",
+        "en": "According to Herodotus, what did an Egyptian household do when its cat died?"
+      },
+      "a": {
+        "ar": "يحلقوا حواجبهم",
+        "en": "Shaved their eyebrows"
+      },
+      "x": [
+        {
+          "ar": "يصوموا أسبوع",
+          "en": "Fasted for a week"
+        },
+        {
+          "ar": "يلبسوا أبيض شهر",
+          "en": "Wore white for a month"
+        },
+        {
+          "ar": "يقفلوا الشبابيك سنة",
+          "en": "Shut the windows for a year"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cultural depictions of cats",
+          "ev": [
+            "household cat died",
+            "shaved their eyebrows",
+            "herodotus"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-007"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "في عهد رمسيس التالت، عمال دير المدينة عملوا حاجة تعتبر الأولى المسجلة في التاريخ. إيه هي؟",
+        "en": "Under Ramesses III, the workers of Deir el-Medina did something seen as a first in recorded history. What?"
+      },
+      "a": {
+        "ar": "إضراب عن العمل",
+        "en": "Went on strike"
+      },
+      "x": [
+        {
+          "ar": "انتخابات",
+          "en": "Held an election"
+        },
+        {
+          "ar": "ماتش مصارعة",
+          "en": "Staged a wrestling match"
+        },
+        {
+          "ar": "سوق خيري",
+          "en": "Ran a charity market"
+        }
+      ],
+      "note": {
+        "ar": "الحصص بتاعتهم من الأكل كانت اتأخرت.",
+        "en": "Their food rations were late."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Deir el-Medina",
+          "ev": [
+            "strike",
+            "Ramesses III",
+            "recorded"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-008"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "أنهي هرم زاويته بتتغير في نص الطريق لفوق؟",
+        "en": "Which pyramid changes its angle partway up?"
+      },
+      "a": {
+        "ar": "الهرم المنحني",
+        "en": "The Bent Pyramid"
+      },
+      "x": [
+        {
+          "ar": "الهرم الأحمر",
+          "en": "The Red Pyramid"
+        },
+        {
+          "ar": "هرم منقرع",
+          "en": "The Pyramid of Menkaure"
+        },
+        {
+          "ar": "هرم ميدوم",
+          "en": "The Meidum Pyramid"
+        }
+      ],
+      "note": {
+        "ar": "اتبنى للملك سنفرو.",
+        "en": "It was built for King Sneferu."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Bent Pyramid",
+          "ev": [
+            "Bent Pyramid",
+            "54",
+            "43"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-009"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المسلة الناقصة المشهورة لسه راقدة في محاجر أنهي مدينة؟",
+        "en": "The famous Unfinished Obelisk still lies in the quarries of which city?"
+      },
+      "a": {
+        "ar": "أسوان",
+        "en": "Aswan"
+      },
+      "x": [
+        {
+          "ar": "الأقصر",
+          "en": "Luxor"
+        },
+        {
+          "ar": "المنيا",
+          "en": "Minya"
+        },
+        {
+          "ar": "سوهاج",
+          "en": "Sohag"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Unfinished obelisk",
+          "ev": [
+            "Aswan",
+            "quarries"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-010"
+    },
+    {
+      "d": 3,
+      "type": "mc",
+      "q": {
+        "ar": "الإله خنوم كان المصريين القدماء بيتخيلوه بيخلق البشر على إيه؟",
+        "en": "The ancient Egyptians imagined the god Khnum shaping people on what?"
+      },
+      "a": {
+        "ar": "عجلة الفخار",
+        "en": "A potter's wheel"
+      },
+      "x": [
+        {
+          "ar": "النول",
+          "en": "A loom"
+        },
+        {
+          "ar": "سندان الحداد",
+          "en": "A blacksmith's anvil"
+        },
+        {
+          "ar": "ترابيزة النجار",
+          "en": "A carpenter's bench"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khnum",
+          "ev": [
+            "potter's wheel",
+            "children"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-011"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المسجد اللي في القاهرة ومئذنته ليها سلم حلزوني من برّه اسمه إيه؟",
+        "en": "Which Cairo mosque is known for a minaret with a spiral staircase on the outside?"
+      },
+      "a": {
+        "ar": "مسجد أحمد بن طولون",
+        "en": "The Mosque of Ibn Tulun"
+      },
+      "x": [
+        {
+          "ar": "مسجد السلطان حسن",
+          "en": "Sultan Hasan Mosque"
+        },
+        {
+          "ar": "مسجد الأقمر",
+          "en": "Al-Aqmar Mosque"
+        },
+        {
+          "ar": "مسجد الرفاعي",
+          "en": "Al-Rifa'i Mosque"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mosque of Ibn Tulun",
+          "ev": [
+            "Ibn Tulun",
+            "minaret",
+            "external spiral staircase"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-012"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "مين القائد الفاطمي اللي خطط مدينة القاهرة؟",
+        "en": "Which Fatimid general laid out the city of Cairo?"
+      },
+      "a": {
+        "ar": "جوهر الصقلي",
+        "en": "Jawhar al-Siqilli"
+      },
+      "x": [
+        {
+          "ar": "بدر الجمالي",
+          "en": "Badr al-Jamali"
+        },
+        {
+          "ar": "أسد الدين شيركوه",
+          "en": "Shirkuh"
+        },
+        {
+          "ar": "بهاء الدين قراقوش",
+          "en": "Qaraqush"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Jawhar (general)",
+          "ev": [
+            "Jawhar",
+            "Cairo",
+            "Fatimid"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-013"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "أول جرنال مصري رسمي، طلع أيام محمد علي، كان اسمه إيه؟",
+        "en": "What was the name of Egypt's first official newspaper, started under Muhammad Ali?"
+      },
+      "a": {
+        "ar": "الوقائع المصرية",
+        "en": "Al-Waqa'i al-Misriyya"
+      },
+      "x": [
+        {
+          "ar": "الأهرام",
+          "en": "Al-Ahram"
+        },
+        {
+          "ar": "المقطم",
+          "en": "Al-Muqattam"
+        },
+        {
+          "ar": "الجوائب",
+          "en": "Al-Jawaib"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Al-Waqa'i' al-Misriyya",
+          "ev": [
+            "Waqa i al Misriyya",
+            "Muhammad Ali"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-014"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "البارون إمبان، اللي بنى قصر البارون، هو كمان اللي أسس أنهي حي في القاهرة؟",
+        "en": "Baron Empain, who built the Baron Palace, also founded which Cairo district?"
+      },
+      "a": {
+        "ar": "مصر الجديدة",
+        "en": "Heliopolis"
+      },
+      "x": [
+        {
+          "ar": "المعادي",
+          "en": "Maadi"
+        },
+        {
+          "ar": "الزمالك",
+          "en": "Zamalek"
+        },
+        {
+          "ar": "جاردن سيتي",
+          "en": "Garden City"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Édouard Empain",
+          "ev": [
+            "developing the town of Heliopolis",
+            "Empain"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-016"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "«قانون حمورابي»، من أشهر القوانين المكتوبة القديمة، كان من أنهي حضارة؟",
+        "en": "The Code of Hammurabi, a famous ancient law code, comes from which civilisation?"
+      },
+      "a": {
+        "ar": "البابلية",
+        "en": "Babylonian"
+      },
+      "x": [
+        {
+          "ar": "الفينيقية",
+          "en": "Phoenician"
+        },
+        {
+          "ar": "الفرعونية",
+          "en": "Pharaonic"
+        },
+        {
+          "ar": "الإغريقية",
+          "en": "Greek"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Code of Hammurabi",
+          "ev": [
+            "Babylonian",
+            "legal text"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-017"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "السومريين في العراق القديم كتبوا بأنهي طريقة على ألواح الطين؟",
+        "en": "The Sumerians of ancient Iraq wrote on clay tablets in which script?"
+      },
+      "a": {
+        "ar": "المسمارية",
+        "en": "Cuneiform"
+      },
+      "x": [
+        {
+          "ar": "الهيروغليفية",
+          "en": "Hieroglyphs"
+        },
+        {
+          "ar": "الخط الكوفي",
+          "en": "Kufic"
+        },
+        {
+          "ar": "الأبجدية اللاتينية",
+          "en": "The Latin alphabet"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cuneiform",
+          "ev": [
+            "Cuneiform",
+            "Sumerian",
+            "writing system"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-018"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "سد مأرب القديم المشهور موجود في أنهي بلد؟",
+        "en": "The famous ancient Marib Dam is in which country?"
+      },
+      "a": {
+        "ar": "اليمن",
+        "en": "Yemen"
+      },
+      "x": [
+        {
+          "ar": "عُمان",
+          "en": "Oman"
+        },
+        {
+          "ar": "العراق",
+          "en": "Iraq"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Marib Dam",
+          "ev": [
+            "Marib Dam",
+            "Governorate in Yemen",
+            "ancient dam"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-019"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "مين الملكة اللي حكمت تدمر في سوريا ووقفت قصاد الرومان؟",
+        "en": "Which queen ruled Palmyra in Syria and stood up to Rome?"
+      },
+      "a": {
+        "ar": "زنوبيا",
+        "en": "Zenobia"
+      },
+      "x": [
+        {
+          "ar": "بلقيس",
+          "en": "Bilqis"
+        },
+        {
+          "ar": "ديدو",
+          "en": "Dido"
+        },
+        {
+          "ar": "سميراميس",
+          "en": "Semiramis"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Zenobia",
+          "ev": [
+            "Zenobia",
+            "queen of the Palmyrene"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-020"
+    },
+    {
+      "d": 2,
+      "type": "mc",
+      "q": {
+        "ar": "خليفة عباسي بنى بغداد على شكل دايرة. مين هو؟",
+        "en": "Which Abbasid caliph built Baghdad as a round city?"
+      },
+      "a": {
+        "ar": "أبو جعفر المنصور",
+        "en": "Al-Mansur"
+      },
+      "x": [
+        {
+          "ar": "هارون الرشيد",
+          "en": "Harun al-Rashid"
+        },
+        {
+          "ar": "المأمون",
+          "en": "Al-Ma'mun"
+        },
+        {
+          "ar": "المعتصم",
+          "en": "Al-Mu'tasim"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Round City of Baghdad",
+          "ev": [
+            "round city of Baghdad",
+            "built by the Abbasid caliph al Mansur"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-021"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "قصر الحمراء المشهور موجود في أنهي مدينة إسبانية؟",
+        "en": "The famous Alhambra palace is in which Spanish city?"
+      },
+      "a": {
+        "ar": "غرناطة",
+        "en": "Granada"
+      },
+      "x": [
+        {
+          "ar": "قرطبة",
+          "en": "Cordoba"
+        },
+        {
+          "ar": "إشبيلية",
+          "en": "Seville"
+        },
+        {
+          "ar": "طليطلة",
+          "en": "Toledo"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Alhambra",
+          "ev": [
+            "palace",
+            "Granada"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-022"
+    },
+    {
+      "d": 1,
+      "type": "mc",
+      "q": {
+        "ar": "المصريين القدماء، من كل الطبقات، كانوا بيرسموا عينيهم بإيه؟",
+        "en": "What did ancient Egyptians of every social class use to line their eyes?"
+      },
+      "a": {
+        "ar": "الكحل",
+        "en": "Kohl"
+      },
+      "x": [
+        {
+          "ar": "الحنة",
+          "en": "Henna"
+        },
+        {
+          "ar": "النيلة",
+          "en": "Indigo"
+        },
+        {
+          "ar": "الزعفران",
+          "en": "Saffron"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Kohl (cosmetics)",
+          "ev": [
+            "Kohl",
+            "Egyptians of all social classes",
+            "eye"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-023"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "السودان فيها أهرامات أكتر من مصر.",
+        "en": "Sudan has more pyramids than Egypt."
+      },
+      "a": true,
+      "note": {
+        "ar": "أهرامات مملكة كوش أصغر لكن أكتر.",
+        "en": "The Kushite pyramids are smaller but more numerous."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nubian pyramids",
+          "ev": [
+            "255 pyramids",
+            "more than double the number",
+            "Egypt"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-024"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "مسلة «إبرة كليوباترا» اللي في لندن اتعملت أصلاً أيام كليوباترا.",
+        "en": "The \"Cleopatra's Needle\" in London was originally made in Cleopatra's time."
+      },
+      "a": false,
+      "note": {
+        "ar": "أقدم منها بأكتر من ألف سنة، من أيام تحتمس التالت.",
+        "en": "It is over a thousand years older, from the reign of Thutmose III."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Cleopatra's Needle",
+          "ev": [
+            "London",
+            "originally made in Heliopolis",
+            "Thutmose III"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-025"
+    },
+    {
+      "d": 3,
+      "type": "tf",
+      "q": {
+        "ar": "النحات اللي عمل تمثال الحرية كان قبلها مقترح تمثال على شكل فلاحة مصرية عند قناة السويس.",
+        "en": "The sculptor of the Statue of Liberty had earlier proposed a statue of an Egyptian peasant woman at the Suez Canal."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Statue of Liberty",
+          "ev": [
+            "Suez Canal",
+            "Egypt",
+            "fellah or peasant"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-026"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "ساعة القلعة اللي في مسجد محمد علي كانت هدية من ملك فرنسا قصاد مسلة.",
+        "en": "The clock at the Mosque of Muhammad Ali was a gift from a French king in exchange for an obelisk."
+      },
+      "a": true,
+      "note": {
+        "ar": "المسلة واقفة في باريس، والساعة اشتهرت إنها ما بتشتغلش.",
+        "en": "The obelisk stands in Paris; the clock became famous for not working."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mosque of Muhammad Ali",
+          "ev": [
+            "clock",
+            "Louis Philippe",
+            "obelisk"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-027"
+    },
+    {
+      "d": 2,
+      "type": "tf",
+      "q": {
+        "ar": "الإدريسي رسم خريطة العالم بتاعته والجنوب فيها فوق.",
+        "en": "Al-Idrisi drew his world map with south at the top."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tabula Rogeriana",
+          "ev": [
+            "south",
+            "top",
+            "al-Idrisi"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-028"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "أول سكة حديد في أفريقيا كانت في مصر.",
+        "en": "The first railway in Africa was in Egypt."
+      },
+      "a": true,
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Egyptian National Railways",
+          "ev": [
+            "oldest railway system in Africa",
+            "Founded in 1854"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-029"
+    },
+    {
+      "d": 1,
+      "type": "tf",
+      "q": {
+        "ar": "دار الأوبرا الخديوية القديمة في القاهرة لسه واقفة لحد النهارده.",
+        "en": "The old Khedivial Opera House in Cairo is still standing."
+      },
+      "a": false,
+      "note": {
+        "ar": "اتحرقت سنة 1971 ومكانها دلوقتي جراج.",
+        "en": "It burned down in 1971 and a car park took its place."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Khedivial Opera House",
+          "ev": [
+            "burned down",
+            "1971"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Khedivial Opera House",
+          "ev": [
+            "concrete car garage",
+            "opera house"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-030"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "كام حجر تقريباً في الهرم الأكبر؟",
+        "en": "Roughly how many stone blocks are in the Great Pyramid?"
+      },
+      "a": 2300000,
+      "unit": {
+        "ar": "حجر",
+        "en": "blocks"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Great Pyramid of Giza",
+          "ev": [
+            "2.3 million",
+            "blocks"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-031"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "التابوت الدهب الصافي الداخلي بتاع توت عنخ آمون وزنه حوالي كام كيلو؟",
+        "en": "About how many kilograms does Tutankhamun's solid-gold inner coffin weigh?"
+      },
+      "a": 110,
+      "unit": {
+        "ar": "كيلو",
+        "en": "kg"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Tomb of Tutankhamun",
+          "ev": [
+            "innermost coffin",
+            "110.4 kg",
+            "solid gold"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-033"
+    },
+    {
+      "d": 2,
+      "type": "num",
+      "q": {
+        "ar": "المسلة الناقصة اللي في أسوان طولها حوالي كام متر؟",
+        "en": "About how many metres long is the Unfinished Obelisk in Aswan?"
+      },
+      "a": 42,
+      "unit": {
+        "ar": "متر",
+        "en": "metres"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Unfinished obelisk",
+          "ev": [
+            "41.75 meters",
+            "obelisk"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-034"
+    },
+    {
+      "d": 1,
+      "type": "num",
+      "q": {
+        "ar": "ابن بطوطة قعد في رحلاته حوالي كام سنة؟",
+        "en": "For about how many years did Ibn Battuta travel?"
+      },
+      "a": 30,
+      "unit": {
+        "ar": "سنة",
+        "en": "years"
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ibn Battuta",
+          "ev": [
+            "30 year period",
+            "traveller"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-035"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب مساجد القاهرة دي من الأقدم للأحدث.",
+        "en": "Put these Cairo mosques in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "جامع عمرو بن العاص",
+          "en": "Mosque of Amr ibn al-As",
+          "v": "642"
+        },
+        {
+          "ar": "جامع أحمد بن طولون",
+          "en": "Mosque of Ibn Tulun",
+          "v": "879"
+        },
+        {
+          "ar": "جامع السلطان حسن",
+          "en": "Sultan Hasan Mosque",
+          "v": "1356"
+        },
+        {
+          "ar": "جامع محمد علي",
+          "en": "Muhammad Ali Mosque",
+          "v": "1830"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Mosque of Amr ibn al-As",
+          "ev": [
+            "642",
+            "the mosque was built"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mosque of Ibn Tulun",
+          "ev": [
+            "between 876 and 879",
+            "Ibn Tulun"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mosque-Madrasa of Sultan Hasan",
+          "ev": [
+            "1356",
+            "Sultan"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mosque of Muhammad Ali",
+          "ev": [
+            "founded in 1830",
+            "new mosque"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-036"
+    },
+    {
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب دول الخلافة دي من الأقدم للأحدث.",
+        "en": "Put these caliphates in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "الخلفاء الراشدين",
+          "en": "The Rashidun",
+          "v": "632"
+        },
+        {
+          "ar": "الأمويين",
+          "en": "The Umayyads",
+          "v": "661"
+        },
+        {
+          "ar": "العباسيين",
+          "en": "The Abbasids",
+          "v": "750"
+        },
+        {
+          "ar": "الدولة العثمانية",
+          "en": "The Ottoman state",
+          "v": "c. 1299"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rashidun Caliphate",
+          "ev": [
+            "632 CE",
+            "establishment of the Umayyad Caliphate in 661"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Umayyad Caliphate",
+          "ev": [
+            "second Islamic caliphate",
+            "from 661 to 750"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Abbasid Caliphate",
+          "ev": [
+            "third Islamic caliphate",
+            "rose to power in 750"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ottoman Empire",
+          "ev": [
+            "Rise",
+            "1299",
+            "Anatolia"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-037"
+    },
+    {
+      "d": 2,
+      "type": "order",
+      "q": {
+        "ar": "رتّب مين حكم مصر من الأقدم للأحدث.",
+        "en": "Put these conquerors' arrivals in Egypt in order, earliest first."
+      },
+      "items": [
+        {
+          "ar": "الهكسوس",
+          "en": "The Hyksos take power",
+          "v": "c. 1650 BC"
+        },
+        {
+          "ar": "الفرس بقيادة قمبيز",
+          "en": "The Persians under Cambyses",
+          "v": "525 BC"
+        },
+        {
+          "ar": "الإسكندر الأكبر",
+          "en": "Alexander the Great",
+          "v": "332 BC"
+        },
+        {
+          "ar": "الرومان",
+          "en": "The Romans",
+          "v": "30 BC"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Hyksos",
+          "ev": [
+            "1650",
+            "Hyksos"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cambyses II",
+          "ev": [
+            "525",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Alexander the Great",
+          "ev": [
+            "332",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Roman Egypt",
+          "ev": [
+            "30 BC",
+            "Egypt"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-038"
+    },
+    {
+      "d": 3,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأحداث القديمة دي من الأقدم للأحدث.",
+        "en": "Put these moments from long ago in order, oldest first."
+      },
+      "items": [
+        {
+          "ar": "قانون حمورابي",
+          "en": "The Code of Hammurabi",
+          "v": "c. 1750 BC"
+        },
+        {
+          "ar": "تأسيس قرطاج",
+          "en": "The founding of Carthage",
+          "v": "814 BC"
+        },
+        {
+          "ar": "بناء بغداد",
+          "en": "The founding of Baghdad",
+          "v": "762"
+        },
+        {
+          "ar": "بداية بناء قلعة صلاح الدين",
+          "en": "Work starts on the Cairo Citadel",
+          "v": "1176"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Code of Hammurabi",
+          "ev": [
+            "Hammurabi",
+            "1750 BC"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "History of Carthage",
+          "ev": [
+            "foundation date of 814 BC",
+            "generally accepted"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Baghdad",
+          "ev": [
+            "Founded in 762",
+            "al-Mansur"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo Citadel",
+          "ev": [
+            "1176",
+            "Saladin"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-039"
+    },
+    {
+      "d": 1,
+      "type": "order",
+      "q": {
+        "ar": "رتّب الأماكن دي حسب ما اتعملت، من الأقدم للأحدث.",
+        "en": "Put these Egyptian places in order of when they were built, oldest first."
+      },
+      "items": [
+        {
+          "ar": "هرم زوسر المدرج",
+          "en": "Djoser's Step Pyramid",
+          "v": "c. 2650 BC"
+        },
+        {
+          "ar": "معبدي أبو سمبل",
+          "en": "The Abu Simbel temples",
+          "v": "c. 1264 BC"
+        },
+        {
+          "ar": "مسجد ابن طولون",
+          "en": "The Mosque of Ibn Tulun",
+          "v": "879"
+        },
+        {
+          "ar": "برج القاهرة",
+          "en": "The Cairo Tower",
+          "v": "1961"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Pyramid of Djoser",
+          "ev": [
+            "2670 2650",
+            "Djoser"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Abu Simbel",
+          "ev": [
+            "1264 BC",
+            "Ramesses II"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Mosque of Ibn Tulun",
+          "ev": [
+            "879",
+            "Ibn Tulun"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cairo Tower",
+          "ev": [
+            "Built from 1956 to 1961",
+            "tower"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-040"
+    },
+    {
+      "d": 1,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مدينة من مدن العراق القديم؟",
+        "en": "Which of these was not a city of ancient Mesopotamia?"
+      },
+      "a": {
+        "ar": "طيبة",
+        "en": "Thebes"
+      },
+      "x": [
+        {
+          "ar": "أور",
+          "en": "Ur"
+        },
+        {
+          "ar": "بابل",
+          "en": "Babylon"
+        },
+        {
+          "ar": "نينوى",
+          "en": "Nineveh"
+        }
+      ],
+      "why": {
+        "ar": "طيبة في مصر، وهي الأقصر دلوقتي.",
+        "en": "Thebes was in Egypt, where Luxor is now."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Thebes, Egypt",
+          "ev": [
+            "Thebes",
+            "Egypt",
+            "Luxor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ur",
+          "ev": [
+            "Sumerian",
+            "Mesopotamia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Babylon",
+          "ev": [
+            "Mesopotamia",
+            "city"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Nineveh",
+          "ev": [
+            "Mesopotamia",
+            "city"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-041"
+    },
+    {
+      "d": 2,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم مش مدينة فينيقية؟",
+        "en": "Which of these was not a Phoenician city?"
+      },
+      "a": {
+        "ar": "البتراء",
+        "en": "Petra"
+      },
+      "x": [
+        {
+          "ar": "صور",
+          "en": "Tyre"
+        },
+        {
+          "ar": "صيدا",
+          "en": "Sidon"
+        },
+        {
+          "ar": "جبيل",
+          "en": "Byblos"
+        }
+      ],
+      "why": {
+        "ar": "البتراء كانت عاصمة الأنباط.",
+        "en": "Petra was the capital of the Nabataeans."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Petra",
+          "ev": [
+            "capital city of the Nabataean Kingdom",
+            "Petra"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Tyre, Lebanon",
+          "ev": [
+            "prominent Phoenician city",
+            "Bronze Age"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sidon",
+          "ev": [
+            "other Phoenician city states",
+            "Sidon"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Byblos",
+          "ev": [
+            "The Phoenician City",
+            "papyrus"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-042"
+    },
+    {
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم عمرها ما قعدت على عرش مصر كحاكمة؟",
+        "en": "Which of these women never ruled Egypt in her own right?"
+      },
+      "a": {
+        "ar": "نفرتاري",
+        "en": "Nefertari"
+      },
+      "x": [
+        {
+          "ar": "حتشبسوت",
+          "en": "Hatshepsut"
+        },
+        {
+          "ar": "كليوباترا",
+          "en": "Cleopatra"
+        },
+        {
+          "ar": "سوبك نفرو",
+          "en": "Sobekneferu"
+        }
+      ],
+      "why": {
+        "ar": "نفرتاري كانت زوجة رمسيس التاني الملكية.",
+        "en": "Nefertari was the royal wife of Ramesses II."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nefertari",
+          "ev": [
+            "great royal wife of Pharaoh Ramesses II",
+            "Nefertari"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Hatshepsut",
+          "ev": [
+            "confirmed woman who ruled in her own right",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Cleopatra",
+          "ev": [
+            "Queen",
+            "Ptolemaic Kingdom",
+            "Egypt"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Sobekneferu",
+          "ev": [
+            "earliest confirmed woman to rule over Egypt",
+            "king"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-044"
+    },
+    {
+      "d": 1,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في الأندلس في القرن التاسع.",
+          "en": "I was born in al-Andalus in the ninth century."
+        },
+        {
+          "ar": "كنت بكتب شعر وبحب العلوم والاختراعات.",
+          "en": "I wrote poetry and loved science and inventing."
+        },
+        {
+          "ar": "في قرطبة عملت لنفسي جناحين.",
+          "en": "In Cordoba I made myself a pair of wings."
+        },
+        {
+          "ar": "اشتهرت إني حاولت أطير.",
+          "en": "I am famous for trying to fly."
+        }
+      ],
+      "a": {
+        "ar": "عباس بن فرناس",
+        "en": "Abbas ibn Firnas"
+      },
+      "x": [
+        {
+          "ar": "الحسن بن الهيثم",
+          "en": "Ibn al-Haytham"
+        },
+        {
+          "ar": "الجزري",
+          "en": "Al-Jazari"
+        },
+        {
+          "ar": "ابن رشد",
+          "en": "Ibn Rushd"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abbas ibn Firnas",
+          "ev": [
+            "Andalus",
+            "poet",
+            "inventor"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Abbas ibn Firnas",
+          "ev": [
+            "wings",
+            "fly"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-045"
+    },
+    {
+      "d": 3,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "كنت مهندس في القرن الـ12 وأوائل الـ13.",
+          "en": "I was an engineer of the twelfth and early thirteenth century."
+        },
+        {
+          "ar": "عشت واشتغلت أيام دولة الأراتقة.",
+          "en": "I lived and worked in the time of the Artuqid rulers."
+        },
+        {
+          "ar": "عملت ساعة على شكل فيل.",
+          "en": "I designed a clock shaped like an elephant."
+        },
+        {
+          "ar": "كتابي مليان آلات ذاتية الحركة.",
+          "en": "My book is full of automatic machines."
+        }
+      ],
+      "a": {
+        "ar": "الجزري",
+        "en": "Al-Jazari"
+      },
+      "x": [
+        {
+          "ar": "البيروني",
+          "en": "Al-Biruni"
+        },
+        {
+          "ar": "الخازن",
+          "en": "Al-Khazini"
+        },
+        {
+          "ar": "تقي الدين",
+          "en": "Taqi al-Din"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ismail al-Jazari",
+          "ev": [
+            "Artuqid period",
+            "engineer",
+            "Mesopotamia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail al-Jazari",
+          "ev": [
+            "elephant clock",
+            "Jazari"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Ismail al-Jazari",
+          "ev": [
+            "automata",
+            "mechanical devices",
+            "1206"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-046"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "كنت جارية في الأول وبقيت زوجة سلطان.",
+          "en": "I began as a slave and became a sultan's wife."
+        },
+        {
+          "ar": "خبّيت خبر موت جوزي وقت الحرب.",
+          "en": "I hid the news of my husband's death in wartime."
+        },
+        {
+          "ar": "اسمي معناه له علاقة بالأحجار الكريمة.",
+          "en": "My name has to do with precious stones."
+        },
+        {
+          "ar": "بقيت سلطانة مصر سنة 1250.",
+          "en": "I became Sultana of Egypt in 1250."
+        }
+      ],
+      "a": {
+        "ar": "شجر الدر",
+        "en": "Shajar al-Durr"
+      },
+      "x": [
+        {
+          "ar": "ست الملك",
+          "en": "Sitt al-Mulk"
+        },
+        {
+          "ar": "قطر الندى",
+          "en": "Qatr al-Nada"
+        },
+        {
+          "ar": "خوند طغاي",
+          "en": "Khawand Tughay"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Shajar al-Durr",
+          "ev": [
+            "slave",
+            "wife"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shajar al-Durr",
+          "ev": [
+            "concealed",
+            "death"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Shajar al-Durr",
+          "ev": [
+            "1250",
+            "Sultana"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-047"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اشتغلت سكرتيرة في مدرسة الطيران عشان أدفع مصاريف التدريب.",
+          "en": "I worked at the flying school to pay for my lessons."
+        },
+        {
+          "ar": "أهلي، وخصوصاً والدي، ما كانوش يعرفوا في الأول.",
+          "en": "At first my father did not know."
+        },
+        {
+          "ar": "خدت رخصتي سنة 1933.",
+          "en": "I got my licence in 1933."
+        },
+        {
+          "ar": "أنا أول ست مصرية تسوق طيارة.",
+          "en": "I was the first Egyptian woman to fly a plane."
+        }
+      ],
+      "a": {
+        "ar": "لطفية النادي",
+        "en": "Lotfia El Nadi"
+      },
+      "x": [
+        {
+          "ar": "هدى شعراوي",
+          "en": "Huda Sha'arawi"
+        },
+        {
+          "ar": "سميرة موسى",
+          "en": "Sameera Moussa"
+        },
+        {
+          "ar": "درية شفيق",
+          "en": "Doria Shafik"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Lotfia Elnadi",
+          "ev": [
+            "secretary",
+            "flying school",
+            "her father"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lotfia Elnadi",
+          "ev": [
+            "first Egyptian woman to fly a plane",
+            "Lotfia"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Lotfia Elnadi",
+          "ev": [
+            "1933",
+            "licence"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-048"
+    },
+    {
+      "d": 2,
+      "type": "who",
+      "clues": [
+        {
+          "ar": "اتولدت في طهطا في الصعيد.",
+          "en": "I was born in Tahta, in Upper Egypt."
+        },
+        {
+          "ar": "سافرت باريس مع بعثة محمد علي.",
+          "en": "I went to Paris with one of Muhammad Ali's student missions."
+        },
+        {
+          "ar": "كتبت عن رحلتي في «تخليص الإبريز».",
+          "en": "I wrote about my trip in a book called \"Takhlis al-Ibriz\"."
+        },
+        {
+          "ar": "أسست مدرسة الألسن.",
+          "en": "I founded the School of Languages."
+        }
+      ],
+      "a": {
+        "ar": "رفاعة الطهطاوي",
+        "en": "Rifa'a al-Tahtawi"
+      },
+      "x": [
+        {
+          "ar": "علي مبارك",
+          "en": "Ali Mubarak"
+        },
+        {
+          "ar": "محمد عبده",
+          "en": "Muhammad Abduh"
+        },
+        {
+          "ar": "جمال الدين الأفغاني",
+          "en": "Jamal al-Din al-Afghani"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Rifa'a al-Tahtawi",
+          "ev": [
+            "Tahta",
+            "born"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rifa'a al-Tahtawi",
+          "ev": [
+            "Paris",
+            "mission",
+            "Muhammad Ali"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rifa'a al-Tahtawi",
+          "ev": [
+            "Takhlis",
+            "Paris"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Rifa'a al-Tahtawi",
+          "ev": [
+            "School of Languages",
+            "1835"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-049"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "كمّل: الأكل الأساسي عند المصريين القدماء كان العيش و___.",
+        "en": "Complete: the staple foods of the ancient Egyptians were bread and ___."
+      },
+      "a": {
+        "ar": "البيرة",
+        "en": "beer"
+      },
+      "x": [
+        {
+          "ar": "لبن",
+          "en": "milk"
+        },
+        {
+          "ar": "عسل",
+          "en": "honey"
+        },
+        {
+          "ar": "زيتون",
+          "en": "olives"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Ancient Egyptian cuisine",
+          "ev": [
+            "bread and beer",
+            "staples"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-051"
+    },
+    {
+      "d": 2,
+      "type": "fill",
+      "q": {
+        "ar": "اسم «جبل طارق» جاي من القائد طارق بن ___.",
+        "en": "The name Gibraltar comes from the commander Tariq ibn ___."
+      },
+      "a": {
+        "ar": "زياد",
+        "en": "Ziyad"
+      },
+      "x": [
+        {
+          "ar": "نافع",
+          "en": "Nafi'"
+        },
+        {
+          "ar": "نصير",
+          "en": "Nusayr"
+        },
+        {
+          "ar": "الوليد",
+          "en": "al-Walid"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Gibraltar",
+          "ev": [
+            "Tariq ibn Ziyad",
+            "Jabal"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-052"
+    },
+    {
+      "d": 1,
+      "type": "fill",
+      "q": {
+        "ar": "مركز الترجمة والعلم المشهور في بغداد أيام العباسيين كان اسمه «بيت ___».",
+        "en": "Abbasid Baghdad's famous centre of translation and learning was called the House of ___."
+      },
+      "a": {
+        "ar": "الحكمة",
+        "en": "Wisdom"
+      },
+      "x": [
+        {
+          "ar": "العلم",
+          "en": "Knowledge"
+        },
+        {
+          "ar": "الكتب",
+          "en": "Books"
+        },
+        {
+          "ar": "النور",
+          "en": "Light"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "House of Wisdom",
+          "ev": [
+            "House of Wisdom",
+            "Baghdad",
+            "Abbasid"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-053"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🪲☀️",
+      "q": {
+        "ar": "إيه الرمز المصري القديم ده؟",
+        "en": "Which ancient Egyptian symbol is this?"
+      },
+      "a": {
+        "ar": "الجعران",
+        "en": "The scarab"
+      },
+      "x": [
+        {
+          "ar": "الأنخ",
+          "en": "The ankh"
+        },
+        {
+          "ar": "عمود الجد",
+          "en": "The djed pillar"
+        },
+        {
+          "ar": "الكوبرا",
+          "en": "The uraeus cobra"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Scarab (artifact)",
+          "ev": [
+            "scarab",
+            "sun",
+            "ancient Egypt"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-054"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "📏🌊🏝️",
+      "q": {
+        "ar": "إيه المبنى القديم في جزيرة الروضة اللي كان بيتابع الفيضان؟",
+        "en": "Which old structure on Cairo's Rhoda Island kept watch on the flood?"
+      },
+      "a": {
+        "ar": "مقياس النيل",
+        "en": "The Nilometer"
+      },
+      "x": [
+        {
+          "ar": "سور مجرى العيون",
+          "en": "The Aqueduct"
+        },
+        {
+          "ar": "قصر المانسترلي",
+          "en": "The Manasterly Palace"
+        },
+        {
+          "ar": "بئر يوسف",
+          "en": "Joseph's Well"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Nilometer",
+          "ev": [
+            "Nilometer",
+            "Roda Island",
+            "Nile"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-057"
+    },
+    {
+      "d": 1,
+      "type": "emoji",
+      "emoji": "🐊👑",
+      "q": {
+        "ar": "أنهي إله مصري قديم ده؟",
+        "en": "Which ancient Egyptian god is this?"
+      },
+      "a": {
+        "ar": "سوبك",
+        "en": "Sobek"
+      },
+      "x": [
+        {
+          "ar": "حورس",
+          "en": "Horus"
+        },
+        {
+          "ar": "ست",
+          "en": "Set"
+        },
+        {
+          "ar": "خنوم",
+          "en": "Khnum"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Sobek",
+          "ev": [
+            "Sobek",
+            "crocodile"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-058"
+    },
+    {
+      "d": 2,
+      "type": "emoji",
+      "emoji": "❤️⚖️🪶",
+      "q": {
+        "ar": "الإيموجي دي بتمثل أنهي مشهد من العالم الآخر عند المصريين القدماء؟",
+        "en": "Which scene from the ancient Egyptian afterlife do these emoji show?"
+      },
+      "a": {
+        "ar": "وزن القلب",
+        "en": "The weighing of the heart"
+      },
+      "x": [
+        {
+          "ar": "فتح الفم",
+          "en": "The opening of the mouth"
+        },
+        {
+          "ar": "رحلة مركب الشمس",
+          "en": "The voyage of the sun boat"
+        },
+        {
+          "ar": "تتويج الفرعون",
+          "en": "The crowning of a pharaoh"
+        }
+      ],
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Maat",
+          "ev": [
+            "weighing of the heart",
+            "feather"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-059"
+    },
+    {
+      "d": 3,
+      "type": "odd",
+      "q": {
+        "ar": "مين فيهم ماكانش من خلفاء العباسيين؟",
+        "en": "Which of these was not an Abbasid caliph?"
+      },
+      "a": {
+        "ar": "عبد الرحمن الناصر",
+        "en": "Abd al-Rahman III"
+      },
+      "x": [
+        {
+          "ar": "هارون الرشيد",
+          "en": "Harun al-Rashid"
+        },
+        {
+          "ar": "المأمون",
+          "en": "Al-Ma'mun"
+        },
+        {
+          "ar": "المعتصم",
+          "en": "Al-Mu'tasim"
+        }
+      ],
+      "why": {
+        "ar": "عبد الرحمن الناصر كان خليفة أموي في الأندلس.",
+        "en": "Abd al-Rahman III was an Umayyad caliph in al-Andalus."
+      },
+      "src": [
+        {
+          "wiki": "en",
+          "title": "Abd al-Rahman III",
+          "ev": [
+            "Umayyad",
+            "Córdoba"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Harun al-Rashid",
+          "ev": [
+            "Abbasid",
+            "caliph"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al-Ma'mun",
+          "ev": [
+            "Abbasid",
+            "caliph"
+          ]
+        },
+        {
+          "wiki": "en",
+          "title": "Al-Mu'tasim",
+          "ev": [
+            "Abbasid",
+            "caliph"
+          ]
+        }
+      ],
+      "cat": "a-history",
+      "id": "a-history-3-060"
+    }
+  ]
+}

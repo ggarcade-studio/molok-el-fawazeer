@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 3,056 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 3,369 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 3,056 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** 3,369 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
 - **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
