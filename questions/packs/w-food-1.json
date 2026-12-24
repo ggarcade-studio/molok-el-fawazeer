@@ -1,0 +1,1654 @@
+{
+ "pack": "w-food-1",
+ "questions": [
+  {
+   "id": "w-food-1-001",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "السوشي: الأكلة دي أصلها منين؟",
+    "en": "Sushi: which country is this dish from?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sushi",
+     "ev": [
+      "Japan",
+      "sushi",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-002",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في البايلا من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Paella where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paella",
+     "ev": [
+      "Spain",
+      "paella",
+      "eating"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-003",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "التاكو: الأكلة دي أصلها منين؟",
+    "en": "Taco: which country is this dish from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taco",
+     "ev": [
+      "Mexico",
+      "taco",
+      "dishes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-004",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة الكيمتشي أصلها من كوريا.",
+    "en": "The dish Kimchi comes from Korea."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kimchi",
+     "ev": [
+      "Korea",
+      "kimchi",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-005",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الريزوتو: الأكلة دي أصلها منين؟",
+    "en": "Risotto: which country is this dish from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Risotto",
+     "ev": [
+      "Italy",
+      "risotto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-006",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في الرامن من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Ramen where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramen",
+     "ev": [
+      "Japan",
+      "ramen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-007",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الفوندو: الأكلة دي أصلها منين؟",
+    "en": "Fondue: which country is this dish from?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fondue",
+     "ev": [
+      "Switzerland",
+      "fondue",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-008",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة الجولاش (شوربة اللحمة) أصلها من النمسا.",
+    "en": "The dish Goulash comes from Austria."
+   },
+   "a": false,
+   "note": {
+    "ar": "أكلة الجولاش (شوربة اللحمة) أصلها من المجر.",
+    "en": "The dish Goulash comes from Hungary."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goulash",
+     "ev": [
+      "Hungary",
+      "goulash",
+      "austria",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-009",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الموساكا بالبشاميل: الأكلة دي أصلها منين؟",
+    "en": "Moussaka: which country is this dish from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moussaka",
+     "ev": [
+      "Greece",
+      "moussaka",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-010",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في البيبيمباب من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Bibimbap where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "كوريا",
+    "en": "Korea"
+   },
+   "x": [
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bibimbap",
+     "ev": [
+      "Korea",
+      "bibimbap",
+      "eating"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-011",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "تيراميسو: الأكلة دي أصلها منين؟",
+    "en": "Tiramisu: which country is this dish from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiramisu",
+     "ev": [
+      "Italy",
+      "tirami",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-012",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة باد تاي أصلها من تايلاند.",
+    "en": "The dish Pad thai comes from Thailand."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pad thai",
+     "ev": [
+      "Thailand",
+      "pad",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-013",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "التشوروس: الأكلة دي أصلها منين؟",
+    "en": "Churro: which country is this dish from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Churro",
+     "ev": [
+      "Spain",
+      "churros"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-014",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في البوتين (بطاطس بالجبنة والصوص) من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Poutine where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poutine",
+     "ev": [
+      "Canada",
+      "poutine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-015",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الدوسا: الأكلة دي أصلها منين؟",
+    "en": "Dosa: which country is this dish from?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dosa (food)",
+     "ev": [
+      "India",
+      "dosa",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-016",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة ناسي جورينج أصلها من فيتنام.",
+    "en": "The dish Nasi goreng comes from Vietnam."
+   },
+   "a": false,
+   "note": {
+    "ar": "أكلة ناسي جورينج أصلها من إندونيسيا.",
+    "en": "The dish Nasi goreng comes from Indonesia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nasi goreng",
+     "ev": [
+      "Indonesia",
+      "nasi",
+      "dish",
+      "goreng"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-017",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الراتاتوي: الأكلة دي أصلها منين؟",
+    "en": "Ratatouille: which country is this dish from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ratatouille",
+     "ev": [
+      "France",
+      "ratatolha",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-018",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في البورش من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Borscht where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "أوكرانيا",
+    "en": "Ukraine"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Borscht",
+     "ev": [
+      "Ukraine",
+      "borscht",
+      "eat",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-019",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "السيفيتشي: الأكلة دي أصلها منين؟",
+    "en": "Ceviche: which country is this dish from?"
+   },
+   "a": {
+    "ar": "بيرو",
+    "en": "Peru"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ceviche",
+     "ev": [
+      "Peru",
+      "ceviche",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-020",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة الفو (شوربة النودلز) أصلها من فيتنام.",
+    "en": "The dish Pho comes from Vietnam."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pho",
+     "ev": [
+      "Vietnam",
+      "pho",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-021",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الإنجيرا: الأكلة دي أصلها منين؟",
+    "en": "Injera: which country is this dish from?"
+   },
+   "a": {
+    "ar": "إثيوبيا",
+    "en": "Ethiopia"
+   },
+   "x": [
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Injera",
+     "ev": [
+      "Ethiopia",
+      "injera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-022",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في الفيجوادا من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Feijoada where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Feijoada",
+     "ev": [
+      "Brazil",
+      "feijoada",
+      "eateries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-023",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "توم يام: الأكلة دي أصلها منين؟",
+    "en": "Tom yum: which country is this dish from?"
+   },
+   "a": {
+    "ar": "تايلاند",
+    "en": "Thailand"
+   },
+   "x": [
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tom yum",
+     "ev": [
+      "Thailand",
+      "tom",
+      "yum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-024",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة التشيميتشوري أصلها من بيرو.",
+    "en": "The dish Chimichurri comes from Peru."
+   },
+   "a": false,
+   "note": {
+    "ar": "أكلة التشيميتشوري أصلها من الأرجنتين.",
+    "en": "The dish Chimichurri comes from Argentina."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chimichurri",
+     "ev": [
+      "Argentina",
+      "chimichurri",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-025",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الجازباتشو: الأكلة دي أصلها منين؟",
+    "en": "Gazpacho: which country is this dish from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gazpacho",
+     "ev": [
+      "Spain",
+      "gazpacho"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-026",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو نفسك في شنيتزل فيينا من بلدها الأصلي، تسافر فين؟",
+    "en": "To eat Wiener schnitzel where it comes from, where would you travel?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wiener schnitzel",
+     "ev": [
+      "Austria",
+      "wienerschnitzel",
+      "schnitzel02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-027",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "أدوبو الفراخ: الأكلة دي أصلها منين؟",
+    "en": "Philippine adobo: which country is this dish from?"
+   },
+   "a": {
+    "ar": "الفلبين",
+    "en": "Philippines"
+   },
+   "x": [
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Philippine adobo",
+     "ev": [
+      "Philippines",
+      "adobo",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-028",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "أكلة باستيل دي ناتا أصلها من البرتغال.",
+    "en": "The dish Pastel de nata comes from Portugal."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pastel de nata",
+     "ev": [
+      "Portugal",
+      "pastel",
+      "nata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-029",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "الموليه: الأكلة دي أصلها منين؟",
+    "en": "Mole: which country is this dish from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mole (sauce)",
+     "ev": [
+      "Mexico",
+      "mole",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-030",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها الجواكامولي؟",
+    "en": "What is Guacamole mainly made from?"
+   },
+   "a": {
+    "ar": "أفوكادو",
+    "en": "Avocado"
+   },
+   "x": [
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    },
+    {
+     "ar": "فول الصويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guacamole",
+     "ev": [
+      "Avocado",
+      "guacamole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-031",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في الطحينة؟",
+    "en": "What is the main ingredient of Tahini?"
+   },
+   "a": {
+    "ar": "سمسم",
+    "en": "Sesame"
+   },
+   "x": [
+    {
+     "ar": "درة",
+     "en": "Corn"
+    },
+    {
+     "ar": "لبن",
+     "en": "Milk"
+    },
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tahini",
+     "ev": [
+      "Sesame",
+      "tahini",
+      "main",
+      "ingredient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-032",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها التوفو؟",
+    "en": "What is Tofu mainly made from?"
+   },
+   "a": {
+    "ar": "فول الصويا",
+    "en": "Soybeans"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tofu",
+     "ev": [
+      "soybean",
+      "tofu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-033",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في الكاتشب؟",
+    "en": "What is the main ingredient of Ketchup?"
+   },
+   "a": {
+    "ar": "طماطم",
+    "en": "Tomatoes"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "tomato",
+      "ketchup",
+      "main",
+      "ingredient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-034",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها المارزبان؟",
+    "en": "What is Marzipan mainly made from?"
+   },
+   "a": {
+    "ar": "لوز",
+    "en": "Almonds"
+   },
+   "x": [
+    {
+     "ar": "بطاطس",
+     "en": "Potatoes"
+    },
+    {
+     "ar": "سمسم",
+     "en": "Sesame"
+    },
+    {
+     "ar": "طماطم",
+     "en": "Tomatoes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marzipan",
+     "ev": [
+      "Almonds",
+      "marzipan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-035",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في السوركراوت؟",
+    "en": "What is the main ingredient of Sauerkraut?"
+   },
+   "a": {
+    "ar": "كرنب",
+    "en": "Cabbage"
+   },
+   "x": [
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    },
+    {
+     "ar": "درة",
+     "en": "Corn"
+    },
+    {
+     "ar": "لبن",
+     "en": "Milk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sauerkraut",
+     "ev": [
+      "Cabbage",
+      "sauerkraut",
+      "main",
+      "ingredient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-036",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها النوكي؟",
+    "en": "What is Gnocchi mainly made from?"
+   },
+   "a": {
+    "ar": "بطاطس",
+    "en": "Potatoes"
+   },
+   "x": [
+    {
+     "ar": "درة",
+     "en": "Corn"
+    },
+    {
+     "ar": "لبن",
+     "en": "Milk"
+    },
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gnocchi",
+     "ev": [
+      "Potatoes",
+      "gnocchi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-037",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في الناتشوز؟",
+    "en": "What is the main ingredient of Nachos?"
+   },
+   "a": {
+    "ar": "درة",
+    "en": "Corn"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "لبن",
+     "en": "Milk"
+    },
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nachos",
+     "ev": [
+      "Corn",
+      "nachos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-038",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها الموتشي الياباني؟",
+    "en": "What is Mochi mainly made from?"
+   },
+   "a": {
+    "ar": "رز",
+    "en": "Rice"
+   },
+   "x": [
+    {
+     "ar": "أعشاب بحرية",
+     "en": "Seaweed"
+    },
+    {
+     "ar": "تفاح",
+     "en": "Apples"
+    },
+    {
+     "ar": "كاكاو",
+     "en": "Cocoa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mochi",
+     "ev": [
+      "Rice",
+      "mochi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-039",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في الميرانج؟",
+    "en": "What is the main ingredient of Meringue?"
+   },
+   "a": {
+    "ar": "بيض",
+    "en": "Eggs"
+   },
+   "x": [
+    {
+     "ar": "فول الصويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    },
+    {
+     "ar": "لوز",
+     "en": "Almonds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meringue",
+     "ev": [
+      "egg",
+      "meringue",
+      "main",
+      "ingredient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-040",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها شوربة البورش الحمرا؟",
+    "en": "What is red borscht mainly made from?"
+   },
+   "a": {
+    "ar": "بنجر",
+    "en": "Beetroot"
+   },
+   "x": [
+    {
+     "ar": "رز",
+     "en": "Rice"
+    },
+    {
+     "ar": "تفاح",
+     "en": "Apples"
+    },
+    {
+     "ar": "كاكاو",
+     "en": "Cocoa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Borscht",
+     "ev": [
+      "Beetroot",
+      "red",
+      "borscht"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-041",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في ورق النوري بتاع السوشي؟",
+    "en": "What is the main ingredient of nori, the sushi wrap,?"
+   },
+   "a": {
+    "ar": "أعشاب بحرية",
+    "en": "Seaweed"
+   },
+   "x": [
+    {
+     "ar": "تفاح",
+     "en": "Apples"
+    },
+    {
+     "ar": "كاكاو",
+     "en": "Cocoa"
+    },
+    {
+     "ar": "دقيق",
+     "en": "Flour"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nori",
+     "ev": [
+      "Seaweed",
+      "main",
+      "ingredient",
+      "nori"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-042",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها البولينتا؟",
+    "en": "What is Polenta mainly made from?"
+   },
+   "a": {
+    "ar": "درة",
+    "en": "Corn"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Polenta",
+     "ev": [
+      "Corn",
+      "polenta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-043",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه المكون الأساسي في التيمبيه؟",
+    "en": "What is the main ingredient of Tempeh?"
+   },
+   "a": {
+    "ar": "فول الصويا",
+    "en": "Soybeans"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "أفوكادو",
+     "en": "Avocado"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tempeh",
+     "ev": [
+      "soybean",
+      "tempeh",
+      "main",
+      "ingredient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-1-044",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "إيه أهم حاجة بيتعمل منها الخل البلسمي؟",
+    "en": "What is balsamic vinegar mainly made from?"
+   },
+   "a": {
+    "ar": "عنب",
+    "en": "Grapes"
+   },
+   "x": [
+    {
+     "ar": "بنجر",
+     "en": "Beetroot"
+    },
+    {
+     "ar": "رز",
+     "en": "Rice"
+    },
+    {
+     "ar": "تفاح",
+     "en": "Apples"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Balsamic vinegar",
+     "ev": [
+      "Grapes",
+      "balsamic",
+      "vinegar"
+     ]
+    }
+   ]
+  }
+ ]
+}

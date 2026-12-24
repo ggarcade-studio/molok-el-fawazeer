@@ -1,0 +1,618 @@
+{
+ "pack": "a-life-5",
+ "questions": [
+  {
+   "id": "a-life-5-001",
+   "cat": "a-life",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«الأيام» بقلم مين؟",
+    "en": "Who wrote \"The Days\"?"
+   },
+   "a": {
+    "ar": "طه حسين",
+    "en": "Taha Hussein"
+   },
+   "x": [
+    {
+     "ar": "عبد الرحمن الشرقاوي",
+     "en": "Abdel Rahman al-Sharqawi"
+    },
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas al-Aqqad"
+    },
+    {
+     "ar": "توفيق الحكيم",
+     "en": "Tawfiq al-Hakim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "طه حسين",
+     "ev": [
+      "الأيام",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-002",
+   "cat": "a-life",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "مين اللي كتب «أولاد حارتنا»؟",
+    "en": "\"Children of the Alley\" is by which writer?"
+   },
+   "a": {
+    "ar": "نجيب محفوظ",
+    "en": "Naguib Mahfouz"
+   },
+   "x": [
+    {
+     "ar": "جبران خليل جبران",
+     "en": "Kahlil Gibran"
+    },
+    {
+     "ar": "عبد الرحمن الشرقاوي",
+     "en": "Abdel Rahman al-Sharqawi"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أولاد حارتنا",
+     "ev": [
+      "نجيب محفوظ",
+      "اولاد",
+      "حارتنا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-003",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«عودة الروح» بقلم مين؟",
+    "en": "Who wrote \"Return of the Spirit\"?"
+   },
+   "a": {
+    "ar": "توفيق الحكيم",
+    "en": "Tawfiq al-Hakim"
+   },
+   "x": [
+    {
+     "ar": "جبران خليل جبران",
+     "en": "Kahlil Gibran"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    },
+    {
+     "ar": "طه حسين",
+     "en": "Taha Hussein"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "توفيق الحكيم",
+     "ev": [
+      "توفيق الحكيم",
+      "عوده",
+      "الروح"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-004",
+   "cat": "a-life",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«تراب الماس» من تأليف أحمد مراد.",
+    "en": "\"Diamond Dust\" was written by Ahmed Mourad."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "تراب الماس",
+     "ev": [
+      "أحمد مراد",
+      "تراب",
+      "الماس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-005",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«يوتوبيا» بقلم مين؟",
+    "en": "Who wrote \"Utopia\"?"
+   },
+   "a": {
+    "ar": "أحمد خالد توفيق",
+    "en": "Ahmed Khaled Tawfik"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "محمد صادق",
+     "en": "Mohamed Sadek"
+    },
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يوتوبيا (رواية)",
+     "ev": [
+      "أحمد خالد توفيق",
+      "يوتوبيا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-006",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "مين اللي كتب «هيبتا»؟",
+    "en": "\"Hepta\" is by which writer?"
+   },
+   "a": {
+    "ar": "محمد صادق",
+    "en": "Mohamed Sadek"
+   },
+   "x": [
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "أحمد مراد",
+     "en": "Ahmed Mourad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "هيبتا (رواية)",
+     "ev": [
+      "محمد صادق",
+      "هيبتا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-007",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«عزازيل» بقلم مين؟",
+    "en": "Who wrote \"Azazeel\"?"
+   },
+   "a": {
+    "ar": "يوسف زيدان",
+    "en": "Youssef Ziedan"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "محمد صادق",
+     "en": "Mohamed Sadek"
+    },
+    {
+     "ar": "سعود السنعوسي",
+     "en": "Saud Alsanousi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عزازيل (رواية)",
+     "ev": [
+      "يوسف زيدان",
+      "عزازيل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-008",
+   "cat": "a-life",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«رجال في الشمس» من تأليف عبد الرحمن الشرقاوي.",
+    "en": "\"Men in the Sun\" was written by Abdel Rahman al-Sharqawi."
+   },
+   "a": false,
+   "note": {
+    "ar": "«رجال في الشمس» من تأليف غسان كنفاني.",
+    "en": "\"Men in the Sun\" was written by Ghassan Kanafani."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رجال في الشمس",
+     "ev": [
+      "غسان كنفاني",
+      "رجال",
+      "الشمس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-009",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«الأرض» بقلم مين؟",
+    "en": "Who wrote \"The Earth\"?"
+   },
+   "a": {
+    "ar": "عبد الرحمن الشرقاوي",
+    "en": "Abdel Rahman al-Sharqawi"
+   },
+   "x": [
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas al-Aqqad"
+    },
+    {
+     "ar": "توفيق الحكيم",
+     "en": "Tawfiq al-Hakim"
+    },
+    {
+     "ar": "يحيى حقي",
+     "en": "Yahya Haqqi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عبد الرحمن الشرقاوي",
+     "ev": [
+      "الأرض",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-010",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "مين اللي كتب «الحرام»؟",
+    "en": "\"The Sin (El Haram)\" is by which writer?"
+   },
+   "a": {
+    "ar": "يوسف إدريس",
+    "en": "Yusuf Idris"
+   },
+   "x": [
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas al-Aqqad"
+    },
+    {
+     "ar": "توفيق الحكيم",
+     "en": "Tawfiq al-Hakim"
+    },
+    {
+     "ar": "يحيى حقي",
+     "en": "Yahya Haqqi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الحرام (رواية)",
+     "ev": [
+      "يوسف إدريس",
+      "الحرام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-011",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«النبي» بقلم مين؟",
+    "en": "Who wrote \"The Prophet\"?"
+   },
+   "a": {
+    "ar": "جبران خليل جبران",
+    "en": "Kahlil Gibran"
+   },
+   "x": [
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas al-Aqqad"
+    },
+    {
+     "ar": "توفيق الحكيم",
+     "en": "Tawfiq al-Hakim"
+    },
+    {
+     "ar": "يحيى حقي",
+     "en": "Yahya Haqqi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "النبي (كتاب)",
+     "ev": [
+      "جبران خليل جبران",
+      "النبي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-012",
+   "cat": "a-life",
+   "d": 3,
+   "type": "tf",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«قنديل أم هاشم» من تأليف يحيى حقي.",
+    "en": "\"The Lamp of Umm Hashim\" was written by Yahya Haqqi."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "قنديل أم هاشم",
+     "ev": [
+      "يحيى حقي",
+      "قنديل",
+      "هاشم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-013",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«ثلاثية غرناطة» بقلم مين؟",
+    "en": "Who wrote \"The Granada Trilogy\"?"
+   },
+   "a": {
+    "ar": "رضوى عاشور",
+    "en": "Radwa Ashour"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "أحمد مراد",
+     "en": "Ahmed Mourad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ثلاثية غرناطة",
+     "ev": [
+      "رضوى عاشور",
+      "ثلاثيه",
+      "غرناطه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-014",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "مين اللي كتب «ذاكرة الجسد»؟",
+    "en": "\"Memory in the Flesh\" is by which writer?"
+   },
+   "a": {
+    "ar": "أحلام مستغانمي",
+    "en": "Ahlam Mosteghanemi"
+   },
+   "x": [
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "أحمد مراد",
+     "en": "Ahmed Mourad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ذاكرة الجسد",
+     "ev": [
+      "أحلام مستغانمي",
+      "ذاكره",
+      "الجسد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-015",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«ساق البامبو» بقلم مين؟",
+    "en": "Who wrote \"The Bamboo Stalk\"?"
+   },
+   "a": {
+    "ar": "سعود السنعوسي",
+    "en": "Saud Alsanousi"
+   },
+   "x": [
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ساق البامبو",
+     "ev": [
+      "سعود السنعوسي",
+      "ساق",
+      "البامبو"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-016",
+   "cat": "a-life",
+   "d": 3,
+   "type": "tf",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«أنا حرة» من تأليف جبران خليل جبران.",
+    "en": "\"Ana Horra (I Am Free)\" was written by Kahlil Gibran."
+   },
+   "a": false,
+   "note": {
+    "ar": "«أنا حرة» من تأليف إحسان عبد القدوس.",
+    "en": "\"Ana Horra (I Am Free)\" was written by Ihsan Abdel Quddous."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أنا حرة",
+     "ev": [
+      "إحسان عبد القدوس",
+      "انا",
+      "حره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-5-017",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-novel",
+   "q": {
+    "ar": "«أرض النفاق» بقلم مين؟",
+    "en": "Who wrote \"The Land of Hypocrisy\"?"
+   },
+   "a": {
+    "ar": "يوسف السباعي",
+    "en": "Youssef El Sebai"
+   },
+   "x": [
+    {
+     "ar": "جبران خليل جبران",
+     "en": "Kahlil Gibran"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    },
+    {
+     "ar": "طه حسين",
+     "en": "Taha Hussein"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أرض النفاق",
+     "ev": [
+      "يوسف السباعي",
+      "ارض",
+      "النفاق"
+     ]
+    }
+   ]
+  }
+ ]
+}

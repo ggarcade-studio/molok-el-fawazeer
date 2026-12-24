@@ -1,0 +1,1501 @@
+{
+ "pack": "w-art-1",
+ "questions": [
+  {
+   "id": "w-art-1-001",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «البؤساء»؟",
+    "en": "Who wrote \"Les Misérables\"?"
+   },
+   "a": {
+    "ar": "فيكتور هوجو",
+    "en": "Victor Hugo"
+   },
+   "x": [
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens"
+    },
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Les Misérables",
+     "ev": [
+      "Victor Hugo",
+      "miserables"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-002",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«روميو وجولييت» من تأليف مين؟",
+    "en": "Which writer gave us \"Romeo and Juliet\"?"
+   },
+   "a": {
+    "ar": "شكسبير",
+    "en": "William Shakespeare"
+   },
+   "x": [
+    {
+     "ar": "تولستوي",
+     "en": "Leo Tolstoy"
+    },
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    },
+    {
+     "ar": "دانيال ديفو",
+     "en": "Daniel Defoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Romeo and Juliet",
+     "ev": [
+      "William Shakespeare",
+      "romeo",
+      "juliet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-003",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «هاري بوتر»؟",
+    "en": "Who wrote \"Harry Potter\"?"
+   },
+   "a": {
+    "ar": "جيه كيه رولينج",
+    "en": "J. K. Rowling"
+   },
+   "x": [
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "ستيفن كينج",
+     "en": "Stephen King"
+    },
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harry Potter",
+     "ev": [
+      "J. K. Rowling",
+      "harry",
+      "potter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-004",
+   "cat": "w-art",
+   "d": 1,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«الخيميائي» من تأليف باولو كويلو.",
+    "en": "\"The Alchemist\" was written by Paulo Coelho."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Alchemist (novel)",
+     "ev": [
+      "Paulo Coelho",
+      "alchemist",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-005",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «سيد الخواتم»؟",
+    "en": "Who wrote \"The Lord of the Rings\"?"
+   },
+   "a": {
+    "ar": "تولكين",
+    "en": "J. R. R. Tolkien"
+   },
+   "x": [
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "أنطوان دو سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "ستيفن كينج",
+     "en": "Stephen King"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Lord of the Rings",
+     "ev": [
+      "J. R. R. Tolkien",
+      "lord",
+      "rings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-006",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«شفرة دافنشي» من تأليف مين؟",
+    "en": "Which writer gave us \"The Da Vinci Code\"?"
+   },
+   "a": {
+    "ar": "دان براون",
+    "en": "Dan Brown"
+   },
+   "x": [
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    },
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Da Vinci Code",
+     "ev": [
+      "Dan Brown",
+      "vinci",
+      "code"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-007",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الحرب والسلام»؟",
+    "en": "Who wrote \"War and Peace\"?"
+   },
+   "a": {
+    "ar": "تولستوي",
+    "en": "Leo Tolstoy"
+   },
+   "x": [
+    {
+     "ar": "سرفانتس",
+     "en": "Miguel de Cervantes"
+    },
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens"
+    },
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "War and Peace",
+     "ev": [
+      "Leo Tolstoy",
+      "war",
+      "peace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-008",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«الجريمة والعقاب» من تأليف ماري شيلي.",
+    "en": "\"Crime and Punishment\" was written by Mary Shelley."
+   },
+   "a": false,
+   "note": {
+    "ar": "«الجريمة والعقاب» من تأليف دوستويفسكي.",
+    "en": "\"Crime and Punishment\" was written by Fyodor Dostoevsky."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crime and Punishment",
+     "ev": [
+      "Fyodor Dostoevsky",
+      "crime",
+      "punishment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-009",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «أحدب نوتردام»؟",
+    "en": "Who wrote \"The Hunchback of Notre-Dame\"?"
+   },
+   "a": {
+    "ar": "فيكتور هوجو",
+    "en": "Victor Hugo"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    },
+    {
+     "ar": "دانيال ديفو",
+     "en": "Daniel Defoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Hunchback of Notre-Dame",
+     "ev": [
+      "Victor Hugo",
+      "hunchback",
+      "notre",
+      "dame"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-010",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«أوليفر تويست» من تأليف مين؟",
+    "en": "Which writer gave us \"Oliver Twist\"?"
+   },
+   "a": {
+    "ar": "تشارلز ديكنز",
+    "en": "Charles Dickens"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    },
+    {
+     "ar": "سرفانتس",
+     "en": "Miguel de Cervantes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oliver Twist",
+     "ev": [
+      "Charles Dickens",
+      "oliver",
+      "twist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-011",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «مزرعة الحيوان»؟",
+    "en": "Who wrote \"Animal Farm\"?"
+   },
+   "a": {
+    "ar": "جورج أورويل",
+    "en": "George Orwell"
+   },
+   "x": [
+    {
+     "ar": "همنجواي",
+     "en": "Ernest Hemingway"
+    },
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "أنطوان دو سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Animal Farm",
+     "ev": [
+      "George Orwell",
+      "animal",
+      "farm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-012",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«حول العالم في ثمانين يوم» من تأليف جول فيرن.",
+    "en": "\"Around the World in Eighty Days\" was written by Jules Verne."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "Jules Verne",
+      "around",
+      "eighty",
+      "days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-013",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الفرسان التلاتة»؟",
+    "en": "Who wrote \"The Three Musketeers\"?"
+   },
+   "a": {
+    "ar": "ألكسندر دوماس",
+    "en": "Alexandre Dumas"
+   },
+   "x": [
+    {
+     "ar": "شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "برام ستوكر",
+     "en": "Bram Stoker"
+    },
+    {
+     "ar": "دوستويفسكي",
+     "en": "Fyodor Dostoevsky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Three Musketeers",
+     "ev": [
+      "Alexandre Dumas",
+      "musketeers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-014",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«جريمة في قطار الشرق السريع» من تأليف مين؟",
+    "en": "Which writer gave us \"Murder on the Orient Express\"?"
+   },
+   "a": {
+    "ar": "أجاثا كريستي",
+    "en": "Agatha Christie"
+   },
+   "x": [
+    {
+     "ar": "جيه كيه رولينج",
+     "en": "J. K. Rowling"
+    },
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Murder on the Orient Express",
+     "ev": [
+      "Agatha Christie",
+      "murder",
+      "orient",
+      "express"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-015",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «مية سنة من العزلة»؟",
+    "en": "Who wrote \"One Hundred Years of Solitude\"?"
+   },
+   "a": {
+    "ar": "جابرييل جارسيا ماركيز",
+    "en": "Gabriel García Márquez"
+   },
+   "x": [
+    {
+     "ar": "أنطوان دو سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    },
+    {
+     "ar": "همنجواي",
+     "en": "Ernest Hemingway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "One Hundred Years of Solitude",
+     "ev": [
+      "Gabriel García Márquez",
+      "hundred",
+      "years",
+      "solitude"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-016",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«العجوز والبحر» من تأليف جيه كيه رولينج.",
+    "en": "\"The Old Man and the Sea\" was written by J. K. Rowling."
+   },
+   "a": false,
+   "note": {
+    "ar": "«العجوز والبحر» من تأليف همنجواي.",
+    "en": "\"The Old Man and the Sea\" was written by Ernest Hemingway."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Old Man and the Sea",
+     "ev": [
+      "Ernest Hemingway",
+      "old",
+      "man",
+      "sea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-017",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «رحلات جاليفر»؟",
+    "en": "Who wrote \"Gulliver's Travels\"?"
+   },
+   "a": {
+    "ar": "جوناثان سويفت",
+    "en": "Jonathan Swift"
+   },
+   "x": [
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    },
+    {
+     "ar": "دانيال ديفو",
+     "en": "Daniel Defoe"
+    },
+    {
+     "ar": "ألكسندر دوماس",
+     "en": "Alexandre Dumas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gulliver's Travels",
+     "ev": [
+      "Jonathan Swift",
+      "gulliver",
+      "travels"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-018",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«روبنسون كروزو» من تأليف مين؟",
+    "en": "Which writer gave us \"Robinson Crusoe\"?"
+   },
+   "a": {
+    "ar": "دانيال ديفو",
+    "en": "Daniel Defoe"
+   },
+   "x": [
+    {
+     "ar": "روبرت لويس ستيفنسون",
+     "en": "Robert Louis Stevenson"
+    },
+    {
+     "ar": "دوستويفسكي",
+     "en": "Fyodor Dostoevsky"
+    },
+    {
+     "ar": "فيكتور هوجو",
+     "en": "Victor Hugo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robinson Crusoe",
+     "ev": [
+      "Daniel Defoe",
+      "robinson",
+      "crusoe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-019",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «دراكولا»؟",
+    "en": "Who wrote \"Dracula\"?"
+   },
+   "a": {
+    "ar": "برام ستوكر",
+    "en": "Bram Stoker"
+   },
+   "x": [
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens"
+    },
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dracula",
+     "ev": [
+      "Bram Stoker",
+      "dracula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-020",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«فرانكنشتاين» من تأليف ماري شيلي.",
+    "en": "\"Frankenstein\" was written by Mary Shelley."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frankenstein",
+     "ev": [
+      "Mary Shelley",
+      "frankenstein",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-021",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «أليس في بلاد العجايب»؟",
+    "en": "Who wrote \"Alice's Adventures in Wonderland\"?"
+   },
+   "a": {
+    "ar": "لويس كارول",
+    "en": "Lewis Carroll"
+   },
+   "x": [
+    {
+     "ar": "دوستويفسكي",
+     "en": "Fyodor Dostoevsky"
+    },
+    {
+     "ar": "فيكتور هوجو",
+     "en": "Victor Hugo"
+    },
+    {
+     "ar": "روبرت لويس ستيفنسون",
+     "en": "Robert Louis Stevenson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alice's Adventures in Wonderland",
+     "ev": [
+      "Lewis Carroll",
+      "alice",
+      "adventures",
+      "wonderland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-022",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«قواعد العشق الأربعون» من تأليف مين؟",
+    "en": "Which writer gave us \"The Forty Rules of Love\"?"
+   },
+   "a": {
+    "ar": "إليف شافاق",
+    "en": "Elif Shafak"
+   },
+   "x": [
+    {
+     "ar": "أنطوان دو سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    },
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Forty Rules of Love",
+     "ev": [
+      "Elif Shafak",
+      "forty",
+      "rules",
+      "love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-023",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «العاقل: تاريخ مختصر للنوع البشري»؟",
+    "en": "Who wrote \"Sapiens: A Brief History of Humankind\"?"
+   },
+   "a": {
+    "ar": "يوفال نوح هراري",
+    "en": "Yuval Noah Harari"
+   },
+   "x": [
+    {
+     "ar": "جابرييل جارسيا ماركيز",
+     "en": "Gabriel García Márquez"
+    },
+    {
+     "ar": "جيه كيه رولينج",
+     "en": "J. K. Rowling"
+    },
+    {
+     "ar": "همنجواي",
+     "en": "Ernest Hemingway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sapiens: A Brief History of Humankind",
+     "ev": [
+      "Yuval Noah Harari",
+      "sapiens",
+      "brief",
+      "history"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-024",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«الأخوة كارامازوف» من تأليف تولستوي.",
+    "en": "\"The Brothers Karamazov\" was written by Leo Tolstoy."
+   },
+   "a": false,
+   "note": {
+    "ar": "«الأخوة كارامازوف» من تأليف دوستويفسكي.",
+    "en": "\"The Brothers Karamazov\" was written by Fyodor Dostoevsky."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Brothers Karamazov",
+     "ev": [
+      "Dostoevsky",
+      "brothers",
+      "karamazov",
+      "leo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-025",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «تاجر البندقية»؟",
+    "en": "Who wrote \"The Merchant of Venice\"?"
+   },
+   "a": {
+    "ar": "شكسبير",
+    "en": "William Shakespeare"
+   },
+   "x": [
+    {
+     "ar": "تولستوي",
+     "en": "Leo Tolstoy"
+    },
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    },
+    {
+     "ar": "دانيال ديفو",
+     "en": "Daniel Defoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Merchant of Venice",
+     "ev": [
+      "William Shakespeare",
+      "merchant",
+      "venice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-026",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«بيتر بان» من تأليف مين؟",
+    "en": "Which writer gave us \"Peter Pan\"?"
+   },
+   "a": {
+    "ar": "جيه إم باري",
+    "en": "J. M. Barrie"
+   },
+   "x": [
+    {
+     "ar": "جيه كيه رولينج",
+     "en": "J. K. Rowling"
+    },
+    {
+     "ar": "همنجواي",
+     "en": "Ernest Hemingway"
+    },
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peter Pan",
+     "ev": [
+      "J. M. Barrie",
+      "peter",
+      "pan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-027",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «المسخ»؟",
+    "en": "Who wrote \"The Metamorphosis\"?"
+   },
+   "a": {
+    "ar": "كافكا",
+    "en": "Franz Kafka"
+   },
+   "x": [
+    {
+     "ar": "ستيفن كينج",
+     "en": "Stephen King"
+    },
+    {
+     "ar": "أنطوان دو سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Metamorphosis",
+     "ev": [
+      "Franz Kafka",
+      "metamorphosis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-028",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«الغريب» من تأليف ألبير كامو.",
+    "en": "\"The Stranger\" was written by Albert Camus."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Stranger (Camus novel)",
+     "ev": [
+      "Albert Camus",
+      "stranger",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-029",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «آنا كارنينا»؟",
+    "en": "Who wrote \"Anna Karenina\"?"
+   },
+   "a": {
+    "ar": "تولستوي",
+    "en": "Leo Tolstoy"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    },
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anna Karenina",
+     "ev": [
+      "Leo Tolstoy",
+      "anna",
+      "karenina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-030",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«كبرياء وهوى» من تأليف مين؟",
+    "en": "Which writer gave us \"Pride and Prejudice\"?"
+   },
+   "a": {
+    "ar": "جين أوستن",
+    "en": "Jane Austen"
+   },
+   "x": [
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    },
+    {
+     "ar": "تولستوي",
+     "en": "Leo Tolstoy"
+    },
+    {
+     "ar": "سرفانتس",
+     "en": "Miguel de Cervantes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pride and Prejudice",
+     "ev": [
+      "Jane Austen",
+      "pride",
+      "prejudice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-031",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «جزيرة الكنز»؟",
+    "en": "Who wrote \"Treasure Island\"?"
+   },
+   "a": {
+    "ar": "روبرت لويس ستيفنسون",
+    "en": "Robert Louis Stevenson"
+   },
+   "x": [
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    },
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Treasure Island",
+     "ev": [
+      "Robert Louis Stevenson",
+      "treasure",
+      "island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-032",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«مغامرات توم سوير» من تأليف سرفانتس.",
+    "en": "\"The Adventures of Tom Sawyer\" was written by Miguel de Cervantes."
+   },
+   "a": false,
+   "note": {
+    "ar": "«مغامرات توم سوير» من تأليف مارك توين.",
+    "en": "\"The Adventures of Tom Sawyer\" was written by Mark Twain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Adventures of Tom Sawyer",
+     "ev": [
+      "Mark Twain",
+      "adventures",
+      "tom",
+      "sawyer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-033",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الكونت دي مونت كريستو»؟",
+    "en": "Who wrote \"The Count of Monte Cristo\"?"
+   },
+   "a": {
+    "ar": "ألكسندر دوماس",
+    "en": "Alexandre Dumas"
+   },
+   "x": [
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    },
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Count of Monte Cristo",
+     "ev": [
+      "Alexandre Dumas",
+      "count",
+      "monte",
+      "cristo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-034",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«الكوميديا الإلهية» من تأليف مين؟",
+    "en": "Which writer gave us \"Divine Comedy\"?"
+   },
+   "a": {
+    "ar": "دانتي",
+    "en": "Dante"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "جوته",
+     "en": "Goethe"
+    },
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Divine Comedy",
+     "ev": [
+      "Dante",
+      "divine",
+      "comedy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-035",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «فاوست»؟",
+    "en": "Who wrote \"Faust\"?"
+   },
+   "a": {
+    "ar": "جوته",
+    "en": "Goethe"
+   },
+   "x": [
+    {
+     "ar": "روبرت لويس ستيفنسون",
+     "en": "Robert Louis Stevenson"
+    },
+    {
+     "ar": "دانتي",
+     "en": "Dante"
+    },
+    {
+     "ar": "دانيال ديفو",
+     "en": "Daniel Defoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goethe's Faust",
+     "ev": [
+      "Goethe",
+      "faust"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-036",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«عداء الطائرة الورقية» من تأليف خالد حسيني.",
+    "en": "\"The Kite Runner\" was written by Khaled Hosseini."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Kite Runner",
+     "ev": [
+      "Khaled Hosseini",
+      "kite",
+      "runner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-037",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «قصة مدينتين»؟",
+    "en": "Who wrote \"A Tale of Two Cities\"?"
+   },
+   "a": {
+    "ar": "تشارلز ديكنز",
+    "en": "Charles Dickens"
+   },
+   "x": [
+    {
+     "ar": "روبرت لويس ستيفنسون",
+     "en": "Robert Louis Stevenson"
+    },
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Tale of Two Cities",
+     "ev": [
+      "Charles Dickens",
+      "tale",
+      "cities"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-038",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "«حرب العوالم» من تأليف مين؟",
+    "en": "Which writer gave us \"The War of the Worlds\"?"
+   },
+   "a": {
+    "ar": "إتش جي ويلز",
+    "en": "H. G. Wells"
+   },
+   "x": [
+    {
+     "ar": "جابرييل جارسيا ماركيز",
+     "en": "Gabriel García Márquez"
+    },
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The War of the Worlds",
+     "ev": [
+      "H. G. Wells",
+      "war",
+      "worlds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-039",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الحب في زمن الكوليرا»؟",
+    "en": "Who wrote \"Love in the Time of Cholera\"?"
+   },
+   "a": {
+    "ar": "جابرييل جارسيا ماركيز",
+    "en": "Gabriel García Márquez"
+   },
+   "x": [
+    {
+     "ar": "يوفال نوح هراري",
+     "en": "Yuval Noah Harari"
+    },
+    {
+     "ar": "جورج أورويل",
+     "en": "George Orwell"
+    },
+    {
+     "ar": "إليف شافاق",
+     "en": "Elif Shafak"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Love in the Time of Cholera",
+     "ev": [
+      "Gabriel García Márquez",
+      "love",
+      "time",
+      "cholera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-040",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "set": "book-author",
+   "q": {
+    "ar": "«كلب آل باسكرفيل» من تأليف أنطوان دو سانت إكزوبيري.",
+    "en": "\"The Hound of the Baskervilles\" was written by Antoine de Saint-Exupéry."
+   },
+   "a": false,
+   "note": {
+    "ar": "«كلب آل باسكرفيل» من تأليف آرثر كونان دويل.",
+    "en": "\"The Hound of the Baskervilles\" was written by Arthur Conan Doyle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Hound of the Baskervilles",
+     "ev": [
+      "Arthur Conan Doyle",
+      "hound",
+      "baskervilles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-1-041",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «البريق»؟",
+    "en": "Who wrote \"The Shining\"?"
+   },
+   "a": {
+    "ar": "ستيفن كينج",
+    "en": "Stephen King"
+   },
+   "x": [
+    {
+     "ar": "جيه إم باري",
+     "en": "J. M. Barrie"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    },
+    {
+     "ar": "يوفال نوح هراري",
+     "en": "Yuval Noah Harari"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Shining (novel)",
+     "ev": [
+      "Stephen King",
+      "shining"
+     ]
+    }
+   ]
+  }
+ ]
+}

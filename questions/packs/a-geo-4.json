@@ -1,0 +1,1549 @@
+{
+ "pack": "a-geo-4",
+ "questions": [
+  {
+   "id": "a-geo-4-001",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "كوبري ستانلي في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to Stanley Bridge?"
+   },
+   "a": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كوبري ستانلي",
+     "ev": [
+      "الإسكندرية",
+      "كوبري",
+      "ستانلي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-002",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور معبد الكرنك، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for Karnak Temple?"
+   },
+   "a": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Karnak",
+     "ev": [
+      "Luxor",
+      "karnak",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-003",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "معبد فيلة في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to the Philae temple?"
+   },
+   "a": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "x": [
+    {
+     "ar": "البحر الأحمر",
+     "en": "Red Sea"
+    },
+    {
+     "ar": "جنوب سيناء",
+     "en": "South Sinai"
+    },
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Philae",
+     "ev": [
+      "Aswan",
+      "egyptian",
+      "philae",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-004",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور واحة سيوة، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for the Siwa Oasis?"
+   },
+   "a": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "x": [
+    {
+     "ar": "الغربية",
+     "en": "Gharbia"
+    },
+    {
+     "ar": "البحر الأحمر",
+     "en": "Red Sea"
+    },
+    {
+     "ar": "جنوب سيناء",
+     "en": "South Sinai"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Siwa Oasis",
+     "ev": [
+      "Matrouh",
+      "oasis",
+      "governorate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-005",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "دهب في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to Dahab?"
+   },
+   "a": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "x": [
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    },
+    {
+     "ar": "الأقصر",
+     "en": "Luxor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dahab",
+     "ev": [
+      "Sinai",
+      "egyptian",
+      "dahab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-006",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور وادي الريان وشلالاته، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for Wadi El Rayan and its waterfalls?"
+   },
+   "a": {
+    "ar": "الفيوم",
+    "en": "Faiyum"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wadi El Rayan",
+     "ev": [
+      "Faiyum",
+      "wadi",
+      "rayan",
+      "governorate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-007",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "الجونة في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to El Gouna?"
+   },
+   "a": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "El Gouna",
+     "ev": [
+      "Red Sea",
+      "egyptian",
+      "gouna",
+      "governorate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-008",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور معبد دندرة، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for the Dendera temple?"
+   },
+   "a": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "x": [
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    },
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dendera",
+     "ev": [
+      "Qena",
+      "dendera",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-009",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "هرم سقارة المدرج في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to the Step Pyramid of Saqqara?"
+   },
+   "a": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    },
+    {
+     "ar": "البحر الأحمر",
+     "en": "Red Sea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saqqara",
+     "ev": [
+      "Giza",
+      "stepped",
+      "pyramid",
+      "saqqara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-010",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور مسجد السيد البدوي في طنطا، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for the Ahmad al-Badawi Mosque in Tanta?"
+   },
+   "a": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "x": [
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    },
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tanta",
+     "ev": [
+      "Gharbia",
+      "ahmad",
+      "badawi",
+      "mosques"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-011",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "جزيرة النباتات في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to the botanical Kitchener's Island?"
+   },
+   "a": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kitchener's Island",
+     "ev": [
+      "Aswan",
+      "egyptian",
+      "island",
+      "government"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-012",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور معبد أبيدوس، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for the Abydos temple?"
+   },
+   "a": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abydos, Egypt",
+     "ev": [
+      "Sohag",
+      "abydos",
+      "governorate",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-013",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "تونا الجبل في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to Tuna el-Gebel?"
+   },
+   "a": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tuna el-Gebel",
+     "ev": [
+      "Minya",
+      "tuna",
+      "gebel",
+      "governorate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-014",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "عشان تزور مدينة رشيد، تروح أنهي محافظة؟",
+    "en": "Which governorate do you go to for the city of Rosetta?"
+   },
+   "a": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "x": [
+    {
+     "ar": "الغربية",
+     "en": "Gharbia"
+    },
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosetta",
+     "ev": [
+      "Beheira",
+      "rosetta",
+      "governorate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-015",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "egypt-place",
+   "q": {
+    "ar": "محمية رأس محمد في أنهي محافظة؟",
+    "en": "Which Egyptian governorate is home to Ras Muhammad National Park?"
+   },
+   "a": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "x": [
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    },
+    {
+     "ar": "البحيرة",
+     "en": "Beheira"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ras Muhammad National Park",
+     "ev": [
+      "South Sinai",
+      "egyptian",
+      "ras",
+      "muhammad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-016",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "نخلة جميرا في أنهي بلد؟",
+    "en": "Which country is home to Palm Jumeirah?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "اليمن",
+     "en": "Yemen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palm Jumeirah",
+     "ev": [
+      "United Arab Emirates",
+      "palm",
+      "jumeirah"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-017",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "لو واقف قدام ساحة جامع الفنا، تبقى في أنهي بلد؟",
+    "en": "You are standing at Jemaa el-Fnaa square. Which country are you in?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "موريتانيا",
+     "en": "Mauritania"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jemaa el-Fnaa",
+     "ev": [
+      "Morocco",
+      "jemaa",
+      "fnaa",
+      "square"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-018",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "وادي رم في أنهي بلد؟",
+    "en": "Which country is home to Wadi Rum?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "سوريا",
+     "en": "Syria"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wadi Rum",
+     "ev": [
+      "Jordan",
+      "wadi",
+      "rum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-019",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-place",
+   "q": {
+    "ar": "معابد بعلبك في لبنان.",
+    "en": "You will find the temples of Baalbek in Lebanon."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baalbek",
+     "ev": [
+      "Lebanon",
+      "baalbek",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-020",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "الجامع الأموي الكبير في أنهي بلد؟",
+    "en": "Which country is home to the Great Umayyad Mosque?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Umayyad Mosque",
+     "ev": [
+      "Syria",
+      "great",
+      "umayyah",
+      "mosque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-021",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "لو واقف قدام مدائن صالح (الحِجر)، تبقى في أنهي بلد؟",
+    "en": "You are standing at Hegra (Mada'in Salih). Which country are you in?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "اليمن",
+     "en": "Yemen"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hegra (Mada'in Salih)",
+     "ev": [
+      "Saudi Arabia",
+      "hegra",
+      "madaʾin",
+      "salih"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-022",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "أهرامات مروي في أنهي بلد؟",
+    "en": "Which country is home to the pyramids of Meroë?"
+   },
+   "a": {
+    "ar": "السودان",
+    "en": "Sudan"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meroë",
+     "ev": [
+      "Sudan",
+      "meroe",
+      "pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-023",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-place",
+   "q": {
+    "ar": "زقورة أور في فلسطين.",
+    "en": "You will find the Ziggurat of Ur in Palestine."
+   },
+   "a": false,
+   "note": {
+    "ar": "زقورة أور في العراق.",
+    "en": "You will find the Ziggurat of Ur in Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ziggurat of Ur",
+     "ev": [
+      "Iraq",
+      "ziggurat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-024",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "جزيرة سقطرى في أنهي بلد؟",
+    "en": "Which country is home to the island of Socotra?"
+   },
+   "a": {
+    "ar": "اليمن",
+    "en": "Yemen"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Socotra",
+     "ev": [
+      "Yemen",
+      "socotra",
+      "islands"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-025",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "لو واقف قدام مغارة جعيتا، تبقى في أنهي بلد؟",
+    "en": "You are standing at the Jeita Grotto. Which country are you in?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "سوريا",
+     "en": "Syria"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jeita Grotto",
+     "ev": [
+      "Lebanon",
+      "jeita",
+      "grotto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-026",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "جزيرة جربة في أنهي بلد؟",
+    "en": "Which country is home to the island of Djerba?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    },
+    {
+     "ar": "موريتانيا",
+     "en": "Mauritania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Djerba",
+     "ev": [
+      "Tunisia",
+      "djerba",
+      "island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-027",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-place",
+   "q": {
+    "ar": "مسجد الحسن التاني في المغرب.",
+    "en": "You will find the Hassan II Mosque in Morocco."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hassan II Mosque",
+     "ev": [
+      "Morocco",
+      "hassan",
+      "mosque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-028",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "آثار تدمر في أنهي بلد؟",
+    "en": "Which country is home to the ruins of Palmyra?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palmyra",
+     "ev": [
+      "Syria",
+      "palmyra",
+      "ruins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-029",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "لو واقف قدام لبدة الكبرى، تبقى في أنهي بلد؟",
+    "en": "You are standing at Leptis Magna. Which country are you in?"
+   },
+   "a": {
+    "ar": "ليبيا",
+    "en": "Libya"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leptis Magna",
+     "ev": [
+      "Libya",
+      "leptis",
+      "magna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-030",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "شبام، «مانهاتن الصحراء» في أنهي بلد؟",
+    "en": "Which country is home to Shibam, the \"Manhattan of the desert\"?"
+   },
+   "a": {
+    "ar": "اليمن",
+    "en": "Yemen"
+   },
+   "x": [
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shibam",
+     "ev": [
+      "Yemen",
+      "shibam",
+      "desert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-031",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "arab-place",
+   "q": {
+    "ar": "تيمقاد الرومانية في ليبيا.",
+    "en": "You will find Roman Timgad in Libya."
+   },
+   "a": false,
+   "note": {
+    "ar": "تيمقاد الرومانية في الجزائر.",
+    "en": "You will find Roman Timgad in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Timgad",
+     "ev": [
+      "Algeria",
+      "roman",
+      "timgad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-032",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "عين الصحراء (تركيب الريشات) في أنهي بلد؟",
+    "en": "Which country is home to the Eye of the Sahara?"
+   },
+   "a": {
+    "ar": "موريتانيا",
+    "en": "Mauritania"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Richat Structure",
+     "ev": [
+      "Mauritania",
+      "eye",
+      "sahara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-033",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-place",
+   "q": {
+    "ar": "لو واقف قدام الجبل الأخضر وشجر الرمان، تبقى في أنهي بلد؟",
+    "en": "You are standing at Jebel Akhdar and its pomegranates. Which country are you in?"
+   },
+   "a": {
+    "ar": "عمان",
+    "en": "Oman"
+   },
+   "x": [
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "اليمن",
+     "en": "Yemen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jebel Akhdar (Oman)",
+     "ev": [
+      "Oman",
+      "jebel",
+      "akhdar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-034",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في المغرب؟",
+    "en": "What do you pay with in Morocco?"
+   },
+   "a": {
+    "ar": "درهم",
+    "en": "Dirham"
+   },
+   "x": [
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    },
+    {
+     "ar": "ليرة",
+     "en": "Lira"
+    },
+    {
+     "ar": "ريال",
+     "en": "Rial"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Morocco",
+     "ev": [
+      "Dirham",
+      "moroccan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-035",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في السودان؟",
+    "en": "What do you pay with in Sudan?"
+   },
+   "a": {
+    "ar": "جنيه",
+    "en": "Pound"
+   },
+   "x": [
+    {
+     "ar": "أوقية",
+     "en": "Ouguiya"
+    },
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    },
+    {
+     "ar": "دينار",
+     "en": "Dinar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sudan",
+     "ev": [
+      "Pound",
+      "sudanese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-036",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في العراق؟",
+    "en": "What do you pay with in Iraq?"
+   },
+   "a": {
+    "ar": "دينار",
+    "en": "Dinar"
+   },
+   "x": [
+    {
+     "ar": "فرنك",
+     "en": "Franc"
+    },
+    {
+     "ar": "جنيه",
+     "en": "Pound"
+    },
+    {
+     "ar": "درهم",
+     "en": "Dirham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iraq",
+     "ev": [
+      "Dinar",
+      "iraqi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-037",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في تونس؟",
+    "en": "What do you pay with in Tunisia?"
+   },
+   "a": {
+    "ar": "دينار",
+    "en": "Dinar"
+   },
+   "x": [
+    {
+     "ar": "درهم",
+     "en": "Dirham"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    },
+    {
+     "ar": "ليرة",
+     "en": "Lira"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tunisia",
+     "ev": [
+      "Dinar",
+      "tunisian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-038",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في موريتانيا؟",
+    "en": "What do you pay with in Mauritania?"
+   },
+   "a": {
+    "ar": "أوقية",
+    "en": "Ouguiya"
+   },
+   "x": [
+    {
+     "ar": "دينار",
+     "en": "Dinar"
+    },
+    {
+     "ar": "فرنك",
+     "en": "Franc"
+    },
+    {
+     "ar": "جنيه",
+     "en": "Pound"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mauritania",
+     "ev": [
+      "Ouguiya",
+      "mauritanian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-039",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في الصومال؟",
+    "en": "What do you pay with in Somalia?"
+   },
+   "a": {
+    "ar": "شلن",
+    "en": "Shilling"
+   },
+   "x": [
+    {
+     "ar": "درهم",
+     "en": "Dirham"
+    },
+    {
+     "ar": "أوقية",
+     "en": "Ouguiya"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Somalia",
+     "ev": [
+      "Shilling",
+      "somali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-4-040",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "بتدفع بإيه في جيبوتي؟",
+    "en": "What do you pay with in Djibouti?"
+   },
+   "a": {
+    "ar": "فرنك",
+    "en": "Franc"
+   },
+   "x": [
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    },
+    {
+     "ar": "أوقية",
+     "en": "Ouguiya"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Djibouti",
+     "ev": [
+      "Franc",
+      "djibouti"
+     ]
+    }
+   ]
+  }
+ ]
+}

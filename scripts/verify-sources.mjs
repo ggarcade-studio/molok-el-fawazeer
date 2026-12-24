@@ -27,7 +27,7 @@ const today = new Date().toISOString().slice(0, 10);
 const wanted = [];
 for (const pack of packs) {
   for (const q of pack.questions) {
-    for (const s of Array.isArray(q?.src) ? q.src : []) if (s?.wiki && s.wiki !== "wd" && s.title) wanted.push([s.wiki, s.title]);
+    for (const s of Array.isArray(q?.src) ? q.src : []) if (s?.wiki && s.wiki !== "wd" && s.wiki !== "puzzle" && s.title) wanted.push([s.wiki, s.title]);
   }
 }
 const pages = await getPages(wanted, { log: (line) => console.log(line) });
@@ -63,6 +63,11 @@ for (const pack of packs) {
     const sources = [];
     if (!problems.length) {
       for (const s of q.src) {
+        // A riddle's working was checked above (validateQuestion does the sum).
+        if (s.wiki === "puzzle") {
+          sources.push({ wiki: s.wiki, title: s.title, rev: 0, snip: s.calc ?? s.title });
+          continue;
+        }
         const page = pages.get(`${s.wiki}:${s.title}`);
         if (!page || page.missing) {
           problems.push(`no article called "${s.title}" on ${s.wiki}`);

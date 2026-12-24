@@ -1,0 +1,516 @@
+{
+ "pack": "w-body-2",
+ "questions": [
+  {
+   "id": "w-body-2-001",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "عضمة الـFemur موجود فين في الجسم؟",
+    "en": "Where in the body is the femur?"
+   },
+   "a": {
+    "ar": "الفخد",
+    "en": "The thigh"
+   },
+   "x": [
+    {
+     "ar": "الدراع فوق الكوع",
+     "en": "The upper arm"
+    },
+    {
+     "ar": "الودن",
+     "en": "The ear"
+    },
+    {
+     "ar": "العين",
+     "en": "The eye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Femur",
+     "ev": [
+      "The thigh",
+      "femur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-002",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "لو حد اتخبط في عضمة الـPatella، يبقى اتخبط فين؟",
+    "en": "You bump your patella. What did you bump?"
+   },
+   "a": {
+    "ar": "الركبة",
+    "en": "The knee"
+   },
+   "x": [
+    {
+     "ar": "آخر الضهر",
+     "en": "The bottom of the spine"
+    },
+    {
+     "ar": "القدم",
+     "en": "The foot"
+    },
+    {
+     "ar": "الإيد",
+     "en": "The hand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patella",
+     "ev": [
+      "The knee",
+      "patella"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-003",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "عضمة الـSternum موجود فين في الجسم؟",
+    "en": "Where in the body is the sternum?"
+   },
+   "a": {
+    "ar": "الصدر",
+    "en": "The chest"
+   },
+   "x": [
+    {
+     "ar": "آخر الضهر",
+     "en": "The bottom of the spine"
+    },
+    {
+     "ar": "القدم",
+     "en": "The foot"
+    },
+    {
+     "ar": "الإيد",
+     "en": "The hand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sternum",
+     "ev": [
+      "The chest",
+      "body",
+      "sternum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-004",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "لو حد اتخبط في عضمة الـScapula، يبقى اتخبط فين؟",
+    "en": "You bump your scapula. What did you bump?"
+   },
+   "a": {
+    "ar": "الكتف",
+    "en": "The shoulder"
+   },
+   "x": [
+    {
+     "ar": "القدم",
+     "en": "The foot"
+    },
+    {
+     "ar": "الإيد",
+     "en": "The hand"
+    },
+    {
+     "ar": "الركبة",
+     "en": "The knee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scapula",
+     "ev": [
+      "The shoulder",
+      "scapula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-005",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "عضمة الـHumerus موجود فين في الجسم؟",
+    "en": "Where in the body is the humerus?"
+   },
+   "a": {
+    "ar": "الدراع فوق الكوع",
+    "en": "The upper arm"
+   },
+   "x": [
+    {
+     "ar": "البطن",
+     "en": "The belly"
+    },
+    {
+     "ar": "المخ",
+     "en": "The brain"
+    },
+    {
+     "ar": "الصدر",
+     "en": "The chest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Humerus",
+     "ev": [
+      "The upper arm",
+      "humerus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-006",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "لو حد اتخبط في عضمة الـTibia، يبقى اتخبط فين؟",
+    "en": "You bump your tibia. What did you bump?"
+   },
+   "a": {
+    "ar": "الساق تحت الركبة",
+    "en": "The lower leg"
+   },
+   "x": [
+    {
+     "ar": "آخر الضهر",
+     "en": "The bottom of the spine"
+    },
+    {
+     "ar": "القدم",
+     "en": "The foot"
+    },
+    {
+     "ar": "الإيد",
+     "en": "The hand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tibia",
+     "ev": [
+      "The lower leg",
+      "tibia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-007",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "عضمة الـStapes موجود فين في الجسم؟",
+    "en": "Where in the body is the stapes?"
+   },
+   "a": {
+    "ar": "الودن",
+    "en": "The ear"
+   },
+   "x": [
+    {
+     "ar": "البطن",
+     "en": "The belly"
+    },
+    {
+     "ar": "المخ",
+     "en": "The brain"
+    },
+    {
+     "ar": "الصدر",
+     "en": "The chest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stapes",
+     "ev": [
+      "ear",
+      "body",
+      "stapes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-008",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "لو حد اتخبط في عضمة الـMandible، يبقى اتخبط فين؟",
+    "en": "You bump your mandible. What did you bump?"
+   },
+   "a": {
+    "ar": "الفك",
+    "en": "The jaw"
+   },
+   "x": [
+    {
+     "ar": "الكتف",
+     "en": "The shoulder"
+    },
+    {
+     "ar": "البطن",
+     "en": "The belly"
+    },
+    {
+     "ar": "المخ",
+     "en": "The brain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mandible",
+     "ev": [
+      "The jaw",
+      "mandibula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-009",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "bone-place",
+   "q": {
+    "ar": "عضلة الـTrapezius موجود فين في الجسم؟",
+    "en": "Where in the body is the trapezius?"
+   },
+   "a": {
+    "ar": "الكتف",
+    "en": "The shoulder"
+   },
+   "x": [
+    {
+     "ar": "القدم",
+     "en": "The foot"
+    },
+    {
+     "ar": "الإيد",
+     "en": "The hand"
+    },
+    {
+     "ar": "الركبة",
+     "en": "The knee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trapezius",
+     "ev": [
+      "The shoulder",
+      "trapezium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-010",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "set": "body-job",
+   "q": {
+    "ar": "إيه شغلة القلب في الجسم؟",
+    "en": "What is the main job of the heart?"
+   },
+   "a": {
+    "ar": "يضخ الدم",
+    "en": "Pumping blood"
+   },
+   "x": [
+    {
+     "ar": "ياخد الأكسجين من الهوا",
+     "en": "Taking oxygen from the air"
+    },
+    {
+     "ar": "يحافظ على التوازن",
+     "en": "Keeping your balance"
+    },
+    {
+     "ar": "يفرز هرمون النوم",
+     "en": "Making the sleep hormone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heart",
+     "ev": [
+      "pump",
+      "heart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-011",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "set": "body-job",
+   "q": {
+    "ar": "إيه شغلة الكلى في الجسم؟",
+    "en": "What is the main job of the kidneys?"
+   },
+   "a": {
+    "ar": "ينضف الدم من الفضلات",
+    "en": "Filtering waste from the blood"
+   },
+   "x": [
+    {
+     "ar": "يشيل الأكسجين في الدم",
+     "en": "Carrying oxygen in the blood"
+    },
+    {
+     "ar": "يدافع عن الجسم ضد العدوى",
+     "en": "Fighting infection"
+    },
+    {
+     "ar": "ياخد الأكسجين من الهوا",
+     "en": "Taking oxygen from the air"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kidney",
+     "ev": [
+      "filter",
+      "kidneys"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-012",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "body-job",
+   "q": {
+    "ar": "إيه شغلة كرات الدم الحمرا في الجسم؟",
+    "en": "What is the main job of red blood cells?"
+   },
+   "a": {
+    "ar": "يشيل الأكسجين في الدم",
+    "en": "Carrying oxygen in the blood"
+   },
+   "x": [
+    {
+     "ar": "يحافظ على التوازن",
+     "en": "Keeping your balance"
+    },
+    {
+     "ar": "يدافع عن الجسم ضد العدوى",
+     "en": "Fighting infection"
+    },
+    {
+     "ar": "ينضف الدم من الفضلات",
+     "en": "Filtering waste from the blood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red blood cell",
+     "ev": [
+      "oxygen",
+      "mainly",
+      "red",
+      "cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-2-013",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "body-job",
+   "q": {
+    "ar": "إيه شغلة المخيخ في الجسم؟",
+    "en": "What is the main job of the cerebellum?"
+   },
+   "a": {
+    "ar": "يحافظ على التوازن",
+    "en": "Keeping your balance"
+   },
+   "x": [
+    {
+     "ar": "ياخد الأكسجين من الهوا",
+     "en": "Taking oxygen from the air"
+    },
+    {
+     "ar": "يفرز الإنسولين",
+     "en": "Making insulin"
+    },
+    {
+     "ar": "يشيل الأكسجين في الدم",
+     "en": "Carrying oxygen in the blood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cerebellum",
+     "ev": [
+      "balance",
+      "cerebellar"
+     ]
+    }
+   ]
+  }
+ ]
+}

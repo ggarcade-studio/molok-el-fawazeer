@@ -1,0 +1,368 @@
+{
+ "pack": "a-history-4",
+ "questions": [
+  {
+   "id": "a-history-4-001",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي بنى أول هرم مدرج؟",
+    "en": "Who ordered the first step pyramid?"
+   },
+   "a": {
+    "ar": "زوسر",
+    "en": "Djoser"
+   },
+   "x": [
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    },
+    {
+     "ar": "الملك مينا (نارمر)",
+     "en": "King Menes (Narmer)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyramid of Djoser",
+     "ev": [
+      "Djoser",
+      "step",
+      "pyramid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-002",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي بنى الهرم الأحمر في دهشور؟",
+    "en": "Who built the Red Pyramid at Dahshur?"
+   },
+   "a": {
+    "ar": "سنفرو",
+    "en": "Sneferu"
+   },
+   "x": [
+    {
+     "ar": "أحمس الأول",
+     "en": "Ahmose I"
+    },
+    {
+     "ar": "زوسر",
+     "en": "Djoser"
+    },
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Pyramid",
+     "ev": [
+      "Sneferu",
+      "red",
+      "pyramid",
+      "dahshur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-003",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي طرد الهكسوس من مصر؟",
+    "en": "Who drove the Hyksos out of Egypt?"
+   },
+   "a": {
+    "ar": "أحمس الأول",
+    "en": "Ahmose I"
+   },
+   "x": [
+    {
+     "ar": "إخناتون",
+     "en": "Akhenaten"
+    },
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmose I",
+     "ev": [
+      "Ahmose",
+      "hyksos",
+      "egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-004",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي أسس مدينة الفسطاط؟",
+    "en": "Who founded the city of Fustat?"
+   },
+   "a": {
+    "ar": "عمرو بن العاص",
+    "en": "Amr ibn al-As"
+   },
+   "x": [
+    {
+     "ar": "شجر الدر",
+     "en": "Shajar al-Durr"
+    },
+    {
+     "ar": "الظاهر بيبرس",
+     "en": "Baybars"
+    },
+    {
+     "ar": "قايتباي",
+     "en": "Qaitbay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fustat",
+     "ev": [
+      "Amr ibn al-As",
+      "fustat",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-005",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي هزم المغول في عين جالوت؟",
+    "en": "Who defeated the Mongols at Ain Jalut?"
+   },
+   "a": {
+    "ar": "قطز",
+    "en": "Qutuz"
+   },
+   "x": [
+    {
+     "ar": "قايتباي",
+     "en": "Qaitbay"
+    },
+    {
+     "ar": "جوهر الصقلي",
+     "en": "Jawhar al-Siqilli"
+    },
+    {
+     "ar": "شجر الدر",
+     "en": "Shajar al-Durr"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battle of Ain Jalut",
+     "ev": [
+      "Qutuz",
+      "mongol",
+      "ain",
+      "jalut"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-006",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي بنى قلعة القاهرة؟",
+    "en": "Who began the Cairo Citadel?"
+   },
+   "a": {
+    "ar": "صلاح الدين",
+    "en": "Saladin"
+   },
+   "x": [
+    {
+     "ar": "الظاهر بيبرس",
+     "en": "Baybars"
+    },
+    {
+     "ar": "جوهر الصقلي",
+     "en": "Jawhar al-Siqilli"
+    },
+    {
+     "ar": "شجر الدر",
+     "en": "Shajar al-Durr"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo Citadel",
+     "ev": [
+      "Saladin",
+      "cairo",
+      "citadel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-007",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي أدى امتياز حفر قناة السويس لديليسبس؟",
+    "en": "Who gave de Lesseps the right to dig the Suez Canal?"
+   },
+   "a": {
+    "ar": "سعيد باشا",
+    "en": "Said Pasha"
+   },
+   "x": [
+    {
+     "ar": "سعد زغلول",
+     "en": "Saad Zaghloul"
+    },
+    {
+     "ar": "الملك فاروق",
+     "en": "King Farouk"
+    },
+    {
+     "ar": "جمال عبد الناصر",
+     "en": "Gamal Abdel Nasser"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suez Canal",
+     "ev": [
+      "Said",
+      "suez",
+      "canal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-008",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي أسس المتحف المصري الأول في بولاق؟",
+    "en": "Who founded Egypt's first museum, in Boulaq?"
+   },
+   "a": {
+    "ar": "أوجست مارييت",
+    "en": "Auguste Mariette"
+   },
+   "x": [
+    {
+     "ar": "شامبليون",
+     "en": "Jean-François Champollion"
+    },
+    {
+     "ar": "هوارد كارتر",
+     "en": "Howard Carter"
+    },
+    {
+     "ar": "نابليون",
+     "en": "Napoleon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Auguste Mariette",
+     "ev": [
+      "Auguste Mariette",
+      "egyptology",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-4-009",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "set": "who-did",
+   "q": {
+    "ar": "مين اللي عمل مذبحة المماليك في القلعة؟",
+    "en": "Who destroyed the Mamluks at the Citadel in 1811?"
+   },
+   "a": {
+    "ar": "محمد علي باشا",
+    "en": "Muhammad Ali Pasha"
+   },
+   "x": [
+    {
+     "ar": "سعيد باشا",
+     "en": "Said Pasha"
+    },
+    {
+     "ar": "الملك فاروق",
+     "en": "King Farouk"
+    },
+    {
+     "ar": "الخديوي إسماعيل",
+     "en": "Khedive Ismail"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhammad Ali of Egypt",
+     "ev": [
+      "Muhammad Ali",
+      "mamluks",
+      "citadel",
+      "1811"
+     ]
+    }
+   ]
+  }
+ ]
+}

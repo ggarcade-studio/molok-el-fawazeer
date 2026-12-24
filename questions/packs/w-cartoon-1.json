@@ -1,0 +1,2424 @@
+{
+ "pack": "w-cartoon-1",
+ "questions": [
+  {
+   "id": "w-cartoon-1-001",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كابتن ماجد بيلعب أنهي رياضة؟",
+    "en": "Which sport does Captain Majid play?"
+   },
+   "a": {
+    "ar": "كرة القدم",
+    "en": "Football"
+   },
+   "x": [
+    {
+     "ar": "كرة السلة",
+     "en": "Basketball"
+    },
+    {
+     "ar": "الكرة الطايرة",
+     "en": "Volleyball"
+    },
+    {
+     "ar": "كرة اليد",
+     "en": "Handball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain Tsubasa",
+     "ev": [
+      "association football",
+      "captain",
+      "sport",
+      "players"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-002",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي صغّروا شينيتشي وبقى كونان؟",
+    "en": "Who shrank Shinichi into Conan?"
+   },
+   "a": {
+    "ar": "المنظمة السوداء",
+    "en": "The Black Organization"
+   },
+   "x": [
+    {
+     "ar": "عصابة الروكيت",
+     "en": "Team Rocket"
+    },
+    {
+     "ar": "الأكاتسوكي",
+     "en": "The Akatsuki"
+    },
+    {
+     "ar": "الشبح كيد",
+     "en": "Kaito Kid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Case Closed",
+     "ev": [
+      "Black Organization",
+      "Shinichi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-003",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي رسم مانجا «دراغون بول»؟",
+    "en": "Who created the Dragon Ball manga?"
+   },
+   "a": {
+    "ar": "أكيرا تورياما",
+    "en": "Akira Toriyama"
+   },
+   "x": [
+    {
+     "ar": "إييتشيرو أودا",
+     "en": "Eiichiro Oda"
+    },
+    {
+     "ar": "ماساشي كيشيموتو",
+     "en": "Masashi Kishimoto"
+    },
+    {
+     "ar": "غوشو أوياما",
+     "en": "Gosho Aoyama"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dragon Ball (manga)",
+     "ev": [
+      "written and illustrated by Akira Toriyama",
+      "dragon",
+      "ball",
+      "manga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-004",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لوفي بطل «ون بيس» أكل أنهي فاكهة في الأول؟ (الاسم المعروف)",
+    "en": "Which Devil Fruit did Luffy of One Piece eat, as first named?"
+   },
+   "a": {
+    "ar": "فاكهة المطاط",
+    "en": "Gum-Gum Fruit"
+   },
+   "x": [
+    {
+     "ar": "فاكهة اللهب",
+     "en": "Flame-Flame Fruit"
+    },
+    {
+     "ar": "فاكهة التلج",
+     "en": "Ice-Ice Fruit"
+    },
+    {
+     "ar": "فاكهة البرق",
+     "en": "Rumble-Rumble Fruit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monkey D. Luffy",
+     "ev": [
+      "Gum-Gum Fruit",
+      "devil",
+      "luffy",
+      "piece"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-005",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بطل «جريندايزر» اللي بيقود الروبوت اسمه إيه في النسخة العربية؟",
+    "en": "In Grendizer, what is the name of the pilot prince?"
+   },
+   "a": {
+    "ar": "دايسكي",
+    "en": "Daisuke"
+   },
+   "x": [
+    {
+     "ar": "كوجي",
+     "en": "Koji"
+    },
+    {
+     "ar": "هيكارو",
+     "en": "Hikaru"
+    },
+    {
+     "ar": "ماريا",
+     "en": "Maria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "UFO Robot Grendizer",
+     "ev": [
+      "Daisuke",
+      "Duke Fleed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-006",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «هجوم العمالقة»، البشر بيحتموا من العمالقة ورا إيه؟",
+    "en": "In Attack on Titan, what protects humanity from the Titans?"
+   },
+   "a": {
+    "ar": "أسوار ضخمة",
+    "en": "Enormous walls"
+   },
+   "x": [
+    {
+     "ar": "قبة زجاج",
+     "en": "A glass dome"
+    },
+    {
+     "ar": "نهر من النار",
+     "en": "A river of fire"
+    },
+    {
+     "ar": "مدن تحت البحر",
+     "en": "Undersea cities"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Attack on Titan",
+     "ev": [
+      "Enormous walls",
+      "titans",
+      "protect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-007",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «قاتل الشياطين»، أخت تانجيرو اللي اتحولت لشيطانة اسمها إيه؟",
+    "en": "In Demon Slayer, Tanjiro's sister who became a demon is called what?"
+   },
+   "a": {
+    "ar": "نيزوكو",
+    "en": "Nezuko"
+   },
+   "x": [
+    {
+     "ar": "ميتسوري",
+     "en": "Mitsuri"
+    },
+    {
+     "ar": "شينوبو",
+     "en": "Shinobu"
+    },
+    {
+     "ar": "كاناو",
+     "en": "Kanao"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Demon Slayer: Kimetsu no Yaiba",
+     "ev": [
+      "Nezuko",
+      "demon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-009",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في «مذكرة الموت»، اسم إله الموت اللي رمى الدفتر إيه؟",
+    "en": "In Death Note, what is the name of the Shinigami who drops the notebook?"
+   },
+   "a": {
+    "ar": "ريوك",
+    "en": "Ryuk"
+   },
+   "x": [
+    {
+     "ar": "ريم",
+     "en": "Rem"
+    },
+    {
+     "ar": "ميسا",
+     "en": "Misa"
+    },
+    {
+     "ar": "ماتسودا",
+     "en": "Matsuda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Death Note",
+     "ev": [
+      "Ryuk",
+      "death",
+      "notebook",
+      "shinigami"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-010",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "سبونج بوب ساكن في إيه؟",
+    "en": "What does SpongeBob live in?"
+   },
+   "a": {
+    "ar": "أناناسة",
+    "en": "A pineapple"
+   },
+   "x": [
+    {
+     "ar": "صخرة",
+     "en": "A rock"
+    },
+    {
+     "ar": "مركب غرقان",
+     "en": "A sunken ship"
+    },
+    {
+     "ar": "صدفة",
+     "en": "A seashell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SpongeBob SquarePants (character)",
+     "ev": [
+      "pineapple",
+      "spongebob",
+      "lives"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-011",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "سبونج بوب شغال طباخ في مطعم إيه؟",
+    "en": "SpongeBob works as a fry cook at which restaurant?"
+   },
+   "a": {
+    "ar": "كرستي كراب",
+    "en": "Krusty Krab"
+   },
+   "x": [
+    {
+     "ar": "تشَم باكيت",
+     "en": "Chum Bucket"
+    },
+    {
+     "ar": "بيتزا بلانيت",
+     "en": "Pizza Planet"
+    },
+    {
+     "ar": "كرستي برجر",
+     "en": "Krusty Burger"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SpongeBob SquarePants",
+     "ev": [
+      "Krusty Krab",
+      "sponge",
+      "works",
+      "fry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-012",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «توي ستوري»، راعي البقر اللعبة اسمه إيه؟",
+    "en": "What is the cowboy toy in Toy Story called?"
+   },
+   "a": {
+    "ar": "وودي",
+    "en": "Woody"
+   },
+   "x": [
+    {
+     "ar": "باز",
+     "en": "Buzz"
+    },
+    {
+     "ar": "ريكس",
+     "en": "Rex"
+    },
+    {
+     "ar": "هام",
+     "en": "Hamm"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toy Story",
+     "ev": [
+      "Woody",
+      "cowboy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-013",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في «البحث عن نيمو»، السمكة اللي بتنسى بسرعة اسمها إيه؟",
+    "en": "In Finding Nemo, what is the name of the forgetful fish?"
+   },
+   "a": {
+    "ar": "دوري",
+    "en": "Dory"
+   },
+   "x": [
+    {
+     "ar": "كورال",
+     "en": "Coral"
+    },
+    {
+     "ar": "بيتش",
+     "en": "Peach"
+    },
+    {
+     "ar": "ديب",
+     "en": "Deb"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finding Nemo",
+     "ev": [
+      "Dory",
+      "memory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-014",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «الأسد الملك»، عم سيمبا الشرير اسمه إيه؟",
+    "en": "In The Lion King, what is Simba's villainous uncle called?"
+   },
+   "a": {
+    "ar": "سكار",
+    "en": "Scar"
+   },
+   "x": [
+    {
+     "ar": "موفاسا",
+     "en": "Mufasa"
+    },
+    {
+     "ar": "زازو",
+     "en": "Zazu"
+    },
+    {
+     "ar": "رفيقي",
+     "en": "Rafiki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Lion King",
+     "ev": [
+      "Scar",
+      "uncle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-015",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شخصية ديزني مناخيرها بتطول لما تكدب؟",
+    "en": "Which Disney character's nose grows when lying?"
+   },
+   "a": {
+    "ar": "بينوكيو",
+    "en": "Pinocchio"
+   },
+   "x": [
+    {
+     "ar": "دامبو",
+     "en": "Dumbo"
+    },
+    {
+     "ar": "جوفي",
+     "en": "Goofy"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pinocchio",
+     "ev": [
+      "Pinocchio",
+      "nose grows",
+      "lies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-016",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في فيلم «Up»، العجوز طيّر بيته بإيه؟",
+    "en": "In Pixar's Up, how does the old man make his house fly?"
+   },
+   "a": {
+    "ar": "بالبلالين",
+    "en": "Balloons"
+   },
+   "x": [
+    {
+     "ar": "بمروحة",
+     "en": "A giant propeller"
+    },
+    {
+     "ar": "بطيارة ورق",
+     "en": "Kites"
+    },
+    {
+     "ar": "بصاروخ",
+     "en": "A rocket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Up (2009 film)",
+     "ev": [
+      "balloons",
+      "pixar",
+      "old",
+      "house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-017",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين العدو اللدود لـ«باتمان» اللي وشه أبيض وشعره أخضر؟",
+    "en": "Which Batman enemy has a white face and green hair?"
+   },
+   "a": {
+    "ar": "الجوكر",
+    "en": "The Joker"
+   },
+   "x": [
+    {
+     "ar": "البطريق",
+     "en": "The Penguin"
+    },
+    {
+     "ar": "الفزّاعة",
+     "en": "Scarecrow"
+    },
+    {
+     "ar": "ذو الوجهين",
+     "en": "Two-Face"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joker (character)",
+     "ev": [
+      "The Joker",
+      "green hair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-018",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اللي بيضعّف «سوبرمان»؟",
+    "en": "What weakens Superman?"
+   },
+   "a": {
+    "ar": "الكريبتونيت",
+    "en": "Kryptonite"
+   },
+   "x": [
+    {
+     "ar": "الفيبرانيوم",
+     "en": "Vibranium"
+    },
+    {
+     "ar": "الأدمانتيوم",
+     "en": "Adamantium"
+    },
+    {
+     "ar": "اليورانيوم",
+     "en": "Uranium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kryptonite",
+     "ev": [
+      "Kryptonite",
+      "Superman",
+      "weakness"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-019",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«بلاك بانثر» ملك أنهي دولة خيالية؟",
+    "en": "Black Panther is the king of which fictional country?"
+   },
+   "a": {
+    "ar": "واكاندا",
+    "en": "Wakanda"
+   },
+   "x": [
+    {
+     "ar": "زامونيا",
+     "en": "Zamunda"
+    },
+    {
+     "ar": "لاتفيريا",
+     "en": "Latveria"
+    },
+    {
+     "ar": "جينوشا",
+     "en": "Genosha"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Panther (character)",
+     "ev": [
+      "Wakanda",
+      "black",
+      "panther",
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-020",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مطرقة «ثور» اسمها إيه؟",
+    "en": "What is Thor's hammer called?"
+   },
+   "a": {
+    "ar": "ميولنير",
+    "en": "Mjolnir"
+   },
+   "x": [
+    {
+     "ar": "إكسكاليبر",
+     "en": "Excalibur"
+    },
+    {
+     "ar": "ستورم بريكر",
+     "en": "Stormbreaker"
+    },
+    {
+     "ar": "جونجنير",
+     "en": "Gungnir"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mjolnir",
+     "ev": [
+      "Mjolnir",
+      "thunder god Thor",
+      "hammer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-021",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "درع «كابتن أمريكا» معمول أساسًا من إيه؟",
+    "en": "What is Captain America's shield mainly made of?"
+   },
+   "a": {
+    "ar": "الفيبرانيوم",
+    "en": "Vibranium"
+   },
+   "x": [
+    {
+     "ar": "الأدمانتيوم",
+     "en": "Adamantium"
+    },
+    {
+     "ar": "التيتانيوم",
+     "en": "Titanium"
+    },
+    {
+     "ar": "الكريبتونيت",
+     "en": "Kryptonite"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain America's shield",
+     "ev": [
+      "vibranium",
+      "captain",
+      "america",
+      "shield"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-022",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "ميكي ماوس كان اسمه في الأول «مورتيمر» قبل ما يتغير.",
+    "en": "Mickey Mouse was at first going to be called Mortimer."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mickey Mouse",
+     "ev": [
+      "Mortimer Mouse",
+      "Lillian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-023",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«ستان لي» هو اللي ابتكر «سوبرمان».",
+    "en": "Stan Lee created Superman."
+   },
+   "a": false,
+   "note": {
+    "ar": "اللي ابتكره جيري سيجل وجو شوستر.",
+    "en": "Jerry Siegel and Joe Shuster created him."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "created by writer Jerry Siegel",
+      "Joe Shuster"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-024",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "«سبونج بوب» شخصية من ابتكار مدرّس علوم بحرية.",
+    "en": "SpongeBob was created by a former marine science educator."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stephen Hillenburg",
+     "ev": [
+      "marine biology",
+      "SpongeBob"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-025",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "«بيكاتشو» بوكيمون من النوع الناري.",
+    "en": "Pikachu is a Fire-type Pokémon."
+   },
+   "a": false,
+   "note": {
+    "ar": "بيكاتشو من النوع الكهربائي.",
+    "en": "Pikachu is an Electric type."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pikachu",
+     "ev": [
+      "Electric",
+      "pikachu",
+      "pokemon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-026",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«مستر كرابس» هو صاحب مطعم «تشَم باكيت».",
+    "en": "Mr. Krabs owns the Chum Bucket."
+   },
+   "a": false,
+   "note": {
+    "ar": "التشم باكيت بتاع بلانكتون، ومستر كرابس صاحب الكرستي كراب.",
+    "en": "The Chum Bucket is Plankton's; Mr. Krabs owns the Krusty Krab."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Plankton and Karen",
+     "ev": [
+      "Chum Bucket",
+      "krabs",
+      "plankton",
+      "krusty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-027",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«وولفرين» هيكله العظمي متغطي بمعدن الأدمانتيوم.",
+    "en": "Wolverine's skeleton is coated in adamantium."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wolverine (character)",
+     "ev": [
+      "adamantium",
+      "skeleton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-028",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«الرجل العنكبوت» ظهر لأول مرة في كوميكس DC.",
+    "en": "Spider-Man first appeared in DC Comics."
+   },
+   "a": false,
+   "note": {
+    "ar": "ظهر في كوميكس مارفل.",
+    "en": "He first appeared in Marvel Comics."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "Amazing Fantasy",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-031",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "فيلم «توي ستوري» الأول نزل سنة كام؟",
+    "en": "What year was the first Toy Story released?"
+   },
+   "a": 1995,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toy Story",
+     "ev": [
+      "1995",
+      "toy",
+      "story",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-032",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "ميكي ماوس ظهر في كارتون «Steamboat Willie» سنة كام؟",
+    "en": "In what year did Mickey Mouse appear in Steamboat Willie?"
+   },
+   "a": 1928,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Steamboat Willie",
+     "ev": [
+      "1928",
+      "mickey",
+      "mouse",
+      "steamboat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-033",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "«الأسد الملك» الكارتون الأصلي نزل سنة كام؟",
+    "en": "In what year was the original animated The Lion King released?"
+   },
+   "a": 1994,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Lion King",
+     "ev": [
+      "1994",
+      "lion",
+      "king",
+      "animation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-034",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "«سوبرمان» ظهر لأول مرة في مجلة كوميكس سنة كام؟",
+    "en": "In what year did Superman first appear in comics?"
+   },
+   "a": 1938,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Action Comics",
+      "1938"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-035",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "الجيل الأول من ألعاب «بوكيمون» كان فيه كام بوكيمون؟",
+    "en": "How many Pokémon were in the first generation?"
+   },
+   "a": 151,
+   "unit": {
+    "ar": "بوكيمون",
+    "en": "Pokémon"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pokémon Red, Blue, and Yellow",
+     "ev": [
+      "151",
+      "pokemon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-036",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من أصحاب لوفي في طاقم قبعة القش؟",
+    "en": "Who is not a member of Luffy's Straw Hat crew?"
+   },
+   "a": {
+    "ar": "ساسكي",
+    "en": "Sasuke"
+   },
+   "x": [
+    {
+     "ar": "زورو",
+     "en": "Zoro"
+    },
+    {
+     "ar": "نامي",
+     "en": "Nami"
+    },
+    {
+     "ar": "سانجي",
+     "en": "Sanji"
+    }
+   ],
+   "why": {
+    "ar": "ساسكي من ناروتو.",
+    "en": "Sasuke is from Naruto."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monkey D. Luffy",
+     "ev": [
+      "Straw Hat",
+      "Monkey D. Luffy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sasuke Uchiha",
+     "ev": [
+      "Naruto",
+      "ninja"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-038",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من أعضاء «الأفنجرز» الأصليين في أول كوميك؟",
+    "en": "Which was not one of the founding Avengers in the first comic?"
+   },
+   "a": {
+    "ar": "كابتن أمريكا",
+    "en": "Captain America"
+   },
+   "x": [
+    {
+     "ar": "آيرون مان",
+     "en": "Iron Man"
+    },
+    {
+     "ar": "ثور",
+     "en": "Thor"
+    },
+    {
+     "ar": "هالك",
+     "en": "Hulk"
+    }
+   ],
+   "why": {
+    "ar": "كابتن أمريكا انضم في العدد الرابع.",
+    "en": "Captain America joined in issue four."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avengers (comics)",
+     "ev": [
+      "Captain America",
+      "issue #4"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Avengers (comics)",
+     "ev": [
+      "Iron Man",
+      "Ant-Man",
+      "Thor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-039",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي شخصية فيهم مش من «سبونج بوب»؟",
+    "en": "Which of these is not from SpongeBob SquarePants?"
+   },
+   "a": {
+    "ar": "تيمون",
+    "en": "Timon"
+   },
+   "x": [
+    {
+     "ar": "باتريك",
+     "en": "Patrick"
+    },
+    {
+     "ar": "سكويدوورد",
+     "en": "Squidward"
+    },
+    {
+     "ar": "ساندي",
+     "en": "Sandy"
+    }
+   ],
+   "why": {
+    "ar": "تيمون من الأسد الملك.",
+    "en": "Timon is from The Lion King."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SpongeBob SquarePants",
+     "ev": [
+      "Patrick",
+      "Squidward",
+      "Sandy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Timon and Pumbaa",
+     "ev": [
+      "The Lion King",
+      "Timon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-040",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من أشرار «باتمان»؟",
+    "en": "Who is not one of Batman's villains?"
+   },
+   "a": {
+    "ar": "ليكس لوثر",
+    "en": "Lex Luthor"
+   },
+   "x": [
+    {
+     "ar": "الجوكر",
+     "en": "The Joker"
+    },
+    {
+     "ar": "البطريق",
+     "en": "The Penguin"
+    },
+    {
+     "ar": "الريدلر",
+     "en": "The Riddler"
+    }
+   ],
+   "why": {
+    "ar": "ليكس لوثر عدو سوبرمان.",
+    "en": "Lex Luthor is Superman's enemy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lex Luthor",
+     "ev": [
+      "Superman",
+      "Lex Luthor",
+      "villains"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "Joker",
+      "Penguin",
+      "Riddler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-041",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا بحب اللازانيا",
+     "en": "I love lasagna"
+    },
+    {
+     "ar": "بكره يوم الاتنين",
+     "en": "I hate Mondays"
+    },
+    {
+     "ar": "صاحبي اسمه جون",
+     "en": "My owner is called Jon"
+    },
+    {
+     "ar": "قط برتقالي كسلان",
+     "en": "I am a lazy orange cat"
+    }
+   ],
+   "a": {
+    "ar": "غارفيلد",
+    "en": "Garfield"
+   },
+   "x": [
+    {
+     "ar": "توم",
+     "en": "Tom"
+    },
+    {
+     "ar": "سيلفستر",
+     "en": "Sylvester"
+    },
+    {
+     "ar": "فيليكس",
+     "en": "Felix"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Garfield (character)",
+     "ev": [
+      "Garfield",
+      "lasagna",
+      "Monday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-042",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كنت عالم",
+     "en": "I was a scientist"
+    },
+    {
+     "ar": "أشعة جاما غيرت حياتي",
+     "en": "Gamma rays changed my life"
+    },
+    {
+     "ar": "اسمي بروس بانر",
+     "en": "My name is Bruce Banner"
+    },
+    {
+     "ar": "لما أتعصب ببقى ضخم وأخضر",
+     "en": "When angry I turn huge and green"
+    }
+   ],
+   "a": {
+    "ar": "هالك",
+    "en": "Hulk"
+   },
+   "x": [
+    {
+     "ar": "ثينج",
+     "en": "The Thing"
+    },
+    {
+     "ar": "شريك",
+     "en": "Shrek"
+    },
+    {
+     "ar": "أبومينيشن",
+     "en": "Abomination"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hulk",
+     "ev": [
+      "Hulk",
+      "Bruce Banner",
+      "gamma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-043",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا بحب السبانخ",
+     "en": "Spinach is my thing"
+    },
+    {
+     "ar": "بشتغل بحّار",
+     "en": "I work as a sailor"
+    },
+    {
+     "ar": "حبيبتي اسمها أوليف أويل",
+     "en": "My sweetheart is Olive Oyl"
+    },
+    {
+     "ar": "لما آكل علبة سبانخ عضلاتي بتكبر",
+     "en": "A can of spinach makes my muscles bulge"
+    }
+   ],
+   "a": {
+    "ar": "باباي",
+    "en": "Popeye"
+   },
+   "x": [
+    {
+     "ar": "بلوتو",
+     "en": "Bluto"
+    },
+    {
+     "ar": "ويمبي",
+     "en": "Wimpy"
+    },
+    {
+     "ar": "سندباد",
+     "en": "Sinbad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Popeye",
+     "ev": [
+      "Popeye",
+      "spinach",
+      "Olive Oyl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-044",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا طالع من كوميكس بلجيكي",
+     "en": "I came from a Belgian comic"
+    },
+    {
+     "ar": "أنا صحفي شاب",
+     "en": "I am a young reporter"
+    },
+    {
+     "ar": "كلبي الأبيض اسمه ميلو",
+     "en": "My white dog is Snowy"
+    },
+    {
+     "ar": "وصاحبي الكابتن هادوك",
+     "en": "And my friend is Captain Haddock"
+    }
+   ],
+   "a": {
+    "ar": "تان تان",
+    "en": "Tintin"
+   },
+   "x": [
+    {
+     "ar": "سبيرو",
+     "en": "Spirou"
+    },
+    {
+     "ar": "أستريكس",
+     "en": "Asterix"
+    },
+    {
+     "ar": "لاكي لوك",
+     "en": "Lucky Luke"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tintin (character)",
+     "ev": [
+      "Tintin",
+      "reporter",
+      "Snowy",
+      "Belgian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-045",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "عايش في قرية في بلاد الغال",
+     "en": "I live in a Gaulish village"
+    },
+    {
+     "ar": "بحارب الرومان",
+     "en": "I fight the Romans"
+    },
+    {
+     "ar": "بشرب جرعة سحرية تديني قوة",
+     "en": "A magic potion gives me strength"
+    },
+    {
+     "ar": "وصاحبي الضخم أوبيليكس",
+     "en": "My huge best friend is Obelix"
+    }
+   ],
+   "a": {
+    "ar": "أستريكس",
+    "en": "Asterix"
+   },
+   "x": [
+    {
+     "ar": "تان تان",
+     "en": "Tintin"
+    },
+    {
+     "ar": "لاكي لوك",
+     "en": "Lucky Luke"
+    },
+    {
+     "ar": "فايكنج هاجار",
+     "en": "Hägar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asterix",
+     "ev": [
+      "Asterix",
+      "Gaulish village",
+      "magic potion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-046",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا أخضر وعايش في مستنقع",
+     "en": "I am green and live in a swamp"
+    },
+    {
+     "ar": "كنت عايز أسترد بيتي من شخصيات الحكايات",
+     "en": "I wanted my home back from fairy tale creatures"
+    },
+    {
+     "ar": "صاحبي حمار رغاي",
+     "en": "My buddy is a talkative donkey"
+    },
+    {
+     "ar": "ومراتي الأميرة فيونا",
+     "en": "My wife is Princess Fiona"
+    }
+   ],
+   "a": {
+    "ar": "شريك",
+    "en": "Shrek"
+   },
+   "x": [
+    {
+     "ar": "هالك",
+     "en": "Hulk"
+    },
+    {
+     "ar": "جرينش",
+     "en": "The Grinch"
+    },
+    {
+     "ar": "سولي",
+     "en": "Sulley"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shrek (character)",
+     "ev": [
+      "Shrek",
+      "swamp",
+      "Fiona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-047",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "«مع القوة العظيمة بتيجي ___ العظيمة» (جملة سبايدر مان)",
+    "en": "Spider-Man's line: \"With great power comes great ___\""
+   },
+   "a": {
+    "ar": "المسؤولية",
+    "en": "responsibility"
+   },
+   "x": [
+    {
+     "ar": "المخاطرة",
+     "en": "risk"
+    },
+    {
+     "ar": "الشهرة",
+     "en": "fame"
+    },
+    {
+     "ar": "التضحية",
+     "en": "sacrifice"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "With great power comes great responsibility",
+     "ev": [
+      "great responsibility",
+      "spider",
+      "man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-048",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "«إلى ___ وما بعدها!» جملة باز لايت يير",
+    "en": "Buzz Lightyear's line: \"To ___ and beyond!\""
+   },
+   "a": {
+    "ar": "اللانهاية",
+    "en": "infinity"
+   },
+   "x": [
+    {
+     "ar": "القمر",
+     "en": "the moon"
+    },
+    {
+     "ar": "النجوم",
+     "en": "the stars"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Buzz Lightyear",
+     "ev": [
+      "To infinity and beyond",
+      "buzz",
+      "lightyear",
+      "line"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-049",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "في «الأسد الملك»، الأغنية المشهورة «هاكونا ___»",
+    "en": "The Lion King song \"Hakuna ___\""
+   },
+   "a": {
+    "ar": "ماتاتا",
+    "en": "Matata"
+   },
+   "x": [
+    {
+     "ar": "مافاتا",
+     "en": "Mafata"
+    },
+    {
+     "ar": "تاكاتا",
+     "en": "Takata"
+    },
+    {
+     "ar": "مونانا",
+     "en": "Monana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hakuna matata",
+     "ev": [
+      "Matata",
+      "The Lion King"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-050",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "فيلم ديزني «الجميلة و___»",
+    "en": "The Disney film \"Beauty and the ___\""
+   },
+   "a": {
+    "ar": "الوحش",
+    "en": "Beast"
+   },
+   "x": [
+    {
+     "ar": "الأمير",
+     "en": "Prince"
+    },
+    {
+     "ar": "الصعلوك",
+     "en": "Tramp"
+    },
+    {
+     "ar": "القزم",
+     "en": "Dwarf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beauty and the Beast (1991 film)",
+     "ev": [
+      "Beauty and the Beast",
+      "disney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-051",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب أفلام ديزني دي من الأقدم للأحدث",
+    "en": "Put these Disney films in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "سنو وايت",
+     "en": "Snow White and the Seven Dwarfs",
+     "v": "1937"
+    },
+    {
+     "ar": "سندريلا",
+     "en": "Cinderella",
+     "v": "1950"
+    },
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin",
+     "v": "1992"
+    },
+    {
+     "ar": "فروزن",
+     "en": "Frozen",
+     "v": "2013"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snow White and the Seven Dwarfs (1937 film)",
+     "ev": [
+      "1937",
+      "snow",
+      "white",
+      "seven"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cinderella (1950 film)",
+     "ev": [
+      "1950",
+      "cinderella",
+      "disney"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aladdin (1992 Disney film)",
+     "ev": [
+      "1992",
+      "aladdin",
+      "disney",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frozen (2013 film)",
+     "ev": [
+      "2013",
+      "frozen",
+      "disney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-053",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأبطال دول حسب أول ظهور في الكوميكس، الأقدم الأول",
+    "en": "Order these heroes by first comic appearance, oldest first"
+   },
+   "items": [
+    {
+     "ar": "سوبرمان",
+     "en": "Superman",
+     "v": "1938"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman",
+     "v": "1939"
+    },
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man",
+     "v": "1962"
+    },
+    {
+     "ar": "وولفرين",
+     "en": "Wolverine",
+     "v": "1974"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "1938",
+      "superman",
+      "heroes",
+      "comics"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "1939",
+      "batman",
+      "order",
+      "comics"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "1962",
+      "spider",
+      "man",
+      "comic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wolverine (character)",
+     "ev": [
+      "1974",
+      "wolverine",
+      "character",
+      "comic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-054",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب المانجا دي حسب بداية نشرها، الأقدم الأول",
+    "en": "Order these manga by when they started, oldest first"
+   },
+   "items": [
+    {
+     "ar": "دراغون بول",
+     "en": "Dragon Ball",
+     "v": "1984"
+    },
+    {
+     "ar": "ون بيس",
+     "en": "One Piece",
+     "v": "1997"
+    },
+    {
+     "ar": "ناروتو",
+     "en": "Naruto",
+     "v": "1999"
+    },
+    {
+     "ar": "هجوم العمالقة",
+     "en": "Attack on Titan",
+     "v": "2009"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dragon Ball (manga)",
+     "ev": [
+      "1984",
+      "dragon",
+      "ball",
+      "manga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "One Piece",
+     "ev": [
+      "1997",
+      "piece",
+      "manga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naruto",
+     "ev": [
+      "1999",
+      "naruto",
+      "manga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Attack on Titan",
+     "ev": [
+      "2009",
+      "attack",
+      "titan",
+      "manga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-056",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🕷️🧑",
+   "q": {
+    "ar": "البطل ده مين؟",
+    "en": "Which hero is this?"
+   },
+   "a": {
+    "ar": "سبايدر مان",
+    "en": "Spider-Man"
+   },
+   "x": [
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "فينوم",
+     "en": "Venom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "Spider-Man",
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-057",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏠🎈👴",
+   "q": {
+    "ar": "فيلم كارتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "Up",
+    "en": "Up"
+   },
+   "x": [
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "إنسايد أوت",
+     "en": "Inside Out"
+    },
+    {
+     "ar": "وول-إي",
+     "en": "WALL-E"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Up (2009 film)",
+     "ev": [
+      "Up",
+      "house",
+      "balloons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-058",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🤖🌱🚀",
+   "q": {
+    "ar": "فيلم كارتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "وول-إي",
+    "en": "WALL-E"
+   },
+   "x": [
+    {
+     "ar": "الروبوتات",
+     "en": "Robots"
+    },
+    {
+     "ar": "بيج هيرو 6",
+     "en": "Big Hero 6"
+    },
+    {
+     "ar": "لايت يير",
+     "en": "Lightyear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WALL-E",
+     "ev": [
+      "WALL-E",
+      "robot",
+      "plant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-059",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👨‍👩‍👧‍👦🦸💥",
+   "q": {
+    "ar": "فيلم كارتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "الأبطال الخارقين",
+    "en": "The Incredibles"
+   },
+   "x": [
+    {
+     "ar": "ميجامايند",
+     "en": "Megamind"
+    },
+    {
+     "ar": "بيج هيرو 6",
+     "en": "Big Hero 6"
+    },
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Incredibles",
+     "ev": [
+      "The Incredibles",
+      "family",
+      "superheroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-060",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏴‍☠️👒🍖",
+   "q": {
+    "ar": "أنمي إيه ده؟",
+    "en": "Which anime is this?"
+   },
+   "a": {
+    "ar": "ون بيس",
+    "en": "One Piece"
+   },
+   "x": [
+    {
+     "ar": "ناروتو",
+     "en": "Naruto"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "فيري تيل",
+     "en": "Fairy Tail"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "One Piece",
+     "ev": [
+      "One Piece",
+      "pirate",
+      "Straw Hat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-061",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "📓✍️💀",
+   "q": {
+    "ar": "أنمي إيه ده؟",
+    "en": "Which anime is this?"
+   },
+   "a": {
+    "ar": "مذكرة الموت",
+    "en": "Death Note"
+   },
+   "x": [
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "طوكيو غول",
+     "en": "Tokyo Ghoul"
+    },
+    {
+     "ar": "مونستر",
+     "en": "Monster"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Death Note",
+     "ev": [
+      "notebook",
+      "death"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-066",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من «سلاحف النينجا»؟",
+    "en": "Who is not one of the Teenage Mutant Ninja Turtles?"
+   },
+   "a": {
+    "ar": "بوتيتشيلي",
+    "en": "Botticelli"
+   },
+   "x": [
+    {
+     "ar": "ليوناردو",
+     "en": "Leonardo"
+    },
+    {
+     "ar": "رافاييل",
+     "en": "Raphael"
+    },
+    {
+     "ar": "دوناتيلو",
+     "en": "Donatello"
+    }
+   ],
+   "why": {
+    "ar": "الرابع اسمه مايكل أنجلو.",
+    "en": "The fourth is Michelangelo."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Teenage Mutant Ninja Turtles",
+     "ev": [
+      "Leonardo",
+      "Raphael",
+      "Donatello",
+      "Michelangelo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-067",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "سلاحف النينجا بيموتوا في أنهي أكلة؟",
+    "en": "Which food do the Ninja Turtles love?"
+   },
+   "a": {
+    "ar": "البيتزا",
+    "en": "Pizza"
+   },
+   "x": [
+    {
+     "ar": "البرجر",
+     "en": "Burgers"
+    },
+    {
+     "ar": "النودلز",
+     "en": "Noodles"
+    },
+    {
+     "ar": "الآيس كريم",
+     "en": "Ice cream"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Teenage Mutant Ninja Turtles",
+     "ev": [
+      "pizza",
+      "ninja",
+      "turtles",
+      "love"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-068",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "أغنية «فروزن» المشهورة \"Let It ___\"",
+    "en": "The famous Frozen song \"Let It ___\""
+   },
+   "a": {
+    "ar": "Go",
+    "en": "Go"
+   },
+   "x": [
+    {
+     "ar": "Be",
+     "en": "Be"
+    },
+    {
+     "ar": "Snow",
+     "en": "Snow"
+    },
+    {
+     "ar": "Rain",
+     "en": "Rain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Let It Go",
+     "ev": [
+      "Go",
+      "Frozen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-069",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🚗⚡🏁",
+   "q": {
+    "ar": "فيلم كارتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "سيارات",
+    "en": "Cars"
+   },
+   "x": [
+    {
+     "ar": "توربو",
+     "en": "Turbo"
+    },
+    {
+     "ar": "طائرات",
+     "en": "Planes"
+    },
+    {
+     "ar": "سبيد ريسر",
+     "en": "Speed Racer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cars (film)",
+     "ev": [
+      "Cars",
+      "Lightning McQueen",
+      "race"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-070",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👹🚪😱",
+   "q": {
+    "ar": "فيلم كارتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "شركة المرعبين المحدودة",
+    "en": "Monsters, Inc."
+   },
+   "x": [
+    {
+     "ar": "فندق ترانسلفانيا",
+     "en": "Hotel Transylvania"
+    },
+    {
+     "ar": "البيت المسحور",
+     "en": "Monster House"
+    },
+    {
+     "ar": "كورالين",
+     "en": "Coraline"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monsters, Inc.",
+     "ev": [
+      "monsters",
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-1-071",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«تشارلي براون» عنده كلب اسمه «سنوبي».",
+    "en": "Charlie Brown's dog is called Snoopy."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snoopy",
+     "ev": [
+      "Charlie Brown",
+      "snoopy",
+      "dog"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -36,7 +36,7 @@ for (const pack of packs) {
       left.unchecked++;
       continue;
     }
-    const key = loose(headline(q)) + (q.type === "pic" ? q.img : "");
+    const key = loose(headline(q)) + (q.type === "pic" ? q.img : q.type === "emoji" ? q.emoji : "");
     if (ids.has(q.id) || asked.has(key)) {
       left.repeated++;
       continue;

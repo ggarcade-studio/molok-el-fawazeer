@@ -19,7 +19,8 @@ for (const pack of all) for (const q of pack.questions) ids.set(q?.id, (ids.get(
 
 // The same question asked twice, in this pack or another one. Picture
 // questions all ask "who is this?", so they are told apart by their photo.
-const askedKey = (q) => (q?.type === "pic" ? String(q.img) : loose(headline(q)));
+// Emoji ones all ask "which film is this?", so they are told apart by the emoji.
+const askedKey = (q) => (q?.type === "pic" ? String(q.img) : loose(headline(q)) + (q?.type === "emoji" ? q.emoji : ""));
 const asked = new Map();
 for (const pack of all) {
   for (const q of pack.questions) {

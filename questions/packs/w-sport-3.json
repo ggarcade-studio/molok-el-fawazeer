@@ -1,0 +1,1044 @@
+{
+ "pack": "w-sport-3",
+ "questions": [
+  {
+   "id": "w-sport-3-001",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «سلام دانك» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Slam dunk\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "باسكت",
+    "en": "Basketball"
+   },
+   "x": [
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    },
+    {
+     "ar": "سلاح (شيش)",
+     "en": "Fencing"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Slam dunk",
+     "ev": [
+      "Basketball",
+      "slam",
+      "dunking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-002",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «نوك أوت» من أنهي لعبة؟",
+    "en": "The term \"Knockout\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "ملاكمة",
+    "en": "Boxing"
+   },
+   "x": [
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "جودو",
+     "en": "Judo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knockout",
+     "ev": [
+      "Boxing",
+      "knockout",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-003",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «بيردي» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Birdie\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "جولف",
+    "en": "Golf"
+   },
+   "x": [
+    {
+     "ar": "سلاح (شيش)",
+     "en": "Fencing"
+    },
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    },
+    {
+     "ar": "بولينج",
+     "en": "Bowling"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Par (score)",
+     "ev": [
+      "Golf",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-004",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «هوم ران» من أنهي لعبة؟",
+    "en": "The term \"Home run\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "بيسبول",
+    "en": "Baseball"
+   },
+   "x": [
+    {
+     "ar": "رفع الأثقال",
+     "en": "Weightlifting"
+    },
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Home run",
+     "ev": [
+      "Baseball",
+      "home",
+      "run",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-005",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «تاي بريك» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Tiebreak\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "تنس",
+    "en": "Tennis"
+   },
+   "x": [
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "جودو",
+     "en": "Judo"
+    },
+    {
+     "ar": "ركوب الأمواج",
+     "en": "Surfing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tennis scoring system",
+     "ev": [
+      "Tiebreak",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-006",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «إيبون» من أنهي لعبة؟",
+    "en": "The term \"Ippon\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "جودو",
+    "en": "Judo"
+   },
+   "x": [
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "ركوب الأمواج",
+     "en": "Surfing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ippon",
+     "ev": [
+      "Judo",
+      "ippon",
+      "terms"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-007",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «تاتش داون» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Touchdown\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "كورة قدم أمريكية",
+    "en": "American football"
+   },
+   "x": [
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    },
+    {
+     "ar": "سلاح (شيش)",
+     "en": "Fencing"
+    },
+    {
+     "ar": "ملاكمة",
+     "en": "Boxing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Touchdown",
+     "ev": [
+      "American football",
+      "touchdown"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-008",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «ليبيرو» من أنهي لعبة؟",
+    "en": "The term \"Libero\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "فولي",
+    "en": "Volleyball"
+   },
+   "x": [
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    },
+    {
+     "ar": "ملاكمة",
+     "en": "Boxing"
+    },
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volleyball",
+     "ev": [
+      "Volleyball",
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-009",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «سنتشري» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Century\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "كريكيت",
+    "en": "Cricket"
+   },
+   "x": [
+    {
+     "ar": "كورة قدم أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "باسكت",
+     "en": "Basketball"
+    },
+    {
+     "ar": "تنس",
+     "en": "Tennis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Century (cricket)",
+     "ev": [
+      "Cricket",
+      "century",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-010",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «سكرم» من أنهي لعبة؟",
+    "en": "The term \"Scrum\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "رجبي",
+    "en": "Rugby"
+   },
+   "x": [
+    {
+     "ar": "سلاح (شيش)",
+     "en": "Fencing"
+    },
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scrum (rugby)",
+     "ev": [
+      "Rugby",
+      "scrum",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-011",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "لو حد قال «ريبوست» في الماتش، يبقى بيلعبوا إيه؟",
+    "en": "Someone shouts \"Riposte\". Which sport is being played?"
+   },
+   "a": {
+    "ar": "سلاح (شيش)",
+    "en": "Fencing"
+   },
+   "x": [
+    {
+     "ar": "كورة قدم أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "باسكت",
+     "en": "Basketball"
+    },
+    {
+     "ar": "تنس",
+     "en": "Tennis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Riposte",
+     "ev": [
+      "Fencing",
+      "riposte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-012",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "term-sport",
+   "q": {
+    "ar": "مصطلح «كلين آند جيرك» من أنهي لعبة؟",
+    "en": "The term \"Clean and jerk\" belongs to which sport?"
+   },
+   "a": {
+    "ar": "رفع الأثقال",
+    "en": "Weightlifting"
+   },
+   "x": [
+    {
+     "ar": "ملاكمة",
+     "en": "Boxing"
+    },
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    },
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Clean and jerk",
+     "ev": [
+      "Weightlifting",
+      "clean",
+      "jerk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-013",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة مايكل جوردان؟",
+    "en": "Michael Jordan became a star in which sport?"
+   },
+   "a": {
+    "ar": "باسكت",
+    "en": "Basketball"
+   },
+   "x": [
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    },
+    {
+     "ar": "سباق موتوسيكلات",
+     "en": "Motorcycle racing"
+    },
+    {
+     "ar": "جري",
+     "en": "Running"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Jordan",
+     "ev": [
+      "Basketball",
+      "michael",
+      "jordan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-014",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم مايك تايسون مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Mike Tyson?"
+   },
+   "a": {
+    "ar": "ملاكمة",
+    "en": "Boxing"
+   },
+   "x": [
+    {
+     "ar": "جمباز",
+     "en": "Gymnastics"
+    },
+    {
+     "ar": "عجل",
+     "en": "Cycling"
+    },
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mike Tyson",
+     "ev": [
+      "Boxing",
+      "miketyson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-015",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة مايكل فيلبس؟",
+    "en": "Michael Phelps became a star in which sport?"
+   },
+   "a": {
+    "ar": "سباحة",
+    "en": "Swimming"
+   },
+   "x": [
+    {
+     "ar": "جري",
+     "en": "Running"
+    },
+    {
+     "ar": "سكواش",
+     "en": "Squash"
+    },
+    {
+     "ar": "تنس",
+     "en": "Tennis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Phelps",
+     "ev": [
+      "Swimming",
+      "michael",
+      "phelps",
+      "started"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-016",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم تايجر وودز مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Tiger Woods?"
+   },
+   "a": {
+    "ar": "جولف",
+    "en": "Golf"
+   },
+   "x": [
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    },
+    {
+     "ar": "كورة اليد",
+     "en": "Handball"
+    },
+    {
+     "ar": "جودو",
+     "en": "Judo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiger Woods",
+     "ev": [
+      "Golf",
+      "tiger",
+      "woods"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-017",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة سيمون بايلز؟",
+    "en": "Simone Biles became a star in which sport?"
+   },
+   "a": {
+    "ar": "جمباز",
+    "en": "Gymnastics"
+   },
+   "x": [
+    {
+     "ar": "باسكت",
+     "en": "Basketball"
+    },
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    },
+    {
+     "ar": "فورمولا 1",
+     "en": "Formula One"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Simone Biles",
+     "ev": [
+      "gymnast",
+      "simone",
+      "biles",
+      "star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-018",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم أيرتون سينا مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Ayrton Senna?"
+   },
+   "a": {
+    "ar": "فورمولا 1",
+    "en": "Formula One"
+   },
+   "x": [
+    {
+     "ar": "جري",
+     "en": "Running"
+    },
+    {
+     "ar": "سكواش",
+     "en": "Squash"
+    },
+    {
+     "ar": "تنس",
+     "en": "Tennis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ayrton Senna",
+     "ev": [
+      "Formula One",
+      "ayrton",
+      "senna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-019",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة نور الشربيني؟",
+    "en": "Nour El Sherbini became a star in which sport?"
+   },
+   "a": {
+    "ar": "سكواش",
+    "en": "Squash"
+   },
+   "x": [
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    },
+    {
+     "ar": "شطرنج",
+     "en": "Chess"
+    },
+    {
+     "ar": "فنون قتالية مختلطة (MMA)",
+     "en": "Mixed martial arts"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nour El Sherbini",
+     "ev": [
+      "Squash",
+      "nour",
+      "sherbini",
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-020",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم كونور ماكجريجور مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Conor McGregor?"
+   },
+   "a": {
+    "ar": "فنون قتالية مختلطة (MMA)",
+    "en": "Mixed martial arts"
+   },
+   "x": [
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "كورة اليد",
+     "en": "Handball"
+    },
+    {
+     "ar": "جودو",
+     "en": "Judo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Conor McGregor",
+     "ev": [
+      "Mixed martial arts",
+      "conor",
+      "mcgregor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-021",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة ماجنوس كارلسن؟",
+    "en": "Magnus Carlsen became a star in which sport?"
+   },
+   "a": {
+    "ar": "شطرنج",
+    "en": "Chess"
+   },
+   "x": [
+    {
+     "ar": "باسكت",
+     "en": "Basketball"
+    },
+    {
+     "ar": "سباق موتوسيكلات",
+     "en": "Motorcycle racing"
+    },
+    {
+     "ar": "جري",
+     "en": "Running"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Magnus Carlsen",
+     "ev": [
+      "Chess",
+      "magnus",
+      "carlsen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-022",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم توني هوك مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Tony Hawk?"
+   },
+   "a": {
+    "ar": "سكيت بورد",
+    "en": "Skateboarding"
+   },
+   "x": [
+    {
+     "ar": "ملاكمة",
+     "en": "Boxing"
+    },
+    {
+     "ar": "جمباز",
+     "en": "Gymnastics"
+    },
+    {
+     "ar": "سنوكر",
+     "en": "Snooker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tony Hawk",
+     "ev": [
+      "Skateboarding",
+      "tonyhawk",
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-023",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة فالنتينو روسي؟",
+    "en": "Valentino Rossi became a star in which sport?"
+   },
+   "a": {
+    "ar": "سباق موتوسيكلات",
+    "en": "Motorcycle racing"
+   },
+   "x": [
+    {
+     "ar": "عجل",
+     "en": "Cycling"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "كورة اليد",
+     "en": "Handball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valentino Rossi",
+     "ev": [
+      "motorcycle",
+      "valentinik",
+      "rossifumi",
+      "became"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-024",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم روني أوسوليفان مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Ronnie O'Sullivan?"
+   },
+   "a": {
+    "ar": "سنوكر",
+    "en": "Snooker"
+   },
+   "x": [
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "كورة اليد",
+     "en": "Handball"
+    },
+    {
+     "ar": "جودو",
+     "en": "Judo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ronnie O'Sullivan",
+     "ev": [
+      "Snooker",
+      "ronnie",
+      "sullivan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-025",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "إيه رياضة نيكولا كاراباتيتش؟",
+    "en": "Nikola Karabatić became a star in which sport?"
+   },
+   "a": {
+    "ar": "كورة اليد",
+    "en": "Handball"
+   },
+   "x": [
+    {
+     "ar": "شطرنج",
+     "en": "Chess"
+    },
+    {
+     "ar": "فنون قتالية مختلطة (MMA)",
+     "en": "Mixed martial arts"
+    },
+    {
+     "ar": "سكيت بورد",
+     "en": "Skateboarding"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nikola Karabatić",
+     "ev": [
+      "Handball",
+      "nikola",
+      "karabatic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-3-026",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-sport",
+   "q": {
+    "ar": "اسم لانس أرمسترونج مرتبط بأنهي رياضة؟",
+    "en": "Which sport do you connect with the name Lance Armstrong?"
+   },
+   "a": {
+    "ar": "عجل",
+    "en": "Cycling"
+   },
+   "x": [
+    {
+     "ar": "باسكت",
+     "en": "Basketball"
+    },
+    {
+     "ar": "سباق موتوسيكلات",
+     "en": "Motorcycle racing"
+    },
+    {
+     "ar": "جري",
+     "en": "Running"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lance Armstrong",
+     "ev": [
+      "Cycling",
+      "lance",
+      "armstrong"
+     ]
+    }
+   ]
+  }
+ ]
+}

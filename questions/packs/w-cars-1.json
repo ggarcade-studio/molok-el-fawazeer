@@ -1,0 +1,1489 @@
+{
+ "pack": "w-cars-1",
+ "questions": [
+  {
+   "id": "w-cars-1-001",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات تويوتا أصلها من أنهي بلد؟",
+    "en": "Which country do Toyota cars come from?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toyota",
+     "ev": [
+      "Japan",
+      "toyota"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-002",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات فيراري بتاع أنهي بلد أصلًا؟",
+    "en": "Ferrari is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ferrari",
+     "ev": [
+      "Italy",
+      "ferrari"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-003",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات هيونداي أصلها من أنهي بلد؟",
+    "en": "Which country do Hyundai cars come from?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hyundai Motor Company",
+     "ev": [
+      "South Korea",
+      "hyundai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-004",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات رينو أصلها من فرنسا.",
+    "en": "Renault cars come from France."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Renault",
+     "ev": [
+      "France",
+      "renault"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-005",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات بي إم دبليو أصلها من أنهي بلد؟",
+    "en": "Which country do BMW cars come from?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "التشيك",
+     "en": "Czech Republic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "BMW",
+     "ev": [
+      "Germany",
+      "bmw"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-006",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات فولكس فاجن بتاع أنهي بلد أصلًا؟",
+    "en": "Volkswagen is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "التشيك",
+     "en": "Czech Republic"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volkswagen",
+     "ev": [
+      "Germany",
+      "volkswagen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-007",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات كيا أصلها من أنهي بلد؟",
+    "en": "Which country do Kia cars come from?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kia",
+     "ev": [
+      "South Korea",
+      "kia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-008",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات بيجو أصلها من ألمانيا.",
+    "en": "Peugeot cars come from Germany."
+   },
+   "a": false,
+   "note": {
+    "ar": "عربيات بيجو أصلها من فرنسا.",
+    "en": "Peugeot cars come from France."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peugeot",
+     "ev": [
+      "France",
+      "peugeot",
+      "germany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-009",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات فولفو أصلها من أنهي بلد؟",
+    "en": "Which country do Volvo cars come from?"
+   },
+   "a": {
+    "ar": "السويد",
+    "en": "Sweden"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volvo Cars",
+     "ev": [
+      "Sweden",
+      "volvo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-010",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات سكودا بتاع أنهي بلد أصلًا؟",
+    "en": "Škoda is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "التشيك",
+    "en": "Czech Republic"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Škoda Auto",
+     "ev": [
+      "Czech",
+      "skoda",
+      "originally"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-011",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات سيات أصلها من أنهي بلد؟",
+    "en": "Which country do SEAT cars come from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SEAT",
+     "ev": [
+      "Spain",
+      "seat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-012",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات شيري أصلها من الصين.",
+    "en": "Chery cars come from China."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chery",
+     "ev": [
+      "China",
+      "chery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-013",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات بي واي دي أصلها من أنهي بلد؟",
+    "en": "Which country do BYD cars come from?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "BYD Auto",
+     "ev": [
+      "China",
+      "byd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-014",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات لامبورجيني بتاع أنهي بلد أصلًا؟",
+    "en": "Lamborghini is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini",
+     "ev": [
+      "Italy",
+      "lamborghini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-015",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات رولز رويس أصلها من أنهي بلد؟",
+    "en": "Which country do Rolls-Royce cars come from?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Motor Cars",
+     "ev": [
+      "United Kingdom",
+      "rolls",
+      "royce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-016",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات شيفروليه أصلها من ماليزيا.",
+    "en": "Chevrolet cars come from Malaysia."
+   },
+   "a": false,
+   "note": {
+    "ar": "عربيات شيفروليه أصلها من أمريكا.",
+    "en": "Chevrolet cars come from the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chevrolet",
+     "ev": [
+      "United States",
+      "chevrolet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-017",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات سوزوكي أصلها من أنهي بلد؟",
+    "en": "Which country do Suzuki cars come from?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suzuki",
+     "ev": [
+      "Japan",
+      "suzuki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-018",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات لادا بتاع أنهي بلد أصلًا؟",
+    "en": "Lada is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "روسيا",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lada",
+     "ev": [
+      "Russia",
+      "lada",
+      "originally"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-019",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات داسيا أصلها من أنهي بلد؟",
+    "en": "Which country do Dacia cars come from?"
+   },
+   "a": {
+    "ar": "رومانيا",
+    "en": "Romania"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Automobile Dacia",
+     "ev": [
+      "Romania",
+      "dacia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-020",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات بروتون أصلها من ماليزيا.",
+    "en": "Proton cars come from Malaysia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Proton Holdings",
+     "ev": [
+      "Malaysia",
+      "proton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-021",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات سوبارو أصلها من أنهي بلد؟",
+    "en": "Which country do Subaru cars come from?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Subaru",
+     "ev": [
+      "Japan",
+      "subaru"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-022",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "مصنع عربيات ألفا روميو بتاع أنهي بلد أصلًا؟",
+    "en": "Alfa Romeo is originally a car maker from where?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alfa Romeo",
+     "ev": [
+      "Italy",
+      "alfa",
+      "romeo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-023",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات ستروين أصلها من أنهي بلد؟",
+    "en": "Which country do Citroën cars come from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Citroën",
+     "ev": [
+      "France",
+      "citroen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-024",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "tf",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات ماهيندرا أصلها من الصين.",
+    "en": "Mahindra cars come from China."
+   },
+   "a": false,
+   "note": {
+    "ar": "عربيات ماهيندرا أصلها من الهند.",
+    "en": "Mahindra cars come from India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mahindra & Mahindra",
+     "ev": [
+      "India",
+      "mahindra",
+      "china"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-025",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "car-country",
+   "q": {
+    "ar": "عربيات مازيراتي أصلها من أنهي بلد؟",
+    "en": "Which country do Maserati cars come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "التشيك",
+     "en": "Czech Republic"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maserati",
+     "ev": [
+      "Italy",
+      "maserati"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-026",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران الاتحاد بتاعة أنهي بلد؟",
+    "en": "The airline Etihad Airways belongs to which country?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Etihad Airways",
+     "ev": [
+      "United Arab Emirates",
+      "etihad",
+      "airways"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-027",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة فلاي دبي، تبقى شركة أنهي بلد؟",
+    "en": "You are flying flydubai. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flydubai",
+     "ev": [
+      "United Arab Emirates",
+      "flydubai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-028",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران لوفتهانزا بتاعة أنهي بلد؟",
+    "en": "The airline Lufthansa belongs to which country?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lufthansa",
+     "ev": [
+      "Germany",
+      "lufthansa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-029",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة طيران الشرق الأوسط (MEA)، تبقى شركة أنهي بلد؟",
+    "en": "You are flying Middle East Airlines. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Middle East Airlines",
+     "ev": [
+      "Lebanon",
+      "middle",
+      "east",
+      "airline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-030",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران ناس (فلاي ناس) بتاعة أنهي بلد؟",
+    "en": "The airline Flynas belongs to which country?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flynas",
+     "ev": [
+      "Saudi Arabia",
+      "flynas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-031",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة كيه إل إم، تبقى شركة أنهي بلد؟",
+    "en": "You are flying KLM. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "KLM",
+     "ev": [
+      "Netherlands",
+      "klm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-032",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران إيبيريا بتاعة أنهي بلد؟",
+    "en": "The airline Iberia belongs to which country?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iberia (airline)",
+     "ev": [
+      "Spain",
+      "iberia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-033",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة راين إير، تبقى شركة أنهي بلد؟",
+    "en": "You are flying Ryanair. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ryanair",
+     "ev": [
+      "Ireland",
+      "ryanair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-034",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران ويز إير بتاعة أنهي بلد؟",
+    "en": "The airline Wizz Air belongs to which country?"
+   },
+   "a": {
+    "ar": "المجر",
+    "en": "Hungary"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wizz Air",
+     "ev": [
+      "Hungary",
+      "wizz",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-035",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة كانتاس، تبقى شركة أنهي بلد؟",
+    "en": "You are flying Qantas. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "هونج كونج",
+     "en": "Hong Kong"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qantas",
+     "ev": [
+      "Australia",
+      "qantas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-036",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران إيروفلوت بتاعة أنهي بلد؟",
+    "en": "The airline Aeroflot belongs to which country?"
+   },
+   "a": {
+    "ar": "روسيا",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aeroflot",
+     "ev": [
+      "Russia",
+      "aeroflot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-037",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة دلتا، تبقى شركة أنهي بلد؟",
+    "en": "You are flying Delta Air Lines. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "أمريكا",
+    "en": "United States"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "هونج كونج",
+     "en": "Hong Kong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Delta Air Lines",
+     "ev": [
+      "United States",
+      "delta",
+      "airline",
+      "lines"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-038",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران كاثي باسيفيك بتاعة أنهي بلد؟",
+    "en": "The airline Cathay Pacific belongs to which country?"
+   },
+   "a": {
+    "ar": "هونج كونج",
+    "en": "Hong Kong"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cathay Pacific",
+     "ev": [
+      "Hong Kong",
+      "cathay",
+      "pacific"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-039",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "لو راكب طيارة جارودا، تبقى شركة أنهي بلد؟",
+    "en": "You are flying Garuda. Which country's airline is it?"
+   },
+   "a": {
+    "ar": "إندونيسيا",
+    "en": "Indonesia"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "هونج كونج",
+     "en": "Hong Kong"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Garuda Indonesia",
+     "ev": [
+      "Indonesia",
+      "garuda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-1-040",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airline-country",
+   "q": {
+    "ar": "شركة طيران إيجيان بتاعة أنهي بلد؟",
+    "en": "The airline Aegean Airlines belongs to which country?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aegean Airlines",
+     "ev": [
+      "Greece",
+      "aegean",
+      "airline"
+     ]
+    }
+   ]
+  }
+ ]
+}

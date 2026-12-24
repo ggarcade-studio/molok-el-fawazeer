@@ -1,0 +1,1021 @@
+{
+ "pack": "w-animals-2",
+ "questions": [
+  {
+   "id": "w-animals-2-001",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "الدولفين من أنهي عيلة؟",
+    "en": "What kind of animal is the dolphin?"
+   },
+   "a": {
+    "ar": "الثدييات",
+    "en": "Mammals"
+   },
+   "x": [
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    },
+    {
+     "ar": "الرخويات",
+     "en": "Molluscs"
+    },
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dolphin",
+     "ev": [
+      "Mammals",
+      "dolphins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-002",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "لو هنصنف البطريق، يبقى إيه؟",
+    "en": "How would a scientist class the penguin?"
+   },
+   "a": {
+    "ar": "الطيور",
+    "en": "Birds"
+   },
+   "x": [
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    },
+    {
+     "ar": "الرخويات",
+     "en": "Molluscs"
+    },
+    {
+     "ar": "العنكبيات",
+     "en": "Arachnids"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Birds",
+      "however",
+      "penguins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-003",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "الخفاش من أنهي عيلة؟",
+    "en": "What kind of animal is the bat?"
+   },
+   "a": {
+    "ar": "الثدييات",
+    "en": "Mammals"
+   },
+   "x": [
+    {
+     "ar": "العنكبيات",
+     "en": "Arachnids"
+    },
+    {
+     "ar": "القشريات",
+     "en": "Crustaceans"
+    },
+    {
+     "ar": "البرمائيات",
+     "en": "Amphibians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "Mammals",
+      "bat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-004",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "set": "animal-class",
+   "q": {
+    "ar": "فرس البحر يتصنف من الأسماك.",
+    "en": "the seahorse belongs to the Fish."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seahorse",
+     "ev": [
+      "Fish",
+      "seahorse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-005",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "العقرب من أنهي عيلة؟",
+    "en": "What kind of animal is the scorpion?"
+   },
+   "a": {
+    "ar": "العنكبيات",
+    "en": "Arachnids"
+   },
+   "x": [
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "الثدييات",
+     "en": "Mammals"
+    },
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scorpion",
+     "ev": [
+      "Arachnids",
+      "scorpion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-006",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "لو هنصنف الأخطبوط، يبقى إيه؟",
+    "en": "How would a scientist class the octopus?"
+   },
+   "a": {
+    "ar": "الرخويات",
+    "en": "Molluscs"
+   },
+   "x": [
+    {
+     "ar": "العنكبيات",
+     "en": "Arachnids"
+    },
+    {
+     "ar": "القشريات",
+     "en": "Crustaceans"
+    },
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Octopus",
+     "ev": [
+      "mollusc",
+      "class",
+      "octopus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-007",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "خلد الماء (البلاتيبوس) من أنهي عيلة؟",
+    "en": "What kind of animal is the platypus?"
+   },
+   "a": {
+    "ar": "الثدييات",
+    "en": "Mammals"
+   },
+   "x": [
+    {
+     "ar": "العنكبيات",
+     "en": "Arachnids"
+    },
+    {
+     "ar": "القشريات",
+     "en": "Crustaceans"
+    },
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Platypus",
+     "ev": [
+      "mammal",
+      "animals",
+      "platypus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-008",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "set": "animal-class",
+   "q": {
+    "ar": "السلمندر يتصنف من الزواحف.",
+    "en": "the salamander belongs to the Reptiles."
+   },
+   "a": false,
+   "note": {
+    "ar": "السلمندر يتصنف من البرمائيات.",
+    "en": "the salamander belongs to the Amphibians."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salamander",
+     "ev": [
+      "Amphibians",
+      "salamanders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-009",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "الجمبري من أنهي عيلة؟",
+    "en": "What kind of animal is the shrimp?"
+   },
+   "a": {
+    "ar": "القشريات",
+    "en": "Crustaceans"
+   },
+   "x": [
+    {
+     "ar": "البرمائيات",
+     "en": "Amphibians"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "الأسماك",
+     "en": "Fish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shrimp",
+     "ev": [
+      "Crustaceans",
+      "shrimp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-010",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "لو هنصنف تنين الكومودو، يبقى إيه؟",
+    "en": "How would a scientist class the Komodo dragon?"
+   },
+   "a": {
+    "ar": "الزواحف",
+    "en": "Reptiles"
+   },
+   "x": [
+    {
+     "ar": "الرخويات",
+     "en": "Molluscs"
+    },
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "الثدييات",
+     "en": "Mammals"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Komodo dragon",
+     "ev": [
+      "reptile",
+      "komodo",
+      "scientific",
+      "dragons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-011",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "القراد من أنهي عيلة؟",
+    "en": "What kind of animal is the tick?"
+   },
+   "a": {
+    "ar": "العنكبيات",
+    "en": "Arachnids"
+   },
+   "x": [
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    },
+    {
+     "ar": "الرخويات",
+     "en": "Molluscs"
+    },
+    {
+     "ar": "القشريات",
+     "en": "Crustaceans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tick",
+     "ev": [
+      "Arachnids",
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-012",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "set": "animal-class",
+   "q": {
+    "ar": "الأكسولوتل يتصنف من البرمائيات.",
+    "en": "the axolotl belongs to the Amphibians."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Axolotl",
+     "ev": [
+      "Amphibians",
+      "axolotl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-013",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "خروف البحر (المناتي) من أنهي عيلة؟",
+    "en": "What kind of animal is the manatee?"
+   },
+   "a": {
+    "ar": "الثدييات",
+    "en": "Mammals"
+   },
+   "x": [
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "العنكبيات",
+     "en": "Arachnids"
+    },
+    {
+     "ar": "القشريات",
+     "en": "Crustaceans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manatee",
+     "ev": [
+      "Mammals",
+      "manatees"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-014",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "لو هنصنف قملة الخشب، يبقى إيه؟",
+    "en": "How would a scientist class the woodlouse?"
+   },
+   "a": {
+    "ar": "القشريات",
+    "en": "Crustaceans"
+   },
+   "x": [
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "الثدييات",
+     "en": "Mammals"
+    },
+    {
+     "ar": "الزواحف",
+     "en": "Reptiles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Woodlouse",
+     "ev": [
+      "crustacean",
+      "however"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-015",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-class",
+   "q": {
+    "ar": "الحبار من أنهي عيلة؟",
+    "en": "What kind of animal is the squid?"
+   },
+   "a": {
+    "ar": "الرخويات",
+    "en": "Molluscs"
+   },
+   "x": [
+    {
+     "ar": "البرمائيات",
+     "en": "Amphibians"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "الأسماك",
+     "en": "Fish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Squid",
+     "ev": [
+      "Molluscs",
+      "squid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-016",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "set": "animal-class",
+   "q": {
+    "ar": "النمل الأبيض يتصنف من الثدييات.",
+    "en": "the termite belongs to the Mammals."
+   },
+   "a": false,
+   "note": {
+    "ar": "النمل الأبيض يتصنف من الحشرات.",
+    "en": "the termite belongs to the Insects."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Termite",
+     "ev": [
+      "insect",
+      "mammaliaformes",
+      "termites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-017",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي الكوالا فين في الطبيعة؟",
+    "en": "Where does the koala live in the wild?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أمريكا الجنوبية",
+     "en": "South America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koala",
+     "ev": [
+      "Australia",
+      "koala",
+      "wildfire"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-018",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "الموطن الأصلي بتاع الباندا العملاقة فين؟",
+    "en": "Where would you go to see the giant panda in the wild?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giant panda",
+     "ev": [
+      "China",
+      "see",
+      "giant",
+      "pandas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-019",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي الدب القطبي فين في الطبيعة؟",
+    "en": "Where does the polar bear live in the wild?"
+   },
+   "a": {
+    "ar": "القطب الشمالي",
+    "en": "The Arctic"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Polar bear",
+     "ev": [
+      "The Arctic",
+      "polaris",
+      "bear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-020",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "الموطن الأصلي بتاع الليمور فين؟",
+    "en": "Where would you go to see the lemur in the wild?"
+   },
+   "a": {
+    "ar": "مدغشقر",
+    "en": "Madagascar"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "جزر جالاباجوس",
+     "en": "The Galápagos Islands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lemur",
+     "ev": [
+      "Madagascar",
+      "seek",
+      "lemur",
+      "wild"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-021",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي بطريق الإمبراطور فين في الطبيعة؟",
+    "en": "Where does the emperor penguin live in the wild?"
+   },
+   "a": {
+    "ar": "القطب الجنوبي",
+    "en": "Antarctica"
+   },
+   "x": [
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emperor penguin",
+     "ev": [
+      "Antarctica",
+      "emperor",
+      "penguin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-022",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "الموطن الأصلي بتاع طائر الكيوي فين؟",
+    "en": "Where would you go to see the kiwi bird in the wild?"
+   },
+   "a": {
+    "ar": "نيوزيلندا",
+    "en": "New Zealand"
+   },
+   "x": [
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kiwi (bird)",
+     "ev": [
+      "New Zealand",
+      "see",
+      "kiwi",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-023",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي حيوان الكسلان فين في الطبيعة؟",
+    "en": "Where does the sloth live in the wild?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sloth",
+     "ev": [
+      "South America",
+      "sloths",
+      "lives"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-024",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "الموطن الأصلي بتاع الإغوانا البحرية فين؟",
+    "en": "Where would you go to see the marine iguana in the wild?"
+   },
+   "a": {
+    "ar": "جزر جالاباجوس",
+    "en": "The Galápagos Islands"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marine iguana",
+     "ev": [
+      "Galápagos",
+      "see",
+      "marine",
+      "iguana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-025",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي الكابيبارا فين في الطبيعة؟",
+    "en": "Where does the capybara live in the wild?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "جزر جالاباجوس",
+     "en": "The Galápagos Islands"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Capybara",
+     "ev": [
+      "South America",
+      "capybaras",
+      "live",
+      "wild"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-026",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "الموطن الأصلي بتاع فرس النهر القزم فين؟",
+    "en": "Where would you go to see the pygmy hippopotamus in the wild?"
+   },
+   "a": {
+    "ar": "أفريقيا",
+    "en": "Africa"
+   },
+   "x": [
+    {
+     "ar": "أمريكا الجنوبية",
+     "en": "South America"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pygmy hippopotamus",
+     "ev": [
+      "Africa",
+      "pygmy",
+      "hippopotamus",
+      "wild"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-2-027",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-home",
+   "q": {
+    "ar": "تلاقي شيطان تسمانيا فين في الطبيعة؟",
+    "en": "Where does the Tasmanian devil live in the wild?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tasmanian devil",
+     "ev": [
+      "Australia",
+      "tasmanian",
+      "devil"
+     ]
+    }
+   ]
+  }
+ ]
+}

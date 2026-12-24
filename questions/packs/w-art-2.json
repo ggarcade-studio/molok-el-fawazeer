@@ -1,0 +1,1994 @@
+{
+ "pack": "w-art-2",
+ "questions": [
+  {
+   "id": "w-art-2-001",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المحقق شيرلوك هولمز ساكن في أنهي شارع؟",
+    "en": "On which street does Sherlock Holmes live?"
+   },
+   "a": {
+    "ar": "شارع بيكر",
+    "en": "Baker Street"
+   },
+   "x": [
+    {
+     "ar": "شارع أكسفورد",
+     "en": "Oxford Street"
+    },
+    {
+     "ar": "شارع داونينج",
+     "en": "Downing Street"
+    },
+    {
+     "ar": "شارع فليت",
+     "en": "Fleet Street"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherlock Holmes",
+     "ev": [
+      "221B Baker Street",
+      "sherlock",
+      "holmes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-002",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين صاحب شيرلوك هولمز اللي بيحكي حكاياته؟",
+    "en": "Who is Sherlock Holmes's friend who tells his stories?"
+   },
+   "a": {
+    "ar": "الدكتور واطسون",
+    "en": "Dr Watson"
+   },
+   "x": [
+    {
+     "ar": "المفتش ليستراد",
+     "en": "Inspector Lestrade"
+    },
+    {
+     "ar": "البروفيسور موريارتي",
+     "en": "Professor Moriarty"
+    },
+    {
+     "ar": "الكابتن هيستنجز",
+     "en": "Captain Hastings"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dr. Watson",
+     "ev": [
+      "Dr Watson",
+      "narrator",
+      "Sherlock Holmes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-003",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "المحقق البلجيكي اللي بيتباهى بـ«خلايا المخ الرمادية» مين؟",
+    "en": "Which Belgian detective boasts about his \"little grey cells\"?"
+   },
+   "a": {
+    "ar": "هيركيول بوارو",
+    "en": "Hercule Poirot"
+   },
+   "x": [
+    {
+     "ar": "شيرلوك هولمز",
+     "en": "Sherlock Holmes"
+    },
+    {
+     "ar": "المفتش ميجريه",
+     "en": "Inspector Maigret"
+    },
+    {
+     "ar": "أرسين لوبين",
+     "en": "Arsène Lupin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hercule Poirot",
+     "ev": [
+      "Hercule Poirot",
+      "Belgian",
+      "grey cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-005",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«سانشو بانزا» صاحب مين في الرواية المشهورة؟",
+    "en": "Sancho Panza is the companion of which hero?"
+   },
+   "a": {
+    "ar": "دون كيخوته",
+    "en": "Don Quixote"
+   },
+   "x": [
+    {
+     "ar": "روبنسون كروزو",
+     "en": "Robinson Crusoe"
+    },
+    {
+     "ar": "جاليفر",
+     "en": "Gulliver"
+    },
+    {
+     "ar": "دارتانيان",
+     "en": "d'Artagnan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sancho Panza",
+     "ev": [
+      "Don Quixote",
+      "squire"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-006",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين هو الشاعر الملقب بـ«أمير الشعراء» في مصر؟",
+    "en": "Which Egyptian poet was called the \"Prince of Poets\"?"
+   },
+   "a": {
+    "ar": "أحمد شوقي",
+    "en": "Ahmed Shawqi"
+   },
+   "x": [
+    {
+     "ar": "حافظ إبراهيم",
+     "en": "Hafez Ibrahim"
+    },
+    {
+     "ar": "محمود سامي البارودي",
+     "en": "Mahmoud Sami el-Baroudi"
+    },
+    {
+     "ar": "خليل مطران",
+     "en": "Khalil Mutran"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmed Shawqi",
+     "ev": [
+      "Ahmed Shawqi",
+      "Prince of Poets"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-008",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "متحف اللوفر في أنهي مدينة؟",
+    "en": "The Louvre is in which city?"
+   },
+   "a": {
+    "ar": "باريس",
+    "en": "Paris"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    },
+    {
+     "ar": "مدريد",
+     "en": "Madrid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Louvre",
+     "ev": [
+      "Paris",
+      "museum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-009",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "لوحة «الجرنيكا» محفوظة في متحف في أنهي مدينة؟",
+    "en": "Picasso's Guernica hangs in a museum in which city?"
+   },
+   "a": {
+    "ar": "مدريد",
+    "en": "Madrid"
+   },
+   "x": [
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guernica (Picasso)",
+     "ev": [
+      "Reina Sofía",
+      "Madrid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-010",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين النحات اللي عمل تمثال «نهضة مصر»؟",
+    "en": "Which sculptor made \"Egypt's Renaissance\" (Nahdet Misr)?"
+   },
+   "a": {
+    "ar": "محمود مختار",
+    "en": "Mahmoud Mokhtar"
+   },
+   "x": [
+    {
+     "ar": "جمال السجيني",
+     "en": "Gamal El-Sagini"
+    },
+    {
+     "ar": "آدم حنين",
+     "en": "Adam Henein"
+    },
+    {
+     "ar": "محمود سعيد",
+     "en": "Mahmoud Said"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mahmoud Mokhtar",
+     "ev": [
+      "Mahmoud Mokhtar",
+      "Egypt's Renaissance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-011",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "تمثال «المفكر» بتاع مين؟",
+    "en": "Who sculpted \"The Thinker\"?"
+   },
+   "a": {
+    "ar": "رودان",
+    "en": "Auguste Rodin"
+   },
+   "x": [
+    {
+     "ar": "مايكل أنجلو",
+     "en": "Michelangelo"
+    },
+    {
+     "ar": "دوناتيلو",
+     "en": "Donatello"
+    },
+    {
+     "ar": "برنيني",
+     "en": "Bernini"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Thinker",
+     "ev": [
+      "Auguste Rodin",
+      "thinker",
+      "sculpture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-012",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين صمم متحف «جوجنهايم» في نيويورك؟",
+    "en": "Who designed the Guggenheim Museum in New York?"
+   },
+   "a": {
+    "ar": "فرانك لويد رايت",
+    "en": "Frank Lloyd Wright"
+   },
+   "x": [
+    {
+     "ar": "فرانك جيري",
+     "en": "Frank Gehry"
+    },
+    {
+     "ar": "لو كوربوزييه",
+     "en": "Le Corbusier"
+    },
+    {
+     "ar": "زها حديد",
+     "en": "Zaha Hadid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Solomon R. Guggenheim Museum",
+     "ev": [
+      "Frank Lloyd Wright",
+      "guggenheim",
+      "museum",
+      "new"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-015",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "اللوحات اللي بتتعمل بنقط ألوان صغيرة جنب بعض اسم أسلوبها إيه؟",
+    "en": "What is painting with small dots of colour called?"
+   },
+   "a": {
+    "ar": "التنقيطية",
+    "en": "Pointillism"
+   },
+   "x": [
+    {
+     "ar": "السريالية",
+     "en": "Surrealism"
+    },
+    {
+     "ar": "التكعيبية",
+     "en": "Cubism"
+    },
+    {
+     "ar": "الانطباعية",
+     "en": "Impressionism"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pointillism",
+     "ev": [
+      "Pointillism",
+      "dots",
+      "painting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-016",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ساعات دالي المشهورة في لوحة «إصرار الذاكرة» شكلها عامل إزاي؟",
+    "en": "In Dalí's \"The Persistence of Memory\", what are the clocks like?"
+   },
+   "a": {
+    "ar": "سايحة",
+    "en": "Melting"
+   },
+   "x": [
+    {
+     "ar": "مكسورة حتت",
+     "en": "Smashed to pieces"
+    },
+    {
+     "ar": "طايرة بأجنحة",
+     "en": "Flying on wings"
+    },
+    {
+     "ar": "مولعة",
+     "en": "On fire"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Persistence of Memory",
+     "ev": [
+      "melting",
+      "Dalí"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-017",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في رواية «كليلة ودمنة»، كليلة ودمنة دول إيه؟",
+    "en": "In the book Kalila and Dimna, what are Kalila and Dimna?"
+   },
+   "a": {
+    "ar": "اتنين من ابن آوى",
+    "en": "Two jackals"
+   },
+   "x": [
+    {
+     "ar": "أسدين",
+     "en": "Two lions"
+    },
+    {
+     "ar": "تاجرين",
+     "en": "Two merchants"
+    },
+    {
+     "ar": "ملك ووزيره",
+     "en": "A king and his minister"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kalila wa-Dimna",
+     "ev": [
+      "Two jackals",
+      "kalila",
+      "dimna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-019",
+   "cat": "w-art",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "ورق البردي كان المصريين القدماء بيعملوه من نبات.",
+    "en": "Ancient Egyptians made papyrus from a plant."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Papyrus",
+     "ev": [
+      "Cyperus papyrus",
+      "plant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-022",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فريدا كالو كانت رسامة من إسبانيا.",
+    "en": "Frida Kahlo was a Spanish painter."
+   },
+   "a": false,
+   "note": {
+    "ar": "فريدا كالو مكسيكية.",
+    "en": "Frida Kahlo was Mexican."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frida Kahlo",
+     "ev": [
+      "Mexican painter",
+      "kahlo",
+      "spanish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-023",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "تمثال داود بتاع مايكل أنجلو معمول من الرخام.",
+    "en": "Michelangelo's David is made of marble."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "David (Michelangelo)",
+     "ev": [
+      "marble",
+      "Michelangelo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-024",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الموناليزا اتسرقت من اللوفر سنة 1911.",
+    "en": "The Mona Lisa was stolen from the Louvre in 1911."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mona Lisa",
+     "ev": [
+      "1911",
+      "stolen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-025",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أجاثا كريستي اشتغلت في صيدلية وده فادها في كتابة قصص السم.",
+    "en": "Agatha Christie worked in a dispensary, which helped her write about poisons."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Agatha Christie",
+     "ev": [
+      "dispenser",
+      "poisons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-026",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "شخصية «تان تان» رسمها فنان فرنسي.",
+    "en": "Tintin was created by a French cartoonist."
+   },
+   "a": false,
+   "note": {
+    "ar": "هيرجيه بلجيكي.",
+    "en": "Hergé was Belgian."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hergé",
+     "ev": [
+      "Belgian",
+      "Tintin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-027",
+   "cat": "w-art",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "سنة كام نجيب محفوظ خد جايزة نوبل؟",
+    "en": "In what year did Naguib Mahfouz win the Nobel Prize?"
+   },
+   "a": 1988,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Naguib Mahfouz",
+     "ev": [
+      "1988",
+      "Nobel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-028",
+   "cat": "w-art",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "في كتاب «ألف ليلة وليلة»، شهرزاد فضلت تحكي كام ليلة حسب العنوان؟",
+    "en": "Going by the title, over how many nights does Scheherazade tell stories?"
+   },
+   "a": 1001,
+   "unit": {
+    "ar": "ليلة",
+    "en": "nights"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "One Thousand and One Nights",
+     "ev": [
+      "1001",
+      "Scheherazade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-029",
+   "cat": "w-art",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "سنة كام فتح برج إيفل للناس؟",
+    "en": "In what year did the Eiffel Tower open?"
+   },
+   "a": 1889,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eiffel Tower",
+     "ev": [
+      "1889",
+      "World's Fair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-030",
+   "cat": "w-art",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "رواية «حول العالم في ... يوم» لجول فيرن، كام يوم؟",
+    "en": "Jules Verne's \"Around the World in ___ Days\": how many?"
+   },
+   "a": 80,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "80 days",
+      "jules",
+      "verne",
+      "around"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-031",
+   "cat": "w-art",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "ليوناردو دافنشي اتولد سنة كام؟",
+    "en": "In what year was Leonardo da Vinci born?"
+   },
+   "a": 1452,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leonardo da Vinci",
+     "ev": [
+      "1452",
+      "leonardo",
+      "vinci"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-032",
+   "cat": "w-art",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "سنة كام اتفتح المتحف المصري اللي في التحرير؟",
+    "en": "In what year did the Egyptian Museum in Tahrir open?"
+   },
+   "a": 1902,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian Museum",
+     "ev": [
+      "1902",
+      "Tahrir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-033",
+   "cat": "w-art",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش محقق خيالي؟",
+    "en": "Which one is not a fictional detective?"
+   },
+   "a": {
+    "ar": "دراكولا",
+    "en": "Dracula"
+   },
+   "x": [
+    {
+     "ar": "شيرلوك هولمز",
+     "en": "Sherlock Holmes"
+    },
+    {
+     "ar": "هيركيول بوارو",
+     "en": "Hercule Poirot"
+    },
+    {
+     "ar": "المفتش ميجريه",
+     "en": "Inspector Maigret"
+    }
+   ],
+   "why": {
+    "ar": "دراكولا مصاص دماء.",
+    "en": "Dracula is a vampire."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Count Dracula",
+     "ev": [
+      "vampire",
+      "Bram Stoker"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sherlock Holmes",
+     "ev": [
+      "detective",
+      "fictional"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hercule Poirot",
+     "ev": [
+      "detective",
+      "fictional"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jules Maigret",
+     "ev": [
+      "detective",
+      "fictional"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-034",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة مش من مسرحيات شكسبير؟",
+    "en": "Which of these is not a Shakespeare play?"
+   },
+   "a": {
+    "ar": "البؤساء",
+    "en": "Les Misérables"
+   },
+   "x": [
+    {
+     "ar": "هاملت",
+     "en": "Hamlet"
+    },
+    {
+     "ar": "ماكبث",
+     "en": "Macbeth"
+    },
+    {
+     "ar": "عطيل",
+     "en": "Othello"
+    }
+   ],
+   "why": {
+    "ar": "«البؤساء» رواية لفيكتور هوجو.",
+    "en": "Les Misérables is a Victor Hugo novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Les Misérables",
+     "ev": [
+      "Victor Hugo",
+      "novel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hamlet",
+     "ev": [
+      "William Shakespeare",
+      "tragedy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macbeth",
+     "ev": [
+      "William Shakespeare",
+      "tragedy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Othello",
+     "ev": [
+      "William Shakespeare",
+      "tragedy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-035",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش رسام؟",
+    "en": "Which of these was not a painter?"
+   },
+   "a": {
+    "ar": "بيتهوفن",
+    "en": "Beethoven"
+   },
+   "x": [
+    {
+     "ar": "مونيه",
+     "en": "Monet"
+    },
+    {
+     "ar": "رامبرانت",
+     "en": "Rembrandt"
+    },
+    {
+     "ar": "فان جوخ",
+     "en": "Van Gogh"
+    }
+   ],
+   "why": {
+    "ar": "بيتهوفن مؤلف موسيقى.",
+    "en": "Beethoven was a composer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ludwig van Beethoven",
+     "ev": [
+      "composer",
+      "pianist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Claude Monet",
+     "ev": [
+      "painter",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rembrandt",
+     "ev": [
+      "painter",
+      "Dutch"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "painter",
+      "Dutch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-036",
+   "cat": "w-art",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش من الخطوط العربية؟",
+    "en": "Which of these is not an Arabic calligraphy style?"
+   },
+   "a": {
+    "ar": "القوطي",
+    "en": "Gothic"
+   },
+   "x": [
+    {
+     "ar": "الكوفي",
+     "en": "Kufic"
+    },
+    {
+     "ar": "الديواني",
+     "en": "Diwani"
+    },
+    {
+     "ar": "الثلث",
+     "en": "Thuluth"
+    }
+   ],
+   "why": {
+    "ar": "القوطي خط أوروبي.",
+    "en": "Gothic is a European script."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blackletter",
+     "ev": [
+      "Gothic",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kufic",
+     "ev": [
+      "Arabic",
+      "script"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Diwani",
+     "ev": [
+      "calligraphic",
+      "Arabic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thuluth",
+     "ev": [
+      "Arabic",
+      "script"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-037",
+   "cat": "w-art",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا اتولدت في إسبانيا سنة 1881 وعشت معظم عمري في فرنسا.",
+     "en": "I was born in Spain in 1881 and spent most of my life in France."
+    },
+    {
+     "ar": "ساعدت في ظهور المدرسة التكعيبية.",
+     "en": "I helped found Cubism."
+    },
+    {
+     "ar": "عندي «فترة زرقا» و«فترة وردي».",
+     "en": "I had a Blue Period and a Rose Period."
+    },
+    {
+     "ar": "رسمت «الجرنيكا».",
+     "en": "I painted Guernica."
+    }
+   ],
+   "a": {
+    "ar": "بيكاسو",
+    "en": "Picasso"
+   },
+   "x": [
+    {
+     "ar": "دالي",
+     "en": "Salvador Dalí"
+    },
+    {
+     "ar": "ميرو",
+     "en": "Joan Miró"
+    },
+    {
+     "ar": "ماتيس",
+     "en": "Henri Matisse"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pablo Picasso",
+     "ev": [
+      "Picasso",
+      "Cubism",
+      "Blue Period"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-038",
+   "cat": "w-art",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا رسام هولندي، وأخويا ثيو كان سندي.",
+     "en": "I am a Dutch painter, and my brother Theo supported me."
+    },
+    {
+     "ar": "عشت فترة في مدينة آرل في جنوب فرنسا.",
+     "en": "I lived for a while in Arles in the south of France."
+    },
+    {
+     "ar": "رسمت عباد الشمس كذا مرة.",
+     "en": "I painted sunflowers again and again."
+    },
+    {
+     "ar": "قطعت جزء من ودني.",
+     "en": "I cut off part of my ear."
+    }
+   ],
+   "a": {
+    "ar": "فان جوخ",
+    "en": "Vincent van Gogh"
+   },
+   "x": [
+    {
+     "ar": "بول جوجان",
+     "en": "Paul Gauguin"
+    },
+    {
+     "ar": "رامبرانت",
+     "en": "Rembrandt"
+    },
+    {
+     "ar": "مونيه",
+     "en": "Claude Monet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "Vincent van Gogh",
+      "Theo",
+      "Arles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-039",
+   "cat": "w-art",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا اتكتبت في كتاب إنجليزي سنة 1897.",
+     "en": "I first appeared in an English-language novel in 1897."
+    },
+    {
+     "ar": "جاي من ترانسلفانيا.",
+     "en": "I come from Transylvania."
+    },
+    {
+     "ar": "ما بحبش التوم.",
+     "en": "I cannot stand garlic."
+    },
+    {
+     "ar": "أنا أشهر مصاص دماء.",
+     "en": "I am the most famous vampire."
+    }
+   ],
+   "a": {
+    "ar": "دراكولا",
+    "en": "Count Dracula"
+   },
+   "x": [
+    {
+     "ar": "فرانكنشتاين",
+     "en": "Frankenstein"
+    },
+    {
+     "ar": "الرجل الخفي",
+     "en": "The Invisible Man"
+    },
+    {
+     "ar": "مستر هايد",
+     "en": "Mr Hyde"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Count Dracula",
+     "ev": [
+      "Count Dracula",
+      "Transylvania",
+      "1897"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-040",
+   "cat": "w-art",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا ولد صحفي، وشعري فيه خصلة واقفة.",
+     "en": "I am a young reporter with a tuft of hair that sticks up."
+    },
+    {
+     "ar": "صاحبي كابتن بحري بيشتم كتير.",
+     "en": "My friend is a sea captain with a colourful temper."
+    },
+    {
+     "ar": "كلبي الأبيض اسمه ميلو.",
+     "en": "My white dog is called Snowy."
+    },
+    {
+     "ar": "اللي رسمني هيرجيه.",
+     "en": "Hergé drew me."
+    }
+   ],
+   "a": {
+    "ar": "تان تان",
+    "en": "Tintin"
+   },
+   "x": [
+    {
+     "ar": "أستريكس",
+     "en": "Asterix"
+    },
+    {
+     "ar": "لاكي لوك",
+     "en": "Lucky Luke"
+    },
+    {
+     "ar": "سبيرو",
+     "en": "Spirou"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tintin (character)",
+     "ev": [
+      "Tintin",
+      "reporter",
+      "Snowy",
+      "Hergé"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-041",
+   "cat": "w-art",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا بنت صغيرة، أول ما ظهرت كانت في كتاب من 1865.",
+     "en": "I am a little girl who first appeared in a book in 1865."
+    },
+    {
+     "ar": "وقعت في حفرة ورا أرنب.",
+     "en": "I fell down a hole after a rabbit."
+    },
+    {
+     "ar": "حضرت حفلة شاي مجنونة.",
+     "en": "I went to a mad tea party."
+    },
+    {
+     "ar": "قابلت ملكة القلوب في بلاد العجايب.",
+     "en": "I met the Queen of Hearts in Wonderland."
+    }
+   ],
+   "a": {
+    "ar": "أليس",
+    "en": "Alice"
+   },
+   "x": [
+    {
+     "ar": "دوروثي",
+     "en": "Dorothy"
+    },
+    {
+     "ar": "ويندي",
+     "en": "Wendy"
+    },
+    {
+     "ar": "ماتيلدا",
+     "en": "Matilda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alice's Adventures in Wonderland",
+     "ev": [
+      "Alice",
+      "rabbit hole",
+      "1865"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-043",
+   "cat": "w-art",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "مسرحية شكسبير المشهورة: «روميو و___»",
+    "en": "Shakespeare's famous play: \"Romeo and ___\""
+   },
+   "a": {
+    "ar": "جولييت",
+    "en": "Juliet"
+   },
+   "x": [
+    {
+     "ar": "جانيت",
+     "en": "Janet"
+    },
+    {
+     "ar": "جوليا",
+     "en": "Julia"
+    },
+    {
+     "ar": "أوفيليا",
+     "en": "Ophelia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Romeo and Juliet",
+     "ev": [
+      "Juliet",
+      "Shakespeare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-044",
+   "cat": "w-art",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "جملة هاملت المشهورة: «أكون أو لا ___»",
+    "en": "Hamlet's famous line: \"To be or not to ___\""
+   },
+   "a": {
+    "ar": "أكون",
+    "en": "be"
+   },
+   "x": [
+    {
+     "ar": "أعيش",
+     "en": "live"
+    },
+    {
+     "ar": "أعرف",
+     "en": "know"
+    },
+    {
+     "ar": "أرجع",
+     "en": "return"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "To be, or not to be",
+     "ev": [
+      "be",
+      "Hamlet",
+      "soliloquy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-045",
+   "cat": "w-art",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "رواية نجيب محفوظ: «اللص و___»",
+    "en": "A Naguib Mahfouz novel: \"The Thief and the ___\""
+   },
+   "a": {
+    "ar": "الكلاب",
+    "en": "Dogs"
+   },
+   "x": [
+    {
+     "ar": "العصافير",
+     "en": "Birds"
+    },
+    {
+     "ar": "القاضي",
+     "en": "Judge"
+    },
+    {
+     "ar": "الشاطر",
+     "en": "Clever One"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Thief and the Dogs",
+     "ev": [
+      "Dogs",
+      "Mahfouz",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-046",
+   "cat": "w-art",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "رواية الطيب صالح: «موسم الهجرة إلى ___»",
+    "en": "Tayeb Salih's novel: \"Season of Migration to the ___\""
+   },
+   "a": {
+    "ar": "الشمال",
+    "en": "North"
+   },
+   "x": [
+    {
+     "ar": "الجنوب",
+     "en": "South"
+    },
+    {
+     "ar": "الغرب",
+     "en": "West"
+    },
+    {
+     "ar": "البحر",
+     "en": "Sea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Season of Migration to the North",
+     "ev": [
+      "North",
+      "Tayeb Salih"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-047",
+   "cat": "w-art",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "رواية همنجواي: «العجوز و___»",
+    "en": "Hemingway's novel: \"The Old Man and the ___\""
+   },
+   "a": {
+    "ar": "البحر",
+    "en": "Sea"
+   },
+   "x": [
+    {
+     "ar": "النهر",
+     "en": "River"
+    },
+    {
+     "ar": "الجبل",
+     "en": "Mountain"
+    },
+    {
+     "ar": "الصحرا",
+     "en": "Desert"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Old Man and the Sea",
+     "ev": [
+      "Sea",
+      "Hemingway"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-048",
+   "cat": "w-art",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "أول جملة مشهورة لرواية ديكنز: «كان أحسن الأزمنة، وكان ___ الأزمنة»",
+    "en": "Dickens's famous opening: \"It was the best of times, it was the ___ of times\""
+   },
+   "a": {
+    "ar": "أسوأ",
+    "en": "worst"
+   },
+   "x": [
+    {
+     "ar": "أطول",
+     "en": "longest"
+    },
+    {
+     "ar": "أغرب",
+     "en": "strangest"
+    },
+    {
+     "ar": "آخر",
+     "en": "last"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Tale of Two Cities",
+     "ev": [
+      "worst of times",
+      "best of times"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-049",
+   "cat": "w-art",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأعمال دي من الأقدم للأحدث",
+    "en": "Order these books, oldest first"
+   },
+   "items": [
+    {
+     "ar": "دون كيخوته",
+     "en": "Don Quixote",
+     "v": "1605"
+    },
+    {
+     "ar": "فرانكنشتاين",
+     "en": "Frankenstein",
+     "v": "1818"
+    },
+    {
+     "ar": "دراكولا",
+     "en": "Dracula",
+     "v": "1897"
+    },
+    {
+     "ar": "هاري بوتر الأول",
+     "en": "The first Harry Potter",
+     "v": "1997"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Don Quixote",
+     "ev": [
+      "1605",
+      "don",
+      "quixote",
+      "books"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frankenstein",
+     "ev": [
+      "1818",
+      "frankenstein"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dracula",
+     "ev": [
+      "1897",
+      "dracula"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Harry Potter and the Philosopher's Stone",
+     "ev": [
+      "1997",
+      "harry",
+      "potter",
+      "philosopher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-050",
+   "cat": "w-art",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الرسامين دول حسب سنة الميلاد، الأقدم الأول",
+    "en": "Order these painters by birth, oldest first"
+   },
+   "items": [
+    {
+     "ar": "ليوناردو دافنشي",
+     "en": "Leonardo da Vinci",
+     "v": "1452"
+    },
+    {
+     "ar": "رامبرانت",
+     "en": "Rembrandt",
+     "v": "1606"
+    },
+    {
+     "ar": "فان جوخ",
+     "en": "Van Gogh",
+     "v": "1853"
+    },
+    {
+     "ar": "بيكاسو",
+     "en": "Picasso",
+     "v": "1881"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leonardo da Vinci",
+     "ev": [
+      "1452",
+      "leonardo",
+      "vinci",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rembrandt",
+     "ev": [
+      "1606",
+      "rembrandt",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "1853",
+      "gogh",
+      "vincent",
+      "van"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pablo Picasso",
+     "ev": [
+      "1881",
+      "picasso",
+      "pablo",
+      "painter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-051",
+   "cat": "w-art",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب المعالم دي من الأقدم للأحدث",
+    "en": "Order these buildings by completion, oldest first"
+   },
+   "items": [
+    {
+     "ar": "الكولوسيوم",
+     "en": "The Colosseum",
+     "v": "80"
+    },
+    {
+     "ar": "تاج محل",
+     "en": "Taj Mahal",
+     "v": "1653"
+    },
+    {
+     "ar": "برج إيفل",
+     "en": "Eiffel Tower",
+     "v": "1889"
+    },
+    {
+     "ar": "دار أوبرا سيدني",
+     "en": "Sydney Opera House",
+     "v": "1973"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Colosseum",
+     "ev": [
+      "80",
+      "colosseum",
+      "buildings",
+      "completed"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taj Mahal",
+     "ev": [
+      "1653",
+      "taj",
+      "mahal",
+      "building"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eiffel Tower",
+     "ev": [
+      "1889",
+      "eiffel",
+      "tower",
+      "building"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sydney Opera House",
+     "ev": [
+      "1973",
+      "sydney",
+      "opera",
+      "house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-052",
+   "cat": "w-art",
+   "d": 1,
+   "type": "emoji",
+   "q": {
+    "ar": "الإيموجي دي لأنهي رواية؟",
+    "en": "Which book is this?"
+   },
+   "emoji": "👴🎣🌊",
+   "a": {
+    "ar": "العجوز والبحر",
+    "en": "The Old Man and the Sea"
+   },
+   "x": [
+    {
+     "ar": "موبي ديك",
+     "en": "Moby-Dick"
+    },
+    {
+     "ar": "روبنسون كروزو",
+     "en": "Robinson Crusoe"
+    },
+    {
+     "ar": "جزيرة الكنز",
+     "en": "Treasure Island"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Old Man and the Sea",
+     "ev": [
+      "The Old Man and the Sea",
+      "fisherman",
+      "marlin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-053",
+   "cat": "w-art",
+   "d": 1,
+   "type": "emoji",
+   "q": {
+    "ar": "الإيموجي دي لأنهي قصة؟",
+    "en": "Which story is this?"
+   },
+   "emoji": "🤥👃🪵",
+   "a": {
+    "ar": "بينوكيو",
+    "en": "Pinocchio"
+   },
+   "x": [
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin"
+    },
+    {
+     "ar": "عقلة الإصبع",
+     "en": "Tom Thumb"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pinocchio",
+     "ev": [
+      "Pinocchio",
+      "nose",
+      "wooden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-054",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "q": {
+    "ar": "الإيموجي دي لأنهي رواية؟",
+    "en": "Which book is this?"
+   },
+   "emoji": "🐳⚓👨‍✈️",
+   "a": {
+    "ar": "موبي ديك",
+    "en": "Moby-Dick"
+   },
+   "x": [
+    {
+     "ar": "العجوز والبحر",
+     "en": "The Old Man and the Sea"
+    },
+    {
+     "ar": "جزيرة الكنز",
+     "en": "Treasure Island"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moby-Dick",
+     "ev": [
+      "Moby-Dick",
+      "whale",
+      "Ahab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-055",
+   "cat": "w-art",
+   "d": 1,
+   "type": "emoji",
+   "q": {
+    "ar": "الإيموجي دي لأنهي رواية؟",
+    "en": "Which book is this?"
+   },
+   "emoji": "🌍🎈8️⃣0️⃣",
+   "a": {
+    "ar": "حول العالم في 80 يوم",
+    "en": "Around the World in Eighty Days"
+   },
+   "x": [
+    {
+     "ar": "خمسة أسابيع في بالون",
+     "en": "Five Weeks in a Balloon"
+    },
+    {
+     "ar": "رحلة إلى مركز الأرض",
+     "en": "Journey to the Center of the Earth"
+    },
+    {
+     "ar": "الأمير الصغير",
+     "en": "The Little Prince"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "Around the World in Eighty Days",
+      "Phileas Fogg",
+      "Verne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-056",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "q": {
+    "ar": "الإيموجي دي لأنهي كتاب؟",
+    "en": "Which book is this?"
+   },
+   "emoji": "🤴🌹🪐",
+   "a": {
+    "ar": "الأمير الصغير",
+    "en": "The Little Prince"
+   },
+   "x": [
+    {
+     "ar": "الأمير والفقير",
+     "en": "The Prince and the Pauper"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    },
+    {
+     "ar": "أليس في بلاد العجايب",
+     "en": "Alice in Wonderland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Little Prince",
+     "ev": [
+      "The Little Prince",
+      "rose",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-057",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«الخيامية» المصرية دي فن إيه؟",
+    "en": "What is the Egyptian craft of khayamiya?"
+   },
+   "a": {
+    "ar": "الزخرفة بالقماش المطرز (شغل الخيام)",
+    "en": "Appliqué textile decoration"
+   },
+   "x": [
+    {
+     "ar": "الرسم على الزجاج",
+     "en": "Glass painting"
+    },
+    {
+     "ar": "الحفر على النحاس",
+     "en": "Copper engraving"
+    },
+    {
+     "ar": "صناعة الفخار",
+     "en": "Pottery"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khayamiya",
+     "ev": [
+      "appliqué",
+      "Egypt"
+     ]
+    }
+   ]
+  }
+ ]
+}

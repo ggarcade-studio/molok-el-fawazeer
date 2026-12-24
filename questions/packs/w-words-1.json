@@ -1,0 +1,2188 @@
+{
+ "pack": "w-words-1",
+ "questions": [
+  {
+   "id": "w-words-1-001",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "اللغة الرسمية الأساسية في البرازيل إيه؟",
+    "en": "What is the main official language of Brazil?"
+   },
+   "a": {
+    "ar": "البرتغالية",
+    "en": "Portuguese"
+   },
+   "x": [
+    {
+     "ar": "الإسبانية",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الفرنسية",
+     "en": "French"
+    },
+    {
+     "ar": "الإيطالية",
+     "en": "Italian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brazil",
+     "ev": [
+      "official language",
+      "Portuguese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-002",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «Ciao» بنقولها في الوداع، وكمان في السلام. أصلها من أنهي لغة؟",
+    "en": "\"Ciao\" works for both hello and goodbye. Which language is it from?"
+   },
+   "a": {
+    "ar": "الإيطالية",
+    "en": "Italian"
+   },
+   "x": [
+    {
+     "ar": "الفرنسية",
+     "en": "French"
+    },
+    {
+     "ar": "الإسبانية",
+     "en": "Spanish"
+    },
+    {
+     "ar": "اليونانية",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ciao",
+     "ev": [
+      "Italian",
+      "hello",
+      "goodbye"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-004",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«ناماستيه» تحية مشهورة جاية من أنهي بلد؟",
+    "en": "\"Namaste\" is a famous greeting from which country?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Namaste",
+     "ev": [
+      "India",
+      "greeting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-005",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«ألوها» تحية بتتقال في أنهي مكان؟",
+    "en": "Where would you be greeted with \"Aloha\"?"
+   },
+   "a": {
+    "ar": "هاواي",
+    "en": "Hawaii"
+   },
+   "x": [
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "المالديف",
+     "en": "The Maldives"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "The Philippines"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aloha",
+     "ev": [
+      "Hawaiian",
+      "greeting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-006",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "«جامبو» يعني «أهلًا» بأنهي لغة أفريقية؟",
+    "en": "\"Jambo\" is a hello in which African language?"
+   },
+   "a": {
+    "ar": "السواحلية",
+    "en": "Swahili"
+   },
+   "x": [
+    {
+     "ar": "الأمهرية",
+     "en": "Amharic"
+    },
+    {
+     "ar": "الهوسا",
+     "en": "Hausa"
+    },
+    {
+     "ar": "الزولو",
+     "en": "Zulu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jambo",
+     "ev": [
+      "Swahili",
+      "greeting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-007",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "العربية بتتسمى لغة أنهي حرف؟",
+    "en": "Arabic is nicknamed the language of which letter?"
+   },
+   "a": {
+    "ar": "الضاد",
+    "en": "Ḍād"
+   },
+   "x": [
+    {
+     "ar": "القاف",
+     "en": "Qāf"
+    },
+    {
+     "ar": "العين",
+     "en": "ʿAyn"
+    },
+    {
+     "ar": "الحاء",
+     "en": "Ḥāʾ"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ḍād",
+     "ev": [
+      "language of the Ḍād",
+      "arabic",
+      "letter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-008",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "برايل نظام كتابة معمول لمين؟",
+    "en": "Braille is a writing system made for whom?"
+   },
+   "a": {
+    "ar": "المكفوفين",
+    "en": "Blind people"
+   },
+   "x": [
+    {
+     "ar": "الصم",
+     "en": "Deaf people"
+    },
+    {
+     "ar": "الأطفال الصغيرين",
+     "en": "Small children"
+    },
+    {
+     "ar": "الجنود",
+     "en": "Soldiers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Braille",
+     "ev": [
+      "tactile writing system",
+      "blind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-010",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "SOS اختصار لجملة «Save Our Souls» وعشان كده اختاروها.",
+    "en": "SOS was chosen because it stands for \"Save Our Souls\"."
+   },
+   "a": false,
+   "note": {
+    "ar": "اتختارت عشان سهلة في مورس، والجملة اتألفت بعدين.",
+    "en": "It was picked for being easy in Morse; the phrase came later."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SOS",
+     "ev": [
+      "Save Our Souls",
+      "not"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-012",
+   "cat": "w-words",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "لغة الإشارة واحدة وموحدة في كل دول العالم.",
+    "en": "Sign language is the same everywhere in the world."
+   },
+   "a": false,
+   "note": {
+    "ar": "فيه لغات إشارة كتير مختلفة.",
+    "en": "There are many different sign languages."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sign language",
+     "ev": [
+      "not universal",
+      "sign",
+      "language",
+      "different"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-013",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "رمز @ بيتقري بالإنجليزي إيه؟",
+    "en": "How is the symbol @ read in English?"
+   },
+   "a": {
+    "ar": "at",
+    "en": "at"
+   },
+   "x": [
+    {
+     "ar": "and",
+     "en": "and"
+    },
+    {
+     "ar": "dot",
+     "en": "dot"
+    },
+    {
+     "ar": "hash",
+     "en": "hash"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "At sign",
+     "ev": [
+      "at",
+      "however",
+      "english",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-014",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رمز & معناه إيه؟",
+    "en": "What does the symbol & stand for?"
+   },
+   "a": {
+    "ar": "و (and)",
+    "en": "And"
+   },
+   "x": [
+    {
+     "ar": "أو (or)",
+     "en": "Or"
+    },
+    {
+     "ar": "تقريبًا",
+     "en": "About"
+    },
+    {
+     "ar": "النسبة المئوية",
+     "en": "Percent"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ampersand",
+     "ev": [
+      "and",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-015",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رمز # اللي بنسميه في السوشيال «هاشتاج»، على التليفون الأرضي الأمريكي كان اسمه إيه؟",
+    "en": "The # used in hashtags is called what on American phone keypads?"
+   },
+   "a": {
+    "ar": "Pound key",
+    "en": "Pound key"
+   },
+   "x": [
+    {
+     "ar": "Star key",
+     "en": "Star key"
+    },
+    {
+     "ar": "Dollar key",
+     "en": "Dollar key"
+    },
+    {
+     "ar": "Euro key",
+     "en": "Euro key"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Number sign",
+     "ev": [
+      "pound",
+      "telephone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-016",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "علامة الاستفهام العربي «؟» شكلها إيه مقارنة بالإنجليزي؟",
+    "en": "The Arabic question mark compared with the English one is what?"
+   },
+   "a": {
+    "ar": "معكوسة كأنها في مراية",
+    "en": "Mirrored"
+   },
+   "x": [
+    {
+     "ar": "مقلوبة فوق تحت",
+     "en": "Upside down"
+    },
+    {
+     "ar": "نفسها بالظبط",
+     "en": "Exactly the same"
+    },
+    {
+     "ar": "بنقطتين تحت",
+     "en": "Has two dots"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Question mark",
+     "ev": [
+      "mirrored",
+      "Arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-017",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "في الإسباني، السؤال بيبدأ بعلامة استفهام مقلوبة.",
+    "en": "In Spanish, a question starts with an upside-down question mark."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inverted question and exclamation marks",
+     "ev": [
+      "Spanish",
+      "begin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-018",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "في اللغة اليونانية، العلامة اللي شكلها «;» بتشتغل كعلامة استفهام.",
+    "en": "In Greek, the mark that looks like \";\" works as a question mark."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Question mark",
+     "ev": [
+      "Greek",
+      "semicolon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-019",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "اختصار USB، أول كلمة فيه إيه؟",
+    "en": "What does the U in USB stand for?"
+   },
+   "a": {
+    "ar": "Universal",
+    "en": "Universal"
+   },
+   "x": [
+    {
+     "ar": "United",
+     "en": "United"
+    },
+    {
+     "ar": "Ultra",
+     "en": "Ultra"
+    },
+    {
+     "ar": "User",
+     "en": "User"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "USB",
+     "ev": [
+      "Universal Serial Bus",
+      "usb4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-020",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "اسم FIFA اختصار لاسم مكتوب بأنهي لغة؟",
+    "en": "The letters FIFA come from a name in which language?"
+   },
+   "a": {
+    "ar": "الفرنسية",
+    "en": "French"
+   },
+   "x": [
+    {
+     "ar": "الإنجليزية",
+     "en": "English"
+    },
+    {
+     "ar": "الإسبانية",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الإيطالية",
+     "en": "Italian"
+    }
+   ],
+   "note": {
+    "ar": "الاسم الكامل Fédération Internationale de Football Association",
+    "en": "The full name is Fédération Internationale de Football Association"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FIFA",
+     "ev": [
+      "Fédération internationale de football association",
+      "French"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-021",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "حرف K في KFC اختصار لولاية أمريكية، أنهي؟",
+    "en": "The K in KFC stands for which US state?"
+   },
+   "a": {
+    "ar": "كنتاكي",
+    "en": "Kentucky"
+   },
+   "x": [
+    {
+     "ar": "كانساس",
+     "en": "Kansas"
+    },
+    {
+     "ar": "كاليفورنيا",
+     "en": "California"
+    },
+    {
+     "ar": "كولورادو",
+     "en": "Colorado"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "KFC",
+     "ev": [
+      "Kentucky Fried Chicken",
+      "kfc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-022",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "NASA هي «الإدارة الوطنية للملاحة الجوية و___».",
+    "en": "NASA is the National Aeronautics and ___ Administration."
+   },
+   "a": {
+    "ar": "الفضاء",
+    "en": "Space"
+   },
+   "x": [
+    {
+     "ar": "العلوم",
+     "en": "Science"
+    },
+    {
+     "ar": "الأقمار",
+     "en": "Satellite"
+    },
+    {
+     "ar": "الدفاع",
+     "en": "Security"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "NASA",
+     "ev": [
+      "National Aeronautics and Space Administration",
+      "nasa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-023",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «ليزر» أصلها اختصار، أول حرف فيها بيرمز لإيه؟",
+    "en": "\"Laser\" began as an acronym. What does its L stand for?"
+   },
+   "a": {
+    "ar": "Light",
+    "en": "Light"
+   },
+   "x": [
+    {
+     "ar": "Long",
+     "en": "Long"
+    },
+    {
+     "ar": "Low",
+     "en": "Low"
+    },
+    {
+     "ar": "Lens",
+     "en": "Lens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Laser",
+     "ev": [
+      "light amplification by stimulated emission of radiation",
+      "laser",
+      "acronym"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-024",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كلمة «OK» من أشهر الكلمات، ومعروف إنها ظهرت في أمريكا في القرن التسعتاشر.",
+    "en": "The word \"OK\" first appeared in America in the 19th century."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "OK",
+     "ev": [
+      "1839",
+      "words"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-025",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«PDF» حرف P فيه بيرمز لإيه؟",
+    "en": "What does the P in PDF stand for?"
+   },
+   "a": {
+    "ar": "Portable",
+    "en": "Portable"
+   },
+   "x": [
+    {
+     "ar": "Printed",
+     "en": "Printed"
+    },
+    {
+     "ar": "Public",
+     "en": "Public"
+    },
+    {
+     "ar": "Personal",
+     "en": "Personal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PDF",
+     "ev": [
+      "Portable Document Format",
+      "pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-026",
+   "cat": "w-words",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "اسم «Anna» بالإنجليزي بيتقري زي بعضه من الناحيتين.",
+    "en": "The name \"Anna\" reads the same backwards and forwards."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palindrome",
+     "ev": [
+      "Anna",
+      "Palindrome"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-027",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة أو جملة بتتقري من الناحيتين زي بعض اسمها إيه؟",
+    "en": "A word or phrase that reads the same both ways is called what?"
+   },
+   "a": {
+    "ar": "باليندروم",
+    "en": "Palindrome"
+   },
+   "x": [
+    {
+     "ar": "أناجرام",
+     "en": "Anagram"
+    },
+    {
+     "ar": "مرادف",
+     "en": "Synonym"
+    },
+    {
+     "ar": "استعارة",
+     "en": "Metaphor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palindrome",
+     "ev": [
+      "Palindrome",
+      "reads the same backward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-028",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لما نلخبط حروف كلمة ونطلع منها كلمة تانية، ده اسمه إيه؟",
+    "en": "Rearranging the letters of a word to make another is called what?"
+   },
+   "a": {
+    "ar": "أناجرام",
+    "en": "Anagram"
+   },
+   "x": [
+    {
+     "ar": "باليندروم",
+     "en": "Palindrome"
+    },
+    {
+     "ar": "أكرونيم",
+     "en": "Acronym"
+    },
+    {
+     "ar": "تورية",
+     "en": "Pun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anagram",
+     "ev": [
+      "Anagram",
+      "rearranging the letters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-029",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «قهوة» العربي هي أصل كلمة coffee، ودخلت أوروبا عن طريق لغة وسيطة، أنهي؟",
+    "en": "The Arabic word qahwa gave us \"coffee\", passing into Europe through which language?"
+   },
+   "a": {
+    "ar": "التركية",
+    "en": "Turkish"
+   },
+   "x": [
+    {
+     "ar": "الفارسية",
+     "en": "Persian"
+    },
+    {
+     "ar": "الصينية",
+     "en": "Chinese"
+    },
+    {
+     "ar": "الروسية",
+     "en": "Russian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coffee",
+     "ev": [
+      "qahwa",
+      "Turkish",
+      "kahve"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-030",
+   "cat": "w-words",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "كلمة «algebra» جاية من الكلمة العربي «___».",
+    "en": "The word \"algebra\" comes from the Arabic word ___."
+   },
+   "a": {
+    "ar": "الجبر",
+    "en": "al-jabr"
+   },
+   "x": [
+    {
+     "ar": "الحساب",
+     "en": "al-hisab"
+    },
+    {
+     "ar": "الجدول",
+     "en": "al-jadwal"
+    },
+    {
+     "ar": "الجمع",
+     "en": "al-jam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Algebra",
+     "ev": [
+      "al-jabr",
+      "Arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-031",
+   "cat": "w-words",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "جمع كلمة «أسد» هو ___.",
+    "en": "In Arabic, the plural of asad (lion) is ___."
+   },
+   "a": {
+    "ar": "أُسود",
+    "en": "usud"
+   },
+   "x": [
+    {
+     "ar": "أسدات",
+     "en": "asadat"
+    },
+    {
+     "ar": "أسادي",
+     "en": "asadi"
+    },
+    {
+     "ar": "أسدون",
+     "en": "asadun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أسد",
+     "ev": [
+      "أسود",
+      "اسد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-032",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "العبرية بتتكتب من اليمين للشمال زي العربي.",
+    "en": "Hebrew is written from right to left, like Arabic."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hebrew alphabet",
+     "ev": [
+      "right to left",
+      "hebrew",
+      "arabic",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-033",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "اللغة الأردية، لغة باكستان، بتتكتب بحروف مأخوذة من الخط العربي.",
+    "en": "Urdu, Pakistan's language, is written in a script based on the Arabic one."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Urdu alphabet",
+     "ev": [
+      "Perso-Arabic",
+      "urdu",
+      "pakistan",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-034",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "اللغة المالطية قريبة من العربي، وبتتكتب بحروف لاتيني.",
+    "en": "Maltese is related to Arabic and is written in Latin letters."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maltese language",
+     "ev": [
+      "Latin script",
+      "Arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-035",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "اللغة التركية لسه بتتكتب بالحروف العربي لحد النهارده.",
+    "en": "Turkish is still written in Arabic letters today."
+   },
+   "a": false,
+   "note": {
+    "ar": "سنة 1928 اتحولت للحروف اللاتيني.",
+    "en": "It switched to Latin letters in 1928."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turkish alphabet",
+     "ev": [
+      "1928",
+      "Latin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-036",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيكتبوا على المعابد بأنهي كتابة؟",
+    "en": "Which writing did ancient Egyptians carve on temples?"
+   },
+   "a": {
+    "ar": "الهيروغليفية",
+    "en": "Hieroglyphs"
+   },
+   "x": [
+    {
+     "ar": "المسمارية",
+     "en": "Cuneiform"
+    },
+    {
+     "ar": "الإغريقية",
+     "en": "Greek"
+    },
+    {
+     "ar": "اللاتينية",
+     "en": "Latin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian hieroglyphs",
+     "ev": [
+      "Hieroglyphs",
+      "temple",
+      "ancient Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-037",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الكتابة المسمارية اللي على ألواح الطين ظهرت في أنهي حضارة الأول؟",
+    "en": "Cuneiform, pressed into clay tablets, first appeared among which people?"
+   },
+   "a": {
+    "ar": "السومريين",
+    "en": "The Sumerians"
+   },
+   "x": [
+    {
+     "ar": "الفينيقيين",
+     "en": "The Phoenicians"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The Greeks"
+    },
+    {
+     "ar": "الصينيين",
+     "en": "The Chinese"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cuneiform",
+     "ev": [
+      "The Sumerians",
+      "cuneiform"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-040",
+   "cat": "w-words",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "لغة الإسبرانتو المصنوعة اتنشرت أول مرة سنة كام؟",
+    "en": "In which year was the invented language Esperanto first published?"
+   },
+   "a": 1887,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Esperanto",
+     "ev": [
+      "1887",
+      "esperanto",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-041",
+   "cat": "w-words",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كتابتي فيها رموز للمعاني ورموز للمقاطع",
+     "en": "My writing mixes characters for meanings and for syllables"
+    },
+    {
+     "ar": "عندي تلات طرق كتابة بتشتغل مع بعض",
+     "en": "I use three scripts side by side"
+    },
+    {
+     "ar": "منهم هيراجانا وكاتاكانا",
+     "en": "Two of them are hiragana and katakana"
+    },
+    {
+     "ar": "أنا لغة الأنمي",
+     "en": "I am the language of anime"
+    }
+   ],
+   "a": {
+    "ar": "اليابانية",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "الصينية",
+     "en": "Chinese"
+    },
+    {
+     "ar": "الكورية",
+     "en": "Korean"
+    },
+    {
+     "ar": "التايلاندية",
+     "en": "Thai"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Japanese writing system",
+     "ev": [
+      "Japanese",
+      "hiragana",
+      "katakana",
+      "kanji"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-042",
+   "cat": "w-words",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "حروفي اخترعها ملك في القرن الخمستاشر",
+     "en": "A king created my alphabet in the 15th century"
+    },
+    {
+     "ar": "أبجديتي اسمها هانجول",
+     "en": "My alphabet is called Hangul"
+    },
+    {
+     "ar": "بيتكلموني في شبه جزيرة في شرق آسيا",
+     "en": "I am spoken on a peninsula in East Asia"
+    },
+    {
+     "ar": "أغاني فرقة BTS بيا",
+     "en": "BTS sing in me"
+    }
+   ],
+   "a": {
+    "ar": "الكورية",
+    "en": "Korean"
+   },
+   "x": [
+    {
+     "ar": "اليابانية",
+     "en": "Japanese"
+    },
+    {
+     "ar": "الصينية",
+     "en": "Chinese"
+    },
+    {
+     "ar": "الفيتنامية",
+     "en": "Vietnamese"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hangul",
+     "ev": [
+      "Sejong",
+      "Korean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-043",
+   "cat": "w-words",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كنت لغة إمبراطورية كبيرة عاصمتها على نهر التيبر",
+     "en": "I was the language of a great empire whose capital stood on the Tiber"
+    },
+    {
+     "ar": "الإيطالية والإسبانية والفرنسية من عيالي",
+     "en": "Italian, Spanish and French are my children"
+    },
+    {
+     "ar": "الأسماء العلمية للحيوانات بتستخدمني",
+     "en": "Scientific names of animals use me"
+    },
+    {
+     "ar": "لسه بتستخدمني الفاتيكان",
+     "en": "The Vatican still uses me"
+    }
+   ],
+   "a": {
+    "ar": "اللاتينية",
+    "en": "Latin"
+   },
+   "x": [
+    {
+     "ar": "اليونانية القديمة",
+     "en": "Ancient Greek"
+    },
+    {
+     "ar": "السنسكريتية",
+     "en": "Sanskrit"
+    },
+    {
+     "ar": "الآرامية",
+     "en": "Aramaic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Latin",
+     "ev": [
+      "Latin",
+      "Latium",
+      "Tiber"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-044",
+   "cat": "w-words",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي لغة مش بتتكتب بالحروف اللاتيني؟",
+    "en": "Which language is not written in Latin letters?"
+   },
+   "a": {
+    "ar": "الروسية",
+    "en": "Russian"
+   },
+   "x": [
+    {
+     "ar": "الإسبانية",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الفرنسية",
+     "en": "French"
+    },
+    {
+     "ar": "الإيطالية",
+     "en": "Italian"
+    }
+   ],
+   "why": {
+    "ar": "الروسية بتتكتب بالحروف السيريلية",
+    "en": "Russian uses the Cyrillic alphabet"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Russian language",
+     "ev": [
+      "Russian",
+      "Cyrillic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-045",
+   "cat": "w-words",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي لغة مش من اللغات السامية؟",
+    "en": "Which is not a Semitic language?"
+   },
+   "a": {
+    "ar": "الفارسية",
+    "en": "Persian"
+   },
+   "x": [
+    {
+     "ar": "العربية",
+     "en": "Arabic"
+    },
+    {
+     "ar": "العبرية",
+     "en": "Hebrew"
+    },
+    {
+     "ar": "الأمهرية",
+     "en": "Amharic"
+    }
+   ],
+   "why": {
+    "ar": "الفارسية لغة هندية أوروبية",
+    "en": "Persian is an Indo-European language"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Persian language",
+     "ev": [
+      "Indo-European",
+      "Persian",
+      "languages"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Semitic languages",
+     "ev": [
+      "Arabic",
+      "Amharic",
+      "Hebrew"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-047",
+   "cat": "w-words",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأبجديات دي من الأقل حروف للأكتر",
+    "en": "Put these alphabets in order, fewest letters first"
+   },
+   "items": [
+    {
+     "ar": "اليونانية",
+     "en": "Greek",
+     "v": "24"
+    },
+    {
+     "ar": "الإنجليزية",
+     "en": "English",
+     "v": "26"
+    },
+    {
+     "ar": "العربية",
+     "en": "Arabic",
+     "v": "28"
+    },
+    {
+     "ar": "الروسية",
+     "en": "Russian",
+     "v": "33"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Greek alphabet",
+     "ev": [
+      "24",
+      "greek",
+      "alphabet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "English alphabet",
+     "ev": [
+      "26",
+      "english",
+      "alphabet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Arabic alphabet",
+     "ev": [
+      "28",
+      "arabic",
+      "alphabet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Russian alphabet",
+     "ev": [
+      "33",
+      "russian",
+      "alphabet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-048",
+   "cat": "w-words",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👋🤟🤫",
+   "q": {
+    "ar": "الإيموجي دي بتشاور على أنهي لغة من غير صوت؟",
+    "en": "Which soundless kind of language do these emoji point to?"
+   },
+   "a": {
+    "ar": "لغة الإشارة",
+    "en": "Sign language"
+   },
+   "x": [
+    {
+     "ar": "شفرة مورس",
+     "en": "Morse code"
+    },
+    {
+     "ar": "طريقة برايل",
+     "en": "Braille"
+    },
+    {
+     "ar": "لغة الصفير",
+     "en": "Whistled language"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sign language",
+     "ev": [
+      "Sign language",
+      "visual",
+      "hands"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-049",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي لغة بيتكلمها أكبر عدد من الناس كلغة أم؟",
+    "en": "Which language has the most native speakers?"
+   },
+   "a": {
+    "ar": "الصينية الماندرين",
+    "en": "Mandarin Chinese"
+   },
+   "x": [
+    {
+     "ar": "الإنجليزية",
+     "en": "English"
+    },
+    {
+     "ar": "الهندية",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الإسبانية",
+     "en": "Spanish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "List of languages by number of native speakers",
+     "ev": [
+      "Mandarin Chinese",
+      "languages",
+      "native",
+      "speakers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-051",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أهل النمسا بيتكلموا أساسًا أنهي لغة؟",
+    "en": "What language do most Austrians speak?"
+   },
+   "a": {
+    "ar": "الألمانية",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "النرويجية",
+     "en": "Norwegian"
+    },
+    {
+     "ar": "الهولندية",
+     "en": "Dutch"
+    },
+    {
+     "ar": "التشيكية",
+     "en": "Czech"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Austria",
+     "ev": [
+      "official language",
+      "German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-052",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "النقطة اللي فوق حرف i و j اسمها إيه بالإنجليزي؟",
+    "en": "What is the dot over the letters i and j called?"
+   },
+   "a": {
+    "ar": "Tittle",
+    "en": "Tittle"
+   },
+   "x": [
+    {
+     "ar": "Tilde",
+     "en": "Tilde"
+    },
+    {
+     "ar": "Comma",
+     "en": "Comma"
+    },
+    {
+     "ar": "Cedilla",
+     "en": "Cedilla"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tittle",
+     "ev": [
+      "Tittle",
+      "dot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-053",
+   "cat": "w-words",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الجملة «The quick brown fox jumps over the lazy dog» فيها كل حروف الإنجليزي.",
+    "en": "\"The quick brown fox jumps over the lazy dog\" uses every English letter."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The quick brown fox jumps over the lazy dog",
+     "ev": [
+      "all",
+      "letters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-054",
+   "cat": "w-words",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "أبجدية لغة هاواي فيها كام حرف بس؟",
+    "en": "How many letters does the Hawaiian alphabet have?"
+   },
+   "a": 13,
+   "unit": {
+    "ar": "حرف",
+    "en": "letters"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hawaiian alphabet",
+     "ev": [
+      "13 letters",
+      "hawaiian",
+      "alphabet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-055",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «alphabet» جاية من أول حرفين في أنهي أبجدية؟",
+    "en": "The word \"alphabet\" comes from the first two letters of which alphabet?"
+   },
+   "a": {
+    "ar": "اليونانية",
+    "en": "Greek"
+   },
+   "x": [
+    {
+     "ar": "العربية",
+     "en": "Arabic"
+    },
+    {
+     "ar": "اللاتينية",
+     "en": "Latin"
+    },
+    {
+     "ar": "الروسية",
+     "en": "Russian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alphabet",
+     "ev": [
+      "Greek",
+      "alpha",
+      "beta",
+      "first two letters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-056",
+   "cat": "w-words",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الترتيب القديم للحروف العربي: «أبجد ___ حطي».",
+    "en": "The old order of Arabic letters goes \"abjad ___ hutti\"."
+   },
+   "a": {
+    "ar": "هوز",
+    "en": "hawwaz"
+   },
+   "x": [
+    {
+     "ar": "كلمن",
+     "en": "kalaman"
+    },
+    {
+     "ar": "سعفص",
+     "en": "safas"
+    },
+    {
+     "ar": "قرشت",
+     "en": "qarashat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أبجدية عربية",
+     "ev": [
+      "هوز",
+      "حطي"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abjad numerals",
+     "ev": [
+      "hawwaz",
+      "abjad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-057",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لغة «الكلينجون» اتألفت مخصوص لأنهي عالم خيالي؟",
+    "en": "The Klingon language was invented for which fictional world?"
+   },
+   "a": {
+    "ar": "Star Trek",
+    "en": "Star Trek"
+   },
+   "x": [
+    {
+     "ar": "Star Wars",
+     "en": "Star Wars"
+    },
+    {
+     "ar": "Avatar",
+     "en": "Avatar"
+    },
+    {
+     "ar": "The Lord of the Rings",
+     "en": "The Lord of the Rings"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Klingon language",
+     "ev": [
+      "Star Trek",
+      "klingon",
+      "languages",
+      "fictional"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-058",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في أبجدية الطيارين، حرف B بيتقال إزاي؟",
+    "en": "In the pilots' spelling alphabet, how is the letter B said?"
+   },
+   "a": {
+    "ar": "Bravo",
+    "en": "Bravo"
+   },
+   "x": [
+    {
+     "ar": "Boy",
+     "en": "Boy"
+    },
+    {
+     "ar": "Boston",
+     "en": "Boston"
+    },
+    {
+     "ar": "Bingo",
+     "en": "Bingo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "NATO phonetic alphabet",
+     "ev": [
+      "Alfa",
+      "Bravo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-059",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كارت الـSIM اللي في الموبايل، حرف I فيه بيرمز لإيه؟",
+    "en": "What does the I in a SIM card stand for?"
+   },
+   "a": {
+    "ar": "Identity",
+    "en": "Identity"
+   },
+   "x": [
+    {
+     "ar": "Internet",
+     "en": "Internet"
+    },
+    {
+     "ar": "Information",
+     "en": "Information"
+    },
+    {
+     "ar": "Internal",
+     "en": "Internal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SIM card",
+     "ev": [
+      "subscriber identity module",
+      "sim",
+      "card",
+      "standard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-060",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كلمة «Wi-Fi» اختصار رسمي لـ «Wireless Fidelity».",
+    "en": "\"Wi-Fi\" officially stands for \"Wireless Fidelity\"."
+   },
+   "a": false,
+   "note": {
+    "ar": "ده اسم تجاري، مش اختصار لحاجة.",
+    "en": "It is a brand name that does not stand for anything."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wi-Fi",
+     "ev": [
+      "brand name",
+      "Wireless Fidelity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-061",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "اسم «Google» جاي من كلمة معناها رقم واحد وبعده كام صفر؟",
+    "en": "\"Google\" comes from \"googol\", which is 1 followed by how many zeros?"
+   },
+   "a": {
+    "ar": "100",
+    "en": "100"
+   },
+   "x": [
+    {
+     "ar": "10",
+     "en": "10"
+    },
+    {
+     "ar": "50",
+     "en": "50"
+    },
+    {
+     "ar": "1000",
+     "en": "1000"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Googol",
+     "ev": [
+      "100",
+      "Google",
+      "misspelling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-062",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الهندي بتتكتب أساسًا بأنهي خط؟",
+    "en": "Hindi is mainly written in which script?"
+   },
+   "a": {
+    "ar": "الديفاناجري",
+    "en": "Devanagari"
+   },
+   "x": [
+    {
+     "ar": "السيريلي",
+     "en": "Cyrillic"
+    },
+    {
+     "ar": "الأمهري",
+     "en": "Geʽez"
+    },
+    {
+     "ar": "الهانجول",
+     "en": "Hangul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hindi",
+     "ev": [
+      "Devanagari script",
+      "hindi",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-063",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي بلد في أمريكا الجنوبية لغته الرسمية الهولندية؟",
+    "en": "In which South American country is Dutch the official language?"
+   },
+   "a": {
+    "ar": "سورينام",
+    "en": "Suriname"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "بوليفيا",
+     "en": "Bolivia"
+    },
+    {
+     "ar": "باراجواي",
+     "en": "Paraguay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suriname",
+     "ev": [
+      "Suriname",
+      "Dutch",
+      "official language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-064",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الأمهرية هي اللغة المشهورة في أنهي بلد؟",
+    "en": "Amharic is a major language of which country?"
+   },
+   "a": {
+    "ar": "إثيوبيا",
+    "en": "Ethiopia"
+   },
+   "x": [
+    {
+     "ar": "كينيا",
+     "en": "Kenya"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amharic",
+     "ev": [
+      "Ethiopia",
+      "amharic",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-065",
+   "cat": "w-words",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "بابوا غينيا الجديدة فيها لغات أكتر من أي بلد تاني.",
+    "en": "Papua New Guinea has more languages than any other country."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Papua New Guinea",
+     "ev": [
+      "more languages than any other country",
+      "Papua New Guinea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-066",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "العلامة «‽» اللي بتجمع الاستفهام والتعجب اسمها إيه؟",
+    "en": "The mark ‽, a question mark and exclamation mark in one, is called what?"
+   },
+   "a": {
+    "ar": "Interrobang",
+    "en": "Interrobang"
+   },
+   "x": [
+    {
+     "ar": "Ampersand",
+     "en": "Ampersand"
+    },
+    {
+     "ar": "Octothorpe",
+     "en": "Octothorpe"
+    },
+    {
+     "ar": "Asterism",
+     "en": "Asterism"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Interrobang",
+     "ev": [
+      "Interrobang",
+      "question mark",
+      "exclamation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-1-068",
+   "cat": "w-words",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "«رادار» كلمة أصلها اختصار، وحرف R الأول فيها معناه ___.",
+    "en": "\"Radar\" began as an acronym; its first R stands for ___."
+   },
+   "a": {
+    "ar": "Radio",
+    "en": "Radio"
+   },
+   "x": [
+    {
+     "ar": "Range",
+     "en": "Range"
+    },
+    {
+     "ar": "Ray",
+     "en": "Ray"
+    },
+    {
+     "ar": "Rapid",
+     "en": "Rapid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Radar",
+     "ev": [
+      "radio detection and ranging",
+      "radar",
+      "acronym"
+     ]
+    }
+   ]
+  }
+ ]
+}

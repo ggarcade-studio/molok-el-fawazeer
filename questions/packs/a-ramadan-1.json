@@ -1,0 +1,2175 @@
+{
+ "pack": "a-ramadan-1",
+ "questions": [
+  {
+   "id": "a-ramadan-1-001",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اسم اللمبة الملونة اللي بتتعلق في رمضان؟",
+    "en": "What is the colourful lantern hung up in Ramadan called?"
+   },
+   "a": {
+    "ar": "الفانوس",
+    "en": "Fanous"
+   },
+   "x": [
+    {
+     "ar": "الكلوب",
+     "en": "A pressure lamp"
+    },
+    {
+     "ar": "القنديل الزيتي",
+     "en": "An oil lamp"
+    },
+    {
+     "ar": "الشمعدان",
+     "en": "A candlestick"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fanous",
+     "ev": [
+      "Fanous",
+      "celebrating Ramadan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-002",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مشروب الكركديه بيتعمل من إيه؟",
+    "en": "What is karkadeh made from?"
+   },
+   "a": {
+    "ar": "زهرة نبات",
+    "en": "The calyces of a flower"
+   },
+   "x": [
+    {
+     "ar": "قشر الرمان",
+     "en": "Pomegranate peel"
+    },
+    {
+     "ar": "جذور العرقسوس",
+     "en": "Licorice root"
+    },
+    {
+     "ar": "بذور الخروب",
+     "en": "Carob seeds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hibiscus tea",
+     "ev": [
+      "karkade",
+      "calyces"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-003",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مشروب العرقسوس معمول من أنهي جزء في النبات؟",
+    "en": "The licorice drink comes from which part of the plant?"
+   },
+   "a": {
+    "ar": "الجذر",
+    "en": "The root"
+   },
+   "x": [
+    {
+     "ar": "الورق",
+     "en": "The leaves"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "The flower"
+    },
+    {
+     "ar": "البذور",
+     "en": "The seeds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liquorice",
+     "ev": [
+      "The root",
+      "licorice",
+      "plant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-004",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "التمر هندي جاي من ثمرة شجرة، شكلها إيه؟",
+    "en": "Tamarind fruit comes in what form?"
+   },
+   "a": {
+    "ar": "قرون",
+    "en": "Pods"
+   },
+   "x": [
+    {
+     "ar": "عناقيد زي العنب",
+     "en": "Grape-like bunches"
+    },
+    {
+     "ar": "كورة قشرتها خشنة",
+     "en": "A rough round ball"
+    },
+    {
+     "ar": "جذور",
+     "en": "Roots"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tamarind",
+     "ev": [
+      "fruit",
+      "pod"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-006",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المصريين بيعملوا أنهي مخبوز صغير بالسكر البودرة في العيد الصغير؟",
+    "en": "Which powdered-sugar biscuit do Egyptians bake for Eid al-Fitr?"
+   },
+   "a": {
+    "ar": "الكحك",
+    "en": "Kahk"
+   },
+   "x": [
+    {
+     "ar": "الفطير المشلتت",
+     "en": "Feteer"
+    },
+    {
+     "ar": "العيش الشمسي",
+     "en": "Sun bread"
+    },
+    {
+     "ar": "القرص",
+     "en": "Qoras"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kahk",
+     "ev": [
+      "Kahk",
+      "Eid al-Fitr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-007",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في فوازير رمضان، مين النجمة الاستعراضية اللي اشتهرت بيها في السبعينات والتمانينات؟",
+    "en": "Which dancer-actress starred in the famous Ramadan Fawazeer of the 1970s and 80s?"
+   },
+   "a": {
+    "ar": "نيللي",
+    "en": "Nelly"
+   },
+   "x": [
+    {
+     "ar": "ميرفت أمين",
+     "en": "Mervat Amin"
+    },
+    {
+     "ar": "نجلاء فتحي",
+     "en": "Naglaa Fathi"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نيللي",
+     "ev": [
+      "نيللي",
+      "فوازير رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-008",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شخصية «فطوطة» في فوازير رمضان كان بيلعبها مين؟",
+    "en": "Who played Fatouta in the Ramadan riddle show?"
+   },
+   "a": {
+    "ar": "سمير غانم",
+    "en": "Samir Ghanem"
+   },
+   "x": [
+    {
+     "ar": "محمد صبحي",
+     "en": "Mohamed Sobhi"
+    },
+    {
+     "ar": "سيد زيان",
+     "en": "Sayed Zayan"
+    },
+    {
+     "ar": "فؤاد المهندس",
+     "en": "Fouad El-Mohandes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فطوطة",
+     "ev": [
+      "سمير غانم",
+      "شخصيه",
+      "فطوطه",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-009",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين نجمة الاستعراض اللي اشتهرت في رمضان بفوازير و«ألف ليلة وليلة» في التمانينات؟",
+    "en": "Which star was famous for Ramadan Fawazeer and \"Alf Leila wa Leila\" shows in the 1980s?"
+   },
+   "a": {
+    "ar": "شريهان",
+    "en": "Sherihan"
+   },
+   "x": [
+    {
+     "ar": "نيللي",
+     "en": "Nelly"
+    },
+    {
+     "ar": "يسرا",
+     "en": "Yousra"
+    },
+    {
+     "ar": "إلهام شاهين",
+     "en": "Elham Shahin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شريهان",
+     "ev": [
+      "شريهان",
+      "مسلسل فوازير"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-010",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "برنامج المقالب «رامز» اللي بيتعرض في رمضان بيقدمه مين؟",
+    "en": "Who hosts the \"Ramez\" prank shows shown each Ramadan?"
+   },
+   "a": {
+    "ar": "رامز جلال",
+    "en": "Ramez Galal"
+   },
+   "x": [
+    {
+     "ar": "ياسر جلال",
+     "en": "Yasser Galal"
+    },
+    {
+     "ar": "هاني رمزي",
+     "en": "Hany Ramzy"
+    },
+    {
+     "ar": "إبراهيم نصر",
+     "en": "Ibrahim Nasr"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رامز جلال",
+     "ev": [
+      "مقلب رامز جلال",
+      "برامج المقالب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-011",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي ثنائي عرايس كان من نجوم رمضان عند الأطفال؟",
+    "en": "Which puppet duo was a Ramadan favourite with children?"
+   },
+   "a": {
+    "ar": "بوجي وطمطم",
+    "en": "Boogy and Tamtam"
+   },
+   "x": [
+    {
+     "ar": "ظاظا وجرجير",
+     "en": "Zaza and Gargeer"
+    },
+    {
+     "ar": "سمسم ونمنم",
+     "en": "Semsem and Namnam"
+    },
+    {
+     "ar": "توم وجيري",
+     "en": "Tom and Jerry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بوجي وطمطم",
+     "ev": [
+      "بوجي وطمطم",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-012",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في مولد النبي، إيه الحلاوة اللي على شكل بنت ملونة؟",
+    "en": "At the Mawlid, which sugar figure is shaped like a decorated girl?"
+   },
+   "a": {
+    "ar": "عروسة المولد",
+    "en": "The Mawlid doll"
+   },
+   "x": [
+    {
+     "ar": "عروسة القمح",
+     "en": "A wheat doll"
+    },
+    {
+     "ar": "الأراجوز",
+     "en": "The Aragoz puppet"
+    },
+    {
+     "ar": "خيال المآتة",
+     "en": "A scarecrow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عروسة المولد",
+     "ev": [
+      "عروسة المولد",
+      "الحلوى"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-013",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الفسيخ بيتعمل من سمك إيه؟",
+    "en": "Feseekh is made from which fish?"
+   },
+   "a": {
+    "ar": "البوري",
+    "en": "Grey mullet"
+   },
+   "x": [
+    {
+     "ar": "البلطي",
+     "en": "Tilapia"
+    },
+    {
+     "ar": "القرموط",
+     "en": "Catfish"
+    },
+    {
+     "ar": "الماكريل",
+     "en": "Mackerel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fesikh",
+     "ev": [
+      "mullet",
+      "Fesikh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-014",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "عيد الميلاد المجيد عند الأقباط الأرثوذكس بيبقى يوم كام في يناير؟",
+    "en": "On which January date do Coptic Orthodox celebrate Christmas?"
+   },
+   "a": {
+    "ar": "7",
+    "en": "7"
+   },
+   "x": [
+    {
+     "ar": "1",
+     "en": "1"
+    },
+    {
+     "ar": "6",
+     "en": "6"
+    },
+    {
+     "ar": "25",
+     "en": "25"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Christmas",
+     "ev": [
+      "December 25",
+      "January 7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-015",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "إيه الأكلة المشهورة في أول يوم عيد الأضحى في مصر؟",
+    "en": "Which dish is a classic of Eid al-Adha in Egypt, with bread, rice and meat?"
+   },
+   "a": {
+    "ar": "الفتة",
+    "en": "Fatta"
+   },
+   "x": [
+    {
+     "ar": "الكشري",
+     "en": "Koshary"
+    },
+    {
+     "ar": "الحمام المحشي",
+     "en": "Stuffed pigeon"
+    },
+    {
+     "ar": "المسقعة",
+     "en": "Moussaka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fatteh",
+     "ev": [
+      "Fatta",
+      "Eid al-Adha",
+      "Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-016",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في إندونيسيا، العيد الصغير اسمه المشهور إيه؟",
+    "en": "What is Eid al-Fitr popularly called in Indonesia?"
+   },
+   "a": {
+    "ar": "ليباران",
+    "en": "Lebaran"
+   },
+   "x": [
+    {
+     "ar": "ديوالي",
+     "en": "Diwali"
+    },
+    {
+     "ar": "نوروز",
+     "en": "Nowruz"
+    },
+    {
+     "ar": "سونجكران",
+     "en": "Songkran"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lebaran",
+     "ev": [
+      "Lebaran",
+      "Eid al-Fitr",
+      "Indonesia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-017",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في الخليج، احتفال الأطفال في نص رمضان اسمه إيه؟",
+    "en": "In the Gulf, what is the mid-Ramadan children's celebration called?"
+   },
+   "a": {
+    "ar": "القرقيعان",
+    "en": "Gergean"
+   },
+   "x": [
+    {
+     "ar": "الحنابلة",
+     "en": "Al-Hanabla"
+    },
+    {
+     "ar": "السبوع",
+     "en": "Sebou"
+    },
+    {
+     "ar": "الزفة",
+     "en": "Zaffa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "قرقيعان",
+     "ev": [
+      "القرقيعان",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-018",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في تركيا، اسم العيد الصغير «عيد الـ...» إيه؟",
+    "en": "In Turkey, Eid al-Fitr is nicknamed the festival of what?"
+   },
+   "a": {
+    "ar": "السكر",
+    "en": "Sugar"
+   },
+   "x": [
+    {
+     "ar": "اللحمة",
+     "en": "Meat"
+    },
+    {
+     "ar": "النور",
+     "en": "Light"
+    },
+    {
+     "ar": "الورد",
+     "en": "Roses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eid al-Fitr",
+     "ev": [
+      "Sugar Feast",
+      "eid",
+      "fitr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-019",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "السنة الهجرية فيها كام شهر؟",
+    "en": "How many months are in the Islamic lunar year?"
+   },
+   "a": 12,
+   "unit": {
+    "ar": "شهر",
+    "en": "months"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Islamic calendar",
+     "ev": [
+      "12 lunar months",
+      "islamic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-020",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "العيد الصغير أول يوم في أنهي شهر هجري؟ اكتب رقم الشهر.",
+    "en": "Eid al-Fitr starts which numbered Islamic month?"
+   },
+   "a": 10,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shawwal",
+     "ev": [
+      "10",
+      "tenth month"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-021",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "فيلم «في بيتنا رجل» أحداثه في رمضان، نزل سنة كام؟",
+    "en": "The film \"A Man in Our House\", set in Ramadan, came out in which year?"
+   },
+   "a": 1961,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "في بيتنا رجل (فيلم)",
+     "ev": [
+      "1961",
+      "بيتنا",
+      "رجل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-022",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "شم النسيم احتفال جذوره بترجع لمصر القديمة.",
+    "en": "Sham El-Nessim has roots going back to ancient Egypt."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham El Nessim",
+     "ev": [
+      "ancient Egyptian",
+      "back"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-023",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "التمر هندي أصل شجرته من أمريكا الجنوبية.",
+    "en": "The tamarind tree is native to South America."
+   },
+   "a": false,
+   "note": {
+    "ar": "أصله من أفريقيا الاستوائية.",
+    "en": "It is native to tropical Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tamarind",
+     "ev": [
+      "indigenous to tropical Africa",
+      "tamarindus",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-024",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الكنافة ممكن تتعمل بحشو جبنة.",
+    "en": "Kunafa can be filled with cheese."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knafeh",
+     "ev": [
+      "cheese",
+      "kunafa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-025",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "العرقسوس أحلى من السكر العادي بكتير.",
+    "en": "The sweet compound in licorice is many times sweeter than sugar."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liquorice",
+     "ev": [
+      "glycyrrhizin",
+      "sweetness of sugar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-026",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش مشروب؟",
+    "en": "Which is not a drink?"
+   },
+   "a": {
+    "ar": "القطايف",
+    "en": "Qatayef"
+   },
+   "x": [
+    {
+     "ar": "قمر الدين",
+     "en": "Qamar al-din"
+    },
+    {
+     "ar": "الخروب",
+     "en": "Carob juice"
+    },
+    {
+     "ar": "التمر هندي",
+     "en": "Tamarind"
+    }
+   ],
+   "why": {
+    "ar": "القطايف حلو بيتاكل.",
+    "en": "Qatayef is a pastry."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qatayef",
+     "ev": [
+      "Qatayef",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-027",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مش من أكلات شم النسيم؟",
+    "en": "Which is not a Sham El-Nessim food?"
+   },
+   "a": {
+    "ar": "الكحك",
+    "en": "Kahk"
+   },
+   "x": [
+    {
+     "ar": "الفسيخ",
+     "en": "Feseekh"
+    },
+    {
+     "ar": "البيض الملون",
+     "en": "Coloured eggs"
+    },
+    {
+     "ar": "الخس",
+     "en": "Lettuce"
+    }
+   ],
+   "why": {
+    "ar": "الكحك بتاع العيد.",
+    "en": "Kahk is for Eid."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham El Nessim",
+     "ev": [
+      "lettuce",
+      "eggs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-028",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مش مسلسل من تأليف أسامة أنور عكاشة؟",
+    "en": "Which series was not written by Osama Anwar Okasha?"
+   },
+   "a": {
+    "ar": "رأفت الهجان",
+    "en": "Raafat El-Haggan"
+   },
+   "x": [
+    {
+     "ar": "ليالي الحلمية",
+     "en": "Layali El Helmeya"
+    },
+    {
+     "ar": "أرابيسك",
+     "en": "Arabesque"
+    },
+    {
+     "ar": "الشهد والدموع",
+     "en": "El Shahd wel Domoo"
+    }
+   ],
+   "why": {
+    "ar": "رأفت الهجان كتبه صالح مرسي.",
+    "en": "Saleh Morsy wrote Raafat El-Haggan."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رأفت الهجان",
+     "ev": [
+      "رأفت الهجان",
+      "صالح مرسي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-029",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مش من مظاهر رمضان في مصر؟",
+    "en": "Which is not a Ramadan sight in Egypt?"
+   },
+   "a": {
+    "ar": "شجرة الكريسماس",
+    "en": "A Christmas tree"
+   },
+   "x": [
+    {
+     "ar": "الفانوس",
+     "en": "The lantern"
+    },
+    {
+     "ar": "المسحراتي",
+     "en": "The mesaharaty"
+    },
+    {
+     "ar": "موائد الرحمن",
+     "en": "Charity iftar tables"
+    }
+   ],
+   "why": {
+    "ar": "الشجرة بتاعة الكريسماس.",
+    "en": "The tree belongs to Christmas."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Christmas tree",
+     "ev": [
+      "Christmas",
+      "Christmas tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-030",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مش من شهور السنة الهجرية؟",
+    "en": "Which is not a month of the Islamic year?"
+   },
+   "a": {
+    "ar": "نيسان",
+    "en": "Nisan"
+   },
+   "x": [
+    {
+     "ar": "شعبان",
+     "en": "Shaban"
+    },
+    {
+     "ar": "رجب",
+     "en": "Rajab"
+    },
+    {
+     "ar": "شوال",
+     "en": "Shawwal"
+    }
+   ],
+   "why": {
+    "ar": "نيسان شهر ميلادي بالتسمية الشامية.",
+    "en": "Nisan is the Levantine name for April."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nisan",
+     "ev": [
+      "Nisan",
+      "April"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-031",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مش من حلويات رمضان المعروفة؟",
+    "en": "Which is not a well-known Ramadan sweet?"
+   },
+   "a": {
+    "ar": "التبولة",
+    "en": "Tabbouleh"
+   },
+   "x": [
+    {
+     "ar": "الكنافة",
+     "en": "Kunafa"
+    },
+    {
+     "ar": "القطايف",
+     "en": "Qatayef"
+    },
+    {
+     "ar": "لقمة القاضي",
+     "en": "Luqmat al-qadi"
+    }
+   ],
+   "why": {
+    "ar": "التبولة سلطة.",
+    "en": "Tabbouleh is a salad."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tabbouleh",
+     "ev": [
+      "Tabbouleh",
+      "salad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-032",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "بظهر مرة في السنة، ونوري ملون.",
+     "en": "I show up once a year, glowing in colours."
+    },
+    {
+     "ar": "زمان كانوا بيولعوني بشمعة.",
+     "en": "I used to be lit with a candle."
+    },
+    {
+     "ar": "معمول من صفيح وإزاز ملون.",
+     "en": "I am made of tin and coloured glass."
+    },
+    {
+     "ar": "الأطفال بيشيلوني ويغنوا «وحوي يا وحوي».",
+     "en": "Children carry me and sing."
+    }
+   ],
+   "a": {
+    "ar": "الفانوس",
+    "en": "The fanous"
+   },
+   "x": [
+    {
+     "ar": "المبخرة",
+     "en": "The incense burner"
+    },
+    {
+     "ar": "الطبلة",
+     "en": "The drum"
+    },
+    {
+     "ar": "الزينة الورق",
+     "en": "Paper decorations"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فانوس رمضان",
+     "ev": [
+      "بعد ان كان الفانوس",
+      "علبة من الصفيح"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-033",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "شغلي كله بالليل.",
+     "en": "All my work is at night."
+    },
+    {
+     "ar": "ممكن أنادي على الناس بأساميهم.",
+     "en": "I sometimes call people by name."
+    },
+    {
+     "ar": "معايا طبلة صغيرة.",
+     "en": "I carry a small drum."
+    },
+    {
+     "ar": "بقول «اصحى يا نايم».",
+     "en": "I call \"wake up, sleeper\"."
+    }
+   ],
+   "a": {
+    "ar": "المسحراتي",
+    "en": "The mesaharaty"
+   },
+   "x": [
+    {
+     "ar": "الغفير",
+     "en": "The night watchman"
+    },
+    {
+     "ar": "بياع اللبن",
+     "en": "The milkman"
+    },
+    {
+     "ar": "الطبال",
+     "en": "The wedding drummer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مسحراتي",
+     "ev": [
+      "المسحراتي",
+      "الطبلة",
+      "السحور"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-034",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا لونان: عجينة رفيعة زي الشعر وسمنة.",
+     "en": "I am made of thin shredded pastry and ghee."
+    },
+    {
+     "ar": "ممكن أتحشي مكسرات أو قشطة.",
+     "en": "I can be stuffed with nuts or cream."
+    },
+    {
+     "ar": "بيسقوني شربات.",
+     "en": "I am soaked in syrup."
+    },
+    {
+     "ar": "وشي محمر ومقرمش، واسمي من تلات حروف وتاء مربوطة.",
+     "en": "I am golden and crisp: Kunafa."
+    }
+   ],
+   "a": {
+    "ar": "الكنافة",
+    "en": "Kunafa"
+   },
+   "x": [
+    {
+     "ar": "القطايف",
+     "en": "Qatayef"
+    },
+    {
+     "ar": "البسبوسة",
+     "en": "Basbousa"
+    },
+    {
+     "ar": "البقلاوة",
+     "en": "Baklava"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knafeh",
+     "ev": [
+      "Kunafa",
+      "syrup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-035",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "من أغاني رمضان: «وحوي يا ___».",
+    "en": "From a Ramadan song: \"Wahawy ya ___\"."
+   },
+   "a": {
+    "ar": "وحوي",
+    "en": "Wahawy"
+   },
+   "x": [
+    {
+     "ar": "نعناع",
+     "en": "Naanaa"
+    },
+    {
+     "ar": "حلاوة",
+     "en": "Halawa"
+    },
+    {
+     "ar": "سحور",
+     "en": "Sohour"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "وحوي يا وحوي",
+     "ev": [
+      "وحوي",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-036",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "أغنية صفاء أبو السعود للأطفال: «أهلًا أهلًا ___».",
+    "en": "Safaa Abu El-Seoud's children's song: \"Welcome, welcome, ___.\""
+   },
+   "a": {
+    "ar": "بالعيد",
+    "en": "to the Eid"
+   },
+   "x": [
+    {
+     "ar": "برمضان",
+     "en": "to Ramadan"
+    },
+    {
+     "ar": "بالمدرسة",
+     "en": "to school"
+    },
+    {
+     "ar": "بالصيف",
+     "en": "to summer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صفاء أبو السعود",
+     "ev": [
+      "اهلا بالعيد",
+      "عيد الفطر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-037",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "في رمضان الناس بتقول لبعض: رمضان ___.",
+    "en": "In Ramadan people greet each other: \"Ramadan ___\"."
+   },
+   "a": {
+    "ar": "كريم",
+    "en": "Kareem"
+   },
+   "x": [
+    {
+     "ar": "سعيد الحظ",
+     "en": "Lucky"
+    },
+    {
+     "ar": "مجيد",
+     "en": "Majid"
+    },
+    {
+     "ar": "جميل",
+     "en": "Jameel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan",
+     "ev": [
+      "Ramadan Kareem",
+      "greetings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-038",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🌙🏮🥁",
+   "q": {
+    "ar": "أنهي مناسبة دي؟",
+    "en": "Which occasion is this?"
+   },
+   "a": {
+    "ar": "رمضان",
+    "en": "Ramadan"
+   },
+   "x": [
+    {
+     "ar": "شم النسيم",
+     "en": "Sham El-Nessim"
+    },
+    {
+     "ar": "المولد",
+     "en": "Mawlid"
+    },
+    {
+     "ar": "الغطاس",
+     "en": "Ghetas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fanous",
+     "ev": [
+      "Ramadan",
+      "Fanous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-039",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐟🧅🥚🌸",
+   "q": {
+    "ar": "أنهي عيد ده؟",
+    "en": "Which holiday is this?"
+   },
+   "a": {
+    "ar": "شم النسيم",
+    "en": "Sham El-Nessim"
+   },
+   "x": [
+    {
+     "ar": "العيد الكبير",
+     "en": "Eid al-Adha"
+    },
+    {
+     "ar": "رمضان",
+     "en": "Ramadan"
+    },
+    {
+     "ar": "الكريسماس",
+     "en": "Christmas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham El Nessim",
+     "ev": [
+      "شم النسيم",
+      "Easter eggs",
+      "fesikh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-040",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«المحيبس» لعبة رمضانية مشهورة في العراق، بتدوروا فيها على إيه؟",
+    "en": "In Mheibes, an Iraqi Ramadan game, what do players hunt for?"
+   },
+   "a": {
+    "ar": "الخاتم",
+    "en": "The ring"
+   },
+   "x": [
+    {
+     "ar": "مفتاح",
+     "en": "A key"
+    },
+    {
+     "ar": "عملة",
+     "en": "A coin"
+    },
+    {
+     "ar": "بلحة",
+     "en": "A date"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mheibes",
+     "ev": [
+      "holding the ring",
+      "traditional game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-041",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في إندونيسيا، «الكيتوبات» بتاعة العيد هي رز مطبوخ جوه إيه؟",
+    "en": "Indonesia's Eid dish ketupat is rice cooked inside what?"
+   },
+   "a": {
+    "ar": "ضفيرة من ورق النخل",
+    "en": "Woven palm leaf"
+   },
+   "x": [
+    {
+     "ar": "ورق عنب",
+     "en": "Vine leaves"
+    },
+    {
+     "ar": "قشر جوز الهند",
+     "en": "A coconut shell"
+    },
+    {
+     "ar": "فخار",
+     "en": "A clay pot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ketupat",
+     "ev": [
+      "woven palm leaf pouches",
+      "ketupat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-042",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "في إندونيسيا، الطبلة الكبيرة اللي بتتدق جنب المساجد اسمها إيه؟",
+    "en": "What is the big drum beaten at Indonesian mosques called?"
+   },
+   "a": {
+    "ar": "بدوج",
+    "en": "Bedug"
+   },
+   "x": [
+    {
+     "ar": "جاملان",
+     "en": "Gamelan"
+    },
+    {
+     "ar": "دربوكة",
+     "en": "Darbuka"
+    },
+    {
+     "ar": "تايكو",
+     "en": "Taiko"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bedug",
+     "ev": [
+      "double headed drum",
+      "bedug"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-044",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شوربة مشهورة جدًا على فطار المغاربة في رمضان؟",
+    "en": "Which soup is a Moroccan Ramadan favourite at iftar?"
+   },
+   "a": {
+    "ar": "الحريرة",
+    "en": "Harira"
+   },
+   "x": [
+    {
+     "ar": "الشوربة الحمرا بلسان العصفور",
+     "en": "Orzo soup"
+    },
+    {
+     "ar": "اللبلابي",
+     "en": "Lablabi"
+    },
+    {
+     "ar": "العصيدة",
+     "en": "Asida"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harira",
+     "ev": [
+      "Harira",
+      "Morocco",
+      "Ramadan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-045",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المعمول بتاع العيد في الشام بيتحشي غالبًا بإيه غير المكسرات؟",
+    "en": "Besides nuts, what commonly fills ma'amoul, the Levantine Eid biscuit?"
+   },
+   "a": {
+    "ar": "العجوة",
+    "en": "Date paste"
+   },
+   "x": [
+    {
+     "ar": "الشوكولاتة البيضا",
+     "en": "White chocolate"
+    },
+    {
+     "ar": "الجبنة الرومي",
+     "en": "Hard cheese"
+    },
+    {
+     "ar": "مربى الجزر",
+     "en": "Carrot jam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ma'amoul",
+     "ev": [
+      "Date paste",
+      "date filled"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-046",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كرات العجين المقلية المتغرقة شربات، اللي بتتعمل في رمضان، اسمها إيه؟",
+    "en": "What are the fried dough balls soaked in syrup called?"
+   },
+   "a": {
+    "ar": "لقمة القاضي",
+    "en": "Luqmat al-qadi"
+   },
+   "x": [
+    {
+     "ar": "أم علي",
+     "en": "Om Ali"
+    },
+    {
+     "ar": "المهلبية",
+     "en": "Muhallabia"
+    },
+    {
+     "ar": "الغريبة",
+     "en": "Ghorayeba"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lokma",
+     "ev": [
+      "luqmat al qadi",
+      "dough balls soaked in syrup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-047",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الناس بتستطلع إيه في السما عشان تعرف أول يوم رمضان؟",
+    "en": "What do people look for in the sky to start Ramadan?"
+   },
+   "a": {
+    "ar": "الهلال",
+    "en": "The crescent moon"
+   },
+   "x": [
+    {
+     "ar": "نجم سهيل",
+     "en": "The star Canopus"
+    },
+    {
+     "ar": "كوكب الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "البدر",
+     "en": "The full moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan (calendar month)",
+     "ev": [
+      "crescent moon",
+      "ramadan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-048",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ليلة العيد في باكستان والهند اسمها «تشاند رات»، ومعناها إيه؟",
+    "en": "South Asians call Eid eve \"Chaand Raat\". What does it mean?"
+   },
+   "a": {
+    "ar": "ليلة القمر",
+    "en": "Night of the moon"
+   },
+   "x": [
+    {
+     "ar": "ليلة الحنة",
+     "en": "Night of henna"
+    },
+    {
+     "ar": "ليلة السوق",
+     "en": "Night of the market"
+    },
+    {
+     "ar": "ليلة الحلويات",
+     "en": "Night of sweets"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chaand Raat",
+     "ev": [
+      "night of the moon",
+      "south",
+      "eid",
+      "chaand"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-049",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "حكاية الفانوس المشهورة بتقول إن المصريين استقبلوا بيه أنهي حاكم بالليل؟",
+    "en": "A popular tale says Egyptians first carried lanterns to greet which ruler at night?"
+   },
+   "a": {
+    "ar": "المعز لدين الله الفاطمي",
+    "en": "The Fatimid caliph al-Muizz"
+   },
+   "x": [
+    {
+     "ar": "صلاح الدين",
+     "en": "Saladin"
+    },
+    {
+     "ar": "محمد علي",
+     "en": "Muhammad Ali"
+    },
+    {
+     "ar": "الظاهر بيبرس",
+     "en": "Baybars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فانوس رمضان",
+     "ev": [
+      "المعز لدين الله الفاطمي",
+      "المصريين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-050",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "السنة الهجرية حوالي كام يوم؟",
+    "en": "About how many days are in a lunar Hijri year?"
+   },
+   "a": 354,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Islamic calendar",
+     "ev": [
+      "354",
+      "hijri",
+      "days",
+      "lunar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-051",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الخروب بيستخدم ساعات كبديل للشوكولاتة.",
+    "en": "Carob is sometimes used as a chocolate substitute."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carob",
+     "ev": [
+      "chocolate alternative",
+      "carob"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-052",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الرنجة اللي بناكلها في الأعياد نوع من سمك السلمون.",
+    "en": "Ringa, the smoked fish of Egyptian holidays, is a kind of salmon."
+   },
+   "a": false,
+   "note": {
+    "ar": "الرنجة سمكة الرنجة (الهيرنج)، مش سلمون.",
+    "en": "Ringa is herring."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رنكة",
+     "ev": [
+      "الرنجه",
+      "جنس من ال"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-053",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧅🥚🎨🐰",
+   "q": {
+    "ar": "أنهي مناسبة بيتلون فيها البيض ومعاها الأرنب؟",
+    "en": "Which occasion has painted eggs and a bunny?"
+   },
+   "a": {
+    "ar": "عيد القيامة",
+    "en": "Easter"
+   },
+   "x": [
+    {
+     "ar": "عيد الغطاس",
+     "en": "Epiphany"
+    },
+    {
+     "ar": "المولد",
+     "en": "Mawlid"
+    },
+    {
+     "ar": "العيد الكبير",
+     "en": "Eid al-Adha"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Easter Bunny",
+     "ev": [
+      "Easter eggs",
+      "bunny"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-054",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🍬👰🐎",
+   "q": {
+    "ar": "أنهي مناسبة دي؟",
+    "en": "Which occasion is this?"
+   },
+   "a": {
+    "ar": "المولد النبوي",
+    "en": "The Mawlid"
+   },
+   "x": [
+    {
+     "ar": "عيد الأم",
+     "en": "Mother's Day"
+    },
+    {
+     "ar": "السبوع",
+     "en": "Sebou"
+    },
+    {
+     "ar": "شم النسيم",
+     "en": "Sham El-Nessim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عروسة المولد",
+     "ev": [
+      "المولد",
+      "عروسة المولد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-056",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شهر هجري بييجي قبل رمضان على طول؟",
+    "en": "Which Islamic month comes right before Ramadan?"
+   },
+   "a": {
+    "ar": "شعبان",
+    "en": "Shaban"
+   },
+   "x": [
+    {
+     "ar": "رجب",
+     "en": "Rajab"
+    },
+    {
+     "ar": "شوال",
+     "en": "Shawwal"
+    },
+    {
+     "ar": "محرم",
+     "en": "Muharram"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sha'ban",
+     "ev": [
+      "شعبان",
+      "next month Ramadan",
+      "eighth month"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-057",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "رمضان ممكن ييجي في عز الصيف أو في عز الشتا على مر السنين.",
+    "en": "Over the years Ramadan can fall in high summer or deep winter."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan",
+     "ev": [
+      "migrates throughout the seasons",
+      "ramadan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-058",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "صوتي عالي ومعروف في الأحياء.",
+     "en": "I have a loud voice the whole district knows."
+    },
+    {
+     "ar": "ليا حكاية بتتربط بعصر الخديوي إسماعيل.",
+     "en": "One tale links me to the time of Khedive Ismail."
+    },
+    {
+     "ar": "بشتغل وقت المغرب في شهر واحد.",
+     "en": "I work at sunset during one month."
+    },
+    {
+     "ar": "أول ما أضرب، الناس تفطر.",
+     "en": "When I fire, people break their fast."
+    }
+   ],
+   "a": {
+    "ar": "مدفع الإفطار",
+    "en": "The iftar cannon"
+   },
+   "x": [
+    {
+     "ar": "المسحراتي",
+     "en": "The mesaharaty"
+    },
+    {
+     "ar": "ساعة الجامعة",
+     "en": "The university clock"
+    },
+    {
+     "ar": "صفارة القطر",
+     "en": "The train whistle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مدفع الإفطار",
+     "ev": [
+      "مدفع الإفطار",
+      "الخديوي إسماعيل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-059",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "سفر الإندونيسيين بالملايين لبلادهم الأصلية قبل العيد اسمه إيه؟",
+    "en": "What is Indonesia's mass journey home before Eid called?"
+   },
+   "a": {
+    "ar": "موديك",
+    "en": "Mudik"
+   },
+   "x": [
+    {
+     "ar": "باتيك",
+     "en": "Batik"
+    },
+    {
+     "ar": "واينج",
+     "en": "Wayang"
+    },
+    {
+     "ar": "ساتاي",
+     "en": "Satay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mudik",
+     "ev": [
+      "mudik",
+      "before Eid al-Fitr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-060",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "شهر رمضان بيبقى 29 يوم أو كام؟",
+    "en": "Ramadan lasts 29 days or how many?"
+   },
+   "a": 30,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan",
+     "ev": [
+      "29 to 30 days",
+      "ramadan",
+      "lasts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-061",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المشروب الرمضاني اللي بنعمله من قرون شجرة بحر متوسط وطعمه مسكر، اسمه إيه؟",
+    "en": "Which sweet Ramadan drink is made from the pods of a Mediterranean tree?"
+   },
+   "a": {
+    "ar": "الخروب",
+    "en": "Carob"
+   },
+   "x": [
+    {
+     "ar": "التمر هندي",
+     "en": "Tamarind"
+    },
+    {
+     "ar": "السوبيا",
+     "en": "Sobia"
+    },
+    {
+     "ar": "الكركديه",
+     "en": "Karkadeh"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carob",
+     "ev": [
+      "Carob",
+      "seed pod",
+      "Mediterranean region"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-062",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الكركديه مشروب بيتقدم سخن بس.",
+    "en": "Karkadeh is only ever served hot."
+   },
+   "a": false,
+   "note": {
+    "ar": "بيتشرب سخن أو ساقع.",
+    "en": "It is served hot or cold."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hibiscus tea",
+     "ev": [
+      "served hot or cold",
+      "karkade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-1-063",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "فوازير «فطوطة» بتاعة سمير غانم اتعرضت في رمضان سنة كام؟",
+    "en": "In which year's Ramadan did Samir Ghanem's \"Fatouta\" riddles air?"
+   },
+   "a": 1982,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فطوطة",
+     "ev": [
+      "1982",
+      "فوازير",
+      "فطوطه",
+      "سمير"
+     ]
+    }
+   ]
+  }
+ ]
+}

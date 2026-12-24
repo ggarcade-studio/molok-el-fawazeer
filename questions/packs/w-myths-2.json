@@ -1,0 +1,1091 @@
+{
+ "pack": "w-myths-2",
+ "questions": [
+  {
+   "id": "w-myths-2-001",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، بوسيدون كان إله إيه؟",
+    "en": "In mythology, Poseidon was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "البحر",
+    "en": "The sea"
+   },
+   "x": [
+    {
+     "ar": "الرعد",
+     "en": "Thunder"
+    },
+    {
+     "ar": "السما",
+     "en": "The sky"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The sun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poseidon",
+     "ev": [
+      "The sea",
+      "poseidon",
+      "mythology",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-002",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "رع في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Ra in charge of?"
+   },
+   "a": {
+    "ar": "الشمس",
+    "en": "The sun"
+   },
+   "x": [
+    {
+     "ar": "القمر",
+     "en": "The moon"
+    },
+    {
+     "ar": "البحر",
+     "en": "The sea"
+    },
+    {
+     "ar": "السما",
+     "en": "The sky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ra",
+     "ev": [
+      "The sun",
+      "old"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-003",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، أفروديت كان إله إيه؟",
+    "en": "In mythology, Aphrodite was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "الحب",
+    "en": "Love"
+   },
+   "x": [
+    {
+     "ar": "توصيل رسايل الآلهة",
+     "en": "Carrying the gods' messages"
+    },
+    {
+     "ar": "الحرب",
+     "en": "War"
+    },
+    {
+     "ar": "الحكمة",
+     "en": "Wisdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aphrodite",
+     "ev": [
+      "Love",
+      "aphrodite",
+      "mythology",
+      "goddess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-004",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "ثور في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Thor in charge of?"
+   },
+   "a": {
+    "ar": "الرعد",
+    "en": "Thunder"
+   },
+   "x": [
+    {
+     "ar": "القمر",
+     "en": "The moon"
+    },
+    {
+     "ar": "البحر",
+     "en": "The sea"
+    },
+    {
+     "ar": "السما",
+     "en": "The sky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thor",
+     "ev": [
+      "Thunder",
+      "thor",
+      "old"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-005",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، هاديس كان إله إيه؟",
+    "en": "In mythology, Hades was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "العالم السفلي",
+    "en": "The underworld"
+   },
+   "x": [
+    {
+     "ar": "الحرب",
+     "en": "War"
+    },
+    {
+     "ar": "النار والحدادة",
+     "en": "Fire and the forge"
+    },
+    {
+     "ar": "الصيد",
+     "en": "Hunting"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hades",
+     "ev": [
+      "The underworld",
+      "hades",
+      "mythology",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-006",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "آريس في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Ares in charge of?"
+   },
+   "a": {
+    "ar": "الحرب",
+    "en": "War"
+   },
+   "x": [
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    },
+    {
+     "ar": "الحصاد والزرع",
+     "en": "The harvest"
+    },
+    {
+     "ar": "التحنيط",
+     "en": "Mummification"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ares",
+     "ev": [
+      "War",
+      "ares"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-007",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، أثينا كان إله إيه؟",
+    "en": "In mythology, Athena was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "الحكمة",
+    "en": "Wisdom"
+   },
+   "x": [
+    {
+     "ar": "النار والحدادة",
+     "en": "Fire and the forge"
+    },
+    {
+     "ar": "الصيد",
+     "en": "Hunting"
+    },
+    {
+     "ar": "الحب",
+     "en": "Love"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Athena",
+     "ev": [
+      "Wisdom",
+      "athena",
+      "goddess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-008",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "أنوبيس في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Anubis in charge of?"
+   },
+   "a": {
+    "ar": "التحنيط",
+    "en": "Mummification"
+   },
+   "x": [
+    {
+     "ar": "الحكمة",
+     "en": "Wisdom"
+    },
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    },
+    {
+     "ar": "الحصاد والزرع",
+     "en": "The harvest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anubis",
+     "ev": [
+      "Mummification",
+      "anubis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-009",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، ديونيسوس كان إله إيه؟",
+    "en": "In mythology, Dionysus was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "الخمر والاحتفالات",
+    "en": "Wine and parties"
+   },
+   "x": [
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    },
+    {
+     "ar": "الحرب",
+     "en": "War"
+    },
+    {
+     "ar": "الحكمة",
+     "en": "Wisdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dionysus",
+     "ev": [
+      "wine",
+      "dionysus",
+      "mythology",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-010",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "كيوبيد في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Cupid in charge of?"
+   },
+   "a": {
+    "ar": "الحب",
+    "en": "Love"
+   },
+   "x": [
+    {
+     "ar": "الحصاد والزرع",
+     "en": "The harvest"
+    },
+    {
+     "ar": "توصيل رسايل الآلهة",
+     "en": "Carrying the gods' messages"
+    },
+    {
+     "ar": "الحرب",
+     "en": "War"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cupid",
+     "ev": [
+      "Love",
+      "cupid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-011",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، خونسو كان إله إيه؟",
+    "en": "In mythology, Khonsu was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "القمر",
+    "en": "The moon"
+   },
+   "x": [
+    {
+     "ar": "البحر",
+     "en": "The sea"
+    },
+    {
+     "ar": "السما",
+     "en": "The sky"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The sun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khonsu",
+     "ev": [
+      "The moon",
+      "khonsu",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-012",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "أرتميس في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Artemis in charge of?"
+   },
+   "a": {
+    "ar": "الصيد",
+    "en": "Hunting"
+   },
+   "x": [
+    {
+     "ar": "النار والحدادة",
+     "en": "Fire and the forge"
+    },
+    {
+     "ar": "الحب",
+     "en": "Love"
+    },
+    {
+     "ar": "الخمر والاحتفالات",
+     "en": "Wine and parties"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Artemis",
+     "ev": [
+      "Hunting",
+      "artemis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-013",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، نوت كان إله إيه؟",
+    "en": "In mythology, Nut was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "السما",
+    "en": "The sky"
+   },
+   "x": [
+    {
+     "ar": "الرعد",
+     "en": "Thunder"
+    },
+    {
+     "ar": "القمر",
+     "en": "The moon"
+    },
+    {
+     "ar": "البحر",
+     "en": "The sea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nut (goddess)",
+     "ev": [
+      "The sky",
+      "nut",
+      "goddess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-014",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "ديميتر في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Demeter in charge of?"
+   },
+   "a": {
+    "ar": "الحصاد والزرع",
+    "en": "The harvest"
+   },
+   "x": [
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    },
+    {
+     "ar": "الحرب",
+     "en": "War"
+    },
+    {
+     "ar": "توصيل رسايل الآلهة",
+     "en": "Carrying the gods' messages"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Demeter",
+     "ev": [
+      "The harvest",
+      "demeter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-015",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، هيفايستوس كان إله إيه؟",
+    "en": "In mythology, Hephaestus was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "النار والحدادة",
+    "en": "Fire and the forge"
+   },
+   "x": [
+    {
+     "ar": "الحرب",
+     "en": "War"
+    },
+    {
+     "ar": "الصيد",
+     "en": "Hunting"
+    },
+    {
+     "ar": "الحب",
+     "en": "Love"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hephaestus",
+     "ev": [
+      "fire",
+      "hephaestus",
+      "mythology",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-016",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "سخمت في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Sekhmet in charge of?"
+   },
+   "a": {
+    "ar": "الحرب",
+    "en": "War"
+   },
+   "x": [
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    },
+    {
+     "ar": "الحصاد والزرع",
+     "en": "The harvest"
+    },
+    {
+     "ar": "الصيد",
+     "en": "Hunting"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sekhmet",
+     "ev": [
+      "War",
+      "sekhmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-017",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "في الأساطير، تحوت كان إله إيه؟",
+    "en": "In mythology, Thoth was the god or goddess of what?"
+   },
+   "a": {
+    "ar": "الحكمة",
+    "en": "Wisdom"
+   },
+   "x": [
+    {
+     "ar": "الحصاد والزرع",
+     "en": "The harvest"
+    },
+    {
+     "ar": "توصيل رسايل الآلهة",
+     "en": "Carrying the gods' messages"
+    },
+    {
+     "ar": "التحنيط",
+     "en": "Mummification"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thoth",
+     "ev": [
+      "Wisdom",
+      "thoth",
+      "god"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-018",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "god-of",
+   "q": {
+    "ar": "سيليني في الأساطير مسؤول عن إيه؟",
+    "en": "In the old myths, what was Selene in charge of?"
+   },
+   "a": {
+    "ar": "القمر",
+    "en": "The moon"
+   },
+   "x": [
+    {
+     "ar": "الرعد",
+     "en": "Thunder"
+    },
+    {
+     "ar": "البحر",
+     "en": "The sea"
+    },
+    {
+     "ar": "السما",
+     "en": "The sky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Selene",
+     "ev": [
+      "The moon",
+      "selene"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-019",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "هرقل من أساطير مين؟",
+    "en": "Heracles comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الإغريق",
+    "en": "Greeks"
+   },
+   "x": [
+    {
+     "ar": "الأيرلنديين",
+     "en": "Irish"
+    },
+    {
+     "ar": "العرب",
+     "en": "Arabs"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heracles",
+     "ev": [
+      "Greek",
+      "heracles",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-020",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "لوكي من أساطير مين؟",
+    "en": "Loki comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الفايكنج",
+    "en": "Norse people"
+   },
+   "x": [
+    {
+     "ar": "العرب",
+     "en": "Arabs"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    },
+    {
+     "ar": "المصريين القدماء",
+     "en": "Ancient Egyptians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Loki",
+     "ev": [
+      "Norse",
+      "loki",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-021",
+   "cat": "w-myths",
+   "d": 1,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "ميدوسا من أساطير مين؟",
+    "en": "Medusa comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الإغريق",
+    "en": "Greeks"
+   },
+   "x": [
+    {
+     "ar": "الأيرلنديين",
+     "en": "Irish"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    },
+    {
+     "ar": "المصريين القدماء",
+     "en": "Ancient Egyptians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Medusa",
+     "ev": [
+      "Greek",
+      "medusa",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-022",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "tf",
+   "set": "myth-people",
+   "q": {
+    "ar": "أودين من أساطير الفايكنج.",
+    "en": "Odin belongs to the mythology of the Norse people."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Odin",
+     "ev": [
+      "Norse",
+      "odin",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-023",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "حورس من أساطير مين؟",
+    "en": "Horus comes from whose mythology?"
+   },
+   "a": {
+    "ar": "المصريين القدماء",
+    "en": "Ancient Egyptians"
+   },
+   "x": [
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "Greeks"
+    },
+    {
+     "ar": "الهنود",
+     "en": "Indians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Horus",
+     "ev": [
+      "Egyptian",
+      "horus",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-024",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "فالهالا من أساطير مين؟",
+    "en": "Valhalla comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الفايكنج",
+    "en": "Norse people"
+   },
+   "x": [
+    {
+     "ar": "الأيرلنديين",
+     "en": "Irish"
+    },
+    {
+     "ar": "العرب",
+     "en": "Arabs"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valhalla",
+     "ev": [
+      "Norse",
+      "valhalla",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-025",
+   "cat": "w-myths",
+   "d": 2,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "جانيشا أبو راس فيل من أساطير مين؟",
+    "en": "Ganesha comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الهنود",
+    "en": "Indians"
+   },
+   "x": [
+    {
+     "ar": "الأيرلنديين",
+     "en": "Irish"
+    },
+    {
+     "ar": "العرب",
+     "en": "Arabs"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ganesha",
+     "ev": [
+      "Indian",
+      "ganesha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-026",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "tf",
+   "set": "myth-people",
+   "q": {
+    "ar": "قزم الليبريكون من أساطير الأزتك.",
+    "en": "The leprechaun belongs to the mythology of the Aztecs."
+   },
+   "a": false,
+   "note": {
+    "ar": "قزم الليبريكون من أساطير الأيرلنديين.",
+    "en": "The leprechaun belongs to the mythology of the Irish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leprechaun",
+     "ev": [
+      "Irish",
+      "leprechaun",
+      "mythology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-027",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "كيتسوني، التعلب السحري من أساطير مين؟",
+    "en": "The kitsune, a magic fox, comes from whose mythology?"
+   },
+   "a": {
+    "ar": "اليابانيين",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "الأيرلنديين",
+     "en": "Irish"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "Aztecs"
+    },
+    {
+     "ar": "المصريين القدماء",
+     "en": "Ancient Egyptians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kitsune",
+     "ev": [
+      "Japanese",
+      "kitsune",
+      "fox"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-myths-2-028",
+   "cat": "w-myths",
+   "d": 3,
+   "type": "mc",
+   "set": "myth-people",
+   "q": {
+    "ar": "كيتزالكواتل من أساطير مين؟",
+    "en": "Quetzalcoatl comes from whose mythology?"
+   },
+   "a": {
+    "ar": "الأزتك",
+    "en": "Aztecs"
+   },
+   "x": [
+    {
+     "ar": "المصريين القدماء",
+     "en": "Ancient Egyptians"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "Greeks"
+    },
+    {
+     "ar": "الهنود",
+     "en": "Indians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Quetzalcoatl",
+     "ev": [
+      "Aztec",
+      "quetzalcoatl",
+      "mythology"
+     ]
+    }
+   ]
+  }
+ ]
+}

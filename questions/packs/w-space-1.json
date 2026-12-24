@@ -1,0 +1,2164 @@
+{
+ "pack": "w-space-1",
+ "questions": [
+  {
+   "id": "w-space-1-001",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي كوكب بيلف وهو نايم تقريبًا على جنبه؟",
+    "en": "Which planet spins while lying almost on its side?"
+   },
+   "a": {
+    "ar": "أورانوس",
+    "en": "Uranus"
+   },
+   "x": [
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "south pole was pointed almost directly at the sun",
+      "unusual axis of rotation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-002",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«البقعة الحمرا العظيمة»، العاصفة العملاقة، موجودة على أنهي كوكب؟",
+    "en": "The Great Red Spot, a giant storm, is on which planet?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Red Spot",
+     "ev": [
+      "Jupiter",
+      "persistent elliptical high",
+      "pressure area"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-003",
+   "cat": "w-space",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "جملة أبولو 13 المشهورة: «هيوستن، عندنا ___».",
+    "en": "The famous Apollo 13 line: \"Houston, we have a ___.\""
+   },
+   "a": {
+    "ar": "مشكلة",
+    "en": "problem"
+   },
+   "x": [
+    {
+     "ar": "زيارة",
+     "en": "visitor"
+    },
+    {
+     "ar": "خطة",
+     "en": "plan"
+    },
+    {
+     "ar": "إشارة",
+     "en": "signal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Houston, we have a problem",
+     "ev": [
+      "problem",
+      "Apollo 13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-004",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول رحلة ناسا نزلت بني آدمين على القمر كان اسمها إيه؟",
+    "en": "What was the name of the NASA mission that first landed people on the Moon?"
+   },
+   "a": {
+    "ar": "أبولو 11",
+    "en": "Apollo 11"
+   },
+   "x": [
+    {
+     "ar": "أبولو 13",
+     "en": "Apollo 13"
+    },
+    {
+     "ar": "أبولو 8",
+     "en": "Apollo 8"
+    },
+    {
+     "ar": "جيميني 4",
+     "en": "Gemini 4"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apollo 11",
+     "ev": [
+      "Apollo 11",
+      "first landed human",
+      "on the moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-005",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين أول رائد فضاء عربي؟",
+    "en": "Who was the first Arab astronaut?"
+   },
+   "a": {
+    "ar": "الأمير سلطان بن سلمان",
+    "en": "Prince Sultan bin Salman"
+   },
+   "x": [
+    {
+     "ar": "محمد فارس",
+     "en": "Muhammed Faris"
+    },
+    {
+     "ar": "هزاع المنصوري",
+     "en": "Hazza Al Mansouri"
+    },
+    {
+     "ar": "سلطان النيادي",
+     "en": "Sultan Al Neyadi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sultan bin Salman Al Saud",
+     "ev": [
+      "Prince Sultan bin Salman",
+      "first member of a royal family to fly in space",
+      "the first arab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-006",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين أول إماراتي طلع الفضاء؟",
+    "en": "Who was the first Emirati in space?"
+   },
+   "a": {
+    "ar": "هزاع المنصوري",
+    "en": "Hazza Al Mansouri"
+   },
+   "x": [
+    {
+     "ar": "سلطان النيادي",
+     "en": "Sultan Al Neyadi"
+    },
+    {
+     "ar": "نورا المطروشي",
+     "en": "Nora Al Matrooshi"
+    },
+    {
+     "ar": "محمد الملا",
+     "en": "Mohammad Al Mulla"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hazza Al Mansouri",
+     "ev": [
+      "هزاع المنصوري",
+      "first person from the United Arab Emirates",
+      "in space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-007",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "محمد فارس، رائد الفضاء اللي طلع سنة 1987، كان من أنهي بلد؟",
+    "en": "Muhammed Faris, who flew to space in 1987, was from which country?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhammed Faris",
+     "ev": [
+      "Syrian military aviator",
+      "muhammad",
+      "faris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-008",
+   "cat": "w-space",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "سلطان النيادي أول عربي يعمل «سير في الفضاء» برا المحطة.",
+    "en": "Sultan Al Neyadi was the first Arab to do a spacewalk."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sultan Al Neyadi",
+     "ev": [
+      "became the first arab to undertake",
+      "spacewalk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-009",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المسبار الإماراتي اللي راح المريخ اسمه إيه؟",
+    "en": "What is the name of the UAE's probe to Mars?"
+   },
+   "a": {
+    "ar": "الأمل",
+    "en": "Hope"
+   },
+   "x": [
+    {
+     "ar": "الشروق",
+     "en": "Sunrise"
+    },
+    {
+     "ar": "الريان",
+     "en": "Al Rayyan"
+    },
+    {
+     "ar": "زايد",
+     "en": "Zayed"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emirates Mars Mission",
+     "ev": [
+      "Hope",
+      "probe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-010",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول قمر صناعي مصري للاتصالات والبث اتسمى إيه؟",
+    "en": "What was Egypt's first communications satellite called?"
+   },
+   "a": {
+    "ar": "نايل سات 101",
+    "en": "Nilesat 101"
+   },
+   "x": [
+    {
+     "ar": "عرب سات 1",
+     "en": "Arabsat 1A"
+    },
+    {
+     "ar": "إيجيبت سات 1",
+     "en": "EgyptSat 1"
+    },
+    {
+     "ar": "طيبة 1",
+     "en": "Tiba-1"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nilesat 101",
+     "ev": [
+      "Nilesat 101",
+      "Egyptian",
+      "satellite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-011",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "رواد الفضاء في المحطة ممكن يشوفوا شروق الشمس أكتر من مرة في اليوم الواحد.",
+    "en": "Astronauts on the space station can see the Sun rise more than once a day."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "International Space Station",
+     "ev": [
+      "sunrises",
+      "station"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-012",
+   "cat": "w-space",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "رواد الفضاء بيطولوا شوية وهما في الفضاء.",
+    "en": "Astronauts grow a little taller while in space."
+   },
+   "a": true,
+   "note": {
+    "ar": "العمود الفقري بيتمدد من غير الجاذبية.",
+    "en": "Without gravity pulling on it, the spine stretches."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Effect of spaceflight on the human body",
+     "ev": [
+      "skeleton fully extends in weightlessness",
+      "astronauts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-013",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "في محطة الفضاء، جزء كبير من مية الشرب بييجي منين؟",
+    "en": "On the space station, a large share of drinking water comes from where?"
+   },
+   "a": {
+    "ar": "تكرير البول",
+    "en": "Recycled urine"
+   },
+   "x": [
+    {
+     "ar": "تلج متخزن من القمر",
+     "en": "Ice stored from the Moon"
+    },
+    {
+     "ar": "مطر متجمع",
+     "en": "Collected rain"
+    },
+    {
+     "ar": "بخار من العوادم",
+     "en": "Steam from rocket exhaust"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ISS ECLSS",
+     "ev": [
+      "water recovery system",
+      "process water vapour",
+      "urine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-014",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أقرب نجم للأرض بعد الشمس اسمه إيه؟",
+    "en": "What is the closest star to Earth after the Sun?"
+   },
+   "a": {
+    "ar": "بروكسيما سنتوري",
+    "en": "Proxima Centauri"
+   },
+   "x": [
+    {
+     "ar": "سيريوس",
+     "en": "Sirius"
+    },
+    {
+     "ar": "النجم القطبي",
+     "en": "Polaris"
+    },
+    {
+     "ar": "فيجا",
+     "en": "Vega"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Proxima Centauri",
+     "ev": [
+      "Proxima Centauri",
+      "closest star to the Sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-015",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ألمع نجم في سما الليل اسمه إيه؟",
+    "en": "What is the brightest star in the night sky?"
+   },
+   "a": {
+    "ar": "الشعرى اليمانية (سيريوس)",
+    "en": "Sirius"
+   },
+   "x": [
+    {
+     "ar": "النجم القطبي",
+     "en": "Polaris"
+    },
+    {
+     "ar": "فيجا",
+     "en": "Vega"
+    },
+    {
+     "ar": "منكب الجوزاء",
+     "en": "Betelgeuse"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sirius",
+     "ev": [
+      "Sirius",
+      "brightest star in the night sky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-016",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "اسم النجم «Altair» جاي من العربي، من أنهي تعبير؟",
+    "en": "The star name Altair comes from an Arabic phrase meaning what?"
+   },
+   "a": {
+    "ar": "النسر الطائر",
+    "en": "The flying eagle"
+   },
+   "x": [
+    {
+     "ar": "الطير الأبيض",
+     "en": "The white bird"
+    },
+    {
+     "ar": "التاج العالي",
+     "en": "The high crown"
+    },
+    {
+     "ar": "النجم الساطع",
+     "en": "The shining star"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Altair",
+     "ev": [
+      "The flying eagle",
+      "abbreviation of the arabic",
+      "al nasr al ta ir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-017",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "اسم النجم «Vega» أصله عربي، وجاي من «النسر ___».",
+    "en": "The star name Vega comes from Arabic, from \"the ___ eagle\"."
+   },
+   "a": {
+    "ar": "الواقع",
+    "en": "falling"
+   },
+   "x": [
+    {
+     "ar": "الطائر",
+     "en": "flying"
+    },
+    {
+     "ar": "الأبيض",
+     "en": "white"
+    },
+    {
+     "ar": "الكبير",
+     "en": "great"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vega",
+     "ev": [
+      "loose transliteration of the arabic word",
+      "meaning falling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-018",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الفلكي المسلم اللي كتب «صور الكواكب الثابتة» ووصف فيه مجرة أندروميدا: مين؟",
+    "en": "Which astronomer wrote the Book of Fixed Stars, which describes the Andromeda galaxy?"
+   },
+   "a": {
+    "ar": "عبد الرحمن الصوفي",
+    "en": "Abd al-Rahman al-Sufi"
+   },
+   "x": [
+    {
+     "ar": "البيروني",
+     "en": "Al-Biruni"
+    },
+    {
+     "ar": "ابن الهيثم",
+     "en": "Ibn al-Haytham"
+    },
+    {
+     "ar": "البتاني",
+     "en": "Al-Battani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Book of Fixed Stars",
+     "ev": [
+      "astronomical text by",
+      "abd al rahman al sufi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-019",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مذنب هالي المشهور بيرجع يعدي جنب الأرض كل قد إيه تقريبًا؟",
+    "en": "Roughly how often does the famous Halley's Comet come back?"
+   },
+   "a": {
+    "ar": "كل 76 سنة",
+    "en": "Every 76 years"
+   },
+   "x": [
+    {
+     "ar": "كل 12 سنة",
+     "en": "Every 12 years"
+    },
+    {
+     "ar": "كل 33 سنة",
+     "en": "Every 33 years"
+    },
+    {
+     "ar": "كل 500 سنة",
+     "en": "Every 500 years"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Halley's Comet",
+     "ev": [
+      "Every 76 years",
+      "halley",
+      "comets"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-020",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لما صخرة من الفضاء تعدي الغلاف الجوي وتوصل للأرض فعلًا، اسمها إيه؟",
+    "en": "A space rock that survives the atmosphere and reaches the ground is called what?"
+   },
+   "a": {
+    "ar": "نيزك",
+    "en": "Meteorite"
+   },
+   "x": [
+    {
+     "ar": "مذنب",
+     "en": "Comet"
+    },
+    {
+     "ar": "كويكب",
+     "en": "Asteroid"
+    },
+    {
+     "ar": "شهاب",
+     "en": "Meteor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meteorite",
+     "ev": [
+      "Meteorite",
+      "survives impact with the ground"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-021",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "«النجم اللي بيقع» اللي بنتمنى لما نشوفه هو في الحقيقة نجم بيقع فعلًا.",
+    "en": "A \"shooting star\" is really a star falling."
+   },
+   "a": false,
+   "note": {
+    "ar": "ده شهاب: حتة صغيرة بتتحرق في الغلاف الجوي.",
+    "en": "It is a meteor: a small bit burning up in the atmosphere."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meteor",
+     "ev": [
+      "shooting star",
+      "falling",
+      "meteor",
+      "small"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-023",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين العالم اللي وجه تلسكوبه للسما سنة 1610 واكتشف أكبر أقمار المشتري؟",
+    "en": "Who pointed his telescope at the sky in 1610 and discovered Jupiter's four big moons?"
+   },
+   "a": {
+    "ar": "جاليليو",
+    "en": "Galileo"
+   },
+   "x": [
+    {
+     "ar": "كوبرنيكوس",
+     "en": "Copernicus"
+    },
+    {
+     "ar": "نيوتن",
+     "en": "Newton"
+    },
+    {
+     "ar": "كبلر",
+     "en": "Kepler"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Galilean moons",
+     "ev": [
+      "2 march 1610",
+      "galileo s discovery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-024",
+   "cat": "w-space",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "المسبار فوياجر 1 اتطلق سنة كام؟",
+    "en": "In which year was the Voyager 1 probe launched?"
+   },
+   "a": 1977,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Voyager 1",
+     "ev": [
+      "probe was launched on September 5 1977",
+      "voyager"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-026",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شركة SpaceX، صاحبة صواريخ فالكون، أسسها مين؟",
+    "en": "Who founded SpaceX, the maker of the Falcon rockets?"
+   },
+   "a": {
+    "ar": "إيلون ماسك",
+    "en": "Elon Musk"
+   },
+   "x": [
+    {
+     "ar": "جيف بيزوس",
+     "en": "Jeff Bezos"
+    },
+    {
+     "ar": "ريتشارد برانسون",
+     "en": "Richard Branson"
+    },
+    {
+     "ar": "بيل جيتس",
+     "en": "Bill Gates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SpaceX",
+     "ev": [
+      "founded in 2002 by Elon Musk",
+      "spacex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-027",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الصاروخ العملاق اللي ودى رواد أبولو للقمر كان اسمه إيه؟",
+    "en": "What was the giant rocket that sent the Apollo astronauts to the Moon?"
+   },
+   "a": {
+    "ar": "ساترن 5",
+    "en": "Saturn V"
+   },
+   "x": [
+    {
+     "ar": "فالكون 9",
+     "en": "Falcon 9"
+    },
+    {
+     "ar": "سويوز",
+     "en": "Soyuz"
+    },
+    {
+     "ar": "أطلس 5",
+     "en": "Atlas V"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saturn V",
+     "ev": [
+      "Saturn V",
+      "super heavy lift launch vehicle",
+      "apollo program"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-028",
+   "cat": "w-space",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اتكشفت بالحسابات الرياضية قبل ما حد يشوفني",
+     "en": "Mathematics predicted me before anyone saw me"
+    },
+    {
+     "ar": "رياحي من أعنف الرياح في المجموعة الشمسية",
+     "en": "My winds are among the fiercest in the Solar System"
+    },
+    {
+     "ar": "لوني أزرق واسمي على اسم إله البحر",
+     "en": "I am blue and named after a sea god"
+    },
+    {
+     "ar": "أنا أبعد كوكب عن الشمس",
+     "en": "I am the farthest planet from the Sun"
+    }
+   ],
+   "a": {
+    "ar": "نبتون",
+    "en": "Neptune"
+   },
+   "x": [
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    },
+    {
+     "ar": "بلوتو",
+     "en": "Pluto"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "eighth and farthest known planet",
+      "orbiting the sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-029",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش كوكب؟",
+    "en": "Which one is not a planet?"
+   },
+   "a": {
+    "ar": "الشمس",
+    "en": "The Sun"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    }
+   ],
+   "why": {
+    "ar": "الشمس نجم والباقيين كواكب",
+    "en": "The Sun is a star; the others are planets"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "sun is the star",
+      "located at the centre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-030",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي كوكب مختلف عن الباقيين؟",
+    "en": "Which planet is the odd one out?"
+   },
+   "a": {
+    "ar": "المريخ",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "why": {
+    "ar": "التلاتة كواكب عملاقة، والمريخ كوكب صخري صغير",
+    "en": "The other three are giant planets; Mars is a small rocky one"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giant planet",
+     "ev": [
+      "four giant planets",
+      "of the solar system"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "terrestrial planet",
+      "mars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-032",
+   "cat": "w-space",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي كوكب مالوش ولا قمر؟ مختلف عن الباقيين في دي.",
+    "en": "Three of these planets have moons. Which has none?"
+   },
+   "a": {
+    "ar": "الزهرة",
+    "en": "Venus"
+   },
+   "x": [
+    {
+     "ar": "الأرض",
+     "en": "Earth"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    }
+   ],
+   "why": {
+    "ar": "الزهرة مالهوش أقمار طبيعية",
+    "en": "Venus has no natural moon"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "venus has no",
+      "moons"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Moons of Mars",
+     "ev": [
+      "two natural satellite",
+      "of mars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-033",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث",
+    "en": "Put these space events in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "إطلاق سبوتنيك 1",
+     "en": "Sputnik 1 is launched",
+     "v": "1957"
+    },
+    {
+     "ar": "جاجارين يطلع الفضاء",
+     "en": "Gagarin flies to space",
+     "v": "1961"
+    },
+    {
+     "ar": "أول نزول على القمر",
+     "en": "First Moon landing",
+     "v": "1969"
+    },
+    {
+     "ar": "إطلاق تلسكوب هابل",
+     "en": "Hubble is launched",
+     "v": "1990"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sputnik 1",
+     "ev": [
+      "1957",
+      "sputnik",
+      "launch",
+      "space"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yuri Gagarin",
+     "ev": [
+      "1961",
+      "gagarin",
+      "yuri",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apollo 11",
+     "ev": [
+      "1969",
+      "moon",
+      "apollo",
+      "landing"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hubble Space Telescope",
+     "ev": [
+      "1990",
+      "hubble",
+      "telescope",
+      "launched"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-035",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌌🕳️🌽⏳",
+   "q": {
+    "ar": "ثقب أسود ودرة وزمن بيتمط: أنهي فيلم؟",
+    "en": "A black hole, cornfields and stretched time: which film?"
+   },
+   "a": {
+    "ar": "Interstellar",
+    "en": "Interstellar"
+   },
+   "x": [
+    {
+     "ar": "Gravity",
+     "en": "Gravity"
+    },
+    {
+     "ar": "The Martian",
+     "en": "The Martian"
+    },
+    {
+     "ar": "Ad Astra",
+     "en": "Ad Astra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Interstellar (film)",
+     "ev": [
+      "wormholes and black holes",
+      "interstellar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-036",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👩‍🚀🛰️💥🌍",
+   "q": {
+    "ar": "رائدة فضاء وحطام أقمار صناعية: أنهي فيلم؟",
+    "en": "An astronaut and flying satellite wreckage: which film?"
+   },
+   "a": {
+    "ar": "Gravity",
+    "en": "Gravity"
+   },
+   "x": [
+    {
+     "ar": "Passengers",
+     "en": "Passengers"
+    },
+    {
+     "ar": "Armageddon",
+     "en": "Armageddon"
+    },
+    {
+     "ar": "Moon",
+     "en": "Moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gravity (2013 film)",
+     "ev": [
+      "nasa s spacewalks",
+      "in gravity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-037",
+   "cat": "w-space",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "الطريق اللي القمر بيمشي فيه وهو بيلف حوالين كوكب اسمه ___.",
+    "en": "The path a moon or satellite follows around a planet is called its ___."
+   },
+   "a": {
+    "ar": "مدار",
+    "en": "orbit"
+   },
+   "x": [
+    {
+     "ar": "محور",
+     "en": "axis"
+    },
+    {
+     "ar": "أفق",
+     "en": "horizon"
+    },
+    {
+     "ar": "قطب",
+     "en": "pole"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orbit",
+     "ev": [
+      "orbit",
+      "curved trajectory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-038",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "القمر بياخد حوالي كام يوم عشان يلف لفة كاملة حوالين الأرض بالنسبة للنجوم؟",
+    "en": "About how many days does the Moon take to orbit Earth once?"
+   },
+   "a": 27,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orbit of the Moon",
+     "ev": [
+      "27",
+      "days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-039",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي قمر في المجموعة الشمسية فيه براكين نشطة أكتر من أي مكان تاني؟",
+    "en": "Which moon is the most volcanically active body in the Solar System?"
+   },
+   "a": {
+    "ar": "آيو",
+    "en": "Io"
+   },
+   "x": [
+    {
+     "ar": "أوروبا",
+     "en": "Europa"
+    },
+    {
+     "ar": "تيتان",
+     "en": "Titan"
+    },
+    {
+     "ar": "القمر بتاعنا",
+     "en": "Our Moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Io (moon)",
+     "ev": [
+      "Io",
+      "most volcanically active"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-040",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي كوكب لو قعدت عليه، الشمس هتطلع من الغرب وتغيب في الشرق؟",
+    "en": "On which planet would the Sun rise in the west?"
+   },
+   "a": {
+    "ar": "الزهرة",
+    "en": "Venus"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "observer on the surface of venus",
+      "the sun would rise in"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-041",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الوش التاني من القمر، اللي ما بنشوفوش من الأرض، ضلمة على طول.",
+    "en": "The far side of the Moon is always dark."
+   },
+   "a": false,
+   "note": {
+    "ar": "هو بيوصله نور الشمس زي الوش اللي بنشوفه.",
+    "en": "It gets sunlight just like the side we see."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Far side of the Moon",
+     "ev": [
+      "common misconception",
+      "dark side of the moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-042",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الأرض بتاخد حوالي كام ساعة عشان تلف لفة كاملة حوالين نفسها؟",
+    "en": "About how many hours does Earth take to spin once?"
+   },
+   "a": 24,
+   "unit": {
+    "ar": "ساعة",
+    "en": "hours"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Earth's rotation",
+     "ev": [
+      "24",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-043",
+   "cat": "w-space",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا من صنع الإنسان وبلف حوالين الأرض",
+     "en": "I am man-made and I circle Earth"
+    },
+    {
+     "ar": "أول حتة مني اتطلقت سنة 1998",
+     "en": "My first piece was launched in 1998"
+    },
+    {
+     "ar": "بنتني وكالات فضاء من أمريكا وروسيا وأوروبا واليابان وكندا",
+     "en": "American, Russian, European, Japanese and Canadian agencies built me"
+    },
+    {
+     "ar": "رواد الفضاء ساكنين جوايا",
+     "en": "Astronauts live inside me"
+    }
+   ],
+   "a": {
+    "ar": "محطة الفضاء الدولية",
+    "en": "International Space Station"
+   },
+   "x": [
+    {
+     "ar": "تلسكوب هابل",
+     "en": "Hubble Telescope"
+    },
+    {
+     "ar": "محطة مير",
+     "en": "Mir station"
+    },
+    {
+     "ar": "تلسكوب جيمس ويب",
+     "en": "James Webb Telescope"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "International Space Station",
+     "ev": [
+      "International Space Station",
+      "november 1998",
+      "modules in the russian segment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-044",
+   "cat": "w-space",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "بقالي مليارات السنين بلف حوالين كوكب واحد",
+     "en": "I have circled one planet for billions of years"
+    },
+    {
+     "ar": "أنا السبب الأساسي في المد والجزر",
+     "en": "I am the main cause of the tides"
+    },
+    {
+     "ar": "على وشي حفر كتير",
+     "en": "My face is covered in craters"
+    },
+    {
+     "ar": "اتناشر بني آدم مشيوا عليا",
+     "en": "Twelve humans have walked on me"
+    }
+   ],
+   "a": {
+    "ar": "القمر",
+    "en": "The Moon"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "تيتان",
+     "en": "Titan"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moon",
+     "ev": [
+      "The Moon",
+      "tidal forces",
+      "ocean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-045",
+   "cat": "w-space",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "كوكب الزهرة اتسمى بالإنجليزي على اسم إلهة ___ عند الرومان.",
+    "en": "Venus is named after the Roman goddess of ___."
+   },
+   "a": {
+    "ar": "الحب",
+    "en": "love"
+   },
+   "x": [
+    {
+     "ar": "الحرب",
+     "en": "war"
+    },
+    {
+     "ar": "الصيد",
+     "en": "hunting"
+    },
+    {
+     "ar": "الحكمة",
+     "en": "wisdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "goddess of love",
+      "venus",
+      "roman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-046",
+   "cat": "w-space",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "مجموعة النجوم اللي بتعمل شكل في السما اسمها «___».",
+    "en": "A group of stars that forms a pattern in the sky is called a ___."
+   },
+   "a": {
+    "ar": "كوكبة",
+    "en": "constellation"
+   },
+   "x": [
+    {
+     "ar": "مجرة",
+     "en": "galaxy"
+    },
+    {
+     "ar": "سديم",
+     "en": "nebula"
+    },
+    {
+     "ar": "مدار",
+     "en": "orbit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Constellation",
+     "ev": [
+      "constellation",
+      "area on the celestial sphere"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-047",
+   "cat": "w-space",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "المنطقة المليانة صخور بين المريخ والمشتري اسمها «حزام ___».",
+    "en": "The rocky region between Mars and Jupiter is called the ___ belt."
+   },
+   "a": {
+    "ar": "الكويكبات",
+    "en": "asteroid"
+   },
+   "x": [
+    {
+     "ar": "المذنبات",
+     "en": "comet"
+    },
+    {
+     "ar": "الشهب",
+     "en": "meteor"
+    },
+    {
+     "ar": "النجوم",
+     "en": "star"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asteroid belt",
+     "ev": [
+      "asteroid",
+      "region between the orbits of Mars and Jupiter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-048",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول رائدة فضاء سعودية، طلعت سنة 2023: مين؟",
+    "en": "Who was the first Saudi woman astronaut, flying in 2023?"
+   },
+   "a": {
+    "ar": "ريانة برناوي",
+    "en": "Rayyanah Barnawi"
+   },
+   "x": [
+    {
+     "ar": "نورا المطروشي",
+     "en": "Nora Al Matrooshi"
+    },
+    {
+     "ar": "مشاعل الشميمري",
+     "en": "Mishaal Ashemimry"
+    },
+    {
+     "ar": "سارة صبري",
+     "en": "Sara Sabry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rayyanah Barnawi",
+     "ev": [
+      "saudi astronaut born",
+      "rayyanah barnawi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-049",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين أول إنسان عمل «سير في الفضاء» وخرج برا مركبته؟",
+    "en": "Who was the first person to walk in space, outside the spacecraft?"
+   },
+   "a": {
+    "ar": "أليكسي ليونوف",
+    "en": "Alexei Leonov"
+   },
+   "x": [
+    {
+     "ar": "يوري جاجارين",
+     "en": "Yuri Gagarin"
+    },
+    {
+     "ar": "إد وايت",
+     "en": "Ed White"
+    },
+    {
+     "ar": "نيل أرمسترونج",
+     "en": "Neil Armstrong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alexei Leonov",
+     "ev": [
+      "Leonov",
+      "extravehicular activity",
+      "18 March 1965"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-050",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الروبوت اللي ناسا نزلته المريخ سنة 2012 ولسه مشهور باسم «الفضول»: اسمه إيه؟",
+    "en": "NASA's rover that landed on Mars in 2012 is called what?"
+   },
+   "a": {
+    "ar": "كيوريوسيتي",
+    "en": "Curiosity"
+   },
+   "x": [
+    {
+     "ar": "سبيريت",
+     "en": "Spirit"
+    },
+    {
+     "ar": "أوبورتيونيتي",
+     "en": "Opportunity"
+    },
+    {
+     "ar": "سوجورنر",
+     "en": "Sojourner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "Curiosity",
+      "rover exploring Mars since 2012"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-051",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الطيارة المروحية الصغيرة اللي طارت في سما المريخ سنة 2021 اسمها إيه؟",
+    "en": "What was the little helicopter that flew on Mars in 2021?"
+   },
+   "a": {
+    "ar": "إنجنيويتي",
+    "en": "Ingenuity"
+   },
+   "x": [
+    {
+     "ar": "برسفيرنس",
+     "en": "Perseverance"
+    },
+    {
+     "ar": "دراجون",
+     "en": "Dragon"
+    },
+    {
+     "ar": "فيلاي",
+     "en": "Philae"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ingenuity (helicopter)",
+     "ev": [
+      "Ingenuity",
+      "helicopter that operated on Mars from 2021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-052",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "⭐⚔️🌌",
+   "q": {
+    "ar": "سلسلة الأفلام اللي الإيموجي دي بتقولها إيه؟",
+    "en": "Which film saga do these emoji spell?"
+   },
+   "a": {
+    "ar": "Star Wars",
+    "en": "Star Wars"
+   },
+   "x": [
+    {
+     "ar": "Star Trek",
+     "en": "Star Trek"
+    },
+    {
+     "ar": "Guardians of the Galaxy",
+     "en": "Guardians of the Galaxy"
+    },
+    {
+     "ar": "Dune",
+     "en": "Dune"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Star Wars",
+     "ev": [
+      "Star Wars",
+      "american media franchise",
+      "the space opera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-054",
+   "cat": "w-space",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "السنة على عطارد طولها كام يوم من أيام الأرض تقريبًا؟",
+    "en": "About how many Earth days long is a year on Mercury?"
+   },
+   "a": 88,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mercury (planet)",
+     "ev": [
+      "88",
+      "Earth days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-055",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "حلقات زحل معمولة أساسًا من إيه؟",
+    "en": "What are Saturn's rings mostly made of?"
+   },
+   "a": {
+    "ar": "تلج",
+    "en": "Ice"
+   },
+   "x": [
+    {
+     "ar": "غاز",
+     "en": "Gas"
+    },
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "دخان",
+     "en": "Smoke"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rings of Saturn",
+     "ev": [
+      "water ice",
+      "rings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-056",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«السنة الضوئية» وحدة بنقيس بيها إيه؟",
+    "en": "A light-year is a unit that measures what?"
+   },
+   "a": {
+    "ar": "المسافة",
+    "en": "Distance"
+   },
+   "x": [
+    {
+     "ar": "الوقت",
+     "en": "Time"
+    },
+    {
+     "ar": "السرعة",
+     "en": "Speed"
+    },
+    {
+     "ar": "شدة النور",
+     "en": "Brightness"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Light-year",
+     "ev": [
+      "Distance",
+      "unit of length"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-057",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "تلسكوب جيمس ويب بيرصد الكون أساسًا بأنهي نوع من الأشعة؟",
+    "en": "The James Webb Space Telescope mainly observes in which kind of light?"
+   },
+   "a": {
+    "ar": "تحت الحمرا",
+    "en": "Infrared"
+   },
+   "x": [
+    {
+     "ar": "السينية",
+     "en": "X-rays"
+    },
+    {
+     "ar": "فوق البنفسجية",
+     "en": "Ultraviolet"
+    },
+    {
+     "ar": "جاما",
+     "en": "Gamma rays"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "James Webb Space Telescope",
+     "ev": [
+      "infrared astronomy",
+      "james",
+      "webb",
+      "space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-058",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ناسا سمّت برنامجها للرجوع للقمر على اسم أخت أبولو في الأساطير، إيه هو؟",
+    "en": "NASA's programme to return to the Moon is named after Apollo's twin sister. What is it?"
+   },
+   "a": {
+    "ar": "أرتميس",
+    "en": "Artemis"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athena"
+    },
+    {
+     "ar": "هيرا",
+     "en": "Hera"
+    },
+    {
+     "ar": "أفروديت",
+     "en": "Aphrodite"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Artemis program",
+     "ev": [
+      "Artemis",
+      "twin sister",
+      "Apollo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-059",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رائد الفضاء الصيني بيتقال عليه كمان إيه؟",
+    "en": "A Chinese astronaut is also often called what?"
+   },
+   "a": {
+    "ar": "تايكونوت",
+    "en": "Taikonaut"
+   },
+   "x": [
+    {
+     "ar": "كوزمونوت",
+     "en": "Cosmonaut"
+    },
+    {
+     "ar": "أكوانوت",
+     "en": "Aquanaut"
+    },
+    {
+     "ar": "أرجونوت",
+     "en": "Argonaut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Astronaut",
+     "ev": [
+      "taikonaut",
+      "China"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-060",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الأضواء الملونة اللي بتظهر في سما القطبين اسمها إيه؟",
+    "en": "What are the coloured lights seen in the sky near the poles called?"
+   },
+   "a": {
+    "ar": "الشفق القطبي",
+    "en": "Aurora"
+   },
+   "x": [
+    {
+     "ar": "قوس قزح",
+     "en": "Rainbow"
+    },
+    {
+     "ar": "السراب",
+     "en": "Mirage"
+    },
+    {
+     "ar": "الهالة",
+     "en": "Halo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aurora",
+     "ev": [
+      "Aurora",
+      "polar",
+      "lights",
+      "sky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-061",
+   "cat": "w-space",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "السما على القمر بتبان سودا حتى في عز النهار.",
+    "en": "On the Moon the sky looks black even in daytime."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Extraterrestrial sky",
+     "ev": [
+      "Moon",
+      "sky is black"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-1-062",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "☄️🛢️👨‍🚀🌍",
+   "q": {
+    "ar": "حفارين بترول بينقذوا الأرض: أنهي فيلم؟",
+    "en": "Oil drillers save the Earth: which film?"
+   },
+   "a": {
+    "ar": "Armageddon",
+    "en": "Armageddon"
+   },
+   "x": [
+    {
+     "ar": "Deep Impact",
+     "en": "Deep Impact"
+    },
+    {
+     "ar": "Gravity",
+     "en": "Gravity"
+    },
+    {
+     "ar": "Sunshine",
+     "en": "Sunshine"
+    }
+   ],
+   "note": {
+    "ar": "حفارين بترول بيطلعوا الفضاء يوقفوا كويكب.",
+    "en": "Oil drillers go to space to stop an asteroid."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Armageddon (1998 film)",
+     "ev": [
+      "Armageddon",
+      "asteroid",
+      "drill"
+     ]
+    }
+   ]
+  }
+ ]
+}
