@@ -155,9 +155,10 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
         <h2 className={`display molok:text-red classic:text-mango ${big ? "text-5xl" : "text-3xl"}`}>{t.standingsTitle}</h2>
         <p className="text-sm molok:font-bold classic:font-semibold molok:text-ink-2 classic:opacity-75">{fill(t.afterRound, { n: view.round + 1 })}</p>
         {isHalfTime(view.round, view.rounds) && (
-          <p className="ribbon tag tag-mango classic:text-base" role="status" data-half-time>
-            ☕ {t.halfTime}
-          </p>
+          <div className="flex flex-col items-center gap-2" role="status" data-half-time>
+            <p className="ribbon tag tag-mango classic:text-base">☕ {t.halfTime}</p>
+            <p className="max-w-xs text-center text-sm font-bold molok:text-ink">{t.halfTimeNote}</p>
+          </div>
         )}
         <div className="w-full max-w-xl">
           <Standings rows={standings.teams ?? standings.players} highlight={view.you} compact={!big} />

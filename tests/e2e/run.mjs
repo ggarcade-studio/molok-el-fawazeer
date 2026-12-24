@@ -639,7 +639,7 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   // A long game says that the help tools come more than once, on every phone it is chosen on.
   equal(await host.locator("[data-help-sets]").count(), 0, "no such note for 40 questions");
   await host.getByRole("radio", { name: "100 questions" }).click();
-  await host.locator("[data-help-sets]").getByText("3 times").waitFor();
+  await host.locator("[data-help-sets]").getByText("times 3").waitFor();
   await guest.locator("[data-summary]").getByText("100 questions").waitFor();
   await host.getByRole("switch", { name: "Mixed round" }).click();
   await host.locator('[role=switch][aria-label="Mixed round"][aria-checked=false]').waitFor();
