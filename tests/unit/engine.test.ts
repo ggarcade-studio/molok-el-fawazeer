@@ -21,6 +21,7 @@ import {
   solve,
   specialRounds,
   stage,
+  startSpot,
   stockOf,
   validAnswer,
   WHO_POINTS,
@@ -471,6 +472,21 @@ describe("flags", () => {
     const flag = present(stage({ ...one("pic"), kind: "flag" }), { key: "k", mode: "all", showOptions: true, img: "/api/img/x" });
     const photo = present(stage({ ...one("pic"), kind: "singer" }), { key: "k", mode: "all", showOptions: true, img: "/api/img/x" });
     expect([flag.whole, photo.whole]).toEqual([true, false]);
+  });
+});
+
+describe("where a photo starts zoomed in", () => {
+  it("is one of the photo's own spots, and not always the same one", () => {
+    const q: Question = { ...one("pic"), spots: [[20, 30], [70, 40], [50, 60]] };
+    const seen = new Set(Array.from({ length: 200 }, () => `${startSpot(q).x},${startSpot(q).y}`.split(",")[0]));
+    expect([...seen].sort()).toEqual(["20", "50", "70"]);
+  });
+
+  it("is somewhere near the middle when the photo was never measured", () => {
+    for (let i = 0; i < 200; i++) {
+      const { x, y } = startSpot(one("pic"));
+      expect(x >= 30 && x <= 70 && y >= 25 && y <= 60, `${x},${y}`).toBe(true);
+    }
   });
 });
 

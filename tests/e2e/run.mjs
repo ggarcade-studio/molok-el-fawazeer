@@ -755,7 +755,19 @@ for (const type of ["num", "order", "who", "pic", "emoji", "odd", "fill", "tf", 
       const img = host.locator(".pic img");
       await img.waitFor();
       await until(() => img.evaluate((el) => el.complete && el.naturalWidth > 0), "the photo to load");
-      assert(/fx-(zoom|blur)/.test(await img.getAttribute("class")), "the photo starts zoomed or blurred");
+      assert(/fx-zoom/.test(await img.getAttribute("class")), "the photo starts zoomed in");
+      const start = await img.evaluate((el, spot) => {
+        const box = el.getBoundingClientRect();
+        const frame = el.parentElement.getBoundingClientRect();
+        const cover = Math.max(el.offsetWidth / el.naturalWidth, el.offsetHeight / el.naturalHeight);
+        const across = (side, photo, at, anchor) => ((side - photo * cover) * anchor + (at / 100) * photo * cover) / side;
+        const x = box.left + box.width * across(el.offsetWidth, el.naturalWidth, spot.x, 0.5) - frame.left;
+        const y = box.top + box.height * across(el.offsetHeight, el.naturalHeight, spot.y, 0.22) - frame.top;
+        return { zoom: box.width / frame.width, x: x / frame.width, y: y / frame.height, filter: getComputedStyle(el).filter };
+      }, q.spot);
+      assert(start.zoom > 3, `it starts well zoomed in (${start.zoom.toFixed(1)}×)`);
+      assert(start.x > 0 && start.x < 1 && start.y > 0 && start.y < 1, `its spot is in view (${start.x.toFixed(2)}, ${start.y.toFixed(2)})`);
+      equal(start.filter, "none", "and is never blurred");
     }
     if (type === "who") {
       equal(await host.locator(".clue:not(.clue-wait)").count(), 1, "clues showing at the start");

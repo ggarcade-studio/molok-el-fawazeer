@@ -21,6 +21,7 @@
     "questions:review": "node scripts/review-pack.mjs",
     "questions:stats": "node scripts/question-stats.mjs",
     "photos:fetch": "node scripts/fetch-photos.mjs",
+    "photos:spots": "node scripts/photo-spots.mjs",
     "claude:build": "node claude/build.mjs",
     "claude:dev": "node claude/dev/server.mjs",
     "claude:test": "node claude/test.mjs",

@@ -179,7 +179,12 @@ describe("keeping secrets", () => {
       expect(sent).not.toContain("secret-name");
       const { question } = peek(r.code)!;
       if (type === "num") expect(sent).not.toContain(String(question.a));
-      if (type === "pic") expect(view.q!.img).toMatch(/^\/api\/img\/[\w-]{10,}$/);
+      if (type === "pic") {
+        expect(view.q!.img).toMatch(/^\/api\/img\/[\w-]{10,}$/);
+        // Every phone starts zoomed in on the same spot of the photo.
+        expect(view.q!.spot).toEqual({ x: expect.any(Number), y: expect.any(Number) });
+        expect(r.host.view.q!.spot).toEqual(view.q!.spot);
+      }
       // Other players' answers stay private too.
       r.host.send("answer", { answer: truth(r.code) });
       expect(r.seats[1].view.players.find((p) => p.id === r.host.pid)).toMatchObject({ answered: true, answer: null, correct: null, delta: 0 });

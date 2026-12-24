@@ -16,6 +16,7 @@ import {
   showRound,
   specialRounds,
   stage,
+  startSpot,
   stockOf,
   streakBonus,
   validAnswer,
@@ -131,7 +132,7 @@ export interface Live {
   pausedLeft: number;
   gone: number[];
   img: string | null;
-  fx: "zoom" | "blur" | null;
+  spot: { x: number; y: number } | null;
   /** A tie-break: only these players answer. */
   tiebreak: string[] | null;
   /** A show-round prompt: the player who judges it (and does not buzz on it). */
@@ -401,9 +402,9 @@ export function viewFor(room: Room, pid: string): RoomView {
     const showOptions = live.mode === "buzz" ? live.buzzBy === pid || teammate : type === "who" ? Boolean(me?.lockedAt) : true;
     // A 50:50 takes options off this player's phone only (and the team's, for the one answering for it).
     const cut = (teammate ? buzzer?.cut : me?.cut) ?? [];
-    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: [...live.gone, ...cut], clue: live.clue, img: live.img, fx: live.fx, wager: live.wager });
+    q = present(live.s, { key: live.key, mode: live.mode, showOptions, gone: [...live.gone, ...cut], clue: live.clue, img: live.img, spot: live.spot, wager: live.wager });
   } else if (revealed) {
-    q = present(live.s, { key: live.key, mode: live.mode, showOptions: true, gone: live.gone, clue: 99, img: live.img, fx: null, wager: live.wager });
+    q = present(live.s, { key: live.key, mode: live.mode, showOptions: true, gone: live.gone, clue: 99, img: live.img, spot: null, wager: live.wager });
   }
 
   return {
@@ -792,7 +793,7 @@ function askQuestion(room: Room, wager: boolean, tiebreak: string[] | null = nul
     pausedLeft: 0,
     gone: [],
     img: key ? `/api/img/${key}` : null,
-    fx: key ? (Math.random() < 0.5 ? "zoom" : "blur") : null,
+    spot: key ? startSpot(q) : null,
     tiebreak,
     judge: q.type === "say" ? judgeFor(room) : null,
     openAt,
