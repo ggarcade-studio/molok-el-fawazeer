@@ -507,12 +507,12 @@
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة نوتيلا أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Nutella come from?"
+    "ar": "ماركة سبوتيفاي أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Spotify come from?"
    },
    "a": {
-    "ar": "إيطاليا",
-    "en": "Italy"
+    "ar": "السويد",
+    "en": "Sweden"
    },
    "x": [
     {
@@ -520,40 +520,14 @@
      "en": "Finland"
     },
     {
-     "ar": "النمسا",
-     "en": "Austria"
-    },
-    {
      "ar": "فرنسا",
      "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
     }
    ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Nutella",
-     "ev": [
-      "Italy",
-      "nutella"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-brands-1-016",
-   "cat": "w-brands",
-   "d": 2,
-   "type": "tf",
-   "set": "brand-country",
-   "q": {
-    "ar": "ماركة سبوتيفاي أصلها من فنلندا.",
-    "en": "The brand Spotify comes from Finland."
-   },
-   "a": false,
-   "note": {
-    "ar": "ماركة سبوتيفاي أصلها من السويد.",
-    "en": "The brand Spotify comes from Sweden."
-   },
    "src": [
     {
      "wiki": "en",
@@ -566,33 +540,20 @@
    ]
   },
   {
-   "id": "w-brands-1-017",
+   "id": "w-brands-1-016",
    "cat": "w-brands",
    "d": 2,
-   "type": "mc",
+   "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة ريد بول أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Red Bull come from?"
+    "ar": "ماركة ريد بول أصلها من التشيك.",
+    "en": "The brand Red Bull comes from the Czech Republic."
    },
-   "a": {
-    "ar": "النمسا",
-    "en": "Austria"
+   "a": false,
+   "note": {
+    "ar": "ماركة ريد بول أصلها من النمسا.",
+    "en": "The brand Red Bull comes from Austria."
    },
-   "x": [
-    {
-     "ar": "التشيك",
-     "en": "Czech Republic"
-    },
-    {
-     "ar": "إيطاليا",
-     "en": "Italy"
-    },
-    {
-     "ar": "إسبانيا",
-     "en": "Spain"
-    }
-   ],
    "src": [
     {
      "wiki": "en",
@@ -606,14 +567,14 @@
    ]
   },
   {
-   "id": "w-brands-1-018",
+   "id": "w-brands-1-017",
    "cat": "w-brands",
    "d": 2,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة لوريال بتاعة أنهي بلد أصلًا؟",
-    "en": "L'Oréal is originally a brand from where?"
+    "ar": "ماركة لوريال أصلها من أنهي بلد؟",
+    "en": "Which country does the brand L'Oréal come from?"
    },
    "a": {
     "ar": "فرنسا",
@@ -645,14 +606,14 @@
    ]
   },
   {
-   "id": "w-brands-1-019",
+   "id": "w-brands-1-018",
    "cat": "w-brands",
    "d": 2,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة كارفور أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Carrefour come from?"
+    "ar": "شركة كارفور بتاعة أنهي بلد أصلًا؟",
+    "en": "Carrefour is originally a brand from where?"
    },
    "a": {
     "ar": "فرنسا",
@@ -684,16 +645,33 @@
    ]
   },
   {
-   "id": "w-brands-1-020",
+   "id": "w-brands-1-019",
    "cat": "w-brands",
    "d": 2,
-   "type": "tf",
+   "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة برادا أصلها من إيطاليا.",
-    "en": "The brand Prada comes from Italy."
+    "ar": "ماركة برادا أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Prada come from?"
    },
-   "a": true,
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
    "src": [
     {
      "wiki": "en",
@@ -706,33 +684,16 @@
    ]
   },
   {
-   "id": "w-brands-1-021",
+   "id": "w-brands-1-020",
    "cat": "w-brands",
    "d": 2,
-   "type": "mc",
+   "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة بيربري أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Burberry come from?"
+    "ar": "ماركة بيربري أصلها من بريطانيا.",
+    "en": "The brand Burberry comes from the United Kingdom."
    },
-   "a": {
-    "ar": "بريطانيا",
-    "en": "United Kingdom"
-   },
-   "x": [
-    {
-     "ar": "التشيك",
-     "en": "Czech Republic"
-    },
-    {
-     "ar": "إيطاليا",
-     "en": "Italy"
-    },
-    {
-     "ar": "إسبانيا",
-     "en": "Spain"
-    }
-   ],
+   "a": true,
    "src": [
     {
      "wiki": "en",
@@ -745,14 +706,14 @@
    ]
   },
   {
-   "id": "w-brands-1-022",
+   "id": "w-brands-1-021",
    "cat": "w-brands",
    "d": 2,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة ديكاتلون بتاعة أنهي بلد أصلًا؟",
-    "en": "Decathlon is originally a brand from where?"
+    "ar": "ماركة ديكاتلون أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Decathlon come from?"
    },
    "a": {
     "ar": "فرنسا",
@@ -784,14 +745,14 @@
    ]
   },
   {
-   "id": "w-brands-1-023",
+   "id": "w-brands-1-022",
    "cat": "w-brands",
    "d": 2,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة يونيكلو أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Uniqlo come from?"
+    "ar": "شركة يونيكلو بتاعة أنهي بلد أصلًا؟",
+    "en": "Uniqlo is originally a brand from where?"
    },
    "a": {
     "ar": "اليابان",
@@ -817,7 +778,47 @@
      "title": "Uniqlo",
      "ev": [
       "Japan",
-      "uniqlo"
+      "uniqlo",
+      "originated"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-1-023",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-country",
+   "q": {
+    "ar": "ماركة لينوفو أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Lenovo come from?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lenovo",
+     "ev": [
+      "China",
+      "lenovo"
      ]
     }
    ]
@@ -829,54 +830,14 @@
    "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة لينوفو أصلها من كندا.",
-    "en": "The brand Lenovo comes from Canada."
+    "ar": "ماركة بيك (بتاعة الأقلام) أصلها من فنلندا.",
+    "en": "The brand Bic (the pen maker) comes from Finland."
    },
    "a": false,
    "note": {
-    "ar": "ماركة لينوفو أصلها من الصين.",
-    "en": "The brand Lenovo comes from China."
+    "ar": "ماركة بيك (بتاعة الأقلام) أصلها من فرنسا.",
+    "en": "The brand Bic (the pen maker) comes from France."
    },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Lenovo",
-     "ev": [
-      "China",
-      "lenovo",
-      "canada"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-brands-1-025",
-   "cat": "w-brands",
-   "d": 2,
-   "type": "mc",
-   "set": "brand-country",
-   "q": {
-    "ar": "ماركة بيك (بتاعة الأقلام) أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Bic (the pen maker) come from?"
-   },
-   "a": {
-    "ar": "فرنسا",
-    "en": "France"
-   },
-   "x": [
-    {
-     "ar": "فنلندا",
-     "en": "Finland"
-    },
-    {
-     "ar": "النمسا",
-     "en": "Austria"
-    },
-    {
-     "ar": "بلجيكا",
-     "en": "Belgium"
-    }
-   ],
    "src": [
     {
      "wiki": "en",
@@ -890,14 +851,14 @@
    ]
   },
   {
-   "id": "w-brands-1-026",
+   "id": "w-brands-1-025",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة إيسر بتاعة أنهي بلد أصلًا؟",
-    "en": "Acer is originally a brand from where?"
+    "ar": "ماركة إيسر أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Acer come from?"
    },
    "a": {
     "ar": "تايوان",
@@ -929,14 +890,14 @@
    ]
   },
   {
-   "id": "w-brands-1-027",
+   "id": "w-brands-1-026",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة إتش تي سي أصلها من أنهي بلد؟",
-    "en": "Which country does the brand HTC come from?"
+    "ar": "شركة إتش تي سي بتاعة أنهي بلد أصلًا؟",
+    "en": "HTC is originally a brand from where?"
    },
    "a": {
     "ar": "تايوان",
@@ -962,22 +923,40 @@
      "title": "HTC",
      "ev": [
       "Taiwan",
-      "htc"
+      "htc",
+      "original"
      ]
     }
    ]
   },
   {
-   "id": "w-brands-1-028",
+   "id": "w-brands-1-027",
    "cat": "w-brands",
    "d": 3,
-   "type": "tf",
+   "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة سواروفسكي أصلها من النمسا.",
-    "en": "The brand Swarovski comes from Austria."
+    "ar": "ماركة سواروفسكي أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Swarovski come from?"
    },
-   "a": true,
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
    "src": [
     {
      "wiki": "en",
@@ -990,33 +969,16 @@
    ]
   },
   {
-   "id": "w-brands-1-029",
+   "id": "w-brands-1-028",
    "cat": "w-brands",
    "d": 3,
-   "type": "mc",
+   "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة بلاك بيري أصلها من أنهي بلد؟",
-    "en": "Which country does the brand BlackBerry come from?"
+    "ar": "ماركة بلاك بيري أصلها من كندا.",
+    "en": "The brand BlackBerry comes from Canada."
    },
-   "a": {
-    "ar": "كندا",
-    "en": "Canada"
-   },
-   "x": [
-    {
-     "ar": "تايوان",
-     "en": "Taiwan"
-    },
-    {
-     "ar": "الصين",
-     "en": "China"
-    },
-    {
-     "ar": "الهند",
-     "en": "India"
-    }
-   ],
+   "a": true,
    "src": [
     {
      "wiki": "en",
@@ -1029,14 +991,14 @@
    ]
   },
   {
-   "id": "w-brands-1-030",
+   "id": "w-brands-1-029",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة سيمنز بتاعة أنهي بلد أصلًا؟",
-    "en": "Siemens is originally a brand from where?"
+    "ar": "ماركة سيمنز أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Siemens come from?"
    },
    "a": {
     "ar": "ألمانيا",
@@ -1068,14 +1030,14 @@
    ]
   },
   {
-   "id": "w-brands-1-031",
+   "id": "w-brands-1-030",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة باناسونيك أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Panasonic come from?"
+    "ar": "شركة باناسونيك بتاعة أنهي بلد أصلًا؟",
+    "en": "Panasonic is originally a brand from where?"
    },
    "a": {
     "ar": "اليابان",
@@ -1107,20 +1069,33 @@
    ]
   },
   {
-   "id": "w-brands-1-032",
+   "id": "w-brands-1-031",
    "cat": "w-brands",
    "d": 3,
-   "type": "tf",
+   "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة مانجو (بتاعة اللبس) أصلها من فرنسا.",
-    "en": "The brand Mango (the clothes shop) comes from France."
+    "ar": "ماركة مانجو (بتاعة اللبس) أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Mango (the clothes shop) come from?"
    },
-   "a": false,
-   "note": {
-    "ar": "ماركة مانجو (بتاعة اللبس) أصلها من إسبانيا.",
-    "en": "The brand Mango (the clothes shop) comes from Spain."
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
    },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
    "src": [
     {
      "wiki": "en",
@@ -1134,33 +1109,20 @@
    ]
   },
   {
-   "id": "w-brands-1-033",
+   "id": "w-brands-1-032",
    "cat": "w-brands",
    "d": 3,
-   "type": "mc",
+   "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة برايمارك أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Primark come from?"
+    "ar": "ماركة برايمارك أصلها من الدنمارك.",
+    "en": "The brand Primark comes from Denmark."
    },
-   "a": {
-    "ar": "أيرلندا",
-    "en": "Ireland"
+   "a": false,
+   "note": {
+    "ar": "ماركة برايمارك أصلها من أيرلندا.",
+    "en": "The brand Primark comes from Ireland."
    },
-   "x": [
-    {
-     "ar": "الدنمارك",
-     "en": "Denmark"
-    },
-    {
-     "ar": "التشيك",
-     "en": "Czech Republic"
-    },
-    {
-     "ar": "إيطاليا",
-     "en": "Italy"
-    }
-   ],
    "src": [
     {
      "wiki": "en",
@@ -1173,14 +1135,14 @@
    ]
   },
   {
-   "id": "w-brands-1-034",
+   "id": "w-brands-1-033",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة كاسيو بتاعة أنهي بلد أصلًا؟",
-    "en": "Casio is originally a brand from where?"
+    "ar": "ماركة كاسيو أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Casio come from?"
    },
    "a": {
     "ar": "اليابان",
@@ -1212,14 +1174,14 @@
    ]
   },
   {
-   "id": "w-brands-1-035",
+   "id": "w-brands-1-034",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة إريكسون أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Ericsson come from?"
+    "ar": "شركة إريكسون بتاعة أنهي بلد أصلًا؟",
+    "en": "Ericsson is originally a brand from where?"
    },
    "a": {
     "ar": "السويد",
@@ -1251,16 +1213,33 @@
    ]
   },
   {
-   "id": "w-brands-1-036",
+   "id": "w-brands-1-035",
    "cat": "w-brands",
    "d": 3,
-   "type": "tf",
+   "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة تاتا أصلها من الهند.",
-    "en": "The brand Tata comes from India."
+    "ar": "ماركة تاتا أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Tata come from?"
    },
-   "a": true,
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "تايوان",
+     "en": "Taiwan"
+    }
+   ],
    "src": [
     {
      "wiki": "en",
@@ -1273,33 +1252,16 @@
    ]
   },
   {
-   "id": "w-brands-1-037",
+   "id": "w-brands-1-036",
    "cat": "w-brands",
    "d": 3,
-   "type": "mc",
+   "type": "tf",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة باتا بتاعة الجزم أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Bata (the shoe maker) come from?"
+    "ar": "ماركة باتا بتاعة الجزم أصلها من التشيك.",
+    "en": "The brand Bata (the shoe maker) comes from the Czech Republic."
    },
-   "a": {
-    "ar": "التشيك",
-    "en": "Czech Republic"
-   },
-   "x": [
-    {
-     "ar": "فنلندا",
-     "en": "Finland"
-    },
-    {
-     "ar": "النمسا",
-     "en": "Austria"
-    },
-    {
-     "ar": "بلجيكا",
-     "en": "Belgium"
-    }
-   ],
+   "a": true,
    "src": [
     {
      "wiki": "en",
@@ -1313,14 +1275,14 @@
    ]
   },
   {
-   "id": "w-brands-1-038",
+   "id": "w-brands-1-037",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "شركة تفال بتاعة أنهي بلد أصلًا؟",
-    "en": "Tefal is originally a brand from where?"
+    "ar": "ماركة تفال أصلها من أنهي بلد؟",
+    "en": "Which country does the brand Tefal come from?"
    },
    "a": {
     "ar": "فرنسا",
@@ -1352,14 +1314,14 @@
    ]
   },
   {
-   "id": "w-brands-1-039",
+   "id": "w-brands-1-038",
    "cat": "w-brands",
    "d": 3,
    "type": "mc",
    "set": "brand-country",
    "q": {
-    "ar": "ماركة لوجيتك أصلها من أنهي بلد؟",
-    "en": "Which country does the brand Logitech come from?"
+    "ar": "شركة لوجيتك بتاعة أنهي بلد أصلًا؟",
+    "en": "Logitech is originally a brand from where?"
    },
    "a": {
     "ar": "سويسرا",

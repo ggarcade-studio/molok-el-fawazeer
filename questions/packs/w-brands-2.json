@@ -616,44 +616,6 @@
    ]
   },
   {
-   "id": "w-brands-2-017",
-   "cat": "w-brands",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين أسس Microsoft مع بيل جيتس؟",
-    "en": "Who founded Microsoft with Bill Gates?"
-   },
-   "a": {
-    "ar": "بول ألين",
-    "en": "Paul Allen"
-   },
-   "x": [
-    {
-     "ar": "ستيف جوبز",
-     "en": "Steve Jobs"
-    },
-    {
-     "ar": "ستيف بالمر",
-     "en": "Steve Ballmer"
-    },
-    {
-     "ar": "لاري بيدج",
-     "en": "Larry Page"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Microsoft",
-     "ev": [
-      "Paul Allen",
-      "founded"
-     ]
-    }
-   ]
-  },
-  {
    "id": "w-brands-2-018",
    "cat": "w-brands",
    "d": 1,
@@ -828,27 +790,6 @@
    ]
   },
   {
-   "id": "w-brands-2-023",
-   "cat": "w-brands",
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "شركة Amazon بدأت كموقع لبيع الكتب.",
-    "en": "Amazon started as an online bookshop."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Amazon (company)",
-     "ev": [
-      "bookstore",
-      "Bezos"
-     ]
-    }
-   ]
-  },
-  {
    "id": "w-brands-2-024",
    "cat": "w-brands",
    "d": 1,
@@ -894,27 +835,6 @@
      "ev": [
       "Finnish",
       "multinational"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-brands-2-026",
-   "cat": "w-brands",
-   "d": 2,
-   "type": "tf",
-   "q": {
-    "ar": "الفياجرا كانت بتتجرب في الأصل كعلاج للقلب وضغط الدم.",
-    "en": "Viagra was first studied as a heart and blood pressure drug."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Sildenafil",
-     "ev": [
-      "angina",
-      "hypertension"
      ]
     }
    ]
@@ -2301,27 +2221,6 @@
    ]
   },
   {
-   "id": "w-brands-2-060",
-   "cat": "w-brands",
-   "d": 1,
-   "type": "tf",
-   "q": {
-    "ar": "القنفذ Sonic هو تميمة شركة Sega.",
-    "en": "Sonic the Hedgehog is Sega's mascot."
-   },
-   "a": true,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Sonic the Hedgehog (character)",
-     "ev": [
-      "mascot",
-      "Sega"
-     ]
-    }
-   ]
-  },
-  {
    "id": "w-brands-2-061",
    "cat": "w-brands",
    "d": 2,
@@ -2487,45 +2386,6 @@
      "ev": [
       "Ferrero",
       "Italian"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-brands-2-068",
-   "cat": "w-brands",
-   "d": 1,
-   "type": "emoji",
-   "q": {
-    "ar": "الإيموجي دي لأنهي ماركة عربيات؟",
-    "en": "Which car brand is this?"
-   },
-   "emoji": "⭐3️⃣🚘",
-   "a": {
-    "ar": "مرسيدس",
-    "en": "Mercedes-Benz"
-   },
-   "x": [
-    {
-     "ar": "سوبارو",
-     "en": "Subaru"
-    },
-    {
-     "ar": "ميتسوبيشي",
-     "en": "Mitsubishi"
-    },
-    {
-     "ar": "كرايسلر",
-     "en": "Chrysler"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Mercedes-Benz",
-     "ev": [
-      "Mercedes-Benz",
-      "three-pointed star"
      ]
     }
    ]

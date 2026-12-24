@@ -1,0 +1,1586 @@
+{
+ "pack": "w-food-2",
+ "questions": [
+  {
+   "id": "w-food-2-001",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي جبنة بتتحط على البيتزا المارجريتا؟",
+    "en": "Which cheese goes on a Margherita pizza?"
+   },
+   "a": {
+    "ar": "موتزاريلا",
+    "en": "Mozzarella"
+   },
+   "x": [
+    {
+     "ar": "شيدر",
+     "en": "Cheddar"
+    },
+    {
+     "ar": "بارميزان بس",
+     "en": "Only Parmesan"
+    },
+    {
+     "ar": "روكفور",
+     "en": "Roquefort"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pizza Margherita",
+     "ev": [
+      "mozzarella",
+      "tomatoes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-002",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«سباجيتي كربونارا» الأصلية فيها إيه غير المكرونة والجبنة؟",
+    "en": "Besides pasta and cheese, what goes into a real carbonara?"
+   },
+   "a": {
+    "ar": "بيض",
+    "en": "Eggs"
+   },
+   "x": [
+    {
+     "ar": "كريمة",
+     "en": "Cream"
+    },
+    {
+     "ar": "صلصة طماطم",
+     "en": "Tomato sauce"
+    },
+    {
+     "ar": "مشروم",
+     "en": "Mushrooms"
+    }
+   ],
+   "note": {
+    "ar": "الطليان بيزعلوا لو حطيت كريمة.",
+    "en": "Italians object to cream in it."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carbonara",
+     "ev": [
+      "eggs",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-003",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الشوكولاتة بتتعمل من حبوب إيه؟",
+    "en": "Chocolate is made from which beans?"
+   },
+   "a": {
+    "ar": "الكاكاو",
+    "en": "Cocoa beans"
+   },
+   "x": [
+    {
+     "ar": "البن",
+     "en": "Coffee beans"
+    },
+    {
+     "ar": "الصويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "الفانيليا",
+     "en": "Vanilla beans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chocolate",
+     "ev": [
+      "cocoa beans",
+      "made"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-004",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي توابل بتتوزن بالجرام لأنها الأغلى في العالم؟",
+    "en": "Which spice, the most expensive in the world by weight, is sold by the gram?"
+   },
+   "a": {
+    "ar": "الزعفران",
+    "en": "Saffron"
+   },
+   "x": [
+    {
+     "ar": "القرفة",
+     "en": "Cinnamon"
+    },
+    {
+     "ar": "الكمون",
+     "en": "Cumin"
+    },
+    {
+     "ar": "الكركم",
+     "en": "Turmeric"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saffron",
+     "ev": [
+      "Saffron",
+      "spice",
+      "expensive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-005",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الفانيليا بتيجي من نبات من عيلة إيه؟",
+    "en": "Vanilla comes from a plant in which family?"
+   },
+   "a": {
+    "ar": "الأوركيد",
+    "en": "Orchids"
+   },
+   "x": [
+    {
+     "ar": "الورد",
+     "en": "Roses"
+    },
+    {
+     "ar": "الصبار",
+     "en": "Cacti"
+    },
+    {
+     "ar": "النخل",
+     "en": "Palms"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vanilla",
+     "ev": [
+      "orchids",
+      "genus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-006",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المكسرات اللي جوه «البستاشيو جيلاتي» إيه؟",
+    "en": "Which nut gives pistachio gelato its green colour?"
+   },
+   "a": {
+    "ar": "الفستق",
+    "en": "Pistachio"
+   },
+   "x": [
+    {
+     "ar": "اللوز",
+     "en": "Almond"
+    },
+    {
+     "ar": "البندق",
+     "en": "Hazelnut"
+    },
+    {
+     "ar": "عين الجمل",
+     "en": "Walnut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pistachio ice cream",
+     "ev": [
+      "pistachio nuts",
+      "green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-007",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي بيقولوا إن «الساندويتش» اتسمى على اسمه؟",
+    "en": "Who is the sandwich named after?"
+   },
+   "a": {
+    "ar": "إيرل ساندويتش",
+    "en": "The Earl of Sandwich"
+   },
+   "x": [
+    {
+     "ar": "طباخ فرنساوي",
+     "en": "A French chef"
+    },
+    {
+     "ar": "ملك إنجليزي",
+     "en": "An English king"
+    },
+    {
+     "ar": "شاطئ اسمه ساند",
+     "en": "A sandy beach"
+    }
+   ],
+   "note": {
+    "ar": "بيقولوا كان عايز ياكل وهو بيلعب كوتشينة.",
+    "en": "The story says he wanted to eat while playing cards."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sandwich",
+     "ev": [
+      "Earl of Sandwich",
+      "named after"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-008",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«دونر كباب» اتشهر في أنهي بلد أوروبي على إيد المهاجرين الأتراك؟",
+    "en": "Turkish immigrants made the döner sandwich famous in which European country?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doner kebab",
+     "ev": [
+      "Germany",
+      "Turkish",
+      "Berlin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-009",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الشاي الأخضر والأسود الاتنين من إيه؟",
+    "en": "Green tea and black tea both come from what?"
+   },
+   "a": {
+    "ar": "نفس النبات",
+    "en": "The same plant"
+   },
+   "x": [
+    {
+     "ar": "نباتين مختلفين تمامًا",
+     "en": "Two unrelated plants"
+    },
+    {
+     "ar": "زهرة وجذر",
+     "en": "A flower and a root"
+    },
+    {
+     "ar": "شجرة ليمون",
+     "en": "A lemon tree"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tea",
+     "ev": [
+      "plant",
+      "Camellia sinensis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-010",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اللي بيخلي عجينة العيش تنفش؟",
+    "en": "What makes bread dough rise?"
+   },
+   "a": {
+    "ar": "الخميرة",
+    "en": "Yeast"
+   },
+   "x": [
+    {
+     "ar": "السكر لوحده",
+     "en": "Sugar alone"
+    },
+    {
+     "ar": "الملح",
+     "en": "Salt"
+    },
+    {
+     "ar": "الزيت",
+     "en": "Oil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yeast",
+     "ev": [
+      "Yeast",
+      "dough",
+      "rise",
+      "carbon dioxide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-011",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أهل أنهي بلد من أكتر الناس في العالم شرب للقهوة؟",
+    "en": "People in which country drink some of the most coffee per person?"
+   },
+   "a": {
+    "ar": "فنلندا",
+    "en": "Finland"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finnish cuisine",
+     "ev": [
+      "coffee",
+      "per capita",
+      "Finland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-012",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كابتشينو: اسمه جاي من لون لبس مين؟",
+    "en": "Cappuccino is named after the colour of whose robes?"
+   },
+   "a": {
+    "ar": "رهبان الكبوشيين",
+    "en": "Capuchin friars"
+   },
+   "x": [
+    {
+     "ar": "عساكر إيطاليين",
+     "en": "Italian soldiers"
+    },
+    {
+     "ar": "بحارة",
+     "en": "Sailors"
+    },
+    {
+     "ar": "قضاة",
+     "en": "Judges"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cappuccino",
+     "ev": [
+      "Capuchin friars",
+      "color"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-013",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«الهوت دوج» في اسمه كلب، بس أصله سوسيس من أنهي بلد؟",
+    "en": "The sausage in a hot dog traces back to which country?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hot dog",
+     "ev": [
+      "Frankfurt",
+      "Germany",
+      "sausage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-014",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مادة «الكابسيسين» هي السبب في إيه؟",
+    "en": "Capsaicin is what gives which food its kick?"
+   },
+   "a": {
+    "ar": "الشطة",
+    "en": "Chili peppers"
+   },
+   "x": [
+    {
+     "ar": "التوم",
+     "en": "Garlic"
+    },
+    {
+     "ar": "الخل",
+     "en": "Vinegar"
+    },
+    {
+     "ar": "الليمون",
+     "en": "Lemon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Capsaicin",
+     "ev": [
+      "chili peppers",
+      "burning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-015",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "رز السوشي بيتلف في ورق لونه أخضر غامق من إيه؟",
+    "en": "The dark wrap around a sushi roll is made of what?"
+   },
+   "a": {
+    "ar": "أعشاب بحرية",
+    "en": "Seaweed"
+   },
+   "x": [
+    {
+     "ar": "ورق عنب",
+     "en": "Vine leaves"
+    },
+    {
+     "ar": "سبانخ",
+     "en": "Spinach"
+    },
+    {
+     "ar": "ورق موز",
+     "en": "Banana leaf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nori",
+     "ev": [
+      "seaweed",
+      "sushi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-016",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي بيشم كويس ويدوروا بيه على الكمأة (الترافل)؟",
+    "en": "Which animals are used to sniff out truffles?"
+   },
+   "a": {
+    "ar": "الكلاب والخنازير",
+    "en": "Dogs and pigs"
+   },
+   "x": [
+    {
+     "ar": "القطط",
+     "en": "Cats"
+    },
+    {
+     "ar": "الحمير",
+     "en": "Donkeys"
+    },
+    {
+     "ar": "الفراخ",
+     "en": "Chickens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Truffle hog",
+     "ev": [
+      "truffles",
+      "pigs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Truffle",
+     "ev": [
+      "dogs",
+      "hunt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-017",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الطماطم من ناحية العلم فاكهة.",
+    "en": "Botanically, a tomato is a fruit."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tomato",
+     "ev": [
+      "botanically",
+      "fruit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-018",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الموز من ناحية العلم من التوت، والفراولة لأ.",
+    "en": "To a botanist a banana is a berry, but a strawberry is not."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Banana",
+     "ev": [
+      "berry",
+      "botanically"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Strawberry",
+     "ev": [
+      "botanical",
+      "berry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-019",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "العسل الطبيعي بيفسد بعد شهر.",
+    "en": "Honey goes off after about a month."
+   },
+   "a": false,
+   "note": {
+    "ar": "العسل ممكن يقعد سنين طويلة من غير ما يفسد.",
+    "en": "Honey can keep for years without spoiling."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Honey",
+     "ev": [
+      "spoil",
+      "honey",
+      "cannot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-020",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الكرواسون أصله فرنساوي مية في المية، ومالوش علاقة بالنمسا.",
+    "en": "The croissant is purely French and has nothing to do with Austria."
+   },
+   "a": false,
+   "note": {
+    "ar": "جده «الكيبفرل» من النمسا.",
+    "en": "Its ancestor is the Austrian kipferl."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Croissant",
+     "ev": [
+      "kipferl",
+      "Austrian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-021",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الجزر كان زمان بيبقى بنفسجي كمان.",
+    "en": "Carrots used to come in purple too."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carrot",
+     "ev": [
+      "purple",
+      "orange"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-022",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الفول السوداني نوع من المكسرات اللي بتطلع على الشجر.",
+    "en": "Peanuts are nuts that grow on trees."
+   },
+   "a": false,
+   "note": {
+    "ar": "ده من البقوليات وبيطلع تحت الأرض.",
+    "en": "They are legumes and grow underground."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peanut",
+     "ev": [
+      "legume",
+      "pods",
+      "underground"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-023",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "«الكاتشب» زمان كان صوص سمك.",
+    "en": "Ketchup started out as a fish sauce."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "fish sauce",
+      "Ketchup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-024",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الكاشيو بيطلع في الطبيعة متعلق تحت ثمرة شبه التفاحة.",
+    "en": "A cashew grows hanging from the bottom of an apple-like fruit."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cashew",
+     "ev": [
+      "cashew apple",
+      "seed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-025",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش نوع مكرونة؟",
+    "en": "Which of these is not a pasta?"
+   },
+   "a": {
+    "ar": "موتزاريلا",
+    "en": "Mozzarella"
+   },
+   "x": [
+    {
+     "ar": "بيني",
+     "en": "Penne"
+    },
+    {
+     "ar": "فيتوتشيني",
+     "en": "Fettuccine"
+    },
+    {
+     "ar": "لازانيا",
+     "en": "Lasagne"
+    }
+   ],
+   "why": {
+    "ar": "التلاتة مكرونة، والموتزاريلا جبنة.",
+    "en": "The others are pasta. Mozzarella is a cheese."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mozzarella",
+     "ev": [
+      "cheese",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penne",
+     "ev": [
+      "pasta",
+      "Mozzarella"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fettuccine",
+     "ev": [
+      "pasta",
+      "flat"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lasagna",
+     "ev": [
+      "pasta",
+      "sheets"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-026",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش جبنة؟",
+    "en": "Which of these is not a cheese?"
+   },
+   "a": {
+    "ar": "بيستو",
+    "en": "Pesto"
+   },
+   "x": [
+    {
+     "ar": "شيدر",
+     "en": "Cheddar"
+    },
+    {
+     "ar": "جودة",
+     "en": "Gouda"
+    },
+    {
+     "ar": "بري",
+     "en": "Brie"
+    }
+   ],
+   "why": {
+    "ar": "البيستو صوص ريحان.",
+    "en": "Pesto is a basil sauce."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pesto",
+     "ev": [
+      "sauce",
+      "basil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheddar cheese",
+     "ev": [
+      "cheese",
+      "England"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gouda cheese",
+     "ev": [
+      "cheese",
+      "Netherlands"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brie",
+     "ev": [
+      "cheese",
+      "France"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-027",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش نوع قهوة؟",
+    "en": "Which of these is not a coffee?"
+   },
+   "a": {
+    "ar": "ماتشا",
+    "en": "Matcha"
+   },
+   "x": [
+    {
+     "ar": "إسبريسو",
+     "en": "Espresso"
+    },
+    {
+     "ar": "لاتيه",
+     "en": "Latte"
+    },
+    {
+     "ar": "أمريكانو",
+     "en": "Americano"
+    }
+   ],
+   "why": {
+    "ar": "الماتشا شاي أخضر مطحون.",
+    "en": "Matcha is powdered green tea."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Matcha",
+     "ev": [
+      "green tea",
+      "powder"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Espresso",
+     "ev": [
+      "coffee",
+      "brewed"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Latte",
+     "ev": [
+      "coffee",
+      "milk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè americano",
+     "ev": [
+      "espresso",
+      "hot water"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-028",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة مش أكلة مكسيكية؟",
+    "en": "Which of these is not Mexican?"
+   },
+   "a": {
+    "ar": "باييلا",
+    "en": "Paella"
+   },
+   "x": [
+    {
+     "ar": "تاكو",
+     "en": "Taco"
+    },
+    {
+     "ar": "بوريتو",
+     "en": "Burrito"
+    },
+    {
+     "ar": "كيساديا",
+     "en": "Quesadilla"
+    }
+   ],
+   "why": {
+    "ar": "الباييلا إسباني.",
+    "en": "Paella is Spanish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paella",
+     "ev": [
+      "Spanish",
+      "Valencian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taco",
+     "ev": [
+      "Mexican",
+      "tortilla"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Burrito",
+     "ev": [
+      "Mexican",
+      "tortilla"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Quesadilla",
+     "ev": [
+      "Mexican",
+      "tortilla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-029",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش حلو؟",
+    "en": "Which of these is not a dessert?"
+   },
+   "a": {
+    "ar": "تزاتزيكي",
+    "en": "Tzatziki"
+   },
+   "x": [
+    {
+     "ar": "تيراميسو",
+     "en": "Tiramisu"
+    },
+    {
+     "ar": "كريم بروليه",
+     "en": "Crème brûlée"
+    },
+    {
+     "ar": "بافلوفا",
+     "en": "Pavlova"
+    }
+   ],
+   "why": {
+    "ar": "التزاتزيكي سلطة زبادي وخيار يوناني.",
+    "en": "Tzatziki is a Greek yogurt and cucumber dip."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tzatziki",
+     "ev": [
+      "cucumbers",
+      "yogurt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiramisu",
+     "ev": [
+      "dessert",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crème brûlée",
+     "ev": [
+      "dessert",
+      "custard"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pavlova (dessert)",
+     "ev": [
+      "meringue",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-030",
+   "cat": "w-food",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "بيقشروني من غير سكينة.",
+     "en": "You peel me without a knife."
+    },
+    {
+     "ar": "لوني أصفر لما أستوي.",
+     "en": "I turn yellow when I ripen."
+    },
+    {
+     "ar": "القرود مشهورة بحبي في الكرتون.",
+     "en": "Cartoon monkeys are famous for loving me."
+    },
+    {
+     "ar": "قشرتي بتزحلق الناس في الأفلام.",
+     "en": "My skin makes people slip in films."
+    }
+   ],
+   "a": {
+    "ar": "الموز",
+    "en": "Banana"
+   },
+   "x": [
+    {
+     "ar": "المانجو",
+     "en": "Mango"
+    },
+    {
+     "ar": "البرتقال",
+     "en": "Orange"
+    },
+    {
+     "ar": "الأناناس",
+     "en": "Pineapple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Banana",
+     "ev": [
+      "Banana",
+      "yellow",
+      "ripe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-031",
+   "cat": "w-food",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كان اسمي في الأصل مرتبط بملكة إيطالية.",
+     "en": "My name is tied to an Italian queen."
+    },
+    {
+     "ar": "ألواني ألوان علم إيطاليا.",
+     "en": "I wear the colours of the Italian flag."
+    },
+    {
+     "ar": "عليا طماطم وموتزاريلا وريحان.",
+     "en": "I carry tomato, mozzarella and basil."
+    },
+    {
+     "ar": "أبسط بيتزا في المنيو.",
+     "en": "I am the simplest pizza on the menu."
+    }
+   ],
+   "a": {
+    "ar": "بيتزا مارجريتا",
+    "en": "Pizza Margherita"
+   },
+   "x": [
+    {
+     "ar": "كالزوني",
+     "en": "Calzone"
+    },
+    {
+     "ar": "لازانيا",
+     "en": "Lasagne"
+    },
+    {
+     "ar": "بيبروني",
+     "en": "Pepperoni pizza"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pizza Margherita",
+     "ev": [
+      "Pizza Margherita",
+      "Margherita of Savoy",
+      "basil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-032",
+   "cat": "w-food",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "الأزتك كانوا بيشربوني مرّ.",
+     "en": "The Aztecs drank me bitter."
+    },
+    {
+     "ar": "بسيح في الإيد.",
+     "en": "I melt in your hand."
+    },
+    {
+     "ar": "السويسريين مشهورين بيا.",
+     "en": "The Swiss are famous for me."
+    },
+    {
+     "ar": "في عيد الحب بتتقدم علبة مني.",
+     "en": "People give a box of me on Valentine's Day."
+    }
+   ],
+   "a": {
+    "ar": "الشوكولاتة",
+    "en": "Chocolate"
+   },
+   "x": [
+    {
+     "ar": "القهوة",
+     "en": "Coffee"
+    },
+    {
+     "ar": "الكراميل",
+     "en": "Caramel"
+    },
+    {
+     "ar": "العسل",
+     "en": "Honey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chocolate",
+     "ev": [
+      "Chocolate",
+      "Aztecs",
+      "drink"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-033",
+   "cat": "w-food",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا فاكهة بس ممنوع أدخل فنادق كتير.",
+     "en": "I am a fruit banned from many hotels."
+    },
+    {
+     "ar": "قشرتي كلها شوك.",
+     "en": "My shell is covered in thorns."
+    },
+    {
+     "ar": "ريحتي بتطرد الناس وطعمي بيرجّعهم.",
+     "en": "My smell drives people off and my taste brings them back."
+    },
+    {
+     "ar": "في جنوب شرق آسيا بيقولوا عليا ملك الفواكه.",
+     "en": "South-East Asia calls me the king of fruits."
+    }
+   ],
+   "a": {
+    "ar": "الدوريان",
+    "en": "Durian"
+   },
+   "x": [
+    {
+     "ar": "الجاك فروت",
+     "en": "Jackfruit"
+    },
+    {
+     "ar": "الرامبوتان",
+     "en": "Rambutan"
+    },
+    {
+     "ar": "الأناناس",
+     "en": "Pineapple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Durian",
+     "ev": [
+      "Durian",
+      "king of fruits",
+      "odour"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-034",
+   "cat": "w-food",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "بيتزا هت اتفتحت أول مرة سنة كام؟",
+    "en": "In what year did the first Pizza Hut open?"
+   },
+   "a": 1958,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pizza Hut",
+     "ev": [
+      "1958",
+      "Wichita"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-035",
+   "cat": "w-food",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "مثل إنجليزي: «تفاحة في اليوم تبعد ___».",
+    "en": "An English saying: \"An apple a day keeps the ___ away\"."
+   },
+   "a": {
+    "ar": "الدكتور",
+    "en": "doctor"
+   },
+   "x": [
+    {
+     "ar": "الجوع",
+     "en": "hunger"
+    },
+    {
+     "ar": "البرد",
+     "en": "cold"
+    },
+    {
+     "ar": "الهم",
+     "en": "blues"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "An apple a day keeps the doctor away",
+     "ev": [
+      "doctor",
+      "apple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-036",
+   "cat": "w-food",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "المطعم اللي بيشرف على توزيع نجوم الأكل شركة كاوتش اسمها ___.",
+    "en": "The famous restaurant stars are given by a tyre company called ___."
+   },
+   "a": {
+    "ar": "ميشلان",
+    "en": "Michelin"
+   },
+   "x": [
+    {
+     "ar": "بريدجستون",
+     "en": "Bridgestone"
+    },
+    {
+     "ar": "بيريللي",
+     "en": "Pirelli"
+    },
+    {
+     "ar": "جوديير",
+     "en": "Goodyear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michelin Guide",
+     "ev": [
+      "tyre company",
+      "Michelin",
+      "stars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-037",
+   "cat": "w-food",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "«فيش آند ___»: أشهر أكلة شعبية في إنجلترا.",
+    "en": "England's best-loved takeaway: fish and ___."
+   },
+   "a": {
+    "ar": "تشيبس",
+    "en": "chips"
+   },
+   "x": [
+    {
+     "ar": "رايس",
+     "en": "rice"
+    },
+    {
+     "ar": "سالاد",
+     "en": "salad"
+    },
+    {
+     "ar": "بينز",
+     "en": "beans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fish and chips",
+     "ev": [
+      "chips",
+      "England"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-038",
+   "cat": "w-food",
+   "d": 1,
+   "type": "emoji",
+   "q": {
+    "ar": "إيه الأكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "emoji": "🍚🐟🥢🇯🇵",
+   "a": {
+    "ar": "سوشي",
+    "en": "Sushi"
+   },
+   "x": [
+    {
+     "ar": "باييلا",
+     "en": "Paella"
+    },
+    {
+     "ar": "كبسة",
+     "en": "Kabsa"
+    },
+    {
+     "ar": "رامن",
+     "en": "Ramen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sushi",
+     "ev": [
+      "Sushi",
+      "Japanese",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-2-039",
+   "cat": "w-food",
+   "d": 2,
+   "type": "emoji",
+   "q": {
+    "ar": "إيه الأكل ده؟",
+    "en": "Which food is this?"
+   },
+   "emoji": "🥔🍟🇧🇪",
+   "a": {
+    "ar": "البطاطس المحمرة",
+    "en": "French fries"
+   },
+   "x": [
+    {
+     "ar": "بطاطس بيوريه",
+     "en": "Mashed potato"
+    },
+    {
+     "ar": "كروكيت",
+     "en": "Croquettes"
+    },
+    {
+     "ar": "شيبسي",
+     "en": "Crisps"
+    }
+   ],
+   "note": {
+    "ar": "بلجيكا بتقول إنها هي اللي اخترعتها.",
+    "en": "Belgium claims to have invented them."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "French fries",
+     "ev": [
+      "Belgium",
+      "fries"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1496,49 +1496,8 @@
    "type": "mc",
    "set": "made-of",
    "q": {
-    "ar": "إيه المكون الأساسي في ورق النوري بتاع السوشي؟",
-    "en": "What is the main ingredient of nori, the sushi wrap,?"
-   },
-   "a": {
-    "ar": "أعشاب بحرية",
-    "en": "Seaweed"
-   },
-   "x": [
-    {
-     "ar": "تفاح",
-     "en": "Apples"
-    },
-    {
-     "ar": "كاكاو",
-     "en": "Cocoa"
-    },
-    {
-     "ar": "دقيق",
-     "en": "Flour"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Nori",
-     "ev": [
-      "Seaweed",
-      "main",
-      "ingredient",
-      "nori"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-food-1-042",
-   "cat": "w-food",
-   "d": 3,
-   "type": "mc",
-   "set": "made-of",
-   "q": {
-    "ar": "إيه أهم حاجة بيتعمل منها البولينتا؟",
-    "en": "What is Polenta mainly made from?"
+    "ar": "إيه المكون الأساسي في البولينتا؟",
+    "en": "What is the main ingredient of Polenta?"
    },
    "a": {
     "ar": "درة",
@@ -1564,20 +1523,22 @@
      "title": "Polenta",
      "ev": [
       "Corn",
-      "polenta"
+      "polenta",
+      "main",
+      "ingredient"
      ]
     }
    ]
   },
   {
-   "id": "w-food-1-043",
+   "id": "w-food-1-042",
    "cat": "w-food",
    "d": 3,
    "type": "mc",
    "set": "made-of",
    "q": {
-    "ar": "إيه المكون الأساسي في التيمبيه؟",
-    "en": "What is the main ingredient of Tempeh?"
+    "ar": "إيه أهم حاجة بيتعمل منها التيمبيه؟",
+    "en": "What is Tempeh mainly made from?"
    },
    "a": {
     "ar": "فول الصويا",
@@ -1602,23 +1563,21 @@
      "wiki": "en",
      "title": "Tempeh",
      "ev": [
-      "soybean",
-      "tempeh",
-      "main",
-      "ingredient"
+      "Soybeans",
+      "tempeh"
      ]
     }
    ]
   },
   {
-   "id": "w-food-1-044",
+   "id": "w-food-1-043",
    "cat": "w-food",
    "d": 3,
    "type": "mc",
    "set": "made-of",
    "q": {
-    "ar": "إيه أهم حاجة بيتعمل منها الخل البلسمي؟",
-    "en": "What is balsamic vinegar mainly made from?"
+    "ar": "إيه المكون الأساسي في الخل البلسمي؟",
+    "en": "What is the main ingredient of balsamic vinegar?"
    },
    "a": {
     "ar": "عنب",
@@ -1643,9 +1602,10 @@
      "wiki": "en",
      "title": "Balsamic vinegar",
      "ev": [
-      "Grapes",
-      "balsamic",
-      "vinegar"
+      "grape",
+      "main",
+      "ingredient",
+      "balsamic"
      ]
     }
    ]

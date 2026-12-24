@@ -119,9 +119,48 @@
    ]
   },
   {
-   "id": "w-art-2-005",
+   "id": "w-art-2-004",
    "cat": "w-art",
    "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شخصية «السيد أحمد عبد الجواد» من أنهي عمل لنجيب محفوظ؟",
+    "en": "Which Naguib Mahfouz work has the patriarch al-Sayyid Ahmad Abd al-Jawad?"
+   },
+   "a": {
+    "ar": "الثلاثية",
+    "en": "The trilogy"
+   },
+   "x": [
+    {
+     "ar": "الحرافيش",
+     "en": "The Harafish"
+    },
+    {
+     "ar": "زقاق المدق",
+     "en": "Midaq Alley"
+    },
+    {
+     "ar": "خان الخليلي",
+     "en": "Khan al-Khalili"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo Trilogy",
+     "ev": [
+      "trilogy",
+      "patriarch",
+      "Abd al-Jawad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-005",
+   "cat": "w-art",
+   "d": 1,
    "type": "mc",
    "q": {
     "ar": "«سانشو بانزا» صاحب مين في الرواية المشهورة؟",
@@ -162,40 +201,40 @@
    "d": 2,
    "type": "mc",
    "q": {
-    "ar": "مين هو الشاعر الملقب بـ«أمير الشعراء» في مصر؟",
-    "en": "Which Egyptian poet was called the \"Prince of Poets\"?"
+    "ar": "الشاعر أحمد رامي اشتهر بكتابة أغاني لمين؟",
+    "en": "The poet Ahmed Rami is famous for writing songs for whom?"
    },
    "a": {
-    "ar": "أحمد شوقي",
-    "en": "Ahmed Shawqi"
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
    },
    "x": [
     {
-     "ar": "حافظ إبراهيم",
-     "en": "Hafez Ibrahim"
+     "ar": "أسمهان",
+     "en": "Asmahan"
     },
     {
-     "ar": "محمود سامي البارودي",
-     "en": "Mahmoud Sami el-Baroudi"
+     "ar": "شادية",
+     "en": "Shadia"
     },
     {
-     "ar": "خليل مطران",
-     "en": "Khalil Mutran"
+     "ar": "وردة",
+     "en": "Warda"
     }
    ],
    "src": [
     {
-     "wiki": "en",
-     "title": "Ahmed Shawqi",
+     "wiki": "ar",
+     "title": "أحمد رامي",
      "ev": [
-      "Ahmed Shawqi",
-      "Prince of Poets"
+      "أم كلثوم",
+      "أغنية"
      ]
     }
    ]
   },
   {
-   "id": "w-art-2-008",
+   "id": "w-art-2-007",
    "cat": "w-art",
    "d": 1,
    "type": "mc",
@@ -233,7 +272,7 @@
    ]
   },
   {
-   "id": "w-art-2-009",
+   "id": "w-art-2-008",
    "cat": "w-art",
    "d": 3,
    "type": "mc",
@@ -271,84 +310,7 @@
    ]
   },
   {
-   "id": "w-art-2-010",
-   "cat": "w-art",
-   "d": 1,
-   "type": "mc",
-   "q": {
-    "ar": "مين النحات اللي عمل تمثال «نهضة مصر»؟",
-    "en": "Which sculptor made \"Egypt's Renaissance\" (Nahdet Misr)?"
-   },
-   "a": {
-    "ar": "محمود مختار",
-    "en": "Mahmoud Mokhtar"
-   },
-   "x": [
-    {
-     "ar": "جمال السجيني",
-     "en": "Gamal El-Sagini"
-    },
-    {
-     "ar": "آدم حنين",
-     "en": "Adam Henein"
-    },
-    {
-     "ar": "محمود سعيد",
-     "en": "Mahmoud Said"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Mahmoud Mokhtar",
-     "ev": [
-      "Mahmoud Mokhtar",
-      "Egypt's Renaissance"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-011",
-   "cat": "w-art",
-   "d": 2,
-   "type": "mc",
-   "q": {
-    "ar": "تمثال «المفكر» بتاع مين؟",
-    "en": "Who sculpted \"The Thinker\"?"
-   },
-   "a": {
-    "ar": "رودان",
-    "en": "Auguste Rodin"
-   },
-   "x": [
-    {
-     "ar": "مايكل أنجلو",
-     "en": "Michelangelo"
-    },
-    {
-     "ar": "دوناتيلو",
-     "en": "Donatello"
-    },
-    {
-     "ar": "برنيني",
-     "en": "Bernini"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "The Thinker",
-     "ev": [
-      "Auguste Rodin",
-      "thinker",
-      "sculpture"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-012",
+   "id": "w-art-2-009",
    "cat": "w-art",
    "d": 2,
    "type": "mc",
@@ -388,7 +350,45 @@
    ]
   },
   {
-   "id": "w-art-2-015",
+   "id": "w-art-2-010",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "المعمارية العراقية اللي خدت جايزة بريتزكر مين؟",
+    "en": "Which Iraqi-born architect won the Pritzker Prize?"
+   },
+   "a": {
+    "ar": "زها حديد",
+    "en": "Zaha Hadid"
+   },
+   "x": [
+    {
+     "ar": "نازك الملائكة",
+     "en": "Nazik al-Malaika"
+    },
+    {
+     "ar": "سعاد العطار",
+     "en": "Suad al-Attar"
+    },
+    {
+     "ar": "لميعة عباس عمارة",
+     "en": "Lamia Abbas Amara"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pritzker Architecture Prize",
+     "ev": [
+      "Zaha Hadid",
+      "2004"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-011",
    "cat": "w-art",
    "d": 3,
    "type": "mc",
@@ -427,9 +427,9 @@
    ]
   },
   {
-   "id": "w-art-2-016",
+   "id": "w-art-2-012",
    "cat": "w-art",
-   "d": 2,
+   "d": 1,
    "type": "mc",
    "q": {
     "ar": "ساعات دالي المشهورة في لوحة «إصرار الذاكرة» شكلها عامل إزاي؟",
@@ -465,67 +465,91 @@
    ]
   },
   {
-   "id": "w-art-2-017",
+   "id": "w-art-2-013",
    "cat": "w-art",
-   "d": 2,
+   "d": 1,
    "type": "mc",
    "q": {
-    "ar": "في رواية «كليلة ودمنة»، كليلة ودمنة دول إيه؟",
-    "en": "In the book Kalila and Dimna, what are Kalila and Dimna?"
+    "ar": "الورق اتخترع في الأصل في أنهي بلد؟",
+    "en": "Paper was originally invented in which country?"
    },
    "a": {
-    "ar": "اتنين من ابن آوى",
-    "en": "Two jackals"
+    "ar": "الصين",
+    "en": "China"
    },
    "x": [
     {
-     "ar": "أسدين",
-     "en": "Two lions"
+     "ar": "مصر",
+     "en": "Egypt"
     },
     {
-     "ar": "تاجرين",
-     "en": "Two merchants"
+     "ar": "الهند",
+     "en": "India"
     },
     {
-     "ar": "ملك ووزيره",
-     "en": "A king and his minister"
+     "ar": "اليونان",
+     "en": "Greece"
     }
    ],
    "src": [
     {
      "wiki": "en",
-     "title": "Kalila wa-Dimna",
+     "title": "Cai Lun",
      "ev": [
-      "Two jackals",
-      "kalila",
-      "dimna"
+      "China",
+      "paper"
      ]
     }
    ]
   },
   {
-   "id": "w-art-2-019",
+   "id": "w-art-2-014",
+   "cat": "w-art",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فان جوخ باع مئات اللوحات في حياته وبقى غني.",
+    "en": "Van Gogh sold hundreds of paintings and grew rich in his lifetime."
+   },
+   "a": false,
+   "note": {
+    "ar": "فان جوخ عاش فقير واتشهر بعد موته.",
+    "en": "He lived in poverty and became famous after his death."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "unsuccessful during his lifetime",
+      "famous after"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-015",
    "cat": "w-art",
    "d": 1,
    "type": "tf",
    "q": {
-    "ar": "ورق البردي كان المصريين القدماء بيعملوه من نبات.",
-    "en": "Ancient Egyptians made papyrus from a plant."
+    "ar": "نجيب محفوظ أول كاتب بالعربي ياخد جايزة نوبل في الأدب.",
+    "en": "Naguib Mahfouz was the first Arabic-language writer to win the Nobel Prize in Literature."
    },
    "a": true,
    "src": [
     {
-     "wiki": "en",
-     "title": "Papyrus",
+     "wiki": "ar",
+     "title": "نجيب محفوظ",
      "ev": [
-      "Cyperus papyrus",
-      "plant"
+      "أديب مصري وعربي يفوز",
+      "نوبل في الأدب"
      ]
     }
    ]
   },
   {
-   "id": "w-art-2-022",
+   "id": "w-art-2-016",
    "cat": "w-art",
    "d": 2,
    "type": "tf",
@@ -551,9 +575,9 @@
    ]
   },
   {
-   "id": "w-art-2-023",
+   "id": "w-art-2-017",
    "cat": "w-art",
-   "d": 2,
+   "d": 1,
    "type": "tf",
    "q": {
     "ar": "تمثال داود بتاع مايكل أنجلو معمول من الرخام.",
@@ -572,7 +596,7 @@
    ]
   },
   {
-   "id": "w-art-2-024",
+   "id": "w-art-2-018",
    "cat": "w-art",
    "d": 3,
    "type": "tf",
@@ -593,7 +617,7 @@
    ]
   },
   {
-   "id": "w-art-2-025",
+   "id": "w-art-2-019",
    "cat": "w-art",
    "d": 2,
    "type": "tf",
@@ -614,7 +638,7 @@
    ]
   },
   {
-   "id": "w-art-2-026",
+   "id": "w-art-2-020",
    "cat": "w-art",
    "d": 3,
    "type": "tf",
@@ -639,7 +663,7 @@
    ]
   },
   {
-   "id": "w-art-2-027",
+   "id": "w-art-2-021",
    "cat": "w-art",
    "d": 2,
    "type": "num",
@@ -660,7 +684,7 @@
    ]
   },
   {
-   "id": "w-art-2-028",
+   "id": "w-art-2-022",
    "cat": "w-art",
    "d": 2,
    "type": "num",
@@ -685,55 +709,7 @@
    ]
   },
   {
-   "id": "w-art-2-029",
-   "cat": "w-art",
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "سنة كام فتح برج إيفل للناس؟",
-    "en": "In what year did the Eiffel Tower open?"
-   },
-   "a": 1889,
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Eiffel Tower",
-     "ev": [
-      "1889",
-      "World's Fair"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-030",
-   "cat": "w-art",
-   "d": 2,
-   "type": "num",
-   "q": {
-    "ar": "رواية «حول العالم في ... يوم» لجول فيرن، كام يوم؟",
-    "en": "Jules Verne's \"Around the World in ___ Days\": how many?"
-   },
-   "a": 80,
-   "unit": {
-    "ar": "يوم",
-    "en": "days"
-   },
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Around the World in Eighty Days",
-     "ev": [
-      "80 days",
-      "jules",
-      "verne",
-      "around"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-031",
+   "id": "w-art-2-024",
    "cat": "w-art",
    "d": 3,
    "type": "num",
@@ -755,9 +731,9 @@
    ]
   },
   {
-   "id": "w-art-2-032",
+   "id": "w-art-2-025",
    "cat": "w-art",
-   "d": 3,
+   "d": 1,
    "type": "num",
    "q": {
     "ar": "سنة كام اتفتح المتحف المصري اللي في التحرير؟",
@@ -776,7 +752,7 @@
    ]
   },
   {
-   "id": "w-art-2-033",
+   "id": "w-art-2-026",
    "cat": "w-art",
    "d": 1,
    "type": "odd",
@@ -842,7 +818,7 @@
    ]
   },
   {
-   "id": "w-art-2-034",
+   "id": "w-art-2-027",
    "cat": "w-art",
    "d": 2,
    "type": "odd",
@@ -908,9 +884,9 @@
    ]
   },
   {
-   "id": "w-art-2-035",
+   "id": "w-art-2-028",
    "cat": "w-art",
-   "d": 2,
+   "d": 1,
    "type": "odd",
    "q": {
     "ar": "أنهي واحد مش رسام؟",
@@ -974,9 +950,9 @@
    ]
   },
   {
-   "id": "w-art-2-036",
+   "id": "w-art-2-029",
    "cat": "w-art",
-   "d": 3,
+   "d": 1,
    "type": "odd",
    "q": {
     "ar": "أنهي واحد مش من الخطوط العربية؟",
@@ -1040,7 +1016,7 @@
    ]
   },
   {
-   "id": "w-art-2-037",
+   "id": "w-art-2-030",
    "cat": "w-art",
    "d": 1,
    "type": "who",
@@ -1093,7 +1069,7 @@
    ]
   },
   {
-   "id": "w-art-2-038",
+   "id": "w-art-2-031",
    "cat": "w-art",
    "d": 1,
    "type": "who",
@@ -1146,14 +1122,14 @@
    ]
   },
   {
-   "id": "w-art-2-039",
+   "id": "w-art-2-032",
    "cat": "w-art",
    "d": 2,
    "type": "who",
    "clues": [
     {
-     "ar": "أنا اتكتبت في كتاب إنجليزي سنة 1897.",
-     "en": "I first appeared in an English-language novel in 1897."
+     "ar": "أنا ظهرت أول مرة في رواية كتبها برام ستوكر.",
+     "en": "I first appeared in a novel by Bram Stoker."
     },
     {
      "ar": "جاي من ترانسلفانيا.",
@@ -1193,67 +1169,13 @@
      "ev": [
       "Count Dracula",
       "Transylvania",
-      "1897"
+      "Bram Stoker"
      ]
     }
    ]
   },
   {
-   "id": "w-art-2-040",
-   "cat": "w-art",
-   "d": 1,
-   "type": "who",
-   "clues": [
-    {
-     "ar": "أنا ولد صحفي، وشعري فيه خصلة واقفة.",
-     "en": "I am a young reporter with a tuft of hair that sticks up."
-    },
-    {
-     "ar": "صاحبي كابتن بحري بيشتم كتير.",
-     "en": "My friend is a sea captain with a colourful temper."
-    },
-    {
-     "ar": "كلبي الأبيض اسمه ميلو.",
-     "en": "My white dog is called Snowy."
-    },
-    {
-     "ar": "اللي رسمني هيرجيه.",
-     "en": "Hergé drew me."
-    }
-   ],
-   "a": {
-    "ar": "تان تان",
-    "en": "Tintin"
-   },
-   "x": [
-    {
-     "ar": "أستريكس",
-     "en": "Asterix"
-    },
-    {
-     "ar": "لاكي لوك",
-     "en": "Lucky Luke"
-    },
-    {
-     "ar": "سبيرو",
-     "en": "Spirou"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Tintin (character)",
-     "ev": [
-      "Tintin",
-      "reporter",
-      "Snowy",
-      "Hergé"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-041",
+   "id": "w-art-2-033",
    "cat": "w-art",
    "d": 2,
    "type": "who",
@@ -1306,45 +1228,60 @@
    ]
   },
   {
-   "id": "w-art-2-043",
+   "id": "w-art-2-034",
    "cat": "w-art",
-   "d": 1,
-   "type": "fill",
-   "q": {
-    "ar": "مسرحية شكسبير المشهورة: «روميو و___»",
-    "en": "Shakespeare's famous play: \"Romeo and ___\""
-   },
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا شاعر مصري كتبت بالعامية.",
+     "en": "I was an Egyptian poet who wrote in colloquial Arabic."
+    },
+    {
+     "ar": "كتبت «الرباعيات».",
+     "en": "I wrote a famous collection of quatrains."
+    },
+    {
+     "ar": "كنت كمان رسام كاريكاتير.",
+     "en": "I was also a cartoonist."
+    },
+    {
+     "ar": "كتبت أوبريت «الليلة الكبيرة».",
+     "en": "I wrote the puppet operetta El Leila El Kebira."
+    }
+   ],
    "a": {
-    "ar": "جولييت",
-    "en": "Juliet"
+    "ar": "صلاح جاهين",
+    "en": "Salah Jahin"
    },
    "x": [
     {
-     "ar": "جانيت",
-     "en": "Janet"
+     "ar": "بيرم التونسي",
+     "en": "Bayram al-Tunisi"
     },
     {
-     "ar": "جوليا",
-     "en": "Julia"
+     "ar": "فؤاد حداد",
+     "en": "Fouad Haddad"
     },
     {
-     "ar": "أوفيليا",
-     "en": "Ophelia"
+     "ar": "أحمد فؤاد نجم",
+     "en": "Ahmed Fouad Negm"
     }
    ],
    "src": [
     {
-     "wiki": "en",
-     "title": "Romeo and Juliet",
+     "wiki": "ar",
+     "title": "صلاح جاهين",
      "ev": [
-      "Juliet",
-      "Shakespeare"
+      "صلاح جاهين",
+      "الرباعيات",
+      "الليلة الكبيرة"
      ]
     }
    ]
   },
   {
-   "id": "w-art-2-044",
+   "id": "w-art-2-035",
    "cat": "w-art",
    "d": 1,
    "type": "fill",
@@ -1383,9 +1320,9 @@
    ]
   },
   {
-   "id": "w-art-2-045",
+   "id": "w-art-2-036",
    "cat": "w-art",
-   "d": 2,
+   "d": 1,
    "type": "fill",
    "q": {
     "ar": "رواية نجيب محفوظ: «اللص و___»",
@@ -1422,83 +1359,7 @@
    ]
   },
   {
-   "id": "w-art-2-046",
-   "cat": "w-art",
-   "d": 2,
-   "type": "fill",
-   "q": {
-    "ar": "رواية الطيب صالح: «موسم الهجرة إلى ___»",
-    "en": "Tayeb Salih's novel: \"Season of Migration to the ___\""
-   },
-   "a": {
-    "ar": "الشمال",
-    "en": "North"
-   },
-   "x": [
-    {
-     "ar": "الجنوب",
-     "en": "South"
-    },
-    {
-     "ar": "الغرب",
-     "en": "West"
-    },
-    {
-     "ar": "البحر",
-     "en": "Sea"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Season of Migration to the North",
-     "ev": [
-      "North",
-      "Tayeb Salih"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-047",
-   "cat": "w-art",
-   "d": 1,
-   "type": "fill",
-   "q": {
-    "ar": "رواية همنجواي: «العجوز و___»",
-    "en": "Hemingway's novel: \"The Old Man and the ___\""
-   },
-   "a": {
-    "ar": "البحر",
-    "en": "Sea"
-   },
-   "x": [
-    {
-     "ar": "النهر",
-     "en": "River"
-    },
-    {
-     "ar": "الجبل",
-     "en": "Mountain"
-    },
-    {
-     "ar": "الصحرا",
-     "en": "Desert"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "The Old Man and the Sea",
-     "ev": [
-      "Sea",
-      "Hemingway"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-048",
+   "id": "w-art-2-037",
    "cat": "w-art",
    "d": 2,
    "type": "fill",
@@ -1536,7 +1397,7 @@
    ]
   },
   {
-   "id": "w-art-2-049",
+   "id": "w-art-2-038",
    "cat": "w-art",
    "d": 2,
    "type": "order",
@@ -1606,7 +1467,7 @@
    ]
   },
   {
-   "id": "w-art-2-050",
+   "id": "w-art-2-039",
    "cat": "w-art",
    "d": 2,
    "type": "order",
@@ -1679,7 +1540,7 @@
    ]
   },
   {
-   "id": "w-art-2-051",
+   "id": "w-art-2-040",
    "cat": "w-art",
    "d": 2,
    "type": "order",
@@ -1753,7 +1614,7 @@
    ]
   },
   {
-   "id": "w-art-2-052",
+   "id": "w-art-2-041",
    "cat": "w-art",
    "d": 1,
    "type": "emoji",
@@ -1793,49 +1654,9 @@
    ]
   },
   {
-   "id": "w-art-2-053",
+   "id": "w-art-2-043",
    "cat": "w-art",
    "d": 1,
-   "type": "emoji",
-   "q": {
-    "ar": "الإيموجي دي لأنهي قصة؟",
-    "en": "Which story is this?"
-   },
-   "emoji": "🤥👃🪵",
-   "a": {
-    "ar": "بينوكيو",
-    "en": "Pinocchio"
-   },
-   "x": [
-    {
-     "ar": "بيتر بان",
-     "en": "Peter Pan"
-    },
-    {
-     "ar": "علاء الدين",
-     "en": "Aladdin"
-    },
-    {
-     "ar": "عقلة الإصبع",
-     "en": "Tom Thumb"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Pinocchio",
-     "ev": [
-      "Pinocchio",
-      "nose",
-      "wooden"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-054",
-   "cat": "w-art",
-   "d": 2,
    "type": "emoji",
    "q": {
     "ar": "الإيموجي دي لأنهي رواية؟",
@@ -1873,47 +1694,7 @@
    ]
   },
   {
-   "id": "w-art-2-055",
-   "cat": "w-art",
-   "d": 1,
-   "type": "emoji",
-   "q": {
-    "ar": "الإيموجي دي لأنهي رواية؟",
-    "en": "Which book is this?"
-   },
-   "emoji": "🌍🎈8️⃣0️⃣",
-   "a": {
-    "ar": "حول العالم في 80 يوم",
-    "en": "Around the World in Eighty Days"
-   },
-   "x": [
-    {
-     "ar": "خمسة أسابيع في بالون",
-     "en": "Five Weeks in a Balloon"
-    },
-    {
-     "ar": "رحلة إلى مركز الأرض",
-     "en": "Journey to the Center of the Earth"
-    },
-    {
-     "ar": "الأمير الصغير",
-     "en": "The Little Prince"
-    }
-   ],
-   "src": [
-    {
-     "wiki": "en",
-     "title": "Around the World in Eighty Days",
-     "ev": [
-      "Around the World in Eighty Days",
-      "Phileas Fogg",
-      "Verne"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w-art-2-056",
+   "id": "w-art-2-044",
    "cat": "w-art",
    "d": 2,
    "type": "emoji",
@@ -1953,7 +1734,7 @@
    ]
   },
   {
-   "id": "w-art-2-057",
+   "id": "w-art-2-045",
    "cat": "w-art",
    "d": 2,
    "type": "mc",
@@ -1986,6 +1767,215 @@
      "ev": [
       "appliqué",
       "Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-046",
+   "cat": "w-art",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "شيرلوك هولمز في روايات آرثر كونان دويل عمره ما قال جملة «Elementary, my dear Watson» بالنص.",
+    "en": "In Conan Doyle's stories, Sherlock Holmes never says the exact line \"Elementary, my dear Watson\"."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherlock Holmes",
+     "ev": [
+      "Elementary, my dear Watson",
+      "never"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-048",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "فن طي الورق الياباني اسمه إيه؟",
+    "en": "What is the Japanese art of paper folding called?"
+   },
+   "a": {
+    "ar": "أوريجامي",
+    "en": "Origami"
+   },
+   "x": [
+    {
+     "ar": "إيكيبانا",
+     "en": "Ikebana"
+    },
+    {
+     "ar": "بونساي",
+     "en": "Bonsai"
+    },
+    {
+     "ar": "هايكو",
+     "en": "Haiku"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Origami",
+     "ev": [
+      "Origami",
+      "paper folding",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-050",
+   "cat": "w-art",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "رواية جين أوستن: «كبرياء و___»",
+    "en": "Jane Austen's novel: \"Pride and ___\""
+   },
+   "a": {
+    "ar": "هوى",
+    "en": "Prejudice"
+   },
+   "x": [
+    {
+     "ar": "غرور",
+     "en": "Vanity"
+    },
+    {
+     "ar": "عناد",
+     "en": "Stubbornness"
+    },
+    {
+     "ar": "إحساس",
+     "en": "Feeling"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pride and Prejudice",
+     "ev": [
+      "Prejudice",
+      "Jane Austen",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-051",
+   "cat": "w-art",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "رواية دوستويفسكي: «الجريمة و___»",
+    "en": "Dostoevsky's novel: \"Crime and ___\""
+   },
+   "a": {
+    "ar": "العقاب",
+    "en": "Punishment"
+   },
+   "x": [
+    {
+     "ar": "الانتقام",
+     "en": "Revenge"
+    },
+    {
+     "ar": "البراءة",
+     "en": "Innocence"
+    },
+    {
+     "ar": "الندم",
+     "en": "Regret"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crime and Punishment",
+     "ev": [
+      "Punishment",
+      "Dostoevsky",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-053",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "سوبرمان بيحمي أنهي مدينة خيالية؟",
+    "en": "Which fictional city does Superman protect?"
+   },
+   "a": {
+    "ar": "متروبوليس",
+    "en": "Metropolis"
+   },
+   "x": [
+    {
+     "ar": "جوثام",
+     "en": "Gotham City"
+    },
+    {
+     "ar": "سنترال سيتي",
+     "en": "Central City"
+    },
+    {
+     "ar": "أتلانتس",
+     "en": "Atlantis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Metropolis",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-2-054",
+   "cat": "w-art",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "باتمان وسوبرمان الاتنين من أبطال شركة مارفل.",
+    "en": "Batman and Superman are both Marvel heroes."
+   },
+   "a": false,
+   "note": {
+    "ar": "الاتنين تبع DC.",
+    "en": "Both belong to DC."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "DC Comics",
+      "Superman"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "DC Comics",
+      "superhero"
      ]
     }
    ]
