@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 3,056 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 3,369 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 3,056 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** 3,369 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
 - **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
@@ -20,6 +20,7 @@ A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian c
 - **No shared crowns.** A tie for first place at the end is played off with one "closest number" question between the tied players.
 - **Teams or everyone for themselves.** Two to four teams, picked in the lobby. When everyone answers a team earns its members' average, so uneven teams stay fair; on the buzzer one member answers for the team.
 - **A big screen if you have one.** Open the room's screen link on a TV or laptop: the invite in the lobby, then each question, who buzzed, the answer and the standings. It is optional; phones show everything too.
+- **Easy to come back to.** Close the tab or lose the battery and the home page offers the way back to your room, in the same seat with the same score. After the last question, the final screen lists everything that was asked, what you said and the right answer. On a laptop, 1 to 4 answer, Space buzzes, and digits and Enter send a number.
 - **One phone works too, two ways.** *Pass the phone*: everyone gets questions of their own, 10 to 40 each. *One judge* (10 to 100 questions for the table): the judge holds the phone and reads each question out (the answer stays hidden until they want to check it), everyone else answers out loud, and the judge taps who got it right; the judge does not score.
 - **Online rooms without accounts.** A four-letter code, a QR code and a link. Late arrivals can join mid-game, a refresh puts you back in your seat, and the host can pause, skip ahead, remove players or end the game.
 - **The server keeps the secrets.** The right answer never reaches a browser before the reveal: options stay hidden until they are yours to pick from, clues arrive one at a time, and photos are served under random addresses so a file name cannot give them away. The server runs the clock, the buzzer order and the scoring.

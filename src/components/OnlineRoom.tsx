@@ -10,6 +10,7 @@ import { useEffect, useState } from "react";
 import { drop } from "@/lib/http";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
+import { forgetRoom } from "@/lib/recap";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
 import { categoryOf, MAX_PLAYERS, type Answer, type GameSettings, type RoomView } from "@/lib/types";
 import { Board } from "./Board";
@@ -24,6 +25,7 @@ import { SettingsForm, SettingsSummary } from "./SettingsForm";
 import { ThemeChoices } from "./ThemeSwitch";
 import { Invite, useShareLink } from "./ShareQr";
 import { QuestionLangPicker, QuestionLangToggle, SoundToggle, TopBar } from "./TopBar";
+import { Recap } from "./Recap";
 import { useRoom, type Seat } from "./useRoom";
 
 type Status = "checking" | "missing" | "full" | "name" | "live" | "gone";
@@ -61,6 +63,12 @@ export function OnlineRoom({ code }: { code: string }) {
   });
 
   useWakeLock(status === "live");
+
+  // The home page offers a way back into this room for as long as you have a seat in it.
+  useEffect(() => {
+    if (status === "live") writeStored("lastroom", JSON.stringify({ code, at: Date.now() }));
+    else if (status === "missing" || status === "gone") forgetRoom(code);
+  }, [status, code]);
 
   // First visit: is there a seat saved for this room, and does the room exist?
   useEffect(() => {
@@ -122,6 +130,7 @@ export function OnlineRoom({ code }: { code: string }) {
   async function leave() {
     await send("leave");
     writeStored(`room:${code}`, null);
+    forgetRoom(code);
     router.push(`/${lang}`);
   }
 
@@ -341,6 +350,7 @@ function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () =
         </div>
       )}
       <Standings rows={players} highlight={view.you} compact={Boolean(teams)} />
+      <Recap code={view.code} />
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
         {isHost ? (
           <>

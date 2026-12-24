@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { drop } from "@/lib/http";
+import { forgetRoom, lastRoom } from "@/lib/recap";
 import { play } from "@/lib/sound";
+import { useStored } from "@/lib/storage";
 import { FORMAT_TEXT } from "@/lib/strings";
 import { FORMATS, type Format } from "@/lib/types";
 import { CrewPicker, useCrew } from "./Crew";
@@ -13,6 +15,34 @@ import { SiteQr } from "./ShareQr";
 import { TopBar } from "./TopBar";
 
 const FORMAT_ICON: Record<Format, string> = { all: "🙋", buzz: "🔔" };
+
+/** A way back into the game this browser was in: a closed tab or a dead battery should not end your night. */
+function BackToRoom() {
+  const { lang, t } = useLang();
+  const code = lastRoom(useStored("lastroom"));
+  const [open, setOpen] = useState<string | null>(null);
+  useEffect(() => {
+    if (!code) return;
+    let cancelled = false;
+    fetch(`/api/rooms/${code}`)
+      .then((res) => {
+        drop(res);
+        if (cancelled) return;
+        if (res.ok) setOpen(code);
+        else if (res.status === 404) forgetRoom(code);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [code]);
+  if (!code || open !== code) return null;
+  return (
+    <Link href={`/${lang}/room/${code}`} className="btn teal btn-sky w-full" data-back-to-room={code}>
+      {t.backToRoom} <bdi dir="ltr">{code}</bdi>
+    </Link>
+  );
+}
 
 export function Home() {
   const { lang, t } = useLang();
@@ -69,6 +99,7 @@ export function Home() {
         </section>
 
         <section className="flex flex-col gap-4" aria-label={t.tagline}>
+          <BackToRoom />
           <div className="panel ticket ticket-mango">
             {/* The format is chosen here, before the room exists. */}
             <h2 className="display text-3xl">{t.formatTitle}</h2>
