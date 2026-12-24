@@ -675,6 +675,64 @@ describe("the show round", () => {
   });
 });
 
+describe("a long game", () => {
+  it("runs to 60 questions with a mixed round, a half-time break and more help tools", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf"], questions: 60, show: false, mixed: true, joker: true, fifty: true, time: true, peek: true });
+    expect(r.host.view.yours).toMatchObject({ jokers: 4, fifty: 2, extra: 2, peeks: 2 });
+    await begin(r);
+    expect(r.host.view.rounds).toBe(12);
+    let asked = 0;
+    let breaks = 0;
+    let last = "";
+    for (let guard = 0; r.host.view.phase !== "done" && guard < 900; guard++) {
+      const v = r.host.view;
+      if (v.q && v.q.key !== last && v.phase === "question") {
+        last = v.q.key;
+        asked++;
+      }
+      if (v.phase === "question") {
+        r.seats[0].send("answer", { answer: truth(r.code) });
+        r.seats[1].send("answer", { answer: wrong(r.code) });
+      } else if (v.phase === "scores" && v.hold) {
+        // Half-time waits for the host, however long that takes.
+        breaks++;
+        expect(v.round).toBe(5);
+        await tick(10 * 60_000);
+        expect(r.host.view.phase).toBe("scores");
+        r.host.send("hold");
+        await tick(1600);
+      } else await tick(1000);
+    }
+    expect(r.host.view.phase).toBe("done");
+    expect(breaks).toBe(1);
+    // The little test library runs out before sixty; what matters is that it never stops short of that.
+    expect(asked).toBeGreaterThan(20);
+  });
+
+  it("can be cut short by the host at any point, standings kept", async () => {
+    const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf"], questions: 100 });
+    await begin(r);
+    r.seats[0].send("answer", { answer: truth(r.code) });
+    r.seats[1].send("answer", { answer: wrong(r.code) });
+    r.host.send("stop");
+    expect(r.host.view.phase).toBe("done");
+    expect(me(r.host).score).toBeGreaterThan(0);
+  });
+
+  it("has a mixed round only when it is on and there are topics enough", async () => {
+    const seen = async (settings: Partial<GameSettings>) => {
+      const r = room(["Hamada", "Mokhtar"], { types: ["mc", "tf"], questions: 30, show: false, ...settings });
+      await begin(r);
+      const cats = new Set<string | null>();
+      await playUntil(r, () => (cats.add(r.host.view.cat), r.host.view.phase === "done"), (i) => (i === 0 ? "right" : "wrong"));
+      return cats.has("x-mix");
+    };
+    expect(await seen({ mixed: true })).toBe(true);
+    expect(await seen({ mixed: false })).toBe(false);
+    expect(await seen({ mixed: true, cats: ["a-film", "w-geo"] })).toBe(false);
+  });
+});
+
 describe("learning from play", () => {
   it("counts how each question was answered, and which option was picked", async () => {
     const r = room(["Hamada", "Mokhtar"], { types: ["mc"] });

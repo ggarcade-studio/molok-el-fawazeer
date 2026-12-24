@@ -1,7 +1,7 @@
 "use client";
 
 import { fill, MIX_TEXT, questionsLabel, TYPE_TEXT } from "@/lib/strings";
-import { CATEGORIES, categoryOf, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
+import { CATEGORIES, categoryOf, helpSets, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
 import { HELP_FACE } from "./HelpBar";
 import { useLang } from "./Providers";
 
@@ -40,6 +40,7 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
     { key: "pick", name: t.twistPick, hint: t.twistPickHint },
     { key: "wager", name: t.twistWager, hint: t.twistWagerHint },
     { key: "show", name: t.twistShow, hint: t.twistShowHint },
+    { key: "mixed", name: t.twistMixed, hint: t.twistMixedHint },
   ] as const;
   // The help tools, each with the face it has on its button in the game.
   const helps = [
@@ -153,6 +154,11 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
       {!local && (
         <fieldset disabled={disabled}>
           <legend className="display mb-2 text-xl">{t.helpTitle}</legend>
+          {helpSets(value.questions) > 1 && (
+            <p className="mb-2 text-sm molok:font-bold classic:font-semibold molok:text-gold classic:text-mango" data-help-sets>
+              {fill(t.helpLong, { n: helpSets(value.questions) })}
+            </p>
+          )}
           <div className="grid gap-2 sm:grid-cols-2">
             {helps.map((help) => (
               <button key={help.key} type="button" role="switch" aria-checked={value[help.key]} aria-label={help.name} className="switch" data-help-setting={help.key} onClick={() => onChange({ [help.key]: !value[help.key] })}>
@@ -187,17 +193,18 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
         </fieldset>
       )}
 
-      {stock && <StockLine stock={stock} />}
+      {stock && <StockLine stock={stock} asks={local ? 0 : value.questions} />}
     </div>
   );
 }
 
 /** How many questions fit the settings, and how many of them this crew has not seen. */
-function StockLine({ stock }: { stock: { total: number; fresh: number } }) {
+function StockLine({ stock, asks }: { stock: { total: number; fresh: number }; asks: number }) {
   const { t } = useLang();
   return (
     <p className={`panel classic:rounded-2xl classic:px-4 molok:!py-2 classic:py-3 text-sm molok:font-bold classic:font-semibold ${stock.total === 0 ? "molok:text-red-dk classic:bg-tomato classic:text-ink" : "classic:bg-plum"}`} role="status" data-stock={`${stock.fresh}/${stock.total}`}>
       {stock.total === 0 ? t.stockNone : fill(t.stockLine, { fresh: stock.fresh.toLocaleString("en-US"), total: stock.total.toLocaleString("en-US") })}
+      {stock.fresh > 0 && stock.fresh < asks && <span className="block molok:text-red-dk classic:opacity-80">{t.stockShort}</span>}
       {stock.total > 0 && stock.fresh === 0 && <span className="block molok:text-red-dk classic:opacity-80">{t.stockDry}</span>}
     </p>
   );
@@ -222,6 +229,7 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
     [value.pick, t.twistPick],
     [value.wager, t.twistWager],
     [value.show, t.twistShow],
+    [value.mixed, t.twistMixed],
   ] as const;
   const helps = [
     [value.joker, HELP_FACE.double, t.twistJoker, t.twistJokerHint],
@@ -267,7 +275,7 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
           </li>
         ))}
       </ul>
-      {stock && <StockLine stock={stock} />}
+      {stock && <StockLine stock={stock} asks={value.questions} />}
     </section>
   );
 }
