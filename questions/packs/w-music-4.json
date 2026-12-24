@@ -1,0 +1,1387 @@
+{
+ "pack": "w-music-4",
+ "questions": [
+  {
+   "id": "w-music-4-001",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Billie Jean»؟",
+    "en": "Who sang \"Billie Jean\"?"
+   },
+   "a": {
+    "ar": "مايكل جاكسون",
+    "en": "Michael Jackson"
+   },
+   "x": [
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "إلفيس بريسلي",
+     "en": "Elvis Presley"
+    },
+    {
+     "ar": "لويس فونسي",
+     "en": "Luis Fonsi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Billie Jean",
+     "ev": [
+      "Michael Jackson",
+      "billie",
+      "jean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-002",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Waka Waka» بتاعة مين؟",
+    "en": "\"Waka Waka\" is whose hit?"
+   },
+   "a": {
+    "ar": "شاكيرا",
+    "en": "Shakira"
+   },
+   "x": [
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    },
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    },
+    {
+     "ar": "أديل",
+     "en": "Adele"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Waka Waka (This Time for Africa)",
+     "ev": [
+      "Shakira",
+      "waka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-003",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Gangnam Style»؟",
+    "en": "Who sang \"Gangnam Style\"?"
+   },
+   "a": {
+    "ar": "ساي",
+    "en": "Psy"
+   },
+   "x": [
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "جاستن بيبر",
+     "en": "Justin Bieber"
+    },
+    {
+     "ar": "إيمينيم",
+     "en": "Eminem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gangnam Style",
+     "ev": [
+      "Psy",
+      "gangnam",
+      "style",
+      "sang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-004",
+   "cat": "w-music",
+   "d": 1,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Umbrella» بتاعة ريهانا.",
+    "en": "\"Umbrella\" is a song by Rihanna."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Umbrella (song)",
+     "ev": [
+      "Rihanna",
+      "umbrella",
+      "songs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-005",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Dancing Queen»؟",
+    "en": "Who sang \"Dancing Queen\"?"
+   },
+   "a": {
+    "ar": "آبا",
+    "en": "ABBA"
+   },
+   "x": [
+    {
+     "ar": "بون جوفي",
+     "en": "Bon Jovi"
+    },
+    {
+     "ar": "باكستريت بويز",
+     "en": "Backstreet Boys"
+    },
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dancing Queen",
+     "ev": [
+      "ABBA",
+      "dancing",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-006",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Hotel California» بتاعة مين؟",
+    "en": "\"Hotel California\" is whose hit?"
+   },
+   "a": {
+    "ar": "إيجلز",
+    "en": "Eagles"
+   },
+   "x": [
+    {
+     "ar": "بوني إم",
+     "en": "Boney M."
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hotel California (song)",
+     "ev": [
+      "Eagles",
+      "hotel",
+      "california"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-007",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Numb»؟",
+    "en": "Who sang \"Numb\"?"
+   },
+   "a": {
+    "ar": "لينكين بارك",
+    "en": "Linkin Park"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "بوني إم",
+     "en": "Boney M."
+    },
+    {
+     "ar": "إيجلز",
+     "en": "Eagles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Numb (Linkin Park song)",
+     "ev": [
+      "Linkin Park",
+      "numb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-008",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Poker Face» بتاعة تايلور سويفت.",
+    "en": "\"Poker Face\" is a song by Taylor Swift."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «Poker Face» بتاعة ليدي جاجا.",
+    "en": "\"Poker Face\" is a song by Lady Gaga."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poker Face (song)",
+     "ev": [
+      "Lady Gaga",
+      "poker",
+      "face",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-009",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Halo»؟",
+    "en": "Who sang \"Halo\"?"
+   },
+   "a": {
+    "ar": "بيونسيه",
+    "en": "Beyoncé"
+   },
+   "x": [
+    {
+     "ar": "ليدي جاجا",
+     "en": "Lady Gaga"
+    },
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    },
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Halo (Beyoncé song)",
+     "ev": [
+      "Beyoncé",
+      "halo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-010",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Blinding Lights» بتاعة مين؟",
+    "en": "\"Blinding Lights\" is whose hit?"
+   },
+   "a": {
+    "ar": "ذا ويكند",
+    "en": "The Weeknd"
+   },
+   "x": [
+    {
+     "ar": "إلفيس بريسلي",
+     "en": "Elvis Presley"
+    },
+    {
+     "ar": "لويس فونسي",
+     "en": "Luis Fonsi"
+    },
+    {
+     "ar": "جوتييه",
+     "en": "Gotye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blinding Lights",
+     "ev": [
+      "The Weeknd",
+      "blinding",
+      "lights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-011",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Bad Guy»؟",
+    "en": "Who sang \"Bad Guy\"?"
+   },
+   "a": {
+    "ar": "بيلي أيليش",
+    "en": "Billie Eilish"
+   },
+   "x": [
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    },
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    },
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bad Guy (song)",
+     "ev": [
+      "Billie Eilish",
+      "bad",
+      "guy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-012",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Levitating» بتاعة دوا ليبا.",
+    "en": "\"Levitating\" is a song by Dua Lipa."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Levitating",
+     "ev": [
+      "Dua Lipa",
+      "levitation",
+      "songs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-013",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Flowers»؟",
+    "en": "Who sang \"Flowers\"?"
+   },
+   "a": {
+    "ar": "مايلي سايرس",
+    "en": "Miley Cyrus"
+   },
+   "x": [
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    },
+    {
+     "ar": "ليدي جاجا",
+     "en": "Lady Gaga"
+    },
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flowers (Miley Cyrus song)",
+     "ev": [
+      "Miley Cyrus",
+      "flowers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-014",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «I Want It That Way» بتاعة مين؟",
+    "en": "\"I Want It That Way\" is whose hit?"
+   },
+   "a": {
+    "ar": "باكستريت بويز",
+    "en": "Backstreet Boys"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "بوني إم",
+     "en": "Boney M."
+    },
+    {
+     "ar": "إيجلز",
+     "en": "Eagles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "I Want It That Way",
+     "ev": [
+      "Backstreet Boys",
+      "want",
+      "way"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-015",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Viva la Vida»؟",
+    "en": "Who sang \"Viva la Vida\"?"
+   },
+   "a": {
+    "ar": "كولدبلاي",
+    "en": "Coldplay"
+   },
+   "x": [
+    {
+     "ar": "بون جوفي",
+     "en": "Bon Jovi"
+    },
+    {
+     "ar": "باكستريت بويز",
+     "en": "Backstreet Boys"
+    },
+    {
+     "ar": "بوني إم",
+     "en": "Boney M."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Viva la Vida",
+     "ev": [
+      "Coldplay",
+      "viva",
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-016",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Believer» بتاعة بوني إم.",
+    "en": "\"Believer\" is a song by Boney M.."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «Believer» بتاعة إيماجن دراجونز.",
+    "en": "\"Believer\" is a song by Imagine Dragons."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Believer (Imagine Dragons song)",
+     "ev": [
+      "Imagine Dragons",
+      "believer",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-017",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «...Baby One More Time»؟",
+    "en": "Who sang \"...Baby One More Time\"?"
+   },
+   "a": {
+    "ar": "بريتني سبيرز",
+    "en": "Britney Spears"
+   },
+   "x": [
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    },
+    {
+     "ar": "أديل",
+     "en": "Adele"
+    },
+    {
+     "ar": "مايلي سايرس",
+     "en": "Miley Cyrus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "...Baby One More Time (song)",
+     "ev": [
+      "Britney Spears",
+      "baby",
+      "time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-018",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Barbie Girl» بتاعة مين؟",
+    "en": "\"Barbie Girl\" is whose hit?"
+   },
+   "a": {
+    "ar": "أكوا",
+    "en": "Aqua"
+   },
+   "x": [
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    },
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barbie Girl",
+     "ev": [
+      "Aqua",
+      "barbie",
+      "girl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-019",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Happy»؟",
+    "en": "Who sang \"Happy\"?"
+   },
+   "a": {
+    "ar": "فاريل ويليامز",
+    "en": "Pharrell Williams"
+   },
+   "x": [
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    },
+    {
+     "ar": "إلفيس بريسلي",
+     "en": "Elvis Presley"
+    },
+    {
+     "ar": "لويس فونسي",
+     "en": "Luis Fonsi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Happy (Pharrell Williams song)",
+     "ev": [
+      "Pharrell Williams",
+      "happy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-020",
+   "cat": "w-music",
+   "d": 3,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Livin' on a Prayer» بتاعة بون جوفي.",
+    "en": "\"Livin' on a Prayer\" is a song by Bon Jovi."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Livin' on a Prayer",
+     "ev": [
+      "Bon Jovi",
+      "livin",
+      "prayer",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-021",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Rasputin»؟",
+    "en": "Who sang \"Rasputin\"?"
+   },
+   "a": {
+    "ar": "بوني إم",
+    "en": "Boney M."
+   },
+   "x": [
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rasputin (song)",
+     "ev": [
+      "Boney M.",
+      "rasputin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-022",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Somebody That I Used to Know» بتاعة مين؟",
+    "en": "\"Somebody That I Used to Know\" is whose hit?"
+   },
+   "a": {
+    "ar": "جوتييه",
+    "en": "Gotye"
+   },
+   "x": [
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    },
+    {
+     "ar": "مايكل جاكسون",
+     "en": "Michael Jackson"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Somebody That I Used to Know",
+     "ev": [
+      "Gotye",
+      "somebody",
+      "know"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-023",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «Alors on danse»؟",
+    "en": "Who sang \"Alors on danse\"?"
+   },
+   "a": {
+    "ar": "ستروماي",
+    "en": "Stromae"
+   },
+   "x": [
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    },
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alors on danse",
+     "ev": [
+      "Stromae",
+      "alors",
+      "danse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-024",
+   "cat": "w-music",
+   "d": 3,
+   "type": "tf",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Jailhouse Rock» بتاعة إيمينيم.",
+    "en": "\"Jailhouse Rock\" is a song by Eminem."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «Jailhouse Rock» بتاعة إلفيس بريسلي.",
+    "en": "\"Jailhouse Rock\" is a song by Elvis Presley."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jailhouse Rock (song)",
+     "ev": [
+      "Elvis Presley",
+      "jailhouse",
+      "rock",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-025",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين اللي غنى «No Woman, No Cry»؟",
+    "en": "Who sang \"No Woman, No Cry\"?"
+   },
+   "a": {
+    "ar": "بوب مارلي",
+    "en": "Bob Marley"
+   },
+   "x": [
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    },
+    {
+     "ar": "ستروماي",
+     "en": "Stromae"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "No Woman, No Cry",
+     "ev": [
+      "Bob Marley",
+      "woman",
+      "cry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-026",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Hey Jude» بتاعة مين؟",
+    "en": "\"Hey Jude\" is whose hit?"
+   },
+   "a": {
+    "ar": "البيتلز",
+    "en": "The Beatles"
+   },
+   "x": [
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    },
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hey Jude",
+     "ev": [
+      "The Beatles",
+      "hey",
+      "jude",
+      "hit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-027",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "سيلين ديون من أنهي بلد؟",
+    "en": "Which country is Celine Dion from?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Celine Dion",
+     "ev": [
+      "Canada",
+      "celine",
+      "dion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-028",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة آبا من أنهي بلد؟",
+    "en": "Which country is the group ABBA from?"
+   },
+   "a": {
+    "ar": "السويد",
+    "en": "Sweden"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ABBA",
+     "ev": [
+      "Sweden",
+      "abba",
+      "groups"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-029",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة U2 من أنهي بلد؟",
+    "en": "Which country is the band U2 from?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "U2",
+     "ev": [
+      "Ireland",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-030",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "ذا ويكند من أنهي بلد؟",
+    "en": "Which country is The Weeknd from?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Weeknd",
+     "ev": [
+      "Canada",
+      "weeknd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-031",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "ديفيد جيتا من أنهي بلد؟",
+    "en": "Which country is David Guetta from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "David Guetta",
+     "ev": [
+      "France",
+      "david",
+      "guetta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-032",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "لورد من أنهي بلد؟",
+    "en": "Which country is Lorde from?"
+   },
+   "a": {
+    "ar": "نيوزيلندا",
+    "en": "New Zealand"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lorde",
+     "ev": [
+      "New Zealand",
+      "lorde"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-033",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "ستروماي من أنهي بلد؟",
+    "en": "Which country is Stromae from?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stromae",
+     "ev": [
+      "Belgium",
+      "stromae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-034",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "بيورك من أنهي بلد؟",
+    "en": "Which country is Björk from?"
+   },
+   "a": {
+    "ar": "أيسلندا",
+    "en": "Iceland"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Björk",
+     "ev": [
+      "Iceland",
+      "bjork"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-035",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة AC/DC من أنهي بلد؟",
+    "en": "Which country is the band AC/DC from?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "AC/DC",
+     "ev": [
+      "Australia",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-036",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "بيرنا بوي من أنهي بلد؟",
+    "en": "Which country is Burna Boy from?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    },
+    {
+     "ar": "بورتوريكو",
+     "en": "Puerto Rico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Burna Boy",
+     "ev": [
+      "Nigeria",
+      "burna",
+      "boy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-4-037",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "كايجو من أنهي بلد؟",
+    "en": "Which country is Kygo from?"
+   },
+   "a": {
+    "ar": "النرويج",
+    "en": "Norway"
+   },
+   "x": [
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "بورتوريكو",
+     "en": "Puerto Rico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kygo",
+     "ev": [
+      "Norway",
+      "kygo"
+     ]
+    }
+   ]
+  }
+ ]
+}

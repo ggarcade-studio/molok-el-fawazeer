@@ -1,0 +1,1039 @@
+{
+ "pack": "w-games-4",
+ "questions": [
+  {
+   "id": "w-games-4-001",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "سي جيه (كارل جونسون) من أنهي لعبة؟",
+    "en": "Which game is CJ (Carl Johnson) from?"
+   },
+   "a": {
+    "ar": "GTA: San Andreas",
+    "en": "GTA: San Andreas"
+   },
+   "x": [
+    {
+     "ar": "Assassin's Creed II",
+     "en": "Assassin's Creed II"
+    },
+    {
+     "ar": "Mortal Kombat",
+     "en": "Mortal Kombat"
+    },
+    {
+     "ar": "GTA V",
+     "en": "GTA V"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carl Johnson (Grand Theft Auto)",
+     "ev": [
+      "San Andreas",
+      "carl",
+      "johnson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-002",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـلارا كروفت، تبقى أنهي لعبة؟",
+    "en": "You are playing as Lara Croft. Which game is it?"
+   },
+   "a": {
+    "ar": "Tomb Raider",
+    "en": "Tomb Raider"
+   },
+   "x": [
+    {
+     "ar": "Crash Bandicoot",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "GTA: San Andreas",
+     "en": "GTA: San Andreas"
+    },
+    {
+     "ar": "Metal Gear Solid",
+     "en": "Metal Gear Solid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lara Croft",
+     "ev": [
+      "Tomb Raider",
+      "laracroftinfobox"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-003",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "سكوربيون من أنهي لعبة؟",
+    "en": "Which game is Scorpion from?"
+   },
+   "a": {
+    "ar": "Mortal Kombat",
+    "en": "Mortal Kombat"
+   },
+   "x": [
+    {
+     "ar": "Horizon Zero Dawn",
+     "en": "Horizon Zero Dawn"
+    },
+    {
+     "ar": "The Witcher",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "Half-Life",
+     "en": "Half-Life"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scorpion (Mortal Kombat)",
+     "ev": [
+      "Mortal Kombat",
+      "scorpion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-004",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـنيثان دريك، تبقى أنهي لعبة؟",
+    "en": "You are playing as Nathan Drake. Which game is it?"
+   },
+   "a": {
+    "ar": "Uncharted",
+    "en": "Uncharted"
+   },
+   "x": [
+    {
+     "ar": "Call of Duty: Modern Warfare",
+     "en": "Call of Duty: Modern Warfare"
+    },
+    {
+     "ar": "Final Fantasy VII",
+     "en": "Final Fantasy VII"
+    },
+    {
+     "ar": "God of War",
+     "en": "God of War"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nathan Drake",
+     "ev": [
+      "Uncharted",
+      "nathan",
+      "drake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-005",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "العميل 47 من أنهي لعبة؟",
+    "en": "Which game is Agent 47 from?"
+   },
+   "a": {
+    "ar": "Hitman",
+    "en": "Hitman"
+   },
+   "x": [
+    {
+     "ar": "The Witcher",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "Assassin's Creed II",
+     "en": "Assassin's Creed II"
+    },
+    {
+     "ar": "Mortal Kombat",
+     "en": "Mortal Kombat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Agent 47",
+     "ev": [
+      "Hitman",
+      "agent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-006",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـإيزيو أوديتوري، تبقى أنهي لعبة؟",
+    "en": "You are playing as Ezio Auditore. Which game is it?"
+   },
+   "a": {
+    "ar": "Assassin's Creed II",
+    "en": "Assassin's Creed II"
+   },
+   "x": [
+    {
+     "ar": "Uncharted",
+     "en": "Uncharted"
+    },
+    {
+     "ar": "GTA V",
+     "en": "GTA V"
+    },
+    {
+     "ar": "Halo",
+     "en": "Halo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ezio Auditore",
+     "ev": [
+      "Assassin's Creed II",
+      "ezio",
+      "auditore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-007",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "جويل ميلر من أنهي لعبة؟",
+    "en": "Which game is Joel Miller from?"
+   },
+   "a": {
+    "ar": "The Last of Us",
+    "en": "The Last of Us"
+   },
+   "x": [
+    {
+     "ar": "Crash Bandicoot",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "GTA: San Andreas",
+     "en": "GTA: San Andreas"
+    },
+    {
+     "ar": "Metal Gear Solid",
+     "en": "Metal Gear Solid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joel (The Last of Us)",
+     "ev": [
+      "The Last of Us",
+      "joel",
+      "miller"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-008",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـجيرالت، تبقى أنهي لعبة؟",
+    "en": "You are playing as Geralt of Rivia. Which game is it?"
+   },
+   "a": {
+    "ar": "The Witcher",
+    "en": "The Witcher"
+   },
+   "x": [
+    {
+     "ar": "Half-Life",
+     "en": "Half-Life"
+    },
+    {
+     "ar": "Max Payne",
+     "en": "Max Payne"
+    },
+    {
+     "ar": "Crash Bandicoot",
+     "en": "Crash Bandicoot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Geralt of Rivia",
+     "ev": [
+      "The Witcher",
+      "geralt",
+      "rivia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-009",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "كابتن برايس من أنهي لعبة؟",
+    "en": "Which game is Captain Price from?"
+   },
+   "a": {
+    "ar": "Call of Duty: Modern Warfare",
+    "en": "Call of Duty: Modern Warfare"
+   },
+   "x": [
+    {
+     "ar": "Horizon Zero Dawn",
+     "en": "Horizon Zero Dawn"
+    },
+    {
+     "ar": "Hitman",
+     "en": "Hitman"
+    },
+    {
+     "ar": "The Witcher",
+     "en": "The Witcher"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain Price",
+     "ev": [
+      "Call of Duty: Modern Warfare",
+      "captain",
+      "price"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-010",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـآرثر مورجان، تبقى أنهي لعبة؟",
+    "en": "You are playing as Arthur Morgan. Which game is it?"
+   },
+   "a": {
+    "ar": "Red Dead Redemption 2",
+    "en": "Red Dead Redemption 2"
+   },
+   "x": [
+    {
+     "ar": "Assassin's Creed II",
+     "en": "Assassin's Creed II"
+    },
+    {
+     "ar": "Mortal Kombat",
+     "en": "Mortal Kombat"
+    },
+    {
+     "ar": "Uncharted",
+     "en": "Uncharted"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arthur Morgan",
+     "ev": [
+      "Red Dead Redemption 2",
+      "arthur",
+      "morgan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-011",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "سوليد سنيك من أنهي لعبة؟",
+    "en": "Which game is Solid Snake from?"
+   },
+   "a": {
+    "ar": "Metal Gear Solid",
+    "en": "Metal Gear Solid"
+   },
+   "x": [
+    {
+     "ar": "Crash Bandicoot",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "GTA: San Andreas",
+     "en": "GTA: San Andreas"
+    },
+    {
+     "ar": "The Legend of Zelda",
+     "en": "The Legend of Zelda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Solid Snake",
+     "ev": [
+      "Metal Gear Solid",
+      "snake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-012",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـليون كينيدي، تبقى أنهي لعبة؟",
+    "en": "You are playing as Leon S. Kennedy. Which game is it?"
+   },
+   "a": {
+    "ar": "Resident Evil 4",
+    "en": "Resident Evil 4"
+   },
+   "x": [
+    {
+     "ar": "Crash Bandicoot",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "GTA: San Andreas",
+     "en": "GTA: San Andreas"
+    },
+    {
+     "ar": "Metal Gear Solid",
+     "en": "Metal Gear Solid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leon S. Kennedy",
+     "ev": [
+      "Resident Evil 4",
+      "leon",
+      "kennedy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-013",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "جوردون فريمان من أنهي لعبة؟",
+    "en": "Which game is Gordon Freeman from?"
+   },
+   "a": {
+    "ar": "Half-Life",
+    "en": "Half-Life"
+   },
+   "x": [
+    {
+     "ar": "The Witcher",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "Hitman",
+     "en": "Hitman"
+    },
+    {
+     "ar": "GTA V",
+     "en": "GTA V"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gordon Freeman",
+     "ev": [
+      "Half-Life",
+      "gordon",
+      "freeman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-014",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لو اللاعب بيلعب بـألوي، تبقى أنهي لعبة؟",
+    "en": "You are playing as Aloy. Which game is it?"
+   },
+   "a": {
+    "ar": "Horizon Zero Dawn",
+    "en": "Horizon Zero Dawn"
+   },
+   "x": [
+    {
+     "ar": "Call of Duty: Modern Warfare",
+     "en": "Call of Duty: Modern Warfare"
+    },
+    {
+     "ar": "Final Fantasy VII",
+     "en": "Final Fantasy VII"
+    },
+    {
+     "ar": "God of War",
+     "en": "God of War"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aloy",
+     "ev": [
+      "Horizon Zero Dawn",
+      "aloy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-015",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "كلاود سترايف من أنهي لعبة؟",
+    "en": "Which game is Cloud Strife from?"
+   },
+   "a": {
+    "ar": "Final Fantasy VII",
+    "en": "Final Fantasy VII"
+   },
+   "x": [
+    {
+     "ar": "Call of Duty: Modern Warfare",
+     "en": "Call of Duty: Modern Warfare"
+    },
+    {
+     "ar": "God of War",
+     "en": "God of War"
+    },
+    {
+     "ar": "Resident Evil 4",
+     "en": "Resident Evil 4"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cloud Strife",
+     "ev": [
+      "Final Fantasy VII",
+      "cloud",
+      "strife"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-016",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Minecraft؟",
+    "en": "Which company made Minecraft?"
+   },
+   "a": {
+    "ar": "موجانج",
+    "en": "Mojang"
+   },
+   "x": [
+    {
+     "ar": "روفيو",
+     "en": "Rovio"
+    },
+    {
+     "ar": "فالف",
+     "en": "Valve"
+    },
+    {
+     "ar": "ميهويو",
+     "en": "miHoYo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minecraft",
+     "ev": [
+      "Mojang",
+      "minecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-017",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Angry Birds؟",
+    "en": "Which company made Angry Birds?"
+   },
+   "a": {
+    "ar": "روفيو",
+    "en": "Rovio"
+   },
+   "x": [
+    {
+     "ar": "إلكترونيك آرتس (EA)",
+     "en": "Electronic Arts"
+    },
+    {
+     "ar": "فروم سوفتوير",
+     "en": "FromSoftware"
+    },
+    {
+     "ar": "نيانتيك",
+     "en": "Niantic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angry Birds",
+     "ev": [
+      "Rovio",
+      "angry",
+      "birds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-018",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Candy Crush Saga؟",
+    "en": "Which company made Candy Crush Saga?"
+   },
+   "a": {
+    "ar": "كينج",
+    "en": "King"
+   },
+   "x": [
+    {
+     "ar": "موجانج",
+     "en": "Mojang"
+    },
+    {
+     "ar": "فروم سوفتوير",
+     "en": "FromSoftware"
+    },
+    {
+     "ar": "بليزارد",
+     "en": "Blizzard"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Candy Crush Saga",
+     "ev": [
+      "King",
+      "candy",
+      "crush",
+      "saga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-019",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت League of Legends؟",
+    "en": "Which company made League of Legends?"
+   },
+   "a": {
+    "ar": "رايوت جيمز",
+    "en": "Riot Games"
+   },
+   "x": [
+    {
+     "ar": "روكستار",
+     "en": "Rockstar Games"
+    },
+    {
+     "ar": "سوبرسيل",
+     "en": "Supercell"
+    },
+    {
+     "ar": "نينتندو",
+     "en": "Nintendo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "League of Legends",
+     "ev": [
+      "Riot Games",
+      "league",
+      "legends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-020",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Counter-Strike 2؟",
+    "en": "Which company made Counter-Strike 2?"
+   },
+   "a": {
+    "ar": "فالف",
+    "en": "Valve"
+   },
+   "x": [
+    {
+     "ar": "روكستار",
+     "en": "Rockstar Games"
+    },
+    {
+     "ar": "نينتندو",
+     "en": "Nintendo"
+    },
+    {
+     "ar": "أكتيفيجن",
+     "en": "Activision"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Counter-Strike 2",
+     "ev": [
+      "Valve",
+      "counter",
+      "strike"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-021",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Sonic the Hedgehog؟",
+    "en": "Which company made Sonic the Hedgehog?"
+   },
+   "a": {
+    "ar": "سيجا",
+    "en": "Sega"
+   },
+   "x": [
+    {
+     "ar": "روكستار",
+     "en": "Rockstar Games"
+    },
+    {
+     "ar": "إيمانجي",
+     "en": "Imangi Studios"
+    },
+    {
+     "ar": "كونامي",
+     "en": "Konami"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sonic the Hedgehog",
+     "ev": [
+      "Sega",
+      "sonic",
+      "hedgehog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-022",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Temple Run؟",
+    "en": "Which company made Temple Run?"
+   },
+   "a": {
+    "ar": "إيمانجي",
+    "en": "Imangi Studios"
+   },
+   "x": [
+    {
+     "ar": "كابكوم",
+     "en": "Capcom"
+    },
+    {
+     "ar": "كونامي",
+     "en": "Konami"
+    },
+    {
+     "ar": "ميهويو",
+     "en": "miHoYo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Temple Run",
+     "ev": [
+      "Imangi Studios",
+      "temple",
+      "runner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-023",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Elden Ring؟",
+    "en": "Which company made Elden Ring?"
+   },
+   "a": {
+    "ar": "فروم سوفتوير",
+    "en": "FromSoftware"
+   },
+   "x": [
+    {
+     "ar": "بليزارد",
+     "en": "Blizzard"
+    },
+    {
+     "ar": "روكستار",
+     "en": "Rockstar Games"
+    },
+    {
+     "ar": "إلكترونيك آرتس (EA)",
+     "en": "Electronic Arts"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Elden Ring",
+     "ev": [
+      "FromSoftware",
+      "elden",
+      "ring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-024",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Genshin Impact؟",
+    "en": "Which company made Genshin Impact?"
+   },
+   "a": {
+    "ar": "ميهويو",
+    "en": "miHoYo"
+   },
+   "x": [
+    {
+     "ar": "إلكترونيك آرتس (EA)",
+     "en": "Electronic Arts"
+    },
+    {
+     "ar": "نيانتيك",
+     "en": "Niantic"
+    },
+    {
+     "ar": "كابكوم",
+     "en": "Capcom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Genshin Impact",
+     "ev": [
+      "miHoYo",
+      "genshin",
+      "impact"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-025",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت Just Dance؟",
+    "en": "Which company made Just Dance?"
+   },
+   "a": {
+    "ar": "يوبيسوفت",
+    "en": "Ubisoft"
+   },
+   "x": [
+    {
+     "ar": "إيبك جيمز",
+     "en": "Epic Games"
+    },
+    {
+     "ar": "كينج",
+     "en": "King"
+    },
+    {
+     "ar": "رايوت جيمز",
+     "en": "Riot Games"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Just Dance (video game series)",
+     "ev": [
+      "Ubisoft",
+      "just",
+      "dance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-4-026",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "game-maker",
+   "q": {
+    "ar": "أنهي شركة عملت The Sims؟",
+    "en": "Which company made The Sims?"
+   },
+   "a": {
+    "ar": "إلكترونيك آرتس (EA)",
+    "en": "Electronic Arts"
+   },
+   "x": [
+    {
+     "ar": "نيانتيك",
+     "en": "Niantic"
+    },
+    {
+     "ar": "فروم سوفتوير",
+     "en": "FromSoftware"
+    },
+    {
+     "ar": "إيبك جيمز",
+     "en": "Epic Games"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Sims",
+     "ev": [
+      "Electronic Arts",
+      "sims"
+     ]
+    }
+   ]
+  }
+ ]
+}

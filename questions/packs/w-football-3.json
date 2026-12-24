@@ -1,0 +1,1631 @@
+{
+ "pack": "w-football-3",
+ "questions": [
+  {
+   "id": "w-football-3-001",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي إنتر من أنهي مدينة؟",
+    "en": "Which city is the club Inter Milan from?"
+   },
+   "a": {
+    "ar": "ميلانو",
+    "en": "Milan"
+   },
+   "x": [
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    },
+    {
+     "ar": "بيرجامو",
+     "en": "Bergamo"
+    },
+    {
+     "ar": "نابولي",
+     "en": "Naples"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inter Milan",
+     "ev": [
+      "Milan",
+      "inter",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-002",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على أرسنال في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Arsenal at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "لندن",
+    "en": "London"
+   },
+   "x": [
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "جلاسجو",
+     "en": "Glasgow"
+    },
+    {
+     "ar": "ليدز",
+     "en": "Leeds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arsenal F.C.",
+     "ev": [
+      "London",
+      "arsenal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-003",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي جالطة سراي من أنهي مدينة؟",
+    "en": "Which city is the club Galatasaray from?"
+   },
+   "a": {
+    "ar": "إسطنبول",
+    "en": "Istanbul"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "روتردام",
+     "en": "Rotterdam"
+    },
+    {
+     "ar": "لشبونة",
+     "en": "Lisbon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Galatasaray S.K. (football)",
+     "ev": [
+      "Istanbul",
+      "galatasaray",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-004",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على يوفنتوس في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Juventus at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "تورينو",
+    "en": "Turin"
+   },
+   "x": [
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    },
+    {
+     "ar": "نابولي",
+     "en": "Naples"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Juventus FC",
+     "ev": [
+      "Turin",
+      "juventus",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-005",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي إيفرتون من أنهي مدينة؟",
+    "en": "Which city is the club Everton from?"
+   },
+   "a": {
+    "ar": "ليفربول",
+    "en": "Liverpool"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "جلاسجو",
+     "en": "Glasgow"
+    },
+    {
+     "ar": "برمنجهام",
+     "en": "Birmingham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Everton F.C.",
+     "ev": [
+      "Liverpool",
+      "everton",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-006",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على بنفيكا في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Benfica at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "لشبونة",
+    "en": "Lisbon"
+   },
+   "x": [
+    {
+     "ar": "روتردام",
+     "en": "Rotterdam"
+    },
+    {
+     "ar": "بورتو",
+     "en": "Porto"
+    },
+    {
+     "ar": "أمستردام",
+     "en": "Amsterdam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "S.L. Benfica",
+     "ev": [
+      "Lisbon",
+      "benfica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-007",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي أياكس من أنهي مدينة؟",
+    "en": "Which city is the club Ajax from?"
+   },
+   "a": {
+    "ar": "أمستردام",
+    "en": "Amsterdam"
+   },
+   "x": [
+    {
+     "ar": "بورتو",
+     "en": "Porto"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "AFC Ajax",
+     "ev": [
+      "Amsterdam",
+      "ajax",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-008",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على لاتسيو في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Lazio at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "روما",
+    "en": "Rome"
+   },
+   "x": [
+    {
+     "ar": "بيرجامو",
+     "en": "Bergamo"
+    },
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SS Lazio",
+     "ev": [
+      "Rome",
+      "lazio",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-009",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي بوكا جونيورز من أنهي مدينة؟",
+    "en": "Which city is the club Boca Juniors from?"
+   },
+   "a": {
+    "ar": "بوينس آيرس",
+    "en": "Buenos Aires"
+   },
+   "x": [
+    {
+     "ar": "مونتيفيديو",
+     "en": "Montevideo"
+    },
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "ساو باولو",
+     "en": "São Paulo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boca Juniors",
+     "ev": [
+      "Buenos Aires",
+      "boca",
+      "juniors",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-010",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على أستون فيلا في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Aston Villa at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "برمنجهام",
+    "en": "Birmingham"
+   },
+   "x": [
+    {
+     "ar": "ليدز",
+     "en": "Leeds"
+    },
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "مانشستر",
+     "en": "Manchester"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aston Villa F.C.",
+     "ev": [
+      "Birmingham",
+      "astonvilla2627h2l",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-011",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي ريال بيتيس من أنهي مدينة؟",
+    "en": "Which city is the club Real Betis from?"
+   },
+   "a": {
+    "ar": "إشبيلية",
+    "en": "Seville"
+   },
+   "x": [
+    {
+     "ar": "بلباو",
+     "en": "Bilbao"
+    },
+    {
+     "ar": "مدريد",
+     "en": "Madrid"
+    },
+    {
+     "ar": "سان سيباستيان",
+     "en": "San Sebastián"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Real Betis",
+     "ev": [
+      "Seville",
+      "real",
+      "betis",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-012",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على سيلتك في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Celtic at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "جلاسجو",
+    "en": "Glasgow"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "ليدز",
+     "en": "Leeds"
+    },
+    {
+     "ar": "برمنجهام",
+     "en": "Birmingham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Celtic F.C.",
+     "ev": [
+      "Glasgow",
+      "celtic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-013",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي أتالانتا من أنهي مدينة؟",
+    "en": "Which city is the club Atalanta from?"
+   },
+   "a": {
+    "ar": "بيرجامو",
+    "en": "Bergamo"
+   },
+   "x": [
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atalanta BC",
+     "ev": [
+      "Bergamo",
+      "atalanti",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-014",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على فيورنتينا في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Fiorentina at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "فلورنسا",
+    "en": "Florence"
+   },
+   "x": [
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ACF Fiorentina",
+     "ev": [
+      "Florence",
+      "fiorentina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-015",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي إسبانيول من أنهي مدينة؟",
+    "en": "Which city is the club Espanyol from?"
+   },
+   "a": {
+    "ar": "برشلونة",
+    "en": "Barcelona"
+   },
+   "x": [
+    {
+     "ar": "إشبيلية",
+     "en": "Seville"
+    },
+    {
+     "ar": "سان سيباستيان",
+     "en": "San Sebastián"
+    },
+    {
+     "ar": "بلباو",
+     "en": "Bilbao"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "RCD Espanyol",
+     "ev": [
+      "Barcelona",
+      "espanyol",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-016",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على سبورتنج في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Sporting CP at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "لشبونة",
+    "en": "Lisbon"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "بورتو",
+     "en": "Porto"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sporting CP",
+     "ev": [
+      "Lisbon",
+      "sporting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-017",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي فينورد من أنهي مدينة؟",
+    "en": "Which city is the club Feyenoord from?"
+   },
+   "a": {
+    "ar": "روتردام",
+    "en": "Rotterdam"
+   },
+   "x": [
+    {
+     "ar": "بورتو",
+     "en": "Porto"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Feyenoord",
+     "ev": [
+      "Rotterdam",
+      "feyenoord",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-018",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على فلامنجو في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Flamengo at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "ريو دي جانيرو",
+    "en": "Rio de Janeiro"
+   },
+   "x": [
+    {
+     "ar": "بوينس آيرس",
+     "en": "Buenos Aires"
+    },
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "مونتيفيديو",
+     "en": "Montevideo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "CR Flamengo",
+     "ev": [
+      "Rio de Janeiro",
+      "flamengo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-019",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "نادي ريال سوسيداد من أنهي مدينة؟",
+    "en": "Which city is the club Real Sociedad from?"
+   },
+   "a": {
+    "ar": "سان سيباستيان",
+    "en": "San Sebastián"
+   },
+   "x": [
+    {
+     "ar": "إشبيلية",
+     "en": "Seville"
+    },
+    {
+     "ar": "بلباو",
+     "en": "Bilbao"
+    },
+    {
+     "ar": "مدريد",
+     "en": "Madrid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Real Sociedad",
+     "ev": [
+      "San Sebastián",
+      "real",
+      "sociedad",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-020",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-city",
+   "q": {
+    "ar": "لو رايح تتفرج على كورينثيانز في ملعبه، تسافر أنهي مدينة؟",
+    "en": "To watch Corinthians at home, which city do you travel to?"
+   },
+   "a": {
+    "ar": "ساو باولو",
+    "en": "São Paulo"
+   },
+   "x": [
+    {
+     "ar": "ريو دي جانيرو",
+     "en": "Rio de Janeiro"
+    },
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "مونتيفيديو",
+     "en": "Montevideo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sport Club Corinthians Paulista",
+     "ev": [
+      "São Paulo",
+      "corinthians",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-021",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «أولد ترافورد» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Old Trafford?"
+   },
+   "a": {
+    "ar": "مانشستر يونايتد",
+    "en": "Manchester United"
+   },
+   "x": [
+    {
+     "ar": "نيوكاسل",
+     "en": "Newcastle United"
+    },
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "أرسنال",
+     "en": "Arsenal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Old Trafford",
+     "ev": [
+      "Manchester United",
+      "old",
+      "trafford",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-022",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «الكامب نو» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Camp Nou?"
+   },
+   "a": {
+    "ar": "برشلونة",
+    "en": "Barcelona"
+   },
+   "x": [
+    {
+     "ar": "فالنسيا",
+     "en": "Valencia"
+    },
+    {
+     "ar": "ريال مدريد",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "أتلتيكو مدريد",
+     "en": "Atlético Madrid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Camp Nou",
+     "ev": [
+      "Barcelona",
+      "camp",
+      "nou",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-023",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «أنفيلد» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Anfield?"
+   },
+   "a": {
+    "ar": "ليفربول",
+    "en": "Liverpool"
+   },
+   "x": [
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    },
+    {
+     "ar": "نيوكاسل",
+     "en": "Newcastle United"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anfield",
+     "ev": [
+      "Liverpool",
+      "anfield",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-024",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «ستامفورد بريدج» هو ملعب تشيلسي.",
+    "en": "Stamford Bridge is the home of Chelsea."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stamford Bridge (stadium)",
+     "ev": [
+      "Chelsea",
+      "stamford",
+      "bridge",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-025",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «أليانز أرينا» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Allianz Arena?"
+   },
+   "a": {
+    "ar": "بايرن ميونخ",
+    "en": "Bayern Munich"
+   },
+   "x": [
+    {
+     "ar": "ريفر بليت",
+     "en": "River Plate"
+    },
+    {
+     "ar": "مارسيليا",
+     "en": "Marseille"
+    },
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Allianz Arena",
+     "ev": [
+      "Bayern Munich",
+      "allianz",
+      "arena",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-026",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «ملعب الأمراء» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Parc des Princes?"
+   },
+   "a": {
+    "ar": "باريس سان جيرمان",
+    "en": "Paris Saint-Germain"
+   },
+   "x": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "ريفر بليت",
+     "en": "River Plate"
+    },
+    {
+     "ar": "مارسيليا",
+     "en": "Marseille"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parc des Princes",
+     "ev": [
+      "Paris Saint-Germain",
+      "parc",
+      "princes",
+      "des"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-027",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «سيجنال إيدونا بارك» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Signal Iduna Park?"
+   },
+   "a": {
+    "ar": "بوروسيا دورتموند",
+    "en": "Borussia Dortmund"
+   },
+   "x": [
+    {
+     "ar": "مارسيليا",
+     "en": "Marseille"
+    },
+    {
+     "ar": "ريفر بليت",
+     "en": "River Plate"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Westfalenstadion",
+     "ev": [
+      "Borussia Dortmund",
+      "signal",
+      "iduna",
+      "park"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-028",
+   "cat": "w-football",
+   "d": 3,
+   "type": "tf",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «سانت جيمس بارك» هو ملعب ليفربول.",
+    "en": "St James' Park is the home of Liverpool."
+   },
+   "a": false,
+   "note": {
+    "ar": "ملعب «سانت جيمس بارك» هو ملعب نيوكاسل.",
+    "en": "St James' Park is the home of Newcastle United."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "St James' Park",
+     "ev": [
+      "Newcastle United",
+      "james",
+      "park",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-029",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «الميستايا» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Mestalla?"
+   },
+   "a": {
+    "ar": "فالنسيا",
+    "en": "Valencia"
+   },
+   "x": [
+    {
+     "ar": "أتلتيكو مدريد",
+     "en": "Atlético Madrid"
+    },
+    {
+     "ar": "أتلتيك بلباو",
+     "en": "Athletic Bilbao"
+    },
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mestalla Stadium",
+     "ev": [
+      "Valencia",
+      "mestalla",
+      "groundbreaking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-030",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "stadium-club",
+   "q": {
+    "ar": "ملعب «فيلودروم» بتاع أنهي نادي؟",
+    "en": "Whose home ground is Stade Vélodrome?"
+   },
+   "a": {
+    "ar": "مارسيليا",
+    "en": "Marseille"
+   },
+   "x": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "ريفر بليت",
+     "en": "River Plate"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stade Vélodrome",
+     "ev": [
+      "Marseille",
+      "stade",
+      "velodrome",
+      "groundbreaking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-031",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«الأزوري» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"Gli Azzurri\"?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Italy national football team",
+     "ev": [
+      "Italy",
+      "gli",
+      "azzurri",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-032",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«التانجو (La Albiceleste)» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"La Albiceleste\"?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Argentina national football team",
+     "ev": [
+      "Argentina",
+      "albiceleste",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-033",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«الأسود الثلاثة» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Three Lions\"?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "England national football team",
+     "ev": [
+      "England",
+      "lions",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-034",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«لا روخا» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"La Roja\"?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spain national football team",
+     "ev": [
+      "Spain",
+      "roja",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-035",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«الشياطين الحمر» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Red Devils\"?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Belgium national football team",
+     "ev": [
+      "Belgium",
+      "red",
+      "devils",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-036",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«الأسود غير المروضة» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Indomitable Lions\"?"
+   },
+   "a": {
+    "ar": "الكاميرون",
+    "en": "Cameroon"
+   },
+   "x": [
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cameroon national football team",
+     "ev": [
+      "Cameroon",
+      "indomita",
+      "lions",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-037",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«الأفيال» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Elephants\"?"
+   },
+   "a": {
+    "ar": "كوت ديفوار",
+    "en": "Ivory Coast"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ivory Coast national football team",
+     "ev": [
+      "Ivory Coast",
+      "elephants",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-038",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«النسور الخضر الممتازة» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Super Eagles\"?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nigeria national football team",
+     "ev": [
+      "Nigeria",
+      "super",
+      "eagles",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-039",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«البافانا بافانا» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"Bafana Bafana\"?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "South Africa national soccer team",
+     "ev": [
+      "South Africa",
+      "bafana",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-040",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«البلاك ستارز» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Black Stars\"?"
+   },
+   "a": {
+    "ar": "غانا",
+    "en": "Ghana"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghana national football team",
+     "ev": [
+      "Ghana",
+      "black",
+      "stars",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-3-041",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "team-nickname",
+   "q": {
+    "ar": "«السوكيروز» لقب منتخب أنهي بلد؟",
+    "en": "Which national team is nicknamed \"The Socceroos\"?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Australia men's national soccer team",
+     "ev": [
+      "Australia",
+      "socceroos",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  }
+ ]
+}

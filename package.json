@@ -10,6 +10,8 @@
     "questions:check": "node scripts/check-packs.mjs",
     "questions:verify": "node scripts/verify-sources.mjs",
     "questions:pictures": "node scripts/build-pictures.mjs",
+    "questions:photos": "node scripts/build-photos.mjs",
+    "questions:draft": "node scripts/draft-pack.mjs",
     "questions:build": "node scripts/build-library.mjs",
     "bots": "node dev/bot.mjs",
     "lint": "eslint",

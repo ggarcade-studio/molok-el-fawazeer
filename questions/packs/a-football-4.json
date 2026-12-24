@@ -1,0 +1,1463 @@
+{
+ "pack": "a-football-4",
+ "questions": [
+  {
+   "id": "a-football-4-001",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي الترجي من أنهي بلد؟",
+    "en": "Which country is the club Espérance from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "الكونغو",
+     "en": "DR Congo"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Espérance Sportive de Tunis",
+     "ev": [
+      "Tunisia",
+      "esperance",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-002",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو الوداد بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Wydad are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    },
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wydad AC",
+     "ev": [
+      "Morocco",
+      "wydad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-003",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي النصر من أنهي بلد؟",
+    "en": "Which country is the club Al-Nassr from?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Nassr FC",
+     "ev": [
+      "Saudi Arabia",
+      "nassr",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-004",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو السد بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Al Sadd are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "قطر",
+    "en": "Qatar"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Sadd SC",
+     "ev": [
+      "Qatar",
+      "sadd",
+      "playing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-005",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي العين من أنهي بلد؟",
+    "en": "Which country is the club Al Ain from?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ain FC",
+     "ev": [
+      "United Arab Emirates",
+      "ain",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-006",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو شبيبة القبائل بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "JS Kabylie are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "JS Kabylie",
+     "ev": [
+      "Algeria",
+      "kabylie",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-007",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي مازيمبي من أنهي بلد؟",
+    "en": "Which country is the club TP Mazembe from?"
+   },
+   "a": {
+    "ar": "الكونغو",
+    "en": "DR Congo"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "TP Mazembe",
+     "ev": [
+      "DR Congo",
+      "mazembe",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-008",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو صن داونز بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Mamelodi Sundowns are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mamelodi Sundowns F.C.",
+     "ev": [
+      "South Africa",
+      "mamelodi",
+      "sundowns"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-009",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي المريخ من أنهي بلد؟",
+    "en": "Which country is the club Al-Merrikh from?"
+   },
+   "a": {
+    "ar": "السودان",
+    "en": "Sudan"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Merrikh SC",
+     "ev": [
+      "Sudan",
+      "merrikh",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-010",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو الفيصلي بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Al-Faisaly are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "الكونغو",
+     "en": "DR Congo"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Faisaly SC",
+     "ev": [
+      "Jordan",
+      "faisaly",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-011",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي النجم الساحلي من أنهي بلد؟",
+    "en": "Which country is the club Étoile du Sahel from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "الكونغو",
+     "en": "DR Congo"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Étoile Sportive du Sahel",
+     "ev": [
+      "Tunisia",
+      "sahel",
+      "club",
+      "etoile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-012",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو الزوراء بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Al-Zawraa are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Zawraa SC",
+     "ev": [
+      "Iraq",
+      "zawraa",
+      "home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-013",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي سيمبا من أنهي بلد؟",
+    "en": "Which country is the club Simba from?"
+   },
+   "a": {
+    "ar": "تنزانيا",
+    "en": "Tanzania"
+   },
+   "x": [
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Simba S.C.",
+     "ev": [
+      "Tanzania",
+      "simba",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-014",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو أسيك ميموزا بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "ASEC Mimosas are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "كوت ديفوار",
+    "en": "Ivory Coast"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الكونغو",
+     "en": "DR Congo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ASEC Mimosas",
+     "ev": [
+      "Ivory Coast",
+      "asec",
+      "mimosas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-015",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي أشانتي كوتوكو من أنهي بلد؟",
+    "en": "Which country is the club Asante Kotoko from?"
+   },
+   "a": {
+    "ar": "غانا",
+    "en": "Ghana"
+   },
+   "x": [
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asante Kotoko S.C.",
+     "ev": [
+      "Ghana",
+      "asante",
+      "kotoko",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-016",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو القادسية (بالأصفر) بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "Qadsia (in yellow) are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "الكويت",
+    "en": "Kuwait"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الكونغو",
+     "en": "DR Congo"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qadsia SC",
+     "ev": [
+      "Kuwait",
+      "qadsia",
+      "playing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-017",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "نادي العهد من أنهي بلد؟",
+    "en": "Which country is the club Al Ahed from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ahed FC",
+     "ev": [
+      "Lebanon",
+      "ahed",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-018",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-country",
+   "q": {
+    "ar": "لو نهضة بركان بيلعب على أرضه، يبقى الماتش في أنهي بلد؟",
+    "en": "RS Berkane are playing at home. Which country is the match in?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "RS Berkane",
+     "ev": [
+      "Morocco",
+      "berkane"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-019",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب حكيم زياش لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Hakim Ziyech play for?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hakim Ziyech",
+     "ev": [
+      "Morocco",
+      "hakim",
+      "ziyech",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-020",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب صامويل إيتو لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Samuel Eto'o play for?"
+   },
+   "a": {
+    "ar": "الكاميرون",
+    "en": "Cameroon"
+   },
+   "x": [
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samuel Eto'o",
+     "ev": [
+      "Cameroon",
+      "samuel",
+      "eto",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-021",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب ساديو ماني لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Sadio Mané play for?"
+   },
+   "a": {
+    "ar": "السنغال",
+    "en": "Senegal"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sadio Mané",
+     "ev": [
+      "Senegal",
+      "sadio",
+      "mane",
+      "nations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-022",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب يونس محمود لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Younis Mahmoud play for?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "سوريا",
+     "en": "Syria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Younis Mahmoud",
+     "ev": [
+      "Iraq",
+      "younis",
+      "mahmoud",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-023",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب سامي الجابر لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Sami Al-Jaber play for?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sami Al-Jaber",
+     "ev": [
+      "Saudi Arabia",
+      "sami",
+      "jaber",
+      "player"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-024",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب علي الحبسي لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Ali Al-Habsi play for?"
+   },
+   "a": {
+    "ar": "عمان",
+    "en": "Oman"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "ليبيريا",
+     "en": "Liberia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ali Al-Habsi",
+     "ev": [
+      "Oman",
+      "ali",
+      "habsi",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-025",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب عمر السومة لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Omar Al Somah play for?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Omar Al Somah",
+     "ev": [
+      "Syria",
+      "omar",
+      "somah",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-026",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب أكرم عفيف لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Akram Afif play for?"
+   },
+   "a": {
+    "ar": "قطر",
+    "en": "Qatar"
+   },
+   "x": [
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Akram Afif",
+     "ev": [
+      "Qatar",
+      "akram",
+      "afif",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-027",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب رابح ماجر لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Rabah Madjer play for?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rabah Madjer",
+     "ev": [
+      "Algeria",
+      "rabah",
+      "madjer",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-028",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب أسامواه جيان لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Asamoah Gyan play for?"
+   },
+   "a": {
+    "ar": "غانا",
+    "en": "Ghana"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asamoah Gyan",
+     "ev": [
+      "Ghana",
+      "asamoah",
+      "gyan",
+      "nations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-029",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب يايا توريه لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Yaya Touré play for?"
+   },
+   "a": {
+    "ar": "كوت ديفوار",
+    "en": "Ivory Coast"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "ليبيريا",
+     "en": "Liberia"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yaya Touré",
+     "ev": [
+      "Ivory Coast",
+      "yaya",
+      "toure",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-030",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب إيمانويل أديبايور لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Emmanuel Adebayor play for?"
+   },
+   "a": {
+    "ar": "توجو",
+    "en": "Togo"
+   },
+   "x": [
+    {
+     "ar": "ليبيريا",
+     "en": "Liberia"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emmanuel Adebayor",
+     "ev": [
+      "Togo",
+      "emmanuel",
+      "adebayor",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-031",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب يوسف المساكني لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Youssef Msakni play for?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "ليبيريا",
+     "en": "Liberia"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Youssef Msakni",
+     "ev": [
+      "Tunisia",
+      "youssef",
+      "msakni",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-032",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب علي مبخوت لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Ali Mabkhout play for?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "توجو",
+     "en": "Togo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ali Mabkhout",
+     "ev": [
+      "United Arab Emirates",
+      "ali",
+      "mabkhout",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-033",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب جورج وياه لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did George Weah play for?"
+   },
+   "a": {
+    "ar": "ليبيريا",
+    "en": "Liberia"
+   },
+   "x": [
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "George Weah",
+     "ev": [
+      "Liberia",
+      "george",
+      "weah",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-034",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب بدر المطوع لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Bader Al-Mutawa play for?"
+   },
+   "a": {
+    "ar": "الكويت",
+    "en": "Kuwait"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "ليبيريا",
+     "en": "Liberia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bader Al-Mutawa",
+     "ev": [
+      "Kuwait",
+      "bader",
+      "mutawa",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-035",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب جاي جاي أوكوشا لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Jay-Jay Okocha play for?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jay-Jay Okocha",
+     "ev": [
+      "Nigeria",
+      "jay",
+      "okocha",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-4-036",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-player-country",
+   "q": {
+    "ar": "اللاعب موسى التعمري لعب لمنتخب أنهي بلد؟",
+    "en": "Which national team did Musa Al-Taamari play for?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mousa Al-Tamari",
+     "ev": [
+      "Jordan",
+      "musa",
+      "taamari",
+      "national"
+     ]
+    }
+   ]
+  }
+ ]
+}

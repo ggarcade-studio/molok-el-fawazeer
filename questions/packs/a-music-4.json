@@ -1,0 +1,856 @@
+{
+ "pack": "a-music-4",
+ "questions": [
+  {
+   "id": "a-music-4-001",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «تملي معاك»؟",
+    "en": "Who sang \"Tamally Maak\"?"
+   },
+   "a": {
+    "ar": "عمرو دياب",
+    "en": "Amr Diab"
+   },
+   "x": [
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "شيرين عبد الوهاب",
+     "en": "Sherine"
+    },
+    {
+     "ar": "هيفاء وهبي",
+     "en": "Haifa Wehbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عمرو دياب",
+     "ev": [
+      "تملي معاك",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-002",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «إنت عمري» بصوت مين؟",
+    "en": "Whose voice is on \"Enta Omri\"?"
+   },
+   "a": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "x": [
+    {
+     "ar": "محمد عبد المطلب",
+     "en": "Mohamed Abdel Muttalib"
+    },
+    {
+     "ar": "داليدا",
+     "en": "Dalida"
+    },
+    {
+     "ar": "فيروز",
+     "en": "Fairuz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Enta Omri",
+     "ev": [
+      "Umm Kulthum",
+      "enta",
+      "omri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-003",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «آه ونص»؟",
+    "en": "Who sang \"Ah W Noss\"?"
+   },
+   "a": {
+    "ar": "نانسي عجرم",
+    "en": "Nancy Ajram"
+   },
+   "x": [
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "سعد لمجرد",
+     "en": "Saad Lamjarred"
+    },
+    {
+     "ar": "شيرين عبد الوهاب",
+     "en": "Sherine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نانسي عجرم",
+     "ev": [
+      "آه ونص",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-004",
+   "cat": "a-music",
+   "d": 1,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «بشرة خير» بصوت حسين الجسمي.",
+    "en": "\"Boshret Kheir\" was sung by Hussain Al Jassmi."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حسين الجسمي",
+     "ev": [
+      "بشرة خير",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-005",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «حلوة يا بلدي»؟",
+    "en": "Who sang \"Helwa Ya Baladi\"?"
+   },
+   "a": {
+    "ar": "داليدا",
+    "en": "Dalida"
+   },
+   "x": [
+    {
+     "ar": "محمد عبد المطلب",
+     "en": "Mohamed Abdel Muttalib"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    },
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweyah"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حلوة يا بلدي",
+     "ev": [
+      "داليدا",
+      "حلوه",
+      "بلدي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-006",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «قارئة الفنجان» بصوت مين؟",
+    "en": "Whose voice is on \"Qariat Al-Fingan (The Fortune Teller)\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "محمد عبد المطلب",
+     "en": "Mohamed Abdel Muttalib"
+    },
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "نجاة الصغيرة",
+     "en": "Nagat El-Sagheera"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "قارئة الفنجان",
+     "ev": [
+      "عبد الحليم حافظ",
+      "قاريه",
+      "الفنجان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-007",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «نسم علينا الهوى»؟",
+    "en": "Who sang \"Nassam Alayna El Hawa\"?"
+   },
+   "a": {
+    "ar": "فيروز",
+    "en": "Fairuz"
+   },
+   "x": [
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "نجاة الصغيرة",
+     "en": "Nagat El-Sagheera"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فيروز",
+     "ev": [
+      "فيروز",
+      "نسم",
+      "علينا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-008",
+   "cat": "a-music",
+   "d": 2,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «بتونس بيك» بصوت فريد الأطرش.",
+    "en": "\"Batwanes Beek\" was sung by Farid al-Atrash."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «بتونس بيك» بصوت وردة.",
+    "en": "\"Batwanes Beek\" was sung by Warda."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "وردة الجزائرية",
+     "ev": [
+      "بتونس بيك",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-009",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «يا حبيبتي يا مصر»؟",
+    "en": "Who sang \"Ya Habibti Ya Masr\"?"
+   },
+   "a": {
+    "ar": "شادية",
+    "en": "Shadia"
+   },
+   "x": [
+    {
+     "ar": "داليدا",
+     "en": "Dalida"
+    },
+    {
+     "ar": "فيروز",
+     "en": "Fairuz"
+    },
+    {
+     "ar": "محمد رشدي",
+     "en": "Mohamed Roshdy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شادية",
+     "ev": [
+      "يا حبيبتي يا مصر",
+      "غني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-010",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «زحمة يا دنيا زحمة» بصوت مين؟",
+    "en": "Whose voice is on \"Zahma Ya Donya Zahma\"?"
+   },
+   "a": {
+    "ar": "أحمد عدوية",
+    "en": "Ahmed Adaweyah"
+   },
+   "x": [
+    {
+     "ar": "محمد عبد المطلب",
+     "en": "Mohamed Abdel Muttalib"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    },
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أحمد عدوية",
+     "ev": [
+      "زحمة يا دنيا زحمة",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-011",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «رمضان جانا»؟",
+    "en": "Who sang \"Ramadan Gana\"?"
+   },
+   "a": {
+    "ar": "محمد عبد المطلب",
+    "en": "Mohamed Abdel Muttalib"
+   },
+   "x": [
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "نجاة الصغيرة",
+     "en": "Nagat El-Sagheera"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "محمد عبد المطلب",
+     "ev": [
+      "رمضان جانا",
+      "اغاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-012",
+   "cat": "a-music",
+   "d": 2,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «الليلة يا سمرا» بصوت محمد منير.",
+    "en": "\"El Leila Ya Samra\" was sung by Mohamed Mounir."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "محمد منير",
+     "ev": [
+      "الليلة يا سمرا",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-013",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «زوروني كل سنة مرة»؟",
+    "en": "Who sang \"Zorouni Kol Sana Marra\"?"
+   },
+   "a": {
+    "ar": "سيد درويش",
+    "en": "Sayed Darwish"
+   },
+   "x": [
+    {
+     "ar": "أسمهان",
+     "en": "Asmahan"
+    },
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سيد درويش",
+     "ev": [
+      "زوروني كل سنة مرة",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-014",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «رجب» بصوت مين؟",
+    "en": "Whose voice is on \"Ragab\"?"
+   },
+   "a": {
+    "ar": "هيفاء وهبي",
+    "en": "Haifa Wehbe"
+   },
+   "x": [
+    {
+     "ar": "كاظم الساهر",
+     "en": "Kadim Al Sahir"
+    },
+    {
+     "ar": "نانسي عجرم",
+     "en": "Nancy Ajram"
+    },
+    {
+     "ar": "صابر الرباعي",
+     "en": "Saber Rebaï"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "هيفاء وهبي",
+     "ev": [
+      "رجب",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-015",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «نمبر وان»؟",
+    "en": "Who sang \"Number One\"?"
+   },
+   "a": {
+    "ar": "محمد رمضان",
+    "en": "Mohamed Ramadan"
+   },
+   "x": [
+    {
+     "ar": "عمرو دياب",
+     "en": "Amr Diab"
+    },
+    {
+     "ar": "ويجز",
+     "en": "Wegz"
+    },
+    {
+     "ar": "سعد لمجرد",
+     "en": "Saad Lamjarred"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "محمد رمضان (ممثل)",
+     "ev": [
+      "نمبر وان",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-016",
+   "cat": "a-music",
+   "d": 2,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «سيدي منصور» بصوت أنغام.",
+    "en": "\"Sidi Mansour\" was sung by Angham."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «سيدي منصور» بصوت صابر الرباعي.",
+    "en": "\"Sidi Mansour\" was sung by Saber Rebaï."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صابر الرباعي",
+     "ev": [
+      "سيدي منصور",
+      "البوم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-017",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «عيون القلب»؟",
+    "en": "Who sang \"Oyoun El Alb\"?"
+   },
+   "a": {
+    "ar": "نجاة الصغيرة",
+    "en": "Nagat El-Sagheera"
+   },
+   "x": [
+    {
+     "ar": "أم كلثوم",
+     "en": "Umm Kulthum"
+    },
+    {
+     "ar": "محمد رشدي",
+     "en": "Mohamed Roshdy"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نجاة الصغيرة",
+     "ev": [
+      "عيون القلب",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-018",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «طاير يا هوا» بصوت مين؟",
+    "en": "Whose voice is on \"Tayer Ya Hawa\"?"
+   },
+   "a": {
+    "ar": "محمد رشدي",
+    "en": "Mohamed Roshdy"
+   },
+   "x": [
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    },
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweyah"
+    },
+    {
+     "ar": "داليدا",
+     "en": "Dalida"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "محمد رشدي",
+     "ev": [
+      "طاير يا هوا",
+      "اغاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-019",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «ليالي الأنس في فيينا»؟",
+    "en": "Who sang \"Layali El Ons Fi Vienna\"?"
+   },
+   "a": {
+    "ar": "أسمهان",
+    "en": "Asmahan"
+   },
+   "x": [
+    {
+     "ar": "محمد عبد المطلب",
+     "en": "Mohamed Abdel Muttalib"
+    },
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweyah"
+    },
+    {
+     "ar": "داليدا",
+     "en": "Dalida"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أسمهان",
+     "ev": [
+      "ليالي الأنس في فيينا",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-020",
+   "cat": "a-music",
+   "d": 3,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «عبالي» بصوت إليسا.",
+    "en": "\"Aa Bali\" was sung by Elissa."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "إليسا",
+     "ev": [
+      "عبالي",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-021",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «زي الهوا»؟",
+    "en": "Who sang \"Zay El Hawa\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "محمد رشدي",
+     "en": "Mohamed Roshdy"
+    },
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweyah"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عبد الحليم حافظ",
+     "ev": [
+      "زي الهوا",
+      "اغنيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-022",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «سألوني الناس» بصوت مين؟",
+    "en": "Whose voice is on \"Saalouni El Nas\"?"
+   },
+   "a": {
+    "ar": "فيروز",
+    "en": "Fairuz"
+   },
+   "x": [
+    {
+     "ar": "محمد رشدي",
+     "en": "Mohamed Roshdy"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweyah"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سألوني الناس",
+     "ev": [
+      "فيروز",
+      "سالوني",
+      "الناس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-023",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين اللي غنى «زيديني عشقًا»؟",
+    "en": "Who sang \"Zidini Ishqan\"?"
+   },
+   "a": {
+    "ar": "كاظم الساهر",
+    "en": "Kadim Al Sahir"
+   },
+   "x": [
+    {
+     "ar": "شيرين عبد الوهاب",
+     "en": "Sherine"
+    },
+    {
+     "ar": "هيفاء وهبي",
+     "en": "Haifa Wehbe"
+    },
+    {
+     "ar": "نانسي عجرم",
+     "en": "Nancy Ajram"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كاظم الساهر",
+     "ev": [
+      "زيديني عشقًا",
+      "اغاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-4-024",
+   "cat": "a-music",
+   "d": 3,
+   "type": "tf",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «قلبي عشقها» بصوت محمد رمضان.",
+    "en": "\"Alby Asheqha\" was sung by Mohamed Ramadan."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغنية «قلبي عشقها» بصوت راغب علامة.",
+    "en": "\"Alby Asheqha\" was sung by Ragheb Alama."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "راغب علامة",
+     "ev": [
+      "قلبي عشقها",
+      "اغنيه"
+     ]
+    }
+   ]
+  }
+ ]
+}

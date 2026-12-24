@@ -1,0 +1,1963 @@
+{
+ "pack": "w-animals-1",
+ "questions": [
+  {
+   "id": "w-animals-1-001",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي طائر أسرع وهو بينقض على فريسته من فوق؟",
+    "en": "Which bird is the fastest when it dives on its prey?"
+   },
+   "a": {
+    "ar": "الصقر الشاهين",
+    "en": "Peregrine falcon"
+   },
+   "x": [
+    {
+     "ar": "النسر الذهبي",
+     "en": "Golden eagle"
+    },
+    {
+     "ar": "النعامة",
+     "en": "Ostrich"
+    },
+    {
+     "ar": "البومة",
+     "en": "Owl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peregrine falcon",
+     "ev": [
+      "Peregrine falcon",
+      "fastest",
+      "bird of prey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-005",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "لسان الزرافة طوله حوالي كام سنتيمتر؟",
+    "en": "About how many centimetres long is a giraffe's tongue?"
+   },
+   "a": 45,
+   "unit": {
+    "ar": "سم",
+    "en": "cm"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giraffe",
+     "ev": [
+      "tongue",
+      "45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-006",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيقدسوا أنهي حيوان ومرتبط بالمعبودة باستت؟",
+    "en": "Which animal did ancient Egyptians link to the goddess Bastet?"
+   },
+   "a": {
+    "ar": "القطة",
+    "en": "Cat"
+   },
+   "x": [
+    {
+     "ar": "الكلب",
+     "en": "Dog"
+    },
+    {
+     "ar": "الصقر",
+     "en": "Falcon"
+    },
+    {
+     "ar": "التمساح",
+     "en": "Crocodile"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "cat",
+      "egyptian",
+      "bastet",
+      "ancient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-009",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الجمل بيخزن إيه في سنامه؟",
+    "en": "What does a camel store in its hump?"
+   },
+   "a": {
+    "ar": "دهون",
+    "en": "Fat"
+   },
+   "x": [
+    {
+     "ar": "ميه",
+     "en": "Water"
+    },
+    {
+     "ar": "هوا",
+     "en": "Air"
+    },
+    {
+     "ar": "لبن",
+     "en": "Milk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Camel",
+     "ev": [
+      "hump",
+      "fat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-010",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "صغير الضفدعة اللي بيعوم وله ديل اسمه إيه؟",
+    "en": "What is the swimming, tailed young of a frog called?"
+   },
+   "a": {
+    "ar": "أبو ذنيبة",
+    "en": "Tadpole"
+   },
+   "x": [
+    {
+     "ar": "اليرقة",
+     "en": "Caterpillar"
+    },
+    {
+     "ar": "الشرنقة",
+     "en": "Cocoon"
+    },
+    {
+     "ar": "الزريعة",
+     "en": "Fry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tadpole",
+     "ev": [
+      "Tadpole",
+      "frog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-011",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "اسم الكلب الوفي الياباني اللي فضل يستنى صاحبه عند محطة القطر سنين؟",
+    "en": "What was the loyal Japanese dog that waited for its owner at a train station for years?"
+   },
+   "a": {
+    "ar": "هاتشيكو",
+    "en": "Hachikō"
+   },
+   "x": [
+    {
+     "ar": "بالتو",
+     "en": "Balto"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    },
+    {
+     "ar": "لاسي",
+     "en": "Lassie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hachikō",
+     "ev": [
+      "Hachikō",
+      "station",
+      "waited"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-012",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي كلب أفريقي مشهور إنه مابينبحش زي باقي الكلاب؟",
+    "en": "Which African dog breed is known for not barking in the usual way?"
+   },
+   "a": {
+    "ar": "البسنجي",
+    "en": "Basenji"
+   },
+   "x": [
+    {
+     "ar": "البيجل",
+     "en": "Beagle"
+    },
+    {
+     "ar": "السلوقي",
+     "en": "Saluki"
+    },
+    {
+     "ar": "الهاسكي",
+     "en": "Husky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Basenji",
+     "ev": [
+      "Basenji",
+      "bark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-013",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الدولفين سمكة",
+    "en": "A dolphin is a fish."
+   },
+   "a": false,
+   "note": {
+    "ar": "الدولفين من الثدييات.",
+    "en": "Dolphins are mammals."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dolphin",
+     "ev": [
+      "dolphins",
+      "mammals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-014",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "النعامة بتدفن راسها في الرمل لما بتخاف",
+    "en": "An ostrich buries its head in the sand when scared."
+   },
+   "a": false,
+   "note": {
+    "ar": "دي مجرد خرافة شعبية.",
+    "en": "It is only a popular myth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ostrich effect",
+     "ev": [
+      "head in the sand",
+      "ostriches"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-015",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الخفاش أعمى تماماً",
+    "en": "Bats are completely blind."
+   },
+   "a": false,
+   "note": {
+    "ar": "الخفافيش بتشوف، ومفيش نوع منها أعمى تماماً.",
+    "en": "Bats can see."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "blind",
+      "can"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-016",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "ثعبان الكوبرا الملك بيعمل عش لبيضه",
+    "en": "The king cobra builds a nest for its eggs."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "King cobra",
+     "ev": [
+      "nest",
+      "eggs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-017",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "التمساح النيلي بيشيل صغاره في بقه",
+    "en": "The Nile crocodile carries its young in its mouth."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nile crocodile",
+     "ev": [
+      "mouth",
+      "hatchlings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-018",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أنثى البعوض هي اللي بتقرص مش الذكر",
+    "en": "It is the female mosquito that bites, not the male."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mosquito",
+     "ev": [
+      "female",
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-019",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "قنديل البحر عنده مخ كبير",
+    "en": "Jellyfish have a large brain."
+   },
+   "a": false,
+   "note": {
+    "ar": "قنديل البحر ما عندوش مخ.",
+    "en": "A jellyfish has no brain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jellyfish",
+     "ev": [
+      "brain",
+      "nervous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-020",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الكسلان مشهور إنه من أسرع حيوانات الغابة",
+    "en": "The sloth is known as one of the fastest animals in the forest."
+   },
+   "a": false,
+   "note": {
+    "ar": "الكسلان معروف ببطء حركته.",
+    "en": "The sloth is known for being slow."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sloth",
+     "ev": [
+      "slow",
+      "sloth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-021",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "القلب بتاع الحوت الأزرق ممكن يوزن حوالي كام كيلو؟",
+    "en": "Roughly how many kilograms can a blue whale's heart weigh?"
+   },
+   "a": 180,
+   "unit": {
+    "ar": "كيلو",
+    "en": "kg"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue whale",
+     "ev": [
+      "180",
+      "heart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-022",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من فصيلة القطط؟",
+    "en": "Which of these is not a member of the cat family?"
+   },
+   "a": {
+    "ar": "الضبع",
+    "en": "Hyena"
+   },
+   "x": [
+    {
+     "ar": "النمر",
+     "en": "Tiger"
+    },
+    {
+     "ar": "الفهد الصياد",
+     "en": "Cheetah"
+    },
+    {
+     "ar": "الوشق",
+     "en": "Lynx"
+    }
+   ],
+   "why": {
+    "ar": "التلاتة التانيين من عيلة القطط.",
+    "en": "The other three are felids."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hyena",
+     "ev": [
+      "Feliformia",
+      "Hyena",
+      "member",
+      "family"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiger",
+     "ev": [
+      "cat species",
+      "Tiger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheetah",
+     "ev": [
+      "cat",
+      "Hyena",
+      "other"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lynx",
+     "ev": [
+      "Felidae",
+      "Lynx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-023",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من القوارض؟",
+    "en": "Which of these is not a rodent?"
+   },
+   "a": {
+    "ar": "الأرنب",
+    "en": "Rabbit"
+   },
+   "x": [
+    {
+     "ar": "السنجاب",
+     "en": "Squirrel"
+    },
+    {
+     "ar": "الفار",
+     "en": "Mouse"
+    },
+    {
+     "ar": "القندس",
+     "en": "Beaver"
+    }
+   ],
+   "why": {
+    "ar": "الأرنب من الأرنبيات مش القوارض.",
+    "en": "Rabbits are lagomorphs."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rabbit",
+     "ev": [
+      "Lagomorpha",
+      "Rabbit",
+      "lagomorphs",
+      "rodent"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rodent",
+     "ev": [
+      "squirrels",
+      "beavers",
+      "mice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-024",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي طائر فيهم بيقدر يطير؟",
+    "en": "Which of these birds can fly?"
+   },
+   "a": {
+    "ar": "البجعة",
+    "en": "Pelican"
+   },
+   "x": [
+    {
+     "ar": "النعامة",
+     "en": "Ostrich"
+    },
+    {
+     "ar": "الإيمو",
+     "en": "Emu"
+    },
+    {
+     "ar": "الكيوي",
+     "en": "Kiwi"
+    }
+   ],
+   "why": {
+    "ar": "التلاتة التانيين طيور ما بتطيرش.",
+    "en": "The other three are flightless."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pelican",
+     "ev": [
+      "water birds",
+      "Pelican",
+      "flying",
+      "other"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "flightless",
+      "Common ostrich"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Emu",
+     "ev": [
+      "flightless",
+      "Emu"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kiwi (bird)",
+     "ev": [
+      "flightless",
+      "Kiwi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-025",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي حيوان فيهم ما عندوش جراب لصغيره؟",
+    "en": "Which of these is not a marsupial?"
+   },
+   "a": {
+    "ar": "الراكون",
+    "en": "Raccoon"
+   },
+   "x": [
+    {
+     "ar": "الكنغر",
+     "en": "Kangaroo"
+    },
+    {
+     "ar": "الكوالا",
+     "en": "Koala"
+    },
+    {
+     "ar": "الومبت",
+     "en": "Wombat"
+    }
+   ],
+   "why": {
+    "ar": "التلاتة التانيين من الجرابيات.",
+    "en": "The other three are marsupials."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Raccoon",
+     "ev": [
+      "Procyon lotor",
+      "Raccoon",
+      "other"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kangaroo",
+     "ev": [
+      "marsupial",
+      "Kangaroo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Koala",
+     "ev": [
+      "marsupial",
+      "Koala"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wombat",
+     "ev": [
+      "marsupial",
+      "Wombat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-026",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا أعرف أغير لون جلدي",
+     "en": "I can change the colour of my skin"
+    },
+    {
+     "ar": "عينيا كل واحدة بتتحرك لوحدها",
+     "en": "My two eyes move independently"
+    },
+    {
+     "ar": "لساني طويل وسريع جداً وبصطاد بيه",
+     "en": "I catch food with a very long, fast tongue"
+    },
+    {
+     "ar": "ومشهورة إني بتلون حسب المكان",
+     "en": "And I am famous for my colour changes"
+    }
+   ],
+   "a": {
+    "ar": "الحرباية",
+    "en": "Chameleon"
+   },
+   "x": [
+    {
+     "ar": "البرص",
+     "en": "Gecko"
+    },
+    {
+     "ar": "السحلية",
+     "en": "Lizard"
+    },
+    {
+     "ar": "الضفدعة",
+     "en": "Frog"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chameleon",
+     "ev": [
+      "Chameleon",
+      "tongue",
+      "independently"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-027",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "عندي خطوط ما فيش اتنين مننا زي بعض",
+     "en": "No two of us have the same stripes"
+    },
+    {
+     "ar": "قريبي الحمار",
+     "en": "My relative is the donkey"
+    },
+    {
+     "ar": "عايش في أفريقيا في قطعان",
+     "en": "I live in herds in Africa"
+    },
+    {
+     "ar": "ومخطط أبيض وأسود",
+     "en": "I am striped black and white"
+    }
+   ],
+   "a": {
+    "ar": "الحمار الوحشي",
+    "en": "Zebra"
+   },
+   "x": [
+    {
+     "ar": "النمر",
+     "en": "Tiger"
+    },
+    {
+     "ar": "الزرافة",
+     "en": "Giraffe"
+    },
+    {
+     "ar": "الأوكابي",
+     "en": "Okapi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zebra",
+     "ev": [
+      "Zebra",
+      "stripes",
+      "unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-028",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا ببيض بس برضّع صغاري",
+     "en": "I lay eggs but feed my young milk"
+    },
+    {
+     "ar": "الذكر مني عنده شوكة سامة في رجله",
+     "en": "The male has a venomous spur on its leg"
+    },
+    {
+     "ar": "عايش في أستراليا وبعوم في الأنهار",
+     "en": "I swim in Australian rivers"
+    },
+    {
+     "ar": "ومنقاري شبه منقار البطة",
+     "en": "I have a bill like a duck's"
+    }
+   ],
+   "a": {
+    "ar": "خلد الماء",
+    "en": "Platypus"
+   },
+   "x": [
+    {
+     "ar": "القندس",
+     "en": "Beaver"
+    },
+    {
+     "ar": "آكل النمل الشوكي",
+     "en": "Echidna"
+    },
+    {
+     "ar": "ثعلب الماء",
+     "en": "Otter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Platypus",
+     "ev": [
+      "Platypus",
+      "venomous",
+      "spur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-029",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "كمل المثل: «ديل الكلب عمره ما ___»",
+    "en": "Egyptian proverb: \"A dog's tail will never ___.\""
+   },
+   "a": {
+    "ar": "يتعدل",
+    "en": "straighten"
+   },
+   "x": [
+    {
+     "ar": "يتقطع",
+     "en": "be cut"
+    },
+    {
+     "ar": "يتحرك",
+     "en": "move"
+    },
+    {
+     "ar": "يطول",
+     "en": "grow longer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "ديل الكلب",
+      "يتعدل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-030",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب أفلام الكرتون دي من الأقدم للأحدث",
+    "en": "Order these cartoons by release, oldest first"
+   },
+   "items": [
+    {
+     "ar": "دامبو",
+     "en": "Dumbo",
+     "v": "1941"
+    },
+    {
+     "ar": "الأسد الملك",
+     "en": "The Lion King",
+     "v": "1994"
+    },
+    {
+     "ar": "البحث عن نيمو",
+     "en": "Finding Nemo",
+     "v": "2003"
+    },
+    {
+     "ar": "زوتوبيا",
+     "en": "Zootopia",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dumbo",
+     "ev": [
+      "1941",
+      "dumbo",
+      "release"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Lion King",
+     "ev": [
+      "1994",
+      "lion",
+      "king",
+      "released"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Finding Nemo",
+     "ev": [
+      "2003",
+      "finding",
+      "nemo",
+      "released"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zootopia",
+     "ev": [
+      "2016",
+      "zootopia",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-032",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🔎🐠",
+   "q": {
+    "ar": "السمكة اللي بيدوروا عليها دي في أنهي فيلم؟",
+    "en": "A search for a fish: which film is it?"
+   },
+   "a": {
+    "ar": "البحث عن نيمو",
+    "en": "Finding Nemo"
+   },
+   "x": [
+    {
+     "ar": "حورية البحر",
+     "en": "The Little Mermaid"
+    },
+    {
+     "ar": "موانا",
+     "en": "Moana"
+    },
+    {
+     "ar": "قصة القرش",
+     "en": "Shark Tale"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finding Nemo",
+     "ev": [
+      "Finding Nemo",
+      "Pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-033",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐼🥋",
+   "q": {
+    "ar": "دب بيلعب كاراتيه: أنهي فيلم؟",
+    "en": "A bear doing martial arts: which film?"
+   },
+   "a": {
+    "ar": "كونغ فو باندا",
+    "en": "Kung Fu Panda"
+   },
+   "x": [
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "زوتوبيا",
+     "en": "Zootopia"
+    },
+    {
+     "ar": "الأخ الدب",
+     "en": "Brother Bear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kung Fu Panda",
+     "ev": [
+      "Kung Fu Panda",
+      "DreamWorks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-035",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐶🐶🐶💯",
+   "q": {
+    "ar": "كلاب كتير قوي: ده أنهي فيلم ديزني؟",
+    "en": "Lots and lots of dogs: which Disney film?"
+   },
+   "a": {
+    "ar": "101 كلب منقط",
+    "en": "One Hundred and One Dalmatians"
+   },
+   "x": [
+    {
+     "ar": "ليدي والمتشرد",
+     "en": "Lady and the Tramp"
+    },
+    {
+     "ar": "بولت",
+     "en": "Bolt"
+    },
+    {
+     "ar": "أوليفر وأصحابه",
+     "en": "Oliver & Company"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "One Hundred and One Dalmatians",
+     "ev": [
+      "One Hundred and One Dalmatians",
+      "Disney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-036",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «كتاب الأدغال»، بالو ده يبقى إيه؟",
+    "en": "In The Jungle Book, what kind of animal is Baloo?"
+   },
+   "a": {
+    "ar": "دب",
+    "en": "A bear"
+   },
+   "x": [
+    {
+     "ar": "نمر",
+     "en": "A tiger"
+    },
+    {
+     "ar": "تعبان",
+     "en": "A snake"
+    },
+    {
+     "ar": "ديب",
+     "en": "A wolf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baloo",
+     "ev": [
+      "bear",
+      "jungle",
+      "baloo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-037",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في كارتون «توم وجيري»، اسم الكلب البولدوج الشديد إيه؟",
+    "en": "In Tom and Jerry, what is the name of the tough bulldog?"
+   },
+   "a": {
+    "ar": "سبايك",
+    "en": "Spike"
+   },
+   "x": [
+    {
+     "ar": "بوتش",
+     "en": "Butch"
+    },
+    {
+     "ar": "تايك",
+     "en": "Tyke"
+    },
+    {
+     "ar": "نيبلز",
+     "en": "Nibbles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spike and Tyke",
+     "ev": [
+      "Spike",
+      "bulldog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-038",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "السلوقي كلب مشهور في البلاد العربية بإيه؟",
+    "en": "The Saluki, a dog of the Arab world, was bred mainly for what?"
+   },
+   "a": {
+    "ar": "الصيد والجري",
+    "en": "Hunting and running"
+   },
+   "x": [
+    {
+     "ar": "حراسة الغنم بس",
+     "en": "Only guarding sheep"
+    },
+    {
+     "ar": "جر العربيات",
+     "en": "Pulling carts"
+    },
+    {
+     "ar": "الغطس",
+     "en": "Diving"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saluki",
+     "ev": [
+      "hunting",
+      "Saluki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-039",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي طائر هو الطائر الوطني للإمارات؟",
+    "en": "Which bird is the national bird of the United Arab Emirates?"
+   },
+   "a": {
+    "ar": "الصقر",
+    "en": "Falcon"
+   },
+   "x": [
+    {
+     "ar": "الهدهد",
+     "en": "Hoopoe"
+    },
+    {
+     "ar": "الحمامة",
+     "en": "Dove"
+    },
+    {
+     "ar": "النسر",
+     "en": "Vulture"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Falconry",
+     "ev": [
+      "Falcon",
+      "national bird",
+      "United Arab Emirates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-040",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي طائر كان رمز المعبود المصري القديم تحوت؟",
+    "en": "Which bird was linked to the ancient Egyptian god Thoth?"
+   },
+   "a": {
+    "ar": "أبو منجل",
+    "en": "Ibis"
+   },
+   "x": [
+    {
+     "ar": "الصقر",
+     "en": "Falcon"
+    },
+    {
+     "ar": "النسر",
+     "en": "Vulture"
+    },
+    {
+     "ar": "الوزة",
+     "en": "Goose"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thoth",
+     "ev": [
+      "ibis",
+      "egyptian",
+      "thoth",
+      "ancient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-042",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الكلب الكبير عنده كام سنّة في بقه؟",
+    "en": "How many teeth does an adult dog have?"
+   },
+   "a": 42,
+   "unit": {
+    "ar": "سنّة",
+    "en": "teeth"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dog",
+     "ev": [
+      "42",
+      "teeth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-043",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "فترة حمل الفرسة حوالي كام شهر؟",
+    "en": "About how many months is a mare pregnant?"
+   },
+   "a": 11,
+   "unit": {
+    "ar": "شهر",
+    "en": "months"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Horse",
+     "ev": [
+      "11 months",
+      "mare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-044",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "fill",
+   "q": {
+    "ar": "كمل المثل: «ياما جاب الغراب ___»",
+    "en": "Egyptian proverb: \"The crow has brought so much to ___.\""
+   },
+   "a": {
+    "ar": "لأمه",
+    "en": "his mother"
+   },
+   "x": [
+    {
+     "ar": "لعشه",
+     "en": "his nest"
+    },
+    {
+     "ar": "لجاره",
+     "en": "his neighbour"
+    },
+    {
+     "ar": "لصاحبه",
+     "en": "his friend"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "ياما جاب الغراب",
+      "لامه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-046",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأفلام اللي أبطالها حيوانات دي حسب سنة عرضها",
+    "en": "Sort these animal films by the year they came out"
+   },
+   "items": [
+    {
+     "ar": "ليدي والمتشرد",
+     "en": "Lady and the Tramp",
+     "v": "1955"
+    },
+    {
+     "ar": "كتاب الأدغال",
+     "en": "The Jungle Book",
+     "v": "1967"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar",
+     "v": "2005"
+    },
+    {
+     "ar": "ريو",
+     "en": "Rio",
+     "v": "2011"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lady and the Tramp",
+     "ev": [
+      "1955",
+      "lady",
+      "tramp",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Jungle Book (1967 film)",
+     "ev": [
+      "1967",
+      "jungle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Madagascar (2005 film)",
+     "ev": [
+      "2005",
+      "madagascar",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rio (2011 film)",
+     "ev": [
+      "2011",
+      "rio",
+      "animals",
+      "films"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-048",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من الطيور؟",
+    "en": "Which of these is not a bird?"
+   },
+   "a": {
+    "ar": "الخفاش",
+    "en": "Bat"
+   },
+   "x": [
+    {
+     "ar": "الحمامة",
+     "en": "Dove"
+    },
+    {
+     "ar": "الغراب",
+     "en": "Crow"
+    },
+    {
+     "ar": "البومة",
+     "en": "Owl"
+    }
+   ],
+   "why": {
+    "ar": "الخفاش من الثدييات حتى لو بيطير.",
+    "en": "A bat is a mammal even though it flies."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "mammals",
+      "Bat",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Columbidae",
+     "ev": [
+      "birds",
+      "Columbidae"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crow",
+     "ev": [
+      "birds",
+      "Crow"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Owl",
+     "ev": [
+      "birds",
+      "Owl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-049",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الباندا العملاقة أغلب أكلها إيه؟",
+    "en": "What do giant pandas mostly eat?"
+   },
+   "a": {
+    "ar": "البامبو",
+    "en": "Bamboo"
+   },
+   "x": [
+    {
+     "ar": "السمك",
+     "en": "Fish"
+    },
+    {
+     "ar": "الموز",
+     "en": "Bananas"
+    },
+    {
+     "ar": "النمل",
+     "en": "Ants"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giant panda",
+     "ev": [
+      "bamboo",
+      "diet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-050",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "طائر الفلامنجو لونه وردي بسبب إيه؟",
+    "en": "What makes flamingos pink?"
+   },
+   "a": {
+    "ar": "أكله",
+    "en": "Diet"
+   },
+   "x": [
+    {
+     "ar": "الشمس",
+     "en": "The sun"
+    },
+    {
+     "ar": "ملوحة الميه",
+     "en": "Salty water"
+    },
+    {
+     "ar": "البرد",
+     "en": "The cold"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flamingo",
+     "ev": [
+      "Diet",
+      "pink",
+      "carotenoid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-051",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي سمكة هي أكبر سمكة في العالم؟",
+    "en": "Which is the largest fish in the world?"
+   },
+   "a": {
+    "ar": "القرش الحوتي",
+    "en": "Whale shark"
+   },
+   "x": [
+    {
+     "ar": "القرش الأبيض",
+     "en": "Great white shark"
+    },
+    {
+     "ar": "سمكة التونة",
+     "en": "Tuna"
+    },
+    {
+     "ar": "سمكة المانتا",
+     "en": "Manta ray"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Whale shark",
+     "ev": [
+      "Whale shark",
+      "largest",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-052",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "خيوط الحرير الطبيعي بتيجي من أنهي كائن؟",
+    "en": "Which creature gives us natural silk?"
+   },
+   "a": {
+    "ar": "دودة القز",
+    "en": "Silkworm"
+   },
+   "x": [
+    {
+     "ar": "دودة الأرض",
+     "en": "Earthworm"
+    },
+    {
+     "ar": "النحلة",
+     "en": "Bee"
+    },
+    {
+     "ar": "النملة",
+     "en": "Ant"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bombyx mori",
+     "ev": [
+      "Silkworm",
+      "naturae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-054",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أسماك القرش هيكلها معمول من غضاريف مش عضم",
+    "en": "A shark's skeleton is made of cartilage, not bone."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shark",
+     "ev": [
+      "cartilage",
+      "skeleton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-055",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الشوكولاتة ممكن تسمم الكلاب",
+    "en": "Chocolate can poison dogs."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Theobromine poisoning",
+     "ev": [
+      "dogs",
+      "chocolate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-056",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "البطاريق عايشة في القطب الشمالي مع الدببة القطبية",
+    "en": "Penguins live at the North Pole with polar bears."
+   },
+   "a": false,
+   "note": {
+    "ar": "البطاريق أغلبها في نص الكرة الجنوبي.",
+    "en": "Penguins live almost only in the Southern Hemisphere."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Southern Hemisphere",
+      "penguins",
+      "north",
+      "live"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-057",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "بنام ونص مخي صاحي",
+     "en": "I sleep with half of my brain awake"
+    },
+    {
+     "ar": "بتنفس من فتحة فوق راسي",
+     "en": "I breathe through a hole on top of my head"
+    },
+    {
+     "ar": "بستخدم الصدى وبكلم أصحابي بالصفير",
+     "en": "I use echoes and whistle to my friends"
+    },
+    {
+     "ar": "ومشهور إني ذكي وبعمل عروض في الميه",
+     "en": "I am famous for being clever and leaping out of the sea"
+    }
+   ],
+   "a": {
+    "ar": "الدولفين",
+    "en": "Dolphin"
+   },
+   "x": [
+    {
+     "ar": "القرش",
+     "en": "Shark"
+    },
+    {
+     "ar": "الفقمة",
+     "en": "Seal"
+    },
+    {
+     "ar": "الحوت",
+     "en": "Whale"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dolphin",
+     "ev": [
+      "Dolphin",
+      "blowhole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-058",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "عينيا كبيرة ومتثبتة قدام، ما بتتحركش في مكانها",
+     "en": "My big eyes face forward and cannot move in their sockets"
+    },
+    {
+     "ar": "بلف رقبتي لحد ورا تقريباً",
+     "en": "I can twist my neck almost right round"
+    },
+    {
+     "ar": "بصطاد بالليل وطيراني هادي جداً",
+     "en": "I hunt at night and fly almost silently"
+    },
+    {
+     "ar": "وبيقولوا عليا رمز الحكمة",
+     "en": "People call me a symbol of wisdom"
+    }
+   ],
+   "a": {
+    "ar": "البومة",
+    "en": "Owl"
+   },
+   "x": [
+    {
+     "ar": "الصقر",
+     "en": "Falcon"
+    },
+    {
+     "ar": "الخفاش",
+     "en": "Bat"
+    },
+    {
+     "ar": "الغراب",
+     "en": "Crow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Owl",
+     "ev": [
+      "Owl",
+      "wisdom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-060",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي حشرة بتنور في الضلمة؟",
+    "en": "Which insect glows in the dark?"
+   },
+   "a": {
+    "ar": "اليراعة",
+    "en": "Firefly"
+   },
+   "x": [
+    {
+     "ar": "النحلة",
+     "en": "Bee"
+    },
+    {
+     "ar": "الصرصار",
+     "en": "Cricket"
+    },
+    {
+     "ar": "النملة",
+     "en": "Ant"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Firefly",
+     "ev": [
+      "Firefly",
+      "light",
+      "bioluminescence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-061",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "التمساح ما بيقدرش يطلّع لسانه",
+    "en": "A crocodile cannot stick out its tongue."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crocodilia",
+     "ev": [
+      "tongue",
+      "crocodilians"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-1-062",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي حيوان بيبني سدود من فروع الشجر في الأنهار؟",
+    "en": "Which animal builds dams from branches in rivers?"
+   },
+   "a": {
+    "ar": "القندس",
+    "en": "Beaver"
+   },
+   "x": [
+    {
+     "ar": "ثعلب الماء",
+     "en": "Otter"
+    },
+    {
+     "ar": "الراكون",
+     "en": "Raccoon"
+    },
+    {
+     "ar": "فرس النهر",
+     "en": "Hippopotamus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beaver",
+     "ev": [
+      "Beaver",
+      "dams"
+     ]
+    }
+   ]
+  }
+ ]
+}

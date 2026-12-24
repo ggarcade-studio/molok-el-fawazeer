@@ -1,0 +1,1585 @@
+{
+ "pack": "w-film-4",
+ "questions": [
+  {
+   "id": "w-film-4-001",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Titanic»؟",
+    "en": "Who directed \"Titanic\"?"
+   },
+   "a": {
+    "ar": "جيمس كاميرون",
+    "en": "James Cameron"
+   },
+   "x": [
+    {
+     "ar": "جورج لوكاس",
+     "en": "George Lucas"
+    },
+    {
+     "ar": "كريستوفر نولان",
+     "en": "Christopher Nolan"
+    },
+    {
+     "ar": "جوردان بيل",
+     "en": "Jordan Peele"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "James Cameron",
+      "titanic",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-002",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Inception» من إخراج مين؟",
+    "en": "\"Inception\" is a film by which director?"
+   },
+   "a": {
+    "ar": "كريستوفر نولان",
+    "en": "Christopher Nolan"
+   },
+   "x": [
+    {
+     "ar": "داميان شازيل",
+     "en": "Damien Chazelle"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "الأخوات واتشاوسكي",
+     "en": "The Wachowskis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "Christopher Nolan",
+      "inception",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-003",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Pulp Fiction»؟",
+    "en": "Who directed \"Pulp Fiction\"?"
+   },
+   "a": {
+    "ar": "كوينتن تارانتينو",
+    "en": "Quentin Tarantino"
+   },
+   "x": [
+    {
+     "ar": "داميان شازيل",
+     "en": "Damien Chazelle"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon-ho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pulp Fiction",
+     "ev": [
+      "Quentin Tarantino",
+      "pulp",
+      "fiction",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-004",
+   "cat": "w-film",
+   "d": 2,
+   "type": "tf",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «The Godfather» من إخراج فرانسيس فورد كوبولا.",
+    "en": "\"The Godfather\" was directed by Francis Ford Coppola."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Godfather",
+     "ev": [
+      "Francis Ford Coppola",
+      "godfather",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-005",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «The Shining»؟",
+    "en": "Who directed \"The Shining\"?"
+   },
+   "a": {
+    "ar": "ستانلي كوبريك",
+    "en": "Stanley Kubrick"
+   },
+   "x": [
+    {
+     "ar": "تيم برتون",
+     "en": "Tim Burton"
+    },
+    {
+     "ar": "جريتا جيرويج",
+     "en": "Greta Gerwig"
+    },
+    {
+     "ar": "ميل جيبسون",
+     "en": "Mel Gibson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Shining (film)",
+     "ev": [
+      "Stanley Kubrick",
+      "shining",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-006",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Fight Club» من إخراج مين؟",
+    "en": "\"Fight Club\" is a film by which director?"
+   },
+   "a": {
+    "ar": "ديفيد فينشر",
+    "en": "David Fincher"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon-ho"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fight Club",
+     "ev": [
+      "David Fincher",
+      "fight",
+      "club",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-007",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Forrest Gump»؟",
+    "en": "Who directed \"Forrest Gump\"?"
+   },
+   "a": {
+    "ar": "روبرت زيميكس",
+    "en": "Robert Zemeckis"
+   },
+   "x": [
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "الأخوات واتشاوسكي",
+     "en": "The Wachowskis"
+    },
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Robert Zemeckis",
+      "forrest",
+      "gump",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-008",
+   "cat": "w-film",
+   "d": 2,
+   "type": "tf",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Barbie» من إخراج ديفيد فينشر.",
+    "en": "\"Barbie\" was directed by David Fincher."
+   },
+   "a": false,
+   "note": {
+    "ar": "فيلم «Barbie» من إخراج جريتا جيرويج.",
+    "en": "\"Barbie\" was directed by Greta Gerwig."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barbie (film)",
+     "ev": [
+      "Greta Gerwig",
+      "barbie",
+      "david",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-009",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «The Matrix»؟",
+    "en": "Who directed \"The Matrix\"?"
+   },
+   "a": {
+    "ar": "الأخوات واتشاوسكي",
+    "en": "The Wachowskis"
+   },
+   "x": [
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    },
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon-ho"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "The Wachowskis",
+      "matrix",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-010",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Gladiator» من إخراج مين؟",
+    "en": "\"Gladiator\" is a film by which director?"
+   },
+   "a": {
+    "ar": "ريدلي سكوت",
+    "en": "Ridley Scott"
+   },
+   "x": [
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    },
+    {
+     "ar": "الأخوات واتشاوسكي",
+     "en": "The Wachowskis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gladiator (2000 film)",
+     "ev": [
+      "Ridley Scott",
+      "gladiator",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-011",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «The Wolf of Wall Street»؟",
+    "en": "Who directed \"The Wolf of Wall Street\"?"
+   },
+   "a": {
+    "ar": "مارتن سكورسيزي",
+    "en": "Martin Scorsese"
+   },
+   "x": [
+    {
+     "ar": "جورج لوكاس",
+     "en": "George Lucas"
+    },
+    {
+     "ar": "كريستوفر نولان",
+     "en": "Christopher Nolan"
+    },
+    {
+     "ar": "جوردان بيل",
+     "en": "Jordan Peele"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Wolf of Wall Street (2013 film)",
+     "ev": [
+      "Martin Scorsese",
+      "wolf",
+      "wall",
+      "street"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-012",
+   "cat": "w-film",
+   "d": 3,
+   "type": "tf",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Get Out» من إخراج جوردان بيل.",
+    "en": "\"Get Out\" was directed by Jordan Peele."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Get Out",
+     "ev": [
+      "Jordan Peele",
+      "get",
+      "out",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-013",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Edward Scissorhands»؟",
+    "en": "Who directed \"Edward Scissorhands\"?"
+   },
+   "a": {
+    "ar": "تيم برتون",
+    "en": "Tim Burton"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    },
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edward Scissorhands",
+     "ev": [
+      "Tim Burton",
+      "edward",
+      "scissorhands",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-014",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Braveheart» من إخراج مين؟",
+    "en": "\"Braveheart\" is a film by which director?"
+   },
+   "a": {
+    "ar": "ميل جيبسون",
+    "en": "Mel Gibson"
+   },
+   "x": [
+    {
+     "ar": "جورج لوكاس",
+     "en": "George Lucas"
+    },
+    {
+     "ar": "كريستوفر نولان",
+     "en": "Christopher Nolan"
+    },
+    {
+     "ar": "جوردان بيل",
+     "en": "Jordan Peele"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Braveheart",
+     "ev": [
+      "Mel Gibson",
+      "braveheart",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-015",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «La La Land»؟",
+    "en": "Who directed \"La La Land\"?"
+   },
+   "a": {
+    "ar": "داميان شازيل",
+    "en": "Damien Chazelle"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "كوينتن تارانتينو",
+     "en": "Quentin Tarantino"
+    },
+    {
+     "ar": "هاياو ميازاكي",
+     "en": "Hayao Miyazaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "La La Land",
+     "ev": [
+      "Damien Chazelle",
+      "land",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-016",
+   "cat": "w-film",
+   "d": 3,
+   "type": "tf",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Whiplash» من إخراج فرانسيس فورد كوبولا.",
+    "en": "\"Whiplash\" was directed by Francis Ford Coppola."
+   },
+   "a": false,
+   "note": {
+    "ar": "فيلم «Whiplash» من إخراج داميان شازيل.",
+    "en": "\"Whiplash\" was directed by Damien Chazelle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Whiplash (2014 film)",
+     "ev": [
+      "Damien Chazelle",
+      "whiplash",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-017",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «E.T.»؟",
+    "en": "Who directed \"E.T.\"?"
+   },
+   "a": {
+    "ar": "ستيفن سبيلبرج",
+    "en": "Steven Spielberg"
+   },
+   "x": [
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "الأخوات واتشاوسكي",
+     "en": "The Wachowskis"
+    },
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "E.T. the Extra-Terrestrial",
+     "ev": [
+      "Steven Spielberg",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-018",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Interstellar» من إخراج مين؟",
+    "en": "\"Interstellar\" is a film by which director?"
+   },
+   "a": {
+    "ar": "كريستوفر نولان",
+    "en": "Christopher Nolan"
+   },
+   "x": [
+    {
+     "ar": "جيمس كاميرون",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "en": "Francis Ford Coppola"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Interstellar (film)",
+     "ev": [
+      "Christopher Nolan",
+      "interstellar",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-019",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Kill Bill»؟",
+    "en": "Who directed \"Kill Bill\"?"
+   },
+   "a": {
+    "ar": "كوينتن تارانتينو",
+    "en": "Quentin Tarantino"
+   },
+   "x": [
+    {
+     "ar": "دينيس فيلنوف",
+     "en": "Denis Villeneuve"
+    },
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "جيمس كاميرون",
+     "en": "James Cameron"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kill Bill: Volume 1",
+     "ev": [
+      "Quentin Tarantino",
+      "kill",
+      "bill",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-020",
+   "cat": "w-film",
+   "d": 2,
+   "type": "tf",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Avatar» من إخراج جيمس كاميرون.",
+    "en": "\"Avatar\" was directed by James Cameron."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avatar (2009 film)",
+     "ev": [
+      "James Cameron",
+      "avatar",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-021",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Se7en»؟",
+    "en": "Who directed \"Se7en\"?"
+   },
+   "a": {
+    "ar": "ديفيد فينشر",
+    "en": "David Fincher"
+   },
+   "x": [
+    {
+     "ar": "تيم برتون",
+     "en": "Tim Burton"
+    },
+    {
+     "ar": "جريتا جيرويج",
+     "en": "Greta Gerwig"
+    },
+    {
+     "ar": "ميل جيبسون",
+     "en": "Mel Gibson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seven (1995 film)",
+     "ev": [
+      "David Fincher",
+      "se7en",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-022",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم «Taxi Driver» من إخراج مين؟",
+    "en": "\"Taxi Driver\" is a film by which director?"
+   },
+   "a": {
+    "ar": "مارتن سكورسيزي",
+    "en": "Martin Scorsese"
+   },
+   "x": [
+    {
+     "ar": "هاياو ميازاكي",
+     "en": "Hayao Miyazaki"
+    },
+    {
+     "ar": "جريتا جيرويج",
+     "en": "Greta Gerwig"
+    },
+    {
+     "ar": "ميل جيبسون",
+     "en": "Mel Gibson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taxi Driver",
+     "ev": [
+      "Martin Scorsese",
+      "taxi",
+      "driver",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-023",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم «Alien»؟",
+    "en": "Who directed \"Alien\"?"
+   },
+   "a": {
+    "ar": "ريدلي سكوت",
+    "en": "Ridley Scott"
+   },
+   "x": [
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "كوينتن تارانتينو",
+     "en": "Quentin Tarantino"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alien (film)",
+     "ev": [
+      "Ridley Scott",
+      "alien",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-024",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «مستر بين»؟",
+    "en": "Who played Mr. Bean?"
+   },
+   "a": {
+    "ar": "روان أتكينسون",
+    "en": "Rowan Atkinson"
+   },
+   "x": [
+    {
+     "ar": "خواكين فينيكس",
+     "en": "Joaquin Phoenix"
+    },
+    {
+     "ar": "روبرت باتينسون",
+     "en": "Robert Pattinson"
+    },
+    {
+     "ar": "توم هيدلستون",
+     "en": "Tom Hiddleston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mr. Bean",
+     "ev": [
+      "Rowan Atkinson",
+      "bean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-025",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «روكي» كان بتاع مين؟",
+    "en": "The role of Rocky Balboa belonged to which actor?"
+   },
+   "a": {
+    "ar": "سيلفستر ستالون",
+    "en": "Sylvester Stallone"
+   },
+   "x": [
+    {
+     "ar": "كيانو ريفز",
+     "en": "Keanu Reeves"
+    },
+    {
+     "ar": "ليوناردو دي كابريو",
+     "en": "Leonardo DiCaprio"
+    },
+    {
+     "ar": "رايان رينولدز",
+     "en": "Ryan Reynolds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocky Balboa",
+     "ev": [
+      "Sylvester Stallone",
+      "rocky",
+      "balboa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-026",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «هيرميون جرينجر»؟",
+    "en": "Who played Hermione Granger?"
+   },
+   "a": {
+    "ar": "إيما واتسون",
+    "en": "Emma Watson"
+   },
+   "x": [
+    {
+     "ar": "أنجلينا جولي",
+     "en": "Angelina Jolie"
+    },
+    {
+     "ar": "كيت وينسلت",
+     "en": "Kate Winslet"
+    },
+    {
+     "ar": "مارجو روبي",
+     "en": "Margot Robbie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hermione Granger",
+     "ev": [
+      "Emma Watson",
+      "hermione",
+      "granger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-027",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «إنديانا جونز» كان بتاع مين؟",
+    "en": "The role of Indiana Jones belonged to which actor?"
+   },
+   "a": {
+    "ar": "هاريسون فورد",
+    "en": "Harrison Ford"
+   },
+   "x": [
+    {
+     "ar": "مارلون براندو",
+     "en": "Marlon Brando"
+    },
+    {
+     "ar": "جوني ديب",
+     "en": "Johnny Depp"
+    },
+    {
+     "ar": "كريس هيمسوورث",
+     "en": "Chris Hemsworth"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Indiana Jones (character)",
+     "ev": [
+      "Harrison Ford",
+      "indianajones4",
+      "actor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-028",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «هارلي كوين في Suicide Squad»؟",
+    "en": "Who played Harley Quinn in Suicide Squad?"
+   },
+   "a": {
+    "ar": "مارجو روبي",
+    "en": "Margot Robbie"
+   },
+   "x": [
+    {
+     "ar": "كيت وينسلت",
+     "en": "Kate Winslet"
+    },
+    {
+     "ar": "إيما واتسون",
+     "en": "Emma Watson"
+    },
+    {
+     "ar": "جينيفر لورانس",
+     "en": "Jennifer Lawrence"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harley Quinn",
+     "ev": [
+      "Margot Robbie",
+      "harley",
+      "quinn",
+      "suicide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-029",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «توني مونتانا في Scarface» كان بتاع مين؟",
+    "en": "The role of Tony Montana in Scarface belonged to which actor?"
+   },
+   "a": {
+    "ar": "آل باتشينو",
+    "en": "Al Pacino"
+   },
+   "x": [
+    {
+     "ar": "رالف فاينز",
+     "en": "Ralph Fiennes"
+    },
+    {
+     "ar": "خواكين فينيكس",
+     "en": "Joaquin Phoenix"
+    },
+    {
+     "ar": "سيلفستر ستالون",
+     "en": "Sylvester Stallone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tony Montana",
+     "ev": [
+      "Al Pacino",
+      "tony",
+      "montan",
+      "scarface"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-030",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «الترميناتور»؟",
+    "en": "Who played the Terminator?"
+   },
+   "a": {
+    "ar": "أرنولد شوارزنيجر",
+    "en": "Arnold Schwarzenegger"
+   },
+   "x": [
+    {
+     "ar": "صامويل إل جاكسون",
+     "en": "Samuel L. Jackson"
+    },
+    {
+     "ar": "إيان ماكيلين",
+     "en": "Ian McKellen"
+    },
+    {
+     "ar": "روبرت داوني جونيور",
+     "en": "Robert Downey Jr."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Terminator (character)",
+     "ev": [
+      "Arnold Schwarzenegger",
+      "terminator"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-031",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «جون ويك» كان بتاع مين؟",
+    "en": "The role of John Wick belonged to which actor?"
+   },
+   "a": {
+    "ar": "كيانو ريفز",
+    "en": "Keanu Reeves"
+   },
+   "x": [
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    },
+    {
+     "ar": "جوني ديب",
+     "en": "Johnny Depp"
+    },
+    {
+     "ar": "هاريسون فورد",
+     "en": "Harrison Ford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "John Wick (film)",
+     "ev": [
+      "Reeves",
+      "john",
+      "wick",
+      "role"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-032",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «روز في Titanic»؟",
+    "en": "Who played Rose in Titanic?"
+   },
+   "a": {
+    "ar": "كيت وينسلت",
+    "en": "Kate Winslet"
+   },
+   "x": [
+    {
+     "ar": "أنجلينا جولي",
+     "en": "Angelina Jolie"
+    },
+    {
+     "ar": "جينيفر لورانس",
+     "en": "Jennifer Lawrence"
+    },
+    {
+     "ar": "مارجو روبي",
+     "en": "Margot Robbie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "Kate Winslet",
+      "rose",
+      "titanic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-033",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «لارا كروفت سنة 2001» كان بتاع مين؟",
+    "en": "The role of Lara Croft in 2001 belonged to which actor?"
+   },
+   "a": {
+    "ar": "أنجلينا جولي",
+    "en": "Angelina Jolie"
+   },
+   "x": [
+    {
+     "ar": "إيما واتسون",
+     "en": "Emma Watson"
+    },
+    {
+     "ar": "جينيفر لورانس",
+     "en": "Jennifer Lawrence"
+    },
+    {
+     "ar": "كيت وينسلت",
+     "en": "Kate Winslet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lara Croft: Tomb Raider",
+     "ev": [
+      "Angelina Jolie",
+      "lara",
+      "croft",
+      "2001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-034",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «ثور في أفلام مارفل»؟",
+    "en": "Who played Thor in the Marvel films?"
+   },
+   "a": {
+    "ar": "كريس هيمسوورث",
+    "en": "Chris Hemsworth"
+   },
+   "x": [
+    {
+     "ar": "رالف فاينز",
+     "en": "Ralph Fiennes"
+    },
+    {
+     "ar": "خواكين فينيكس",
+     "en": "Joaquin Phoenix"
+    },
+    {
+     "ar": "روبرت داوني جونيور",
+     "en": "Robert Downey Jr."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thor (film)",
+     "ev": [
+      "Chris Hemsworth",
+      "thor",
+      "marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-035",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «ديدبول» كان بتاع مين؟",
+    "en": "The role of Deadpool belonged to which actor?"
+   },
+   "a": {
+    "ar": "رايان رينولدز",
+    "en": "Ryan Reynolds"
+   },
+   "x": [
+    {
+     "ar": "سيلفستر ستالون",
+     "en": "Sylvester Stallone"
+    },
+    {
+     "ar": "صامويل إل جاكسون",
+     "en": "Samuel L. Jackson"
+    },
+    {
+     "ar": "إيان ماكيلين",
+     "en": "Ian McKellen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Deadpool (film)",
+     "ev": [
+      "Ryan Reynolds",
+      "deadpool",
+      "role",
+      "actor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-036",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «إدوارد كولين في Twilight»؟",
+    "en": "Who played Edward Cullen in Twilight?"
+   },
+   "a": {
+    "ar": "روبرت باتينسون",
+    "en": "Robert Pattinson"
+   },
+   "x": [
+    {
+     "ar": "توم كروز",
+     "en": "Tom Cruise"
+    },
+    {
+     "ar": "فين ديزل",
+     "en": "Vin Diesel"
+    },
+    {
+     "ar": "هيث ليدجر",
+     "en": "Heath Ledger"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twilight (2008 film)",
+     "ev": [
+      "Robert Pattinson",
+      "edward",
+      "cullen",
+      "twilight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-037",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «نيك فيوري في أفلام مارفل» كان بتاع مين؟",
+    "en": "The role of Nick Fury in the Marvel films belonged to which actor?"
+   },
+   "a": {
+    "ar": "صامويل إل جاكسون",
+    "en": "Samuel L. Jackson"
+   },
+   "x": [
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    },
+    {
+     "ar": "توم هيدلستون",
+     "en": "Tom Hiddleston"
+    },
+    {
+     "ar": "روبرت داوني جونيور",
+     "en": "Robert Downey Jr."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nick Fury (Marvel Cinematic Universe)",
+     "ev": [
+      "Jackson",
+      "nick",
+      "fury",
+      "marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-038",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «جيمس بوند في Casino Royale»؟",
+    "en": "Who played James Bond in Casino Royale?"
+   },
+   "a": {
+    "ar": "دانيال كريج",
+    "en": "Daniel Craig"
+   },
+   "x": [
+    {
+     "ar": "توم هيدلستون",
+     "en": "Tom Hiddleston"
+    },
+    {
+     "ar": "أنتوني هوبكنز",
+     "en": "Anthony Hopkins"
+    },
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Casino Royale (2006 film)",
+     "ev": [
+      "Daniel Craig",
+      "james",
+      "bond",
+      "casino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-039",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «لوكي في أفلام مارفل» كان بتاع مين؟",
+    "en": "The role of Loki in the Marvel films belonged to which actor?"
+   },
+   "a": {
+    "ar": "توم هيدلستون",
+    "en": "Tom Hiddleston"
+   },
+   "x": [
+    {
+     "ar": "أرنولد شوارزنيجر",
+     "en": "Arnold Schwarzenegger"
+    },
+    {
+     "ar": "مارلون براندو",
+     "en": "Marlon Brando"
+    },
+    {
+     "ar": "توم كروز",
+     "en": "Tom Cruise"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Loki (Marvel Cinematic Universe)",
+     "ev": [
+      "Tom Hiddleston",
+      "loki",
+      "marvel",
+      "role"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-040",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "مين اللي لعب دور «فولدمورت في Harry Potter»؟",
+    "en": "Who played Voldemort in Harry Potter?"
+   },
+   "a": {
+    "ar": "رالف فاينز",
+    "en": "Ralph Fiennes"
+   },
+   "x": [
+    {
+     "ar": "توم هيدلستون",
+     "en": "Tom Hiddleston"
+    },
+    {
+     "ar": "جوني ديب",
+     "en": "Johnny Depp"
+    },
+    {
+     "ar": "هاريسون فورد",
+     "en": "Harrison Ford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lord Voldemort",
+     "ev": [
+      "Ralph Fiennes",
+      "voldemort",
+      "harry",
+      "potter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-4-041",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "role-actor",
+   "q": {
+    "ar": "دور «مورفيوس في The Matrix» كان بتاع مين؟",
+    "en": "The role of Morpheus in The Matrix belonged to which actor?"
+   },
+   "a": {
+    "ar": "لورنس فيشبورن",
+    "en": "Laurence Fishburne"
+   },
+   "x": [
+    {
+     "ar": "رالف فاينز",
+     "en": "Ralph Fiennes"
+    },
+    {
+     "ar": "سيلفستر ستالون",
+     "en": "Sylvester Stallone"
+    },
+    {
+     "ar": "خواكين فينيكس",
+     "en": "Joaquin Phoenix"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Morpheus (The Matrix)",
+     "ev": [
+      "Laurence Fishburne",
+      "morpheus",
+      "matrix",
+      "actor"
+     ]
+    }
+   ]
+  }
+ ]
+}

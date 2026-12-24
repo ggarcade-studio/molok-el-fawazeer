@@ -1,0 +1,480 @@
+# Photo questions chosen by hand; scripts/build-photos.mjs makes them into questions/packs/photos.json.
+#
+# "## category kind group" starts a list and "q:" gives its question. Then one line each:
+#   difficulty | answer in Arabic | answer in English | Wikipedia article (if not the answer) | name of the thing in Arabic
+# The wrong answers are other answers of the same list. With "check: P170" (creator) or
+# "check: P17" (country), Wikidata has to agree with the answer, and the reveal names the thing.
+
+## w-animals animal
+q: إيه الحيوان ده؟ | Which animal is this?
+1 | زرافة | Giraffe
+1 | حمار وحشي | Zebra
+1 | كنغر | Kangaroo
+1 | كوالا | Koala
+1 | باندا | Panda | Giant panda
+1 | تعلب | Fox | Red fox
+1 | قنفد | Hedgehog
+1 | غوريلا | Gorilla
+1 | وحيد القرن | Rhinoceros
+1 | سنجاب | Squirrel | Red squirrel
+2 | فهد صياد | Cheetah
+2 | جاجوار | Jaguar
+2 | نمر | Leopard
+2 | لاما | Llama
+2 | ألباكا | Alpaca
+2 | كسلان | Sloth | Brown-throated sloth
+2 | راكون | Raccoon
+2 | ضبع | Hyena | Spotted hyena
+2 | ليمور | Lemur | Ring-tailed lemur
+2 | كابيبارا | Capybara
+2 | ظربان | Skunk | Striped skunk
+2 | سرقاط | Meerkat
+2 | وشق | Lynx | Eurasian lynx
+2 | قندس | Beaver | Eurasian beaver
+2 | غزال الرنة | Reindeer
+2 | بيسون | Bison | American bison
+2 | شمبانزي | Chimpanzee
+2 | إنسان الغاب | Orangutan
+3 | باندا حمرا | Red panda
+3 | آكل النمل | Anteater | Giant anteater
+3 | أرماديلو | Armadillo | Nine-banded armadillo
+3 | تابير | Tapir | Malayan tapir
+3 | أوكابي | Okapi
+3 | وومبات | Wombat | Common wombat
+3 | نسناس البابون | Mandrill
+3 | فنك | Fennec fox
+3 | شيطان تسمانيا | Tasmanian devil
+3 | بلاتيبوس | Platypus
+3 | ياك | Yak | Domestic yak
+3 | كواكا | Quokka
+
+## w-animals bird
+q: إيه الطائر ده؟ | Which bird is this?
+1 | طاووس | Peacock | Indian peafowl
+1 | فلامنجو | Flamingo | Greater flamingo
+1 | نعامة | Ostrich | Common ostrich
+1 | بومة | Owl | Barn owl
+1 | بطريق | Penguin | Emperor penguin
+2 | طوقان | Toucan | Toco toucan
+2 | بجعة | Pelican | Great white pelican
+2 | هدهد | Hoopoe | Eurasian hoopoe
+2 | طنان | Hummingbird | Ruby-throated hummingbird
+2 | نقار الخشب | Woodpecker | Great spotted woodpecker
+2 | لقلق | Stork | White stork
+2 | ببغاء المكاو | Macaw | Scarlet macaw
+2 | نسر أقرع | Bald eagle
+2 | كوكاتو | Cockatoo | Sulphur-crested cockatoo
+2 | غراب | Raven | Common raven
+3 | كيوي | Kiwi | North Island brown kiwi
+3 | بفن | Puffin | Atlantic puffin
+3 | كاسواري | Cassowary | Southern cassowary
+3 | أبو مركوب | Shoebill
+3 | رفراف | Kingfisher | Common kingfisher
+3 | إيمو | Emu
+3 | عقاب مصري (رخمة) | Egyptian vulture
+
+## w-animals sea
+q: إيه الكائن البحري ده؟ | Which sea creature is this?
+1 | أخطبوط | Octopus | Common octopus
+1 | سلحفة بحرية | Sea turtle | Green sea turtle
+1 | فرس البحر | Seahorse | Hippocampus hippocampus
+1 | قنديل البحر | Jellyfish | Aurelia aurita
+1 | نجم البحر | Starfish | Asterias rubens
+2 | سمكة المهرج (نيمو) | Clownfish | Ocellaris clownfish
+2 | حوت الأوركا | Orca
+2 | سمكة القرش البيضا | Great white shark
+2 | مانتا | Manta ray | Giant oceanic manta ray
+2 | فقمة | Seal | Harbor seal
+2 | فظ | Walrus
+2 | قنفد البحر | Sea urchin | Paracentrotus lividus
+2 | سمكة البلالين (الأرنب) | Pufferfish | White-spotted puffer
+2 | حوت أحدب | Humpback whale
+3 | قرش الحوت | Whale shark
+3 | نوتيلوس | Nautilus | Chambered nautilus
+3 | سمكة الأسد | Lionfish | Red lionfish
+3 | سرطان حدوة الحصان | Horseshoe crab | Atlantic horseshoe crab
+3 | قرش المطرقة | Hammerhead shark | Scalloped hammerhead
+3 | أبو سيف | Swordfish
+3 | سمكة القمر (مولا) | Sunfish | Ocean sunfish
+
+## w-animals small
+q: إيه الكائن ده؟ | What creature is this?
+1 | حرباية | Chameleon | Veiled chameleon
+1 | تمساح | Crocodile | Nile crocodile
+1 | عقرب | Scorpion | Emperor scorpion
+1 | دعسوقة | Ladybird | Coccinella septempunctata
+1 | يعسوب | Dragonfly | Anax imperator
+2 | فرس النبي | Praying mantis | European mantis
+2 | إجوانا | Iguana | Green iguana
+2 | كوبرا | Cobra | Indian cobra
+2 | تارانتولا | Tarantula | Brachypelma hamorii
+2 | سلمندر | Salamander | Fire salamander
+2 | أم أربعة وأربعين | Centipede | Scolopendra cingulata
+2 | تنين الكومودو | Komodo dragon
+2 | جرادة | Locust | Desert locust
+3 | أكسولوتل | Axolotl
+3 | جيكو | Gecko | Tokay gecko
+3 | خنفسة وحيد القرن | Rhinoceros beetle | European rhinoceros beetle
+3 | ضفدع السهام السامة | Poison dart frog | Dendrobates tinctorius
+3 | حشرة العصاية | Stick insect | Phasmatodea
+
+## w-animals breed
+q: إيه نوع الكلب ده؟ | Which dog breed is this?
+1 | جيرمن شيبرد | German Shepherd
+1 | هاسكي | Husky | Siberian Husky
+1 | بيتبول | Pit bull | American Pit Bull Terrier
+2 | شيواوا | Chihuahua | Chihuahua (dog breed)
+2 | باج | Pug
+2 | دلماسي | Dalmatian | Dalmatian (dog)
+2 | جولدن ريتريفر | Golden Retriever
+2 | روت وايلر | Rottweiler
+2 | بودل | Poodle
+2 | بولدوج | Bulldog
+2 | داشهند (السجق) | Dachshund
+2 | دوبرمان | Dobermann
+3 | تشاو تشاو | Chow Chow
+3 | سانت برنارد | St. Bernard | St. Bernard (dog breed)
+3 | كورجي | Corgi | Pembroke Welsh Corgi
+3 | شار باي | Shar Pei
+
+## w-food fruit
+q: إيه الفاكهة دي؟ | Which fruit is this?
+1 | أناناس | Pineapple
+1 | رمان | Pomegranate
+1 | مانجو | Mango
+1 | كيوي | Kiwi | Kiwifruit
+1 | تين شوكي | Prickly pear | Opuntia ficus-indica
+2 | دراجون فروت | Dragon fruit | Pitaya
+2 | ليتشي | Lychee
+2 | باباي | Papaya
+2 | أفوكادو | Avocado
+2 | جوافة | Guava
+2 | كاكا | Persimmon
+2 | بابايا النجمة (كارامبولا) | Star fruit | Carambola
+2 | باشون فروت | Passion fruit | Passiflora edulis
+2 | قشطة | Custard apple | Sugar apple
+3 | رامبوتان | Rambutan
+3 | دوريان | Durian
+3 | جاك فروت | Jackfruit
+3 | كومكوات | Kumquat
+3 | مانجوستين | Mangosteen
+3 | حرنكش | Cape gooseberry | Physalis peruviana
+
+## w-food plant
+q: ده إيه من الأكل؟ | Which food is this?
+1 | باذنجان | Aubergine | Eggplant
+1 | بامية | Okra
+1 | خرشوف | Artichoke
+1 | قرفة | Cinnamon
+1 | زنجبيل | Ginger
+2 | كركم | Turmeric
+2 | زعفران | Saffron
+2 | هليون | Asparagus | Asparagus officinalis
+2 | قلقاس | Taro
+2 | بنجر | Beetroot
+2 | كاجو | Cashew
+2 | بندق | Hazelnut
+2 | قرنفل | Clove
+2 | حبهان | Cardamom | Elettaria cardamomum
+3 | رومانسكو | Romanesco | Romanesco broccoli
+3 | ينسون نجمي | Star anise | Illicium verum
+3 | بوك تشوي | Bok choy
+3 | مكاديميا | Macadamia | Macadamia integrifolia
+3 | فانيليا | Vanilla
+
+## w-music instrument
+q: إيه الآلة دي؟ | Which instrument is this?
+1 | عود | Oud
+1 | كمنجة | Violin
+1 | ساكسفون | Saxophone
+1 | أكورديون | Accordion
+1 | طبلة (دربكة) | Darbuka | Goblet drum
+1 | رق | Riq
+2 | قانون | Qanun | Qanun (instrument)
+2 | تشيلو | Cello
+2 | هارب | Harp
+2 | بانجو | Banjo
+2 | ترومبيت | Trumpet
+2 | ترومبون | Trombone
+2 | هارمونيكا | Harmonica
+2 | أوكوليلي | Ukulele
+2 | زيلوفون | Xylophone
+2 | مزمار القربة | Bagpipes | Great Highland bagpipe
+2 | فلوت | Flute | Western concert flute
+2 | كلارينيت | Clarinet
+2 | ربابة | Rebab
+3 | سيتار | Sitar
+3 | بالالايكا | Balalaika
+3 | توبا | Tuba
+3 | كاليمبا | Kalimba | Mbira
+3 | ديدجيريدو | Didgeridoo
+3 | سمسمية | Simsimiyya | Kissar
+3 | كاستانيت | Castanets
+3 | ماندولين | Mandolin
+3 | ثيرمين | Theremin
+3 | بونجو | Bongos | Bongo drum
+3 | هورن فرنسي | French horn
+
+## w-art painting
+q: مين اللي رسم اللوحة دي؟ | Who painted this?
+check: P170
+1 | ليوناردو دافنشي | Leonardo da Vinci | Mona Lisa | الموناليزا
+1 | فان جوخ | Vincent van Gogh | The Starry Night | ليلة النجوم
+1 | ليوناردو دافنشي | Leonardo da Vinci | The Last Supper (Leonardo) | العشاء الأخير
+1 | إدفارد مونك | Edvard Munch | The Scream | الصرخة
+2 | فان جوخ | Vincent van Gogh | Café Terrace at Night | شرفة مقهى بالليل
+2 | فان جوخ | Vincent van Gogh | The Potato Eaters | آكلو البطاطس
+2 | يوهانس فيرمير | Johannes Vermeer | Girl with a Pearl Earring | الفتاة ذات القرط اللؤلؤي
+2 | جوستاف كليمت | Gustav Klimt | The Kiss (Klimt) | القبلة
+2 | كلود مونيه | Claude Monet | Impression, Sunrise | انطباع، شروق الشمس
+2 | رامبرانت | Rembrandt | The Night Watch | دورية الليل
+2 | ساندرو بوتيتشيلي | Sandro Botticelli | The Birth of Venus | ميلاد فينوس
+2 | مايكل أنجلو | Michelangelo | The Creation of Adam | خلق آدم
+2 | كاتسوشيكا هوكوساي | Hokusai | The Great Wave off Kanagawa | الموجة الكبيرة
+2 | أوجين ديلاكروا | Eugène Delacroix | Liberty Leading the People | الحرية تقود الشعب
+2 | رافاييل | Raphael | The School of Athens | مدرسة أثينا
+3 | جاك لويس دافيد | Jacques-Louis David | Napoleon Crossing the Alps | نابليون بيعبر الألب
+3 | يوهانس فيرمير | Johannes Vermeer | The Milkmaid (Vermeer) | بياعة اللبن
+3 | جورج سورا | Georges Seurat | A Sunday Afternoon on the Island of La Grande Jatte | بعد ضهر الأحد في جزيرة لا جراند جات
+3 | إدوارد مانيه | Édouard Manet | A Bar at the Folies-Bergère | بار في الفولي بيرجير
+3 | رينوار | Pierre-Auguste Renoir | Bal du moulin de la Galette | رقصة في طاحونة الجاليت
+3 | بيتر بروجل الأكبر | Pieter Bruegel the Elder | The Tower of Babel (Bruegel) | برج بابل
+3 | دييجو فيلاسكيز | Diego Velázquez | Las Meninas | لاس مينيناس
+3 | بول سيزان | Paul Cézanne | The Card Players | لاعبو الورق
+3 | يان فان إيك | Jan van Eyck | Arnolfini Portrait | صورة أرنولفيني
+3 | كلود مونيه | Claude Monet | Woman with a Parasol – Madame Monet and Her Son | ست معاها شمسية
+3 | كاسبر دافيد فريدريش | Caspar David Friedrich | Wanderer above the Sea of Fog | مسافر فوق بحر الضباب
+
+## w-art statue
+q: إيه التمثال أو العمل ده؟ | Which famous work is this?
+1 | راس نفرتيتي | The Bust of Nefertiti | Nefertiti Bust
+2 | المفكر لرودان | The Thinker
+2 | فينوس دي ميلو | Venus de Milo
+2 | داود لمايكل أنجلو | Michelangelo's David | David (Michelangelo)
+2 | الحورية الصغيرة في كوبنهاجن | The Little Mermaid, Copenhagen | The Little Mermaid (statue)
+2 | مانيكان بيس في بروكسل | Manneken Pis, Brussels | Manneken Pis
+3 | النصر المجنح | The Winged Victory | Winged Victory of Samothrace
+3 | بييتا لمايكل أنجلو | Michelangelo's Pietà | Pietà (Michelangelo)
+3 | جيش التراكوتا | The Terracotta Army | Terracotta Army
+3 | لاوكون وأبناؤه | Laocoön and His Sons
+
+## w-cars car
+q: إيه العربية دي؟ | Which car is this?
+1 | فولكس بيتلز (الخنفسة) | Volkswagen Beetle
+1 | ميني كوبر | Mini Cooper | Mini
+1 | فيات 128 | Fiat 128
+1 | جيب رانجلر | Jeep Wrangler
+2 | فورد موستانج | Ford Mustang | Ford Mustang (first generation)
+2 | فيات 500 القديمة | The old Fiat 500 | Fiat 500
+2 | هامر H2 | Hummer H2
+2 | تسلا سايبر تراك | Tesla Cybertruck
+2 | ديلوريان | DeLorean | DMC DeLorean
+2 | لادا نيفا | Lada Niva
+2 | فورد موديل تي | Ford Model T
+2 | سمارت | Smart | Smart Fortwo
+2 | بيجو 504 | Peugeot 504
+3 | لامبورجيني كونتاش | Lamborghini Countach
+3 | فيراري F40 | Ferrari F40
+3 | بوجاتي فيرون | Bugatti Veyron | Bugatti Veyron
+3 | مرسيدس 300SL جناح النورس | Mercedes-Benz 300 SL Gullwing | Mercedes-Benz 300 SL
+3 | سيتروين DS | Citroën DS
+3 | ترابانت | Trabant
+
+## w-cars ride
+q: إيه وسيلة المواصلات دي؟ | What is this way of getting around?
+1 | توك توك | Tuk-tuk | Auto rickshaw
+1 | بالون هوا سخن | Hot air balloon
+1 | هليكوبتر | Helicopter
+2 | جندول | Gondola
+2 | تلفريك | Cable car | Aerial tramway
+2 | مونوريل | Monorail
+2 | كونكورد | Concorde
+2 | القطر الطلقة | Bullet train | Shinkansen
+2 | سيجواي | Segway
+2 | غواصة | Submarine
+2 | زحافة تلج بموتور | Snowmobile
+3 | هوفركرافت | Hovercraft
+3 | منطاد زيبلين | Zeppelin
+3 | فونيكولار | Funicular
+3 | كاتاماران | Catamaran
+3 | هانج جلايدر | Hang glider | Hang gliding
+
+## w-space thing
+q: إيه ده؟ | What is this?
+1 | القمر | The Moon | Moon
+1 | زحل | Saturn
+1 | المريخ | Mars
+1 | المشتري | Jupiter
+2 | نبتون | Neptune
+2 | الزهرة | Venus
+2 | عطارد | Mercury | Mercury (planet)
+2 | بلوتو | Pluto
+2 | محطة الفضاء الدولية | The International Space Station | International Space Station
+2 | تلسكوب هابل | The Hubble telescope | Hubble Space Telescope
+2 | مجرة أندروميدا | The Andromeda Galaxy | Andromeda Galaxy
+2 | مكوك الفضاء | A space shuttle | Space Shuttle
+3 | سديم حدوة الحصان | The Horsehead Nebula | Horsehead Nebula
+3 | قمر أوروبا | Europa | Europa (moon)
+3 | سديم السرطان | The Crab Nebula | Crab Nebula
+
+## w-sport sport
+q: إيه الرياضة دي؟ | Which sport is this?
+1 | ريشة طايرة | Badminton
+1 | قوس وسهم | Archery
+1 | سومو | Sumo
+1 | بولينج | Bowling | Ten-pin bowling
+2 | كيرلنج | Curling
+2 | بولو | Polo
+2 | سلاح (شيش) | Fencing
+2 | قفز بالزانة | Pole vault
+2 | كورة مية | Water polo
+2 | رجبي | Rugby | Rugby union
+2 | كريكيت | Cricket
+2 | هوكي جليد | Ice hockey
+2 | بوبسليه | Bobsleigh
+2 | رمي المطرقة | Hammer throw
+2 | قفز فوق الموانع | Hurdling
+2 | تجديف | Rowing | Rowing (sport)
+2 | كايت سيرف | Kitesurfing
+3 | لاكروس | Lacrosse
+3 | كيندو | Kendo
+3 | بيلوتا | Pelota | Basque pelota
+3 | سباق الترايثلون | Triathlon
+3 | كابادي | Kabaddi
+3 | بياثلون | Biathlon
+3 | سيباك تاكرو | Sepak takraw
+3 | باركور | Parkour
+
+## w-general object
+q: إيه الحاجة دي؟ | What is this thing?
+1 | آلة كاتبة | Typewriter
+1 | فلوبي ديسك | Floppy disk
+1 | شريط كاسيت | Cassette tape | Compact Cassette
+1 | ساعة رملية | Hourglass
+1 | مكعب روبيك | Rubik's Cube
+1 | سماعة دكتور | Stethoscope
+2 | جرامافون | Gramophone | Phonograph
+2 | عداد (أباكوس) | Abacus
+2 | مزولة (ساعة شمسية) | Sundial
+2 | بوصلة | Compass
+2 | يويو | Yo-yo
+2 | بوميرانج | Boomerang
+2 | كاليدوسكوب | Kaleidoscope
+2 | وابور جاز | Kerosene stove | Primus stove
+2 | ميكروسكوب | Microscope | Optical microscope
+2 | ماتريوشكا | Matryoshka dolls | Matryoshka doll
+2 | ماكينة خياطة | Sewing machine
+3 | أسطرلاب | Astrolabe
+3 | مترونوم | Metronome
+3 | سكستانت | Sextant
+3 | ووكمان | Walkman
+3 | صايد الأحلام | Dreamcatcher
+3 | نول | Loom
+3 | سندان | Anvil
+3 | منفاخ حدادة | Bellows
+
+## w-science flower
+q: إيه النبات ده؟ | Which plant is this?
+1 | عباد الشمس | Sunflower | Helianthus annuus
+1 | صبار الساجوارو | Saguaro cactus | Saguaro
+1 | توليب | Tulip
+2 | لافندر | Lavender | Lavandula angustifolia
+2 | لوتس | Lotus | Nelumbo nucifera
+2 | أوركيد | Orchid | Phalaenopsis amabilis
+2 | جهنمية | Bougainvillea
+2 | كركديه | Hibiscus | Hibiscus sabdariffa
+2 | عصفور الجنة | Bird of paradise | Strelitzia reginae
+2 | مصيدة فينوس | Venus flytrap
+2 | نرجس | Daffodil | Narcissus (plant)
+2 | صفصاف | Willow | Salix babylonica
+3 | باوباب | Baobab | Adansonia digitata
+3 | رافليزيا | Rafflesia | Rafflesia arnoldii
+3 | بامبو | Bamboo
+3 | جاكاراندا | Jacaranda | Jacaranda mimosifolia
+
+## w-science stone
+q: إيه الحجر أو المعدن ده؟ | Which stone or mineral is this?
+1 | دهب | Gold
+1 | ألماظ | Diamond
+2 | فيروز | Turquoise
+2 | زمرد | Emerald
+2 | ياقوت أحمر | Ruby
+2 | جمشت (أماتيست) | Amethyst
+2 | كهرمان | Amber
+2 | كبريت | Sulfur
+2 | لازورد | Lapis lazuli
+3 | أوبال | Opal
+3 | بيريت، دهب المغفلين | Pyrite, fool's gold | Pyrite
+3 | أوبسيديان | Obsidian
+3 | ملاكيت | Malachite
+3 | بزموت | Bismuth
+
+## w-geo country
+q: المكان ده في أنهي بلد؟ | Which country is this in?
+check: P17
+1 | ألمانيا | Germany | Neuschwanstein Castle | قلعة نويشفانشتاين
+1 | تركيا | Turkey | Pamukkale | باموكالي
+1 | اليابان | Japan | Kinkaku-ji | المعبد الدهبي في كيوتو
+1 | فرنسا | France | Mont-Saint-Michel | مون سان ميشيل
+2 | سنغافورة | Singapore | Gardens by the Bay | حدائق الخليج
+2 | فيتنام | Vietnam | Hạ Long Bay | خليج ها لونج
+2 | اليونان | Greece | Meteora | أديرة ميتيورا
+2 | النمسا | Austria | Hallstatt | قرية هالشتات
+2 | سلوفينيا | Slovenia | Lake Bled | بحيرة بليد
+2 | رومانيا | Romania | Bran Castle | قلعة بران، «قلعة دراكولا»
+2 | كندا | Canada | Moraine Lake | بحيرة مورين
+2 | بوليفيا | Bolivia | Salar de Uyuni | سهل الملح أويوني
+2 | أيرلندا | Ireland | Cliffs of Moher | منحدرات موهر
+2 | إندونيسيا | Indonesia | Borobudur | معبد بوروبودور
+2 | الهند | India | Golden Temple | المعبد الدهبي في أمريتسار
+2 | أستراليا | Australia | Uluru | صخرة أولورو
+2 | جنوب أفريقيا | South Africa | Table Mountain | جبل الطاولة
+2 | بلجيكا | Belgium | Atomium | الأتوميوم
+2 | التشيك | Czech Republic | Charles Bridge | كوبري تشارلز في براج
+2 | روسيا | Russia | Saint Basil's Cathedral | كاتدرائية القديس باسيل
+2 | إيران | Iran | Azadi Tower | برج آزادي في طهران
+2 | باكستان | Pakistan | Faisal Mosque | مسجد فيصل
+2 | تايلاند | Thailand | Wat Arun | معبد وات أرون
+2 | البرتغال | Portugal | Pena Palace | قصر بينا
+2 | هولندا | Netherlands | Kinderdijk | طواحين كيندردايك
+2 | إيطاليا | Italy | Cinque Terre | القرى الخمسة، شينكوي تيري
+2 | ماليزيا | Malaysia | Batu Caves | كهوف باتو
+2 | الصين | China | Zhangjiajie National Forest Park | جبال تشانجياجيه
+3 | كرواتيا | Croatia | Plitvice Lakes National Park | بحيرات بليتفيتش
+3 | النرويج | Norway | Preikestolen | صخرة بريكستولن
+3 | سريلانكا | Sri Lanka | Sigiriya | صخرة سيجيريا
+3 | ميانمار | Myanmar | Shwedagon Pagoda | معبد شويداجون
+3 | إثيوبيا | Ethiopia | Church of Saint George, Lalibela | كنايس لاليبيلا المحفورة في الصخر
+3 | مدغشقر | Madagascar | Avenue of the Baobabs | طريق شجر الباوباب
+3 | أيسلندا | Iceland | Skógafoss | شلال سكوجافوس
+3 | أوزبكستان | Uzbekistan | Registan | ميدان ريجستان في سمرقند
+3 | بوتان | Bhutan | Paro Taktsang | دير عش النمر
+3 | نيبال | Nepal | Swayambhunath | معبد القرود
+3 | الأرجنتين | Argentina | Perito Moreno Glacier | نهر بيريتو مورينو الجليدي
+3 | تشيلي | Chile | Torres del Paine National Park | أبراج باين
+3 | نيوزيلندا | New Zealand | Milford Sound | ميلفورد ساوند
+3 | بيرو | Peru | Sacsayhuamán | قلعة ساكسايوامان
+3 | كمبوديا | Cambodia | Bayon | معبد بايون
+
+## a-geo arabcountry
+q: المكان ده في أنهي بلد عربي؟ | Which Arab country is this in?
+check: P17
+1 | الأردن | Jordan | Al-Khazneh | الخزنة في البترا
+1 | الإمارات | United Arab Emirates | Sheikh Zayed Grand Mosque | جامع الشيخ زايد
+1 | السعودية | Saudi Arabia | Kingdom Centre | برج المملكة
+2 | الكويت | Kuwait | Kuwait Towers | أبراج الكويت
+2 | تونس | Tunisia | Amphitheatre of El Jem | مسرح الجم الروماني
+2 | المغرب | Morocco | Aït Benhaddou | قصر آيت بن حدو
+2 | لبنان | Lebanon | Pigeons' Rock | صخرة الروشة
+2 | سوريا | Syria | Citadel of Aleppo | قلعة حلب
+2 | قطر | Qatar | Museum of Islamic Art, Doha | متحف الفن الإسلامي
+2 | عمان | Oman | Sultan Qaboos Grand Mosque | جامع السلطان قابوس
+2 | العراق | Iraq | Ziggurat of Ur | زقورة أور
+2 | المغرب | Morocco | Ouzoud Falls | شلالات أوزود
+2 | تونس | Tunisia | Sidi Bou Said | سيدي بو سعيد
+3 | الجزائر | Algeria | Sidi M'Cid Bridge | كوبري سيدي مسيد في قسنطينة
+3 | السودان | Sudan | Jebel Barkal | جبل البركل
+3 | اليمن | Yemen | Dar al-Hajar | دار الحجر
+3 | ليبيا | Libya | Arch of Septimius Severus (Leptis Magna) | قوس لبدة الكبرى
+3 | البحرين | Bahrain | Bahrain World Trade Center | مركز البحرين التجاري العالمي
+3 | موريتانيا | Mauritania | Chinguetti | مدينة شنقيط

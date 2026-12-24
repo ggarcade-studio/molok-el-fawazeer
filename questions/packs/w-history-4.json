@@ -1,0 +1,1211 @@
+{
+ "pack": "w-history-4",
+ "questions": [
+  {
+   "id": "w-history-4-001",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "أتاتورك كان زعيم أنهي بلد؟",
+    "en": "Atatürk led which country?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mustafa Kemal Atatürk",
+     "ev": [
+      "Turkey",
+      "ataturk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-002",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم فيدل كاسترو مرتبط بتاريخ أنهي بلد؟",
+    "en": "Fidel Castro belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "كوبا",
+    "en": "Cuba"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fidel Castro",
+     "ev": [
+      "Cuba",
+      "fidel",
+      "castro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-003",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "نيلسون مانديلا كان زعيم أنهي بلد؟",
+    "en": "Nelson Mandela led which country?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nelson Mandela",
+     "ev": [
+      "South Africa",
+      "nelson",
+      "mandela"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-004",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم ونستون تشرشل مرتبط بتاريخ أنهي بلد؟",
+    "en": "Winston Churchill belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "كوبا",
+     "en": "Cuba"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Winston Churchill",
+     "ev": [
+      "United Kingdom",
+      "winston",
+      "churchill",
+      "history"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-005",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "شارل ديجول كان زعيم أنهي بلد؟",
+    "en": "Charles de Gaulle led which country?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charles de Gaulle",
+     "ev": [
+      "France",
+      "charles",
+      "gaulle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-006",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم جوزيب تيتو مرتبط بتاريخ أنهي بلد؟",
+    "en": "Josip Broz Tito belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "يوغوسلافيا",
+    "en": "Yugoslavia"
+   },
+   "x": [
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Josip Broz Tito",
+     "ev": [
+      "Yugoslavia",
+      "josip",
+      "broz",
+      "tito"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-007",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "سوكارنو كان زعيم أنهي بلد؟",
+    "en": "Sukarno led which country?"
+   },
+   "a": {
+    "ar": "إندونيسيا",
+    "en": "Indonesia"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sukarno",
+     "ev": [
+      "Indonesia",
+      "sukarno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-008",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم هو تشي منه مرتبط بتاريخ أنهي بلد؟",
+    "en": "Ho Chi Minh belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "فيتنام",
+    "en": "Vietnam"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ho Chi Minh",
+     "ev": [
+      "Vietnam",
+      "chi",
+      "minh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-009",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "كوامي نكروما كان زعيم أنهي بلد؟",
+    "en": "Kwame Nkrumah led which country?"
+   },
+   "a": {
+    "ar": "غانا",
+    "en": "Ghana"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kwame Nkrumah",
+     "ev": [
+      "Ghana",
+      "kwame",
+      "nkrumah"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-010",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم هيلا سيلاسي مرتبط بتاريخ أنهي بلد؟",
+    "en": "Haile Selassie belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "إثيوبيا",
+    "en": "Ethiopia"
+   },
+   "x": [
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    },
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Haile Selassie",
+     "ev": [
+      "Ethiopia",
+      "haile",
+      "selassie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-011",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "لي كوان يو كان زعيم أنهي بلد؟",
+    "en": "Lee Kuan Yew led which country?"
+   },
+   "a": {
+    "ar": "سنغافورة",
+    "en": "Singapore"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lee Kuan Yew",
+     "ev": [
+      "Singapore",
+      "lee",
+      "kuan",
+      "yew"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-012",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "اسم خوان بيرون مرتبط بتاريخ أنهي بلد؟",
+    "en": "Juan Perón belongs to the history of which country?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    },
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Juan Perón",
+     "ev": [
+      "Argentina",
+      "juan",
+      "peron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-013",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى الكولوسيوم؟",
+    "en": "Who built the Colosseum?"
+   },
+   "a": {
+    "ar": "الرومان",
+    "en": "The Romans"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Colosseum",
+     "ev": [
+      "Roman",
+      "colosseo",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-014",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى ماتشو بيتشو؟",
+    "en": "Who built Machu Picchu?"
+   },
+   "a": {
+    "ar": "الإنكا",
+    "en": "The Incas"
+   },
+   "x": [
+    {
+     "ar": "الفرس",
+     "en": "The Persians"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Machu Picchu",
+     "ev": [
+      "The Incas",
+      "machu",
+      "picchu",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-015",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى البترا؟",
+    "en": "Who built Petra?"
+   },
+   "a": {
+    "ar": "الأنباط",
+    "en": "The Nabataeans"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Petra",
+     "ev": [
+      "The Nabataeans",
+      "petra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-016",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى تاج محل؟",
+    "en": "Who built the Taj Mahal?"
+   },
+   "a": {
+    "ar": "المغول الهنود",
+    "en": "The Mughals"
+   },
+   "x": [
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    },
+    {
+     "ar": "بنو نصر (بني الأحمر)",
+     "en": "The Nasrids"
+    },
+    {
+     "ar": "الرومان",
+     "en": "The Romans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taj Mahal",
+     "ev": [
+      "Mughal",
+      "taj",
+      "mahal",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-017",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى تشيتشن إيتزا؟",
+    "en": "Who built Chichen Itza?"
+   },
+   "a": {
+    "ar": "المايا",
+    "en": "The Maya"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chichen Itza",
+     "ev": [
+      "The Maya",
+      "chichen",
+      "itza",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-018",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى البارثينون؟",
+    "en": "Who built the Parthenon?"
+   },
+   "a": {
+    "ar": "الإغريق",
+    "en": "The ancient Greeks"
+   },
+   "x": [
+    {
+     "ar": "العثمانيين",
+     "en": "The Ottomans"
+    },
+    {
+     "ar": "الفرس",
+     "en": "The Persians"
+    },
+    {
+     "ar": "الأمويين",
+     "en": "The Umayyads"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parthenon",
+     "ev": [
+      "Greek",
+      "parthenon",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-019",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى أنكور وات؟",
+    "en": "Who built Angkor Wat?"
+   },
+   "a": {
+    "ar": "الخمير",
+    "en": "The Khmer"
+   },
+   "x": [
+    {
+     "ar": "المايا",
+     "en": "The Maya"
+    },
+    {
+     "ar": "شعب الرابا نوي",
+     "en": "The Rapa Nui people"
+    },
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angkor Wat",
+     "ev": [
+      "The Khmer",
+      "angkor",
+      "wat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-020",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى تماثيل المواي في جزيرة القيامة؟",
+    "en": "Who built the moai of Easter Island?"
+   },
+   "a": {
+    "ar": "شعب الرابا نوي",
+    "en": "The Rapa Nui people"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moai",
+     "ev": [
+      "The Rapa Nui people",
+      "easter",
+      "island",
+      "moai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-021",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى قصر الحمرا في غرناطة؟",
+    "en": "Who built the Alhambra in Granada?"
+   },
+   "a": {
+    "ar": "بنو نصر (بني الأحمر)",
+    "en": "The Nasrids"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alhambra",
+     "ev": [
+      "Nasrid",
+      "alhambra",
+      "granada"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-022",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى الجامع الأزرق في إسطنبول؟",
+    "en": "Who built the Blue Mosque in Istanbul?"
+   },
+   "a": {
+    "ar": "العثمانيين",
+    "en": "The Ottomans"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Incas"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    },
+    {
+     "ar": "الأنباط",
+     "en": "The Nabataeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue Mosque, Istanbul",
+     "ev": [
+      "Ottoman",
+      "blue",
+      "mosque",
+      "istanbul"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-023",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-builder",
+   "q": {
+    "ar": "مين اللي بنى قصر توب كابي؟",
+    "en": "Who built Topkapı Palace?"
+   },
+   "a": {
+    "ar": "العثمانيين",
+    "en": "The Ottomans"
+   },
+   "x": [
+    {
+     "ar": "المايا",
+     "en": "The Maya"
+    },
+    {
+     "ar": "شعب الرابا نوي",
+     "en": "The Rapa Nui people"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Topkapı Palace",
+     "ev": [
+      "Ottoman",
+      "topkapı",
+      "palace",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-024",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي آن فرانك؟",
+    "en": "Who was Anne Frank?"
+   },
+   "a": {
+    "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+    "en": "The writer of a famous wartime diary"
+   },
+   "x": [
+    {
+     "ar": "بطلة فرنسية قادت الجيش وهي مراهقة",
+     "en": "A teenage French war heroine"
+    },
+    {
+     "ar": "كاتبة كانت لا بتشوف ولا بتسمع",
+     "en": "A deaf and blind author"
+    },
+    {
+     "ar": "اللي رفضت تسيب كرسيها في الأتوبيس",
+     "en": "The woman who kept her seat on the bus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anne Frank",
+     "ev": [
+      "diary",
+      "anne",
+      "frank"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-025",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي جان دارك؟",
+    "en": "Who was Joan of Arc?"
+   },
+   "a": {
+    "ar": "بطلة فرنسية قادت الجيش وهي مراهقة",
+    "en": "A teenage French war heroine"
+   },
+   "x": [
+    {
+     "ar": "اللي رفضت تسيب كرسيها في الأتوبيس",
+     "en": "The woman who kept her seat on the bus"
+    },
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    },
+    {
+     "ar": "مؤسسة التمريض الحديث",
+     "en": "The founder of modern nursing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joan of Arc",
+     "ev": [
+      "French",
+      "joan",
+      "arc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-026",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي فلورنس نايتنجيل؟",
+    "en": "Who was Florence Nightingale?"
+   },
+   "a": {
+    "ar": "مؤسسة التمريض الحديث",
+    "en": "The founder of modern nursing"
+   },
+   "x": [
+    {
+     "ar": "بطلة فرنسية قادت الجيش وهي مراهقة",
+     "en": "A teenage French war heroine"
+    },
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    },
+    {
+     "ar": "أول ست تطير لوحدها فوق المحيط",
+     "en": "The first woman to fly the Atlantic solo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Florence Nightingale",
+     "ev": [
+      "The founder of modern nursing",
+      "florence",
+      "nightingale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-027",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي أميليا إيرهارت؟",
+    "en": "Who was Amelia Earhart?"
+   },
+   "a": {
+    "ar": "أول ست تطير لوحدها فوق المحيط",
+    "en": "The first woman to fly the Atlantic solo"
+   },
+   "x": [
+    {
+     "ar": "اللي رفضت تسيب كرسيها في الأتوبيس",
+     "en": "The woman who kept her seat on the bus"
+    },
+    {
+     "ar": "كاتبة كانت لا بتشوف ولا بتسمع",
+     "en": "A deaf and blind author"
+    },
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amelia Earhart",
+     "ev": [
+      "solo",
+      "amelia",
+      "earhart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-028",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي روزا باركس؟",
+    "en": "Who was Rosa Parks?"
+   },
+   "a": {
+    "ar": "اللي رفضت تسيب كرسيها في الأتوبيس",
+    "en": "The woman who kept her seat on the bus"
+   },
+   "x": [
+    {
+     "ar": "بطلة فرنسية قادت الجيش وهي مراهقة",
+     "en": "A teenage French war heroine"
+    },
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    },
+    {
+     "ar": "مؤسسة التمريض الحديث",
+     "en": "The founder of modern nursing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosa Parks",
+     "ev": [
+      "bus",
+      "rosa",
+      "parks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-029",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي هيلين كيلر؟",
+    "en": "Who was Helen Keller?"
+   },
+   "a": {
+    "ar": "كاتبة كانت لا بتشوف ولا بتسمع",
+    "en": "A deaf and blind author"
+   },
+   "x": [
+    {
+     "ar": "بطلة فرنسية قادت الجيش وهي مراهقة",
+     "en": "A teenage French war heroine"
+    },
+    {
+     "ar": "اللي رفضت تسيب كرسيها في الأتوبيس",
+     "en": "The woman who kept her seat on the bus"
+    },
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Helen Keller",
+     "ev": [
+      "blind",
+      "helen",
+      "keller"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-4-030",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "famous-woman",
+   "q": {
+    "ar": "مين هي فالنتينا تيريشكوفا؟",
+    "en": "Who was Valentina Tereshkova?"
+   },
+   "a": {
+    "ar": "أول ست تطلع الفضا",
+    "en": "The first woman in space"
+   },
+   "x": [
+    {
+     "ar": "صاحبة أشهر مذكرات من زمن الحرب",
+     "en": "The writer of a famous wartime diary"
+    },
+    {
+     "ar": "مؤسسة التمريض الحديث",
+     "en": "The founder of modern nursing"
+    },
+    {
+     "ar": "أول ست تطير لوحدها فوق المحيط",
+     "en": "The first woman to fly the Atlantic solo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valentina Tereshkova",
+     "ev": [
+      "The first woman in space",
+      "valentina",
+      "tereshkova"
+     ]
+    }
+   ]
+  }
+ ]
+}

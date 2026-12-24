@@ -1,0 +1,2254 @@
+{
+ "pack": "a-pharaohs-1",
+ "questions": [
+  {
+   "id": "a-pharaohs-1-001",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيكتبوا على ورق معمول من أنهي نبات؟",
+    "en": "Ancient Egyptians made writing sheets from which plant?"
+   },
+   "a": {
+    "ar": "البردي",
+    "en": "Papyrus"
+   },
+   "x": [
+    {
+     "ar": "القطن",
+     "en": "Cotton"
+    },
+    {
+     "ar": "الكتان",
+     "en": "Flax"
+    },
+    {
+     "ar": "النخل",
+     "en": "Palm"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Papyrus",
+     "ev": [
+      "Cyperus papyrus",
+      "ancient",
+      "writing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-002",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اسم اللعبة اللي المصريين القدماء كانوا بيلعبوها على لوحة فيها 30 مربع؟",
+    "en": "Which ancient Egyptian board game was played on 30 squares?"
+   },
+   "a": {
+    "ar": "السنت",
+    "en": "Senet"
+   },
+   "x": [
+    {
+     "ar": "الطاولة",
+     "en": "Backgammon"
+    },
+    {
+     "ar": "الشطرنج",
+     "en": "Chess"
+    },
+    {
+     "ar": "الدومينو",
+     "en": "Dominoes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Senet",
+     "ev": [
+      "Senet",
+      "30 squares"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-003",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الممول الإنجليزي اللي كان بيدفع مصاريف البحث عن مقبرة توت؟",
+    "en": "Which English lord paid for the search for Tutankhamun's tomb?"
+   },
+   "a": {
+    "ar": "لورد كارنارفون",
+    "en": "Lord Carnarvon"
+   },
+   "x": [
+    {
+     "ar": "لورد كرومر",
+     "en": "Lord Cromer"
+    },
+    {
+     "ar": "لورد إلجين",
+     "en": "Lord Elgin"
+    },
+    {
+     "ar": "لورد كيتشنر",
+     "en": "Lord Kitchener"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "George Herbert, 5th Earl of Carnarvon",
+     "ev": [
+      "Carnarvon",
+      "backer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-004",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المومياوات الملكية اتنقلت في موكب كبير سنة 2021 لأنهي متحف؟",
+    "en": "In the 2021 parade, the royal mummies moved to which museum?"
+   },
+   "a": {
+    "ar": "المتحف القومي للحضارة المصرية",
+    "en": "National Museum of Egyptian Civilization"
+   },
+   "x": [
+    {
+     "ar": "المتحف المصري الكبير",
+     "en": "Grand Egyptian Museum"
+    },
+    {
+     "ar": "متحف الأقصر",
+     "en": "Luxor Museum"
+    },
+    {
+     "ar": "المتحف القبطي",
+     "en": "Coptic Museum"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pharaohs' Golden Parade",
+     "ev": [
+      "National Museum of Egyptian Civilization",
+      "2021",
+      "parade",
+      "mummies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-005",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "كام مومياء ملكية اتحركت في موكب المومياوات سنة 2021؟",
+    "en": "How many royal mummies moved in the 2021 parade?"
+   },
+   "a": 22,
+   "unit": {
+    "ar": "مومياء",
+    "en": "mummies"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pharaohs' Golden Parade",
+     "ev": [
+      "22 ancient Egyptian mummies",
+      "parade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-006",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المتحف المصري الكبير موجود جنب إيه؟",
+    "en": "The Grand Egyptian Museum stands next to what?"
+   },
+   "a": {
+    "ar": "أهرامات الجيزة",
+    "en": "The Giza pyramids"
+   },
+   "x": [
+    {
+     "ar": "معبد الكرنك",
+     "en": "Karnak Temple"
+    },
+    {
+     "ar": "قلعة صلاح الدين",
+     "en": "The Cairo Citadel"
+    },
+    {
+     "ar": "برج القاهرة",
+     "en": "Cairo Tower"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grand Egyptian Museum",
+     "ev": [
+      "The Giza pyramids",
+      "grand",
+      "egyptian",
+      "museum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-007",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي تمثال ضخم اتنقل من ميدان رمسيس لمدخل المتحف المصري الكبير؟",
+    "en": "Whose colossal statue moved from Ramses Square to the Grand Egyptian Museum?"
+   },
+   "a": {
+    "ar": "رمسيس التاني",
+    "en": "Ramesses II"
+   },
+   "x": [
+    {
+     "ar": "تحتمس التالت",
+     "en": "Thutmose III"
+    },
+    {
+     "ar": "أمنحتب التالت",
+     "en": "Amenhotep III"
+    },
+    {
+     "ar": "إخناتون",
+     "en": "Akhenaten"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Statue of Ramesses II",
+     "ev": [
+      "Ramesses II",
+      "Grand Egyptian Museum",
+      "Ramses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-008",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الملكة حتشبسوت اتصورت في تماثيلها كتير بإيه زي الرجالة؟",
+    "en": "Queen Hatshepsut's statues often show her with what, like a male king?"
+   },
+   "a": {
+    "ar": "دقن مستعارة",
+    "en": "A false beard"
+   },
+   "x": [
+    {
+     "ar": "شنب",
+     "en": "A moustache"
+    },
+    {
+     "ar": "خوذة حرب",
+     "en": "A war helmet"
+    },
+    {
+     "ar": "راس صلعا",
+     "en": "A shaved head"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hatshepsut",
+     "ev": [
+      "false beard",
+      "queens",
+      "hatshepsut",
+      "male"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-010",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي جزء من الجسم المصريين القدماء كانوا بيسيبوه جوه المومياء لأنه مركز العقل في اعتقادهم؟",
+    "en": "Which organ was usually left inside the mummy as the seat of the mind?"
+   },
+   "a": {
+    "ar": "القلب",
+    "en": "The heart"
+   },
+   "x": [
+    {
+     "ar": "المخ",
+     "en": "The brain"
+    },
+    {
+     "ar": "الكبد",
+     "en": "The liver"
+    },
+    {
+     "ar": "المعدة",
+     "en": "The stomach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mummy",
+     "ev": [
+      "only organ left behind was the heart",
+      "organs",
+      "inside"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-011",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الأواني اللي كانت بتتحفظ فيها أحشاء الميت اسمها إيه؟",
+    "en": "What are the jars that held a mummy's organs called?"
+   },
+   "a": {
+    "ar": "الأواني الكانوبية",
+    "en": "Canopic jars"
+   },
+   "x": [
+    {
+     "ar": "الأمفورا",
+     "en": "Amphorae"
+    },
+    {
+     "ar": "القلل",
+     "en": "Water jugs"
+    },
+    {
+     "ar": "أواني الفيانس",
+     "en": "Faience vases"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Canopic jar",
+     "ev": [
+      "Canopic jars",
+      "during mummification",
+      "lungs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-012",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لعنة الفراعنة انتشرت قصتها بعد فتح مقبرة مين؟",
+    "en": "The \"curse of the pharaohs\" craze followed the opening of whose tomb?"
+   },
+   "a": {
+    "ar": "توت عنخ آمون",
+    "en": "Tutankhamun"
+   },
+   "x": [
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "سيتي الأول",
+     "en": "Seti I"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Curse of the pharaohs",
+     "ev": [
+      "Carnarvon",
+      "Tutankhamun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-013",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "خنجر توت عنخ آمون الشهير نصله معمول من حديد جاي منين؟",
+    "en": "The iron blade of Tutankhamun's famous dagger came from where?"
+   },
+   "a": {
+    "ar": "من نيزك",
+    "en": "A meteorite"
+   },
+   "x": [
+    {
+     "ar": "من سينا",
+     "en": "Sinai"
+    },
+    {
+     "ar": "من أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "من النوبة",
+     "en": "Nubia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tutankhamun's meteoric iron dagger",
+     "ev": [
+      "meteorite",
+      "tutankhamun",
+      "iron",
+      "bladed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-014",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "قناع توت عنخ آمون الدهب وزنه حوالي كام كيلو؟",
+    "en": "About how many kilograms does Tutankhamun's gold mask weigh?"
+   },
+   "a": 10,
+   "unit": {
+    "ar": "كيلو",
+    "en": "kg"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mask of Tutankhamun",
+     "ev": [
+      "10 kg",
+      "tutankhamun",
+      "mask",
+      "weighs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-015",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "توت عنخ آمون مسك الحكم وهو عنده حوالي كام سنة؟",
+    "en": "About how old was Tutankhamun when he became king?"
+   },
+   "a": 9,
+   "unit": {
+    "ar": "سنين",
+    "en": "years old"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tutankhamun",
+     "ev": [
+      "pharaoh between 8 and 9 years",
+      "tutankamon",
+      "became"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-017",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "توت عنخ آمون هو اللي بنى أكبر هرم في الجيزة.",
+    "en": "Tutankhamun built the biggest pyramid at Giza."
+   },
+   "a": false,
+   "note": {
+    "ar": "الهرم الأكبر بتاع خوفو، وتوت اتدفن في وادي الملوك.",
+    "en": "The Great Pyramid is Khufu's; Tutankhamun was buried in the Valley of the Kings."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Pyramid of Giza",
+     "ev": [
+      "pyramid of Khufu",
+      "giza",
+      "great"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-018",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرموا المخ غالبًا وهم بيحنطوا.",
+    "en": "Embalmers usually threw away the brain during mummification."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mummy",
+     "ev": [
+      "brain",
+      "discarded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-019",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الهيروغليفي كان بيتقرا من الشمال لليمين بس.",
+    "en": "Hieroglyphs were only ever read from left to right."
+   },
+   "a": false,
+   "note": {
+    "ar": "ممكن تتكتب من اليمين أو الشمال أو من فوق لتحت.",
+    "en": "They could run right to left, left to right, or top to bottom."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian hieroglyphs",
+     "ev": [
+      "right to left",
+      "hieroglyphs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-020",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيحنطوا حيوانات كمان زي القطط.",
+    "en": "Ancient Egyptians mummified animals too, cats among them."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Animal mummy",
+     "ev": [
+      "cats",
+      "ancient",
+      "egyptian",
+      "mummified"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-021",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش من أهرامات الجيزة التلاتة؟",
+    "en": "Which is not one of the three main Giza pyramids?"
+   },
+   "a": {
+    "ar": "هرم زوسر",
+    "en": "Djoser's pyramid"
+   },
+   "x": [
+    {
+     "ar": "هرم خوفو",
+     "en": "Khufu's pyramid"
+    },
+    {
+     "ar": "هرم خفرع",
+     "en": "Khafre's pyramid"
+    },
+    {
+     "ar": "هرم منقرع",
+     "en": "Menkaure's pyramid"
+    }
+   ],
+   "why": {
+    "ar": "هرم زوسر المدرج في سقارة.",
+    "en": "Djoser's step pyramid is at Saqqara."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyramid of Djoser",
+     "ev": [
+      "Djoser's pyramid",
+      "Saqqara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-022",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة مش ملكة من مصر القديمة؟",
+    "en": "Which was not a queen of ancient Egypt?"
+   },
+   "a": {
+    "ar": "بلقيس",
+    "en": "The Queen of Sheba"
+   },
+   "x": [
+    {
+     "ar": "نفرتيتي",
+     "en": "Nefertiti"
+    },
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "نفرتاري",
+     "en": "Nefertari"
+    }
+   ],
+   "why": {
+    "ar": "بلقيس هي ملكة سبأ.",
+    "en": "She is the queen of Sheba."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Queen of Sheba",
+     "ev": [
+      "Queen of Sheba",
+      "egypt",
+      "ancient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-023",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي معبد مش في الأقصر؟",
+    "en": "Which temple is not in Luxor?"
+   },
+   "a": {
+    "ar": "معبد فيلة",
+    "en": "Philae"
+   },
+   "x": [
+    {
+     "ar": "معبد الكرنك",
+     "en": "Karnak"
+    },
+    {
+     "ar": "معبد الأقصر",
+     "en": "Luxor Temple"
+    },
+    {
+     "ar": "معبد حتشبسوت",
+     "en": "Hatshepsut's temple"
+    }
+   ],
+   "why": {
+    "ar": "فيلة في أسوان.",
+    "en": "Philae is in Aswan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Philae temple complex",
+     "ev": [
+      "Philae",
+      "Aswan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-024",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش من الإلهة اللي ليها راس حيوان؟",
+    "en": "Which of these gods was not shown with an animal head?"
+   },
+   "a": {
+    "ar": "بتاح",
+    "en": "Ptah"
+   },
+   "x": [
+    {
+     "ar": "أنوبيس",
+     "en": "Anubis"
+    },
+    {
+     "ar": "حورس",
+     "en": "Horus"
+    },
+    {
+     "ar": "سوبك",
+     "en": "Sobek"
+    }
+   ],
+   "why": {
+    "ar": "بتاح بيتصور بشكل إنسان.",
+    "en": "Ptah is shown as a man."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ptah",
+     "ev": [
+      "Ptah",
+      "mummified man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-025",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي حاجة ما كانتش موجودة في مصر القديمة؟",
+    "en": "Which of these did ancient Egyptians not have?"
+   },
+   "a": {
+    "ar": "البطاطس",
+    "en": "Potatoes"
+   },
+   "x": [
+    {
+     "ar": "العيش",
+     "en": "Bread"
+    },
+    {
+     "ar": "البصل",
+     "en": "Onions"
+    },
+    {
+     "ar": "التوم",
+     "en": "Garlic"
+    }
+   ],
+   "why": {
+    "ar": "البطاطس جت من أمريكا الجنوبية.",
+    "en": "Potatoes came from South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Potato",
+     "ev": [
+      "Potatoes",
+      "South America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-026",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد مش من ملوك مصر القديمة؟",
+    "en": "Which of these was not a king of Egypt?"
+   },
+   "a": {
+    "ar": "حمورابي",
+    "en": "Hammurabi"
+   },
+   "x": [
+    {
+     "ar": "أحمس",
+     "en": "Ahmose"
+    },
+    {
+     "ar": "مينا",
+     "en": "Menes"
+    },
+    {
+     "ar": "سنفرو",
+     "en": "Sneferu"
+    }
+   ],
+   "why": {
+    "ar": "حمورابي كان ملك بابل.",
+    "en": "Hammurabi ruled Babylon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hammurabi",
+     "ev": [
+      "Hammurabi",
+      "king of Babylon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-027",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اتجوزت وأنا ملكة، وكان عندي ست بنات.",
+     "en": "I was a queen and had six daughters."
+    },
+    {
+     "ar": "عشت في مدينة جديدة اسمها أخيتاتون.",
+     "en": "I lived in a new city called Akhetaten."
+    },
+    {
+     "ar": "جوزي هو إخناتون.",
+     "en": "My husband was Akhenaten."
+    },
+    {
+     "ar": "تمثال راسي في برلين.",
+     "en": "My painted bust is in Berlin."
+    }
+   ],
+   "a": {
+    "ar": "نفرتيتي",
+    "en": "Nefertiti"
+   },
+   "x": [
+    {
+     "ar": "نفرتاري",
+     "en": "Nefertari"
+    },
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "كليوباترا",
+     "en": "Cleopatra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nefertiti",
+     "ev": [
+      "Nefertiti",
+      "six daughters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-028",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا فرنساوي اتعلمت لغات كتير وأنا صغير.",
+     "en": "I was a Frenchman who learned many languages young."
+    },
+    {
+     "ar": "درست اللغة القبطية عشان توصلني لحاجة أقدم.",
+     "en": "Coptic was my key to something older."
+    },
+    {
+     "ar": "اشتغلت على نسخ من حجر رشيد.",
+     "en": "I worked from copies of the Rosetta Stone."
+    },
+    {
+     "ar": "أنا اللي فكيت رموز الهيروغليفي.",
+     "en": "I deciphered the hieroglyphs."
+    }
+   ],
+   "a": {
+    "ar": "شامبليون",
+    "en": "Champollion"
+   },
+   "x": [
+    {
+     "ar": "هوارد كارتر",
+     "en": "Howard Carter"
+    },
+    {
+     "ar": "أوجست مارييت",
+     "en": "Auguste Mariette"
+    },
+    {
+     "ar": "توماس يونج",
+     "en": "Thomas Young"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jean-François Champollion",
+     "ev": [
+      "Champollion",
+      "Coptic language",
+      "key to deciphering"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-029",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كان طولي أكتر من 40 متر ومدفون جنب هرم.",
+     "en": "I am a big wooden thing that was buried beside a pyramid."
+    },
+    {
+     "ar": "لقوني متفكك لأكتر من ألف حتة سنة 1954.",
+     "en": "I was found in 1954 in more than a thousand pieces."
+    },
+    {
+     "ar": "معمول من خشب ومن غير مسامير تقريبًا.",
+     "en": "I was stitched together from planks."
+    },
+    {
+     "ar": "أنا مركب ملك الهرم الأكبر.",
+     "en": "I am the boat of the Great Pyramid's king."
+    }
+   ],
+   "a": {
+    "ar": "مركب خوفو",
+    "en": "Khufu's ship"
+   },
+   "x": [
+    {
+     "ar": "عرش توت",
+     "en": "Tutankhamun's throne"
+    },
+    {
+     "ar": "تابوت خوفو",
+     "en": "Khufu's sarcophagus"
+    },
+    {
+     "ar": "مسلة حتشبسوت",
+     "en": "Hatshepsut's obelisk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khufu ship",
+     "ev": [
+      "1954",
+      "Khufu ship"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-031",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "المكان اللي اتدفن فيه ملوك الدولة الحديثة في الأقصر اسمه وادي ___.",
+    "en": "New Kingdom kings were buried in the Valley of the ___."
+   },
+   "a": {
+    "ar": "الملوك",
+    "en": "Kings"
+   },
+   "x": [
+    {
+     "ar": "الملكات",
+     "en": "Queens"
+    },
+    {
+     "ar": "النيل",
+     "en": "Nile"
+    },
+    {
+     "ar": "الحيتان",
+     "en": "Whales"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valley of the Kings",
+     "ev": [
+      "Kings",
+      "New Kingdom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-033",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "المصريين القدماء سموا الجعران، وهو نوع من ___، رمز للبعث.",
+    "en": "The sacred scarab, a symbol of rebirth, is a kind of ___."
+   },
+   "a": {
+    "ar": "الخنافس",
+    "en": "beetle"
+   },
+   "x": [
+    {
+     "ar": "العقارب",
+     "en": "scorpion"
+    },
+    {
+     "ar": "النحل",
+     "en": "bee"
+    },
+    {
+     "ar": "الدبابير",
+     "en": "wasp"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scarab (artifact)",
+     "ev": [
+      "beetle",
+      "scarab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-034",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🦁👨🗿🏜️",
+   "q": {
+    "ar": "أنهي أثر ده؟",
+    "en": "Which monument is this?"
+   },
+   "a": {
+    "ar": "أبو الهول",
+    "en": "The Great Sphinx"
+   },
+   "x": [
+    {
+     "ar": "معبد الكرنك",
+     "en": "Karnak"
+    },
+    {
+     "ar": "تمثال الحرية",
+     "en": "Statue of Liberty"
+    },
+    {
+     "ar": "الهرم المدرج",
+     "en": "The Step Pyramid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Sphinx of Giza",
+     "ev": [
+      "The Great Sphinx",
+      "statue of a resting sphinx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-036",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👦👑😷✨",
+   "q": {
+    "ar": "مين الملك الصغير ده؟",
+    "en": "Which young king is this?"
+   },
+   "a": {
+    "ar": "توت عنخ آمون",
+    "en": "Tutankhamun"
+   },
+   "x": [
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    },
+    {
+     "ar": "إخناتون",
+     "en": "Akhenaten"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mask of Tutankhamun",
+     "ev": [
+      "Tutankhamun",
+      "gold mask"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-037",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐍👑💄🏛️",
+   "q": {
+    "ar": "مين الملكة دي؟",
+    "en": "Which queen is this?"
+   },
+   "a": {
+    "ar": "كليوباترا",
+    "en": "Cleopatra"
+   },
+   "x": [
+    {
+     "ar": "نفرتيتي",
+     "en": "Nefertiti"
+    },
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "إيزيس",
+     "en": "Isis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cleopatra",
+     "ev": [
+      "Cleopatra",
+      "asp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-038",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👶🧺🌊🤴🏜️",
+   "q": {
+    "ar": "أنهي فيلم كرتون عن موسى ومصر القديمة؟",
+    "en": "Which cartoon film is set in ancient Egypt and tells of Moses?"
+   },
+   "a": {
+    "ar": "أمير مصر",
+    "en": "The Prince of Egypt"
+   },
+   "x": [
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin"
+    },
+    {
+     "ar": "الأسد الملك",
+     "en": "The Lion King"
+    },
+    {
+     "ar": "الطريق إلى إلدورادو",
+     "en": "The Road to El Dorado"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Prince of Egypt",
+     "ev": [
+      "The Prince of Egypt",
+      "Moses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-039",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "رتب من الأقدم للأحدث",
+    "en": "Put these in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "الهرم المدرج",
+     "en": "The Step Pyramid",
+     "v": "2670 BC"
+    },
+    {
+     "ar": "الهرم الأكبر",
+     "en": "The Great Pyramid",
+     "v": "2600 BC"
+    },
+    {
+     "ar": "اكتشاف مقبرة توت",
+     "en": "Finding Tutankhamun's tomb",
+     "v": "1922"
+    },
+    {
+     "ar": "موكب المومياوات",
+     "en": "The mummies parade",
+     "v": "2021"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyramid of Djoser",
+     "ev": [
+      "2670",
+      "pyramid",
+      "djoser"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great Pyramid of Giza",
+     "ev": [
+      "2600",
+      "great",
+      "pyramid",
+      "giza"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tomb of Tutankhamun",
+     "ev": [
+      "1922",
+      "tutankhamun",
+      "tomb"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pharaohs' Golden Parade",
+     "ev": [
+      "2021",
+      "parade",
+      "pharaohs",
+      "golden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-040",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الملوك دول من الأقدم للأحدث",
+    "en": "Put these rulers in order, earliest first"
+   },
+   "items": [
+    {
+     "ar": "خوفو",
+     "en": "Khufu",
+     "v": "2589 BC"
+    },
+    {
+     "ar": "حتشبسوت",
+     "en": "Hatshepsut",
+     "v": "1479 BC"
+    },
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II",
+     "v": "1279 BC"
+    },
+    {
+     "ar": "كليوباترا السابعة",
+     "en": "Cleopatra VII",
+     "v": "51 BC"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khufu",
+     "ev": [
+      "2589",
+      "khufu"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hatshepsut",
+     "ev": [
+      "1479",
+      "hatshepsut"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ramesses II",
+     "ev": [
+      "1279",
+      "ramesses"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cleopatra",
+     "ev": [
+      "51",
+      "cleopatra",
+      "vii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-041",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب محطات علم المصريات دي من الأقدم",
+    "en": "Put these moments in Egyptology in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "اكتشاف حجر رشيد",
+     "en": "Finding the Rosetta Stone",
+     "v": "1799"
+    },
+    {
+     "ar": "فك شامبليون للهيروغليفي",
+     "en": "Champollion's decipherment",
+     "v": "1822"
+    },
+    {
+     "ar": "اكتشاف تمثال نفرتيتي",
+     "en": "Finding Nefertiti's bust",
+     "v": "1912"
+    },
+    {
+     "ar": "اكتشاف مركب خوفو",
+     "en": "Finding Khufu's ship",
+     "v": "1954"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosetta Stone",
+     "ev": [
+      "1799",
+      "rosetta",
+      "stone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jean-François Champollion",
+     "ev": [
+      "1822",
+      "champollion",
+      "jean",
+      "francois"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nefertiti Bust",
+     "ev": [
+      "1912",
+      "nefertiti",
+      "bust",
+      "egyptologie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Khufu ship",
+     "ev": [
+      "1954",
+      "khufu",
+      "ship"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-042",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ظاهرة تعامد الشمس على وش رمسيس بتحصل في أنهي معبد؟",
+    "en": "At which temple does the sun light up Ramesses' face twice a year?"
+   },
+   "a": {
+    "ar": "أبو سمبل",
+    "en": "Abu Simbel"
+   },
+   "x": [
+    {
+     "ar": "الكرنك",
+     "en": "Karnak"
+    },
+    {
+     "ar": "إدفو",
+     "en": "Edfu"
+    },
+    {
+     "ar": "دندرة",
+     "en": "Dendera"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abu Simbel",
+     "ev": [
+      "Abu Simbel",
+      "22 October",
+      "sun's rays"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-043",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "التاج المزدوج للملك كان بيرمز لإيه؟",
+    "en": "What did the king's double crown stand for?"
+   },
+   "a": {
+    "ar": "توحيد الوجه القبلي والبحري",
+    "en": "Uniting Upper and Lower Egypt"
+   },
+   "x": [
+    {
+     "ar": "النصر في حربين",
+     "en": "Victory in two wars"
+    },
+    {
+     "ar": "الشمس والقمر",
+     "en": "The sun and the moon"
+    },
+    {
+     "ar": "الحياة والموت",
+     "en": "Life and death"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pschent",
+     "ev": [
+      "Upper and Lower Egypt",
+      "Pschent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-044",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "فيلم «المومياء» الأمريكاني اللي بطولة براندن فريزر نزل سنة كام؟",
+    "en": "In what year did Brendan Fraser's \"The Mummy\" come out?"
+   },
+   "a": 1999,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Mummy (1999 film)",
+     "ev": [
+      "1999",
+      "Brendan Fraser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-045",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "فيلم «المومياء» بتاع شادي عبد السلام مستوحى من اكتشاف حقيقي لخبيئة مومياوات ملكية.",
+    "en": "Shadi Abdel Salam's film \"The Mummy\" was inspired by a real cache of royal mummies."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Night of Counting the Years",
+     "ev": [
+      "mummies",
+      "cache"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-046",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ورق البردي والقلم: الكاتب المصري القديم كان بيكتب بإيه؟",
+    "en": "What did an Egyptian scribe write with?"
+   },
+   "a": {
+    "ar": "قلم من البوص",
+    "en": "A reed pen"
+   },
+   "x": [
+    {
+     "ar": "ريشة طاووس",
+     "en": "A peacock feather"
+    },
+    {
+     "ar": "قلم رصاص",
+     "en": "A lead pencil"
+    },
+    {
+     "ar": "إزميل نحاس",
+     "en": "A copper chisel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Reed pen",
+     "ev": [
+      "A reed pen",
+      "Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-047",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مومياء رمسيس التاني سافرت سنة 1976 لأنهي مدينة عشان تتعالج؟",
+    "en": "In 1976 the mummy of Ramesses II flew to which city for treatment?"
+   },
+   "a": {
+    "ar": "باريس",
+    "en": "Paris"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramesses II",
+     "ev": [
+      "France for treatment",
+      "Paris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-048",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي ملك بيقول إنه حلم إن أبو الهول بيطلب منه يشيل الرمل من عليه؟",
+    "en": "Which king said the Sphinx asked him in a dream to clear the sand off it?"
+   },
+   "a": {
+    "ar": "تحتمس الرابع",
+    "en": "Thutmose IV"
+   },
+   "x": [
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "خفرع",
+     "en": "Khafre"
+    },
+    {
+     "ar": "أمنحتب التالت",
+     "en": "Amenhotep III"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dream Stele",
+     "ev": [
+      "Thutmose IV",
+      "sphinx",
+      "king",
+      "dream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-049",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "تاورت، اللي بتحمي الستات الحوامل، كانت بتتصور على شكل إيه؟",
+    "en": "Taweret, protector of pregnant women, was shown as which animal?"
+   },
+   "a": {
+    "ar": "فرس النهر",
+    "en": "A hippopotamus"
+   },
+   "x": [
+    {
+     "ar": "البقرة",
+     "en": "A cow"
+    },
+    {
+     "ar": "الأسد",
+     "en": "A lion"
+    },
+    {
+     "ar": "الوزة",
+     "en": "A goose"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taweret",
+     "ev": [
+      "hippopotamus",
+      "taweret",
+      "protection"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-051",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بدل المخدة، المصريين القدماء كانوا بيناموا وراسهم على إيه؟",
+    "en": "Instead of a soft pillow, where did ancient Egyptians rest their heads?"
+   },
+   "a": {
+    "ar": "مسند صلب من خشب أو حجر",
+    "en": "A hard headrest of wood or stone"
+   },
+   "x": [
+    {
+     "ar": "كيس رمل",
+     "en": "A sandbag"
+    },
+    {
+     "ar": "لفة بردي",
+     "en": "A roll of papyrus"
+    },
+    {
+     "ar": "حصيرة مطوية",
+     "en": "A folded mat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pillow",
+     "ev": [
+      "Egypt",
+      "headrest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-052",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مقياس النيل اللي في الروضة كان بيقيسوا بيه إيه؟",
+    "en": "What did the Nilometer measure?"
+   },
+   "a": {
+    "ar": "ارتفاع الفيضان",
+    "en": "The height of the flood"
+   },
+   "x": [
+    {
+     "ar": "سرعة الهوا",
+     "en": "Wind speed"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    },
+    {
+     "ar": "وقت الصلاة",
+     "en": "The time of day"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nilometer",
+     "ev": [
+      "flood",
+      "Nilometer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-053",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "السنة في التقويم المصري القديم المدني كانت كام يوم؟",
+    "en": "How many days were in the ancient Egyptian civil year?"
+   },
+   "a": 365,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian calendar",
+     "ev": [
+      "365-day year",
+      "egyptian",
+      "days",
+      "ancient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-054",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في محاكمة الميت، قلبه كان بيتوزن قصاد إيه؟",
+    "en": "In the judgement of the dead, the heart was weighed against what?"
+   },
+   "a": {
+    "ar": "ريشة",
+    "en": "A feather"
+   },
+   "x": [
+    {
+     "ar": "حجر",
+     "en": "A stone"
+    },
+    {
+     "ar": "دهب",
+     "en": "Gold"
+    },
+    {
+     "ar": "سمكة",
+     "en": "A fish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maat",
+     "ev": [
+      "feather",
+      "weighed against her"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-057",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أوروبا كانت زمان بتعمل لون بني للرسم من مومياوات مطحونة.",
+    "en": "Europeans once made a brown paint from ground-up mummies."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mummy brown",
+     "ev": [
+      "flesh of mummies",
+      "european",
+      "brown"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-058",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "بوقين توت عنخ آمون اتنفخ فيهم واتذاعوا في الراديو بعد اكتشافهم.",
+    "en": "Tutankhamun's trumpets were played on the radio after their discovery."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tutankhamun's trumpets",
+     "ev": [
+      "broadcast",
+      "1939"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-059",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "الإطار البيضاوي اللي كان بيتكتب جواه اسم الملك اسمه ___.",
+    "en": "The oval frame around a king's name is called a ___."
+   },
+   "a": {
+    "ar": "الخرطوش",
+    "en": "cartouche"
+   },
+   "x": [
+    {
+     "ar": "الجعران",
+     "en": "scarab"
+    },
+    {
+     "ar": "الصولجان",
+     "en": "sceptre"
+    },
+    {
+     "ar": "اللوتس",
+     "en": "lotus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cartouche",
+     "ev": [
+      "cartouche",
+      "oval",
+      "royal name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-060",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "أغنية فريق The Bangles المشهورة: Walk Like an ___.",
+    "en": "The Bangles' famous song: \"Walk Like an ___\"."
+   },
+   "a": {
+    "ar": "Egyptian",
+    "en": "Egyptian"
+   },
+   "x": [
+    {
+     "ar": "Arabian",
+     "en": "Arabian"
+    },
+    {
+     "ar": "Indian",
+     "en": "Indian"
+    },
+    {
+     "ar": "American",
+     "en": "American"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Walk Like an Egyptian",
+     "ev": [
+      "Egyptian",
+      "Bangles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-061",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مسلسل مارفل Moon Knight، مين المخرج المصري اللي أخرج حلقات منه؟",
+    "en": "Which Egyptian director made episodes of Marvel's \"Moon Knight\"?"
+   },
+   "a": {
+    "ar": "محمد دياب",
+    "en": "Mohamed Diab"
+   },
+   "x": [
+    {
+     "ar": "مروان حامد",
+     "en": "Marwan Hamed"
+    },
+    {
+     "ar": "طارق العريان",
+     "en": "Tarek Alarian"
+    },
+    {
+     "ar": "شريف عرفة",
+     "en": "Sherif Arafa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moon Knight (TV series)",
+     "ev": [
+      "Mohamed Diab leading the directing team",
+      "egyptian",
+      "marvel",
+      "moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-062",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين الممثلة اللي لعبت دور كليوباترا في الفيلم الأمريكاني الضخم سنة 1963؟",
+    "en": "Who played Cleopatra in the 1963 Hollywood epic?"
+   },
+   "a": {
+    "ar": "إليزابيث تايلور",
+    "en": "Elizabeth Taylor"
+   },
+   "x": [
+    {
+     "ar": "مارلين مونرو",
+     "en": "Marilyn Monroe"
+    },
+    {
+     "ar": "أودري هيبورن",
+     "en": "Audrey Hepburn"
+    },
+    {
+     "ar": "صوفيا لورين",
+     "en": "Sophia Loren"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cleopatra (1963 film)",
+     "ev": [
+      "Elizabeth Taylor",
+      "cleopatra",
+      "1963"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-064",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏛️🌙🦖🤴",
+   "q": {
+    "ar": "أنهي فيلم فيه فرعون بيصحى بالليل جوه متحف؟",
+    "en": "In which film does a pharaoh wake up at night inside a museum?"
+   },
+   "a": {
+    "ar": "Night at the Museum",
+    "en": "Night at the Museum"
+   },
+   "x": [
+    {
+     "ar": "The Mummy Returns",
+     "en": "The Mummy Returns"
+    },
+    {
+     "ar": "Jurassic Park",
+     "en": "Jurassic Park"
+    },
+    {
+     "ar": "Gods of Egypt",
+     "en": "Gods of Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Night at the Museum",
+     "ev": [
+      "pharaoh Ahkmenrah",
+      "night"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-065",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "المتحف المصري الكبير اتفتح رسميًا للعالم سنة كام؟",
+    "en": "In what year was the Grand Egyptian Museum officially opened?"
+   },
+   "a": 2025,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grand Egyptian Museum",
+     "ev": [
+      "fully inaugurated on 1 November 2025",
+      "grand",
+      "egyptian",
+      "museum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-066",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الهرم الأكبر فضل أعلى بناء من صنع البشر أكتر من 3 آلاف سنة.",
+    "en": "The Great Pyramid was the world's tallest human-made structure for over 3,000 years."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Pyramid of Giza",
+     "ev": [
+      "tallest human-made structure",
+      "great",
+      "pyramid",
+      "years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-067",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي حيوان مش جزء من «عمعوت»، الوحش اللي بياكل قلب المذنب؟",
+    "en": "Which animal is not part of Ammit, the devourer of guilty hearts?"
+   },
+   "a": {
+    "ar": "الفيل",
+    "en": "Elephant"
+   },
+   "x": [
+    {
+     "ar": "التمساح",
+     "en": "Crocodile"
+    },
+    {
+     "ar": "الأسد",
+     "en": "Lion"
+    },
+    {
+     "ar": "فرس النهر",
+     "en": "Hippopotamus"
+    }
+   ],
+   "why": {
+    "ar": "عمعوت خليط من تمساح وأسد وفرس نهر.",
+    "en": "Ammit mixes crocodile, lion and hippo."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ammit",
+     "ev": [
+      "crocodile lion hippopotamus",
+      "Ammit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-1-068",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كان ليا مدينة مشهورة في الدلتا اسمها بوباستيس.",
+     "en": "My famous city in the Delta was Bubastis."
+    },
+    {
+     "ar": "زمان كانوا بيصوروني براس لبؤة.",
+     "en": "Early on I was shown with a lioness head."
+    },
+    {
+     "ar": "الناس كانت بتحنط حيواناتي وتقدمها ليا.",
+     "en": "People offered me mummies of my animal."
+    },
+    {
+     "ar": "أشهر صورة ليا براس قطة.",
+     "en": "I am best known with the head of a cat."
+    }
+   ],
+   "a": {
+    "ar": "باستت",
+    "en": "Bastet"
+   },
+   "x": [
+    {
+     "ar": "سخمت",
+     "en": "Sekhmet"
+    },
+    {
+     "ar": "حتحور",
+     "en": "Hathor"
+    },
+    {
+     "ar": "إيزيس",
+     "en": "Isis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "Bastet",
+      "Bubastis"
+     ]
+    }
+   ]
+  }
+ ]
+}

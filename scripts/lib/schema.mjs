@@ -32,6 +32,17 @@ export const LIMITS = { q: 150, option: 42, note: 150, clue: 120, item: 38, unit
 
 const ARABIC = /[؀-ۿ]/;
 
+/** Works out a sum such as "(3 + 4) * 2", or null when it is not one. */
+export function calculate(sum) {
+  if (typeof sum !== "string" || !/^[\d\s+\-*/%().]+$/.test(sum)) return null;
+  try {
+    const value = Function(`"use strict"; return (${sum});`)();
+    return Number.isFinite(value) ? value : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Loose form used to compare two answers: case, accents, tashkeel and punctuation ignored. */
 export function loose(text) {
   return String(text)
@@ -85,8 +96,11 @@ export function validateQuestion(q, packName = "") {
   if (![1, 2, 3].includes(q.d)) errors.push("d: difficulty must be 1 (easy), 2 (medium) or 3 (hard)");
   if (!TYPES.includes(q.type)) return [...errors, `type: "${q.type}" is not a question type`];
 
-  const known = new Set(["id", "cat", "d", "type", "src", "note"]);
+  const known = new Set(["id", "cat", "d", "type", "src", "note", "set"]);
   const allow = (...keys) => keys.forEach((k) => known.add(k));
+
+  // Questions of one shape ("which country is this brand from?") share a "set".
+  if (q.set !== undefined && !/^[a-z]+(-[a-z]+)*$/.test(q.set)) errors.push("set: a short name in lowercase letters and dashes");
 
   switch (q.type) {
     case "mc":
@@ -167,18 +181,34 @@ export function validateQuestion(q, packName = "") {
         if (!/^Q\d+$/.test(s.title ?? "")) errors.push(`src[${i}].title: a Wikidata id such as Q42`);
         return;
       }
+      if (s?.wiki === "puzzle") {
+        // A riddle or a sum has no article to cite: its proof is its own working.
+        if (q.cat !== "w-riddles") errors.push(`src[${i}]: only a riddle may be its own source`);
+        if (typeof s.title !== "string" || !s.title.trim()) errors.push(`src[${i}].title: how the answer is reached, in a few words`);
+        if (s.calc !== undefined && calculate(s.calc) === null) errors.push(`src[${i}].calc: a sum made of numbers, + - * / % and brackets`);
+        if (!q.note && q.type !== "odd") errors.push("note: a riddle explains its answer at the reveal");
+        return;
+      }
       if (!Object.hasOwn(WIKIS, s?.wiki)) errors.push(`src[${i}].wiki: one of ${Object.keys(WIKIS).join(", ")}`);
       if (typeof s?.title !== "string" || !s.title.trim()) errors.push(`src[${i}].title: the article's exact title`);
       if (!Array.isArray(s?.ev) || s.ev.length < 2 || s.ev.length > 5 || s.ev.some((e) => typeof e !== "string" || loose(e).length < 2)) {
         errors.push(`src[${i}].ev: two to five short pieces of text that appear close together in the article`);
       }
     });
-    const evidence = q.src.flatMap((s) => (Array.isArray(s?.ev) ? s.ev : [])).map(loose);
+    // An article whose title is the answer (a singer's own page) shows the answer by being it.
+    const evidence = q.src.flatMap((s) => (Array.isArray(s?.ev) ? [...s.ev, ...(q.set ? [String(s.title ?? "").replace(/\s*\(.*\)$/, "")] : [])] : [])).map(loose);
     const cited = (text) => {
       const want = loose(text);
       return evidence.some((e) => e.includes(want) || (e.length >= 3 && want.includes(e)));
     };
-    const wd = q.src.every((s) => s?.wiki === "wd");
+    const wd = q.src.every((s) => s?.wiki === "wd" || s?.wiki === "puzzle");
+    // A sum has to come out at the answer.
+    for (const s of q.src) {
+      const sum = s?.wiki === "puzzle" && s.calc !== undefined ? calculate(s.calc) : null;
+      if (sum === null) continue;
+      const said = q.type === "num" ? q.a : Number(String(q.a?.en ?? "").match(/-?\d[\d,]*(\.\d+)?/)?.[0].replace(/,/g, ""));
+      if (Math.abs(sum - said) > 1e-9) errors.push(`src: ${s.calc} comes to ${sum}, not ${said}`);
+    }
     // The evidence has to contain the answer itself, not just words around it.
     if (!wd && ["mc", "fill", "emoji"].includes(q.type) && q.a?.en) {
       const digits = /^\d+$/.test(loose(q.a.en).replace(/\s/g, ""));

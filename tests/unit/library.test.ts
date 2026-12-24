@@ -82,10 +82,11 @@ describe("the question library", () => {
     for (const q of questions) {
       expect(q.src.length, `${q.id}: no source`).toBeGreaterThan(0);
       for (const s of q.src) {
-        expect(["en", "ar", "arz", "enq", "arq", "wd"], q.id).toContain(s.wiki);
+        expect(["en", "ar", "arz", "enq", "arq", "wd", "puzzle"], q.id).toContain(s.wiki);
         expect(s.title.trim().length, `${q.id}: source without a title`).toBeGreaterThan(0);
         // Wikipedia sources carry the revision that was read.
-        if (s.wiki !== "wd") expect(s.rev, `${q.id}: source without a revision`).toBeGreaterThan(0);
+        if (s.wiki === "puzzle") expect(q.cat, `${q.id}: only a riddle is its own source`).toBe("w-riddles");
+        else if (s.wiki !== "wd") expect(s.rev, `${q.id}: source without a revision`).toBeGreaterThan(0);
       }
       expect(q.at, `${q.id}: no check date`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }

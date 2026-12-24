@@ -1,0 +1,481 @@
+{
+ "pack": "a-tv-5",
+ "questions": [
+  {
+   "id": "a-tv-5-001",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «عائلة الحاج متولي» بطولة مين؟",
+    "en": "Who starred in the series \"Hajj Metwalli's Family\"?"
+   },
+   "a": {
+    "ar": "نور الشريف",
+    "en": "Nour El-Sherif"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عائلة الحاج متولي",
+     "ev": [
+      "نور الشريف",
+      "عايله",
+      "الحاج",
+      "متولي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-002",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «كلبش»؟",
+    "en": "Which star carried the series \"Kalabsh\"?"
+   },
+   "a": {
+    "ar": "أمير كرارة",
+    "en": "Amir Karara"
+   },
+   "x": [
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كلبش (مسلسل)",
+     "ev": [
+      "أمير كرارة",
+      "كلبش"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-003",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «سجن النسا» بطولة مين؟",
+    "en": "Who starred in the series \"Women's Prison\"?"
+   },
+   "a": {
+    "ar": "نيللي كريم",
+    "en": "Nelly Karim"
+   },
+   "x": [
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    },
+    {
+     "ar": "منة شلبي",
+     "en": "Menna Shalabi"
+    },
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نيللي كريم",
+     "ev": [
+      "سجن النسا",
+      "غني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-004",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «يتربى في عزو»؟",
+    "en": "Which star carried the series \"Yetrabba Fe Ezzo\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يتربى في عزو",
+     "ev": [
+      "يحيى الفخراني",
+      "يتربي",
+      "عزو"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-005",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «موضوع عائلي» بطولة مين؟",
+    "en": "Who starred in the series \"A Family Matter\"?"
+   },
+   "a": {
+    "ar": "ماجد الكدواني",
+    "en": "Maged El Kedwany"
+   },
+   "x": [
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "أكرم حسني",
+     "en": "Akram Hosny"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ماجد الكدواني",
+     "ev": [
+      "موضوع عائلي",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-006",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «فرقة ناجي عطا الله»؟",
+    "en": "Which star carried the series \"Nagy Attallah's Squad\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فرقة ناجي عطا الله",
+     "ev": [
+      "عادل إمام",
+      "فرقه",
+      "ناجي",
+      "عطا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-007",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «جراند أوتيل» بطولة مين؟",
+    "en": "Who starred in the series \"Grand Hotel\"?"
+   },
+   "a": {
+    "ar": "عمرو يوسف",
+    "en": "Amr Youssef"
+   },
+   "x": [
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "أكرم حسني",
+     "en": "Akram Hosny"
+    },
+    {
+     "ar": "حمادة هلال",
+     "en": "Hamada Helal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "جراند أوتيل (مسلسل)",
+     "ev": [
+      "عمرو يوسف",
+      "جراند",
+      "اوتيل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-008",
+   "cat": "a-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «الخواجة عبد القادر»؟",
+    "en": "Which star carried the series \"El-Khawaga Abdel Kader\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يحيى الفخراني",
+     "ev": [
+      "الخواجة عبد القادر",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-009",
+   "cat": "a-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «هجمة مرتدة» بطولة مين؟",
+    "en": "Who starred in the series \"Counterattack\"?"
+   },
+   "a": {
+    "ar": "أحمد عز",
+    "en": "Ahmed Ezz"
+   },
+   "x": [
+    {
+     "ar": "أكرم حسني",
+     "en": "Akram Hosny"
+    },
+    {
+     "ar": "حمادة هلال",
+     "en": "Hamada Helal"
+    },
+    {
+     "ar": "كريم عبد العزيز",
+     "en": "Karim Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "هجمة مرتدة (مسلسل)",
+     "ev": [
+      "أحمد عز",
+      "هجمه",
+      "مرتده"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-010",
+   "cat": "a-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «زهرة وأزواجها الخمسة»؟",
+    "en": "Which star carried the series \"Zahra and Her Five Husbands\"?"
+   },
+   "a": {
+    "ar": "غادة عبد الرازق",
+    "en": "Ghada Abdel Razek"
+   },
+   "x": [
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdulaziz"
+    },
+    {
+     "ar": "يسرا",
+     "en": "Yousra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "غادة عبد الرازق",
+     "ev": [
+      "زهرة وأزواجها الخمسة",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-011",
+   "cat": "a-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «بطلوع الروح» بطولة مين؟",
+    "en": "Who starred in the series \"Btoloo' Al-Rooh\"?"
+   },
+   "a": {
+    "ar": "منة شلبي",
+    "en": "Menna Shalabi"
+   },
+   "x": [
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    },
+    {
+     "ar": "نيللي كريم",
+     "en": "Nelly Karim"
+    },
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بطلوع الروح (مسلسل)",
+     "ev": [
+      "منة شلبي",
+      "بطلوع",
+      "الروح"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-5-012",
+   "cat": "a-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين نجم مسلسل «الأسطورة»؟",
+    "en": "Which star carried the series \"El Ostoura\"?"
+   },
+   "a": {
+    "ar": "محمد رمضان",
+    "en": "Mohamed Ramadan"
+   },
+   "x": [
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "أمير كرارة",
+     "en": "Amir Karara"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الأسطورة (مسلسل)",
+     "ev": [
+      "محمد رمضان",
+      "الاسطوره"
+     ]
+    }
+   ]
+  }
+ ]
+}

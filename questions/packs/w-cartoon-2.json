@@ -1,0 +1,1505 @@
+{
+ "pack": "w-cartoon-2",
+ "questions": [
+  {
+   "id": "w-cartoon-2-001",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي بروس واين؟",
+    "en": "Which hero is really Bruce Wayne?"
+   },
+   "a": {
+    "ar": "باتمان",
+    "en": "Batman"
+   },
+   "x": [
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "فلاش",
+     "en": "The Flash"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "Batman",
+      "bruce",
+      "wayne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-002",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "كلارك كينت بيلبس البدلة ويبقى مين؟",
+    "en": "Clark Kent puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "سوبرمان",
+    "en": "Superman"
+   },
+   "x": [
+    {
+     "ar": "ديرديفيل",
+     "en": "Daredevil"
+    },
+    {
+     "ar": "أكوامان",
+     "en": "Aquaman"
+    },
+    {
+     "ar": "ديدبول",
+     "en": "Deadpool"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Superman",
+      "clark",
+      "kent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-003",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي توني ستارك؟",
+    "en": "Which hero is really Tony Stark?"
+   },
+   "a": {
+    "ar": "آيرون مان",
+    "en": "Iron Man"
+   },
+   "x": [
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron Man",
+     "ev": [
+      "Tony Stark",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-004",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "ستيف روجرز بيلبس البدلة ويبقى مين؟",
+    "en": "Steve Rogers puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "كابتن أمريكا",
+    "en": "Captain America"
+   },
+   "x": [
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "بلاك بانثر",
+     "en": "Black Panther"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain America",
+     "ev": [
+      "Captain America",
+      "steve",
+      "rogers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-005",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي باري ألين؟",
+    "en": "Which hero is really Barry Allen?"
+   },
+   "a": {
+    "ar": "فلاش",
+    "en": "The Flash"
+   },
+   "x": [
+    {
+     "ar": "هوك آي",
+     "en": "Hawkeye"
+    },
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flash (Barry Allen)",
+     "ev": [
+      "Barry Allen",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-006",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "تيتشالا بيلبس البدلة ويبقى مين؟",
+    "en": "T'Challa puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "بلاك بانثر",
+    "en": "Black Panther"
+   },
+   "x": [
+    {
+     "ar": "ديرديفيل",
+     "en": "Daredevil"
+    },
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Panther (character)",
+     "ev": [
+      "T'Challa",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-007",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي ناتاشا رومانوف؟",
+    "en": "Which hero is really Natasha Romanoff?"
+   },
+   "a": {
+    "ar": "بلاك ويدو",
+    "en": "Black Widow"
+   },
+   "x": [
+    {
+     "ar": "دكتور سترينج",
+     "en": "Doctor Strange"
+    },
+    {
+     "ar": "ديرديفيل",
+     "en": "Daredevil"
+    },
+    {
+     "ar": "أكوامان",
+     "en": "Aquaman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Widow (Natasha Romanova)",
+     "ev": [
+      "Black Widow",
+      "natasha",
+      "romanova",
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-008",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "آرثر كاري بيلبس البدلة ويبقى مين؟",
+    "en": "Arthur Curry puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "أكوامان",
+    "en": "Aquaman"
+   },
+   "x": [
+    {
+     "ar": "فلاش",
+     "en": "The Flash"
+    },
+    {
+     "ar": "سوبرمان",
+     "en": "Superman"
+    },
+    {
+     "ar": "بلاك ويدو",
+     "en": "Black Widow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aquaman",
+     "ev": [
+      "Aquaman",
+      "arthur",
+      "curry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-009",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي ويد ويلسون؟",
+    "en": "Which hero is really Wade Wilson?"
+   },
+   "a": {
+    "ar": "ديدبول",
+    "en": "Deadpool"
+   },
+   "x": [
+    {
+     "ar": "دكتور سترينج",
+     "en": "Doctor Strange"
+    },
+    {
+     "ar": "ديرديفيل",
+     "en": "Daredevil"
+    },
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Deadpool",
+     "ev": [
+      "Deadpool",
+      "wade",
+      "wilson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-010",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مات ميردوك بيلبس البدلة ويبقى مين؟",
+    "en": "Matt Murdock puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "ديرديفيل",
+    "en": "Daredevil"
+   },
+   "x": [
+    {
+     "ar": "هوك آي",
+     "en": "Hawkeye"
+    },
+    {
+     "ar": "أكوامان",
+     "en": "Aquaman"
+    },
+    {
+     "ar": "ديدبول",
+     "en": "Deadpool"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Daredevil (Marvel Comics character)",
+     "ev": [
+      "Daredevil",
+      "matt",
+      "murdock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-011",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "مين البطل اللي اسمه الحقيقي سكوت لانج؟",
+    "en": "Which hero is really Scott Lang?"
+   },
+   "a": {
+    "ar": "أنت مان",
+    "en": "Ant-Man"
+   },
+   "x": [
+    {
+     "ar": "بلاك بانثر",
+     "en": "Black Panther"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ant-Man (Scott Lang)",
+     "ev": [
+      "Ant-Man",
+      "scott",
+      "lang",
+      "heroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-012",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "hero-identity",
+   "q": {
+    "ar": "ديانا، أميرة الأمازونيات بيلبس البدلة ويبقى مين؟",
+    "en": "Diana, princess of the Amazons, puts on the suit and becomes who?"
+   },
+   "a": {
+    "ar": "ووندر وومان",
+    "en": "Wonder Woman"
+   },
+   "x": [
+    {
+     "ar": "دكتور سترينج",
+     "en": "Doctor Strange"
+    },
+    {
+     "ar": "فلاش",
+     "en": "The Flash"
+    },
+    {
+     "ar": "سوبرمان",
+     "en": "Superman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wonder Woman",
+     "ev": [
+      "Wonder Woman",
+      "diana",
+      "amazonian",
+      "prince"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-013",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Toy Story»؟",
+    "en": "Which studio made \"Toy Story\"?"
+   },
+   "a": {
+    "ar": "بيكسار",
+    "en": "Pixar"
+   },
+   "x": [
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toy Story",
+     "ev": [
+      "Pixar",
+      "toys",
+      "story",
+      "studio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-014",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Shrek» من إنتاج مين؟",
+    "en": "\"Shrek\" came from which studio?"
+   },
+   "a": {
+    "ar": "دريم ووركس",
+    "en": "DreamWorks"
+   },
+   "x": [
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shrek",
+     "ev": [
+      "DreamWorks",
+      "shrek",
+      "studio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-015",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Frozen»؟",
+    "en": "Which studio made \"Frozen\"?"
+   },
+   "a": {
+    "ar": "ديزني",
+    "en": "Walt Disney Animation"
+   },
+   "x": [
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frozen (2013 film)",
+     "ev": [
+      "Walt Disney Animation",
+      "frozen",
+      "studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-016",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "tf",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Despicable Me» من إنتاج إليومينيشن.",
+    "en": "\"Despicable Me\" was made by Illumination."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Despicable Me",
+     "ev": [
+      "Illumination",
+      "despicable"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-017",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Ice Age»؟",
+    "en": "Which studio made \"Ice Age\"?"
+   },
+   "a": {
+    "ar": "بلو سكاي",
+    "en": "Blue Sky Studios"
+   },
+   "x": [
+    {
+     "ar": "آردمان",
+     "en": "Aardman"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Walt Disney Animation"
+    },
+    {
+     "ar": "ستوديو جيبلي",
+     "en": "Studio Ghibli"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ice Age (2002 film)",
+     "ev": [
+      "Blue Sky Studios",
+      "ice",
+      "age"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-018",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Kung Fu Panda» من إنتاج مين؟",
+    "en": "\"Kung Fu Panda\" came from which studio?"
+   },
+   "a": {
+    "ar": "دريم ووركس",
+    "en": "DreamWorks"
+   },
+   "x": [
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    },
+    {
+     "ar": "بيكسار",
+     "en": "Pixar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kung Fu Panda (film)",
+     "ev": [
+      "DreamWorks",
+      "kung",
+      "panda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-019",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Spirited Away»؟",
+    "en": "Which studio made \"Spirited Away\"?"
+   },
+   "a": {
+    "ar": "ستوديو جيبلي",
+    "en": "Studio Ghibli"
+   },
+   "x": [
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spirited Away",
+     "ev": [
+      "Studio Ghibli",
+      "spirited",
+      "away"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-020",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Coco» من إنتاج ستوديو جيبلي.",
+    "en": "\"Coco\" was made by Studio Ghibli."
+   },
+   "a": false,
+   "note": {
+    "ar": "«Coco» من إنتاج بيكسار.",
+    "en": "\"Coco\" was made by Pixar."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coco (2017 film)",
+     "ev": [
+      "Pixar",
+      "coco",
+      "studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-021",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Madagascar»؟",
+    "en": "Which studio made \"Madagascar\"?"
+   },
+   "a": {
+    "ar": "دريم ووركس",
+    "en": "DreamWorks"
+   },
+   "x": [
+    {
+     "ar": "آردمان",
+     "en": "Aardman"
+    },
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Walt Disney Animation"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Madagascar (2005 film)",
+     "ev": [
+      "DreamWorks",
+      "madagascar",
+      "studio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-022",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Zootopia» من إنتاج مين؟",
+    "en": "\"Zootopia\" came from which studio?"
+   },
+   "a": {
+    "ar": "ديزني",
+    "en": "Walt Disney Animation"
+   },
+   "x": [
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "ستوديو جيبلي",
+     "en": "Studio Ghibli"
+    },
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zootopia",
+     "ev": [
+      "Walt Disney Animation",
+      "zootopia",
+      "studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-023",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Sing»؟",
+    "en": "Which studio made \"Sing\"?"
+   },
+   "a": {
+    "ar": "إليومينيشن",
+    "en": "Illumination"
+   },
+   "x": [
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Walt Disney Animation"
+    },
+    {
+     "ar": "ستوديو جيبلي",
+     "en": "Studio Ghibli"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sing (2016 American film)",
+     "ev": [
+      "Illumination",
+      "sing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-024",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "tf",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«How to Train Your Dragon» من إنتاج دريم ووركس.",
+    "en": "\"How to Train Your Dragon\" was made by DreamWorks."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "How to Train Your Dragon (2010 film)",
+     "ev": [
+      "DreamWorks",
+      "how",
+      "train",
+      "dragon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-025",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «My Neighbor Totoro»؟",
+    "en": "Which studio made \"My Neighbor Totoro\"?"
+   },
+   "a": {
+    "ar": "ستوديو جيبلي",
+    "en": "Studio Ghibli"
+   },
+   "x": [
+    {
+     "ar": "ديزني",
+     "en": "Walt Disney Animation"
+    },
+    {
+     "ar": "آردمان",
+     "en": "Aardman"
+    },
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "My Neighbor Totoro",
+     "ev": [
+      "Studio Ghibli",
+      "neighbor",
+      "totoro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-026",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Rio» من إنتاج مين؟",
+    "en": "\"Rio\" came from which studio?"
+   },
+   "a": {
+    "ar": "بلو سكاي",
+    "en": "Blue Sky Studios"
+   },
+   "x": [
+    {
+     "ar": "ديزني",
+     "en": "Walt Disney Animation"
+    },
+    {
+     "ar": "ستوديو جيبلي",
+     "en": "Studio Ghibli"
+    },
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rio (2011 film)",
+     "ev": [
+      "Blue Sky Studios",
+      "rio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-027",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Chicken Run»؟",
+    "en": "Which studio made \"Chicken Run\"?"
+   },
+   "a": {
+    "ar": "آردمان",
+    "en": "Aardman"
+   },
+   "x": [
+    {
+     "ar": "بلو سكاي",
+     "en": "Blue Sky Studios"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chicken Run",
+     "ev": [
+      "Aardman",
+      "chicken",
+      "run"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-028",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "tf",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Coraline» من إنتاج آردمان.",
+    "en": "\"Coraline\" was made by Aardman."
+   },
+   "a": false,
+   "note": {
+    "ar": "«Coraline» من إنتاج لايكا.",
+    "en": "\"Coraline\" was made by Laika."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coraline (film)",
+     "ev": [
+      "Laika",
+      "coraline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-029",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "أنهي استوديو عمل «Inside Out»؟",
+    "en": "Which studio made \"Inside Out\"?"
+   },
+   "a": {
+    "ar": "بيكسار",
+    "en": "Pixar"
+   },
+   "x": [
+    {
+     "ar": "آردمان",
+     "en": "Aardman"
+    },
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inside Out (2015 film)",
+     "ev": [
+      "Pixar",
+      "inside",
+      "out",
+      "studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-030",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "cartoon-studio",
+   "q": {
+    "ar": "«Big Hero 6» من إنتاج مين؟",
+    "en": "\"Big Hero 6\" came from which studio?"
+   },
+   "a": {
+    "ar": "ديزني",
+    "en": "Walt Disney Animation"
+   },
+   "x": [
+    {
+     "ar": "دريم ووركس",
+     "en": "DreamWorks"
+    },
+    {
+     "ar": "إليومينيشن",
+     "en": "Illumination"
+    },
+    {
+     "ar": "لايكا",
+     "en": "Laika"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Big Hero 6 (film)",
+     "ev": [
+      "Walt Disney Animation",
+      "big",
+      "hero",
+      "studios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-031",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "باتريك ستار من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Patrick Star from?"
+   },
+   "a": {
+    "ar": "SpongeBob SquarePants",
+    "en": "SpongeBob SquarePants"
+   },
+   "x": [
+    {
+     "ar": "Jujutsu Kaisen",
+     "en": "Jujutsu Kaisen"
+    },
+    {
+     "ar": "One Piece",
+     "en": "One Piece"
+    },
+    {
+     "ar": "Gumball",
+     "en": "Gumball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patrick Star",
+     "ev": [
+      "SpongeBob SquarePants",
+      "patrick",
+      "starrr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-032",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "هومر من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Homer from?"
+   },
+   "a": {
+    "ar": "The Simpsons",
+    "en": "The Simpsons"
+   },
+   "x": [
+    {
+     "ar": "Gumball",
+     "en": "Gumball"
+    },
+    {
+     "ar": "Avatar: The Last Airbender",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "Bleach",
+     "en": "Bleach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Homer Simpson",
+     "ev": [
+      "The Simpsons",
+      "homer",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-033",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "فيجيتا من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Vegeta from?"
+   },
+   "a": {
+    "ar": "Dragon Ball",
+    "en": "Dragon Ball"
+   },
+   "x": [
+    {
+     "ar": "Rick and Morty",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "Gumball",
+     "en": "Gumball"
+    },
+    {
+     "ar": "The Simpsons",
+     "en": "The Simpsons"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vegeta",
+     "ev": [
+      "Dragon Ball",
+      "vegeta",
+      "anime"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-034",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "ساسكي أوتشيها من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Sasuke Uchiha from?"
+   },
+   "a": {
+    "ar": "Naruto",
+    "en": "Naruto"
+   },
+   "x": [
+    {
+     "ar": "One Piece",
+     "en": "One Piece"
+    },
+    {
+     "ar": "Gumball",
+     "en": "Gumball"
+    },
+    {
+     "ar": "Avatar: The Last Airbender",
+     "en": "Avatar: The Last Airbender"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sasuke Uchiha",
+     "ev": [
+      "Naruto",
+      "sasuke",
+      "uchiha",
+      "anime"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-035",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "تانجيرو من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Tanjiro Kamado from?"
+   },
+   "a": {
+    "ar": "Demon Slayer",
+    "en": "Demon Slayer"
+   },
+   "x": [
+    {
+     "ar": "Ben 10",
+     "en": "Ben 10"
+    },
+    {
+     "ar": "Detective Conan",
+     "en": "Detective Conan"
+    },
+    {
+     "ar": "Death Note",
+     "en": "Death Note"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tanjiro Kamado",
+     "ev": [
+      "Demon Slayer",
+      "tanjiro",
+      "kamado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-036",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "آنج من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Aang from?"
+   },
+   "a": {
+    "ar": "Avatar: The Last Airbender",
+    "en": "Avatar: The Last Airbender"
+   },
+   "x": [
+    {
+     "ar": "Ben 10",
+     "en": "Ben 10"
+    },
+    {
+     "ar": "Detective Conan",
+     "en": "Detective Conan"
+    },
+    {
+     "ar": "Death Note",
+     "en": "Death Note"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aang",
+     "ev": [
+      "Avatar: The Last Airbender",
+      "aang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-037",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "إيتشيجو كوروساكي من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Ichigo Kurosaki from?"
+   },
+   "a": {
+    "ar": "Bleach",
+    "en": "Bleach"
+   },
+   "x": [
+    {
+     "ar": "Rick and Morty",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "Gumball",
+     "en": "Gumball"
+    },
+    {
+     "ar": "Ben 10",
+     "en": "Ben 10"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ichigo Kurosaki",
+     "ev": [
+      "Bleach",
+      "ichigo",
+      "kurosaki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-038",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "جوجو ساتورو من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Satoru Gojo from?"
+   },
+   "a": {
+    "ar": "Jujutsu Kaisen",
+    "en": "Jujutsu Kaisen"
+   },
+   "x": [
+    {
+     "ar": "Attack on Titan",
+     "en": "Attack on Titan"
+    },
+    {
+     "ar": "The Simpsons",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "Rick and Morty",
+     "en": "Rick and Morty"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Satoru Gojo",
+     "ev": [
+      "Jujutsu Kaisen",
+      "satoru",
+      "gojo",
+      "anime"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-2-039",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "character-show",
+   "q": {
+    "ar": "جون فريكس من أنهي كرتون أو أنمي؟",
+    "en": "Which cartoon or anime is Gon Freecss from?"
+   },
+   "a": {
+    "ar": "Hunter × Hunter",
+    "en": "Hunter × Hunter"
+   },
+   "x": [
+    {
+     "ar": "One Piece",
+     "en": "One Piece"
+    },
+    {
+     "ar": "Jujutsu Kaisen",
+     "en": "Jujutsu Kaisen"
+    },
+    {
+     "ar": "Ben 10",
+     "en": "Ben 10"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "List of Hunter × Hunter characters",
+     "ev": [
+      "Hunter × Hunter",
+      "gon"
+     ]
+    }
+   ]
+  }
+ ]
+}

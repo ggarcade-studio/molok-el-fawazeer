@@ -1,0 +1,959 @@
+{
+ "pack": "a-film-4",
+ "questions": [
+  {
+   "id": "a-film-4-001",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «اللمبي»؟",
+    "en": "Who starred in \"El-Limby\"?"
+   },
+   "a": {
+    "ar": "محمد سعد",
+    "en": "Mohamed Saad"
+   },
+   "x": [
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedi"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اللمبي (فيلم)",
+     "ev": [
+      "محمد سعد",
+      "اللمبي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-002",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الناظر» بطولة مين؟",
+    "en": "\"El Nazer (The Headmaster)\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "علاء ولي الدين",
+    "en": "Alaa Waley El Din"
+   },
+   "x": [
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedi"
+    },
+    {
+     "ar": "أحمد مكي",
+     "en": "Ahmed Mekky"
+    },
+    {
+     "ar": "هاني رمزي",
+     "en": "Hany Ramzy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الناظر (فيلم)",
+     "ev": [
+      "علاء ولي الدين",
+      "الناظر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-003",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «عسل إسود»؟",
+    "en": "Who starred in \"Asal Eswed (Black Honey)\"?"
+   },
+   "a": {
+    "ar": "أحمد حلمي",
+    "en": "Ahmed Helmy"
+   },
+   "x": [
+    {
+     "ar": "أحمد مكي",
+     "en": "Ahmed Mekky"
+    },
+    {
+     "ar": "هاني رمزي",
+     "en": "Hany Ramzy"
+    },
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فيلم)",
+     "ev": [
+      "أحمد حلمي",
+      "عسل",
+      "اسود"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-004",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «همام في أمستردام» بطولة مين؟",
+    "en": "\"Hammam in Amsterdam\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "محمد هنيدي",
+    "en": "Mohamed Henedi"
+   },
+   "x": [
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "همام في أمستردام",
+     "ev": [
+      "محمد هنيدي",
+      "همام",
+      "امستردام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-005",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «عمر وسلمى»؟",
+    "en": "Who starred in \"Omar & Salma\"?"
+   },
+   "a": {
+    "ar": "تامر حسني",
+    "en": "Tamer Hosny"
+   },
+   "x": [
+    {
+     "ar": "أحمد فهمي",
+     "en": "Ahmed Fahmy"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "كريم عبد العزيز",
+     "en": "Karim Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عمر وسلمى (فيلم)",
+     "ev": [
+      "تامر حسني",
+      "عمر",
+      "وسلمي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-006",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «السفارة في العمارة» بطولة مين؟",
+    "en": "\"The Embassy in the Building\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "أحمد زكي",
+     "en": "Ahmed Zaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "السفارة في العمارة",
+     "ev": [
+      "عادل إمام",
+      "السفاره",
+      "العماره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-007",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الإرهاب والكباب»؟",
+    "en": "Who starred in \"Terrorism and Kebab\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "أحمد زكي",
+     "en": "Ahmed Zaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "عادل إمام",
+      "الارهاب",
+      "والكباب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-008",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «كده رضا» بطولة مين؟",
+    "en": "\"Keda Reda\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "أحمد حلمي",
+    "en": "Ahmed Helmy"
+   },
+   "x": [
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كده رضا",
+     "ev": [
+      "أحمد حلمي",
+      "كده",
+      "رضا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-009",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «واحد من الناس»؟",
+    "en": "Who starred in \"Wahed Men El Nas\"?"
+   },
+   "a": {
+    "ar": "كريم عبد العزيز",
+    "en": "Karim Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "أحمد فهمي",
+     "en": "Ahmed Fahmy"
+    },
+    {
+     "ar": "أحمد السقا",
+     "en": "Ahmed El Sakka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "واحد من الناس",
+     "ev": [
+      "كريم عبد العزيز",
+      "واحد",
+      "الناس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-010",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «تيتو» بطولة مين؟",
+    "en": "\"Tito\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "أحمد السقا",
+    "en": "Ahmed El Sakka"
+   },
+   "x": [
+    {
+     "ar": "كريم عبد العزيز",
+     "en": "Karim Abdel Aziz"
+    },
+    {
+     "ar": "تامر حسني",
+     "en": "Tamer Hosny"
+    },
+    {
+     "ar": "أحمد فهمي",
+     "en": "Ahmed Fahmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "تيتو (فيلم)",
+     "ev": [
+      "أحمد السقا",
+      "تيتو"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-011",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «غبي منه فيه»؟",
+    "en": "Who starred in \"Ghabi Mino Fih\"?"
+   },
+   "a": {
+    "ar": "هاني رمزي",
+    "en": "Hany Ramzy"
+   },
+   "x": [
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "غبي منه فيه",
+     "ev": [
+      "هاني رمزي",
+      "غبي",
+      "منه",
+      "فيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-012",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «ملاكي إسكندرية» بطولة مين؟",
+    "en": "\"Malaki Iskandariya\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "أحمد عز",
+    "en": "Ahmed Ezz"
+   },
+   "x": [
+    {
+     "ar": "أحمد فهمي",
+     "en": "Ahmed Fahmy"
+    },
+    {
+     "ar": "كريم عبد العزيز",
+     "en": "Karim Abdel Aziz"
+    },
+    {
+     "ar": "أحمد السقا",
+     "en": "Ahmed El Sakka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ملاكي إسكندرية",
+     "ev": [
+      "أحمد عز",
+      "ملاكي",
+      "اسكندريه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-013",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الكيت كات»؟",
+    "en": "Who starred in \"Kit Kat\"?"
+   },
+   "a": {
+    "ar": "محمود عبد العزيز",
+    "en": "Mahmoud Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الكيت كات (فيلم)",
+     "ev": [
+      "محمود عبد العزيز",
+      "الكيت",
+      "كات"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-014",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «أيام السادات» بطولة مين؟",
+    "en": "\"Days of Sadat\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "أحمد زكي",
+    "en": "Ahmed Zaki"
+   },
+   "x": [
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أيام السادات",
+     "ev": [
+      "أحمد زكي",
+      "ايام",
+      "السادات"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-015",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «لا تراجع ولا استسلام»؟",
+    "en": "Who starred in \"La Taraogoa Wala Isteslam\"?"
+   },
+   "a": {
+    "ar": "أحمد مكي",
+    "en": "Ahmed Mekky"
+   },
+   "x": [
+    {
+     "ar": "علاء ولي الدين",
+     "en": "Alaa Waley El Din"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أحمد مكي (ممثل)",
+     "ev": [
+      "لا تراجع ولا استسلام",
+      "اغاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-016",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «إكس لارج» بطولة مين؟",
+    "en": "\"X-Large\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "أحمد حلمي",
+    "en": "Ahmed Helmy"
+   },
+   "x": [
+    {
+     "ar": "أحمد مكي",
+     "en": "Ahmed Mekky"
+    },
+    {
+     "ar": "هاني رمزي",
+     "en": "Hany Ramzy"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أحمد حلمي",
+     "ev": [
+      "إكس لارج",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-017",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «وش إجرام»؟",
+    "en": "Who starred in \"Wesh Egram\"?"
+   },
+   "a": {
+    "ar": "محمد هنيدي",
+    "en": "Mohamed Henedi"
+   },
+   "x": [
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    },
+    {
+     "ar": "أحمد مكي",
+     "en": "Ahmed Mekky"
+    },
+    {
+     "ar": "هاني رمزي",
+     "en": "Hany Ramzy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "وش إجرام",
+     "ev": [
+      "محمد هنيدي",
+      "اجرام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-018",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «سواق الأتوبيس» بطولة مين؟",
+    "en": "\"The Bus Driver\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "نور الشريف",
+    "en": "Nour El-Sherif"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "أحمد زكي",
+     "en": "Ahmed Zaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نور الشريف",
+     "ev": [
+      "سواق الأتوبيس",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-019",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «في بيتنا رجل»؟",
+    "en": "Who starred in \"There Is a Man in Our House\"?"
+   },
+   "a": {
+    "ar": "عمر الشريف",
+    "en": "Omar Sharif"
+   },
+   "x": [
+    {
+     "ar": "فريد شوقي",
+     "en": "Farid Shawqi"
+    },
+    {
+     "ar": "صلاح ذو الفقار",
+     "en": "Salah Zulfikar"
+    },
+    {
+     "ar": "إسماعيل ياسين",
+     "en": "Ismail Yassine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "في بيتنا رجل (فيلم)",
+     "ev": [
+      "عمر الشريف",
+      "بيتنا",
+      "رجل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-020",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الأفوكاتو» بطولة مين؟",
+    "en": "\"El Avokato (The Lawyer)\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الأفوكاتو (فيلم)",
+     "ev": [
+      "عادل إمام",
+      "الافوكاتو"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-021",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «خرج ولم يعد»؟",
+    "en": "Who starred in \"Kharag Wa Lam Yaod\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "خرج ولم يعد (فيلم)",
+     "ev": [
+      "يحيى الفخراني",
+      "خرج",
+      "ولم",
+      "يعد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-022",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «رد قلبي» بطولة مين؟",
+    "en": "\"Rod Qalbi\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "شكري سرحان",
+    "en": "Shoukry Sarhan"
+   },
+   "x": [
+    {
+     "ar": "فريد شوقي",
+     "en": "Farid Shawqi"
+    },
+    {
+     "ar": "إسماعيل ياسين",
+     "en": "Ismail Yassine"
+    },
+    {
+     "ar": "عمر الشريف",
+     "en": "Omar Sharif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رد قلبي (فيلم)",
+     "ev": [
+      "شكري سرحان",
+      "قلبي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-023",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «جعلوني مجرمًا»؟",
+    "en": "Who starred in \"They Made Me a Criminal\"?"
+   },
+   "a": {
+    "ar": "فريد شوقي",
+    "en": "Farid Shawqi"
+   },
+   "x": [
+    {
+     "ar": "صلاح ذو الفقار",
+     "en": "Salah Zulfikar"
+    },
+    {
+     "ar": "إسماعيل ياسين",
+     "en": "Ismail Yassine"
+    },
+    {
+     "ar": "عمر الشريف",
+     "en": "Omar Sharif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "جعلوني مجرما",
+     "ev": [
+      "فريد شوقي",
+      "جعلوني",
+      "مجرما"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-4-024",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «مراتي مدير عام» بطولة مين؟",
+    "en": "\"My Wife Is a General Manager\" was a vehicle for which star?"
+   },
+   "a": {
+    "ar": "صلاح ذو الفقار",
+    "en": "Salah Zulfikar"
+   },
+   "x": [
+    {
+     "ar": "إسماعيل ياسين",
+     "en": "Ismail Yassine"
+    },
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "شكري سرحان",
+     "en": "Shoukry Sarhan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مراتي مدير عام",
+     "ev": [
+      "صلاح ذو الفقار",
+      "مراتي",
+      "مدير",
+      "عام"
+     ]
+    }
+   ]
+  }
+ ]
+}

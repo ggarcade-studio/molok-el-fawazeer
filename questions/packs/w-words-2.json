@@ -1,0 +1,1544 @@
+{
+ "pack": "w-words-2",
+ "questions": [
+  {
+   "id": "w-words-2-001",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «تسونامي» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Tsunami\"?"
+   },
+   "a": {
+    "ar": "ياباني",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "إسباني",
+     "en": "Spanish"
+    },
+    {
+     "ar": "تركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "فارسي",
+     "en": "Persian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tsunami",
+     "ev": [
+      "Japanese",
+      "tsunami",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-002",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "اللي اخترعوا كلمة «كاريوكي» كانوا بيتكلموا إيه؟",
+    "en": "The word \"Karaoke\" was born in which language?"
+   },
+   "a": {
+    "ar": "ياباني",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "يوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "هندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Karaoke",
+     "ev": [
+      "Japanese",
+      "karaoke",
+      "words",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-003",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «بيانو» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Piano\"?"
+   },
+   "a": {
+    "ar": "إيطالي",
+    "en": "Italian"
+   },
+   "x": [
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "يوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "هندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Piano",
+     "ev": [
+      "Italian",
+      "piano",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-004",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «زبادي (Yogurt)» أصلها تركي.",
+    "en": "The word \"Yogurt\" comes from Turkish."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yogurt",
+     "ev": [
+      "Turkish",
+      "yogurt",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-005",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «ديمقراطية» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Democracy\"?"
+   },
+   "a": {
+    "ar": "يوناني",
+    "en": "Greek"
+   },
+   "x": [
+    {
+     "ar": "تركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "فارسي",
+     "en": "Persian"
+    },
+    {
+     "ar": "عربي",
+     "en": "Arabic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Democracy",
+     "ev": [
+      "Greek",
+      "democratic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-006",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "اللي اخترعوا كلمة «إيموجي» كانوا بيتكلموا إيه؟",
+    "en": "The word \"Emoji\" was born in which language?"
+   },
+   "a": {
+    "ar": "ياباني",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "عربي",
+     "en": "Arabic"
+    },
+    {
+     "ar": "فرنساوي",
+     "en": "French"
+    },
+    {
+     "ar": "ألماني",
+     "en": "German"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emoji",
+     "ev": [
+      "Japanese",
+      "emoji",
+      "words"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-007",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «شامبو» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Shampoo\"?"
+   },
+   "a": {
+    "ar": "هندي",
+    "en": "Hindi"
+   },
+   "x": [
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "يوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "لاتيني",
+     "en": "Latin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shampoo",
+     "ev": [
+      "Hindi",
+      "shampoo",
+      "language",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-008",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «باليه» أصلها عربي.",
+    "en": "The word \"Ballet\" comes from Arabic."
+   },
+   "a": false,
+   "note": {
+    "ar": "كلمة «باليه» أصلها فرنساوي.",
+    "en": "The word \"Ballet\" comes from French."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ballet",
+     "ev": [
+      "French",
+      "ballets",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-009",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «سوفينير» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Souvenir\"?"
+   },
+   "a": {
+    "ar": "فرنساوي",
+    "en": "French"
+   },
+   "x": [
+    {
+     "ar": "إيطالي",
+     "en": "Italian"
+    },
+    {
+     "ar": "إسباني",
+     "en": "Spanish"
+    },
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Souvenir",
+     "ev": [
+      "French",
+      "souvenir",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-010",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "اللي اخترعوا كلمة «بارانويا» كانوا بيتكلموا إيه؟",
+    "en": "The word \"Paranoia\" was born in which language?"
+   },
+   "a": {
+    "ar": "يوناني",
+    "en": "Greek"
+   },
+   "x": [
+    {
+     "ar": "روسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "إيطالي",
+     "en": "Italian"
+    },
+    {
+     "ar": "إسباني",
+     "en": "Spanish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paranoia",
+     "ev": [
+      "Greek",
+      "paranoid",
+      "word",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-011",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «كندرجارتن (حضانة)» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Kindergarten\"?"
+   },
+   "a": {
+    "ar": "ألماني",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "يوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "هندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kindergarten",
+     "ev": [
+      "German",
+      "kindergarten",
+      "language",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-012",
+   "cat": "w-words",
+   "d": 2,
+   "type": "tf",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «الكحول (Alcohol)» أصلها عربي.",
+    "en": "The word \"Alcohol\" comes from Arabic."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alcohol (chemistry)",
+     "ev": [
+      "Arabic",
+      "alcohol",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-013",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «سبوتنيك» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Sputnik\"?"
+   },
+   "a": {
+    "ar": "روسي",
+    "en": "Russian"
+   },
+   "x": [
+    {
+     "ar": "تشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "يوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "هندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sputnik 1",
+     "ev": [
+      "Russian",
+      "sputnik",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-014",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "اللي اخترعوا كلمة «باباراتزي» كانوا بيتكلموا إيه؟",
+    "en": "The word \"Paparazzi\" was born in which language?"
+   },
+   "a": {
+    "ar": "إيطالي",
+    "en": "Italian"
+   },
+   "x": [
+    {
+     "ar": "ياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "تركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "فارسي",
+     "en": "Persian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paparazzi",
+     "ev": [
+      "Italian",
+      "paparazzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-015",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «هامبورجر» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Hamburger\"?"
+   },
+   "a": {
+    "ar": "ألماني",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "عربي",
+     "en": "Arabic"
+    },
+    {
+     "ar": "فرنساوي",
+     "en": "French"
+    },
+    {
+     "ar": "روسي",
+     "en": "Russian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hamburger",
+     "ev": [
+      "German",
+      "hamburgers",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-016",
+   "cat": "w-words",
+   "d": 3,
+   "type": "tf",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «سافاري» أصلها روسي.",
+    "en": "The word \"Safari\" comes from Russian."
+   },
+   "a": false,
+   "note": {
+    "ar": "كلمة «سافاري» أصلها عربي.",
+    "en": "The word \"Safari\" comes from Arabic."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Safari",
+     "ev": [
+      "Arabic",
+      "safari",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-017",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «سييستا» أصلها من أنهي لغة؟",
+    "en": "Which language gave us the word \"Siesta\"?"
+   },
+   "a": {
+    "ar": "إسباني",
+    "en": "Spanish"
+   },
+   "x": [
+    {
+     "ar": "روسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "ياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "إيطالي",
+     "en": "Italian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Siesta",
+     "ev": [
+      "Spanish",
+      "siesta",
+      "language",
+      "word"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-018",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «أراكنوفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Arachnophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "العناكب",
+    "en": "Spiders"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "النحل",
+     "en": "Bees"
+    },
+    {
+     "ar": "القطط",
+     "en": "Cats"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arachnophobia",
+     "ev": [
+      "Spiders",
+      "arachnids"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-019",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«كلاوستروفوبيا»: دي فوبيا من إيه؟",
+    "en": "Claustrophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "الأماكن المقفولة",
+    "en": "Small closed spaces"
+   },
+   "x": [
+    {
+     "ar": "ركوب الطيارة",
+     "en": "Flying"
+    },
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    },
+    {
+     "ar": "الضلمة",
+     "en": "The dark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Claustrophobia",
+     "ev": [
+      "closed",
+      "claustrophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-020",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «أكروفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Acrophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الأماكن العالية",
+    "en": "Heights"
+   },
+   "x": [
+    {
+     "ar": "الأماكن المقفولة",
+     "en": "Small closed spaces"
+    },
+    {
+     "ar": "المهرجين",
+     "en": "Clowns"
+    },
+    {
+     "ar": "ركوب الطيارة",
+     "en": "Flying"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Acrophobia",
+     "ev": [
+      "Heights",
+      "acrophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-021",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«نوموفوبيا»: دي فوبيا من إيه؟",
+    "en": "Nomophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "إن الموبايل مايبقاش معاه",
+    "en": "Being without a phone"
+   },
+   "x": [
+    {
+     "ar": "الخروم الصغيرة جنب بعض",
+     "en": "Clusters of small holes"
+    },
+    {
+     "ar": "المية",
+     "en": "Water"
+    },
+    {
+     "ar": "رقم 13",
+     "en": "The number 13"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nomophobia",
+     "ev": [
+      "phone",
+      "nomophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-022",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «تريبوفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Trypophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الخروم الصغيرة جنب بعض",
+    "en": "Clusters of small holes"
+   },
+   "x": [
+    {
+     "ar": "الضلمة",
+     "en": "The dark"
+    },
+    {
+     "ar": "إن الموبايل مايبقاش معاه",
+     "en": "Being without a phone"
+    },
+    {
+     "ar": "المية",
+     "en": "Water"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trypophobia",
+     "ev": [
+      "holes",
+      "trypophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-023",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«أكوافوبيا»: دي فوبيا من إيه؟",
+    "en": "Aquaphobia: a fear of what?"
+   },
+   "a": {
+    "ar": "المية",
+    "en": "Water"
+   },
+   "x": [
+    {
+     "ar": "الضلمة",
+     "en": "The dark"
+    },
+    {
+     "ar": "الخروم الصغيرة جنب بعض",
+     "en": "Clusters of small holes"
+    },
+    {
+     "ar": "إن الموبايل مايبقاش معاه",
+     "en": "Being without a phone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aquaphobia",
+     "ev": [
+      "Water",
+      "aquaphobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-024",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «سينوفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Cynophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الكلاب",
+    "en": "Dogs"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "التعابين",
+     "en": "Snakes"
+    },
+    {
+     "ar": "النحل",
+     "en": "Bees"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cynophobia",
+     "ev": [
+      "Dogs",
+      "cynophobia",
+      "afraid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-025",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«إيروفوبيا»: دي فوبيا من إيه؟",
+    "en": "Aerophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "ركوب الطيارة",
+    "en": "Flying"
+   },
+   "x": [
+    {
+     "ar": "الضلمة",
+     "en": "The dark"
+    },
+    {
+     "ar": "الخروم الصغيرة جنب بعض",
+     "en": "Clusters of small holes"
+    },
+    {
+     "ar": "إن الموبايل مايبقاش معاه",
+     "en": "Being without a phone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fear of flying",
+     "ev": [
+      "Flying",
+      "aerophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-026",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «أوفيديوفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Ophidiophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "التعابين",
+    "en": "Snakes"
+   },
+   "x": [
+    {
+     "ar": "النحل",
+     "en": "Bees"
+    },
+    {
+     "ar": "القطط",
+     "en": "Cats"
+    },
+    {
+     "ar": "الكلاب",
+     "en": "Dogs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ophidiophobia",
+     "ev": [
+      "Snakes",
+      "ophidiophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-027",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«كولروفوبيا»: دي فوبيا من إيه؟",
+    "en": "Coulrophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "المهرجين",
+    "en": "Clowns"
+   },
+   "x": [
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    },
+    {
+     "ar": "المية",
+     "en": "Water"
+    },
+    {
+     "ar": "رقم 13",
+     "en": "The number 13"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coulrophobia",
+     "ev": [
+      "Clowns",
+      "coulrophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-028",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «أيلوروفوبيا» بيخاف من إيه؟",
+    "en": "Someone with Ailurophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "القطط",
+    "en": "Cats"
+   },
+   "x": [
+    {
+     "ar": "العناكب",
+     "en": "Spiders"
+    },
+    {
+     "ar": "النحل",
+     "en": "Bees"
+    },
+    {
+     "ar": "الكلاب",
+     "en": "Dogs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ailurophobia",
+     "ev": [
+      "Cats",
+      "someone",
+      "ailurophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-029",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«نيكتوفوبيا»: دي فوبيا من إيه؟",
+    "en": "Nyctophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "الضلمة",
+    "en": "The dark"
+   },
+   "x": [
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    },
+    {
+     "ar": "الأماكن العالية",
+     "en": "Heights"
+    },
+    {
+     "ar": "الأماكن المقفولة",
+     "en": "Small closed spaces"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fear of the dark",
+     "ev": [
+      "The dark",
+      "nyctophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-030",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده «تريسكايديكافوبيا» بيخاف من إيه؟",
+    "en": "Someone with Triskaidekaphobia is afraid of what?"
+   },
+   "a": {
+    "ar": "رقم 13",
+    "en": "The number 13"
+   },
+   "x": [
+    {
+     "ar": "الخروم الصغيرة جنب بعض",
+     "en": "Clusters of small holes"
+    },
+    {
+     "ar": "إن الموبايل مايبقاش معاه",
+     "en": "Being without a phone"
+    },
+    {
+     "ar": "المية",
+     "en": "Water"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Triskaidekaphobia",
+     "ev": [
+      "The number 13",
+      "triskaidekaphobi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-031",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "«جلوسوفوبيا»: دي فوبيا من إيه؟",
+    "en": "Glossophobia: a fear of what?"
+   },
+   "a": {
+    "ar": "الكلام قدام الناس",
+    "en": "Public speaking"
+   },
+   "x": [
+    {
+     "ar": "الأماكن المقفولة",
+     "en": "Small closed spaces"
+    },
+    {
+     "ar": "المهرجين",
+     "en": "Clowns"
+    },
+    {
+     "ar": "ركوب الطيارة",
+     "en": "Flying"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Glossophobia",
+     "ev": [
+      "Public speaking",
+      "glossophobia",
+      "fear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-032",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "اللي بيدرس «الأورنيثولوجي (Ornithology)» بيدرس إيه؟",
+    "en": "What does someone who studies Ornithology study?"
+   },
+   "a": {
+    "ar": "الطيور",
+    "en": "Birds"
+   },
+   "x": [
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الفطريات",
+     "en": "Fungi"
+    },
+    {
+     "ar": "خط الإيد",
+     "en": "Handwriting"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ornithology",
+     "ev": [
+      "Birds",
+      "ornithology",
+      "studies",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-033",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم «الديرماتولوجي (Dermatology)» بيدرس إيه؟",
+    "en": "Dermatology is the study of what?"
+   },
+   "a": {
+    "ar": "الجلد",
+    "en": "The skin"
+   },
+   "x": [
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الجو",
+     "en": "The weather"
+    },
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dermatology",
+     "ev": [
+      "skin",
+      "dermatology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-034",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "اللي بيدرس «الباليونتولوجي (Paleontology)» بيدرس إيه؟",
+    "en": "What does someone who studies Paleontology study?"
+   },
+   "a": {
+    "ar": "الحفريات",
+    "en": "Fossils"
+   },
+   "x": [
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الجو",
+     "en": "The weather"
+    },
+    {
+     "ar": "التقدم في السن",
+     "en": "Growing old"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paleontology",
+     "ev": [
+      "Fossils",
+      "paleontologist",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-035",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم «السيزمولوجي (Seismology)» بيدرس إيه؟",
+    "en": "Seismology is the study of what?"
+   },
+   "a": {
+    "ar": "الزلازل",
+    "en": "Earthquakes"
+   },
+   "x": [
+    {
+     "ar": "الحفريات",
+     "en": "Fossils"
+    },
+    {
+     "ar": "النباتات",
+     "en": "Plants"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seismology",
+     "ev": [
+      "Earthquakes",
+      "seismology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-036",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "اللي بيدرس «الميتيورولوجي (Meteorology)» بيدرس إيه؟",
+    "en": "What does someone who studies Meteorology study?"
+   },
+   "a": {
+    "ar": "الجو",
+    "en": "The weather"
+   },
+   "x": [
+    {
+     "ar": "الحفريات",
+     "en": "Fossils"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "الفطريات",
+     "en": "Fungi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meteorology",
+     "ev": [
+      "weather",
+      "meteorology",
+      "studied",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-037",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم «الجرافولوجي (Graphology)» بيدرس إيه؟",
+    "en": "Graphology is the study of what?"
+   },
+   "a": {
+    "ar": "خط الإيد",
+    "en": "Handwriting"
+   },
+   "x": [
+    {
+     "ar": "الجو",
+     "en": "The weather"
+    },
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Graphology",
+     "ev": [
+      "Handwriting",
+      "graphology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-038",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "اللي بيدرس «الإنتومولوجي (Entomology)» بيدرس إيه؟",
+    "en": "What does someone who studies Entomology study?"
+   },
+   "a": {
+    "ar": "الحشرات",
+    "en": "Insects"
+   },
+   "x": [
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    },
+    {
+     "ar": "النباتات",
+     "en": "Plants"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Entomology",
+     "ev": [
+      "Insects",
+      "entomology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-039",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم «الفولكانولوجي (Volcanology)» بيدرس إيه؟",
+    "en": "Volcanology is the study of what?"
+   },
+   "a": {
+    "ar": "البراكين",
+    "en": "Volcanoes"
+   },
+   "x": [
+    {
+     "ar": "الجلد",
+     "en": "The skin"
+    },
+    {
+     "ar": "الحفريات",
+     "en": "Fossils"
+    },
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volcanology",
+     "ev": [
+      "Volcanoes",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-2-040",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "اللي بيدرس «الميكولوجي (Mycology)» بيدرس إيه؟",
+    "en": "What does someone who studies Mycology study?"
+   },
+   "a": {
+    "ar": "الفطريات",
+    "en": "Fungi"
+   },
+   "x": [
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الجو",
+     "en": "The weather"
+    },
+    {
+     "ar": "الجلد",
+     "en": "The skin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mycology",
+     "ev": [
+      "Fungi",
+      "mycology",
+      "study"
+     ]
+    }
+   ]
+  }
+ ]
+}

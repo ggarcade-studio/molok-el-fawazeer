@@ -1,0 +1,2436 @@
+{
+ "pack": "w-body-1",
+ "questions": [
+  {
+   "id": "w-body-1-001",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المسؤول عن التوازن في الجسم موجود في أنهي حتة؟",
+    "en": "Where is the body's balance system?"
+   },
+   "a": {
+    "ar": "الأذن الداخلية",
+    "en": "The inner ear"
+   },
+   "x": [
+    {
+     "ar": "العين",
+     "en": "The eye"
+    },
+    {
+     "ar": "القلب",
+     "en": "The heart"
+    },
+    {
+     "ar": "المعدة",
+     "en": "The stomach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vestibular system",
+     "ev": [
+      "inner ear",
+      "balance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-002",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الخلايا اللي بتشوف الألوان في العين اسمها إيه؟",
+    "en": "Which cells in the eye see colour?"
+   },
+   "a": {
+    "ar": "المخاريط",
+    "en": "Cones"
+   },
+   "x": [
+    {
+     "ar": "العصيّ",
+     "en": "Rods"
+    },
+    {
+     "ar": "الصفائح",
+     "en": "Platelets"
+    },
+    {
+     "ar": "الأعصاب السمعية",
+     "en": "Hair cells"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cone cell",
+     "ev": [
+      "Cones",
+      "color vision",
+      "cone cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-003",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي مكون في الدم بيساعده يتجلط لما تتعور؟",
+    "en": "Which part of the blood helps it clot when you get a cut?"
+   },
+   "a": {
+    "ar": "الصفائح الدموية",
+    "en": "Platelets"
+   },
+   "x": [
+    {
+     "ar": "كرات الدم الحمرا",
+     "en": "Red blood cells"
+    },
+    {
+     "ar": "البلازما المائية",
+     "en": "Antibodies"
+    },
+    {
+     "ar": "كرات الدم البيضا",
+     "en": "White blood cells"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Platelet",
+     "ev": [
+      "Platelets",
+      "clot",
+      "bleeding"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-004",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المادة اللي بتدي الدم لونه الأحمر وبتشيل الأكسجين اسمها إيه؟",
+    "en": "What gives blood its red colour and carries oxygen?"
+   },
+   "a": {
+    "ar": "الهيموجلوبين",
+    "en": "Haemoglobin"
+   },
+   "x": [
+    {
+     "ar": "الميلانين",
+     "en": "Melanin"
+    },
+    {
+     "ar": "الكيراتين",
+     "en": "Keratin"
+    },
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hemoglobin",
+     "ev": [
+      "Haemoglobin",
+      "oxygen",
+      "red"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-005",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "نقص أنهي فيتامين كان بيعمل مرض الإسقربوط عند البحارة؟",
+    "en": "A lack of which vitamin caused scurvy among sailors?"
+   },
+   "a": {
+    "ar": "فيتامين سي",
+    "en": "Vitamin C"
+   },
+   "x": [
+    {
+     "ar": "فيتامين د",
+     "en": "Vitamin D"
+    },
+    {
+     "ar": "فيتامين ك",
+     "en": "Vitamin K"
+    },
+    {
+     "ar": "فيتامين أ",
+     "en": "Vitamin A"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scurvy",
+     "ev": [
+      "vitamin C",
+      "sailors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-006",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "غدة أنهي بتفرز الأنسولين؟",
+    "en": "Which organ produces insulin?"
+   },
+   "a": {
+    "ar": "البنكرياس",
+    "en": "Pancreas"
+   },
+   "x": [
+    {
+     "ar": "الكبد",
+     "en": "Liver"
+    },
+    {
+     "ar": "الطحال",
+     "en": "Spleen"
+    },
+    {
+     "ar": "الغدة الدرقية",
+     "en": "Thyroid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "pancreas",
+      "produced"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-007",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لما بتسقع أو تتخض شعر جلدك بيقف وتظهر حبوب صغيرة: اسمها إيه؟",
+    "en": "When you are cold, tiny bumps appear on your skin. What are they called?"
+   },
+   "a": {
+    "ar": "قشعريرة",
+    "en": "Goose bumps"
+   },
+   "x": [
+    {
+     "ar": "حساسية",
+     "en": "A rash"
+    },
+    {
+     "ar": "نمش",
+     "en": "Freckles"
+    },
+    {
+     "ar": "كالو",
+     "en": "Calluses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goose bumps",
+     "ev": [
+      "Goose bumps",
+      "cold",
+      "hair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-008",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الفواق (الزغطة) بييجي من انقباض مفاجئ في إيه؟",
+    "en": "Hiccups come from sudden spasms of which muscle?"
+   },
+   "a": {
+    "ar": "الحجاب الحاجز",
+    "en": "Diaphragm"
+   },
+   "x": [
+    {
+     "ar": "اللسان",
+     "en": "Tongue"
+    },
+    {
+     "ar": "عضلة القلب",
+     "en": "Heart muscle"
+    },
+    {
+     "ar": "عضلة البطن",
+     "en": "Abdominal muscle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hiccup",
+     "ev": [
+      "diaphragm",
+      "hiccupsound",
+      "spasms"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-009",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الأطفال المولودين عندهم عضم أكتر من الكبار",
+    "en": "Babies are born with more bones than adults have."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Human skeleton",
+     "ev": [
+      "at birth",
+      "bones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-010",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "إحنا بنستخدم 10% بس من المخ",
+    "en": "We use only 10 percent of our brain."
+   },
+   "a": false,
+   "note": {
+    "ar": "دي خرافة، المخ كله بيشتغل.",
+    "en": "It is a myth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ten percent of the brain myth",
+     "ev": [
+      "myth",
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-011",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الشعر والضوافر بيكملوا يطولوا بعد الموت",
+    "en": "Hair and nails keep growing after death."
+   },
+   "a": false,
+   "note": {
+    "ar": "دي خرافة.",
+    "en": "It is a myth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "List of common misconceptions about science, technology, and mathematics",
+     "ev": [
+      "hair",
+      "nails",
+      "death"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-012",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "اللسان فيه خريطة، كل حتة بتحس بطعم واحد بس",
+    "en": "Each part of the tongue tastes only one flavour."
+   },
+   "a": false,
+   "note": {
+    "ar": "خريطة اللسان دي خرافة.",
+    "en": "The tongue map is a myth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tongue map",
+     "ev": [
+      "misconception",
+      "taste"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-013",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "معدتك فيها حمض الهيدروكلوريك",
+    "en": "Your stomach contains hydrochloric acid."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gastric acid",
+     "ev": [
+      "hydrochloric acid",
+      "stomach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-014",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "العضم أنسجة حية بتتجدد",
+    "en": "Bone is living tissue that renews itself."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bone remodeling",
+     "ev": [
+      "bone",
+      "replaced"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-015",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فصيلة الدم O سالب بيتقال عليها المتبرع العام لكرات الدم الحمرا",
+    "en": "Type O negative is called the universal red cell donor."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blood donation",
+     "ev": [
+      "O negative",
+      "universal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-016",
+   "cat": "w-body",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "قرنية العين مفيهاش أوعية دموية",
+    "en": "The cornea of the eye has no blood vessels."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cornea",
+     "ev": [
+      "blood vessels",
+      "cornea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-017",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش عضمة؟",
+    "en": "Which of these is not a bone?"
+   },
+   "a": {
+    "ar": "البنكرياس",
+    "en": "Pancreas"
+   },
+   "x": [
+    {
+     "ar": "الترقوة",
+     "en": "Clavicle"
+    },
+    {
+     "ar": "الفخذ",
+     "en": "Femur"
+    },
+    {
+     "ar": "الرضفة",
+     "en": "Patella"
+    }
+   ],
+   "why": {
+    "ar": "البنكرياس غدة مش عضمة.",
+    "en": "The pancreas is a gland."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pancreas",
+     "ev": [
+      "gland",
+      "Pancreas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Clavicle",
+     "ev": [
+      "bone",
+      "Clavicle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Femur",
+     "ev": [
+      "bone",
+      "Femur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Patella",
+     "ev": [
+      "bone",
+      "Patella"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-018",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من الحواس الخمس الكلاسيكية؟",
+    "en": "Which is not one of the five classic senses?"
+   },
+   "a": {
+    "ar": "التوازن",
+    "en": "Balance"
+   },
+   "x": [
+    {
+     "ar": "السمع",
+     "en": "Hearing"
+    },
+    {
+     "ar": "الشم",
+     "en": "Smell"
+    },
+    {
+     "ar": "اللمس",
+     "en": "Touch"
+    }
+   ],
+   "why": {
+    "ar": "الحواس الخمسة المشهورة: نظر وسمع وشم وتذوق ولمس.",
+    "en": "The classic five are sight, hearing, smell, taste and touch."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sense",
+     "ev": [
+      "equilibrioception",
+      "balance"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sense",
+     "ev": [
+      "five",
+      "sight",
+      "hearing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-019",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من أنواع العضلات؟",
+    "en": "Which is not a type of muscle tissue?"
+   },
+   "a": {
+    "ar": "العصبية",
+    "en": "Nervous"
+   },
+   "x": [
+    {
+     "ar": "الهيكلية",
+     "en": "Skeletal"
+    },
+    {
+     "ar": "الملساء",
+     "en": "Smooth"
+    },
+    {
+     "ar": "القلبية",
+     "en": "Cardiac"
+    }
+   ],
+   "why": {
+    "ar": "العضلات تلات أنواع: هيكلية وملساء وقلبية.",
+    "en": "There are three types of muscle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muscle",
+     "ev": [
+      "Nervous",
+      "skeletal",
+      "cardiac",
+      "smooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-020",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش نوع من الأسنان؟",
+    "en": "Which of these is not a type of tooth?"
+   },
+   "a": {
+    "ar": "الرضفة",
+    "en": "Patella"
+   },
+   "x": [
+    {
+     "ar": "القواطع",
+     "en": "Incisors"
+    },
+    {
+     "ar": "الأنياب",
+     "en": "Canines"
+    },
+    {
+     "ar": "الضروس",
+     "en": "Molars"
+    }
+   ],
+   "why": {
+    "ar": "الرضفة عضمة الركبة.",
+    "en": "The patella is the kneecap."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patella",
+     "ev": [
+      "kneecap",
+      "Patella"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human tooth",
+     "ev": [
+      "incisors",
+      "canines",
+      "molars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-021",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "ممكن أرجع أكبر تاني حتى لو اتشال جزء مني",
+     "en": "I can grow back even after part of me is removed"
+    },
+    {
+     "ar": "بخزن الطاقة وبنضف الدم",
+     "en": "I store energy and clean the blood"
+    },
+    {
+     "ar": "بفرز العصارة الصفراوية",
+     "en": "I make bile"
+    },
+    {
+     "ar": "ومكاني في البطن ناحية اليمين",
+     "en": "And I sit on the right side of the belly"
+    }
+   ],
+   "a": {
+    "ar": "الكبد",
+    "en": "Liver"
+   },
+   "x": [
+    {
+     "ar": "الطحال",
+     "en": "Spleen"
+    },
+    {
+     "ar": "البنكرياس",
+     "en": "Pancreas"
+    },
+    {
+     "ar": "الكلية",
+     "en": "Kidney"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liver",
+     "ev": [
+      "Liver",
+      "regenerat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-022",
+   "cat": "w-body",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا عضلة قوية ومرنة جداً",
+     "en": "I am a strong, very flexible muscle"
+    },
+    {
+     "ar": "سطحي مليان حليمات صغيرة",
+     "en": "My surface is covered in tiny bumps"
+    },
+    {
+     "ar": "بساعد في الكلام والبلع",
+     "en": "I help with speaking and swallowing"
+    },
+    {
+     "ar": "وبتذوق بيا الأكل",
+     "en": "And you taste food with me"
+    }
+   ],
+   "a": {
+    "ar": "اللسان",
+    "en": "Tongue"
+   },
+   "x": [
+    {
+     "ar": "الشفايف",
+     "en": "Lips"
+    },
+    {
+     "ar": "المريء",
+     "en": "Oesophagus"
+    },
+    {
+     "ar": "اللوز",
+     "en": "Tonsils"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tongue",
+     "ev": [
+      "Tongue",
+      "taste",
+      "papillae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-023",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "عندي اتنين بيشتغلوا طول اليوم",
+     "en": "There are two of us working all day"
+    },
+    {
+     "ar": "بصفّي الدم",
+     "en": "We filter the blood"
+    },
+    {
+     "ar": "شكلنا شبه حباية الفاصوليا",
+     "en": "We are shaped like beans"
+    },
+    {
+     "ar": "وبنعمل البول",
+     "en": "And we make urine"
+    }
+   ],
+   "a": {
+    "ar": "الكلى",
+    "en": "Kidneys"
+   },
+   "x": [
+    {
+     "ar": "الرئتين",
+     "en": "Lungs"
+    },
+    {
+     "ar": "الغدتين الدرقيتين",
+     "en": "Tonsils"
+    },
+    {
+     "ar": "العينين",
+     "en": "Eyes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kidney",
+     "ev": [
+      "Kidneys",
+      "bean-shaped"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-024",
+   "cat": "w-body",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا غشاء رفيع جواك بيهتز",
+     "en": "I am a thin membrane inside you that vibrates"
+    },
+    {
+     "ar": "الموجات بتخبط فيا",
+     "en": "Waves in the air hit me"
+    },
+    {
+     "ar": "لو اتخرمت السمع بيتأثر",
+     "en": "If I burst, hearing suffers"
+    },
+    {
+     "ar": "وبسموني طبلة",
+     "en": "People call me a drum"
+    }
+   ],
+   "a": {
+    "ar": "طبلة الأذن",
+    "en": "Eardrum"
+   },
+   "x": [
+    {
+     "ar": "القرنية",
+     "en": "Cornea"
+    },
+    {
+     "ar": "الحنجرة",
+     "en": "Larynx"
+    },
+    {
+     "ar": "الشبكية",
+     "en": "Retina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eardrum",
+     "ev": [
+      "Eardrum",
+      "vibration",
+      "rupture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-025",
+   "cat": "w-body",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "كمل المثل: «اللي إيده في المية مش زي اللي إيده في ___»",
+    "en": "Egyptian proverb: \"One with his hand in water is not like one with his hand in ___.\""
+   },
+   "a": {
+    "ar": "النار",
+    "en": "fire"
+   },
+   "x": [
+    {
+     "ar": "التلج",
+     "en": "ice"
+    },
+    {
+     "ar": "الطين",
+     "en": "mud"
+    },
+    {
+     "ar": "الزيت",
+     "en": "oil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "اللي ايده في الميه",
+      "النار"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-026",
+   "cat": "w-body",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب من الأقل للأكثر في جسم الإنسان",
+    "en": "Order these numbers in the human body, smallest first"
+   },
+   "items": [
+    {
+     "ar": "أزواج الضلوع",
+     "en": "Pairs of ribs",
+     "v": "12"
+    },
+    {
+     "ar": "السنان اللبني",
+     "en": "Baby teeth",
+     "v": "20"
+    },
+    {
+     "ar": "سنان الكبير",
+     "en": "Adult teeth",
+     "v": "32"
+    },
+    {
+     "ar": "عضم الكبير",
+     "en": "Adult bones",
+     "v": "206"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rib cage",
+     "ev": [
+      "12 pairs",
+      "thoracic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human tooth",
+     "ev": [
+      "20 primary",
+      "baby"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human tooth",
+     "ev": [
+      "32 permanent",
+      "adult"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human skeleton",
+     "ev": [
+      "206 bones",
+      "adulthood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-027",
+   "cat": "w-body",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "😄😢😡😨🤢",
+   "q": {
+    "ar": "أنهي فيلم كرتون أبطاله مشاعر جوه دماغ بنت؟",
+    "en": "Which film has emotions living inside a girl's head?"
+   },
+   "a": {
+    "ar": "قلباً وقالباً",
+    "en": "Inside Out"
+   },
+   "x": [
+    {
+     "ar": "صول",
+     "en": "Soul"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "أب",
+     "en": "Up"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inside Out (2015 film)",
+     "ev": [
+      "Inside Out",
+      "emotions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-028",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لو حد مناخيره نزفت، الإسعاف الأولي الصح إنه يعمل إيه؟",
+    "en": "What is the right first aid for a nosebleed?"
+   },
+   "a": {
+    "ar": "يميل لقدام ويضغط على مناخيره",
+    "en": "Lean forward and pinch the nose"
+   },
+   "x": [
+    {
+     "ar": "يرجع راسه لورا",
+     "en": "Tilt the head back"
+    },
+    {
+     "ar": "ينام على ضهره",
+     "en": "Lie on the back"
+    },
+    {
+     "ar": "ينفخ من مناخيره جامد",
+     "en": "Blow the nose hard"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nosebleed",
+     "ev": [
+      "forward",
+      "pressure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-029",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أول حاجة تعملها لحرق بسيط في الإيد؟",
+    "en": "What should you do first for a minor burn on the hand?"
+   },
+   "a": {
+    "ar": "ميه جارية فاترة أو باردة",
+    "en": "Run cool water over it"
+   },
+   "x": [
+    {
+     "ar": "معجون أسنان",
+     "en": "Put toothpaste on it"
+    },
+    {
+     "ar": "زبدة",
+     "en": "Spread butter"
+    },
+    {
+     "ar": "تلج مباشر",
+     "en": "Put ice straight on it"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Burn",
+     "ev": [
+      "cool water",
+      "Burn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-030",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مناورة هيمليك بنستخدمها في حالة إيه؟",
+    "en": "The Heimlich manoeuvre is used for what?"
+   },
+   "a": {
+    "ar": "الاختناق",
+    "en": "Choking"
+   },
+   "x": [
+    {
+     "ar": "الإغماء",
+     "en": "Fainting"
+    },
+    {
+     "ar": "الكسر",
+     "en": "A fracture"
+    },
+    {
+     "ar": "الحرق",
+     "en": "A burn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abdominal thrusts",
+     "ev": [
+      "choking",
+      "Heimlich"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-031",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "نقص أنهي معدن مشهور إنه بيعمل أنيميا؟",
+    "en": "A lack of which mineral commonly causes anaemia?"
+   },
+   "a": {
+    "ar": "الحديد",
+    "en": "Iron"
+   },
+   "x": [
+    {
+     "ar": "الكالسيوم",
+     "en": "Calcium"
+    },
+    {
+     "ar": "اليود",
+     "en": "Iodine"
+    },
+    {
+     "ar": "الزنك",
+     "en": "Zinc"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron-deficiency anemia",
+     "ev": [
+      "iron",
+      "red blood cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-032",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي معدن أساسي لقوة العضم والأسنان؟",
+    "en": "Which mineral is essential for strong bones and teeth?"
+   },
+   "a": {
+    "ar": "الكالسيوم",
+    "en": "Calcium"
+   },
+   "x": [
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "الصوديوم",
+     "en": "Sodium"
+    },
+    {
+     "ar": "اليود",
+     "en": "Iodine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hydroxyapatite",
+     "ev": [
+      "bone",
+      "teeth",
+      "calcium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-033",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أثناء النوم، المرحلة اللي بنحلم فيها أكتر اسمها إيه؟",
+    "en": "In which sleep stage do most vivid dreams happen?"
+   },
+   "a": {
+    "ar": "حركة العين السريعة (REM)",
+    "en": "REM sleep"
+   },
+   "x": [
+    {
+     "ar": "النوم العميق",
+     "en": "Deep sleep"
+    },
+    {
+     "ar": "الغفوة",
+     "en": "Dozing"
+    },
+    {
+     "ar": "النوم الخفيف",
+     "en": "Light sleep"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rapid eye movement sleep",
+     "ev": [
+      "REM sleep",
+      "dream",
+      "vivid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-034",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اسم حتة الغضروف اللي بتقفل مجرى الهوا وإنت بتبلع؟",
+    "en": "Which flap covers the windpipe when you swallow?"
+   },
+   "a": {
+    "ar": "لسان المزمار",
+    "en": "Epiglottis"
+   },
+   "x": [
+    {
+     "ar": "اللهاة",
+     "en": "Uvula"
+    },
+    {
+     "ar": "الحنجرة",
+     "en": "Larynx"
+    },
+    {
+     "ar": "اللوزتين",
+     "en": "Tonsils"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Epiglottis",
+     "ev": [
+      "Epiglottis",
+      "swallowing",
+      "flap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-035",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي جزء من العين بيتحكم في كمية النور اللي داخلة؟",
+    "en": "Which part of the eye controls how much light gets in?"
+   },
+   "a": {
+    "ar": "القزحية",
+    "en": "Iris"
+   },
+   "x": [
+    {
+     "ar": "القرنية",
+     "en": "Cornea"
+    },
+    {
+     "ar": "الشبكية",
+     "en": "Retina"
+    },
+    {
+     "ar": "العصب البصري",
+     "en": "Optic nerve"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iris (anatomy)",
+     "ev": [
+      "Iris",
+      "pupil",
+      "light"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-036",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "التثاؤب ممكن يعدي من واحد للتاني",
+    "en": "Yawning can be contagious."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yawn",
+     "ev": [
+      "contagious",
+      "yawning",
+      "can"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-038",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🤕✋🤔",
+   "q": {
+    "ar": "أنهي مثل بيتقال على اللي حاسس إن الكلام عليه؟",
+    "en": "Which proverb is said about someone with a guilty conscience?"
+   },
+   "a": {
+    "ar": "اللي على راسه بطحة يحسس عليها",
+    "en": "A wounded head keeps getting touched"
+   },
+   "x": [
+    {
+     "ar": "اللي اختشوا ماتوا",
+     "en": "The shy ones died"
+    },
+    {
+     "ar": "اللي فات مات",
+     "en": "The past is dead"
+    },
+    {
+     "ar": "اللي يصبر ينول",
+     "en": "The patient one gets it"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "علي راسه بطحه",
+      "يحسس عليها"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-039",
+   "cat": "w-body",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "كمل المثل: «إن جاك الطوفان حط ابنك تحت ___»",
+    "en": "Egyptian proverb: \"If the flood comes, put your son under your ___.\""
+   },
+   "a": {
+    "ar": "رجليك",
+    "en": "feet"
+   },
+   "x": [
+    {
+     "ar": "باطك",
+     "en": "arm"
+    },
+    {
+     "ar": "راسك",
+     "en": "head"
+    },
+    {
+     "ar": "ضهرك",
+     "en": "back"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "ان جاك الطوفان",
+      "رجليك"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-040",
+   "cat": "w-body",
+   "d": 3,
+   "type": "fill",
+   "q": {
+    "ar": "كمل المثل: «اللي بيشيل قربة مخرومة تخر على ___»",
+    "en": "Egyptian proverb: \"Whoever carries a leaky water skin gets it dripping on his ___.\""
+   },
+   "a": {
+    "ar": "دماغه",
+    "en": "head"
+   },
+   "x": [
+    {
+     "ar": "رجليه",
+     "en": "feet"
+    },
+    {
+     "ar": "كتفه",
+     "en": "shoulder"
+    },
+    {
+     "ar": "هدومه",
+     "en": "clothes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "arq",
+     "title": "أمثال مصرية",
+     "ev": [
+      "قربه مخرومه",
+      "دماغه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-041",
+   "cat": "w-body",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الاكتشافات الطبية دي من الأقدم للأحدث",
+    "en": "Order these medical milestones, oldest first"
+   },
+   "items": [
+    {
+     "ar": "أشعة إكس",
+     "en": "X-rays",
+     "v": "1895"
+    },
+    {
+     "ar": "البنسلين",
+     "en": "Penicillin",
+     "v": "1928"
+    },
+    {
+     "ar": "أول طفل أنابيب",
+     "en": "First IVF baby",
+     "v": "1978"
+    },
+    {
+     "ar": "إتمام خريطة الجينوم البشري",
+     "en": "Human genome completed",
+     "v": "2003"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "X-ray",
+     "ev": [
+      "1895",
+      "Röntgen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penicillin",
+     "ev": [
+      "1928",
+      "Fleming"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Louise Brown",
+     "ev": [
+      "1978",
+      "in vitro"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human Genome Project",
+     "ev": [
+      "2003",
+      "completed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-042",
+   "cat": "w-body",
+   "d": 3,
+   "type": "order",
+   "q": {
+    "ar": "رتب من الأقدم للأحدث",
+    "en": "Order these, oldest first"
+   },
+   "items": [
+    {
+     "ar": "أول لقاح للجدري",
+     "en": "First smallpox vaccine",
+     "v": "1796"
+    },
+    {
+     "ar": "اكتشاف فصائل الدم",
+     "en": "Discovery of blood groups",
+     "v": "1901"
+    },
+    {
+     "ar": "اكتشاف الأنسولين",
+     "en": "Discovery of insulin",
+     "v": "1921"
+    },
+    {
+     "ar": "اكتشاف شكل الـDNA",
+     "en": "DNA double helix",
+     "v": "1953"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edward Jenner",
+     "ev": [
+      "1796",
+      "jenner",
+      "smallpox",
+      "vaccine"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Karl Landsteiner",
+     "ev": [
+      "1901",
+      "blood groups"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "1921",
+      "Banting"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "DNA",
+     "ev": [
+      "1953",
+      "double helix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-043",
+   "cat": "w-body",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الإيد الواحدة فيها كام عضمة؟",
+    "en": "How many bones are in one human hand?"
+   },
+   "a": 27,
+   "unit": {
+    "ar": "عضمة",
+    "en": "bones"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hand",
+     "ev": [
+      "27 bones",
+      "however",
+      "human"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-044",
+   "cat": "w-body",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "القدم الواحدة فيها كام عضمة؟",
+    "en": "How many bones are in one human foot?"
+   },
+   "a": 26,
+   "unit": {
+    "ar": "عضمة",
+    "en": "bones"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Foot",
+     "ev": [
+      "26",
+      "33 joint"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-045",
+   "cat": "w-body",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كرة الدم الحمرا بتعيش حوالي كام يوم في الدم؟",
+    "en": "About how many days does a red blood cell live?"
+   },
+   "a": 120,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red blood cell",
+     "ev": [
+      "120 days",
+      "red",
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-046",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "فيه ناس بتعطس أول ما تبص على إيه؟",
+    "en": "Some people sneeze as soon as they look at what?"
+   },
+   "a": {
+    "ar": "نور قوي",
+    "en": "Bright light"
+   },
+   "x": [
+    {
+     "ar": "لون أحمر",
+     "en": "The colour red"
+    },
+    {
+     "ar": "ميه جارية",
+     "en": "Running water"
+    },
+    {
+     "ar": "شاشة سودا",
+     "en": "A black screen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Photic sneeze reflex",
+     "ev": [
+      "bright light",
+      "sneeze",
+      "looking"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-047",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي أكبر عضلة في جسم الإنسان؟",
+    "en": "Which is the largest muscle in the human body?"
+   },
+   "a": {
+    "ar": "عضلة المؤخرة الكبرى",
+    "en": "Gluteus maximus"
+   },
+   "x": [
+    {
+     "ar": "عضلة الدراع (الباي)",
+     "en": "Biceps"
+    },
+    {
+     "ar": "عضلة السمانة",
+     "en": "Calf muscle"
+    },
+    {
+     "ar": "عضلة الصدر",
+     "en": "Pectoral muscle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gluteus maximus",
+     "ev": [
+      "Gluteus maximus",
+      "largest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-048",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي هرمون مشهور بإنه بيساعد على النوم وبيزيد بالليل؟",
+    "en": "Which hormone rises at night and helps you sleep?"
+   },
+   "a": {
+    "ar": "الميلاتونين",
+    "en": "Melatonin"
+   },
+   "x": [
+    {
+     "ar": "الأدرينالين",
+     "en": "Adrenaline"
+    },
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin"
+    },
+    {
+     "ar": "التستوستيرون",
+     "en": "Testosterone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Melatonin",
+     "ev": [
+      "Melatonin",
+      "sleep",
+      "night"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-049",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الأنبوبة اللي بتوصل الأكل من الزور للمعدة اسمها إيه؟",
+    "en": "What is the tube that carries food from the throat to the stomach?"
+   },
+   "a": {
+    "ar": "المريء",
+    "en": "Oesophagus"
+   },
+   "x": [
+    {
+     "ar": "القصبة الهوائية",
+     "en": "Windpipe"
+    },
+    {
+     "ar": "القولون",
+     "en": "Colon"
+    },
+    {
+     "ar": "الشريان الأورطي",
+     "en": "Aorta"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Esophagus",
+     "ev": [
+      "Oesophagus",
+      "pharynx",
+      "stomach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-050",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي جزء في المخ بيشتغل زي الترموستات ويظبط حرارة الجسم؟",
+    "en": "Which part of the brain works like a thermostat for body temperature?"
+   },
+   "a": {
+    "ar": "تحت المهاد (الهيبوثالاموس)",
+    "en": "Hypothalamus"
+   },
+   "x": [
+    {
+     "ar": "المخيخ",
+     "en": "Cerebellum"
+    },
+    {
+     "ar": "جذع المخ",
+     "en": "Brain stem"
+    },
+    {
+     "ar": "الفص الخلفي",
+     "en": "Occipital lobe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hypothalamus",
+     "ev": [
+      "Hypothalamus",
+      "body temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-051",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "التوأم المتطابق عندهم نفس بصمات الصوابع بالظبط",
+    "en": "Identical twins have exactly the same fingerprints."
+   },
+   "a": false,
+   "note": {
+    "ar": "التوأم المتطابق بصماتهم مختلفة.",
+    "en": "Identical twins have different fingerprints."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fingerprint",
+     "ev": [
+      "identical twins",
+      "fingerprints"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-052",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "صعب جداً إنك تزغزغ نفسك وتضحك",
+    "en": "It is very hard to tickle yourself into laughing."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tickling",
+     "ev": [
+      "oneself",
+      "tickle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-053",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "طرقعة الصوابع بتعمل خشونة أكيد",
+    "en": "Cracking your knuckles is proven to cause arthritis."
+   },
+   "a": false,
+   "note": {
+    "ar": "مفيش دليل إنها بتعمل خشونة.",
+    "en": "There is no evidence that it causes arthritis."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cracking joints",
+     "ev": [
+      "arthritis",
+      "evidence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-054",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "القراية في نور ضعيف بتبوظ النظر للأبد",
+    "en": "Reading in dim light permanently damages your eyesight."
+   },
+   "a": false,
+   "note": {
+    "ar": "دي خرافة: ممكن تتعب العين بس من غير ضرر دايم.",
+    "en": "It can tire the eyes but does no lasting harm."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eye strain",
+     "ev": [
+      "dim light",
+      "reading"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-055",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "وزني حوالي كيلو وتلت",
+     "en": "I weigh about 1.3 kilos"
+    },
+    {
+     "ar": "باستهلك جزء كبير من طاقة الجسم",
+     "en": "I use a big share of the body's energy"
+    },
+    {
+     "ar": "ليا نصين، يمين وشمال",
+     "en": "I have two halves, left and right"
+    },
+    {
+     "ar": "ومكاني جوه الجمجمة وبفكر",
+     "en": "I sit inside the skull and do the thinking"
+    }
+   ],
+   "a": {
+    "ar": "المخ",
+    "en": "Brain"
+   },
+   "x": [
+    {
+     "ar": "القلب",
+     "en": "Heart"
+    },
+    {
+     "ar": "الكبد",
+     "en": "Liver"
+    },
+    {
+     "ar": "الرئة",
+     "en": "Lung"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Human brain",
+     "ev": [
+      "Brain",
+      "skull",
+      "hemispheres"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-056",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "عندي ملايين الأكياس الصغيرة جداً",
+     "en": "I have millions of tiny air sacs"
+    },
+    {
+     "ar": "نصي اليمين أكبر من الشمال",
+     "en": "My right side is bigger than my left"
+    },
+    {
+     "ar": "باخد الأكسجين وبطلع ثاني أكسيد الكربون",
+     "en": "I take in oxygen and give out carbon dioxide"
+    },
+    {
+     "ar": "وبتتنفس بيا",
+     "en": "You breathe with me"
+    }
+   ],
+   "a": {
+    "ar": "الرئتين",
+    "en": "Lungs"
+   },
+   "x": [
+    {
+     "ar": "الكلى",
+     "en": "Kidneys"
+    },
+    {
+     "ar": "القلب",
+     "en": "Heart"
+    },
+    {
+     "ar": "الكبد",
+     "en": "Liver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lung",
+     "ev": [
+      "Lungs",
+      "alveoli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-057",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة فيهم مش عضمة في الدراع؟",
+    "en": "Which of these is not an arm bone?"
+   },
+   "a": {
+    "ar": "القصبة",
+    "en": "Tibia"
+   },
+   "x": [
+    {
+     "ar": "العضد",
+     "en": "Humerus"
+    },
+    {
+     "ar": "الكعبرة",
+     "en": "Radius"
+    },
+    {
+     "ar": "الزند",
+     "en": "Ulna"
+    }
+   ],
+   "why": {
+    "ar": "القصبة عضمة في الرجل.",
+    "en": "The tibia is in the leg."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tibia",
+     "ev": [
+      "leg",
+      "Tibia",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Humerus",
+     "ev": [
+      "arm",
+      "Humerus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Radius (bone)",
+     "ev": [
+      "forearm",
+      "Tibia",
+      "bone",
+      "leg"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ulna",
+     "ev": [
+      "forearm",
+      "Ulna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-058",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة فيهم مش جزء من العين؟",
+    "en": "Which of these is not part of the eye?"
+   },
+   "a": {
+    "ar": "القوقعة",
+    "en": "Cochlea"
+   },
+   "x": [
+    {
+     "ar": "القرنية",
+     "en": "Cornea"
+    },
+    {
+     "ar": "الشبكية",
+     "en": "Retina"
+    },
+    {
+     "ar": "القزحية",
+     "en": "Iris"
+    }
+   ],
+   "why": {
+    "ar": "القوقعة في الأذن الداخلية.",
+    "en": "The cochlea is in the inner ear."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cochlea",
+     "ev": [
+      "inner ear",
+      "Cochlea",
+      "part"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cornea",
+     "ev": [
+      "eye",
+      "Cornea"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Retina",
+     "ev": [
+      "eye",
+      "Retina"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iris (anatomy)",
+     "ev": [
+      "eye",
+      "Iris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-059",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي فيتامين فيهم بيدوب في الميه مش في الدهون؟",
+    "en": "Which of these vitamins dissolves in water, not fat?"
+   },
+   "a": {
+    "ar": "فيتامين سي",
+    "en": "Vitamin C"
+   },
+   "x": [
+    {
+     "ar": "فيتامين أ",
+     "en": "Vitamin A"
+    },
+    {
+     "ar": "فيتامين د",
+     "en": "Vitamin D"
+    },
+    {
+     "ar": "فيتامين ك",
+     "en": "Vitamin K"
+    }
+   ],
+   "why": {
+    "ar": "فيتامين سي بيدوب في الميه والتانيين في الدهون.",
+    "en": "Vitamin C is water-soluble; the others are fat-soluble."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin",
+     "ev": [
+      "water-soluble",
+      "vitamin C"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vitamin",
+     "ev": [
+      "fat-soluble",
+      "A, D"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-060",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المناخير بتنقل الروايح للمخ، طب أنهي حاسة مرتبطة جداً بطعم الأكل لما تكون مزكوم؟",
+    "en": "When you have a cold, food tastes bland mainly because which sense is blocked?"
+   },
+   "a": {
+    "ar": "الشم",
+    "en": "Smell"
+   },
+   "x": [
+    {
+     "ar": "السمع",
+     "en": "Hearing"
+    },
+    {
+     "ar": "اللمس",
+     "en": "Touch"
+    },
+    {
+     "ar": "النظر",
+     "en": "Sight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flavor",
+     "ev": [
+      "smell",
+      "taste"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-062",
+   "cat": "w-body",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام زوج أعصاب بيطلعوا من المخ مباشرة (الأعصاب القحفية)؟",
+    "en": "How many pairs of cranial nerves do humans have?"
+   },
+   "a": 12,
+   "unit": {
+    "ar": "زوج",
+    "en": "pairs"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cranial nerves",
+     "ev": [
+      "12 pairs",
+      "however",
+      "nerves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-063",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«تفاحة آدم» اللي في الزور هي في الحقيقة إيه؟",
+    "en": "What is the Adam's apple actually made of?"
+   },
+   "a": {
+    "ar": "غضروف",
+    "en": "Cartilage"
+   },
+   "x": [
+    {
+     "ar": "عضم",
+     "en": "Bone"
+    },
+    {
+     "ar": "عضلة",
+     "en": "Muscle"
+    },
+    {
+     "ar": "دهون",
+     "en": "Fat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adam's apple",
+     "ev": [
+      "cartilage",
+      "larynx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-1-064",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي فيتامين مهم للنظر ونقصه بيعمل عشى ليلي؟",
+    "en": "Which vitamin deficiency causes night blindness?"
+   },
+   "a": {
+    "ar": "فيتامين أ",
+    "en": "Vitamin A"
+   },
+   "x": [
+    {
+     "ar": "فيتامين سي",
+     "en": "Vitamin C"
+    },
+    {
+     "ar": "فيتامين ك",
+     "en": "Vitamin K"
+    },
+    {
+     "ar": "فيتامين ب12",
+     "en": "Vitamin B12"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin A",
+     "ev": [
+      "Vitamin A",
+      "night blindness"
+     ]
+    }
+   ]
+  }
+ ]
+}

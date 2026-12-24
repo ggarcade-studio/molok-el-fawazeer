@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 3,369 source-checked questions in 20 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 5,214 source-checked questions in 33 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 3,369 questions and growing: Egyptian and Arab football, films, series, music, food, history, geography, proverbs and everyday culture, next to world football and sport, film, TV, music, games and tech, science, history, geography, the flags of the world and general knowledge. Every question is written in both languages.
+- **A library, not a quiz.** 5,214 questions and growing: Egyptian and Arab football, films, series, music, food, history, ancient Egypt, Ramadan, geography, proverbs and everyday culture, next to world football and sport, film, TV, cartoons and anime, music, games and tech, animals, science, space, the human body, food, brands, cars, books and art, myths, words and languages, history, geography, the flags of the world, general knowledge, and riddles worthy of the name فوازير. Every question is written in both languages.
 - **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions each crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Checked against a source.** Each question names a Wikipedia article and the words that prove it; a script reads the article and passes the question only if they are there. The article, its revision and the matching sentence are recorded in `questions/checked/`. Picture questions are confirmed against Wikidata.
@@ -220,7 +220,7 @@ Both commands apply new migrations before the code that needs them; a migration 
 | `scripts/build-pictures.mjs` | Builds the picture questions from `scripts/data/topics.json` and Wikidata |
 | `scripts/wiki.mjs`, `drop-questions.mjs` | Look inside an article as the checker sees it; remove questions by id |
 | `src/data/library.json` | The result: every question in the game. Generated, but committed so the game runs without fetching |
-| `src/data/categories.json` | The 19 categories |
+| `src/data/categories.json` | The 33 categories |
 | `src/lib/types.ts` | Shared types and game constants (formats, lengths, difficulty mixes) |
 | `src/lib/engine.ts` | The rules as pure functions: laying out a question, judging, scoring, choosing what to ask |
 | `src/lib/strings.ts` | Every piece of text in Arabic and English |
@@ -283,6 +283,10 @@ WIKI_CONTACT="you@example.com" npm run questions:verify
 ```
 
 `npm run questions:pictures` rebuilds the picture questions. A topic becomes one only if Wikidata confirms what it is (a footballer, a singer, a city, a landmark, a dish) and that the photo is the image it holds for that subject. Wrong answers are the same kind of thing, the same gender for people, from the same part of the world and about as well known. The same script asks Wikidata for the flag of every UN member and Palestine; wrong answers come from the same region (Arab flags against Arab flags), and near-identical flags such as Chad and Romania are never offered together. Photos are loaded from Wikimedia Commons by the server and cached in `data/photos/`. A photo starts zoomed in on one spot and pulls out with the clock; `npm run photos:spots` (after `npm run photos:fetch`) measures each photo and keeps up to five spots with something to see in `questions/spots.json`, so it never starts on a bare wall and rarely starts in the same place twice.
+
+`npm run questions:photos` builds the other photo questions (animals, paintings, instruments, cars, sports, places) from the hand-written list in `scripts/data/photos.txt`, with the photo Wikidata holds for each; for a painting or a place, Wikidata also has to name the same painter or country. `scripts/data/photos-no.txt` lists the photos that were looked at and turned down. After either, run `npm run photos:fetch`, `npm run photos:spots` and `npm run questions:build`.
+
+`node scripts/draft-pack.mjs <draft.txt>` turns questions written as plain text into a pack and finds the evidence for each in its article (see `questions/README.md`).
 
 A question reported during a game (the host's flag button at the reveal) is listed in `data/flagged.json` and not asked again. `node scripts/drop-questions.mjs --flagged` takes the reported ones out of their packs.
 

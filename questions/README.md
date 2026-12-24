@@ -43,7 +43,7 @@ Every question is written twice: `ar` in Egyptian colloquial Arabic (عامية 
 
 ## The types
 
-All share these fields: `id` (`<pack name>-<number>`, for example `a-film-1-014`), `cat` (a category id from `src/data/categories.json`), `d`, `type`, `src`, and an optional `note` (one line shown at the reveal: a fun fact, or what is actually true).
+All share these fields: `id` (`<pack name>-<number>`, for example `a-film-1-014`), `cat` (a category id from `src/data/categories.json`), `d`, `type`, `src`, and an optional `note` (one line shown at the reveal: a fun fact, or what is actually true). Questions made from one table share a `set`, and a round never asks two of a set.
 
 | `type` | What players do | Fields |
 |---|---|---|
@@ -55,7 +55,7 @@ All share these fields: `id` (`<pack name>-<number>`, for example `a-film-1-014`
 | `who` | "Who am I?", clues appear one at a time for fewer points | `clues` (four, hardest first, in the first person), `a`, `x` |
 | `fill` | Complete the proverb, title or line | `q` with the gap written `___`, `a`, `x` |
 | `emoji` | Work out a title from emoji | `emoji`, `q`, `a`, `x` |
-| `pic` | Name what is in a photo or flag | Built by `npm run questions:pictures` from Wikidata; not written by hand. The `w-flags` category holds only these |
+| `pic` | Name what is in a photo or flag | Built from Wikidata, not written by hand: `npm run questions:pictures` (faces, cities, landmarks, dishes, flags) and `npm run questions:photos` (animals, paintings, instruments, cars, sports and more, from the list in `scripts/data/photos.txt`). The `w-flags` category holds only these |
 
 Notes on each:
 
@@ -90,6 +90,34 @@ node scripts/wiki.mjs "en:Adel Emam" "ar:عادل إمام"         # several ar
 
 Wikipedia allows anonymous scripts about 10 requests a minute, so the scripts make one request at a time (every running script shares one queue), fetch up to 40 articles per request, and keep every article in `scripts/.cache`. An article that is already cached costs nothing to look at again. So: name all your sources first, run `npm run questions:verify -- questions/packs/<pack>.json` once to fetch them in one or two requests, then use `scripts/wiki.mjs` on the cached articles to fix whatever failed.
 
+## Writing a draft
+
+`scripts/draft-pack.mjs` turns short text into a pack and finds the evidence by itself, so nobody has to write the JSON by hand:
+
+```
+== mc 1
+q: أنهي حيوان أسرع على الأرض؟ | Which land animal is the fastest?
+a: الفهد الصياد | Cheetah
+x: الأسد | Lion ; الغزال | Gazelle ; الحصان | Horse
+n: بيوصل لأكتر من 90 كم في الساعة. | It can pass 90 km/h.
+s: Cheetah | fastest land animal
+
+== order 2
+q: رتب الكواكب من الأصغر للأكبر | Put these planets in order, smallest first
+i: عطارد | Mercury | 4,879 km | Mercury (planet)
+...three more i: lines
+```
+
+Every text is `Arabic | English`; the number after the type is the difficulty; `s:` names the article (`ar:عادل إمام` for the Arabic one) and, after it, words the article itself uses. The top of the script lists the lines every type takes, and the `table` block, which makes many questions of one shape from one line each.
+
+```bash
+node scripts/draft-pack.mjs drafts/w-animals-1.txt     # the file name starts with the category
+```
+
+It writes the questions that pass to `questions/packs/`, prints the sentence it matched for each (read it: a match proves the words are there, not that the fact is right), says what to fix in the others, and warns `repeat?` when the library already asks something like it.
+
+`w-riddles` is the one category whose questions are their own source: `p: how it is worked out | (12 + 8) / 2`. The sum is optional, and when it is there it has to come out at the answer.
+
 ## Adding a pack
 
 1. Copy `questions/packs/starter.json` to a new file named after its category, for example `a-film-3.json`. Ids start with the file name.
@@ -99,19 +127,3 @@ Wikipedia allows anonymous scripts about 10 requests a minute, so the scripts ma
 5. `npm run questions:build`, then `npm test` (the library tests read the built file).
 
 A new category is one more line in `src/data/categories.json`.
-
-## Packs still to write
-
-Every Arab category and world film have a second pack. These world categories are still waiting for theirs (a second pack on a different theme avoids repeating the first):
-
-| Pack | Theme |
-|---|---|
-| `w-football-2` | Clubs and leagues, the Champions League, the Ballon d'Or, famous transfers |
-| `w-sport-2` | Basketball, Formula One, boxing and martial arts, cricket, golf |
-| `w-tv-2` | Cartoons, anime, game shows and reality TV |
-| `w-music-2` | Instruments, genres, musicals, film music |
-| `w-games-2` | Board and card games, chess, the internet, phones |
-| `w-science-2` | Medicine, the weather, maths, famous experiments |
-| `w-history-2` | The twentieth century in detail |
-| `w-geo-2` | Rivers, mountains, seas, deserts and landmarks |
-| `w-general-2` | Literature, art, mythology, world brands |

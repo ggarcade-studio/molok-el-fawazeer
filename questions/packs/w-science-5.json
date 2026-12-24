@@ -1,0 +1,1011 @@
+{
+ "pack": "w-science-5",
+ "questions": [
+  {
+   "id": "w-science-5-001",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "جهاز «البارومتر» بيقيس إيه؟",
+    "en": "What does the instrument called the barometer measure?"
+   },
+   "a": {
+    "ar": "الضغط الجوي",
+    "en": "Air pressure"
+   },
+   "x": [
+    {
+     "ar": "الحموضة",
+     "en": "Acidity"
+    },
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    },
+    {
+     "ar": "كمية المطر",
+     "en": "Rainfall"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barometer",
+     "ev": [
+      "Air pressure",
+      "instrument",
+      "barometer",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-002",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "لو معاك «السيزمومتر»، تقدر تقيس بيه إيه؟",
+    "en": "The seismometer is used to measure what?"
+   },
+   "a": {
+    "ar": "الزلازل",
+    "en": "Earthquakes"
+   },
+   "x": [
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    },
+    {
+     "ar": "كمية المطر",
+     "en": "Rainfall"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seismometer",
+     "ev": [
+      "Earthquakes",
+      "seismograph",
+      "measuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-003",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "جهاز «الفولتميتر» بيقيس إيه؟",
+    "en": "What does the instrument called the voltmeter measure?"
+   },
+   "a": {
+    "ar": "الجهد الكهربي",
+    "en": "Voltage"
+   },
+   "x": [
+    {
+     "ar": "ضغط الدم",
+     "en": "Blood pressure"
+    },
+    {
+     "ar": "الحموضة",
+     "en": "Acidity"
+    },
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Voltmeter",
+     "ev": [
+      "Voltage",
+      "instrument",
+      "voltmeter",
+      "measuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-004",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "لو معاك «الأودومتر»، تقدر تقيس بيه إيه؟",
+    "en": "The odometer is used to measure what?"
+   },
+   "a": {
+    "ar": "المسافة اللي العربية مشيتها",
+    "en": "Distance travelled"
+   },
+   "x": [
+    {
+     "ar": "شدة النور",
+     "en": "Light"
+    },
+    {
+     "ar": "ضغط الدم",
+     "en": "Blood pressure"
+    },
+    {
+     "ar": "الحموضة",
+     "en": "Acidity"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Odometer",
+     "ev": [
+      "distance",
+      "odometer",
+      "measuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-005",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "جهاز «المنقلة» بيقيس إيه؟",
+    "en": "What does the instrument called the protractor measure?"
+   },
+   "a": {
+    "ar": "الزوايا",
+    "en": "Angles"
+   },
+   "x": [
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    },
+    {
+     "ar": "كمية المطر",
+     "en": "Rainfall"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Protractor",
+     "ev": [
+      "angle",
+      "instrument",
+      "protractor",
+      "measures"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-006",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "لو معاك «الأنيمومتر»، تقدر تقيس بيه إيه؟",
+    "en": "The anemometer is used to measure what?"
+   },
+   "a": {
+    "ar": "سرعة الريح",
+    "en": "Wind speed"
+   },
+   "x": [
+    {
+     "ar": "ضغط الدم",
+     "en": "Blood pressure"
+    },
+    {
+     "ar": "الحموضة",
+     "en": "Acidity"
+    },
+    {
+     "ar": "الزوايا",
+     "en": "Angles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anemometer",
+     "ev": [
+      "Wind speed",
+      "anemometer",
+      "measuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-007",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "جهاز «الهيجرومتر» بيقيس إيه؟",
+    "en": "What does the instrument called the hygrometer measure?"
+   },
+   "a": {
+    "ar": "الرطوبة",
+    "en": "Humidity"
+   },
+   "x": [
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    },
+    {
+     "ar": "كمية المطر",
+     "en": "Rainfall"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hygrometer",
+     "ev": [
+      "Humidity",
+      "instrument",
+      "hygrometer",
+      "measuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-008",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "لو معاك «الألتيمتر»، تقدر تقيس بيه إيه؟",
+    "en": "The altimeter is used to measure what?"
+   },
+   "a": {
+    "ar": "الارتفاع",
+    "en": "Altitude"
+   },
+   "x": [
+    {
+     "ar": "المسافة اللي العربية مشيتها",
+     "en": "Distance travelled"
+    },
+    {
+     "ar": "كمية المطر",
+     "en": "Rainfall"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Altimeter",
+     "ev": [
+      "Altitude",
+      "altimeter",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-009",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "measures",
+   "q": {
+    "ar": "جهاز «عداد جايجر» بيقيس إيه؟",
+    "en": "What does the instrument called the Geiger counter measure?"
+   },
+   "a": {
+    "ar": "الإشعاع",
+    "en": "Radiation"
+   },
+   "x": [
+    {
+     "ar": "ضغط الدم",
+     "en": "Blood pressure"
+    },
+    {
+     "ar": "الحموضة",
+     "en": "Acidity"
+    },
+    {
+     "ar": "شدة النور",
+     "en": "Light"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Geiger counter",
+     "ev": [
+      "Radiation",
+      "geiger",
+      "instrument",
+      "counter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-010",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز O في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is O?"
+   },
+   "a": {
+    "ar": "أكسجين",
+    "en": "Oxygen"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "رصاص",
+     "en": "Lead"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oxygen",
+     "ev": [
+      "Oxygen",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-011",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه C، يبقى إيه؟",
+    "en": "Which element has the symbol C?"
+   },
+   "a": {
+    "ar": "كربون",
+    "en": "Carbon"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "رصاص",
+     "en": "Lead"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carbon",
+     "ev": [
+      "Carbon",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-012",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز Ca في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is Ca?"
+   },
+   "a": {
+    "ar": "كالسيوم",
+    "en": "Calcium"
+   },
+   "x": [
+    {
+     "ar": "هيليوم",
+     "en": "Helium"
+    },
+    {
+     "ar": "أكسجين",
+     "en": "Oxygen"
+    },
+    {
+     "ar": "بوتاسيوم",
+     "en": "Potassium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Calcium",
+     "ev": [
+      "Calcium",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-013",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه He، يبقى إيه؟",
+    "en": "Which element has the symbol He?"
+   },
+   "a": {
+    "ar": "هيليوم",
+    "en": "Helium"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كالسيوم",
+     "en": "Calcium"
+    },
+    {
+     "ar": "زئبق",
+     "en": "Mercury"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Helium",
+     "ev": [
+      "Helium",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-014",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز Fe في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is Fe?"
+   },
+   "a": {
+    "ar": "حديد",
+    "en": "Iron"
+   },
+   "x": [
+    {
+     "ar": "كربون",
+     "en": "Carbon"
+    },
+    {
+     "ar": "نحاس",
+     "en": "Copper"
+    },
+    {
+     "ar": "هيليوم",
+     "en": "Helium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron",
+     "ev": [
+      "Iron",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-015",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه Na، يبقى إيه؟",
+    "en": "Which element has the symbol Na?"
+   },
+   "a": {
+    "ar": "صوديوم",
+    "en": "Sodium"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كالسيوم",
+     "en": "Calcium"
+    },
+    {
+     "ar": "كربون",
+     "en": "Carbon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sodium",
+     "ev": [
+      "Sodium",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-016",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز Ag في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is Ag?"
+   },
+   "a": {
+    "ar": "فضة",
+    "en": "Silver"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كالسيوم",
+     "en": "Calcium"
+    },
+    {
+     "ar": "زئبق",
+     "en": "Mercury"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Silver",
+     "ev": [
+      "Silver",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-017",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه Cu، يبقى إيه؟",
+    "en": "Which element has the symbol Cu?"
+   },
+   "a": {
+    "ar": "نحاس",
+    "en": "Copper"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كالسيوم",
+     "en": "Calcium"
+    },
+    {
+     "ar": "كربون",
+     "en": "Carbon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Copper",
+     "ev": [
+      "Copper",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-018",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز K في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is K?"
+   },
+   "a": {
+    "ar": "بوتاسيوم",
+    "en": "Potassium"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كربون",
+     "en": "Carbon"
+    },
+    {
+     "ar": "نحاس",
+     "en": "Copper"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Potassium",
+     "ev": [
+      "Potassium",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-019",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه Pb، يبقى إيه؟",
+    "en": "Which element has the symbol Pb?"
+   },
+   "a": {
+    "ar": "رصاص",
+    "en": "Lead"
+   },
+   "x": [
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "ماغنسيوم",
+     "en": "Magnesium"
+    },
+    {
+     "ar": "فوسفور",
+     "en": "Phosphorus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lead",
+     "ev": [
+      "Lead",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-020",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "الرمز Hg في الجدول الدوري بتاع إيه؟",
+    "en": "On the periodic table, what is Hg?"
+   },
+   "a": {
+    "ar": "زئبق",
+    "en": "Mercury"
+   },
+   "x": [
+    {
+     "ar": "قصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "كربون",
+     "en": "Carbon"
+    },
+    {
+     "ar": "نحاس",
+     "en": "Copper"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mercury (element)",
+     "ev": [
+      "Mercury",
+      "periodic",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-021",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "عنصر رمزه Sn، يبقى إيه؟",
+    "en": "Which element has the symbol Sn?"
+   },
+   "a": {
+    "ar": "قصدير",
+    "en": "Tin"
+   },
+   "x": [
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "رصاص",
+     "en": "Lead"
+    },
+    {
+     "ar": "ماغنسيوم",
+     "en": "Magnesium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tin",
+     "ev": [
+      "Tin",
+      "element",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-022",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "inventor",
+   "q": {
+    "ar": "مين اللي اخترع الديناميت؟",
+    "en": "Who invented dynamite?"
+   },
+   "a": {
+    "ar": "ألفريد نوبل",
+    "en": "Alfred Nobel"
+   },
+   "x": [
+    {
+     "ar": "جوتنبرج",
+     "en": "Johannes Gutenberg"
+    },
+    {
+     "ar": "تشارلز داروين",
+     "en": "Charles Darwin"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dynamite",
+     "ev": [
+      "Alfred Nobel",
+      "inventor",
+      "dynamite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-023",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "inventor",
+   "q": {
+    "ar": "مين اللي اخترع أول بطارية كهربية؟",
+    "en": "Who invented the first electrical battery?"
+   },
+   "a": {
+    "ar": "أليساندرو فولتا",
+    "en": "Alessandro Volta"
+   },
+   "x": [
+    {
+     "ar": "مندلييف",
+     "en": "Dmitri Mendeleev"
+    },
+    {
+     "ar": "أرشميدس",
+     "en": "Archimedes"
+    },
+    {
+     "ar": "لويس باستير",
+     "en": "Louis Pasteur"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Voltaic pile",
+     "ev": [
+      "Alessandro Volta",
+      "invented",
+      "electricity",
+      "battery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-024",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "inventor",
+   "q": {
+    "ar": "مين اللي عمل أول عربية بنزين بتمشي عملي؟",
+    "en": "Who built the first practical petrol car?"
+   },
+   "a": {
+    "ar": "كارل بنز",
+    "en": "Karl Benz"
+   },
+   "x": [
+    {
+     "ar": "رونتجن",
+     "en": "Wilhelm Röntgen"
+    },
+    {
+     "ar": "مندلييف",
+     "en": "Dmitri Mendeleev"
+    },
+    {
+     "ar": "ألكسندر جراهام بل",
+     "en": "Alexander Graham Bell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Benz Patent-Motorwagen",
+     "ev": [
+      "Karl Benz",
+      "built",
+      "practical"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-5-025",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "inventor",
+   "q": {
+    "ar": "مين اللي عرض أول تليفزيون شغال قدام الناس؟",
+    "en": "Who first showed a working television in public?"
+   },
+   "a": {
+    "ar": "جون لوجي بيرد",
+    "en": "John Logie Baird"
+   },
+   "x": [
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    },
+    {
+     "ar": "هيدي لامار",
+     "en": "Hedy Lamarr"
+    },
+    {
+     "ar": "إسحاق نيوتن",
+     "en": "Isaac Newton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "John Logie Baird",
+     "ev": [
+      "Baird",
+      "television",
+      "publicly"
+     ]
+    }
+   ]
+  }
+ ]
+}

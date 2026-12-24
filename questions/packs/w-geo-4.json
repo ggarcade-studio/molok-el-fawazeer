@@ -1,0 +1,1535 @@
+{
+ "pack": "w-geo-4",
+ "questions": [
+  {
+   "id": "w-geo-4-001",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة البرتغال؟",
+    "en": "What is the capital of Portugal?"
+   },
+   "a": {
+    "ar": "لشبونة",
+    "en": "Lisbon"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "براج",
+     "en": "Prague"
+    },
+    {
+     "ar": "فيينا",
+     "en": "Vienna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Portugal",
+     "ev": [
+      "Lisbon",
+      "portugal",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-002",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة اليونان، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Greece. Which city is it?"
+   },
+   "a": {
+    "ar": "أثينا",
+    "en": "Athens"
+   },
+   "x": [
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    },
+    {
+     "ar": "برن",
+     "en": "Bern"
+    },
+    {
+     "ar": "كييف",
+     "en": "Kyiv"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Greece",
+     "ev": [
+      "Athens",
+      "greece",
+      "land",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-003",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة إيران؟",
+    "en": "What is the capital of Iran?"
+   },
+   "a": {
+    "ar": "طهران",
+    "en": "Tehran"
+   },
+   "x": [
+    {
+     "ar": "نيودلهي",
+     "en": "New Delhi"
+    },
+    {
+     "ar": "دكا",
+     "en": "Dhaka"
+    },
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iran",
+     "ev": [
+      "Tehran",
+      "iran",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-004",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة إثيوبيا هي أديس أبابا.",
+    "en": "The capital of Ethiopia is Addis Ababa."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ethiopia",
+     "ev": [
+      "Addis Ababa",
+      "ethiopia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-005",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة النمسا؟",
+    "en": "What is the capital of Austria?"
+   },
+   "a": {
+    "ar": "فيينا",
+    "en": "Vienna"
+   },
+   "x": [
+    {
+     "ar": "صوفيا",
+     "en": "Sofia"
+    },
+    {
+     "ar": "بودابست",
+     "en": "Budapest"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Austria",
+     "ev": [
+      "Vienna",
+      "austria",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-006",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة الأرجنتين، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Argentina. Which city is it?"
+   },
+   "a": {
+    "ar": "بوينس آيرس",
+    "en": "Buenos Aires"
+   },
+   "x": [
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "بوجوتا",
+     "en": "Bogotá"
+    },
+    {
+     "ar": "هافانا",
+     "en": "Havana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Argentina",
+     "ev": [
+      "Buenos Aires",
+      "argentina",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-007",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة الدنمارك؟",
+    "en": "What is the capital of Denmark?"
+   },
+   "a": {
+    "ar": "كوبنهاجن",
+    "en": "Copenhagen"
+   },
+   "x": [
+    {
+     "ar": "ريكيافيك",
+     "en": "Reykjavík"
+    },
+    {
+     "ar": "ستوكهولم",
+     "en": "Stockholm"
+    },
+    {
+     "ar": "هلسنكي",
+     "en": "Helsinki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Denmark",
+     "ev": [
+      "Copenhagen",
+      "denmark",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-008",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة الهند هي كاتماندو.",
+    "en": "The capital of India is Kathmandu."
+   },
+   "a": false,
+   "note": {
+    "ar": "عاصمة الهند هي نيودلهي.",
+    "en": "The capital of India is New Delhi."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "India",
+     "ev": [
+      "New Delhi",
+      "india",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-009",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة المجر؟",
+    "en": "What is the capital of Hungary?"
+   },
+   "a": {
+    "ar": "بودابست",
+    "en": "Budapest"
+   },
+   "x": [
+    {
+     "ar": "برن",
+     "en": "Bern"
+    },
+    {
+     "ar": "كييف",
+     "en": "Kyiv"
+    },
+    {
+     "ar": "صوفيا",
+     "en": "Sofia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hungary",
+     "ev": [
+      "Budapest",
+      "hungary",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-010",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة بولندا، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Poland. Which city is it?"
+   },
+   "a": {
+    "ar": "وارسو",
+    "en": "Warsaw"
+   },
+   "x": [
+    {
+     "ar": "برن",
+     "en": "Bern"
+    },
+    {
+     "ar": "كييف",
+     "en": "Kyiv"
+    },
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poland",
+     "ev": [
+      "Warsaw",
+      "poland",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-011",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة النرويج؟",
+    "en": "What is the capital of Norway?"
+   },
+   "a": {
+    "ar": "أوسلو",
+    "en": "Oslo"
+   },
+   "x": [
+    {
+     "ar": "ستوكهولم",
+     "en": "Stockholm"
+    },
+    {
+     "ar": "كوبنهاجن",
+     "en": "Copenhagen"
+    },
+    {
+     "ar": "هلسنكي",
+     "en": "Helsinki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Norway",
+     "ev": [
+      "Oslo",
+      "norway",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-012",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة السنغال هي داكار.",
+    "en": "The capital of Senegal is Dakar."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Senegal",
+     "ev": [
+      "Dakar",
+      "senegal",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-013",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة كينيا؟",
+    "en": "What is the capital of Kenya?"
+   },
+   "a": {
+    "ar": "نيروبي",
+    "en": "Nairobi"
+   },
+   "x": [
+    {
+     "ar": "أبوجا",
+     "en": "Abuja"
+    },
+    {
+     "ar": "أكرا",
+     "en": "Accra"
+    },
+    {
+     "ar": "أديس أبابا",
+     "en": "Addis Ababa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kenya",
+     "ev": [
+      "Nairobi",
+      "kenya",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-014",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة كوبا، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Cuba. Which city is it?"
+   },
+   "a": {
+    "ar": "هافانا",
+    "en": "Havana"
+   },
+   "x": [
+    {
+     "ar": "ليما",
+     "en": "Lima"
+    },
+    {
+     "ar": "بوجوتا",
+     "en": "Bogotá"
+    },
+    {
+     "ar": "بوينس آيرس",
+     "en": "Buenos Aires"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cuba",
+     "ev": [
+      "Havana",
+      "cuban",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-015",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة الفلبين؟",
+    "en": "What is the capital of the Philippines?"
+   },
+   "a": {
+    "ar": "مانيلا",
+    "en": "Manila"
+   },
+   "x": [
+    {
+     "ar": "نيودلهي",
+     "en": "New Delhi"
+    },
+    {
+     "ar": "دكا",
+     "en": "Dhaka"
+    },
+    {
+     "ar": "هانوي",
+     "en": "Hanoi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Philippines",
+     "ev": [
+      "Manila",
+      "philippines",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-016",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة التشيك هي بوخارست.",
+    "en": "The capital of the Czech Republic is Bucharest."
+   },
+   "a": false,
+   "note": {
+    "ar": "عاصمة التشيك هي براج.",
+    "en": "The capital of the Czech Republic is Prague."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Czech Republic",
+     "ev": [
+      "Prague",
+      "czech",
+      "republic",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-017",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة أوكرانيا؟",
+    "en": "What is the capital of Ukraine?"
+   },
+   "a": {
+    "ar": "كييف",
+    "en": "Kyiv"
+   },
+   "x": [
+    {
+     "ar": "صوفيا",
+     "en": "Sofia"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ukraine",
+     "ev": [
+      "Kyiv",
+      "ukraine",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-018",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة فنلندا، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Finland. Which city is it?"
+   },
+   "a": {
+    "ar": "هلسنكي",
+    "en": "Helsinki"
+   },
+   "x": [
+    {
+     "ar": "ستوكهولم",
+     "en": "Stockholm"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    },
+    {
+     "ar": "ريكيافيك",
+     "en": "Reykjavík"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finland",
+     "ev": [
+      "Helsinki",
+      "finland",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-019",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة المالديف؟",
+    "en": "What is the capital of the Maldives?"
+   },
+   "a": {
+    "ar": "ماليه",
+    "en": "Malé"
+   },
+   "x": [
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    },
+    {
+     "ar": "إسلام أباد",
+     "en": "Islamabad"
+    },
+    {
+     "ar": "مانيلا",
+     "en": "Manila"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maldives",
+     "ev": [
+      "Malé",
+      "maldives",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-020",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أيسلندا هي ريكيافيك.",
+    "en": "The capital of Iceland is Reykjavík."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iceland",
+     "ev": [
+      "Reykjavík",
+      "iceland",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-021",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة كولومبيا؟",
+    "en": "What is the capital of Colombia?"
+   },
+   "a": {
+    "ar": "بوجوتا",
+    "en": "Bogotá"
+   },
+   "x": [
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "برازيليا",
+     "en": "Brasília"
+    },
+    {
+     "ar": "ليما",
+     "en": "Lima"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Colombia",
+     "ev": [
+      "Bogotá",
+      "colombia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-022",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة بيرو، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Peru. Which city is it?"
+   },
+   "a": {
+    "ar": "ليما",
+    "en": "Lima"
+   },
+   "x": [
+    {
+     "ar": "بوجوتا",
+     "en": "Bogotá"
+    },
+    {
+     "ar": "بوينس آيرس",
+     "en": "Buenos Aires"
+    },
+    {
+     "ar": "هافانا",
+     "en": "Havana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peru",
+     "ev": [
+      "Lima",
+      "peruvian",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-023",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة نيبال؟",
+    "en": "What is the capital of Nepal?"
+   },
+   "a": {
+    "ar": "كاتماندو",
+    "en": "Kathmandu"
+   },
+   "x": [
+    {
+     "ar": "طشقند",
+     "en": "Tashkent"
+    },
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    },
+    {
+     "ar": "نيودلهي",
+     "en": "New Delhi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nepal",
+     "ev": [
+      "Kathmandu",
+      "nepal",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-024",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة غانا هي نيروبي.",
+    "en": "The capital of Ghana is Nairobi."
+   },
+   "a": false,
+   "note": {
+    "ar": "عاصمة غانا هي أكرا.",
+    "en": "The capital of Ghana is Accra."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghana",
+     "ev": [
+      "Accra",
+      "ghana",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-025",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة كازاخستان؟",
+    "en": "What is the capital of Kazakhstan?"
+   },
+   "a": {
+    "ar": "أستانا",
+    "en": "Astana"
+   },
+   "x": [
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "نيودلهي",
+     "en": "New Delhi"
+    },
+    {
+     "ar": "دكا",
+     "en": "Dhaka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kazakhstan",
+     "ev": [
+      "Astana",
+      "kazakhstan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-026",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "لو نازل في عاصمة أوزبكستان، تبقى في أنهي مدينة؟",
+    "en": "You land in the capital of Uzbekistan. Which city is it?"
+   },
+   "a": {
+    "ar": "طشقند",
+    "en": "Tashkent"
+   },
+   "x": [
+    {
+     "ar": "ماليه",
+     "en": "Malé"
+    },
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uzbekistan",
+     "ev": [
+      "Tashkent",
+      "uzbekistan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-027",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة رومانيا؟",
+    "en": "What is the capital of Romania?"
+   },
+   "a": {
+    "ar": "بوخارست",
+    "en": "Bucharest"
+   },
+   "x": [
+    {
+     "ar": "فيينا",
+     "en": "Vienna"
+    },
+    {
+     "ar": "وارسو",
+     "en": "Warsaw"
+    },
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Romania",
+     "ev": [
+      "Bucharest",
+      "romanian",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-028",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أوروجواي هي مونتيفيديو.",
+    "en": "The capital of Uruguay is Montevideo."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uruguay",
+     "ev": [
+      "Montevideo",
+      "uruguayan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-029",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "إيه عاصمة أوغندا؟",
+    "en": "What is the capital of Uganda?"
+   },
+   "a": {
+    "ar": "كمبالا",
+    "en": "Kampala"
+   },
+   "x": [
+    {
+     "ar": "أبوجا",
+     "en": "Abuja"
+    },
+    {
+     "ar": "أكرا",
+     "en": "Accra"
+    },
+    {
+     "ar": "أديس أبابا",
+     "en": "Addis Ababa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uganda",
+     "ev": [
+      "Kampala",
+      "uganda",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-030",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في الهند؟",
+    "en": "What money do people pay with in India?"
+   },
+   "a": {
+    "ar": "روبية",
+    "en": "Rupee"
+   },
+   "x": [
+    {
+     "ar": "كرونة",
+     "en": "Krona"
+    },
+    {
+     "ar": "جنيه إسترليني",
+     "en": "Pound sterling"
+    },
+    {
+     "ar": "روبل",
+     "en": "Ruble"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "India",
+     "ev": [
+      "Rupee",
+      "indian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-031",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة الصين؟",
+    "en": "What is the currency of China?"
+   },
+   "a": {
+    "ar": "يوان",
+    "en": "Yuan"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "China",
+     "ev": [
+      "Yuan",
+      "china",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-032",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في تركيا؟",
+    "en": "What money do people pay with in Turkey?"
+   },
+   "a": {
+    "ar": "ليرة",
+    "en": "Lira"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turkey",
+     "ev": [
+      "Lira",
+      "turkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-033",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة روسيا؟",
+    "en": "What is the currency of Russia?"
+   },
+   "a": {
+    "ar": "روبل",
+    "en": "Ruble"
+   },
+   "x": [
+    {
+     "ar": "كرونة",
+     "en": "Krona"
+    },
+    {
+     "ar": "جنيه إسترليني",
+     "en": "Pound sterling"
+    },
+    {
+     "ar": "روبية",
+     "en": "Rupee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Russia",
+     "ev": [
+      "Ruble",
+      "russian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-034",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في المكسيك؟",
+    "en": "What money do people pay with in Mexico?"
+   },
+   "a": {
+    "ar": "بيزو",
+    "en": "Peso"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mexico",
+     "ev": [
+      "Peso",
+      "mexico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-035",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة جنوب أفريقيا؟",
+    "en": "What is the currency of South Africa?"
+   },
+   "a": {
+    "ar": "راند",
+    "en": "Rand"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "South Africa",
+     "ev": [
+      "Rand",
+      "south",
+      "african",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-036",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في السويد؟",
+    "en": "What money do people pay with in Sweden?"
+   },
+   "a": {
+    "ar": "كرونة",
+    "en": "Krona"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sweden",
+     "ev": [
+      "Krona",
+      "sweden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-037",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة أيرلندا؟",
+    "en": "What is the currency of Ireland?"
+   },
+   "a": {
+    "ar": "يورو",
+    "en": "Euro"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "هريفنا",
+     "en": "Hryvnia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Republic of Ireland",
+     "ev": [
+      "Euro",
+      "ireland",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-038",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في كينيا؟",
+    "en": "What money do people pay with in Kenya?"
+   },
+   "a": {
+    "ar": "شلن",
+    "en": "Shilling"
+   },
+   "x": [
+    {
+     "ar": "كرونة",
+     "en": "Krona"
+    },
+    {
+     "ar": "جنيه إسترليني",
+     "en": "Pound sterling"
+    },
+    {
+     "ar": "روبل",
+     "en": "Ruble"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kenya",
+     "ev": [
+      "Shilling",
+      "kenyan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-039",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة بولندا؟",
+    "en": "What is the currency of Poland?"
+   },
+   "a": {
+    "ar": "زلوتي",
+    "en": "Złoty"
+   },
+   "x": [
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poland",
+     "ev": [
+      "Złoty",
+      "poland",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-040",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "بيدفعوا بإيه في فيتنام؟",
+    "en": "What money do people pay with in Vietnam?"
+   },
+   "a": {
+    "ar": "دونج",
+    "en": "Dong"
+   },
+   "x": [
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    },
+    {
+     "ar": "كرونة",
+     "en": "Krona"
+    },
+    {
+     "ar": "جنيه إسترليني",
+     "en": "Pound sterling"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vietnam",
+     "ev": [
+      "Dong",
+      "vietnam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-4-041",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "إيه عملة إثيوبيا؟",
+    "en": "What is the currency of Ethiopia?"
+   },
+   "a": {
+    "ar": "بر",
+    "en": "Birr"
+   },
+   "x": [
+    {
+     "ar": "دونج",
+     "en": "Dong"
+    },
+    {
+     "ar": "يورو",
+     "en": "Euro"
+    },
+    {
+     "ar": "هريفنا",
+     "en": "Hryvnia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ethiopia",
+     "ev": [
+      "Birr",
+      "ethiopian",
+      "currency"
+     ]
+    }
+   ]
+  }
+ ]
+}

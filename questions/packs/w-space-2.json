@@ -1,0 +1,616 @@
+{
+ "pack": "w-space-2",
+ "questions": [
+  {
+   "id": "w-space-2-001",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «تيتان» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Titan goes round which planet?"
+   },
+   "a": {
+    "ar": "زحل",
+    "en": "Saturn"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titan (moon)",
+     "ev": [
+      "Saturn",
+      "titan",
+      "moons",
+      "rounded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-002",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «أوروبا» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Europa goes round which planet?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Europa (moon)",
+     "ev": [
+      "Jupiter",
+      "europa",
+      "moon",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-003",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «فوبوس» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Phobos goes round which planet?"
+   },
+   "a": {
+    "ar": "المريخ",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Phobos (moon)",
+     "ev": [
+      "Mars",
+      "phobos",
+      "moons",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-004",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «تريتون» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Triton goes round which planet?"
+   },
+   "a": {
+    "ar": "نبتون",
+    "en": "Neptune"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Triton (moon)",
+     "ev": [
+      "Neptune",
+      "triton",
+      "moon",
+      "rounded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-005",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «جانيميد» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Ganymede goes round which planet?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ganymede (moon)",
+     "ev": [
+      "Jupiter",
+      "ganymed",
+      "moon",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-006",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «تيتانيا» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Titania goes round which planet?"
+   },
+   "a": {
+    "ar": "أورانوس",
+    "en": "Uranus"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titania (moon)",
+     "ev": [
+      "Uranus",
+      "titania",
+      "moon",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-007",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "moon-of",
+   "q": {
+    "ar": "القمر «إنسيلادوس» بيلف حوالين أنهي كوكب؟",
+    "en": "The moon Enceladus goes round which planet?"
+   },
+   "a": {
+    "ar": "زحل",
+    "en": "Saturn"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Enceladus",
+     "ev": [
+      "Saturn",
+      "enceladus",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-008",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "الروبوت كيوريوسيتي اتبعت يدرس إيه؟",
+    "en": "What was the rover Curiosity sent to study?"
+   },
+   "a": {
+    "ar": "المريخ",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "القمر",
+     "en": "The Moon"
+    },
+    {
+     "ar": "مذنب",
+     "en": "A comet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "Mars",
+      "curiosity",
+      "rover",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-009",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار كاسيني اتبعت يدرس إيه؟",
+    "en": "What was the probe Cassini sent to study?"
+   },
+   "a": {
+    "ar": "زحل",
+    "en": "Saturn"
+   },
+   "x": [
+    {
+     "ar": "مذنب",
+     "en": "A comet"
+    },
+    {
+     "ar": "بلوتو",
+     "en": "Pluto"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cassini–Huygens",
+     "ev": [
+      "Saturn",
+      "cassini",
+      "probe",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-010",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار نيو هورايزونز اتبعت يدرس إيه؟",
+    "en": "What was the probe New Horizons sent to study?"
+   },
+   "a": {
+    "ar": "بلوتو",
+    "en": "Pluto"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The Sun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "Pluto",
+      "new",
+      "horizons",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-011",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار الأمل الإماراتي اتبعت يدرس إيه؟",
+    "en": "What was the Emirati Hope probe sent to study?"
+   },
+   "a": {
+    "ar": "المريخ",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "القمر",
+     "en": "The Moon"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emirates Mars Mission",
+     "ev": [
+      "Mars",
+      "emirates",
+      "hope",
+      "probe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-012",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار باركر اتبعت يدرس إيه؟",
+    "en": "What was the Parker probe sent to study?"
+   },
+   "a": {
+    "ar": "الشمس",
+    "en": "The Sun"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "مذنب",
+     "en": "A comet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parker Solar Probe",
+     "ev": [
+      "The Sun",
+      "parker",
+      "probe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-013",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار جونو اتبعت يدرس إيه؟",
+    "en": "What was the probe Juno sent to study?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The Sun"
+    },
+    {
+     "ar": "مذنب",
+     "en": "A comet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Juno (spacecraft)",
+     "ev": [
+      "Jupiter",
+      "juno",
+      "probe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-014",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "مسبار روزيتا اتبعت يدرس إيه؟",
+    "en": "What was the probe Rosetta sent to study?"
+   },
+   "a": {
+    "ar": "مذنب",
+    "en": "A comet"
+   },
+   "x": [
+    {
+     "ar": "بلوتو",
+     "en": "Pluto"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosetta (spacecraft)",
+     "ev": [
+      "comet",
+      "rosetta",
+      "probe",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-2-015",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "space-target",
+   "q": {
+    "ar": "تشاندرايان 3 الهندي اتبعت يدرس إيه؟",
+    "en": "What was India's Chandrayaan-3 sent to study?"
+   },
+   "a": {
+    "ar": "القمر",
+    "en": "The Moon"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chandrayaan-3",
+     "ev": [
+      "The Moon",
+      "india",
+      "chandrayaan"
+     ]
+    }
+   ]
+  }
+ ]
+}
