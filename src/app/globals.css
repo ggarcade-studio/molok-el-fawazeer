@@ -244,6 +244,15 @@
   }
 }
 
+/* A group of topics with only some of them picked: outlined, where a whole one is filled. */
+.chip[aria-pressed="mixed"] {
+  box-shadow: inset 0 0 0 2.5px var(--color-mango);
+}
+:root[data-theme="molok"] .chip[aria-pressed="mixed"] {
+  background: color-mix(in srgb, var(--color-gold) 32%, var(--color-paper));
+  box-shadow: var(--shadow-sm);
+}
+
 /* The bluff round: up to eleven answers to vote on, and at the reveal who made
    each one up. Outside the layers, so it goes over both looks' own answers. */
 .bluff-dock {

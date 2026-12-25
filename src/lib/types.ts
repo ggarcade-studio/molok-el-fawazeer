@@ -22,6 +22,20 @@ export interface Category {
 }
 export const CATEGORIES = categories as Category[];
 export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
+/** The topics folded into a few groups, for choosing them in the lobby. Every topic is in one group. */
+export interface TopicGroup extends Bi {
+  id: string;
+  icon: string;
+  cats: string[];
+}
+export const TOPIC_GROUPS: TopicGroup[] = [
+  { id: "sport", icon: "⚽", ar: "رياضة", en: "Sport", cats: ["a-football", "w-football", "w-sport"] },
+  { id: "screen", icon: "🎬", ar: "أفلام ومزيكا وألعاب", en: "Screen, music & games", cats: ["a-film", "a-tv", "a-music", "w-film", "w-tv", "w-music", "w-cartoon", "w-games"] },
+  { id: "places", icon: "🏺", ar: "تاريخ وجغرافيا", en: "History & geography", cats: ["a-history", "a-pharaohs", "a-geo", "w-history", "w-geo", "w-flags"] },
+  { id: "science", icon: "🔬", ar: "علوم وحيوانات وفضاء", en: "Science, animals & space", cats: ["w-science", "w-animals", "w-space", "w-body"] },
+  { id: "life", icon: "🍲", ar: "أكل وحياة يومية", en: "Food & daily life", cats: ["a-food", "w-food", "a-life", "a-ramadan", "a-proverbs", "w-brands", "w-cars"] },
+  { id: "culture", icon: "🧩", ar: "ثقافة وألغاز", en: "Culture & riddles", cats: ["w-riddles", "w-general", "w-art", "w-myths", "w-words"] },
+];
 /** The show round is a round of its own, not a topic in the library. */
 export const SHOW_CATEGORY: Category = { id: "x-show", group: "world", icon: "🎤", ar: "جولة الشو", en: "Show round" };
 /** A mixed round: five questions, each on a different topic. */
