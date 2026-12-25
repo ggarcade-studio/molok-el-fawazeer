@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DIFFICULTY_TEXT, fill, FORMAT_TEXT, MIX_TEXT, questionsLabel, STRINGS, TYPE_TEXT } from "@/lib/strings";
-import { CATEGORIES, FORMATS, MIX_IDS, QTYPES, QUESTION_CHOICES, REACTIONS, TEAMS } from "@/lib/types";
+import { CATEGORIES, FORMATS, MIX_IDS, QTYPES, QUESTION_CHOICES, REACTIONS, TEAMS, TOPIC_GROUPS } from "@/lib/types";
 
 const placeholders = (text: string) => (text.match(/\{\w+\}/g) ?? []).sort();
 
@@ -59,7 +59,9 @@ describe("the game's text", () => {
   it("names every category and team in both languages", () => {
     expect(CATEGORIES.length).toBeGreaterThanOrEqual(18);
     expect(new Set(CATEGORIES.map((c) => c.id)).size).toBe(CATEGORIES.length);
-    for (const item of [...CATEGORIES, ...TEAMS]) {
+    // A topic added to the library must be put in a group, or nobody could pick it.
+    expect(TOPIC_GROUPS.flatMap((g) => g.cats).sort()).toEqual(CATEGORIES.map((c) => c.id).sort());
+    for (const item of [...CATEGORIES, ...TEAMS, ...TOPIC_GROUPS]) {
       expect(item.ar.trim()).toBeTruthy();
       expect(item.en.trim()).toBeTruthy();
     }

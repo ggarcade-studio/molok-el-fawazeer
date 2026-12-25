@@ -599,7 +599,10 @@ describe("the show round", () => {
       expect(a.view.yours.judge).toBeNull();
       expect(b.view.yours.judge).toBeNull();
       expect(judge.view.yours.judge).toEqual({ key: question.a ?? null });
-      if (question.kind === "backwards") expect(JSON.stringify(a.view)).not.toContain((question.a as { en: string }).en);
+      if (question.kind === "backwards") {
+        const { en } = question.a as { en: string };
+        for (const giveaway of [en, en.toLowerCase().replace(/ /g, "-")]) expect(JSON.stringify(a.view)).not.toContain(giveaway);
+      }
       // The judge does not buzz, and nobody types an answer.
       judge.send("buzz");
       expect(judge.view.buzz).toBeNull();

@@ -414,7 +414,7 @@ describe("the show round", () => {
   });
 
   it("makes five prompts: names to read backwards, songs to sing and three things to name", () => {
-    const round = showRound(pool(), prompts, { game: 1, used: new Set(), rand: seeded(4) });
+    const round = showRound(pool(), prompts, { used: new Set(), rand: seeded(4) });
     expect(round).toHaveLength(5);
     expect(round.every((q) => q.type === "say" && q.cat === "x-show")).toBe(true);
     expect(round.map((q) => q.kind).sort()).toEqual(["backwards", "backwards", "song", "song", "three"]);
@@ -430,8 +430,8 @@ describe("the show round", () => {
 
   it("never reuses a name already played, and presents the prompt without its answer", () => {
     const used = new Set<string>();
-    const first = showRound(pool(), prompts, { game: 1, used, rand: seeded(1) });
-    const second = showRound(pool(), prompts, { game: 2, used, rand: seeded(2) });
+    const first = showRound(pool(), prompts, { used, rand: seeded(1) });
+    const second = showRound(pool(), prompts, { used, rand: seeded(2) });
     const names = [...first, ...second].filter((q) => q.kind === "backwards").map((q) => (q.a as Bi).en);
     expect(new Set(names).size).toBe(names.length);
     // Nor a song word or a "name three", while there are others.
@@ -444,7 +444,7 @@ describe("the show round", () => {
   });
 
   it("is judged by the verdict, and scores like any buzz", () => {
-    const s = stage(showRound(pool(), prompts, { game: 1, used: new Set(), rand: seeded(3) })[0]);
+    const s = stage(showRound(pool(), prompts, { used: new Set(), rand: seeded(3) })[0]);
     expect(judge(s, true).correct).toBe(true);
     expect(judge(s, false).correct).toBe(false);
     expect(scoreBuzz({ type: "say", streak: 1 })).toBe(110);

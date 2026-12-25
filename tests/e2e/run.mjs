@@ -737,6 +737,8 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   equal(guest.feed.view.rounds, 8, "forty questions is eight rounds");
   // Narrowing the topics changes how many questions are on offer.
   const everything = await host.locator("p[data-stock]").getAttribute("data-stock");
+  equal(await host.locator("[data-cat]").count(), 0, "the topics start folded into their groups");
+  await host.getByRole("button", { name: "Pick from Food & daily life" }).click();
   await host.locator('[data-cat="a-proverbs"]').click();
   await until(async () => (await host.locator("p[data-stock]").getAttribute("data-stock")) !== everything, "the stock to follow the topics");
   const expected = LIBRARY.filter((q) => q.cat === "a-proverbs").length;
@@ -746,6 +748,50 @@ test("online: the lobby shows everyone, only the host can change settings or rem
   await host.getByRole("button", { name: "Remove Mokhtar" }).click();
   await guest.getByText("You're no longer in this room.").waitFor();
   equal(await lobbyNames(host), ["Hamada"], "the host's list");
+});
+
+test("online: the topics are folded into groups: a tap picks a whole one, its arrow opens it", async () => {
+  const { code, host } = await hostRoom({ viewport: SMALL_PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
+  const cats = () => [...guest.feed.view.settings.cats].sort();
+  const group = (id) => host.locator(`[data-topic-group="${id}"] > div > button`).first();
+  const pressed = async (id, wanted) => until(async () => (await group(id).getAttribute("aria-pressed")) === wanted, `the ${id} group to be ${wanted}`);
+  equal(await host.locator("[data-topic-group]").count(), 6, "groups");
+  assert(await host.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), "the groups should fit a small phone");
+
+  await group("sport").click();
+  await pressed("sport", "true");
+  equal(cats(), ["a-football", "w-football", "w-sport"], "a whole group");
+  await guest.locator("[data-summary]").getByText("Sport", { exact: true }).waitFor();
+  // Letting go of one leaves the group part picked, and says how much of it is.
+  await host.getByRole("button", { name: "Pick from Sport" }).click();
+  await host.locator('[data-cat="w-sport"]').click();
+  await pressed("sport", "mixed");
+  await group("sport").getByText("2 of 3").waitFor();
+  equal(cats(), ["a-football", "w-football"], "part of a group");
+  // Opening another closes the first; what was picked stays.
+  await host.getByRole("button", { name: "Pick from Culture & riddles" }).click();
+  equal(await host.locator('[data-cat^="a-"], [data-cat="w-sport"]').count(), 0, "one group open at a time");
+  await host.locator('[data-cat="w-riddles"]').click();
+  await until(() => cats().length === 3, "a topic from another group");
+  // A tap on a part-picked group picks the rest of it, and another lets it all go.
+  await group("sport").click();
+  await pressed("sport", "true");
+  await group("sport").click();
+  await pressed("sport", "false");
+  equal(cats(), ["w-riddles"], "only the riddles left");
+  // Every group picked is the same as all the topics.
+  for (const [i, id] of ["sport", "screen", "places", "science", "life", "culture"].entries()) {
+    await group(id).click();
+    if (i < 5) await pressed(id, "true");
+  }
+  await until(() => cats().length === 0, "all the topics");
+  equal(await host.getByRole("button", { name: "All", exact: true }).first().getAttribute("aria-pressed"), "true", "All is on");
+  // The Egypt & Arab world and World buttons still cut across the groups.
+  await host.getByRole("button", { name: "Egypt & Arab world" }).click();
+  await until(() => cats().length === 11 && cats().every((id) => id.startsWith("a-")), "the Arab topics");
+  await pressed("sport", "mixed");
+  equal([...host.problems, ...guest.problems], [], "errors on screen");
 });
 
 test("online: a full game between two browsers, with jokers, reactions, a refresh and the invite", async () => {

@@ -72,8 +72,8 @@ export function dealHand(pool: readonly Question[], body: Record<string, unknown
   if (body.show !== false && from + dealt.length >= 10) {
     let prompts: Question[] = [];
     for (let at = (((4 - from) % 5) + 5) % 5; at < dealt.length; at += 5) {
-      // Five prompts at a time, as online; `from + at` keeps their ids apart between parts.
-      if (!prompts.length) prompts = showRound(pool, showPrompts, { game: from + at, used });
+      // Five prompts at a time, as online.
+      if (!prompts.length) prompts = showRound(pool, showPrompts, { used });
       const prompt = prompts.shift();
       if (prompt) dealt.splice(at, 1, prompt);
     }

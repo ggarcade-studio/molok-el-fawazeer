@@ -1,7 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import { fill, MIX_TEXT, questionsLabel, TYPE_TEXT } from "@/lib/strings";
-import { CATEGORIES, categoryOf, helpSets, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, type GameSettings, type QType } from "@/lib/types";
+import { CATEGORIES, categoryOf, helpSets, MIX_IDS, minutesFor, QTYPES, QUESTION_CHOICES, SECOND_CHOICES, TEAM_CHOICES, TOPIC_GROUPS, type GameSettings, type QType, type TopicGroup } from "@/lib/types";
 import { HELP_FACE } from "./HelpBar";
 import { useLang } from "./Providers";
 
@@ -18,12 +19,17 @@ interface Props {
 
 export function SettingsForm({ value, onChange, disabled, local, stock }: Props) {
   const { lang, t, say } = useLang();
+  const [openGroup, setOpenGroup] = useState<string | null>(null);
   const types = local ? QTYPES.filter((type) => type !== "num") : QTYPES;
 
-  const toggleCat = (id: string) => {
-    const cats = value.cats.includes(id) ? value.cats.filter((c) => c !== id) : [...value.cats, id];
-    // Picking every topic is the same as picking none.
-    onChange({ cats: cats.length === CATEGORIES.length ? [] : cats });
+  // Picking every topic is the same as picking none.
+  const pickCats = (cats: string[]) => onChange({ cats: cats.length === CATEGORIES.length ? [] : cats });
+  const toggleCat = (id: string) => pickCats(value.cats.includes(id) ? value.cats.filter((c) => c !== id) : [...value.cats, id]);
+  const pickedIn = (group: TopicGroup) => group.cats.filter((id) => value.cats.includes(id)).length;
+  /** Picks a whole group, or lets go of it when all of it was picked. */
+  const toggleGroup = (group: TopicGroup) => {
+    const others = value.cats.filter((id) => !group.cats.includes(id));
+    pickCats(pickedIn(group) === group.cats.length ? others : [...others, ...group.cats]);
   };
   const toggleType = (type: QType) => {
     const next = value.types.includes(type) ? value.types.filter((x) => x !== type) : [...value.types, type];
@@ -101,15 +107,45 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
             {t.groupWorld}
           </button>
         </div>
-        <div className="flex flex-wrap gap-2">
-          {CATEGORIES.map((cat) => (
-            <button key={cat.id} type="button" className="chip !min-h-9 !px-3 !text-sm" aria-pressed={value.cats.includes(cat.id)} data-cat={cat.id} onClick={() => toggleCat(cat.id)}>
-              <span className="me-1.5" aria-hidden>
-                {cat.icon}
-              </span>
-              {say(cat)}
-            </button>
-          ))}
+        <p className="mb-2 text-sm text-balance molok:font-semibold molok:text-on-table classic:opacity-75">{t.groupHint}</p>
+        <div className="grid gap-2 sm:grid-cols-2">
+          {TOPIC_GROUPS.map((group) => {
+            const picked = pickedIn(group);
+            const open = openGroup === group.id;
+            return (
+              <div key={group.id} className={open ? "sm:col-span-2" : ""} data-topic-group={group.id}>
+                <div className="flex gap-1.5">
+                  <button
+                    type="button"
+                    className="chip min-h-11! min-w-0 flex-1 justify-start! gap-2! text-start"
+                    aria-pressed={picked === 0 ? false : picked === group.cats.length ? true : "mixed"}
+                    onClick={() => toggleGroup(group)}
+                  >
+                    <span aria-hidden>{group.icon}</span>
+                    <span className="min-w-0 flex-1 truncate">{say(group)}</span>
+                    {picked > 0 && picked < group.cats.length && <span className="text-xs font-bold whitespace-nowrap">{fill(t.groupSome, { n: picked, total: group.cats.length })}</span>}
+                  </button>
+                  <button type="button" className="chip min-h-11! w-11 flex-none justify-center! px-0!" aria-expanded={open} aria-label={fill(t.groupOpen, { name: say(group) })} onClick={() => setOpenGroup(open ? null : group.id)}>
+                    <span className={`text-xl leading-none transition-transform ${open ? "rotate-180" : ""}`} aria-hidden>
+                      ▾
+                    </span>
+                  </button>
+                </div>
+                {open && (
+                  <div className="mt-2 mb-1.5 flex flex-wrap gap-2 ps-2">
+                    {group.cats.map((id) => (
+                      <button key={id} type="button" className="chip !min-h-9 !px-3 !text-sm" aria-pressed={value.cats.includes(id)} data-cat={id} onClick={() => toggleCat(id)}>
+                        <span className="me-1.5" aria-hidden>
+                          {categoryOf(id)?.icon}
+                        </span>
+                        {say(categoryOf(id))}
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </fieldset>
 
@@ -215,7 +251,10 @@ function StockLine({ stock, asks }: { stock: { total: number; fresh: number }; a
 export function SettingsSummary({ value, stock }: { value: GameSettings; stock?: { total: number; fresh: number } | null }) {
   const { lang, t, say } = useLang();
   const names = (list: string[]) => (list.length <= 3 ? list.join(lang === "ar" ? "، " : ", ") : null);
-  const topics = value.cats.length === 0 ? `${t.catsTitle}: ${t.allCats}` : (names(value.cats.map((c) => say(categoryOf(c)))) ?? fill(t.summaryTopics, { n: value.cats.length }));
+  // A whole group goes by its own name.
+  const whole = TOPIC_GROUPS.filter((g) => g.cats.every((id) => value.cats.includes(id)));
+  const single = value.cats.filter((id) => !whole.some((g) => g.cats.includes(id)));
+  const topics = value.cats.length === 0 ? `${t.catsTitle}: ${t.allCats}` : (names([...whole.map(say), ...single.map((id) => say(categoryOf(id)))]) ?? fill(t.summaryTopics, { n: value.cats.length }));
   const kinds = value.types.length === 0 ? null : (names(value.types.map((k) => TYPE_TEXT[lang][k].name)) ?? fill(t.summaryTypes, { n: value.types.length }));
   const lines = [
     questionsLabel(value.questions, lang),

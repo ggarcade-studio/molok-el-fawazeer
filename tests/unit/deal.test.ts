@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dealHand } from "@/lib/deal";
 import { library } from "@/lib/server/library";
+import libraryFile from "@/data/library.json";
 import { DEAL_PART, type Question } from "@/lib/types";
 
 // Dealing a one-phone game (src/lib/deal.ts), with the small test library
@@ -19,12 +20,24 @@ describe("dealing a one-phone game", () => {
   it("keeps a show-round turn in every fifth across the parts, and no closest-number question", () => {
     const dealt: Question[] = [];
     for (const n of [12, 13, 10]) {
-      dealt.push(...dealHand(library(), { n, from: dealt.length, used: dealt.filter((q) => q.type !== "say").map((q) => q.id) }, new Map()));
+      dealt.push(...dealHand(library(), { n, from: dealt.length, used: dealt.map((q) => q.id) }, new Map()));
     }
     expect(dealt).toHaveLength(35);
     expect(dealt.map((q, i) => (q.type === "say") === (i % 5 === 4)).every(Boolean)).toBe(true);
     expect(new Set(dealt.map((q) => q.id)).size).toBe(35);
     expect(dealt.some((q) => q.type === "num")).toBe(false);
+  });
+
+  it("never repeats a show-round prompt in a long game, though it is dealt in parts", () => {
+    const real = (libraryFile as unknown as { questions: Question[] }).questions;
+    for (let game = 0; game < 40; game++) {
+      const dealt: Question[] = [];
+      for (const n of [60, 40]) dealt.push(...dealHand(real, { n, from: dealt.length, used: dealt.map((q) => q.id) }, new Map()));
+      const said = dealt.filter((q) => q.type === "say").map((q) => q.big!.en);
+      expect(said).toHaveLength(20);
+      expect(new Set(said).size).toBe(20);
+      expect(new Set(dealt.map((q) => q.id)).size).toBe(100);
+    }
   });
 
   it("deals unseen questions first", () => {
