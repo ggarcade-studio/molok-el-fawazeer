@@ -6,7 +6,8 @@
 
 import { formatNumber } from "@/lib/engine";
 import { fill } from "@/lib/strings";
-import { categoryOf, isHalfTime, type RoomView } from "@/lib/types";
+import { FOOL_POINTS, TRUTH_POINTS } from "@/lib/bluff";
+import { BLUFF_CATEGORY, categoryOf, isHalfTime, type RoomView } from "@/lib/types";
 import type { Stamp } from "./Board";
 import type { Guess, Pick } from "./Dock";
 import { Check, Close } from "./Icons";
@@ -37,6 +38,7 @@ export function stampFor(view: RoomView): Stamp | null {
   if (me.correct === true) return q.type === "num" ? "closest" : "right";
   if (me.correct === false) {
     if (q.type === "num") return "far";
+    if (q.type === "bluff") return "fooled";
     if (q.type === "order" && me.delta > 0) return "almost";
     return "wrong";
   }
@@ -175,6 +177,12 @@ export function Interlude({ view, offset, big }: { view: RoomView; offset: numbe
         {category?.icon}
       </p>
       <h2 className={`display ${title}`}>{say(category)}</h2>
+      {view.cat === BLUFF_CATEGORY.id && (
+        <div className={`max-w-[36ch] text-balance font-bold molok:text-ink ${big ? "text-2xl" : "text-base"}`} data-bluff-rules>
+          <p>{t.bluffRule1}</p>
+          <p className="mt-1">{fill(t.bluffRule2, { truth: TRUTH_POINTS, fool: FOOL_POINTS })}</p>
+        </div>
+      )}
     </section>
   );
 }

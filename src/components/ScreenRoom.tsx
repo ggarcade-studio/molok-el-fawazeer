@@ -10,6 +10,7 @@ import { drop } from "@/lib/http";
 import { readStored, writeStored } from "@/lib/storage";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
 import { MAX_PLAYERS, type RoomView } from "@/lib/types";
+import { BluffVote } from "./Bluff";
 import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, useStandings } from "./GameParts";
@@ -111,10 +112,11 @@ export function ScreenRoom({ code }: { code: string }) {
 }
 
 function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; code: string }) {
-  const { lang, t } = useLang();
+  const { lang, t, ql } = useLang();
   const { players, teams } = useStandings(view);
   const q = view.q;
   const asking = view.phase === "question" && q !== null;
+  const writing = view.phase === "write" && q !== null;
   const revealed = view.phase === "reveal" && q !== null;
 
   if (view.phase === "lobby") {
@@ -186,13 +188,18 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
     <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_22rem]">
       <div className="flex min-h-0 flex-col gap-3">
         <div className="min-h-0 flex-1">
-          {q && (asking || revealed) ? (
-            <Board key={q.key} q={q} sol={view.sol} clock={asking ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null} reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null} banner={banner} big />
+          {q && (asking || writing || revealed) ? (
+            <Board key={q.key} q={q} sol={view.sol} clock={asking || writing ? { deadline: view.deadline - offset, span: view.span, frozen: Boolean(view.buzz) } : null} reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null} banner={banner} answerBelow={view.bluff?.lang === ql} big />
           ) : (
             <Interlude view={view} offset={offset} big />
           )}
         </div>
-        {q && (asking || revealed) && (q.options || q.type === "tf" || revealed) && (
+        {q?.type === "bluff" && (asking || revealed) && (
+          <div className="mx-auto w-full max-w-4xl">
+            <BluffVote key={q.key} view={view} footer={<NextIn at={view.nextAt - offset} held={view.hold} />} />
+          </div>
+        )}
+        {q && q.type !== "bluff" && (asking || revealed) && (q.options || q.type === "tf" || revealed) && (
           <div className="mx-auto w-full max-w-4xl">
             <Dock
               key={q.key}
@@ -207,9 +214,9 @@ function ScreenBody({ view, offset, code }: { view: RoomView; offset: number; co
             />
           </div>
         )}
-        {asking && q?.mode === "all" && (
+        {(asking || writing) && q?.mode === "all" && (
           <p className="text-center font-bold molok:text-on-table classic:opacity-80" role="status">
-            {fill(t.answeredCount, { n: view.players.filter((p) => p.answered).length, total: view.players.filter((p) => p.online).length })}
+            {fill(writing ? t.bluffWrote : t.answeredCount, { n: view.players.filter((p) => p.answered).length, total: view.players.filter((p) => p.online).length })}
           </p>
         )}
       </div>

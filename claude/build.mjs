@@ -78,7 +78,6 @@ console.log(`photos: ${packed.length} packed, ${missing} missing`);
 const swap = new Map(
   [
     ["lib/server/crews.ts", "server/crews.ts"],
-    ["lib/server/flags.ts", "server/flags.ts"],
     ["lib/server/images.ts", "server/images.ts"],
     ["lib/server/library.ts", "server/library.ts"],
     ["lib/server/stats.ts", "server/stats.ts"],

@@ -1,5 +1,5 @@
 // What the game remembers between nights, in D1 (tables in cloudflare/migrations/):
-// the questions each crew has seen, reported questions, and how each question
+// the questions each crew has seen and the ones it reported, and how each question
 // has been answered. The same jobs as src/lib/server/crews.ts, flags.ts and
 // stats.ts on the Node server, and the question library as library.ts gives it.
 //
@@ -9,10 +9,14 @@
 // to D1 in one batch afterwards (flush).
 
 import libraryFile from "../../src/data/library.json";
+import { isCrewId, newCrewId } from "../../src/lib/crew-id";
+import { withoutFlagged } from "../../src/lib/engine";
 import type { CrewInfo, Difficulty, Question } from "../../src/lib/types";
 
-export const DEFAULT_CREW = "main";
-const MAX_CREWS = 30;
+/** Named crews the database holds at most, so a script cannot fill it by making them. */
+const MAX_CREWS = 20_000;
+/** Crews this isolate keeps in memory; the one used longest ago makes room, and is read again next time. */
+const MAX_LOADED = 60;
 /** Answers a question needs before its difficulty follows the table (as src/lib/server/stats.ts). */
 const MIN_ANSWERS = 12;
 
@@ -31,17 +35,16 @@ function metered<T extends D1Result | D1Result[]>(result: T): T {
   return result;
 }
 
-export const validCrewId = (id: unknown): id is string => typeof id === "string" && /^[a-z0-9]{1,24}$/.test(id);
 export const isQuestion = (id: unknown): id is string => typeof id === "string" && KNOWN.has(id);
 
-// ---- the library: every question, less the reported ones, at the difficulty each has earned ----
+// ---- the library: every question, less those taken out of play, at the difficulty each has earned ----
 
 let flagged = new Set<string>();
 let earned = new Map<string, Difficulty>();
 let libraryLoadedAt = 0;
 let playable: Question[] | null = null;
 
-/** Reads the reported questions and the earned difficulties again, if this isolate's copy is older than maxAgeMs. */
+/** Reads the questions taken out of play and the earned difficulties again, if this isolate's copy is older than maxAgeMs. */
 export async function loadLibrary(db: D1Database, maxAgeMs: number): Promise<void> {
   if (libraryLoadedAt && Date.now() - libraryLoadedAt < maxAgeMs) return;
   const [flags, moved] = metered(await db.batch<Record<string, unknown>>([
@@ -64,47 +67,63 @@ export function library(): Question[] {
 
 // ---- crews ----
 
-/** What each crew has seen, as far as this isolate knows: crew → (question → when). */
-const seenCache = new Map<string, { seen: Map<string, number>; at: number }>();
-
-/** Reads what a crew has seen, if this isolate's copy is older than maxAgeMs. One row read per question seen. */
-export async function loadSeen(db: D1Database, crew: string, maxAgeMs: number): Promise<Map<string, number>> {
-  const hit = seenCache.get(crew);
-  if (hit && Date.now() - hit.at < maxAgeMs) return hit.seen;
-  const { results } = metered(await db.prepare("SELECT question, at FROM seen WHERE crew = ?").bind(crew).all<{ question: string; at: number }>());
-  const seen = new Map(results.map((row) => [row.question, Number(row.at)]));
-  seenCache.set(crew, { seen, at: Date.now() });
-  return seen;
+interface Crew {
+  /** Question → when this crew was asked it. */
+  seen: Map<string, number>;
+  /** Question → when this crew reported it. */
+  flagged: Map<string, number>;
+  at: number;
 }
 
-/** What a crew has seen; loadSeen must have run first. */
-export function seenBy(crew: string): Map<string, number> {
-  let hit = seenCache.get(crew);
-  if (!hit) {
-    hit = { seen: new Map(), at: 0 };
-    seenCache.set(crew, hit);
+/** What this isolate knows of each crew, the one used last at the end. */
+const crewCache = new Map<string, Crew>();
+
+function keep(id: string, crew: Crew): Crew {
+  crewCache.delete(id);
+  crewCache.set(id, crew);
+  if (crewCache.size > MAX_LOADED) crewCache.delete(crewCache.keys().next().value!);
+  return crew;
+}
+
+/** Reads what a crew has seen and reported, if this isolate's copy is older than maxAgeMs. One row read per question. */
+export async function loadCrew(db: D1Database, id: string, maxAgeMs: number): Promise<Crew> {
+  const hit = crewCache.get(id);
+  // (One made by a write alone, at 0, has only what was written.)
+  if (hit?.at && Date.now() - hit.at < maxAgeMs) return keep(id, hit);
+  type Row = { question: string; at: number };
+  const asked = db.prepare("SELECT question, at FROM seen WHERE crew = ?").bind(id);
+  const reported = db.prepare("SELECT question, at FROM crew_flags WHERE crew = ?").bind(id);
+  let rows: Row[][];
+  try {
+    rows = metered(await db.batch<Row>([asked, reported])).map((one) => one.results);
+  } catch (err) {
+    // A database that has not had migration 0002 yet: the game goes on, without what crews reported.
+    if (!String(err).includes("crew_flags")) throw err;
+    console.error("no crew_flags table: apply the D1 migrations");
+    rows = [metered(await asked.all<Row>()).results, []];
   }
-  return hit.seen;
+  const [seen, flagged] = rows.map((list) => new Map(list.map((row) => [row.question, Number(row.at)])));
+  return keep(id, { seen, flagged, at: Date.now() });
 }
 
-/** The crew with this id, or the default crew when it is unknown (as getCrew on the Node server). */
-export async function resolveCrew(db: D1Database, id: unknown): Promise<string> {
-  if (!validCrewId(id) || id === DEFAULT_CREW) return DEFAULT_CREW;
-  const { results } = metered(await db.prepare("SELECT id FROM crews WHERE id = ?").bind(id).all<{ id: string }>());
-  return results[0]?.id ?? DEFAULT_CREW;
-}
+/** What this isolate knows of a crew; loadCrew must have run first. */
+const crewOf = (id: string): Crew => crewCache.get(id) ?? keep(id, { seen: new Map(), flagged: new Map(), at: 0 });
+
+export const seenBy = (crew: string) => crewOf(crew).seen;
+
+/** The questions a crew may be asked: those in play, less the ones it reported. */
+export const libraryFor = (crew: string): Question[] => withoutFlagged(library(), crewOf(crew).flagged);
 
 /**
- * Every crew, the default first. How many questions a crew has seen is only
- * counted for `counted` (the one the home page has chosen), the only count it
- * shows; counting every crew would read every row of `seen`.
+ * The crews a phone has the codes of. How many questions a crew has seen is only
+ * counted for `counted` (the one the page has chosen), the only count it shows;
+ * counting the others would read every row they have in `seen`.
  */
-export async function listCrews(db: D1Database, counted: string): Promise<CrewInfo[]> {
-  const { results } = metered(await db.prepare("SELECT id, name FROM crews").all<{ id: string; name: string }>());
-  const crews = [{ id: DEFAULT_CREW, name: "" }, ...results.filter((c) => c.id !== DEFAULT_CREW)];
-  return crews
-    .sort((a, b) => Number(b.id === DEFAULT_CREW) - Number(a.id === DEFAULT_CREW) || a.id.localeCompare(b.id))
-    .map((c) => ({ id: c.id, name: c.name, seen: c.id === counted ? seenBy(c.id).size : 0 }));
+export async function crewsWith(db: D1Database, ids: string[], counted: string): Promise<CrewInfo[]> {
+  if (!ids.length) return [];
+  const { results } = metered(await db.prepare(`SELECT id, name FROM crews WHERE id IN (${ids.map(() => "?").join(", ")})`).bind(...ids).all<{ id: string; name: string }>());
+  const names = new Map(results.map((row) => [row.id, row.name]));
+  return ids.map((id) => ({ id, name: names.get(id) ?? "", seen: id === counted ? seenBy(id).size : 0 }));
 }
 
 export async function addCrew(db: D1Database, rawName: unknown): Promise<CrewInfo | null> {
@@ -112,18 +131,17 @@ export async function addCrew(db: D1Database, rawName: unknown): Promise<CrewInf
   const name = rawName.replace(/\s+/g, " ").trim().slice(0, 24);
   if (!name) return null;
   const { results } = metered(await db.prepare("SELECT COUNT(*) AS n FROM crews").all<{ n: number }>());
-  if ((results[0]?.n ?? 0) + 1 >= MAX_CREWS) return null; // the default crew counts too
-  const id = Array.from(crypto.getRandomValues(new Uint8Array(5)), (b) => b.toString(16).padStart(2, "0")).join("");
+  if ((results[0]?.n ?? 0) >= MAX_CREWS) return null;
+  const id = newCrewId();
   metered(await db.prepare("INSERT INTO crews (id, name, created_at) VALUES (?, ?, ?)").bind(id, name, Date.now()).run());
   return { id, name, seen: 0 };
 }
 
-/** Forgets everything a crew has seen. One row written per question it had seen. */
+/** Forgets everything a crew has seen (but not the questions it reported). One row written per question it had seen. */
 export async function resetCrew(db: D1Database, id: unknown): Promise<boolean> {
-  if (!validCrewId(id)) return false;
-  if (id !== DEFAULT_CREW && (await resolveCrew(db, id)) !== id) return false;
+  if (!isCrewId(id)) return false;
   metered(await db.prepare("DELETE FROM seen WHERE crew = ?").bind(id).run());
-  seenCache.set(id, { seen: new Map(), at: Date.now() });
+  crewCache.delete(id);
   return true;
 }
 
@@ -140,10 +158,11 @@ export function markSeen(db: D1Database, crew: string, ids: string[]) {
   }
 }
 
-export function flagQuestion(db: D1Database, id: string) {
-  flagged.add(id);
-  playable = null;
-  queued.push(db.prepare("INSERT INTO flagged (question, at) VALUES (?, ?) ON CONFLICT (question) DO NOTHING").bind(id, Date.now()));
+/** A crew reported a question: it is not asked it again. */
+export function flagQuestion(db: D1Database, crew: string, id: string) {
+  const now = Date.now();
+  crewOf(crew).flagged.set(id, now);
+  queued.push(db.prepare("INSERT INTO crew_flags (crew, question, at) VALUES (?, ?, ?) ON CONFLICT (crew, question) DO NOTHING").bind(crew, id, now));
 }
 
 /** Counts answers to one question; `pick` is the chosen option's English text, for options. */
@@ -177,5 +196,7 @@ export async function flush(db: D1Database): Promise<void> {
     metered(await db.batch(batch));
   } catch (err) {
     console.error(`could not save to D1: ${err instanceof Error ? err.message : String(err)}`);
+    // A batch is all or nothing: one write that cannot be made must not take the others with it.
+    if (batch.length > 1) for (const one of batch) await one.run().then(metered, () => {});
   }
 }

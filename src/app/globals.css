@@ -244,6 +244,62 @@
   }
 }
 
+/* The bluff round: up to eleven answers to vote on, and at the reveal who made
+   each one up. Outside the layers, so it goes over both looks' own answers. */
+.bluff-dock {
+  max-height: 58dvh;
+  overflow-y: auto;
+  /* Room for the faces that sit on the top edge of an answer. */
+  padding-top: 0.6rem;
+  justify-content: safe center;
+}
+.opts > .bluff-opt {
+  flex-direction: column;
+  gap: 0;
+  min-height: 3.3rem;
+  animation: none;
+}
+.bluff-opt small {
+  max-width: 100%;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+/* The faces of those who picked it, clear of the words. */
+.opts > .bluff-opt[data-picked="true"] {
+  padding-top: 0.6rem;
+}
+.bluff-opt .opt-picks {
+  top: -0.6rem;
+}
+/* The verdict beside the topic, where the clock was: the card is short here and the question stays readable. */
+.stamp.stamp-corner {
+  top: 0.45rem;
+  left: auto;
+  inset-inline-end: 0.7rem;
+  translate: 0 0;
+  padding: 0 0.7rem 0.1rem;
+  border-width: 0.2rem;
+  font-size: clamp(1.5rem, 6vmin, 2.6rem);
+}
+.opts[data-many="true"] {
+  gap: 0.5rem 0.45rem;
+}
+.opts[data-many="true"] > .bluff-opt {
+  min-height: 2.55rem;
+  padding: 0.15rem 0.4rem;
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+.opts[data-many="true"] > .bluff-opt.opt-long {
+  font-size: 0.78rem;
+}
+/* While the on-screen keyboard is up there is only room for the question and the box. */
+[data-typing="true"] .dock {
+  min-height: 0;
+}
+
 /* ===================== Classic ===================== */
 
 @layer base {

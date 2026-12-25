@@ -8,11 +8,13 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { drop } from "@/lib/http";
+import { useAboveKeyboard } from "@/lib/keyboard";
 import { play } from "@/lib/sound";
 import { readStored, writeStored } from "@/lib/storage";
 import { forgetRoom } from "@/lib/recap";
 import { fill, FORMAT_TEXT } from "@/lib/strings";
 import { categoryOf, MAX_PLAYERS, type Answer, type GameSettings, type RoomView } from "@/lib/types";
+import { BluffVote, fooledBy, LieBox } from "./Bluff";
 import { Board } from "./Board";
 import { Dock } from "./Dock";
 import { guessesOf, Interlude, picksOf, PlayerStrip, stampFor, useStandings } from "./GameParts";
@@ -41,7 +43,7 @@ function readSeat(code: string): Seat | null {
 }
 
 export function OnlineRoom({ code }: { code: string }) {
-  const { lang, t } = useLang();
+  const { lang, t, ql } = useLang();
   const router = useRouter();
   const [status, setStatus] = useState<Status>("checking");
   const [seat, setSeat] = useState<Seat | null>(null);
@@ -63,6 +65,12 @@ export function OnlineRoom({ code }: { code: string }) {
   });
 
   useWakeLock(status === "live");
+
+  // A bluff round is played in the language most of the room reads, so the room is told what this phone shows.
+  const told = view?.yours.lang;
+  useEffect(() => {
+    if (told && told !== ql) void send("lang", { lang: ql });
+  }, [told, ql, send]);
 
   // The home page offers a way back into this room for as long as you have a seat in it.
   useEffect(() => {
@@ -378,7 +386,7 @@ function Finale({ view, send, leave }: { view: RoomView; send: Send; leave: () =
 // ---------- a game in play ----------
 
 function Game({ view, setView, offset, code, send, leave }: { view: RoomView; setView: (next: RoomView) => void; offset: number; code: string; send: Send; leave: () => void }) {
-  const { lang, t, say } = useLang();
+  const { lang, t, say, ql } = useLang();
   const [armed, setArmed] = useState<string | null>(null); // the question the joker is switched on for
   const [menu, setMenu] = useState(false);
   const [reported, setReported] = useState<string | null>(null); // the question the host has reported
@@ -387,9 +395,11 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   const me = view.players.find((p) => p.id === view.you);
   const isHost = view.you === view.hostId;
   const asking = view.phase === "question" && q !== null;
+  const writing = view.phase === "write" && q !== null;
   const revealed = view.phase === "reveal" && q !== null;
   const present = view.players.filter((p) => p.online).length;
   const answered = view.players.filter((p) => p.answered).length;
+  const area = useAboveKeyboard(writing);
   const jokerOn = Boolean(q) && armed === q?.key;
   const last = view.round === view.rounds - 1 && view.qIndex === view.perRound - 1;
 
@@ -446,7 +456,11 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
 
   // A tie-break is for the tied players only; the rest of the table watches.
   const watching = Boolean(view.tiebreak && !view.tiebreak.includes(view.you));
-  if (q && asking && watching) {
+  if (writing) {
+    dock = <LieBox key={q.key} view={view} send={send} />;
+  } else if (q?.type === "bluff" && (asking || revealed)) {
+    dock = <BluffVote key={q.key} view={view} onAnswer={answer} footer={pauseRow} />;
+  } else if (q && asking && watching) {
     dock = (
       <div className="dock">
         <p className="dock-note" role="status">
@@ -550,7 +564,18 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         <span className={me.delta > 0 ? "pill cash molok:!text-lg classic:text-mint" : me.delta < 0 ? "pill red molok:!text-lg classic:text-tomato" : "molok:text-table-muted classic:opacity-70"} dir="ltr">
           {me.delta > 0 ? `+${me.delta}` : me.delta < 0 ? me.delta : me.correct === null && q?.mode === "all" ? t.noAnswer : ""}
         </span>
-        {me.streak > 1 && <span className="ms-3 font-sans text-base font-semibold molok:text-table-muted classic:opacity-80">{fill(t.inARow, { n: me.streak })}</span>}
+        {me.streak > 1 && q?.type !== "bluff" && <span className="ms-3 font-sans text-base font-semibold molok:text-table-muted classic:opacity-80">{fill(t.inARow, { n: me.streak })}</span>}
+        {fooledBy(view) > 0 && (
+          <span className="ms-3 font-sans text-base font-bold molok:text-gold classic:text-mango" data-fooled={fooledBy(view)}>
+            🤥 {fill(t.bluffFooled, { n: fooledBy(view) })}
+          </span>
+        )}
+      </p>
+    );
+  } else if (asking && q?.type === "bluff") {
+    status = view.yours.answer !== null && (
+      <p className="min-w-0 text-sm font-semibold" role="status">
+        {t.waitingOthers} <span className="molok:text-table-muted classic:opacity-70">{fill(t.answeredCount, { n: answered, total: present })}</span>
       </p>
     );
   } else if (asking && q) {
@@ -635,12 +660,16 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
   } else if (revealed && q?.mode === "buzz") {
     const winner = view.players.find((p) => p.correct === true);
     cardBanner = winner ? `👑 ${winner.name}` : t.nobody;
-  } else if (asking && q?.mode === "all" && view.format === "buzz") {
+  } else if (asking && q?.mode === "all" && q.type !== "bluff" && view.format === "buzz") {
     cardBanner = t.everyone;
   }
 
   return (
-    <main className="mx-auto flex h-dvh w-full max-w-3xl flex-col gap-2 p-2 sm:p-3">
+    <main
+      className="mx-auto flex h-dvh w-full max-w-3xl flex-col gap-2 p-2 sm:p-3"
+      data-typing={area !== null}
+      style={area ? { height: area.height, translate: `0 ${area.top}px` } : undefined}
+    >
       <header className="flex items-center justify-between gap-2">
         <button type="button" className="icon-btn text-xl" aria-label={t.leave} onClick={leave}>
           <Close />
@@ -689,18 +718,19 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
         </div>
       )}
 
-      <PlayerStrip view={view} />
+      {!area && <PlayerStrip view={view} />}
 
       <div className="min-h-0 flex-1">
-        {q && (asking || revealed) ? (
+        {q && (asking || writing || revealed) ? (
           <Board
             key={q.key}
             q={q}
             sol={view.sol}
-            clock={asking ? { deadline: Math.max(view.deadline, view.yours.extraUntil) - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
+            clock={asking || writing ? { deadline: Math.max(view.deadline, view.yours.extraUntil) - offset, span: view.span, frozen: Boolean(view.buzz) } : null}
             reading={asking && view.reading ? { from: view.reading.from - offset, until: view.reading.until - offset } : null}
             stamp={stampFor(view)}
             banner={cardBanner}
+            answerBelow={view.bluff?.lang === ql}
           />
         ) : (
           <Interlude view={view} offset={offset} />
@@ -708,10 +738,12 @@ function Game({ view, setView, offset, code, send, leave }: { view: RoomView; se
       </div>
 
       <footer className="flex flex-col gap-1 pb-1.5">
-        <div className="flex min-h-11 items-center justify-between gap-3">
-          <div className="min-w-0">{status}</div>
-          <ReactionButton send={send} />
-        </div>
+        {!area && (
+          <div className="flex min-h-11 items-center justify-between gap-3">
+            <div className="min-w-0">{status}</div>
+            <ReactionButton send={send} />
+          </div>
+        )}
         {dock}
       </footer>
     </main>

@@ -43,13 +43,13 @@ const OTHERS = { workerRequests: 4_760, objectRequests: 6_959, rowsRead: 7_400, 
  * The day, a planning assumption for a busy party night, as for ملوك التريند:
  * 20 online rooms of 6 phones (14 where everyone answers, 6 on the buzzer),
  * each playing 2 games of 20 questions with the default twists (category pick,
- * secret bet, show round); 3 reactions a round; every phone opens the site and
+ * secret bet, show round, bluff round); 3 reactions a round; every phone opens the site and
  * the room link once and one phone refreshes once a game; 60 games on one phone
  * of 20 questions each. Phones ping every 30 s.
  */
 const DAY = { rooms: 20, buzzerRooms: 6, phones: 6, games: 2, questions: 20, reactionsPerRound: 3, refreshesPerGame: 1, onePhoneGames: 60, onePhoneQuestions: 20 };
 /** Real game timings for the duration estimate: seconds a question takes to answer on average, and the waits the host does not skip. */
-const REAL = { answerS: 12, pickS: 6, wagerS: 8, introS: 3.5, revealS: 7, scoresS: 7, onePhoneTurnS: 25 };
+const REAL = { lieS: 25, voteS: 15, bluffRevealS: 12, answerS: 12, pickS: 6, wagerS: 8, introS: 3.5, revealS: 7, scoresS: 7, onePhoneTurnS: 25 };
 /** A Durable Object stays in memory, and is billed, until 10 s after its last event; it is billed for 128 MB. */
 const IDLE_TAIL_S = 10;
 const GB = 128 / 1024;
@@ -93,8 +93,11 @@ function autoplay(phone) {
     const me = s.players.find((p) => p.id === s.you);
     if (s.phase === "pick" && s.pick?.by === s.you) once(`pick:${s.pick.until}`, () => phone.send({ type: "pick", cat: pick(s.pick.choices) }));
     else if (s.phase === "wager" && s.yours.bet === null) once(`wager:${s.deadline}`, () => phone.send({ type: "bet", amount: Math.random() < 0.5 ? s.yours.maxBet : 0 }));
+    else if (s.phase === "write" && s.yours.lie === null) once(`lie:${q.key}`, () => phone.send({ type: "lie", text: `كدبة ${phone.name.replace(/\D/g, "")}` }));
     else if (s.phase === "question" && q) {
-      if (q.type === "say") {
+      if (q.type === "bluff") {
+        if (s.yours.answer === null) once(`vote:${q.key}`, () => phone.send({ type: "answer", answer: pick(q.options.map((_, i) => i).filter((i) => i !== s.yours.own)) }));
+      } else if (q.type === "say") {
         if (s.judge === s.you && s.buzz) once(`rule:${q.key}:${s.buzz.by}`, () => phone.send({ type: "rule", verdict: Math.random() < 0.7 }));
         else if (s.judge !== s.you && !s.buzz && !me?.out) once(`buzz:${q.key}:${q.gone.length}:${s.players.filter((p) => p.out).length}`, () => setTimeout(() => phone.send({ type: "buzz" }), readingLeft(s)));
       } else if (q.mode === "buzz") {
@@ -200,7 +203,7 @@ async function playOnePhone() {
       photos++;
       await http(base, "GET", q.img);
     }
-    if (q.type !== "say") await http(base, "POST", "/api/seen", { crew: "main", ids: [q.id], results: [{ id: q.id, correct: Math.random() < 0.5 }] });
+    if (q.type !== "say") await http(base, "POST", "/api/seen", { crew: "c0ffee0001", ids: [q.id], results: [{ id: q.id, correct: Math.random() < 0.5 }] });
   }
   return { photos, questions: json.questions.length };
 }
@@ -214,7 +217,9 @@ async function playOnePhone() {
  */
 function durationEstimate(onePhone) {
   const rounds = DAY.questions / 5;
-  const gameS = rounds * REAL.introS + DAY.questions * (REAL.answerS + REAL.revealS) + (rounds - 1) * (REAL.scoresS + REAL.pickS) + REAL.wagerS + IDLE_TAIL_S;
+  // One round is a bluff round: three questions, each written, voted on and read out.
+  const bluffS = 3 * (REAL.lieS + REAL.voteS + REAL.bluffRevealS);
+  const gameS = rounds * REAL.introS + (DAY.questions - 5) * (REAL.answerS + REAL.revealS) + bluffS + (rounds - 1) * (REAL.scoresS + REAL.pickS) + REAL.wagerS + IDLE_TAIL_S;
   const rooms = DAY.rooms * (DAY.games * gameS + QUIET_MINUTES_PER_ROOM * IDLE_TAIL_S);
   const deals = onePhone.games * IDLE_TAIL_S + onePhone.photos * IDLE_TAIL_S;
   return { gameS, gbS: Math.ceil((rooms + deals) * GB), roomsGbS: Math.ceil(rooms * GB), dealsGbS: Math.ceil(deals * GB) };

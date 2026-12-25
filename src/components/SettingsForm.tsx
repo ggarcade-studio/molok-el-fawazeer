@@ -41,6 +41,7 @@ export function SettingsForm({ value, onChange, disabled, local, stock }: Props)
     { key: "wager", name: t.twistWager, hint: t.twistWagerHint },
     { key: "show", name: t.twistShow, hint: t.twistShowHint },
     { key: "mixed", name: t.twistMixed, hint: t.twistMixedHint },
+    { key: "bluff", name: t.twistBluff, hint: t.twistBluffHint },
   ] as const;
   // The help tools, each with the face it has on its button in the game.
   const helps = [
@@ -230,6 +231,7 @@ export function SettingsSummary({ value, stock }: { value: GameSettings; stock?:
     [value.wager, t.twistWager],
     [value.show, t.twistShow],
     [value.mixed, t.twistMixed],
+    [value.bluff, t.twistBluff],
   ] as const;
   const helps = [
     [value.joker, HELP_FACE.double, t.twistJoker, t.twistJokerHint],

@@ -17,7 +17,7 @@ const PHONE = { width: 390, height: 844 };
 const DESKTOP = { width: 1280, height: 800 };
 const { questions } = JSON.parse(readFileSync(path.join(HERE, "dist", "library.json"), "utf8"));
 const byId = new Map(questions.map((q) => [q.id, q]));
-const PLAIN = { speed: false, joker: false, pick: false, wager: false, fifty: false, show: false, questions: 10, seconds: 30 };
+const PLAIN = { speed: false, joker: false, pick: false, wager: false, fifty: false, show: false, bluff: false, questions: 10, seconds: 30 };
 
 const tests = [];
 const test = (name, fn) => tests.push({ name, fn });
@@ -161,7 +161,7 @@ test("a room: the host opens it, a friend joins by link, and each sees their own
   assert(scores.find((p) => p.name === "Hamada").score > 0 && scores.find((p) => p.name === "Mokhtar").score === 0, "scores as the friend sees them");
   assert(await fits(guest), "the reveal fits the friend's phone");
   // The crew's memory is in the shared documents, so the next game anywhere skips this question.
-  await until(async () => (await dump())["crews/main"]?.seen?.[q.id], "the question to be remembered for the crew");
+  await until(async () => Object.entries(await dump()).some(([doc, data]) => doc.startsWith("crews/") && data?.seen?.[q.id]), "the question to be remembered for the crew");
   equal(host.problems, [], "errors on the host's screen");
   equal(guest.problems, [], "errors on the friend's screen");
 });

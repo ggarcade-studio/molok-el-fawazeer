@@ -25,7 +25,9 @@ function soundsFor(prev: RoomView | null, next: RoomView) {
   const me = next.players.find((p) => p.id === next.you);
   if (prev.phase !== next.phase) {
     if (next.phase === "intro") play("round");
-    else if (next.phase === "pick" || next.phase === "wager") play("ask");
+    else if (next.phase === "pick" || next.phase === "wager" || next.phase === "write") play("ask");
+    // A bluff question's answers are on the table.
+    else if (next.phase === "question" && prev.phase === "write") play("reveal");
     else if (next.phase === "done") play("win");
     else if (next.phase === "reveal") {
       // Your own verdict on your phone; a drum roll on the big screen.

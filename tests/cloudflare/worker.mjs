@@ -60,7 +60,7 @@ const newRoom = async (format = "all") => (await http(base, "POST", "/api/rooms"
 const timing = (code, values) => http(base, "POST", `/api/test/rooms/${code}/timing?${new URLSearchParams(values)}`);
 const peek = async (code) => (await http(base, "GET", `/api/test/rooms/${code}/peek`)).json;
 // Twists off, a short game: plain scores are easier to check.
-const PLAIN = { speed: false, joker: false, pick: false, wager: false, fifty: false, show: false, questions: 10, seconds: 30 };
+const PLAIN = { speed: false, joker: false, pick: false, wager: false, fifty: false, show: false, bluff: false, questions: 10, seconds: 30 };
 
 /** The right answer to the question on the table, from the room's own memory (a test-only route). */
 async function truth(code) {
@@ -140,8 +140,10 @@ check(
   async () => {
     const health = (await http(base, "GET", "/api/health")).json;
     assert(health.ok && health.questions > 2000, `health ${JSON.stringify(health)}`);
-    const crews = (await http(base, "GET", "/api/crews?crew=main&types=mc")).json;
-    equal(crews.crews[0].id, "main", "the default crew comes first");
+    // A made-up crew: the answer is about it alone, and nothing is saved by asking.
+    const crews = (await http(base, "GET", "/api/crews?crew=c0ffee0001&types=mc")).json;
+    equal(crews.crews.map((c) => c.id), ["c0ffee0001"], "no other crew is listed");
+    equal((await http(base, "GET", "/api/crews")).json.crews.length, 1, "nor when none is named");
     assert(crews.stock.total > 0 && crews.stock.fresh <= crews.stock.total, `stock ${JSON.stringify(crews.stock)}`);
     // Codes are never made with I or O, so OOOO never exists.
     equal(await http(base, "GET", "/api/rooms/OOOO").then((r) => [r.status, r.json]), [404, { error: "not-found" }], "an unknown room");
@@ -441,16 +443,16 @@ check("local: what the game learns is kept in D1: seen questions, answers, repor
   const already = tallyOf();
   host.send({ type: "answer", answer: await truth(crewRoom) });
   await host.stateWhen((s) => s.phase === "reveal");
-  const before = (await http(base, "GET", "/api/health")).json.questions;
   host.send({ type: "flag" });
-  await until(async () => d1(`SELECT question FROM flagged WHERE question = '${question.id}'`).length === 1, "the reported question in D1");
+  await until(async () => d1(`SELECT crew FROM crew_flags WHERE question = '${question.id}'`).length === 1, "the reported question in D1");
+  equal(d1(`SELECT crew FROM crew_flags WHERE question = '${question.id}'`)[0].crew, made.id, "reported by this crew alone");
   await host.close();
   equal(d1(`SELECT question FROM seen WHERE crew = '${made.id}'`).map((r) => r.question), [question.id], "seen by the crew");
   const tally = tallyOf();
   equal({ n: tally.n - already.n, r: tally.r - already.r }, { n: 1, r: 1 }, "the answer counted");
   assert(d1(`SELECT n FROM picks WHERE question = '${question.id}'`).length >= 1, "the option picked");
-  // A fresh isolate would read the reported question at once; this one within its 10-minute refresh. The room that reported it already left it out.
-  assert((await http(base, "GET", "/api/health")).json.questions <= before, "the library did not grow");
+  equal((await http(base, "GET", "/api/health")).json.questions, LIBRARY.length, "the question is still in play for everyone else");
+  equal((await http(base, "GET", `/api/crews?crew=${made.id}`)).json.total, LIBRARY.length - 1, "and gone for the crew that reported it");
 
   // A one-phone game's report, and a crew starting over.
   const other = LIBRARY.find((q) => q.type === "tf" && q.id !== question.id);

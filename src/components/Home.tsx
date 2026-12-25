@@ -182,6 +182,7 @@ export function Home() {
             <li>{t.how2}</li>
             <li>{t.how3}</li>
             <li>{t.how4}</li>
+            <li>{t.how5}</li>
           </ul>
         </div>
         <SiteQr />

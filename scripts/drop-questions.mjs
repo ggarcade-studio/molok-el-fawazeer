@@ -2,25 +2,36 @@
 // wrong, ambiguous or dated.
 //
 //   node scripts/drop-questions.mjs a-film-1-014 a-music-1-029
-//   node scripts/drop-questions.mjs --flagged      everything players reported in a game
+//   node scripts/drop-questions.mjs --flagged      everything reported on this computer's server
 //
-// Players report a question with the flag button at the reveal; those ids are
-// kept in data/flagged.json and are not asked again. Run with --flagged to take
-// them out of the packs for good, then `npm run questions:verify` and
-// `npm run questions:build`.
+// Players report a question with the flag button at the reveal; it is kept with
+// their crew (data/crews/) and that crew is not asked it again. Look at what was
+// reported before running this with --flagged, which takes all of it out of the
+// packs for everyone, along with data/flagged.json; then `npm run questions:verify`
+// and `npm run questions:build`.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { readPacks, ROOT } from "./lib/schema.mjs";
 
 const args = process.argv.slice(2);
 const ids = new Set(args.filter((a) => !a.startsWith("--")));
 if (args.includes("--flagged")) {
+  const read = (file) => {
+    try {
+      return JSON.parse(readFileSync(path.join(ROOT, "data", file), "utf8"));
+    } catch {
+      return {};
+    }
+  };
+  let crews = [];
   try {
-    for (const id of Object.keys(JSON.parse(readFileSync(path.join(ROOT, "data", "flagged.json"), "utf8")))) ids.add(id);
+    crews = readdirSync(path.join(ROOT, "data", "crews")).filter((f) => f.endsWith(".json"));
   } catch {
-    console.log("Nothing has been reported yet (no data/flagged.json).");
+    // no crew has played here
   }
+  for (const flagged of [read("flagged.json"), ...crews.map((f) => read(path.join("crews", f)).flagged ?? {})]) for (const id of Object.keys(flagged)) ids.add(id);
+  if (!ids.size) console.log("Nothing has been reported yet.");
 }
 if (!ids.size) {
   console.error("Usage: node scripts/drop-questions.mjs <question id> [...]   or   --flagged");

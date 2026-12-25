@@ -211,8 +211,13 @@ export function secondsFor(type: QType, base: number): number {
   if (type === "num") return base + 5;
   if (type === "order") return base + 10;
   if (type === "who") return Math.max(6, Math.round(base * 0.4));
+  // The vote of a bluff question: up to eleven answers to read.
+  if (type === "bluff") return base + 5;
   return base;
 }
+
+/** How long everyone has to make an answer up in a bluff round: typing takes longer than tapping. */
+export const lieSecondsFor = (base: number) => base * 2;
 
 export const streakBonus = (streakBefore: number) => Math.min(50, 10 * Math.max(0, streakBefore));
 
@@ -287,7 +292,7 @@ export const maxBet = (score: number) => Math.max(100, Math.floor(score / 20) * 
 // ---------- choosing what to ask ----------
 
 // How often each way of asking comes up, when all are allowed.
-const TYPE_WEIGHT: Record<QType, number> = { mc: 3, pic: 2.2, tf: 1.4, fill: 1.4, odd: 1.3, who: 1.2, num: 1.1, order: 1.1, emoji: 1, say: 0 };
+const TYPE_WEIGHT: Record<QType, number> = { mc: 3, pic: 2.2, tf: 1.4, fill: 1.4, odd: 1.3, who: 1.2, num: 1.1, order: 1.1, emoji: 1, say: 0, bluff: 0 };
 /** Types that suit a bet on the last question: one clear pick, no partial credit. */
 const WAGER_TYPES: QType[] = ["mc", "pic", "fill", "odd", "emoji", "tf"];
 
@@ -445,13 +450,29 @@ export function offerCategories(
  * Which rounds of a game are special (counted from 0). The show round comes
  * halfway through a game of four rounds or more, and a long game has one for
  * every six rounds, evenly spread. A mixed round comes two rounds before each,
- * in games of six rounds or more.
+ * in games of six rounds or more, and a bluff round two rounds after, or as near
+ * to that as there is room: never the last round, which has the bet.
  */
-export function specialRounds(rounds: number): { show: number[]; mixed: number[] } {
-  if (rounds < 4) return { show: [], mixed: [] };
+export function specialRounds(rounds: number): { show: number[]; mixed: number[]; bluff: number[] } {
+  if (rounds < 4) return { show: [], mixed: [], bluff: [] };
   const count = Math.max(1, Math.floor(rounds / 6));
   const show = Array.from({ length: count }, (_, i) => Math.floor((rounds * (i + 1)) / (count + 1)));
-  return { show, mixed: rounds >= 6 ? show.map((round) => round - 2) : [] };
+  const mixed = rounds >= 6 ? show.map((round) => round - 2) : [];
+  const free = (round: number) => round < rounds - 1 && !show.includes(round) && !mixed.includes(round);
+  const bluff = show.map((round) => [round + 2, round + 1, round - 1].find(free)).filter((round) => round !== undefined);
+  return { show, mixed, bluff };
+}
+
+const trimmed = new WeakMap<object, { pool: readonly Question[]; size: number; left: Question[] }>();
+
+/** A library less the questions one crew has reported. The same array comes back until either changes, so what is worked out from it can be kept. */
+export function withoutFlagged(pool: Question[], flagged: Map<string, number>): Question[] {
+  if (!flagged.size) return pool;
+  const hit = trimmed.get(flagged);
+  if (hit && hit.pool === pool && hit.size === flagged.size) return hit.left;
+  const left = pool.filter((q) => !flagged.has(q.id));
+  trimmed.set(flagged, { pool, size: flagged.size, left });
+  return left;
 }
 
 /** How many questions fit the settings, and how many of those are still unseen. */
