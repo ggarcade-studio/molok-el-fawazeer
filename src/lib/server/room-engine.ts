@@ -748,7 +748,7 @@ function openBluffRound(room: Room): boolean {
 
 /** A round said out loud: for each prompt one player judges (see judgeFor) and everyone else buzzes. */
 function openShowRound(room: Room): boolean {
-  const prompts = showRound(library(room), showPrompts, { game: room.game, used: room.used });
+  const prompts = showRound(library(room), showPrompts, { used: room.used });
   if (prompts.length < 3) return false;
   room.pick = null;
   room.roundQs = prompts;

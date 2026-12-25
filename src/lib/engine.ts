@@ -524,7 +524,7 @@ const READABLE_EN = /^[A-Za-z ]{3,14}$/;
  * (well-known names from the library's picture questions, so the answer is
  * certain), songs to sing with a given word, and three things to name.
  */
-export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { game: number; used: Set<string>; rand?: Rand }): Question[] {
+export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { used: Set<string>; rand?: Rand }): Question[] {
   const rand = o.rand ?? Math.random;
   const names = shuffled(
     pool.filter((q) => q.type === "pic" && q.d === 1 && ["flag", "footballer", "singer", "actor", "city"].includes(q.kind ?? "") && READABLE_AR.test((q.a as Bi).ar) && READABLE_EN.test((q.a as Bi).en)),
@@ -532,6 +532,9 @@ export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { 
   );
   // A long game has several of these rounds: a word already sung does not come back.
   const idOf = (kind: string, prompt: Bi) => `show-${kind}-${prompt.en.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+  // A backwards name goes by a number made from the question it came from, so a phone
+  // that is dealt a game in parts can say it had it; the question's own id would give the name away.
+  const backwardsId = (from: Question) => `show-backwards-${[...from.id].reduce((sum, c) => (Math.imul(sum, 31) + c.charCodeAt(0)) >>> 0, 7).toString(36)}`;
   const unused = (kind: string, list: Bi[]) => {
     const left = list.filter((prompt) => !o.used.has(idOf(kind, prompt)));
     return shuffled(left.length ? left : list, rand);
@@ -540,14 +543,14 @@ export function showRound(pool: readonly Question[], prompts: ShowPrompts, o: { 
   const threes = unused("three", prompts.three);
   const order = shuffled([...SHOW_PLAN], rand);
   const out: Question[] = [];
-  order.forEach((kind, i) => {
-    const id = `show-${o.game}-${i}-${kind}`;
+  order.forEach((kind) => {
     if (kind === "backwards") {
-      const name = names.find((q) => !o.used.has(q.id));
+      const name = names.find((q) => !o.used.has(q.id) && !o.used.has(backwardsId(q)));
       if (!name) return;
       o.used.add(name.id);
+      o.used.add(backwardsId(name));
       const real = name.a as Bi;
-      out.push({ id, cat: "x-show", d: 1, type: "say", kind, q: { ar: "الاسم ده مكتوب بالعكس. هو مين؟", en: "This name is written backwards. What is it?" }, big: { ar: backwards(real.ar), en: backwards(real.en.toLowerCase()) }, a: real, src: name.src });
+      out.push({ id: backwardsId(name), cat: "x-show", d: 1, type: "say", kind, q: { ar: "الاسم ده مكتوب بالعكس. هو مين؟", en: "This name is written backwards. What is it?" }, big: { ar: backwards(real.ar), en: backwards(real.en.toLowerCase()) }, a: real, src: name.src });
     } else {
       const list = kind === "song" ? songs : threes;
       const prompt = list.shift();
