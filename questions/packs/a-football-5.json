@@ -1,0 +1,2271 @@
+{
+ "pack": "a-football-5",
+ "questions": [
+  {
+   "id": "a-football-5-001",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2006؟",
+    "en": "Who won the 2006 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2006 Africa Cup of Nations",
+     "ev": [
+      "Egypt",
+      "2006",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-003",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2010؟",
+    "en": "Who won the 2010 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2010 Africa Cup of Nations",
+     "ev": [
+      "Egypt",
+      "2010",
+      "africano",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-004",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 1998؟",
+    "en": "Who won the 1998 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1998 African Cup of Nations",
+     "ev": [
+      "Egypt",
+      "1998",
+      "african",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-005",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2019؟",
+    "en": "Who won the 2019 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    },
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2019 Africa Cup of Nations",
+     "ev": [
+      "Algeria",
+      "2019",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-006",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2021؟",
+    "en": "Who won the 2021 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "السنغال",
+    "en": "Senegal"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2021 Africa Cup of Nations",
+     "ev": [
+      "Senegal",
+      "2021",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-007",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2023؟",
+    "en": "Who won the 2023 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "كوت ديفوار",
+    "en": "Ivory Coast"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2023 Africa Cup of Nations",
+     "ev": [
+      "Ivory Coast",
+      "2023",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-008",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2012؟",
+    "en": "Who won the 2012 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "زامبيا",
+    "en": "Zambia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2012 Africa Cup of Nations",
+     "ev": [
+      "Zambia",
+      "2012",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-009",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2013؟",
+    "en": "Who won the 2013 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2013 Africa Cup of Nations",
+     "ev": [
+      "Nigeria",
+      "2013",
+      "african",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-010",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2017؟",
+    "en": "Who won the 2017 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "الكاميرون",
+    "en": "Cameroon"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2017 Africa Cup of Nations",
+     "ev": [
+      "Cameroon",
+      "2017",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-011",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 2004؟",
+    "en": "Who won the 2004 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2004 African Cup of Nations",
+     "ev": [
+      "Tunisia",
+      "2004",
+      "africa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-012",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 1986؟",
+    "en": "Who won the 1986 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1986 African Cup of Nations",
+     "ev": [
+      "Egypt",
+      "1986",
+      "african",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-013",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 1996؟",
+    "en": "Who won the 1996 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1996 African Cup of Nations",
+     "ev": [
+      "South Africa",
+      "1996",
+      "cup",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-014",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "afcon-winner",
+   "q": {
+    "ar": "مين كسب كاس الأمم الأفريقية 1976؟",
+    "en": "Who won the 1976 Africa Cup of Nations?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1976 African Cup of Nations",
+     "ev": [
+      "Morocco",
+      "1976",
+      "african",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-016",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «أسود الأطلس»؟",
+    "en": "Which national team is nicknamed \"The Atlas Lions\"?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Morocco national football team",
+     "ev": [
+      "Morocco",
+      "atlas",
+      "lions",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-017",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «نسور قرطاج»؟",
+    "en": "Which national team is nicknamed \"The Eagles of Carthage\"?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tunisia national football team",
+     "ev": [
+      "Tunisia",
+      "eagles",
+      "carthage",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-018",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «محاربو الصحراء (تعالب الصحرا)»؟",
+    "en": "Which national team is nicknamed \"The Desert Foxes\"?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Algeria national football team",
+     "ev": [
+      "Algeria",
+      "desert",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-023",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «أسود الرافدين»؟",
+    "en": "Which national team is nicknamed \"The Lions of Mesopotamia\"?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iraq national football team",
+     "ev": [
+      "Iraq",
+      "lions",
+      "mesopotamia",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-025",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «العنابي»؟",
+    "en": "Which national team is nicknamed \"The Maroons (Al-Annabi)\"?"
+   },
+   "a": {
+    "ar": "قطر",
+    "en": "Qatar"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qatar national football team",
+     "ev": [
+      "Qatar",
+      "maroons",
+      "national",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-026",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «صقور الجديان»؟",
+    "en": "Which national team is nicknamed \"The Falcons of Jediane\"?"
+   },
+   "a": {
+    "ar": "السودان",
+    "en": "Sudan"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sudan national football team",
+     "ev": [
+      "Sudan",
+      "falcons",
+      "jediane",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-027",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-team-nickname",
+   "q": {
+    "ar": "مين المنتخب اللي لقبه «تشيبولوبولو (الرصاصات النحاس)»؟",
+    "en": "Which national team is nicknamed \"Chipolopolo (the Copper Bullets)\"?"
+   },
+   "a": {
+    "ar": "زامبيا",
+    "en": "Zambia"
+   },
+   "x": [
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zambia national football team",
+     "ev": [
+      "Zambia",
+      "chipolopolo",
+      "copper",
+      "bullets"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-028",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي الإسماعيلي من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Ismaily from?"
+   },
+   "a": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "x": [
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "السويس",
+     "en": "Suez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ismaily SC",
+     "ev": [
+      "Ismailia",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-029",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي المصري من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Al Masry from?"
+   },
+   "a": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "x": [
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    },
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "دمنهور",
+     "en": "Damanhour"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Masry SC",
+     "ev": [
+      "Port Said",
+      "masry",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-030",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي الاتحاد السكندري من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Al Ittihad from?"
+   },
+   "a": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "x": [
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ittihad Alexandria Club",
+     "ev": [
+      "Alexandria",
+      "ittihad",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-031",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي سموحة من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Smouha from?"
+   },
+   "a": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "x": [
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    },
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    },
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Smouha SC",
+     "ev": [
+      "Alexandria",
+      "smouha",
+      "governorate",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-032",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي المقاولون العرب من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Al Mokawloon Al Arab from?"
+   },
+   "a": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "x": [
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    },
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "بورسعيد",
+     "en": "Port Said"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Mokawloon Al Arab SC",
+     "ev": [
+      "Cairo",
+      "mokawloon",
+      "arab",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-033",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي بتروجيت من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Petrojet from?"
+   },
+   "a": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    },
+    {
+     "ar": "المحلة الكبرى",
+     "en": "El Mahalla El Kubra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Petrojet SC",
+     "ev": [
+      "Suez",
+      "petrojet",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-034",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي الأوليمبي من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club El Olympi from?"
+   },
+   "a": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "x": [
+    {
+     "ar": "المحلة الكبرى",
+     "en": "El Mahalla El Kubra"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "أسيوط",
+     "en": "Asyut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Olympic Club (Egypt)",
+     "ev": [
+      "Alexandria",
+      "olympic",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-035",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "egypt-club-city",
+   "q": {
+    "ar": "نادي حرس الحدود من أنهي مدينة أو محافظة؟",
+    "en": "Which city or governorate is the club Haras El Hodoud from?"
+   },
+   "a": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "x": [
+    {
+     "ar": "المحلة الكبرى",
+     "en": "El Mahalla El Kubra"
+    },
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    },
+    {
+     "ar": "السويس",
+     "en": "Suez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Haras El Hodoud SC",
+     "ev": [
+      "Alexandria",
+      "haras",
+      "hodoud",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-036",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي بيراميدز من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Pyramids FC from?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyramids FC",
+     "ev": [
+      "Egypt",
+      "arab",
+      "pyramids",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-037",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الاتحاد (جدة) من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Al-Ittihad (Jeddah) from?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Ittihad Club (Jeddah)",
+     "ev": [
+      "Saudi Arabia",
+      "ittihad",
+      "jeddah",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-039",
+   "cat": "a-football",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي العين من الإمارات.",
+    "en": "The club Al Ain is from the United Arab Emirates."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ain FC",
+     "ev": [
+      "United Arab Emirates",
+      "ain",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-041",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي النادي الأفريقي من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Club Africain from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Club Africain",
+     "ev": [
+      "Tunisia",
+      "arabia",
+      "club",
+      "africain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-042",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الصفاقسي من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club CS Sfaxien from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "CS Sfaxien",
+     "ev": [
+      "Tunisia",
+      "arab",
+      "sfaxien",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-043",
+   "cat": "a-football",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي نهضة بركان من العراق.",
+    "en": "The club RS Berkane is from Iraq."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي نهضة بركان من المغرب.",
+    "en": "The club RS Berkane is from Morocco."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "RS Berkane",
+     "ev": [
+      "Morocco",
+      "berkane",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-045",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي اتحاد العاصمة من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club USM Alger from?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "USM Alger",
+     "ev": [
+      "Algeria",
+      "arab",
+      "usma",
+      "clubs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-046",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي وفاق سطيف من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club ES Sétif from?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ES Sétif",
+     "ev": [
+      "Algeria",
+      "arab",
+      "setif",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-047",
+   "cat": "a-football",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الهلال (أم درمان) من السودان.",
+    "en": "The club Al-Hilal (Omdurman) is from Sudan."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Hilal Club (Omdurman)",
+     "ev": [
+      "Sudan",
+      "hilal",
+      "omdurma",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-049",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الوحدات من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Al-Wehdat from?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Wehdat SC",
+     "ev": [
+      "Jordan",
+      "arab",
+      "wehdat",
+      "clubs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-050",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الفيصلي (عمان) من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Al-Faisaly (Amman) from?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Faisaly SC",
+     "ev": [
+      "Jordan",
+      "arabia",
+      "faisaly",
+      "amman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-051",
+   "cat": "a-football",
+   "d": 2,
+   "type": "tf",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي القوة الجوية من الأردن.",
+    "en": "The club Al-Quwa Al-Jawiya is from Jordan."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي القوة الجوية من العراق.",
+    "en": "The club Al-Quwa Al-Jawiya is from Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Quwa Al-Jawiya",
+     "ev": [
+      "Iraq",
+      "quwa",
+      "jawiya",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-053",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي النجمة من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Nejmeh from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nejmeh SC",
+     "ev": [
+      "Lebanon",
+      "arab",
+      "nejmeh",
+      "clubs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-054",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الكرامة من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Al-Karamah from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Karamah SC",
+     "ev": [
+      "Syria",
+      "arab",
+      "karama",
+      "clubs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-055",
+   "cat": "a-football",
+   "d": 3,
+   "type": "tf",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي أهلي طرابلس من ليبيا.",
+    "en": "The club Al-Ahli Tripoli is from Libya."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ahli SC (Tripoli)",
+     "ev": [
+      "Libya",
+      "ahli",
+      "tripoli",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-056",
+   "cat": "a-football",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-club-place",
+   "q": {
+    "ar": "نادي الدحيل من أنهي بلد عربي؟",
+    "en": "Which Arab country is the club Al-Duhail from?"
+   },
+   "a": {
+    "ar": "قطر",
+    "en": "Qatar"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Duhail SC",
+     "ev": [
+      "Qatar",
+      "duhail",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-057",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "تريزيجيه لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Trézéguet play for?"
+   },
+   "a": {
+    "ar": "أستون فيلا",
+    "en": "Aston Villa"
+   },
+   "x": [
+    {
+     "ar": "إشبيلية",
+     "en": "Sevilla"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "نانت",
+     "en": "Nantes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trézéguet (Egyptian footballer)",
+     "ev": [
+      "Aston Villa",
+      "trezeguet",
+      "club",
+      "player"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-058",
+   "cat": "a-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "محمد النني لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Mohamed Elneny play for?"
+   },
+   "a": {
+    "ar": "أرسنال",
+    "en": "Arsenal"
+   },
+   "x": [
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    },
+    {
+     "ar": "وست بروميتش ألبيون",
+     "en": "West Bromwich Albion"
+    },
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mohamed Elneny",
+     "ev": [
+      "Arsenal",
+      "elneny",
+      "club",
+      "player"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-060",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "أحمد المحمدي لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Ahmed Elmohamady play for?"
+   },
+   "a": {
+    "ar": "هال سيتي",
+    "en": "Hull City"
+   },
+   "x": [
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "أستون فيلا",
+     "en": "Aston Villa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmed Elmohamady",
+     "ev": [
+      "Hull City",
+      "ahmed",
+      "elmohamady",
+      "playing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-061",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "ميدو لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Mido play for?"
+   },
+   "a": {
+    "ar": "أياكس",
+    "en": "Ajax"
+   },
+   "x": [
+    {
+     "ar": "أستون فيلا",
+     "en": "Aston Villa"
+    },
+    {
+     "ar": "آينتراخت فرانكفورت",
+     "en": "Eintracht Frankfurt"
+    },
+    {
+     "ar": "بورتو",
+     "en": "Porto"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mido (footballer)",
+     "ev": [
+      "Ajax",
+      "mido",
+      "club",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-065",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "هاني رمزي لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Hany Ramzy play for?"
+   },
+   "a": {
+    "ar": "فيردر بريمن",
+    "en": "Werder Bremen"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "نانت",
+     "en": "Nantes"
+    },
+    {
+     "ar": "أرسنال",
+     "en": "Arsenal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hany Ramzy",
+     "ev": [
+      "Werder Bremen",
+      "ramzy",
+      "club",
+      "player"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-067",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "نصير مزراوي لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Noussair Mazraoui play for?"
+   },
+   "a": {
+    "ar": "بايرن ميونخ",
+    "en": "Bayern Munich"
+   },
+   "x": [
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "إشبيلية",
+     "en": "Sevilla"
+    },
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Noussair Mazraoui",
+     "ev": [
+      "Bayern Munich",
+      "mazraoui",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-068",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "مهدي بنعطية لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Medhi Benatia play for?"
+   },
+   "a": {
+    "ar": "يوفنتوس",
+    "en": "Juventus"
+   },
+   "x": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "أرسنال",
+     "en": "Arsenal"
+    },
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Medhi Benatia",
+     "ev": [
+      "Juventus",
+      "european",
+      "benatia",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-069",
+   "cat": "a-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-abroad",
+   "q": {
+    "ar": "ياسين بونو لعب لأنهي نادي أوروبي؟",
+    "en": "Which European club did Yassine Bounou play for?"
+   },
+   "a": {
+    "ar": "إشبيلية",
+    "en": "Sevilla"
+   },
+   "x": [
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yassine Bounou",
+     "ev": [
+      "Sevilla",
+      "yassine",
+      "bounou",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-071",
+   "cat": "a-football",
+   "d": 2,
+   "type": "order",
+   "set": "arab-football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس الأهلي",
+     "en": "Al Ahly is founded",
+     "v": "1907"
+    },
+    {
+     "ar": "مصر في أول كاس عالم ليها",
+     "en": "Egypt's first World Cup",
+     "v": "1934"
+    },
+    {
+     "ar": "السعودية في أول كاس عالم ليها",
+     "en": "Saudi Arabia's first World Cup",
+     "v": "1994"
+    },
+    {
+     "ar": "المغرب في نص نهائي كاس العالم",
+     "en": "Morocco in a World Cup semi-final",
+     "v": "2022"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al Ahly SC",
+     "ev": [
+      "1907",
+      "ahly",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1934 FIFA World Cup",
+     "ev": [
+      "1934",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1994 FIFA World Cup",
+     "ev": [
+      "1994",
+      "saudi",
+      "arabia",
+      "cup"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2022 FIFA World Cup",
+     "ev": [
+      "2022",
+      "morocco",
+      "cup",
+      "fifa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-072",
+   "cat": "a-football",
+   "d": 1,
+   "type": "order",
+   "set": "arab-football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس الزمالك",
+     "en": "Zamalek is founded",
+     "v": "1911"
+    },
+    {
+     "ar": "مصر في كاس العالم بإيطاليا",
+     "en": "Egypt at the World Cup in Italy",
+     "v": "1990"
+    },
+    {
+     "ar": "مصر تكسب أفريقيا في القاهرة",
+     "en": "Egypt win Africa in Cairo",
+     "v": "2006"
+    },
+    {
+     "ar": "مصر في كاس العالم بروسيا",
+     "en": "Egypt at the World Cup in Russia",
+     "v": "2018"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zamalek SC",
+     "ev": [
+      "1911",
+      "zamalek",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1990 FIFA World Cup",
+     "ev": [
+      "1990",
+      "cup",
+      "italy",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2006 Africa Cup of Nations",
+     "ev": [
+      "2006",
+      "egypt",
+      "africa",
+      "cairo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2018 FIFA World Cup",
+     "ev": [
+      "2018",
+      "cup",
+      "russia",
+      "fifa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-football-5-073",
+   "cat": "a-football",
+   "d": 2,
+   "type": "order",
+   "set": "arab-football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس نادي الإسماعيلي",
+     "en": "Ismaily is founded",
+     "v": "1921"
+    },
+    {
+     "ar": "أول كاس أمم أفريقية",
+     "en": "the first Africa Cup of Nations",
+     "v": "1957"
+    },
+    {
+     "ar": "الجزائر تهزم ألمانيا في المونديال",
+     "en": "Algeria beat Germany at the World Cup",
+     "v": "1982"
+    },
+    {
+     "ar": "العراق يكسب كاس آسيا",
+     "en": "Iraq win the Asian Cup",
+     "v": "2007"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ismaily SC",
+     "ev": [
+      "1921",
+      "ismailia",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1957 African Cup of Nations",
+     "ev": [
+      "1957",
+      "africa",
+      "cup",
+      "nations"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1982 FIFA World Cup",
+     "ev": [
+      "1982",
+      "germany",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2007 AFC Asian Cup",
+     "ev": [
+      "2007",
+      "iraq",
+      "cup",
+      "afc"
+     ]
+    }
+   ]
+  }
+ ]
+}

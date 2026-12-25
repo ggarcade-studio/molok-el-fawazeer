@@ -8,7 +8,7 @@
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { CATEGORIES, hashQuestion, headline, LIBRARY_FILE, loose, readChecked, readPacks, validateQuestion } from "./lib/schema.mjs";
+import { askedKey, CATEGORIES, hashQuestion, LIBRARY_FILE, readChecked, readPacks, validateQuestion } from "./lib/schema.mjs";
 
 const packs = readPacks();
 // Where each photo can start zoomed in (scripts/photo-spots.mjs).
@@ -36,7 +36,7 @@ for (const pack of packs) {
       left.unchecked++;
       continue;
     }
-    const key = loose(headline(q)) + (q.type === "pic" ? q.img : q.type === "emoji" ? q.emoji : "");
+    const key = askedKey(q);
     if (ids.has(q.id) || asked.has(key)) {
       left.repeated++;
       continue;

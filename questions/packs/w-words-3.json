@@ -1,0 +1,2570 @@
+{
+ "pack": "w-words-3",
+ "questions": [
+  {
+   "id": "w-words-3-001",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «algebra» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"algebra\" goes back to which language?"
+   },
+   "a": {
+    "ar": "العربي",
+    "en": "Arabic"
+   },
+   "x": [
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Algebra",
+     "ev": [
+      "Arabic",
+      "word",
+      "algebra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-004",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «ballet» من أنهي لغة؟",
+    "en": "In which language did the word \"ballet\" begin?"
+   },
+   "a": {
+    "ar": "الفرنساوي",
+    "en": "French"
+   },
+   "x": [
+    {
+     "ar": "العربي",
+     "en": "Arabic"
+    },
+    {
+     "ar": "الألماني",
+     "en": "German"
+    },
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ballet",
+     "ev": [
+      "French",
+      "language",
+      "word",
+      "ballets"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-005",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «pasta» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"pasta\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الإيطالي",
+    "en": "Italian"
+   },
+   "x": [
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "لغة جزر بولينيزيا",
+     "en": "Polynesian languages"
+    },
+    {
+     "ar": "الإسباني",
+     "en": "Spanish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pasta",
+     "ev": [
+      "Italian",
+      "english",
+      "word",
+      "pasta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-006",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «algorithm» من أنهي لغة؟",
+    "en": "In which language did the word \"algorithm\" begin?"
+   },
+   "a": {
+    "ar": "العربي",
+    "en": "Arabic"
+   },
+   "x": [
+    {
+     "ar": "الإيطالي",
+     "en": "Italian"
+    },
+    {
+     "ar": "الإسباني",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الأفريكانية",
+     "en": "Afrikaans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Algorithm",
+     "ev": [
+      "Arabic",
+      "algoritmi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-007",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «safari» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"safari\" goes back to which language?"
+   },
+   "a": {
+    "ar": "العربي",
+    "en": "Arabic"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "لغة الأزتك (الناواتل)",
+     "en": "Nahuatl"
+    },
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Safari",
+     "ev": [
+      "Arabic",
+      "word",
+      "safari",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-008",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «coffee» من أنهي لغة؟",
+    "en": "In which language did the word \"coffee\" begin?"
+   },
+   "a": {
+    "ar": "العربي",
+    "en": "Arabic"
+   },
+   "x": [
+    {
+     "ar": "الألماني",
+     "en": "German"
+    },
+    {
+     "ar": "النرويجي",
+     "en": "Norwegian"
+    },
+    {
+     "ar": "المجري",
+     "en": "Hungarian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coffee",
+     "ev": [
+      "Arabic",
+      "language",
+      "word",
+      "coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-009",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «sofa» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"sofa\" goes back to which language?"
+   },
+   "a": {
+    "ar": "العربي",
+    "en": "Arabic"
+   },
+   "x": [
+    {
+     "ar": "البرتغالي",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Couch",
+     "ev": [
+      "Arabic",
+      "english",
+      "word",
+      "sofa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-010",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «origami» من أنهي لغة؟",
+    "en": "In which language did the word \"origami\" begin?"
+   },
+   "a": {
+    "ar": "الياباني",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "العربي",
+     "en": "Arabic"
+    },
+    {
+     "ar": "الفرنساوي",
+     "en": "French"
+    },
+    {
+     "ar": "الألماني",
+     "en": "German"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Origami",
+     "ev": [
+      "Japanese",
+      "word",
+      "origami"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-014",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «graffiti» من أنهي لغة؟",
+    "en": "In which language did the word \"graffiti\" begin?"
+   },
+   "a": {
+    "ar": "الإيطالي",
+    "en": "Italian"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "الأفريكانية",
+     "en": "Afrikaans"
+    },
+    {
+     "ar": "لغة الأزتك (الناواتل)",
+     "en": "Nahuatl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Graffiti",
+     "ev": [
+      "Italian",
+      "word",
+      "graffiti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-015",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «déjà vu» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"déjà vu\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الفرنساوي",
+    "en": "French"
+   },
+   "x": [
+    {
+     "ar": "العربي",
+     "en": "Arabic"
+    },
+    {
+     "ar": "الألماني",
+     "en": "German"
+    },
+    {
+     "ar": "الإيطالي",
+     "en": "Italian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Déjà vu",
+     "ev": [
+      "French",
+      "deja"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-019",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «orangutan» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"orangutan\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الملايو",
+    "en": "Malay"
+   },
+   "x": [
+    {
+     "ar": "البرتغالي",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "لغة الأزتك (الناواتل)",
+     "en": "Nahuatl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orangutan",
+     "ev": [
+      "Malay",
+      "english",
+      "word",
+      "orangutan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-020",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «wiki» من أنهي لغة؟",
+    "en": "In which language did the word \"wiki\" begin?"
+   },
+   "a": {
+    "ar": "لغة هاواي",
+    "en": "Hawaiian"
+   },
+   "x": [
+    {
+     "ar": "الفارسي",
+     "en": "Persian"
+    },
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wiki",
+     "ev": [
+      "Hawaiian",
+      "language",
+      "word",
+      "wiki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-021",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «avatar» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"avatar\" goes back to which language?"
+   },
+   "a": {
+    "ar": "السنسكريتي",
+    "en": "Sanskrit"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "لغة هاواي",
+     "en": "Hawaiian"
+    },
+    {
+     "ar": "لغة الأزتك (الناواتل)",
+     "en": "Nahuatl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avatar",
+     "ev": [
+      "Sanskrit",
+      "word",
+      "avatar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-022",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «avocado» من أنهي لغة؟",
+    "en": "In which language did the word \"avocado\" begin?"
+   },
+   "a": {
+    "ar": "لغة الأزتك (الناواتل)",
+    "en": "Nahuatl"
+   },
+   "x": [
+    {
+     "ar": "الأفريكانية",
+     "en": "Afrikaans"
+    },
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avocado",
+     "ev": [
+      "Nahuatl",
+      "language",
+      "word",
+      "avocado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-024",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «tattoo» من أنهي لغة؟",
+    "en": "In which language did the word \"tattoo\" begin?"
+   },
+   "a": {
+    "ar": "لغة جزر بولينيزيا",
+    "en": "Polynesian languages"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "لغة الأزتك (الناواتل)",
+     "en": "Nahuatl"
+    },
+    {
+     "ar": "الإيطالي",
+     "en": "Italian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tattoo",
+     "ev": [
+      "Polynesian languages",
+      "word",
+      "tattooing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-026",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «bazaar» من أنهي لغة؟",
+    "en": "In which language did the word \"bazaar\" begin?"
+   },
+   "a": {
+    "ar": "الفارسي",
+    "en": "Persian"
+   },
+   "x": [
+    {
+     "ar": "لغة هاواي",
+     "en": "Hawaiian"
+    },
+    {
+     "ar": "البرتغالي",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "النرويجي",
+     "en": "Norwegian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bazaar",
+     "ev": [
+      "Persian",
+      "language",
+      "word",
+      "bazaar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-028",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «caravan» من أنهي لغة؟",
+    "en": "In which language did the word \"caravan\" begin?"
+   },
+   "a": {
+    "ar": "الفارسي",
+    "en": "Persian"
+   },
+   "x": [
+    {
+     "ar": "الأفريكانية",
+     "en": "Afrikaans"
+    },
+    {
+     "ar": "الفنلندي",
+     "en": "Finnish"
+    },
+    {
+     "ar": "العربي",
+     "en": "Arabic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caravan (travellers)",
+     "ev": [
+      "Persian",
+      "language",
+      "caravan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-029",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «sauna» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"sauna\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الفنلندي",
+    "en": "Finnish"
+   },
+   "x": [
+    {
+     "ar": "البرتغالي",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "الأفريكانية",
+     "en": "Afrikaans"
+    },
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sauna",
+     "ev": [
+      "Finnish",
+      "word",
+      "sauna",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-030",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «fjord» من أنهي لغة؟",
+    "en": "In which language did the word \"fjord\" begin?"
+   },
+   "a": {
+    "ar": "النرويجي",
+    "en": "Norwegian"
+   },
+   "x": [
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fjord",
+     "ev": [
+      "Norwegian",
+      "language",
+      "word",
+      "fjords"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-031",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «aardvark» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"aardvark\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الأفريكانية",
+    "en": "Afrikaans"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "لغة جزر بولينيزيا",
+     "en": "Polynesian languages"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aardvark",
+     "ev": [
+      "Afrikaans",
+      "aardvark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-032",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «curry» من أنهي لغة؟",
+    "en": "In which language did the word \"curry\" begin?"
+   },
+   "a": {
+    "ar": "التاميل",
+    "en": "Tamil"
+   },
+   "x": [
+    {
+     "ar": "النرويجي",
+     "en": "Norwegian"
+    },
+    {
+     "ar": "المجري",
+     "en": "Hungarian"
+    },
+    {
+     "ar": "لغة هاواي",
+     "en": "Hawaiian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Curry",
+     "ev": [
+      "Tamil",
+      "languages",
+      "word",
+      "curry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-033",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «doppelgänger» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"doppelgänger\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الألماني",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "لغة هاواي",
+     "en": "Hawaiian"
+    },
+    {
+     "ar": "التركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "الفنلندي",
+     "en": "Finnish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doppelgänger",
+     "ev": [
+      "German",
+      "english",
+      "word",
+      "doppelganger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-034",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «goulash» من أنهي لغة؟",
+    "en": "In which language did the word \"goulash\" begin?"
+   },
+   "a": {
+    "ar": "المجري",
+    "en": "Hungarian"
+   },
+   "x": [
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goulash",
+     "ev": [
+      "Hungarian",
+      "language",
+      "word",
+      "goulash"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-035",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «kayak» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"kayak\" goes back to which language?"
+   },
+   "a": {
+    "ar": "لغة الإنويت",
+    "en": "Inuit"
+   },
+   "x": [
+    {
+     "ar": "الفنلندي",
+     "en": "Finnish"
+    },
+    {
+     "ar": "الفارسي",
+     "en": "Persian"
+    },
+    {
+     "ar": "السنسكريتي",
+     "en": "Sanskrit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kayak",
+     "ev": [
+      "Inuit",
+      "kayak",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-036",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «guerrilla» من أنهي لغة؟",
+    "en": "In which language did the word \"guerrilla\" begin?"
+   },
+   "a": {
+    "ar": "الإسباني",
+    "en": "Spanish"
+   },
+   "x": [
+    {
+     "ar": "التشيكي",
+     "en": "Czech"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guerrilla warfare",
+     "ev": [
+      "Spanish",
+      "word",
+      "guerrilla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-037",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "كلمة «bonsai» الإنجليزية أصلها البعيد من أنهي لغة؟",
+    "en": "The English word \"bonsai\" goes back to which language?"
+   },
+   "a": {
+    "ar": "الياباني",
+    "en": "Japanese"
+   },
+   "x": [
+    {
+     "ar": "التركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "الفنلندي",
+     "en": "Finnish"
+    },
+    {
+     "ar": "الفارسي",
+     "en": "Persian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bonsai",
+     "ev": [
+      "Japanese",
+      "english",
+      "word",
+      "bonsai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-038",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «kiosk» من أنهي لغة؟",
+    "en": "In which language did the word \"kiosk\" begin?"
+   },
+   "a": {
+    "ar": "التركي",
+    "en": "Turkish"
+   },
+   "x": [
+    {
+     "ar": "الروسي",
+     "en": "Russian"
+    },
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "لغة جزر بولينيزيا",
+     "en": "Polynesian languages"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kiosk",
+     "ev": [
+      "Turkish",
+      "language",
+      "word",
+      "kiosk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-040",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "word-origin",
+   "q": {
+    "ar": "أصل كلمة «yoga» من أنهي لغة؟",
+    "en": "In which language did the word \"yoga\" begin?"
+   },
+   "a": {
+    "ar": "السنسكريتي",
+    "en": "Sanskrit"
+   },
+   "x": [
+    {
+     "ar": "الياباني",
+     "en": "Japanese"
+    },
+    {
+     "ar": "الإيطالي",
+     "en": "Italian"
+    },
+    {
+     "ar": "لغة جزر بولينيزيا",
+     "en": "Polynesian languages"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yoga",
+     "ev": [
+      "Sanskrit",
+      "yoga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-041",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Claustrophobia بيخاف من إيه؟",
+    "en": "Someone with claustrophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الأماكن الضيقة المقفولة",
+    "en": "Closed spaces"
+   },
+   "x": [
+    {
+     "ar": "التعابين",
+     "en": "Snakes"
+    },
+    {
+     "ar": "الرقم 13",
+     "en": "The number 13"
+    },
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Claustrophobia",
+     "ev": [
+      "Closed spaces",
+      "claustrophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-049",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Mysophobia بيخاف من إيه؟",
+    "en": "Someone with mysophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الجراثيم والوساخة",
+    "en": "Germs"
+   },
+   "x": [
+    {
+     "ar": "الرعد والبرق",
+     "en": "Thunder and lightning"
+    },
+    {
+     "ar": "الرقم 13",
+     "en": "The number 13"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mysophobia",
+     "ev": [
+      "Germs",
+      "mysophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-051",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Nomophobia بيخاف من إيه؟",
+    "en": "Someone with nomophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "يبقى من غير موبايل",
+    "en": "Being without a mobile phone"
+   },
+   "x": [
+    {
+     "ar": "دكتور السنان",
+     "en": "The dentist"
+    },
+    {
+     "ar": "الحقن",
+     "en": "Needles"
+    },
+    {
+     "ar": "الأغراب",
+     "en": "Strangers and foreigners"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nomophobia",
+     "ev": [
+      "mobile phone",
+      "nomophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-053",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Agoraphobia بيخاف من إيه؟",
+    "en": "Someone with agoraphobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الزحمة والأماكن المفتوحة",
+    "en": "Crowds and open places"
+   },
+   "x": [
+    {
+     "ar": "دكتور السنان",
+     "en": "The dentist"
+    },
+    {
+     "ar": "الحقن",
+     "en": "Needles"
+    },
+    {
+     "ar": "العناكب",
+     "en": "Spiders"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Agoraphobia",
+     "ev": [
+      "crowds",
+      "agoraphobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-054",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Xenophobia بيخاف من إيه؟",
+    "en": "Someone with xenophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الأغراب",
+    "en": "Strangers and foreigners"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "الدم",
+     "en": "Blood"
+    },
+    {
+     "ar": "الزحمة والأماكن المفتوحة",
+     "en": "Crowds and open places"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Xenophobia",
+     "ev": [
+      "foreign",
+      "xenophobe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-055",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Hemophobia بيخاف من إيه؟",
+    "en": "Someone with haemophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الدم",
+    "en": "Blood"
+   },
+   "x": [
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    },
+    {
+     "ar": "الأماكن العالية",
+     "en": "Heights"
+    },
+    {
+     "ar": "القطط",
+     "en": "Cats"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blood phobia",
+     "ev": [
+      "Blood",
+      "haemophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-056",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Astraphobia بيخاف من إيه؟",
+    "en": "Someone with astraphobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الرعد والبرق",
+    "en": "Thunder and lightning"
+   },
+   "x": [
+    {
+     "ar": "الأماكن العالية",
+     "en": "Heights"
+    },
+    {
+     "ar": "دكتور السنان",
+     "en": "The dentist"
+    },
+    {
+     "ar": "الأغراب",
+     "en": "Strangers and foreigners"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Astraphobia",
+     "ev": [
+      "thunder",
+      "someone",
+      "astraphobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-057",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Trypanophobia بيخاف من إيه؟",
+    "en": "Someone with trypanophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الحقن",
+    "en": "Needles"
+   },
+   "x": [
+    {
+     "ar": "الأماكن العالية",
+     "en": "Heights"
+    },
+    {
+     "ar": "القطط",
+     "en": "Cats"
+    },
+    {
+     "ar": "الضلمة",
+     "en": "The dark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fear of needles",
+     "ev": [
+      "Needles",
+      "someone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-059",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Ornithophobia بيخاف من إيه؟",
+    "en": "Someone with ornithophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "الطيور",
+    "en": "Birds"
+   },
+   "x": [
+    {
+     "ar": "ركوب الطيارات",
+     "en": "Flying"
+    },
+    {
+     "ar": "التعابين",
+     "en": "Snakes"
+    },
+    {
+     "ar": "الرقم 13",
+     "en": "The number 13"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ornithophobia",
+     "ev": [
+      "Birds",
+      "ornithophobia",
+      "afraid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-061",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "fear-of",
+   "q": {
+    "ar": "اللي عنده Odontophobia بيخاف من إيه؟",
+    "en": "Someone with odontophobia is afraid of what?"
+   },
+   "a": {
+    "ar": "دكتور السنان",
+    "en": "The dentist"
+   },
+   "x": [
+    {
+     "ar": "العناكب",
+     "en": "Spiders"
+    },
+    {
+     "ar": "الكلام قدام الناس",
+     "en": "Public speaking"
+    },
+    {
+     "ar": "الرعد والبرق",
+     "en": "Thunder and lightning"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dental fear",
+     "ev": [
+      "The dentist",
+      "odontophobia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-062",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـBiology بيدرس إيه؟",
+    "en": "What does biology study?"
+   },
+   "a": {
+    "ar": "الكائنات الحية",
+    "en": "Living things"
+   },
+   "x": [
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Biology",
+     "ev": [
+      "living",
+      "biological",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-063",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـGeology بيدرس إيه؟",
+    "en": "What does geology study?"
+   },
+   "a": {
+    "ar": "الأرض والصخور",
+    "en": "The Earth and its rocks"
+   },
+   "x": [
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "انتشار الأمراض",
+     "en": "How diseases spread"
+    },
+    {
+     "ar": "الحفريات",
+     "en": "Fossils"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Geology",
+     "ev": [
+      "Earth",
+      "geology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-067",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـEpidemiology بيدرس إيه؟",
+    "en": "What does epidemiology study?"
+   },
+   "a": {
+    "ar": "انتشار الأمراض",
+    "en": "How diseases spread"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "العملات",
+     "en": "Coins and money"
+    },
+    {
+     "ar": "الأرض والصخور",
+     "en": "The Earth and its rocks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Epidemiology",
+     "ev": [
+      "disease",
+      "epidemiology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-070",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـEtymology بيدرس إيه؟",
+    "en": "What does etymology study?"
+   },
+   "a": {
+    "ar": "أصول الكلمات",
+    "en": "Where words come from"
+   },
+   "x": [
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Etymology",
+     "ev": [
+      "words",
+      "etymologies",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-071",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـToxicology بيدرس إيه؟",
+    "en": "What does toxicology study?"
+   },
+   "a": {
+    "ar": "السموم",
+    "en": "Poisons"
+   },
+   "x": [
+    {
+     "ar": "الحشرات",
+     "en": "Insects"
+    },
+    {
+     "ar": "آثار الحضارات القديمة",
+     "en": "Remains of past cultures"
+    },
+    {
+     "ar": "المحيطات",
+     "en": "The oceans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toxicology",
+     "ev": [
+      "Poisons",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-072",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـCartography بيدرس إيه؟",
+    "en": "What does cartography study?"
+   },
+   "a": {
+    "ar": "رسم الخرايط",
+    "en": "Making maps"
+   },
+   "x": [
+    {
+     "ar": "الأنسجة",
+     "en": "Tissues of the body"
+    },
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "العملات",
+     "en": "Coins and money"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cartography",
+     "ev": [
+      "Making maps",
+      "cartographer",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-074",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـVexillology بيدرس إيه؟",
+    "en": "What does vexillology study?"
+   },
+   "a": {
+    "ar": "الأعلام",
+    "en": "Flags"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "العملات",
+     "en": "Coins and money"
+    },
+    {
+     "ar": "الأرض والصخور",
+     "en": "The Earth and its rocks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vexillology",
+     "ev": [
+      "Flags",
+      "vexillology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-075",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـNumismatics بيدرس إيه؟",
+    "en": "What does numismatics study?"
+   },
+   "a": {
+    "ar": "العملات",
+    "en": "Coins and money"
+   },
+   "x": [
+    {
+     "ar": "انتشار الأمراض",
+     "en": "How diseases spread"
+    },
+    {
+     "ar": "الأنسجة",
+     "en": "Tissues of the body"
+    },
+    {
+     "ar": "الأسماك",
+     "en": "Fish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Numismatics",
+     "ev": [
+      "coins",
+      "numismatics",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-076",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـHistology بيدرس إيه؟",
+    "en": "What does histology study?"
+   },
+   "a": {
+    "ar": "الأنسجة",
+    "en": "Tissues of the body"
+   },
+   "x": [
+    {
+     "ar": "انتشار الأمراض",
+     "en": "How diseases spread"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الطقس والجو",
+     "en": "The weather"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Histology",
+     "ev": [
+      "tissues",
+      "histologic",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-077",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـHerpetology بيدرس إيه؟",
+    "en": "What does herpetology study?"
+   },
+   "a": {
+    "ar": "الزواحف والبرمائيات",
+    "en": "Reptiles and amphibians"
+   },
+   "x": [
+    {
+     "ar": "الطيور",
+     "en": "Birds"
+    },
+    {
+     "ar": "العملات",
+     "en": "Coins and money"
+    },
+    {
+     "ar": "الأرض والصخور",
+     "en": "The Earth and its rocks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Herpetology",
+     "ev": [
+      "Reptiles and amphibians",
+      "herpetology",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-078",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "study-of",
+   "q": {
+    "ar": "علم الـIchthyology بيدرس إيه؟",
+    "en": "What does ichthyology study?"
+   },
+   "a": {
+    "ar": "الأسماك",
+    "en": "Fish"
+   },
+   "x": [
+    {
+     "ar": "السموم",
+     "en": "Poisons"
+    },
+    {
+     "ar": "البراكين",
+     "en": "Volcanoes"
+    },
+    {
+     "ar": "الزلازل",
+     "en": "Earthquakes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ichthyology",
+     "ev": [
+      "Fish",
+      "ichthyologist",
+      "study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-080",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في المكسيك لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Mexico?"
+   },
+   "a": {
+    "ar": "الإسباني",
+    "en": "Spanish"
+   },
+   "x": [
+    {
+     "ar": "التركي",
+     "en": "Turkish"
+    },
+    {
+     "ar": "الأمهرية",
+     "en": "Amharic"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mexico",
+     "ev": [
+      "Spanish",
+      "mexico",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-081",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في النمسا لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Austria?"
+   },
+   "a": {
+    "ar": "الألماني",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "الخمير",
+     "en": "Khmer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Austria",
+     "ev": [
+      "German",
+      "austrian",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-082",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في أستراليا لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Australia?"
+   },
+   "a": {
+    "ar": "الإنجليزي",
+    "en": "English"
+   },
+   "x": [
+    {
+     "ar": "الفارسي",
+     "en": "Persian"
+    },
+    {
+     "ar": "البنغالي",
+     "en": "Bengali"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Australia",
+     "ev": [
+      "English",
+      "australians",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-083",
+   "cat": "w-words",
+   "d": 1,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في الأرجنتين لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Argentina?"
+   },
+   "a": {
+    "ar": "الإسباني",
+    "en": "Spanish"
+   },
+   "x": [
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "الخمير",
+     "en": "Khmer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Argentina",
+     "ev": [
+      "Spanish",
+      "argentina",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-084",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في إيران لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Iran?"
+   },
+   "a": {
+    "ar": "الفارسي",
+    "en": "Persian"
+   },
+   "x": [
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    },
+    {
+     "ar": "الخمير",
+     "en": "Khmer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iran",
+     "ev": [
+      "Persian",
+      "iran",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-085",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في أنجولا لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Angola?"
+   },
+   "a": {
+    "ar": "البرتغالي",
+    "en": "Portuguese"
+   },
+   "x": [
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الأوردو",
+     "en": "Urdu"
+    },
+    {
+     "ar": "الإسباني",
+     "en": "Spanish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angola",
+     "ev": [
+      "Portuguese",
+      "angolan",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-086",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في موزمبيق لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Mozambique?"
+   },
+   "a": {
+    "ar": "البرتغالي",
+    "en": "Portuguese"
+   },
+   "x": [
+    {
+     "ar": "الكتالونية",
+     "en": "Catalan"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mozambique",
+     "ev": [
+      "Portuguese",
+      "mozambican",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-087",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في إثيوبيا (لغة الحكومة) لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Ethiopia (its federal working language)?"
+   },
+   "a": {
+    "ar": "الأمهرية",
+    "en": "Amharic"
+   },
+   "x": [
+    {
+     "ar": "البرتغالي",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "الفرنساوي",
+     "en": "French"
+    },
+    {
+     "ar": "الألماني",
+     "en": "German"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ethiopia",
+     "ev": [
+      "Amharic",
+      "ethiopian",
+      "main",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-088",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في قبرص الجنوبية لغتهم الأساسية إيه؟",
+    "en": "What is the main language of the Republic of Cyprus?"
+   },
+   "a": {
+    "ar": "اليوناني",
+    "en": "Greek"
+   },
+   "x": [
+    {
+     "ar": "الأمهرية",
+     "en": "Amharic"
+    },
+    {
+     "ar": "الفارسي",
+     "en": "Persian"
+    },
+    {
+     "ar": "البنغالي",
+     "en": "Bengali"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cyprus",
+     "ev": [
+      "Greek",
+      "republic",
+      "cyprus",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-089",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في كمبوديا لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Cambodia?"
+   },
+   "a": {
+    "ar": "الخمير",
+    "en": "Khmer"
+   },
+   "x": [
+    {
+     "ar": "الكتالونية",
+     "en": "Catalan"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الأوردو",
+     "en": "Urdu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cambodia",
+     "ev": [
+      "Khmer",
+      "cambodia",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-090",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في بنجلاديش لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Bangladesh?"
+   },
+   "a": {
+    "ar": "البنغالي",
+    "en": "Bengali"
+   },
+   "x": [
+    {
+     "ar": "الكتالونية",
+     "en": "Catalan"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    },
+    {
+     "ar": "اليوناني",
+     "en": "Greek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bangladesh",
+     "ev": [
+      "Bengali",
+      "bangladesh",
+      "language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-091",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في بيرو لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Peru?"
+   },
+   "a": {
+    "ar": "الإسباني",
+    "en": "Spanish"
+   },
+   "x": [
+    {
+     "ar": "الفرنساوي",
+     "en": "French"
+    },
+    {
+     "ar": "الألماني",
+     "en": "German"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peru",
+     "ev": [
+      "Spanish",
+      "peru",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-092",
+   "cat": "w-words",
+   "d": 2,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في سورينام لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Suriname?"
+   },
+   "a": {
+    "ar": "الهولندي",
+    "en": "Dutch"
+   },
+   "x": [
+    {
+     "ar": "الإسباني",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الأوردو",
+     "en": "Urdu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suriname",
+     "ev": [
+      "Dutch",
+      "suriname",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-093",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في أندورا لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Andorra?"
+   },
+   "a": {
+    "ar": "الكتالونية",
+    "en": "Catalan"
+   },
+   "x": [
+    {
+     "ar": "الألماني",
+     "en": "German"
+    },
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الأوردو",
+     "en": "Urdu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Andorra",
+     "ev": [
+      "Catalan",
+      "andorra",
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-words-3-094",
+   "cat": "w-words",
+   "d": 3,
+   "type": "mc",
+   "set": "country-language",
+   "q": {
+    "ar": "الناس في ليختنشتاين لغتهم الأساسية إيه؟",
+    "en": "What is the main language of Liechtenstein?"
+   },
+   "a": {
+    "ar": "الألماني",
+    "en": "German"
+   },
+   "x": [
+    {
+     "ar": "الهندي",
+     "en": "Hindi"
+    },
+    {
+     "ar": "الأوردو",
+     "en": "Urdu"
+    },
+    {
+     "ar": "الهولندي",
+     "en": "Dutch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liechtenstein",
+     "ev": [
+      "German",
+      "liechtensteiners",
+      "languages"
+     ]
+    }
+   ]
+  }
+ ]
+}

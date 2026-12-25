@@ -6,7 +6,7 @@
 //
 // This does not go online. Checking the facts is `npm run questions:verify`.
 
-import { headline, loose, readPacks, validateQuestion } from "./lib/schema.mjs";
+import { askedKey, headline, readPacks, validateQuestion } from "./lib/schema.mjs";
 
 const files = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const packs = readPacks(files);
@@ -17,10 +17,7 @@ let total = 0;
 const ids = new Map();
 for (const pack of all) for (const q of pack.questions) ids.set(q?.id, (ids.get(q?.id) ?? 0) + 1);
 
-// The same question asked twice, in this pack or another one. Picture
-// questions all ask "who is this?", so they are told apart by their photo.
-// Emoji ones all ask "which film is this?", so they are told apart by the emoji.
-const askedKey = (q) => (q?.type === "pic" ? String(q.img) : loose(headline(q)) + (q?.type === "emoji" ? q.emoji : ""));
+// The same question asked twice, in this pack or another one.
 const asked = new Map();
 for (const pack of all) {
   for (const q of pack.questions) {

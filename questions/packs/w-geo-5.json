@@ -1,0 +1,2272 @@
+{
+ "pack": "w-geo-5",
+ "questions": [
+  {
+   "id": "w-geo-5-001",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة فيها أكبر عدد من المناطق الزمنية لو حسبنا الأراضي اللي برا البلد؟",
+    "en": "Counting overseas territories, which country has the most time zones?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "The United States"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Time in France",
+     "ev": [
+      "France uses 12 different time zone",
+      "more than any other country"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-002",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بلد ضخم زي الصين ماشي على توقيت رسمي واحد. كام منطقة زمنية كان المفروض تغطيها جغرافيًا؟",
+    "en": "China uses one official time, though it spans how many geographical time zones?"
+   },
+   "a": {
+    "ar": "خمسة",
+    "en": "Five"
+   },
+   "x": [
+    {
+     "ar": "اتنين",
+     "en": "Two"
+    },
+    {
+     "ar": "تمانية",
+     "en": "Eight"
+    },
+    {
+     "ar": "حداشر",
+     "en": "Eleven"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Time in China",
+     "ev": [
+      "five",
+      "geographical time zones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-003",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة أوروبية صغيرة جوه مدينة روما؟",
+    "en": "Which tiny state sits inside the city of Rome?"
+   },
+   "a": {
+    "ar": "الفاتيكان",
+    "en": "Vatican City"
+   },
+   "x": [
+    {
+     "ar": "سان مارينو",
+     "en": "San Marino"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    },
+    {
+     "ar": "أندورا",
+     "en": "Andorra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vatican City",
+     "ev": [
+      "Vatican City",
+      "enclave within the city of Rome"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-004",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة محاطة بالكامل بجنوب أفريقيا، وعالية لدرجة إنها اسمها «مملكة السما»؟",
+    "en": "Which kingdom, fully surrounded by South Africa, is nicknamed the \"Kingdom in the Sky\"?"
+   },
+   "a": {
+    "ar": "ليسوتو",
+    "en": "Lesotho"
+   },
+   "x": [
+    {
+     "ar": "إسواتيني",
+     "en": "Eswatini"
+    },
+    {
+     "ar": "بوتسوانا",
+     "en": "Botswana"
+    },
+    {
+     "ar": "ملاوي",
+     "en": "Malawi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lesotho",
+     "ev": [
+      "Lesotho",
+      "Kingdom in the Sky",
+      "enclave"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-005",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "فيه دولتين بس في العالم «محبوسين مرتين»: ماحدش فيهم ولا في جيرانه على البحر. واحدة أوزبكستان، والتانية؟",
+    "en": "Only two countries are doubly landlocked. One is Uzbekistan. What is the other?"
+   },
+   "a": {
+    "ar": "ليختنشتاين",
+    "en": "Liechtenstein"
+   },
+   "x": [
+    {
+     "ar": "لوكسمبورج",
+     "en": "Luxembourg"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "مولدوفا",
+     "en": "Moldova"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Landlocked country",
+     "ev": [
+      "doubly landlocked",
+      "Liechtenstein"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-006",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "عاصمة أستراليا مش سيدني ولا ملبورن. هي إيه؟",
+    "en": "Australia's capital is neither Sydney nor Melbourne. What is it?"
+   },
+   "a": {
+    "ar": "كانبرا",
+    "en": "Canberra"
+   },
+   "x": [
+    {
+     "ar": "برزبين",
+     "en": "Brisbane"
+    },
+    {
+     "ar": "بيرث",
+     "en": "Perth"
+    },
+    {
+     "ar": "أديليد",
+     "en": "Adelaide"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Canberra",
+     "ev": [
+      "Canberra",
+      "compromise",
+      "Sydney"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-007",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة ليها تلات عواصم: واحدة للبرلمان وواحدة للحكومة وواحدة للقضاء؟",
+    "en": "Which country has three capitals, one each for parliament, government and courts?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "بوليفيا",
+     "en": "Bolivia"
+    },
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Capital of South Africa",
+     "ev": [
+      "South Africa",
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-008",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي عاصمة من دول على نهر الدانوب؟",
+    "en": "Which of these capitals stands on the Danube?"
+   },
+   "a": {
+    "ar": "بودابست",
+    "en": "Budapest"
+   },
+   "x": [
+    {
+     "ar": "براغ",
+     "en": "Prague"
+    },
+    {
+     "ar": "وارسو",
+     "en": "Warsaw"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Budapest",
+     "ev": [
+      "Budapest",
+      "Danube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-009",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اللي بيخلي الواحد يطفو بسهولة في البحر الميت؟",
+    "en": "What makes it so easy to float in the Dead Sea?"
+   },
+   "a": {
+    "ar": "الملوحة",
+    "en": "Salinity"
+   },
+   "x": [
+    {
+     "ar": "دفا الميه",
+     "en": "Warm water"
+    },
+    {
+     "ar": "قلة العمق",
+     "en": "Shallow water"
+    },
+    {
+     "ar": "فقاعات الغاز",
+     "en": "Gas bubbles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dead Sea",
+     "ev": [
+      "salinity",
+      "float"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-010",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "حسب الحكاية، إريك الأحمر سمى جرينلاند «الأرض الخضرا» عشان يجذب مين؟",
+    "en": "In the saga, Erik the Red chose the name \"Greenland\" hoping to attract whom?"
+   },
+   "a": {
+    "ar": "ناس تسكن فيها",
+    "en": "Settlers"
+   },
+   "x": [
+    {
+     "ar": "تجار",
+     "en": "Traders"
+    },
+    {
+     "ar": "جنود",
+     "en": "Soldiers"
+    },
+    {
+     "ar": "صيادين",
+     "en": "Fishermen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Greenland",
+     "ev": [
+      "attract settlers",
+      "saga of Erik the Red"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-011",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مدينة إسطنبول بيقسمها مضيق بين قارتين. اسمه إيه؟",
+    "en": "Which strait splits Istanbul between two continents?"
+   },
+   "a": {
+    "ar": "البوسفور",
+    "en": "The Bosporus"
+   },
+   "x": [
+    {
+     "ar": "الدردنيل",
+     "en": "The Dardanelles"
+    },
+    {
+     "ar": "مسينا",
+     "en": "Messina"
+    },
+    {
+     "ar": "ملقا",
+     "en": "Malacca"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bosporus",
+     "ev": [
+      "The Bosporus",
+      "Istanbul",
+      "Europe",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-012",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة أفريقية عاصمتها اتسمت على رئيس أمريكي؟",
+    "en": "Which African country's capital is named after a US president?"
+   },
+   "a": {
+    "ar": "ليبيريا",
+    "en": "Liberia"
+   },
+   "x": [
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "سيراليون",
+     "en": "Sierra Leone"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monrovia",
+     "ev": [
+      "James Monroe",
+      "Liberia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-013",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "روسيا وأمريكا بينهم في أقرب نقطة أقل من 4 كيلومتر.",
+    "en": "At their closest, Russia and the United States are less than 4 km apart."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diomede Islands",
+     "ev": [
+      "3.8 km",
+      "russia",
+      "closest",
+      "apart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-014",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الصحرا الكبرى أكبر صحرا في العالم.",
+    "en": "The Sahara is the largest desert in the world."
+   },
+   "a": false,
+   "note": {
+    "ar": "أنتاركتيكا أكبر صحرا.",
+    "en": "Antarctica is the largest desert."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Desert",
+     "ev": [
+      "Antarctica",
+      "largest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-015",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كندا عندها أطول خط ساحلي في العالم.",
+    "en": "Canada has the longest coastline in the world."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Geography of Canada",
+     "ev": [
+      "longest coastline",
+      "canada"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-016",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "قناة بنما بترفع السفن لفوق بأهوسة وبعدين تنزلها.",
+    "en": "The Panama Canal lifts ships up with locks and lowers them again."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Panama Canal",
+     "ev": [
+      "locks",
+      "lift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-017",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "مصر ليها أراضي في قارتين.",
+    "en": "Egypt has land in two continents."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sinai Peninsula",
+     "ev": [
+      "Africa",
+      "Asia",
+      "Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-018",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "نهر الأمازون عليه كباري كتير بتعدي عليه.",
+    "en": "Many bridges cross the main Amazon River."
+   },
+   "a": false,
+   "note": {
+    "ar": "مفيش كباري على المجرى الرئيسي.",
+    "en": "There are no bridges across the main river."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amazon River",
+     "ev": [
+      "there are no bridge",
+      "across the entire width"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-019",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "جبل «مونا كيا» في هاواي أطول من إيفرست لو قسنا من قاعه تحت البحر.",
+    "en": "Mauna Kea is taller than Everest if measured from its base on the sea floor."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mauna Kea",
+     "ev": [
+      "base",
+      "Everest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-020",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "القطب الشمالي فيه قارة تحت التلج زي القطب الجنوبي.",
+    "en": "There is a continent under the ice at the North Pole, as at the South Pole."
+   },
+   "a": false,
+   "note": {
+    "ar": "القطب الشمالي محيط متجمد.",
+    "en": "The North Pole lies in a frozen ocean."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "North Pole",
+     "ev": [
+      "Arctic Ocean",
+      "north",
+      "pole",
+      "south"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-021",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فيه مدينة في النرويج اسمها «هيل» (Hell).",
+    "en": "There is a village in Norway called Hell."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hell, Norway",
+     "ev": [
+      "village",
+      "norway",
+      "hell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-022",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "أطول اسم مكان في بريطانيا قرية في ويلز فيها 58 حرف.",
+    "en": "A Welsh village has a 58-letter name."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Llanfairpwllgwyngyll",
+     "ev": [
+      "58",
+      "welsh",
+      "village",
+      "letters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-023",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "اليابان مكونة من آلاف الجزر.",
+    "en": "Japan is made up of thousands of islands."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Japan",
+     "ev": [
+      "islands",
+      "archipelago"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-024",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام دولة بيعدي عليها نهر الدانوب؟",
+    "en": "How many countries does the Danube flow through or along?"
+   },
+   "a": 10,
+   "unit": {
+    "ar": "دولة",
+    "en": "countries"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Danube",
+     "ev": [
+      "borders of 10 countries",
+      "through",
+      "danube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-025",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "مدينة فينيسيا مبنية على كام جزيرة صغيرة تقريبًا؟",
+    "en": "Venice is built on about how many small islands?"
+   },
+   "a": 118,
+   "unit": {
+    "ar": "جزيرة",
+    "en": "islands"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venice",
+     "ev": [
+      "118",
+      "islands"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-026",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "ارتفاع جبل كليمنجارو كام متر تقريبًا؟",
+    "en": "About how high is Mount Kilimanjaro?"
+   },
+   "a": 5895,
+   "unit": {
+    "ar": "متر",
+    "en": "m"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Kilimanjaro",
+     "ev": [
+      "5895",
+      "Mount Kilimanjaro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-027",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأنهار دي من الأطول للأقصر",
+    "en": "Put these rivers in order, longest first"
+   },
+   "items": [
+    {
+     "ar": "النيل",
+     "en": "Nile",
+     "v": "7,088 km"
+    },
+    {
+     "ar": "المسيسيبي",
+     "en": "Mississippi River",
+     "v": "3,766 km"
+    },
+    {
+     "ar": "الدانوب",
+     "en": "Danube",
+     "v": "2,850 km"
+    },
+    {
+     "ar": "الراين",
+     "en": "Rhine",
+     "v": "1,230 km"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nile",
+     "ev": [
+      "7,088",
+      "nile",
+      "rivers",
+      "longest"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mississippi River",
+     "ev": [
+      "3,766",
+      "mississippi",
+      "river"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Danube",
+     "ev": [
+      "2,850",
+      "danube"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rhine",
+     "ev": [
+      "1,230",
+      "rhine",
+      "rivers",
+      "longest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-028",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الجبال دي من الأعلى للأقل",
+    "en": "Put these peaks in order, highest first"
+   },
+   "items": [
+    {
+     "ar": "إيفرست",
+     "en": "Mount Everest",
+     "v": "8,848 m"
+    },
+    {
+     "ar": "كليمنجارو",
+     "en": "Kilimanjaro",
+     "v": "5,895 m"
+    },
+    {
+     "ar": "مون بلان",
+     "en": "Mont Blanc",
+     "v": "4,806 m"
+    },
+    {
+     "ar": "فوجي",
+     "en": "Mount Fuji",
+     "v": "3,776 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Everest",
+     "ev": [
+      "8,848",
+      "mount",
+      "everest"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Kilimanjaro",
+     "ev": [
+      "5,895",
+      "mountains",
+      "peaks",
+      "highest"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mont Blanc",
+     "ev": [
+      "4,806",
+      "mont",
+      "blanc",
+      "highest"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Fuji",
+     "ev": [
+      "3,776",
+      "mountain",
+      "fujisan",
+      "highest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-029",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة فيهم مش جزيرة؟",
+    "en": "Which of these is not an island?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    }
+   ],
+   "why": {
+    "ar": "الهند شبه قارة متوصلة بآسيا.",
+    "en": "India is joined to mainland Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "India",
+     "ev": [
+      "South Asia",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cyprus",
+     "ev": [
+      "island",
+      "Cyprus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iceland",
+     "ev": [
+      "island",
+      "Iceland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Madagascar",
+     "ev": [
+      "island",
+      "India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-030",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي مدينة فيهم مش عاصمة بلدها؟",
+    "en": "Which of these cities is not a national capital?"
+   },
+   "a": {
+    "ar": "كازابلانكا",
+    "en": "Casablanca"
+   },
+   "x": [
+    {
+     "ar": "الرباط",
+     "en": "Rabat"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    },
+    {
+     "ar": "أوتاوا",
+     "en": "Ottawa"
+    }
+   ],
+   "why": {
+    "ar": "عاصمة المغرب الرباط.",
+    "en": "Morocco's capital is Rabat."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Casablanca",
+     "ev": [
+      "largest city",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rabat",
+     "ev": [
+      "capital city of Morocco",
+      "Casablanca",
+      "rabat",
+      "cities"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nairobi",
+     "ev": [
+      "capital",
+      "Kenya"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ottawa",
+     "ev": [
+      "capital city of Canada",
+      "Ottawa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-031",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "ناس بتسميني أرض تنين الرعد.",
+     "en": "My people call me the Land of the Thunder Dragon."
+    },
+    {
+     "ar": "أنا بقيس نجاحي بالسعادة القومية.",
+     "en": "I measure success by Gross National Happiness."
+    },
+    {
+     "ar": "أنا في جبال الهيمالايا.",
+     "en": "I sit in the Himalayas."
+    },
+    {
+     "ar": "حواليا الصين والهند وبس.",
+     "en": "I lie between China and India."
+    }
+   ],
+   "a": {
+    "ar": "بوتان",
+    "en": "Bhutan"
+   },
+   "x": [
+    {
+     "ar": "نيبال",
+     "en": "Nepal"
+    },
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "لاوس",
+     "en": "Laos"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bhutan",
+     "ev": [
+      "Bhutan",
+      "Thunder Dragon",
+      "happiness"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-032",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا بلد على شكل شريط طويل ورفيع.",
+     "en": "I am a long, thin country."
+    },
+    {
+     "ar": "عندي صحرا من أنشف أماكن الأرض.",
+     "en": "I have one of the driest deserts on Earth."
+    },
+    {
+     "ar": "جنبي جبال الأنديز من ناحية.",
+     "en": "The Andes run along one side of me."
+    },
+    {
+     "ar": "عاصمتي سانتياجو.",
+     "en": "My capital is Santiago."
+    }
+   ],
+   "a": {
+    "ar": "تشيلي",
+    "en": "Chile"
+   },
+   "x": [
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chile",
+     "ev": [
+      "Chile",
+      "capital",
+      "Santiago"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-033",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "نيويورك لقبها المشهور: «___ الكبيرة»",
+    "en": "New York's nickname: \"The Big ___\""
+   },
+   "a": {
+    "ar": "التفاحة",
+    "en": "Apple"
+   },
+   "x": [
+    {
+     "ar": "البرتقالة",
+     "en": "Orange"
+    },
+    {
+     "ar": "الموزة",
+     "en": "Banana"
+    },
+    {
+     "ar": "الخوخة",
+     "en": "Peach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Big Apple",
+     "ev": [
+      "Apple",
+      "New York City"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-034",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "المثل الإنجليزي: «لما تكون في روما، اعمل زي ما ___ بيعملوا»",
+    "en": "The saying: \"When in Rome, do as the ___ do\""
+   },
+   "a": {
+    "ar": "الرومان",
+    "en": "Romans"
+   },
+   "x": [
+    {
+     "ar": "الإغريق",
+     "en": "Greeks"
+    },
+    {
+     "ar": "الطليان",
+     "en": "Italians"
+    },
+    {
+     "ar": "السياح",
+     "en": "tourists"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "When in Rome, do as the Romans do",
+     "ev": [
+      "Romans",
+      "rome",
+      "saying"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-035",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "النيل بيتكون من التقاء النيل الأبيض مع النيل ___",
+    "en": "The Nile forms where the White Nile meets the ___ Nile"
+   },
+   "a": {
+    "ar": "الأزرق",
+    "en": "Blue"
+   },
+   "x": [
+    {
+     "ar": "الأحمر",
+     "en": "Red"
+    },
+    {
+     "ar": "الأخضر",
+     "en": "Green"
+    },
+    {
+     "ar": "الأسود",
+     "en": "Black"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue Nile",
+     "ev": [
+      "Blue",
+      "White Nile",
+      "Khartoum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-036",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "المدينة اللي اسمها «مدينة النور» هي ___",
+    "en": "The \"City of Light\" is ___"
+   },
+   "a": {
+    "ar": "باريس",
+    "en": "Paris"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "فيينا",
+     "en": "Vienna"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paris",
+     "ev": [
+      "Paris",
+      "City of Light"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-037",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🛶🎭",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "فينيسيا",
+    "en": "Venice"
+   },
+   "x": [
+    {
+     "ar": "لاس فيجاس",
+     "en": "Las Vegas"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venice",
+     "ev": [
+      "Venice",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-038",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🍁🏒",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "فينيسيا",
+     "en": "Venice"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Canada",
+     "ev": [
+      "Canada",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-039",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🥝🐑",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "نيوزيلندا",
+    "en": "New Zealand"
+   },
+   "x": [
+    {
+     "ar": "فينيسيا",
+     "en": "Venice"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New Zealand",
+     "ev": [
+      "New Zealand",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-040",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌷🚲",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "لاس فيجاس",
+     "en": "Las Vegas"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Netherlands",
+     "ev": [
+      "Netherlands",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-041",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "☘️🍀",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "فينيسيا",
+     "en": "Venice"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ireland",
+     "ev": [
+      "Ireland",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-042",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🎰🌵",
+   "q": {
+    "ar": "أنهي مكان في العالم ده؟",
+    "en": "Which place is this?"
+   },
+   "a": {
+    "ar": "لاس فيجاس",
+    "en": "Las Vegas"
+   },
+   "x": [
+    {
+     "ar": "فينيسيا",
+     "en": "Venice"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Las Vegas",
+     "ev": [
+      "Las Vegas",
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-043",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي بلد بيتقال عليها «أرض الألف بحيرة»؟",
+    "en": "Which country is nicknamed the \"land of a thousand lakes\"?"
+   },
+   "a": {
+    "ar": "فنلندا",
+    "en": "Finland"
+   },
+   "x": [
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finland",
+     "ev": [
+      "Finland",
+      "thousand lakes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-044",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة علمها مش مستطيل ولا مربع، عبارة عن مثلثين فوق بعض؟",
+    "en": "Which country's flag is two stacked triangles rather than a rectangle?"
+   },
+   "a": {
+    "ar": "نيبال",
+    "en": "Nepal"
+   },
+   "x": [
+    {
+     "ar": "بوتان",
+     "en": "Bhutan"
+    },
+    {
+     "ar": "سريلانكا",
+     "en": "Sri Lanka"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flag of Nepal",
+     "ev": [
+      "Nepal",
+      "non-rectangular"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-045",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي دولة اتغير اسمها من «سيام»؟",
+    "en": "Which country used to be called Siam?"
+   },
+   "a": {
+    "ar": "تايلاند",
+    "en": "Thailand"
+   },
+   "x": [
+    {
+     "ar": "ميانمار",
+     "en": "Myanmar"
+    },
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    },
+    {
+     "ar": "سريلانكا",
+     "en": "Sri Lanka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thailand",
+     "ev": [
+      "Thailand",
+      "Siam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-046",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "جزيرة سريلانكا كان اسمها إيه زمان، وبنشوفه على الشاي؟",
+    "en": "What was Sri Lanka formerly called, a name still seen on tea?"
+   },
+   "a": {
+    "ar": "سيلان",
+    "en": "Ceylon"
+   },
+   "x": [
+    {
+     "ar": "سيام",
+     "en": "Siam"
+    },
+    {
+     "ar": "بورما",
+     "en": "Burma"
+    },
+    {
+     "ar": "فورموزا",
+     "en": "Formosa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sri Lanka",
+     "ev": [
+      "Ceylon",
+      "tea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-047",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي صحرا بيقولوا إنها من أقدم الصحاري في العالم وكثبانها الحمرا بتنزل على البحر؟",
+    "en": "Which desert, often called one of the oldest, has dunes that meet the Atlantic?"
+   },
+   "a": {
+    "ar": "ناميب",
+    "en": "The Namib"
+   },
+   "x": [
+    {
+     "ar": "كالاهاري",
+     "en": "The Kalahari"
+    },
+    {
+     "ar": "جوبي",
+     "en": "The Gobi"
+    },
+    {
+     "ar": "أتاكاما",
+     "en": "The Atacama"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Namib",
+     "ev": [
+      "The Namib",
+      "oldest desert",
+      "Atlantic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-048",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أفريقيا دولة واحدة.",
+    "en": "Africa is one country."
+   },
+   "a": false,
+   "note": {
+    "ar": "أفريقيا قارة فيها عشرات الدول.",
+    "en": "Africa is a continent of dozens of countries."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Africa",
+     "ev": [
+      "continent",
+      "countries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-049",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فيه مكان في أمريكا بتلمس فيه أربع ولايات في نقطة واحدة.",
+    "en": "There is a spot in the US where four states meet."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Four Corners",
+     "ev": [
+      "four states",
+      "meet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-050",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "ألاسكا فيها أقصى نقطة في الغرب وأقصى نقطة في الشرق في أمريكا، عشان جزر بتعدي خط 180.",
+    "en": "Alaska holds both the westernmost and easternmost points of the US."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alaska",
+     "ev": [
+      "westernmost",
+      "easternmost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-051",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الولايات المتحدة الأمريكية فيها كام ولاية؟",
+    "en": "How many states make up the United States?"
+   },
+   "a": 50,
+   "unit": {
+    "ar": "ولاية",
+    "en": "states"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "United States",
+     "ev": [
+      "50 states",
+      "united"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-052",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام كيلومتر تقريبًا طول سور الصين العظيم بكل فروعه حسب المسح الأثري؟",
+    "en": "About how long is the Great Wall of China with all its branches?"
+   },
+   "a": 21196,
+   "unit": {
+    "ar": "كيلو",
+    "en": "km"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Wall of China",
+     "ev": [
+      "21196",
+      "Great Wall of China"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-053",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "عمق خندق ماريانا في أعمق نقطة حوالي كام متر؟",
+    "en": "About how deep is the deepest point of the Mariana Trench?"
+   },
+   "a": 10935,
+   "unit": {
+    "ar": "متر",
+    "en": "m"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mariana Trench",
+     "ev": [
+      "10935",
+      "Mariana Trench"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-054",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا بلد فيها براكين وينابيع سخنة كتير.",
+     "en": "I have many volcanoes and hot springs."
+    },
+    {
+     "ar": "من زمان وأنا من غير جيش دايم.",
+     "en": "I have no standing army."
+    },
+    {
+     "ar": "أنا جزيرة في شمال المحيط الأطلنطي.",
+     "en": "I am an island in the North Atlantic."
+    },
+    {
+     "ar": "اسمي معناه «أرض التلج».",
+     "en": "My name means land of ice."
+    }
+   ],
+   "a": {
+    "ar": "أيسلندا",
+    "en": "Iceland"
+   },
+   "x": [
+    {
+     "ar": "جرينلاند",
+     "en": "Greenland"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iceland",
+     "ev": [
+      "standing army",
+      "Iceland has no"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-055",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "مدينة البتراء في الأردن بيسموها «المدينة ___»",
+    "en": "Petra in Jordan is nicknamed the \"___ City\""
+   },
+   "a": {
+    "ar": "الوردية",
+    "en": "Rose"
+   },
+   "x": [
+    {
+     "ar": "البيضا",
+     "en": "White"
+    },
+    {
+     "ar": "الدهبية",
+     "en": "Golden"
+    },
+    {
+     "ar": "الزرقا",
+     "en": "Blue"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Petra",
+     "ev": [
+      "Rose City",
+      "petra",
+      "jordan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-056",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي دولة فيهم مش ملكية؟",
+    "en": "Which of these is not a monarchy?"
+   },
+   "a": {
+    "ar": "البرتغال",
+    "en": "Portugal"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "السويد",
+     "en": "Sweden"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "why": {
+    "ar": "البرتغال جمهورية.",
+    "en": "Portugal is a republic."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Portugal",
+     "ev": [
+      "republic",
+      "Portugal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monarchy of Spain",
+     "ev": [
+      "monarch",
+      "Portugal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monarchy of Sweden",
+     "ev": [
+      "monarch",
+      "Monarchy of Sweden"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monarchy of Belgium",
+     "ev": [
+      "monarch",
+      "Monarchy of Belgium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-057",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش نهر؟",
+    "en": "Which of these is not a river?"
+   },
+   "a": {
+    "ar": "كليمنجارو",
+    "en": "Kilimanjaro"
+   },
+   "x": [
+    {
+     "ar": "الأمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "الفولجا",
+     "en": "Volga"
+    },
+    {
+     "ar": "الميكونج",
+     "en": "Mekong"
+    }
+   ],
+   "why": {
+    "ar": "كليمنجارو جبل.",
+    "en": "Kilimanjaro is a mountain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Kilimanjaro",
+     "ev": [
+      "volcano",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amazon River",
+     "ev": [
+      "river",
+      "Amazon River"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Volga",
+     "ev": [
+      "river",
+      "Volga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mekong",
+     "ev": [
+      "river",
+      "Mekong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-058",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "order",
+   "q": {
+    "ar": "رتب القارات دي من الأكبر للأصغر في المساحة",
+    "en": "Put these continents in order of area, largest first"
+   },
+   "items": [
+    {
+     "ar": "آسيا",
+     "en": "Asia",
+     "v": "44,579,000"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa",
+     "v": "30,370,000"
+    },
+    {
+     "ar": "أنتاركتيكا",
+     "en": "Antarctica",
+     "v": "14,200,000"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia",
+     "v": "7,688,287"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asia",
+     "ev": [
+      "44,579,000",
+      "asia",
+      "continent",
+      "area"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Africa",
+     "ev": [
+      "30,370,000",
+      "africa",
+      "continents",
+      "area"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Antarctica",
+     "ev": [
+      "14,200,000",
+      "antarctic",
+      "continent",
+      "area"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Australia",
+     "ev": [
+      "7,688,287",
+      "australian",
+      "continent",
+      "area"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-059",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "البرازيل ليها حدود مع كل دول أمريكا الجنوبية ما عدا دولتين. إيه هما؟",
+    "en": "Brazil borders every South American country except two. Which two?"
+   },
+   "a": {
+    "ar": "الإكوادور وتشيلي",
+    "en": "Ecuador and Chile"
+   },
+   "x": [
+    {
+     "ar": "بيرو وكولومبيا",
+     "en": "Peru and Colombia"
+    },
+    {
+     "ar": "أوروجواي وباراجواي",
+     "en": "Uruguay and Paraguay"
+    },
+    {
+     "ar": "بوليفيا وفنزويلا",
+     "en": "Bolivia and Venezuela"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brazil",
+     "ev": [
+      "except Ecuador and Chile",
+      "borders all other countries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-5-060",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "خط الاستواء بيعدي على أرض كام دولة؟",
+    "en": "Through the land of how many countries does the Equator pass?"
+   },
+   "a": {
+    "ar": "11",
+    "en": "Eleven"
+   },
+   "x": [
+    {
+     "ar": "5",
+     "en": "Five"
+    },
+    {
+     "ar": "19",
+     "en": "Nineteen"
+    },
+    {
+     "ar": "25",
+     "en": "Twenty-five"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Equator",
+     "ev": [
+      "land of eleven sovereign state",
+      "passes through"
+     ]
+    }
+   ]
+  }
+ ]
+}

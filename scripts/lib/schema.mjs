@@ -265,3 +265,14 @@ export function headline(q) {
   if (q.type === "who") return `Who am I? ${q.a?.en ?? ""}`;
   return q.q?.en ?? "";
 }
+
+/**
+ * What makes two questions the same one. Many share their wording ("who is
+ * this?", "which of these is not a Pixar film?", "put these in order"), so a
+ * photo, an emoji puzzle or a list is told apart by what it shows.
+ */
+export function askedKey(q) {
+  if (q?.type === "pic") return String(q.img);
+  const listed = q?.type === "odd" ? [q.a, ...(q.x ?? [])] : q?.type === "order" ? (q.items ?? []) : [];
+  return [loose(headline(q)), q?.type === "emoji" ? q.emoji : "", ...listed.map((o) => loose(o?.en ?? "")).sort()].join("|");
+}

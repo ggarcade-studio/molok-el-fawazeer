@@ -1,0 +1,2143 @@
+{
+ "pack": "a-history-6",
+ "questions": [
+  {
+   "id": "a-history-6-001",
+   "cat": "a-history",
+   "d": 2,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "معركة حطين",
+     "en": "The Battle of Hattin",
+     "v": "1187"
+    },
+    {
+     "ar": "محمد علي يبقى والي مصر",
+     "en": "Muhammad Ali becomes ruler of Egypt",
+     "v": "1805"
+    },
+    {
+     "ar": "مذبحة القلعة",
+     "en": "The massacre of the Mamluks",
+     "v": "1811"
+    },
+    {
+     "ar": "ثورة 1919",
+     "en": "The 1919 revolution",
+     "v": "1919"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battle of Hattin",
+     "ev": [
+      "1187",
+      "battle",
+      "hattin"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhammad Ali of Egypt",
+     "ev": [
+      "1805",
+      "muhammad",
+      "ali",
+      "egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhammad Ali of Egypt",
+     "ev": [
+      "1811",
+      "mamluks",
+      "muhammad",
+      "ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1919 Egyptian revolution",
+     "ev": [
+      "1919",
+      "egyptian",
+      "revolution",
+      "ثوره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-002",
+   "cat": "a-history",
+   "d": 1,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "فتح مقبرة توت عنخ آمون",
+     "en": "Tutankhamun's tomb is found",
+     "v": "1922"
+    },
+    {
+     "ar": "ثورة 23 يوليو",
+     "en": "The July Revolution",
+     "v": "1952"
+    },
+    {
+     "ar": "اكتمال السد العالي",
+     "en": "The Aswan High Dam is completed",
+     "v": "1970"
+    },
+    {
+     "ar": "افتتاح مترو القاهرة",
+     "en": "The Cairo Metro opens",
+     "v": "1987"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tomb of Tutankhamun",
+     "ev": [
+      "1922",
+      "tutankhamun",
+      "tomb"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1952 Egyptian revolution",
+     "ev": [
+      "1952",
+      "july",
+      "egyptian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aswan Dam",
+     "ev": [
+      "1970",
+      "aswan",
+      "high",
+      "dam"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cairo Metro",
+     "ev": [
+      "1987",
+      "cairometro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-003",
+   "cat": "a-history",
+   "d": 3,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس الإسكندرية",
+     "en": "The founding of Alexandria",
+     "v": "331 BC"
+    },
+    {
+     "ar": "معركة أكتيوم",
+     "en": "The Battle of Actium",
+     "v": "31 BC"
+    },
+    {
+     "ar": "تأميم قناة السويس",
+     "en": "The Suez Canal is nationalised",
+     "v": "1956"
+    },
+    {
+     "ar": "افتتاح مكتبة الإسكندرية الجديدة",
+     "en": "The new Library of Alexandria opens",
+     "v": "2002"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alexandria",
+     "ev": [
+      "331",
+      "alexandria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battle of Actium",
+     "ev": [
+      "31",
+      "battle",
+      "actium"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suez Crisis",
+     "ev": [
+      "1956",
+      "suez",
+      "canal",
+      "crisis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bibliotheca Alexandrina",
+     "ev": [
+      "2002",
+      "library",
+      "alexandria",
+      "bibliotheca"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-004",
+   "cat": "a-history",
+   "d": 2,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس القاهرة",
+     "en": "The founding of Cairo",
+     "v": "969"
+    },
+    {
+     "ar": "معركة عين جالوت",
+     "en": "The Battle of Ain Jalut",
+     "v": "1260"
+    },
+    {
+     "ar": "الثورة العرابية",
+     "en": "The Urabi revolt begins",
+     "v": "1879"
+    },
+    {
+     "ar": "زيارة السادات للقدس",
+     "en": "Sadat visits Jerusalem",
+     "v": "1977"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo",
+     "ev": [
+      "969",
+      "cairo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battle of Ain Jalut",
+     "ev": [
+      "1260",
+      "battle",
+      "ain",
+      "jalut"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "ʻUrabi revolt",
+     "ev": [
+      "1879",
+      "urabi",
+      "revolt",
+      "الثوره"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anwar Sadat",
+     "ev": [
+      "1977",
+      "sadat",
+      "jerusalem",
+      "anwar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-005",
+   "cat": "a-history",
+   "d": 3,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس الأزهر",
+     "en": "Al-Azhar is founded",
+     "v": "970"
+    },
+    {
+     "ar": "العثور على حجر رشيد",
+     "en": "The Rosetta Stone is found",
+     "v": "1799"
+    },
+    {
+     "ar": "تأسيس جامعة الدول العربية",
+     "en": "The Arab League is founded",
+     "v": "1945"
+    },
+    {
+     "ar": "أحمد زويل ياخد نوبل",
+     "en": "Ahmed Zewail wins the Nobel",
+     "v": "1999"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Azhar Mosque",
+     "ev": [
+      "970",
+      "azhar",
+      "mosque",
+      "oldest"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rosetta Stone",
+     "ev": [
+      "1799",
+      "rosetta",
+      "stone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Arab League",
+     "ev": [
+      "1945",
+      "arab",
+      "league",
+      "جامعه"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmed Zewail",
+     "ev": [
+      "1999",
+      "ahmed",
+      "zewail",
+      "nobel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-006",
+   "cat": "a-history",
+   "d": 2,
+   "type": "order",
+   "set": "egypt-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الفتح العثماني لمصر",
+     "en": "The Ottoman conquest of Egypt",
+     "v": "1517"
+    },
+    {
+     "ar": "افتتاح قناة السويس",
+     "en": "The Suez Canal opens",
+     "v": "1869"
+    },
+    {
+     "ar": "افتتاح برج القاهرة",
+     "en": "The Cairo Tower opens",
+     "v": "1961"
+    },
+    {
+     "ar": "حرب أكتوبر",
+     "en": "The October War",
+     "v": "1973"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ottoman–Mamluk War (1516–1517)",
+     "ev": [
+      "1517",
+      "ottoman",
+      "egypt",
+      "mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suez Canal",
+     "ev": [
+      "1869",
+      "suez",
+      "canal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cairo Tower",
+     "ev": [
+      "1961",
+      "cairo",
+      "tower"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yom Kippur War",
+     "ev": [
+      "1973",
+      "october",
+      "war",
+      "yom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-007",
+   "cat": "a-history",
+   "d": 1,
+   "type": "num",
+   "set": "egypt-order-num",
+   "q": {
+    "ar": "حرب أكتوبر: كان سنة كام؟",
+    "en": "The October War: in which year?"
+   },
+   "a": 1973,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yom Kippur War",
+     "ev": [
+      "1973",
+      "october",
+      "war"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-008",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "set": "egypt-order-num",
+   "q": {
+    "ar": "الحملة الفرنسية على مصر: كان سنة كام؟",
+    "en": "Napoleon's army lands in Egypt: in which year?"
+   },
+   "a": 1798,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "French invasion of Egypt and Syria",
+     "ev": [
+      "1798",
+      "napoleon",
+      "egypt",
+      "army"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-009",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "set": "egypt-order-num",
+   "q": {
+    "ar": "معركة حطين: كان سنة كام؟",
+    "en": "The Battle of Hattin: in which year?"
+   },
+   "a": 1187,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battle of Hattin",
+     "ev": [
+      "1187",
+      "battle",
+      "hattin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-010",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "set": "egypt-order-num",
+   "q": {
+    "ar": "الوحدة بين مصر وسوريا: كان سنة كام؟",
+    "en": "Egypt and Syria unite: in which year?"
+   },
+   "a": 1958,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "United Arab Republic",
+     "ev": [
+      "1958",
+      "egypt",
+      "syria",
+      "united"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-011",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "set": "egypt-order-num",
+   "q": {
+    "ar": "افتتاح برج القاهرة: كان سنة كام؟",
+    "en": "The Cairo Tower opens: in which year?"
+   },
+   "a": 1961,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo Tower",
+     "ev": [
+      "1961",
+      "cairo",
+      "tower"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-015",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "معبد الدير البحري اتبنى بأمر مين؟",
+    "en": "Who had the temple at Deir el-Bahari built?"
+   },
+   "a": {
+    "ar": "حتشبسوت",
+    "en": "Hatshepsut"
+   },
+   "x": [
+    {
+     "ar": "صلاح الدين الأيوبي",
+     "en": "Saladin"
+    },
+    {
+     "ar": "سنفرو",
+     "en": "Sneferu"
+    },
+    {
+     "ar": "الحاكم بأمر الله",
+     "en": "Al-Hakim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mortuary temple of Hatshepsut",
+     "ev": [
+      "Hatshepsut",
+      "deir",
+      "bahari",
+      "temple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-017",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "الجامع الأموي في دمشق اتبنى بأمر مين؟",
+    "en": "Who had the Umayyad Mosque in Damascus built?"
+   },
+   "a": {
+    "ar": "الوليد بن عبد الملك",
+    "en": "Al-Walid I"
+   },
+   "x": [
+    {
+     "ar": "محمد علي باشا",
+     "en": "Muhammad Ali"
+    },
+    {
+     "ar": "عبد الملك بن مروان",
+     "en": "Abd al-Malik"
+    },
+    {
+     "ar": "بطليموس التالت",
+     "en": "Ptolemy III"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Umayyad Mosque",
+     "ev": [
+      "al-Walid",
+      "umayyad",
+      "mosque",
+      "damascus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-018",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "قبة الصخرة اتبنى بأمر مين؟",
+    "en": "Who had the Dome of the Rock built?"
+   },
+   "a": {
+    "ar": "عبد الملك بن مروان",
+    "en": "Abd al-Malik"
+   },
+   "x": [
+    {
+     "ar": "الملك الحسن التاني",
+     "en": "King Hassan II"
+    },
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "محمد علي باشا",
+     "en": "Muhammad Ali"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dome of the Rock",
+     "ev": [
+      "Abd al-Malik",
+      "dome",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-019",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "قصر عابدين اتبنى بأمر مين؟",
+    "en": "Who had the Abdeen Palace built?"
+   },
+   "a": {
+    "ar": "الخديوي إسماعيل",
+    "en": "Khedive Ismail"
+   },
+   "x": [
+    {
+     "ar": "عبد الملك بن مروان",
+     "en": "Abd al-Malik"
+    },
+    {
+     "ar": "صلاح الدين الأيوبي",
+     "en": "Saladin"
+    },
+    {
+     "ar": "البارون إمبان",
+     "en": "Baron Empain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abdeen Palace",
+     "ev": [
+      "Khedive Ismail",
+      "abdeen",
+      "palace",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-020",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "أصغر أهرامات الجيزة التلاتة اتبنى بأمر مين؟",
+    "en": "Who had the smallest of the three Giza pyramids built?"
+   },
+   "a": {
+    "ar": "منقرع",
+    "en": "Menkaure"
+   },
+   "x": [
+    {
+     "ar": "عبد الملك بن مروان",
+     "en": "Abd al-Malik"
+    },
+    {
+     "ar": "الحاكم بأمر الله",
+     "en": "Al-Hakim"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyramid of Menkaure",
+     "ev": [
+      "Menkaure",
+      "giza",
+      "smallest",
+      "pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-021",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "set": "builder-of",
+   "q": {
+    "ar": "معبد إدفو (بداية بناه) اتبنى بأمر مين؟",
+    "en": "Who had the Temple of Edfu (when work began) built?"
+   },
+   "a": {
+    "ar": "بطليموس التالت",
+    "en": "Ptolemy III"
+   },
+   "x": [
+    {
+     "ar": "صلاح الدين الأيوبي",
+     "en": "Saladin"
+    },
+    {
+     "ar": "عبد الملك بن مروان",
+     "en": "Abd al-Malik"
+    },
+    {
+     "ar": "سنفرو",
+     "en": "Sneferu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Temple of Edfu",
+     "ev": [
+      "Ptolemy III",
+      "temple",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-022",
+   "cat": "a-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من ملوك الفراعنة؟",
+    "en": "Which of these is not a pharaoh?"
+   },
+   "a": {
+    "ar": "عباس حلمي التاني",
+    "en": "Abbas II"
+   },
+   "x": [
+    {
+     "ar": "أحمس الأول",
+     "en": "Ahmose I"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    },
+    {
+     "ar": "إخناتون",
+     "en": "Akhenaten"
+    }
+   ],
+   "why": {
+    "ar": "عباس حلمي التاني من أسرة محمد علي، والباقي من ملوك الفراعنة.",
+    "en": "Abbas II is from Muhammad Ali's dynasty; each of the others is a pharaoh."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abbas II of Egypt",
+     "ev": [
+      "Abbas II of Egypt",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmose I",
+     "ev": [
+      "Ahmose I",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Khufu",
+     "ev": [
+      "Khufu",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Akhenaten",
+     "ev": [
+      "Akhenaten",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-023",
+   "cat": "a-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من ملوك الفراعنة؟",
+    "en": "Which of these is not a pharaoh?"
+   },
+   "a": {
+    "ar": "البيروني",
+    "en": "Al-Biruni"
+   },
+   "x": [
+    {
+     "ar": "تحتمس التالت",
+     "en": "Thutmose III"
+    },
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "سيتي الأول",
+     "en": "Seti I"
+    }
+   ],
+   "why": {
+    "ar": "البيروني عالم مسلم، والباقي من ملوك الفراعنة.",
+    "en": "Al-Biruni is a scholar of the Islamic golden age; each of the others is a pharaoh."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Biruni",
+     "ev": [
+      "Al-Biruni",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thutmose III",
+     "ev": [
+      "Thutmose III",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ramesses II",
+     "ev": [
+      "Ramesses II",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seti I",
+     "ev": [
+      "Seti I",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-024",
+   "cat": "a-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من ملوك الفراعنة؟",
+    "en": "Which of these is not a pharaoh?"
+   },
+   "a": {
+    "ar": "الأمين",
+    "en": "Al-Amin"
+   },
+   "x": [
+    {
+     "ar": "رمسيس التاني",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "خوفو",
+     "en": "Khufu"
+    },
+    {
+     "ar": "سيتي الأول",
+     "en": "Seti I"
+    }
+   ],
+   "why": {
+    "ar": "الأمين من الخلفاء العباسيين، والباقي من ملوك الفراعنة.",
+    "en": "Al-Amin is an Abbasid caliph; each of the others is a pharaoh."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Amin",
+     "ev": [
+      "Al-Amin",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ramesses II",
+     "ev": [
+      "Ramesses II",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Khufu",
+     "ev": [
+      "Khufu",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seti I",
+     "ev": [
+      "Seti I",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-025",
+   "cat": "a-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من ملوك الفراعنة؟",
+    "en": "Which of these is not a pharaoh?"
+   },
+   "a": {
+    "ar": "الخديوي توفيق",
+    "en": "Tewfik Pasha"
+   },
+   "x": [
+    {
+     "ar": "أحمس الأول",
+     "en": "Ahmose I"
+    },
+    {
+     "ar": "تحتمس التالت",
+     "en": "Thutmose III"
+    },
+    {
+     "ar": "إخناتون",
+     "en": "Akhenaten"
+    }
+   ],
+   "why": {
+    "ar": "الخديوي توفيق من أسرة محمد علي، والباقي من ملوك الفراعنة.",
+    "en": "Tewfik Pasha is from Muhammad Ali's dynasty; each of the others is a pharaoh."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tewfik Pasha",
+     "ev": [
+      "Tewfik Pasha",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmose I",
+     "ev": [
+      "Ahmose I",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thutmose III",
+     "ev": [
+      "Thutmose III",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Akhenaten",
+     "ev": [
+      "Akhenaten",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-026",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من سلاطين المماليك؟",
+    "en": "Which of these is not a Mamluk sultan?"
+   },
+   "a": {
+    "ar": "المعتصم",
+    "en": "Al-Mu'tasim"
+   },
+   "x": [
+    {
+     "ar": "قانصوه الغوري",
+     "en": "Qansuh al-Ghuri"
+    },
+    {
+     "ar": "قلاوون",
+     "en": "Qalawun"
+    },
+    {
+     "ar": "بيبرس",
+     "en": "Baybars"
+    }
+   ],
+   "why": {
+    "ar": "المعتصم من الخلفاء العباسيين، والباقي من سلاطين المماليك.",
+    "en": "Al-Mu'tasim is an Abbasid caliph; each of the others is a Mamluk sultan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Mu'tasim",
+     "ev": [
+      "Al-Mu'tasim",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qansuh al-Ghuri",
+     "ev": [
+      "Qansuh al-Ghuri",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qalawun",
+     "ev": [
+      "Qalawun",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baybars",
+     "ev": [
+      "Baybars",
+      "Mamluk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-027",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من سلاطين المماليك؟",
+    "en": "Which of these is not a Mamluk sultan?"
+   },
+   "a": {
+    "ar": "ابن الهيثم",
+    "en": "Ibn al-Haytham"
+   },
+   "x": [
+    {
+     "ar": "برقوق",
+     "en": "Barquq"
+    },
+    {
+     "ar": "قايتباي",
+     "en": "Qaitbay"
+    },
+    {
+     "ar": "قطز",
+     "en": "Qutuz"
+    }
+   ],
+   "why": {
+    "ar": "ابن الهيثم عالم مسلم، والباقي من سلاطين المماليك.",
+    "en": "Ibn al-Haytham is a scholar of the Islamic golden age; each of the others is a Mamluk sultan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn al-Haytham",
+     "ev": [
+      "Ibn al-Haytham",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Barquq",
+     "ev": [
+      "Barquq",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qaitbay",
+     "ev": [
+      "Qaitbay",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qutuz",
+     "ev": [
+      "Qutuz",
+      "Mamluk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-028",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من سلاطين المماليك؟",
+    "en": "Which of these is not a Mamluk sultan?"
+   },
+   "a": {
+    "ar": "الرازي",
+    "en": "Al-Razi"
+   },
+   "x": [
+    {
+     "ar": "بيبرس",
+     "en": "Baybars"
+    },
+    {
+     "ar": "قلاوون",
+     "en": "Qalawun"
+    },
+    {
+     "ar": "قايتباي",
+     "en": "Qaitbay"
+    }
+   ],
+   "why": {
+    "ar": "الرازي عالم مسلم، والباقي من سلاطين المماليك.",
+    "en": "Al-Razi is a scholar of the Islamic golden age; each of the others is a Mamluk sultan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abu Bakr al-Razi",
+     "ev": [
+      "Abu Bakr al-Razi",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baybars",
+     "ev": [
+      "Baybars",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qalawun",
+     "ev": [
+      "Qalawun",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qaitbay",
+     "ev": [
+      "Qaitbay",
+      "Mamluk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-029",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من سلاطين المماليك؟",
+    "en": "Which of these is not a Mamluk sultan?"
+   },
+   "a": {
+    "ar": "الخوارزمي",
+    "en": "Al-Khwarizmi"
+   },
+   "x": [
+    {
+     "ar": "برقوق",
+     "en": "Barquq"
+    },
+    {
+     "ar": "قطز",
+     "en": "Qutuz"
+    },
+    {
+     "ar": "قانصوه الغوري",
+     "en": "Qansuh al-Ghuri"
+    }
+   ],
+   "why": {
+    "ar": "الخوارزمي عالم مسلم، والباقي من سلاطين المماليك.",
+    "en": "Al-Khwarizmi is a scholar of the Islamic golden age; each of the others is a Mamluk sultan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Khwarizmi",
+     "ev": [
+      "Al-Khwarizmi",
+      "mathematician"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Barquq",
+     "ev": [
+      "Barquq",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qutuz",
+     "ev": [
+      "Qutuz",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qansuh al-Ghuri",
+     "ev": [
+      "Qansuh al-Ghuri",
+      "Mamluk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-030",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من الخلفاء العباسيين؟",
+    "en": "Which of these is not an Abbasid caliph?"
+   },
+   "a": {
+    "ar": "برقوق",
+    "en": "Barquq"
+   },
+   "x": [
+    {
+     "ar": "هارون الرشيد",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "الأمين",
+     "en": "Al-Amin"
+    },
+    {
+     "ar": "المأمون",
+     "en": "Al-Ma'mun"
+    }
+   ],
+   "why": {
+    "ar": "برقوق من سلاطين المماليك، والباقي من الخلفاء العباسيين.",
+    "en": "Barquq is a Mamluk sultan; each of the others is an Abbasid caliph."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barquq",
+     "ev": [
+      "Barquq",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Harun al-Rashid",
+     "ev": [
+      "Harun al-Rashid",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Amin",
+     "ev": [
+      "Al-Amin",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Ma'mun",
+     "ev": [
+      "Al-Ma'mun",
+      "Abbasid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-031",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من الخلفاء العباسيين؟",
+    "en": "Which of these is not an Abbasid caliph?"
+   },
+   "a": {
+    "ar": "إخناتون",
+    "en": "Akhenaten"
+   },
+   "x": [
+    {
+     "ar": "المعتصم",
+     "en": "Al-Mu'tasim"
+    },
+    {
+     "ar": "المتوكل",
+     "en": "Al-Mutawakkil"
+    },
+    {
+     "ar": "أبو جعفر المنصور",
+     "en": "Al-Mansur"
+    }
+   ],
+   "why": {
+    "ar": "إخناتون من ملوك الفراعنة، والباقي من الخلفاء العباسيين.",
+    "en": "Akhenaten is a pharaoh; each of the others is an Abbasid caliph."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Akhenaten",
+     "ev": [
+      "Akhenaten",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mu'tasim",
+     "ev": [
+      "Al-Mu'tasim",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mutawakkil",
+     "ev": [
+      "Al-Mutawakkil",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mansur",
+     "ev": [
+      "Al-Mansur",
+      "Abbasid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-032",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من الخلفاء العباسيين؟",
+    "en": "Which of these is not an Abbasid caliph?"
+   },
+   "a": {
+    "ar": "الملك فاروق",
+    "en": "King Farouk"
+   },
+   "x": [
+    {
+     "ar": "هارون الرشيد",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "المتوكل",
+     "en": "Al-Mutawakkil"
+    },
+    {
+     "ar": "المأمون",
+     "en": "Al-Ma'mun"
+    }
+   ],
+   "why": {
+    "ar": "الملك فاروق من أسرة محمد علي، والباقي من الخلفاء العباسيين.",
+    "en": "King Farouk is from Muhammad Ali's dynasty; each of the others is an Abbasid caliph."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Farouk of Egypt",
+     "ev": [
+      "Farouk of Egypt",
+      "Muhammad Ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Harun al-Rashid",
+     "ev": [
+      "Harun al-Rashid",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mutawakkil",
+     "ev": [
+      "Al-Mutawakkil",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Ma'mun",
+     "ev": [
+      "Al-Ma'mun",
+      "Abbasid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-033",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من الخلفاء العباسيين؟",
+    "en": "Which of these is not an Abbasid caliph?"
+   },
+   "a": {
+    "ar": "تحتمس التالت",
+    "en": "Thutmose III"
+   },
+   "x": [
+    {
+     "ar": "الأمين",
+     "en": "Al-Amin"
+    },
+    {
+     "ar": "أبو جعفر المنصور",
+     "en": "Al-Mansur"
+    },
+    {
+     "ar": "المعتصم",
+     "en": "Al-Mu'tasim"
+    }
+   ],
+   "why": {
+    "ar": "تحتمس التالت من ملوك الفراعنة، والباقي من الخلفاء العباسيين.",
+    "en": "Thutmose III is a pharaoh; each of the others is an Abbasid caliph."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thutmose III",
+     "ev": [
+      "Thutmose III",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Amin",
+     "ev": [
+      "Al-Amin",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mansur",
+     "ev": [
+      "Al-Mansur",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Mu'tasim",
+     "ev": [
+      "Al-Mu'tasim",
+      "Abbasid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-034",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من أسرة محمد علي؟",
+    "en": "Which of these is not from Muhammad Ali's dynasty?"
+   },
+   "a": {
+    "ar": "قطز",
+    "en": "Qutuz"
+   },
+   "x": [
+    {
+     "ar": "إسماعيل باشا",
+     "en": "Isma'il Pasha"
+    },
+    {
+     "ar": "سعيد باشا",
+     "en": "Sa'id of Egypt"
+    },
+    {
+     "ar": "عباس حلمي التاني",
+     "en": "Abbas II"
+    }
+   ],
+   "why": {
+    "ar": "قطز من سلاطين المماليك، والباقي من أسرة محمد علي.",
+    "en": "Qutuz is a Mamluk sultan; each of the others is from Muhammad Ali's dynasty."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qutuz",
+     "ev": [
+      "Qutuz",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Isma'il Pasha",
+     "ev": [
+      "Isma'il Pasha",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sa'id of Egypt",
+     "ev": [
+      "Sa'id of Egypt",
+      "Muhammad Ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abbas II of Egypt",
+     "ev": [
+      "Abbas II of Egypt",
+      "Khedive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-035",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من أسرة محمد علي؟",
+    "en": "Which of these is not from Muhammad Ali's dynasty?"
+   },
+   "a": {
+    "ar": "الزهراوي",
+    "en": "Al-Zahrawi"
+   },
+   "x": [
+    {
+     "ar": "الخديوي توفيق",
+     "en": "Tewfik Pasha"
+    },
+    {
+     "ar": "الملك فؤاد",
+     "en": "King Fuad"
+    },
+    {
+     "ar": "الملك فاروق",
+     "en": "King Farouk"
+    }
+   ],
+   "why": {
+    "ar": "الزهراوي عالم مسلم، والباقي من أسرة محمد علي.",
+    "en": "Al-Zahrawi is a scholar of the Islamic golden age; each of the others is from Muhammad Ali's dynasty."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Zahrawi",
+     "ev": [
+      "Al-Zahrawi",
+      "physician"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tewfik Pasha",
+     "ev": [
+      "Tewfik Pasha",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fuad I of Egypt",
+     "ev": [
+      "Fuad I of Egypt",
+      "Muhammad Ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Farouk of Egypt",
+     "ev": [
+      "Farouk of Egypt",
+      "Muhammad Ali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-036",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من أسرة محمد علي؟",
+    "en": "Which of these is not from Muhammad Ali's dynasty?"
+   },
+   "a": {
+    "ar": "ابن سينا",
+    "en": "Avicenna"
+   },
+   "x": [
+    {
+     "ar": "الملك فاروق",
+     "en": "King Farouk"
+    },
+    {
+     "ar": "الملك فؤاد",
+     "en": "King Fuad"
+    },
+    {
+     "ar": "إسماعيل باشا",
+     "en": "Isma'il Pasha"
+    }
+   ],
+   "why": {
+    "ar": "ابن سينا عالم مسلم، والباقي من أسرة محمد علي.",
+    "en": "Avicenna is a scholar of the Islamic golden age; each of the others is from Muhammad Ali's dynasty."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avicenna",
+     "ev": [
+      "Avicenna",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Farouk of Egypt",
+     "ev": [
+      "Farouk of Egypt",
+      "Muhammad Ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fuad I of Egypt",
+     "ev": [
+      "Fuad I of Egypt",
+      "Muhammad Ali"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Isma'il Pasha",
+     "ev": [
+      "Isma'il Pasha",
+      "Khedive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-037",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش من أسرة محمد علي؟",
+    "en": "Which of these is not from Muhammad Ali's dynasty?"
+   },
+   "a": {
+    "ar": "أبو جعفر المنصور",
+    "en": "Al-Mansur"
+   },
+   "x": [
+    {
+     "ar": "الخديوي توفيق",
+     "en": "Tewfik Pasha"
+    },
+    {
+     "ar": "عباس حلمي التاني",
+     "en": "Abbas II"
+    },
+    {
+     "ar": "سعيد باشا",
+     "en": "Sa'id of Egypt"
+    }
+   ],
+   "why": {
+    "ar": "أبو جعفر المنصور من الخلفاء العباسيين، والباقي من أسرة محمد علي.",
+    "en": "Al-Mansur is an Abbasid caliph; each of the others is from Muhammad Ali's dynasty."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Mansur",
+     "ev": [
+      "Al-Mansur",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tewfik Pasha",
+     "ev": [
+      "Tewfik Pasha",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abbas II of Egypt",
+     "ev": [
+      "Abbas II of Egypt",
+      "Khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sa'id of Egypt",
+     "ev": [
+      "Sa'id of Egypt",
+      "Muhammad Ali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-038",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش عالم مسلم؟",
+    "en": "Which of these is not a scholar of the Islamic golden age?"
+   },
+   "a": {
+    "ar": "قلاوون",
+    "en": "Qalawun"
+   },
+   "x": [
+    {
+     "ar": "الرازي",
+     "en": "Al-Razi"
+    },
+    {
+     "ar": "البيروني",
+     "en": "Al-Biruni"
+    },
+    {
+     "ar": "ابن الهيثم",
+     "en": "Ibn al-Haytham"
+    }
+   ],
+   "why": {
+    "ar": "قلاوون من سلاطين المماليك، والباقي عالم مسلم.",
+    "en": "Qalawun is a Mamluk sultan; each of the others is a scholar of the Islamic golden age."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Qalawun",
+     "ev": [
+      "Qalawun",
+      "Mamluk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abu Bakr al-Razi",
+     "ev": [
+      "Abu Bakr al-Razi",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Biruni",
+     "ev": [
+      "Al-Biruni",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ibn al-Haytham",
+     "ev": [
+      "Ibn al-Haytham",
+      "polymath"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-039",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش عالم مسلم؟",
+    "en": "Which of these is not a scholar of the Islamic golden age?"
+   },
+   "a": {
+    "ar": "أحمس الأول",
+    "en": "Ahmose I"
+   },
+   "x": [
+    {
+     "ar": "الخوارزمي",
+     "en": "Al-Khwarizmi"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "الزهراوي",
+     "en": "Al-Zahrawi"
+    }
+   ],
+   "why": {
+    "ar": "أحمس الأول من ملوك الفراعنة، والباقي عالم مسلم.",
+    "en": "Ahmose I is a pharaoh; each of the others is a scholar of the Islamic golden age."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmose I",
+     "ev": [
+      "Ahmose I",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Khwarizmi",
+     "ev": [
+      "Al-Khwarizmi",
+      "mathematician"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Avicenna",
+     "ev": [
+      "Avicenna",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Zahrawi",
+     "ev": [
+      "Al-Zahrawi",
+      "physician"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-040",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش عالم مسلم؟",
+    "en": "Which of these is not a scholar of the Islamic golden age?"
+   },
+   "a": {
+    "ar": "المأمون",
+    "en": "Al-Ma'mun"
+   },
+   "x": [
+    {
+     "ar": "ابن الهيثم",
+     "en": "Ibn al-Haytham"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "الرازي",
+     "en": "Al-Razi"
+    }
+   ],
+   "why": {
+    "ar": "المأمون من الخلفاء العباسيين، والباقي عالم مسلم.",
+    "en": "Al-Ma'mun is an Abbasid caliph; each of the others is a scholar of the Islamic golden age."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Ma'mun",
+     "ev": [
+      "Al-Ma'mun",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ibn al-Haytham",
+     "ev": [
+      "Ibn al-Haytham",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Avicenna",
+     "ev": [
+      "Avicenna",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abu Bakr al-Razi",
+     "ev": [
+      "Abu Bakr al-Razi",
+      "polymath"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-6-041",
+   "cat": "a-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-history",
+   "q": {
+    "ar": "مين فيهم مش عالم مسلم؟",
+    "en": "Which of these is not a scholar of the Islamic golden age?"
+   },
+   "a": {
+    "ar": "المتوكل",
+    "en": "Al-Mutawakkil"
+   },
+   "x": [
+    {
+     "ar": "البيروني",
+     "en": "Al-Biruni"
+    },
+    {
+     "ar": "الخوارزمي",
+     "en": "Al-Khwarizmi"
+    },
+    {
+     "ar": "الزهراوي",
+     "en": "Al-Zahrawi"
+    }
+   ],
+   "why": {
+    "ar": "المتوكل من الخلفاء العباسيين، والباقي عالم مسلم.",
+    "en": "Al-Mutawakkil is an Abbasid caliph; each of the others is a scholar of the Islamic golden age."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Mutawakkil",
+     "ev": [
+      "Al-Mutawakkil",
+      "Abbasid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Biruni",
+     "ev": [
+      "Al-Biruni",
+      "polymath"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Khwarizmi",
+     "ev": [
+      "Al-Khwarizmi",
+      "mathematician"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Zahrawi",
+     "ev": [
+      "Al-Zahrawi",
+      "physician"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -4,6 +4,7 @@
 //
 //   node scripts/draft-pack.mjs drafts/w-animals-1.txt          writes questions/packs/w-animals-1.json
 //   node scripts/draft-pack.mjs drafts/w-animals-1.txt --only=12,15   prints only those
+//   node scripts/draft-pack.mjs drafts/w-animals-1.txt --brief        prints only what needs a look
 //
 // A draft is blocks that start with "== type difficulty". Each text is written
 // "Arabic | English"; lists are separated by " ; ":
@@ -23,6 +24,7 @@
 //   fill   q: with ___ in both languages
 //   emoji  e: 🦁👑
 //   table  many questions of one shape (see "table" below)
+//   ranks, odds, emojis, tfs, nums, asks, fills   one line for each question (see "lists" below)
 //
 // "s:" names the article ("Cheetah", or "ar:عادل إمام"), then, if you like,
 // words the article uses to state the fact. The answer is added by itself.
@@ -42,12 +44,15 @@ if (!draft) {
   console.log("node scripts/draft-pack.mjs <draft.txt>");
   process.exit(1);
 }
+// --brief leaves out the sentences that matched, for lists whose rows were checked by eye.
+const brief = flags.includes("--brief");
 const only = flags.find((f) => f.startsWith("--only="))?.slice(7).split(",").map(Number);
 const pack = path.basename(draft, ".txt");
 const cat = CATEGORY_IDS.find((id) => pack.startsWith(`${id}-`));
 if (!cat) throw new Error(`the file name must start with a category id: ${CATEGORY_IDS.join(", ")}`);
 
 const bad = [];
+const bare = (text) => text.replace(/^(the|a|an)\s+/i, "");
 const bi = (text, n) => {
   const [ar, en, ...rest] = text.split("|").map((t) => t.trim());
   if (en === undefined) {
@@ -78,8 +83,9 @@ for (const raw of readFileSync(draft, "utf8").replace(/^\uFEFF/, "").split(/\r?\
 const questions = [];
 for (const [i, b] of blocks.entries()) {
   const n = i + 1;
-  if (b.type === "table") {
-    questions.push(...table(b, n));
+  const many = { table, ranks, odds, emojis, tfs, nums, asks, fills: asks }[b.type];
+  if (many) {
+    questions.push(...many(b, n));
     continue;
   }
   const q = { id: "", cat, d: b.d, type: b.type };
@@ -156,10 +162,166 @@ function table(b, n) {
     const lie = i % 8 === 7;
     const said = says && i % 4 === 3 ? { id: "", cat, d: Number(d), type: "tf", set, q: lie ? { ar: fill(says.ar, "ar", wrong[0]), en: fill(says.en, "en", wrong[0]) } : truth, a: !lie, ...(lie ? { note: truth } : {}) } : null;
     const q = said ?? { id: "", cat, d: Number(d), type: "mc", set, q: { ar: ask.ar.replace("{s}", ar), en: ask.en.replace("{s}", en) }, a: pick(right), x: wrong.map(pick) };
+    // "the Alhambra is in Spain." starts with a capital.
+    for (const text of [q.q, q.note]) if (text) text.en = text.en[0].toUpperCase() + text.en.slice(1);
     const from = source(title || en);
     // An Arabic article is searched for the answer in Arabic.
     const own = /^ar/.test(from.wiki) ? right.ar : right.en;
-    return { n, q, src: [{ ...from, ev: [], subject: own === right.ar ? ar : en, any: [own, ...right.ev].filter((e) => loose(own).includes(loose(e)) || loose(e).includes(loose(own))) }], table: true };
+    return { n, q, src: [{ ...from, ev: [], subject: own === right.ar ? ar : en, any: [own, ...right.ev].filter((e) => loose(own).includes(loose(e)) || loose(e).includes(loose(own))) }], table: true, about: en };
+  });
+}
+
+/** What every list below shares: its "x:" lines, its rows split at "|", and a fixed shuffle. */
+function parts(b, n, needsSet = true) {
+  const all = (letter) => b.lines.filter((l) => l.startsWith(`${letter}:`)).map((l) => l.slice(2).trim());
+  const rows = b.lines.filter((l) => !/^[a-z]:/.test(l)).map((l) => l.split("|").map((t) => t.trim()));
+  const set = all("k")[0];
+  if (!set && needsSet) bad.push(`${n}: "${b.type}" needs a "k:" line, a short name for its shape`);
+  const dice = (text) => [...text].reduce((h, c) => Math.imul(h ^ c.codePointAt(0), 16777619) >>> 0, 2166136261);
+  const shuffle = (list, salt, by = (x) => x.en) => [...list].sort((p, r) => dice(salt + by(p)) - dice(salt + by(r)));
+  return { all, rows, set, shuffle };
+}
+
+/**
+ * "Put these in order" from one long list of things with a value each.
+ * Rows: "difficulty | Arabic | English | value | Article title (if not the English name)".
+ * "g:" is the least difference between two neighbours, "r:" how many questions a
+ * row may be in (1). With an "m:" line (a question with {s}) the rows that end in
+ * "| +" are asked as a number too; "u:" is its unit.
+ */
+function ranks(b, n) {
+  const { all, rows, set, shuffle } = parts(b, n);
+  const asks = all("q").map((t) => bi(t, n));
+  const gap = Number(all("g")[0] ?? 1);
+  const amount = (v) => Number(v.replace(/[^\d.]/g, "")) * (/BC/.test(v) ? -1 : 1);
+  const list = rows.map(([d, ar, en, v, title, plus]) => ({ d: Number(d), ar, en, v, title: title && title !== "+" ? title : en, plus: plus === "+" || title === "+" }));
+  const out = [];
+  for (let round = 0; round < Number(all("r")[0] ?? 1); round++) {
+    let left = shuffle(list, `${set}${round}`);
+    for (;;) {
+      const four = [];
+      for (const row of left) if (four.length < 4 && four.every((f) => Math.abs(amount(f.v) - amount(row.v)) >= gap)) four.push(row);
+      if (four.length < 4) break;
+      left = left.filter((row) => !four.includes(row));
+      four.sort((p, q) => amount(p.v) - amount(q.v));
+      if (all("o")[0] === "down") four.reverse();
+      const items = four.map(({ ar, en, v }) => ({ ar, en, v }));
+      const hard = four.map((f) => f.d).sort()[2];
+      out.push({ n, q: { id: "", cat, d: hard, type: "order", set, q: asks[out.length % asks.length], items }, src: four.map((f, i) => ({ ...source(f.title), item: items[i] })), table: true });
+    }
+  }
+  const ask = all("m")[0] && bi(all("m")[0], n);
+  if (ask) for (const f of list.filter((f) => f.plus)) {
+    out.push({ n, q: { id: "", cat, d: f.d, type: "num", set: `${set}-num`, q: { ar: ask.ar.replace("{s}", f.ar), en: ask.en.replace("{s}", f.en) }, a: amount(f.v), ...(all("u")[0] ? { unit: bi(all("u")[0], n) } : {}) }, src: [source(f.title)], table: true, about: f.en });
+  }
+  return out;
+}
+
+/**
+ * "Odd one out" from groups of things. "g:" lines are the groups: "key | Arabic
+ * (as after مش) | English (as after "is not") | words its articles use, …".
+ * Rows: "key | Arabic | English | Article title (if not the English name)"; "!key"
+ * at the end names a group it must not be the odd one for. "r:" is how many
+ * questions a thing may be one of the three in (2). "q:" is the wording, with {g}.
+ */
+function odds(b, n) {
+  const { all, rows, set, shuffle } = parts(b, n);
+  const asks = all("q").map((t) => bi(t, n));
+  const levels = Number(all("d")[0] ?? 0);
+  const groups = new Map(all("g").map((t) => t.split("|").map((x) => x.trim())).map(([key, ar, en, ev, d]) => [key, { key, ar, en, ev: ev.split(",").map((x) => x.trim()), d: Number(d ?? (levels || 2)), rows: [] }]));
+  for (const row of rows) {
+    const never = row.filter((t) => t.startsWith("!")).flatMap((t) => t.slice(1).split(","));
+    const [key, ar, en, title] = row.filter((t) => !t.startsWith("!"));
+    if (!groups.has(key)) bad.push(`${n}: no group "${key}" for ${en}`);
+    else groups.get(key).rows.push({ key, ar, en, title: title || en, never });
+  }
+  const out = [];
+  const odd = new Map();
+  for (const g of groups.values()) {
+    for (let round = 0; round < Number(all("r")[0] ?? 2); round++) {
+      const mine = shuffle(g.rows, `${set}${round}`);
+      for (let at = 0; at + 3 <= mine.length; at += 3) {
+        const three = mine.slice(at, at + 3);
+        const others = [...groups.values()].filter((o) => o !== g).flatMap((o) => o.rows).filter((o) => !o.never.includes(g.key));
+        // Each thing takes its turn at being the odd one.
+        const one = shuffle(others, `${g.key}${round}${at}`).sort((p, r) => (odd.get(p.en) ?? 0) - (odd.get(r.en) ?? 0))[0];
+        if (!one) continue;
+        odd.set(one.en, (odd.get(one.en) ?? 0) + 1);
+        const of = groups.get(one.key);
+        const ask = asks.length ? asks[out.length % asks.length] : { ar: "مين فيهم مش {g}؟", en: "Which of these is not {g}?" };
+        const pick = ({ ar, en }) => ({ ar, en });
+        const cite = (thing, group) => ({ ...source(thing.title), ev: [], member: [bare(source(thing.title).title.replace(/\s*\(.*\)$/, "")), group.ev] });
+        out.push({
+          n,
+          q: { id: "", cat, d: Math.max(g.d, 1), type: "odd", set, q: { ar: ask.ar.replace("{g}", g.ar), en: ask.en.replace("{g}", g.en) }, a: pick(one), x: three.map(pick), why: { ar: `${one.ar} ${of.ar}، والباقي ${g.ar}.`, en: `${one.en} is ${of.en}; each of the others is ${g.en}.` } },
+          src: [cite(one, of), ...three.map((t) => cite(t, g))],
+          table: true,
+        });
+      }
+    }
+  }
+  return out;
+}
+
+/** Emoji puzzles: "difficulty | 🦁👑 | Arabic | English | Article title". "s:" has the words an article uses for its kind ("film"); the wrong answers are other rows. */
+function emojis(b, n) {
+  const { all, rows, shuffle } = parts(b, n, false);
+  const ask = bi(all("q")[0], n);
+  const list = rows.map(([d, emoji, ar, en, title]) => ({ d: Number(d), emoji, ar, en, title: title || en }));
+  const pick = ({ ar, en }) => ({ ar, en });
+  return list.map((r) => ({
+    n,
+    q: { id: "", cat, d: r.d, type: "emoji", emoji: r.emoji, q: ask, a: pick(r), x: shuffle(list.filter((o) => o !== r), r.en).slice(0, 3).map(pick) },
+    src: [{ ...source(r.title), ev: [], member: [/^ar/.test(source(r.title).wiki) ? r.ar : bare(r.en), all("s").flatMap((t) => t.split(",").map((x) => x.trim()))] }],
+    table: true,
+    about: r.en,
+  }));
+}
+
+/**
+ * An article and, after it, words that help find the right sentence ("Bat | vision, blind").
+ * A riddle writes "puzzle | the sum, or -" instead; its note is the working.
+ */
+function hinted([title, words], note) {
+  if (title === "puzzle") return { wiki: "puzzle", title: note?.en ?? "", ...(words && words !== "-" ? { calc: words } : {}) };
+  return { ...source(title ?? ""), hint: (words ?? "").replace(/,/g, " ") };
+}
+
+/** True or false: "difficulty | T | Arabic | English | Article title | words", and for a false one "difficulty | F | Arabic | English | the truth in Arabic | in English | Article title | words". */
+function tfs(b, n) {
+  return parts(b, n, false).rows.map(([d, a, ar, en, ...rest]) => {
+    const note = a === "F" || rest[2] === "puzzle" ? { ar: rest.shift(), en: rest.shift() } : null;
+    if (!rest.length) bad.push(`${n}: no article for "${en}"`);
+    return { n, q: { id: "", cat, d: Number(d), type: "tf", q: { ar, en }, a: a === "T", ...(note ? { note } : {}) }, src: [hinted(rest, note)] };
+  });
+}
+
+/** Closest number: "difficulty | Arabic | English | number | unit (Arabic / English, or -) | Article title | words". */
+function nums(b, n) {
+  return parts(b, n, false).rows.map(([d, ar, en, a, unit, ...rest]) => {
+    const [uar, uen] = unit === "-" ? [] : unit.split(" / ").map((t) => t.trim());
+    const [nar, nen] = (rest[2] ?? "").split(" / ").map((t) => t.trim());
+    const note = nar ? { ar: nar, en: nen ?? nar } : null;
+    return { n, q: { id: "", cat, d: Number(d), type: "num", q: { ar, en }, a: Number(a.replace(/,/g, "")), ...(uar ? { unit: { ar: uar, en: uen ?? uar } } : {}), ...(note ? { note } : {}) }, src: [hinted(rest, note)] };
+  });
+}
+
+/**
+ * One line for each hand-written question ("asks"), or gap to fill ("fills"):
+ * "difficulty | Arabic | English | answer / in English | wrong / in English ; … ; … | Article title | words | note / in English".
+ * "s:" names one article for the whole block; the lines then leave it out.
+ */
+function asks(b, n) {
+  const { all, rows } = parts(b, n, false);
+  const both = (text) => {
+    const [ar, en] = text.split(" / ").map((t) => t.trim());
+    return { ar, en: en ?? ar };
+  };
+  return rows.map(([d, ar, en, a, x, ...rest]) => {
+    const title = all("s")[0] ?? rest.shift();
+    const [words, note] = rest;
+    if (!x || !title) bad.push(`${n}: something is missing in "${en}"`);
+    return { n, q: { id: "", cat, d: Number(d), type: b.type === "fills" ? "fill" : "mc", q: { ar, en }, a: both(a ?? ""), x: (x ?? "").split(" ; ").map(both), ...(note ? { note: both(note) } : {}) }, src: [hinted([title, words], note && both(note))] };
   });
 }
 
@@ -207,7 +369,6 @@ function bestEvidence(text, answers, about, title) {
   return { ev: [best.answer, ...top], score: best.score, title };
 }
 
-const bare = (text) => text.replace(/^(the|a|an)\s+/i, "");
 const wanted = questions.flatMap(({ src }) => src.filter((s) => s.wiki !== "puzzle").map((s) => [s.wiki, s.title]));
 const pages = await getPages(wanted, { log: (line) => console.log(line) });
 
@@ -215,10 +376,20 @@ const library = readPacks().filter((p) => p.name !== pack).flatMap((p) => p.ques
 const content = (q) => new Set(words([headline(q), ...(q.clues ?? []).map((c) => c.en)].join(" ")).map((t) => t.key));
 const known = library.filter((q) => q.type !== "pic").map((q) => ({ q, answer: loose(typeof q.a === "object" ? (q.a?.en ?? "") : String(q.a ?? "")), set: content(q) }));
 const inDraft = [];
+// A row of a list whose subject and answer the library already has together, in any words, is left out.
+const heads = library.filter((q) => q.type !== "pic").map((q) => ({ id: q.id, type: q.type, head: ` ${loose([headline(q), ...(q.type === "odd" ? [q.why?.en] : [])].join(" "))} `, answer: loose(typeof q.a === "object" ? (q.a?.en ?? "") : String(q.a ?? "")) }));
+const askedBefore = (q, about) => {
+  const answer = loose(typeof q.a === "object" ? q.a.en : String(q.a));
+  if (q.type === "tf") return heads.find((h) => h.head.trim() === loose(q.q.en));
+  if (q.type === "emoji") return heads.find((h) => h.type === "emoji" && h.answer === answer);
+  return heads.find((h) => h.type !== "odd" && (h.answer === answer || (h.type === "tf" && h.head.includes(` ${answer} `))) && h.head.includes(` ${loose(about)} `));
+};
+let already = 0;
 
 const kept = [];
 const report = [];
-questions.forEach(({ n, q, src, table }, at) => {
+questions.forEach(({ n, q, src, table, about }, at) => {
+  if (about && q.a !== undefined && askedBefore(q, about)) return void already++;
   const problems = [];
   const notes = [];
   const snips = [];
@@ -232,7 +403,13 @@ questions.forEach(({ n, q, src, table }, at) => {
       return { wiki: s.wiki, title: s.title, ev: s.ev };
     }
     let ev = s.ev;
-    if (s.item) {
+    if (s.member) {
+      // Its own article has to use one of the group's words close to its name.
+      const [name, kinds] = s.member;
+      // "Altocumulus cloud" already has the word "cloud" in it: cite the two halves.
+      const rest = (k) => name.replace(new RegExp(`\\s*${k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*`, "i"), " ").trim();
+      ev = kinds.map((k) => (plain(name).includes(plain(k)) && rest(k).length > 2 ? [rest(k), k] : [name, k])).find((e) => findEvidence(page.text, e).ok) ?? [name, kinds[0]];
+    } else if (s.item) {
       const about = [s.item.en, s.item.ar, s.title, q.q?.en].join(" ");
       const found = ev.length >= 2 ? null : bestEvidence(page.text, [s.item.v.replace(/[^\d.,]/g, "") || s.item.v], `${about} ${ev.join(" ")}`, s.title);
       if (found) ev = found.ev;
@@ -258,7 +435,7 @@ questions.forEach(({ n, q, src, table }, at) => {
       }
       if (ev.length < 2) {
         const lang = /^ar/.test(s.wiki) ? "ar" : "en";
-        const about = [q.type === "who" ? "" : (q.q?.[lang] ?? ""), ...(q.clues ?? []).map((c) => c[lang]), q.why?.[lang], q.note?.[lang], ev.join(" ")].join(" ");
+        const about = [q.type === "who" ? "" : (q.q?.[lang] ?? ""), ...(q.clues ?? []).map((c) => c[lang]), q.why?.[lang], q.note?.[lang], ev.join(" "), s.hint].join(" ");
         const found = bestEvidence(page.text, ev.length && !options.length ? ev : options.length ? options : [bare(s.title)], about, s.title);
         if (found) ev = [...new Set([...ev, ...found.ev])].slice(0, 5);
         else if (s.any) ev = [s.any.find((a) => plain(page.text).includes(plain(a))), bare(s.title.replace(/\s*\(.*\)$/, ""))].filter(Boolean);
@@ -274,7 +451,7 @@ questions.forEach(({ n, q, src, table }, at) => {
     if (got.ok) snips.push(got.snippet.replace(/\s+/g, " ").slice(0, 230));
     else {
       problems.push(got.missing.length ? `"${s.title}" does not contain: ${got.missing.join(" / ")}` : `"${s.title}": the words are ${got.apart} characters apart (limit ${WINDOW})`);
-      const near = bestEvidence(page.text, options_(q, s), [headline(q), ev.join(" ")].join(" "), s.title);
+      const near = bestEvidence(page.text, options_(q, s), [headline(q), ev.join(" "), s.hint].join(" "), s.title);
       if (near) {
         const seen = findEvidence(page.text, near.ev);
         if (seen.ok) problems.push(`   nearest: …${seen.snippet.slice(0, 230)}…`);
@@ -304,10 +481,11 @@ questions.forEach(({ n, q, src, table }, at) => {
 
 for (const r of report) {
   if (only && !only.includes(r.at)) continue;
+  if (brief && !r.problems.length && !r.notes.length) continue;
   const answer = typeof r.q.a === "object" ? r.q.a?.en : (r.q.a ?? r.q.items?.map((i) => `${i.en} ${i.v}`).join(" < "));
   console.log(`${r.problems.length ? "FIX " : "ok  "}${String(r.at).padStart(3, "0")} ${headline(r.q).slice(0, 110)} => ${answer}`);
   for (const p of r.problems) console.log(`      ${p}`);
-  if (!r.problems.length) for (const s of r.snips) console.log(`      …${s}…`);
+  if (!r.problems.length && !brief) for (const s of r.snips) console.log(`      …${s}…`);
   for (const note of [...new Set(r.notes)].slice(0, 3)) console.log(`      ${note}`);
 }
 for (const line of bad) console.log(`FIX block ${line}`);
@@ -320,7 +498,7 @@ for (const q of kept) {
   kinds[q.type] = (kinds[q.type] ?? 0) + 1;
   levels[q.d]++;
 }
-console.log(`\n${kept.length} of ${questions.length} written to questions/packs/${pack}.json${before}: ${Object.entries(kinds).map(([k, v]) => `${k} ${v}`).join(", ")}; easy ${levels[1]}, medium ${levels[2]}, hard ${levels[3]}. ${report.filter((r) => r.notes.length).length} may repeat, ${questions.length - kept.length} to fix.`);
+console.log(`\n${kept.length} of ${questions.length} written to questions/packs/${pack}.json${before}: ${Object.entries(kinds).map(([k, v]) => `${k} ${v}`).join(", ")}; easy ${levels[1]}, medium ${levels[2]}, hard ${levels[3]}. ${report.filter((r) => r.notes.length).length} may repeat, ${report.filter((r) => r.problems.length).length} to fix, ${already} left out as already asked.`);
 
 function options_(q, s) {
   return s.any ?? (q.type === "num" ? [String(q.a)] : q.a && typeof q.a === "object" ? [q.a.en, bare(q.a.en), q.a.ar] : [bare(s.title)]);

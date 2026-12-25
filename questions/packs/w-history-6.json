@@ -1,0 +1,3691 @@
+{
+ "pack": "w-history-6",
+ "questions": [
+  {
+   "id": "w-history-6-001",
+   "cat": "w-history",
+   "d": 2,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "فتح القسطنطينية",
+     "en": "The fall of Constantinople",
+     "v": "1453"
+    },
+    {
+     "ar": "حريق لندن الكبير",
+     "en": "The Great Fire of London",
+     "v": "1666"
+    },
+    {
+     "ar": "أول أوليمبياد حديثة في أثينا",
+     "en": "The first modern Olympics",
+     "v": "1896"
+    },
+    {
+     "ar": "بداية الحرب العالمية الأولى",
+     "en": "The First World War begins",
+     "v": "1914"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fall of Constantinople",
+     "ev": [
+      "1453",
+      "fall",
+      "constantinople"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great Fire of London",
+     "ev": [
+      "1666",
+      "great",
+      "fire",
+      "london"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1896 Summer Olympics",
+     "ev": [
+      "1896",
+      "olympics",
+      "summer",
+      "put"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "World War I",
+     "ev": [
+      "1914",
+      "war"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-002",
+   "cat": "w-history",
+   "d": 1,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "معركة ماراثون",
+     "en": "The Battle of Marathon",
+     "v": "490 BC"
+    },
+    {
+     "ar": "غرق تيتانيك",
+     "en": "The Titanic sinks",
+     "v": "1912"
+    },
+    {
+     "ar": "نهاية الحرب العالمية التانية",
+     "en": "The Second World War ends",
+     "v": "1945"
+    },
+    {
+     "ar": "أول إنسان على القمر",
+     "en": "First people on the Moon",
+     "v": "1969"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battle of Marathon",
+     "ev": [
+      "490",
+      "battle",
+      "marathon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanic",
+     "ev": [
+      "1912",
+      "titanic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "World War II",
+     "ev": [
+      "1945",
+      "second",
+      "war"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apollo 11",
+     "ev": [
+      "1969",
+      "moon",
+      "apollo",
+      "put"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-003",
+   "cat": "w-history",
+   "d": 3,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تتويج شارلمان",
+     "en": "Charlemagne is crowned emperor",
+     "v": "800"
+    },
+    {
+     "ar": "جنكيز خان يبقى خان المغول",
+     "en": "Genghis Khan is proclaimed ruler",
+     "v": "1206"
+    },
+    {
+     "ar": "الثورة الفرنسية",
+     "en": "The French Revolution begins",
+     "v": "1789"
+    },
+    {
+     "ar": "الثورة الروسية",
+     "en": "The Russian Revolution",
+     "v": "1917"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charlemagne",
+     "ev": [
+      "800",
+      "charlemagne",
+      "emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Genghis Khan",
+     "ev": [
+      "1206",
+      "genghis",
+      "khan",
+      "ruler"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "French Revolution",
+     "ev": [
+      "1789",
+      "french",
+      "revolution"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Russian Revolution",
+     "ev": [
+      "1917",
+      "russian",
+      "revolutions",
+      "events"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-004",
+   "cat": "w-history",
+   "d": 2,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "اغتيال يوليوس قيصر",
+     "en": "Julius Caesar is assassinated",
+     "v": "44 BC"
+    },
+    {
+     "ar": "معركة ووترلو",
+     "en": "The Battle of Waterloo",
+     "v": "1815"
+    },
+    {
+     "ar": "سقوط سور برلين",
+     "en": "The Berlin Wall falls",
+     "v": "1989"
+    },
+    {
+     "ar": "نيلسون مانديلا يبقى رئيس",
+     "en": "Mandela becomes president",
+     "v": "1994"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Assassination of Julius Caesar",
+     "ev": [
+      "44",
+      "julius",
+      "caesar",
+      "assassination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battle of Waterloo",
+     "ev": [
+      "1815",
+      "battle",
+      "waterloo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Berlin Wall",
+     "ev": [
+      "1989",
+      "berlin",
+      "wall"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nelson Mandela",
+     "ev": [
+      "1994",
+      "mandela",
+      "nelson",
+      "president"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-005",
+   "cat": "w-history",
+   "d": 2,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "كولومبوس يوصل أمريكا",
+     "en": "Columbus reaches America",
+     "v": "1492"
+    },
+    {
+     "ar": "افتتاح برج إيفل",
+     "en": "The Eiffel Tower opens",
+     "v": "1889"
+    },
+    {
+     "ar": "اغتيال كينيدي",
+     "en": "President Kennedy is assassinated",
+     "v": "1963"
+    },
+    {
+     "ar": "كارثة تشيرنوبل",
+     "en": "The Chernobyl disaster",
+     "v": "1986"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Christopher Columbus",
+     "ev": [
+      "1492",
+      "columbus",
+      "americas",
+      "christopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eiffel Tower",
+     "ev": [
+      "1889",
+      "eiffel",
+      "tower"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Assassination of John F. Kennedy",
+     "ev": [
+      "1963",
+      "president",
+      "kennedy",
+      "assassination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chernobyl disaster",
+     "ev": [
+      "1986",
+      "chernobyl",
+      "disaster"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-006",
+   "cat": "w-history",
+   "d": 2,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "حرق روما أيام نيرون",
+     "en": "The Great Fire of Rome",
+     "v": "64"
+    },
+    {
+     "ar": "نابليون يبقى إمبراطور",
+     "en": "Napoleon crowns himself emperor",
+     "v": "1804"
+    },
+    {
+     "ar": "بداية الحرب الأهلية الأمريكية",
+     "en": "The American Civil War begins",
+     "v": "1861"
+    },
+    {
+     "ar": "نزول ورق اليورو",
+     "en": "Euro notes enter use",
+     "v": "2002"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Fire of Rome",
+     "ev": [
+      "64",
+      "great",
+      "fire",
+      "rome"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coronation of Napoleon",
+     "ev": [
+      "1804",
+      "napoleon",
+      "coronation",
+      "emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "American Civil War",
+     "ev": [
+      "1861",
+      "american",
+      "civil",
+      "war"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Euro",
+     "ev": [
+      "2002",
+      "euro",
+      "notes",
+      "entered"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-007",
+   "cat": "w-history",
+   "d": 2,
+   "type": "order",
+   "set": "world-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these events in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الماجنا كارتا",
+     "en": "Magna Carta is sealed",
+     "v": "1215"
+    },
+    {
+     "ar": "سقوط الأندلس (غرناطة)",
+     "en": "The fall of Granada",
+     "v": "1492"
+    },
+    {
+     "ar": "استقلال أمريكا",
+     "en": "US Declaration of Independence",
+     "v": "1776"
+    },
+    {
+     "ar": "استقلال الهند",
+     "en": "India becomes independent",
+     "v": "1947"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Magna Carta",
+     "ev": [
+      "1215",
+      "magna",
+      "carta",
+      "events"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fall of Granada",
+     "ev": [
+      "1492",
+      "granada"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "United States Declaration of Independence",
+     "ev": [
+      "1776",
+      "declaration",
+      "independence",
+      "united"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Indian Independence Act 1947",
+     "ev": [
+      "1947",
+      "indian",
+      "independence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-008",
+   "cat": "w-history",
+   "d": 1,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "سقوط سور برلين: كان سنة كام؟",
+    "en": "The Berlin Wall falls: in which year?"
+   },
+   "a": 1989,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Berlin Wall",
+     "ev": [
+      "1989",
+      "berlin",
+      "wall"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-009",
+   "cat": "w-history",
+   "d": 1,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "الثورة الفرنسية: كان سنة كام؟",
+    "en": "The French Revolution begins: in which year?"
+   },
+   "a": 1789,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "French Revolution",
+     "ev": [
+      "1789",
+      "french",
+      "revolution"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-010",
+   "cat": "w-history",
+   "d": 1,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "استقلال أمريكا: كان سنة كام؟",
+    "en": "US Declaration of Independence: in which year?"
+   },
+   "a": 1776,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "United States Declaration of Independence",
+     "ev": [
+      "1776",
+      "declaration",
+      "independence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-011",
+   "cat": "w-history",
+   "d": 2,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "فتح القسطنطينية: كان سنة كام؟",
+    "en": "The fall of Constantinople: in which year?"
+   },
+   "a": 1453,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fall of Constantinople",
+     "ev": [
+      "1453",
+      "constantinople",
+      "fall"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-012",
+   "cat": "w-history",
+   "d": 2,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "معركة ووترلو: كان سنة كام؟",
+    "en": "The Battle of Waterloo: in which year?"
+   },
+   "a": 1815,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battle of Waterloo",
+     "ev": [
+      "1815",
+      "battle",
+      "waterloo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-013",
+   "cat": "w-history",
+   "d": 2,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "حريق لندن الكبير: كان سنة كام؟",
+    "en": "The Great Fire of London: in which year?"
+   },
+   "a": 1666,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Fire of London",
+     "ev": [
+      "1666",
+      "great",
+      "fire",
+      "london"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-014",
+   "cat": "w-history",
+   "d": 2,
+   "type": "num",
+   "set": "world-order-num",
+   "q": {
+    "ar": "كارثة تشيرنوبل: كان سنة كام؟",
+    "en": "The Chernobyl disaster: in which year?"
+   },
+   "a": 1986,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chernobyl disaster",
+     "ev": [
+      "1986",
+      "chernobyl",
+      "disaster"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-015",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم نابليون بونابرت؟",
+    "en": "Which country did Napoleon Bonaparte lead?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "روسيا القيصرية",
+     "en": "Russia"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Napoleon",
+     "ev": [
+      "France",
+      "napoleon",
+      "bonaparte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-017",
+   "cat": "w-history",
+   "d": 1,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم أبراهام لينكولن؟",
+    "en": "Which country did Abraham Lincoln lead?"
+   },
+   "a": {
+    "ar": "أمريكا",
+    "en": "United States"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كوبا",
+     "en": "Cuba"
+    },
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abraham Lincoln",
+     "ev": [
+      "United States",
+      "abraham",
+      "lincoln"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-021",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم ماو تسي تونج؟",
+    "en": "Which country did Mao Zedong lead?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "ماليزيا",
+     "en": "Malaysia"
+    },
+    {
+     "ar": "باكستان",
+     "en": "Pakistan"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mao Zedong",
+     "ev": [
+      "China",
+      "mao",
+      "zedong",
+      "leader"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-022",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم مارجريت تاتشر؟",
+    "en": "Which country did Margaret Thatcher lead?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "الاتحاد السوفيتي",
+     "en": "Soviet Union"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Margaret Thatcher",
+     "ev": [
+      "United Kingdom",
+      "margaret",
+      "thatcher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-023",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم إنديرا غاندي؟",
+    "en": "Which country did Indira Gandhi lead?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "باكستان",
+     "en": "Pakistan"
+    },
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Indira Gandhi",
+     "ev": [
+      "India",
+      "indira",
+      "gandhi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-024",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم ميخائيل جورباتشوف؟",
+    "en": "Which country did Mikhail Gorbachev lead?"
+   },
+   "a": {
+    "ar": "الاتحاد السوفيتي",
+    "en": "Soviet Union"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mikhail Gorbachev",
+     "ev": [
+      "Soviet Union",
+      "mikhail",
+      "gorbachev"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-027",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم محمد علي جناح؟",
+    "en": "Which country did Muhammad Ali Jinnah lead?"
+   },
+   "a": {
+    "ar": "باكستان",
+    "en": "Pakistan"
+   },
+   "x": [
+    {
+     "ar": "إمبراطورية المغول",
+     "en": "The Mongol Empire"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhammad Ali Jinnah",
+     "ev": [
+      "Pakistan",
+      "muhammad",
+      "ali",
+      "jinnah"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-028",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم كوبلاي خان؟",
+    "en": "Which country did Kublai Khan lead?"
+   },
+   "a": {
+    "ar": "إمبراطورية المغول",
+    "en": "The Mongol Empire"
+   },
+   "x": [
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "باكستان",
+     "en": "Pakistan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kublai Khan",
+     "ev": [
+      "the Mongol Empire",
+      "kublai",
+      "khan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-029",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم بطرس الأكبر؟",
+    "en": "Which country did Peter the Great lead?"
+   },
+   "a": {
+    "ar": "روسيا القيصرية",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peter the Great",
+     "ev": [
+      "Russia",
+      "peter",
+      "great"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-031",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم أوتو فون بسمارك؟",
+    "en": "Which country did Otto von Bismarck lead?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "روسيا القيصرية",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Otto von Bismarck",
+     "ev": [
+      "Germany",
+      "otto",
+      "bismarck",
+      "von"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-032",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم عيدي أمين؟",
+    "en": "Which country did Idi Amin lead?"
+   },
+   "a": {
+    "ar": "أوغندا",
+    "en": "Uganda"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "الكونغو",
+     "en": "Congo"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Idi Amin",
+     "ev": [
+      "Uganda",
+      "idi",
+      "amin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-034",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم باتريس لومومبا؟",
+    "en": "Which country did Patrice Lumumba lead?"
+   },
+   "a": {
+    "ar": "الكونغو",
+    "en": "Congo"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "en": "South Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patrice Lumumba",
+     "ev": [
+      "Congo",
+      "patrice",
+      "lumumba",
+      "leader"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-036",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "leader-country",
+   "q": {
+    "ar": "في أنهي بلد كان حكم مهاتير محمد؟",
+    "en": "Which country did Mahathir Mohamad lead?"
+   },
+   "a": {
+    "ar": "ماليزيا",
+    "en": "Malaysia"
+   },
+   "x": [
+    {
+     "ar": "باكستان",
+     "en": "Pakistan"
+    },
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mahathir Mohamad",
+     "ev": [
+      "Malaysia",
+      "mahathir",
+      "mohamad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-038",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رئيس أمريكي؟",
+    "en": "Which of these is not a US president?"
+   },
+   "a": {
+    "ar": "مايكل فاراداي",
+    "en": "Michael Faraday"
+   },
+   "x": [
+    {
+     "ar": "دوايت أيزنهاور",
+     "en": "Dwight D. Eisenhower"
+    },
+    {
+     "ar": "جورج واشنطن",
+     "en": "George Washington"
+    },
+    {
+     "ar": "جون كينيدي",
+     "en": "John F. Kennedy"
+    }
+   ],
+   "why": {
+    "ar": "مايكل فاراداي عالم، والباقي رئيس أمريكي.",
+    "en": "Michael Faraday is a scientist; each of the others is a US president."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Faraday",
+     "ev": [
+      "Michael Faraday",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dwight D. Eisenhower",
+     "ev": [
+      "Dwight D. Eisenhower",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "George Washington",
+     "ev": [
+      "George Washington",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "John F. Kennedy",
+     "ev": [
+      "John F. Kennedy",
+      "president of the United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-039",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رئيس أمريكي؟",
+    "en": "Which of these is not a US president?"
+   },
+   "a": {
+    "ar": "تراجان",
+    "en": "Trajan"
+   },
+   "x": [
+    {
+     "ar": "فرانكلين روزفلت",
+     "en": "Franklin D. Roosevelt"
+    },
+    {
+     "ar": "توماس جيفرسون",
+     "en": "Thomas Jefferson"
+    },
+    {
+     "ar": "أبراهام لينكولن",
+     "en": "Abraham Lincoln"
+    }
+   ],
+   "why": {
+    "ar": "تراجان إمبراطور روماني، والباقي رئيس أمريكي.",
+    "en": "Trajan is a Roman emperor; each of the others is a US president."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trajan",
+     "ev": [
+      "Trajan",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Franklin D. Roosevelt",
+     "ev": [
+      "Franklin D. Roosevelt",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thomas Jefferson",
+     "ev": [
+      "Thomas Jefferson",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abraham Lincoln",
+     "ev": [
+      "Abraham Lincoln",
+      "president of the United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-040",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رئيس أمريكي؟",
+    "en": "Which of these is not a US president?"
+   },
+   "a": {
+    "ar": "جيمس كوك",
+    "en": "James Cook"
+   },
+   "x": [
+    {
+     "ar": "توماس جيفرسون",
+     "en": "Thomas Jefferson"
+    },
+    {
+     "ar": "جورج واشنطن",
+     "en": "George Washington"
+    },
+    {
+     "ar": "أبراهام لينكولن",
+     "en": "Abraham Lincoln"
+    }
+   ],
+   "why": {
+    "ar": "جيمس كوك مستكشف أو رحالة، والباقي رئيس أمريكي.",
+    "en": "James Cook is an explorer; each of the others is a US president."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "James Cook",
+     "ev": [
+      "James Cook",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thomas Jefferson",
+     "ev": [
+      "Thomas Jefferson",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "George Washington",
+     "ev": [
+      "George Washington",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abraham Lincoln",
+     "ev": [
+      "Abraham Lincoln",
+      "president of the United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-041",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رئيس أمريكي؟",
+    "en": "Which of these is not a US president?"
+   },
+   "a": {
+    "ar": "نيتشه",
+    "en": "Friedrich Nietzsche"
+   },
+   "x": [
+    {
+     "ar": "جون كينيدي",
+     "en": "John F. Kennedy"
+    },
+    {
+     "ar": "فرانكلين روزفلت",
+     "en": "Franklin D. Roosevelt"
+    },
+    {
+     "ar": "دوايت أيزنهاور",
+     "en": "Dwight D. Eisenhower"
+    }
+   ],
+   "why": {
+    "ar": "نيتشه فيلسوف، والباقي رئيس أمريكي.",
+    "en": "Friedrich Nietzsche is a philosopher; each of the others is a US president."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Friedrich Nietzsche",
+     "ev": [
+      "Friedrich Nietzsche",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "John F. Kennedy",
+     "ev": [
+      "John F. Kennedy",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Franklin D. Roosevelt",
+     "ev": [
+      "Franklin D. Roosevelt",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dwight D. Eisenhower",
+     "ev": [
+      "Dwight D. Eisenhower",
+      "president of the United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-042",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش إمبراطور روماني؟",
+    "en": "Which of these is not a Roman emperor?"
+   },
+   "a": {
+    "ar": "لويس باستير",
+    "en": "Louis Pasteur"
+   },
+   "x": [
+    {
+     "ar": "هادريان",
+     "en": "Hadrian"
+    },
+    {
+     "ar": "نيرون",
+     "en": "Nero"
+    },
+    {
+     "ar": "قسطنطين الأكبر",
+     "en": "Constantine the Great"
+    }
+   ],
+   "why": {
+    "ar": "لويس باستير عالم، والباقي إمبراطور روماني.",
+    "en": "Louis Pasteur is a scientist; each of the others is a Roman emperor."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Louis Pasteur",
+     "ev": [
+      "Louis Pasteur",
+      "chemist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hadrian",
+     "ev": [
+      "Hadrian",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nero",
+     "ev": [
+      "Nero",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine the Great",
+     "ev": [
+      "Constantine the Great",
+      "Roman emperor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-043",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش إمبراطور روماني؟",
+    "en": "Which of these is not a Roman emperor?"
+   },
+   "a": {
+    "ar": "كونفوشيوس",
+    "en": "Confucius"
+   },
+   "x": [
+    {
+     "ar": "كاليجولا",
+     "en": "Caligula"
+    },
+    {
+     "ar": "أغسطس",
+     "en": "Augustus"
+    },
+    {
+     "ar": "تراجان",
+     "en": "Trajan"
+    }
+   ],
+   "why": {
+    "ar": "كونفوشيوس فيلسوف، والباقي إمبراطور روماني.",
+    "en": "Confucius is a philosopher; each of the others is a Roman emperor."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Confucius",
+     "ev": [
+      "Confucius",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caligula",
+     "ev": [
+      "Caligula",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Augustus",
+     "ev": [
+      "Augustus",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Trajan",
+     "ev": [
+      "Trajan",
+      "Roman emperor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-044",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش إمبراطور روماني؟",
+    "en": "Which of these is not a Roman emperor?"
+   },
+   "a": {
+    "ar": "نيلز بور",
+    "en": "Niels Bohr"
+   },
+   "x": [
+    {
+     "ar": "هادريان",
+     "en": "Hadrian"
+    },
+    {
+     "ar": "كاليجولا",
+     "en": "Caligula"
+    },
+    {
+     "ar": "قسطنطين الأكبر",
+     "en": "Constantine the Great"
+    }
+   ],
+   "why": {
+    "ar": "نيلز بور عالم، والباقي إمبراطور روماني.",
+    "en": "Niels Bohr is a scientist; each of the others is a Roman emperor."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Niels Bohr",
+     "ev": [
+      "Niels Bohr",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hadrian",
+     "ev": [
+      "Hadrian",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caligula",
+     "ev": [
+      "Caligula",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine the Great",
+     "ev": [
+      "Constantine the Great",
+      "Roman emperor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-045",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش إمبراطور روماني؟",
+    "en": "Which of these is not a Roman emperor?"
+   },
+   "a": {
+    "ar": "فرانكلين روزفلت",
+    "en": "Franklin D. Roosevelt"
+   },
+   "x": [
+    {
+     "ar": "نيرون",
+     "en": "Nero"
+    },
+    {
+     "ar": "تراجان",
+     "en": "Trajan"
+    },
+    {
+     "ar": "أغسطس",
+     "en": "Augustus"
+    }
+   ],
+   "why": {
+    "ar": "فرانكلين روزفلت رئيس أمريكي، والباقي إمبراطور روماني.",
+    "en": "Franklin D. Roosevelt is a US president; each of the others is a Roman emperor."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Franklin D. Roosevelt",
+     "ev": [
+      "Franklin D. Roosevelt",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nero",
+     "ev": [
+      "Nero",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Trajan",
+     "ev": [
+      "Trajan",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Augustus",
+     "ev": [
+      "Augustus",
+      "Roman emperor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-046",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش مستكشف أو رحالة؟",
+    "en": "Which of these is not an explorer?"
+   },
+   "a": {
+    "ar": "هادريان",
+    "en": "Hadrian"
+   },
+   "x": [
+    {
+     "ar": "ابن بطوطة",
+     "en": "Ibn Battuta"
+    },
+    {
+     "ar": "جيمس كوك",
+     "en": "James Cook"
+    },
+    {
+     "ar": "كريستوفر كولومبوس",
+     "en": "Christopher Columbus"
+    }
+   ],
+   "why": {
+    "ar": "هادريان إمبراطور روماني، والباقي مستكشف أو رحالة.",
+    "en": "Hadrian is a Roman emperor; each of the others is an explorer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hadrian",
+     "ev": [
+      "Hadrian",
+      "Roman emperor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ibn Battuta",
+     "ev": [
+      "Ibn Battuta",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Cook",
+     "ev": [
+      "James Cook",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Christopher Columbus",
+     "ev": [
+      "Christopher Columbus",
+      "explorer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-047",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش مستكشف أو رحالة؟",
+    "en": "Which of these is not an explorer?"
+   },
+   "a": {
+    "ar": "إيمانويل كانط",
+    "en": "Immanuel Kant"
+   },
+   "x": [
+    {
+     "ar": "فرديناند ماجلان",
+     "en": "Ferdinand Magellan"
+    },
+    {
+     "ar": "ماركو بولو",
+     "en": "Marco Polo"
+    },
+    {
+     "ar": "فاسكو دا جاما",
+     "en": "Vasco da Gama"
+    }
+   ],
+   "why": {
+    "ar": "إيمانويل كانط فيلسوف، والباقي مستكشف أو رحالة.",
+    "en": "Immanuel Kant is a philosopher; each of the others is an explorer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Immanuel Kant",
+     "ev": [
+      "Immanuel Kant",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ferdinand Magellan",
+     "ev": [
+      "Ferdinand Magellan",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marco Polo",
+     "ev": [
+      "Marco Polo",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vasco da Gama",
+     "ev": [
+      "Vasco da Gama",
+      "explorer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-048",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش مستكشف أو رحالة؟",
+    "en": "Which of these is not an explorer?"
+   },
+   "a": {
+    "ar": "كلود مونيه",
+    "en": "Claude Monet"
+   },
+   "x": [
+    {
+     "ar": "جيمس كوك",
+     "en": "James Cook"
+    },
+    {
+     "ar": "فاسكو دا جاما",
+     "en": "Vasco da Gama"
+    },
+    {
+     "ar": "ابن بطوطة",
+     "en": "Ibn Battuta"
+    }
+   ],
+   "why": {
+    "ar": "كلود مونيه رسام، والباقي مستكشف أو رحالة.",
+    "en": "Claude Monet is a painter; each of the others is an explorer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Claude Monet",
+     "ev": [
+      "Claude Monet",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Cook",
+     "ev": [
+      "James Cook",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vasco da Gama",
+     "ev": [
+      "Vasco da Gama",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ibn Battuta",
+     "ev": [
+      "Ibn Battuta",
+      "explorer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-049",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش مستكشف أو رحالة؟",
+    "en": "Which of these is not an explorer?"
+   },
+   "a": {
+    "ar": "إسحاق نيوتن",
+    "en": "Isaac Newton"
+   },
+   "x": [
+    {
+     "ar": "كريستوفر كولومبوس",
+     "en": "Christopher Columbus"
+    },
+    {
+     "ar": "ماركو بولو",
+     "en": "Marco Polo"
+    },
+    {
+     "ar": "فرديناند ماجلان",
+     "en": "Ferdinand Magellan"
+    }
+   ],
+   "why": {
+    "ar": "إسحاق نيوتن عالم، والباقي مستكشف أو رحالة.",
+    "en": "Isaac Newton is a scientist; each of the others is an explorer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Isaac Newton",
+     "ev": [
+      "Isaac Newton",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Christopher Columbus",
+     "ev": [
+      "Christopher Columbus",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marco Polo",
+     "ev": [
+      "Marco Polo",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ferdinand Magellan",
+     "ev": [
+      "Ferdinand Magellan",
+      "explorer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-050",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش عالم؟",
+    "en": "Which of these is not a scientist?"
+   },
+   "a": {
+    "ar": "فرديناند ماجلان",
+    "en": "Ferdinand Magellan"
+   },
+   "x": [
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie"
+    },
+    {
+     "ar": "لويس باستير",
+     "en": "Louis Pasteur"
+    },
+    {
+     "ar": "تشارلز داروين",
+     "en": "Charles Darwin"
+    }
+   ],
+   "why": {
+    "ar": "فرديناند ماجلان مستكشف أو رحالة، والباقي عالم.",
+    "en": "Ferdinand Magellan is an explorer; each of the others is a scientist."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ferdinand Magellan",
+     "ev": [
+      "Ferdinand Magellan",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marie Curie",
+     "ev": [
+      "Marie Curie",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Louis Pasteur",
+     "ev": [
+      "Louis Pasteur",
+      "chemist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charles Darwin",
+     "ev": [
+      "Charles Darwin",
+      "scientist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-051",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش عالم؟",
+    "en": "Which of these is not a scientist?"
+   },
+   "a": {
+    "ar": "توماس جيفرسون",
+    "en": "Thomas Jefferson"
+   },
+   "x": [
+    {
+     "ar": "مايكل فاراداي",
+     "en": "Michael Faraday"
+    },
+    {
+     "ar": "نيلز بور",
+     "en": "Niels Bohr"
+    },
+    {
+     "ar": "إسحاق نيوتن",
+     "en": "Isaac Newton"
+    }
+   ],
+   "why": {
+    "ar": "توماس جيفرسون رئيس أمريكي، والباقي عالم.",
+    "en": "Thomas Jefferson is a US president; each of the others is a scientist."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thomas Jefferson",
+     "ev": [
+      "Thomas Jefferson",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Faraday",
+     "ev": [
+      "Michael Faraday",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Niels Bohr",
+     "ev": [
+      "Niels Bohr",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Isaac Newton",
+     "ev": [
+      "Isaac Newton",
+      "physicist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-052",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش عالم؟",
+    "en": "Which of these is not a scientist?"
+   },
+   "a": {
+    "ar": "ماركو بولو",
+    "en": "Marco Polo"
+   },
+   "x": [
+    {
+     "ar": "تشارلز داروين",
+     "en": "Charles Darwin"
+    },
+    {
+     "ar": "مايكل فاراداي",
+     "en": "Michael Faraday"
+    },
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie"
+    }
+   ],
+   "why": {
+    "ar": "ماركو بولو مستكشف أو رحالة، والباقي عالم.",
+    "en": "Marco Polo is an explorer; each of the others is a scientist."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marco Polo",
+     "ev": [
+      "Marco Polo",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charles Darwin",
+     "ev": [
+      "Charles Darwin",
+      "scientist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Faraday",
+     "ev": [
+      "Michael Faraday",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marie Curie",
+     "ev": [
+      "Marie Curie",
+      "physicist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-053",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش عالم؟",
+    "en": "Which of these is not a scientist?"
+   },
+   "a": {
+    "ar": "ابن بطوطة",
+    "en": "Ibn Battuta"
+   },
+   "x": [
+    {
+     "ar": "لويس باستير",
+     "en": "Louis Pasteur"
+    },
+    {
+     "ar": "نيلز بور",
+     "en": "Niels Bohr"
+    },
+    {
+     "ar": "إسحاق نيوتن",
+     "en": "Isaac Newton"
+    }
+   ],
+   "why": {
+    "ar": "ابن بطوطة مستكشف أو رحالة، والباقي عالم.",
+    "en": "Ibn Battuta is an explorer; each of the others is a scientist."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn Battuta",
+     "ev": [
+      "Ibn Battuta",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Louis Pasteur",
+     "ev": [
+      "Louis Pasteur",
+      "chemist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Niels Bohr",
+     "ev": [
+      "Niels Bohr",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Isaac Newton",
+     "ev": [
+      "Isaac Newton",
+      "physicist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-054",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رسام؟",
+    "en": "Which of these is not a painter?"
+   },
+   "a": {
+    "ar": "ماري كوري",
+    "en": "Marie Curie"
+   },
+   "x": [
+    {
+     "ar": "كلود مونيه",
+     "en": "Claude Monet"
+    },
+    {
+     "ar": "يوهانس فيرمير",
+     "en": "Johannes Vermeer"
+    },
+    {
+     "ar": "رمبرانت",
+     "en": "Rembrandt"
+    }
+   ],
+   "why": {
+    "ar": "ماري كوري عالم، والباقي رسام.",
+    "en": "Marie Curie is a scientist; each of the others is a painter."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marie Curie",
+     "ev": [
+      "Marie Curie",
+      "physicist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Claude Monet",
+     "ev": [
+      "Claude Monet",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Johannes Vermeer",
+     "ev": [
+      "Johannes Vermeer",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rembrandt",
+     "ev": [
+      "Rembrandt",
+      "painter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-055",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رسام؟",
+    "en": "Which of these is not a painter?"
+   },
+   "a": {
+    "ar": "فاسكو دا جاما",
+    "en": "Vasco da Gama"
+   },
+   "x": [
+    {
+     "ar": "فريدا كاهلو",
+     "en": "Frida Kahlo"
+    },
+    {
+     "ar": "سلفادور دالي",
+     "en": "Salvador Dalí"
+    },
+    {
+     "ar": "فان جوخ",
+     "en": "Vincent van Gogh"
+    }
+   ],
+   "why": {
+    "ar": "فاسكو دا جاما مستكشف أو رحالة، والباقي رسام.",
+    "en": "Vasco da Gama is an explorer; each of the others is a painter."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vasco da Gama",
+     "ev": [
+      "Vasco da Gama",
+      "explorer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frida Kahlo",
+     "ev": [
+      "Frida Kahlo",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salvador Dalí",
+     "ev": [
+      "Salvador Dalí",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "Vincent van Gogh",
+      "painter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-056",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رسام؟",
+    "en": "Which of these is not a painter?"
+   },
+   "a": {
+    "ar": "دوايت أيزنهاور",
+    "en": "Dwight D. Eisenhower"
+   },
+   "x": [
+    {
+     "ar": "رمبرانت",
+     "en": "Rembrandt"
+    },
+    {
+     "ar": "فان جوخ",
+     "en": "Vincent van Gogh"
+    },
+    {
+     "ar": "سلفادور دالي",
+     "en": "Salvador Dalí"
+    }
+   ],
+   "why": {
+    "ar": "دوايت أيزنهاور رئيس أمريكي، والباقي رسام.",
+    "en": "Dwight D. Eisenhower is a US president; each of the others is a painter."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dwight D. Eisenhower",
+     "ev": [
+      "Dwight D. Eisenhower",
+      "president of the United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rembrandt",
+     "ev": [
+      "Rembrandt",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "Vincent van Gogh",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salvador Dalí",
+     "ev": [
+      "Salvador Dalí",
+      "painter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-057",
+   "cat": "w-history",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش رسام؟",
+    "en": "Which of these is not a painter?"
+   },
+   "a": {
+    "ar": "تشارلز داروين",
+    "en": "Charles Darwin"
+   },
+   "x": [
+    {
+     "ar": "يوهانس فيرمير",
+     "en": "Johannes Vermeer"
+    },
+    {
+     "ar": "فريدا كاهلو",
+     "en": "Frida Kahlo"
+    },
+    {
+     "ar": "كلود مونيه",
+     "en": "Claude Monet"
+    }
+   ],
+   "why": {
+    "ar": "تشارلز داروين عالم، والباقي رسام.",
+    "en": "Charles Darwin is a scientist; each of the others is a painter."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charles Darwin",
+     "ev": [
+      "Charles Darwin",
+      "scientist"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Johannes Vermeer",
+     "ev": [
+      "Johannes Vermeer",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frida Kahlo",
+     "ev": [
+      "Frida Kahlo",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Claude Monet",
+     "ev": [
+      "Claude Monet",
+      "painter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-058",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش فيلسوف؟",
+    "en": "Which of these is not a philosopher?"
+   },
+   "a": {
+    "ar": "سلفادور دالي",
+    "en": "Salvador Dalí"
+   },
+   "x": [
+    {
+     "ar": "نيتشه",
+     "en": "Friedrich Nietzsche"
+    },
+    {
+     "ar": "سقراط",
+     "en": "Socrates"
+    },
+    {
+     "ar": "كونفوشيوس",
+     "en": "Confucius"
+    }
+   ],
+   "why": {
+    "ar": "سلفادور دالي رسام، والباقي فيلسوف.",
+    "en": "Salvador Dalí is a painter; each of the others is a philosopher."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salvador Dalí",
+     "ev": [
+      "Salvador Dalí",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Friedrich Nietzsche",
+     "ev": [
+      "Friedrich Nietzsche",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Socrates",
+     "ev": [
+      "Socrates",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Confucius",
+     "ev": [
+      "Confucius",
+      "philosopher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-059",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش فيلسوف؟",
+    "en": "Which of these is not a philosopher?"
+   },
+   "a": {
+    "ar": "فريدا كاهلو",
+    "en": "Frida Kahlo"
+   },
+   "x": [
+    {
+     "ar": "أفلاطون",
+     "en": "Plato"
+    },
+    {
+     "ar": "إيمانويل كانط",
+     "en": "Immanuel Kant"
+    },
+    {
+     "ar": "أرسطو",
+     "en": "Aristotle"
+    }
+   ],
+   "why": {
+    "ar": "فريدا كاهلو رسام، والباقي فيلسوف.",
+    "en": "Frida Kahlo is a painter; each of the others is a philosopher."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frida Kahlo",
+     "ev": [
+      "Frida Kahlo",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Plato",
+     "ev": [
+      "Plato",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Immanuel Kant",
+     "ev": [
+      "Immanuel Kant",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aristotle",
+     "ev": [
+      "Aristotle",
+      "philosopher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-060",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش فيلسوف؟",
+    "en": "Which of these is not a philosopher?"
+   },
+   "a": {
+    "ar": "فان جوخ",
+    "en": "Vincent van Gogh"
+   },
+   "x": [
+    {
+     "ar": "نيتشه",
+     "en": "Friedrich Nietzsche"
+    },
+    {
+     "ar": "أرسطو",
+     "en": "Aristotle"
+    },
+    {
+     "ar": "سقراط",
+     "en": "Socrates"
+    }
+   ],
+   "why": {
+    "ar": "فان جوخ رسام، والباقي فيلسوف.",
+    "en": "Vincent van Gogh is a painter; each of the others is a philosopher."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vincent van Gogh",
+     "ev": [
+      "Vincent van Gogh",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Friedrich Nietzsche",
+     "ev": [
+      "Friedrich Nietzsche",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aristotle",
+     "ev": [
+      "Aristotle",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Socrates",
+     "ev": [
+      "Socrates",
+      "philosopher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-061",
+   "cat": "w-history",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-history",
+   "q": {
+    "ar": "مين فيهم مش فيلسوف؟",
+    "en": "Which of these is not a philosopher?"
+   },
+   "a": {
+    "ar": "يوهانس فيرمير",
+    "en": "Johannes Vermeer"
+   },
+   "x": [
+    {
+     "ar": "إيمانويل كانط",
+     "en": "Immanuel Kant"
+    },
+    {
+     "ar": "كونفوشيوس",
+     "en": "Confucius"
+    },
+    {
+     "ar": "أفلاطون",
+     "en": "Plato"
+    }
+   ],
+   "why": {
+    "ar": "يوهانس فيرمير رسام، والباقي فيلسوف.",
+    "en": "Johannes Vermeer is a painter; each of the others is a philosopher."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Johannes Vermeer",
+     "ev": [
+      "Johannes Vermeer",
+      "painter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Immanuel Kant",
+     "ev": [
+      "Immanuel Kant",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Confucius",
+     "ev": [
+      "Confucius",
+      "philosopher"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Plato",
+     "ev": [
+      "Plato",
+      "philosopher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-062",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة يوهانس جوتنبرج جت من إيه؟",
+    "en": "What is Johannes Gutenberg best known for?"
+   },
+   "a": {
+    "ar": "المطبعة",
+    "en": "The printing press"
+   },
+   "x": [
+    {
+     "ar": "رفضت تسيب كرسيها في الأتوبيس",
+     "en": "Refusing to give up her bus seat"
+    },
+    {
+     "ar": "الروك آند رول",
+     "en": "Rock and roll"
+    },
+    {
+     "ar": "الوصول للقطب الجنوبي الأول",
+     "en": "Reaching the South Pole first"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Johannes Gutenberg",
+     "ev": [
+      "The printing press",
+      "johannes",
+      "gutenberg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-063",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة ألكسندر جراهام بيل جت من إيه؟",
+    "en": "What is Alexander Graham Bell best known for?"
+   },
+   "a": {
+    "ar": "التليفون",
+    "en": "The telephone"
+   },
+   "x": [
+    {
+     "ar": "الديناميت",
+     "en": "Dynamite"
+    },
+    {
+     "ar": "تأسيس التمريض الحديث",
+     "en": "Founding modern nursing"
+    },
+    {
+     "ar": "الصعود لقمة إيفرست",
+     "en": "Climbing Everest first"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alexander Graham Bell",
+     "ev": [
+      "The telephone",
+      "alexander",
+      "graham",
+      "bell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-064",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة جيمس واط جت من إيه؟",
+    "en": "What is James Watt best known for?"
+   },
+   "a": {
+    "ar": "تطوير الآلة البخارية",
+    "en": "Improving the steam engine"
+   },
+   "x": [
+    {
+     "ar": "الديناميت",
+     "en": "Dynamite"
+    },
+    {
+     "ar": "رفضت تسيب كرسيها في الأتوبيس",
+     "en": "Refusing to give up her bus seat"
+    },
+    {
+     "ar": "الروك آند رول",
+     "en": "Rock and roll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "James Watt",
+     "ev": [
+      "steam engine",
+      "james",
+      "watt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-065",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة أميليا إيرهارت جت من إيه؟",
+    "en": "What is Amelia Earhart best known for?"
+   },
+   "a": {
+    "ar": "الطيران لوحدها فوق الأطلنطي",
+    "en": "Flying solo across the Atlantic"
+   },
+   "x": [
+    {
+     "ar": "التليفون",
+     "en": "The telephone"
+    },
+    {
+     "ar": "أول رحلة حوالين العالم",
+     "en": "The first voyage round the world"
+    },
+    {
+     "ar": "كتابة المكفوفين",
+     "en": "Writing for blind people"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amelia Earhart",
+     "ev": [
+      "Atlantic",
+      "amelia",
+      "earhart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-066",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة إدموند هيلاري جت من إيه؟",
+    "en": "What is Edmund Hillary best known for?"
+   },
+   "a": {
+    "ar": "الصعود لقمة إيفرست",
+    "en": "Climbing Everest first"
+   },
+   "x": [
+    {
+     "ar": "كتابة المكفوفين",
+     "en": "Writing for blind people"
+    },
+    {
+     "ar": "تطعيم شلل الأطفال",
+     "en": "The polio vaccine"
+    },
+    {
+     "ar": "الطيران لوحدها فوق الأطلنطي",
+     "en": "Flying solo across the Atlantic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edmund Hillary",
+     "ev": [
+      "Everest",
+      "edmund",
+      "hillary"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-067",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة فلورنس نايتنجيل جت من إيه؟",
+    "en": "What is Florence Nightingale best known for?"
+   },
+   "a": {
+    "ar": "تأسيس التمريض الحديث",
+    "en": "Founding modern nursing"
+   },
+   "x": [
+    {
+     "ar": "الصعود لقمة إيفرست",
+     "en": "Climbing Everest first"
+    },
+    {
+     "ar": "المطبعة",
+     "en": "The printing press"
+    },
+    {
+     "ar": "كتابة يومياتها في الحرب",
+     "en": "Her wartime diary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Florence Nightingale",
+     "ev": [
+      "nursing",
+      "florence",
+      "nightingale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-068",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة روزا باركس جت من إيه؟",
+    "en": "What is Rosa Parks best known for?"
+   },
+   "a": {
+    "ar": "رفضت تسيب كرسيها في الأتوبيس",
+    "en": "Refusing to give up her bus seat"
+   },
+   "x": [
+    {
+     "ar": "كتابة المكفوفين",
+     "en": "Writing for blind people"
+    },
+    {
+     "ar": "تطعيم شلل الأطفال",
+     "en": "The polio vaccine"
+    },
+    {
+     "ar": "الروك آند رول",
+     "en": "Rock and roll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosa Parks",
+     "ev": [
+      "bus",
+      "rosa",
+      "parks",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-069",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة لويس برايل جت من إيه؟",
+    "en": "What is Louis Braille best known for?"
+   },
+   "a": {
+    "ar": "كتابة المكفوفين",
+    "en": "Writing for blind people"
+   },
+   "x": [
+    {
+     "ar": "رفضت تسيب كرسيها في الأتوبيس",
+     "en": "Refusing to give up her bus seat"
+    },
+    {
+     "ar": "الروك آند رول",
+     "en": "Rock and roll"
+    },
+    {
+     "ar": "دراسة الشمبانزي",
+     "en": "Studying chimpanzees"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Louis Braille",
+     "ev": [
+      "blind",
+      "louis",
+      "braille"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-070",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة هنري فورد جت من إيه؟",
+    "en": "What is Henry Ford best known for?"
+   },
+   "a": {
+    "ar": "خط إنتاج العربيات",
+    "en": "Car assembly lines"
+   },
+   "x": [
+    {
+     "ar": "التليفون",
+     "en": "The telephone"
+    },
+    {
+     "ar": "أول رحلة حوالين العالم",
+     "en": "The first voyage round the world"
+    },
+    {
+     "ar": "كتابة يومياتها في الحرب",
+     "en": "Her wartime diary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Henry Ford",
+     "ev": [
+      "assembly line",
+      "henry",
+      "ford"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-071",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة هاري هوديني جت من إيه؟",
+    "en": "What is Harry Houdini best known for?"
+   },
+   "a": {
+    "ar": "الهروب من القيود والسلاسل",
+    "en": "Escape acts"
+   },
+   "x": [
+    {
+     "ar": "الوصول للقطب الجنوبي الأول",
+     "en": "Reaching the South Pole first"
+    },
+    {
+     "ar": "المطبعة",
+     "en": "The printing press"
+    },
+    {
+     "ar": "تأسيس التمريض الحديث",
+     "en": "Founding modern nursing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harry Houdini",
+     "ev": [
+      "Escape acts",
+      "harry",
+      "houdini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-072",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة فاسكو دا جاما جت من إيه؟",
+    "en": "What is Vasco da Gama best known for?"
+   },
+   "a": {
+    "ar": "الوصول للهند بحرًا",
+    "en": "Sailing from Europe to India"
+   },
+   "x": [
+    {
+     "ar": "تأسيس التمريض الحديث",
+     "en": "Founding modern nursing"
+    },
+    {
+     "ar": "دراسة الشمبانزي",
+     "en": "Studying chimpanzees"
+    },
+    {
+     "ar": "الهروب من القيود والسلاسل",
+     "en": "Escape acts"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vasco da Gama",
+     "ev": [
+      "India",
+      "vasco",
+      "gama"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-073",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة روبرت أوبنهايمر جت من إيه؟",
+    "en": "What is J. Robert Oppenheimer best known for?"
+   },
+   "a": {
+    "ar": "القنبلة الذرية",
+    "en": "The atomic bomb"
+   },
+   "x": [
+    {
+     "ar": "تأسيس التمريض الحديث",
+     "en": "Founding modern nursing"
+    },
+    {
+     "ar": "كتابة يومياتها في الحرب",
+     "en": "Her wartime diary"
+    },
+    {
+     "ar": "الوصول للهند بحرًا",
+     "en": "Sailing from Europe to India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "J. Robert Oppenheimer",
+     "ev": [
+      "The atomic bomb",
+      "robert",
+      "oppenheimer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-074",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة روالد أموندسن جت من إيه؟",
+    "en": "What is Roald Amundsen best known for?"
+   },
+   "a": {
+    "ar": "الوصول للقطب الجنوبي الأول",
+    "en": "Reaching the South Pole first"
+   },
+   "x": [
+    {
+     "ar": "كتابة المكفوفين",
+     "en": "Writing for blind people"
+    },
+    {
+     "ar": "تطعيم شلل الأطفال",
+     "en": "The polio vaccine"
+    },
+    {
+     "ar": "خط إنتاج العربيات",
+     "en": "Car assembly lines"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roald Amundsen",
+     "ev": [
+      "South Pole",
+      "roald",
+      "amundsen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-075",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة يوناس سولك جت من إيه؟",
+    "en": "What is Jonas Salk best known for?"
+   },
+   "a": {
+    "ar": "تطعيم شلل الأطفال",
+    "en": "The polio vaccine"
+   },
+   "x": [
+    {
+     "ar": "التليفون",
+     "en": "The telephone"
+    },
+    {
+     "ar": "أول رحلة حوالين العالم",
+     "en": "The first voyage round the world"
+    },
+    {
+     "ar": "تأسيس التمريض الحديث",
+     "en": "Founding modern nursing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jonas Salk",
+     "ev": [
+      "The polio vaccine",
+      "jonas",
+      "salk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-076",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "famous-for",
+   "q": {
+    "ar": "شهرة جين جودال جت من إيه؟",
+    "en": "What is Jane Goodall best known for?"
+   },
+   "a": {
+    "ar": "دراسة الشمبانزي",
+    "en": "Studying chimpanzees"
+   },
+   "x": [
+    {
+     "ar": "الطيران لوحدها فوق الأطلنطي",
+     "en": "Flying solo across the Atlantic"
+    },
+    {
+     "ar": "الهروب من القيود والسلاسل",
+     "en": "Escape acts"
+    },
+    {
+     "ar": "الوصول للقطب الجنوبي الأول",
+     "en": "Reaching the South Pole first"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jane Goodall",
+     "ev": [
+      "chimpanzees",
+      "goodall",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-077",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "ماتشو بيتشو من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built Machu Picchu?"
+   },
+   "a": {
+    "ar": "الإنكا",
+    "en": "The Inca"
+   },
+   "x": [
+    {
+     "ar": "الفرس",
+     "en": "The Persians"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "The Aztecs"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Machu Picchu",
+     "ev": [
+      "The Inca",
+      "machu",
+      "picchu",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-083",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "قصر الحمراء من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built the Alhambra?"
+   },
+   "a": {
+    "ar": "المسلمين في الأندلس",
+    "en": "The Muslims of al-Andalus"
+   },
+   "x": [
+    {
+     "ar": "المغول في الهند",
+     "en": "The Mughals"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "The Aztecs"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alhambra",
+     "ev": [
+      "Muslim",
+      "alhambra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-084",
+   "cat": "w-history",
+   "d": 2,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "القلعة الحمراء في دلهي من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built the Red Fort in Delhi?"
+   },
+   "a": {
+    "ar": "المغول في الهند",
+    "en": "The Mughals"
+   },
+   "x": [
+    {
+     "ar": "البابليين",
+     "en": "The Babylonians"
+    },
+    {
+     "ar": "شعب الرابا نوي",
+     "en": "The Rapa Nui people"
+    },
+    {
+     "ar": "الأزتك",
+     "en": "The Aztecs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Fort",
+     "ev": [
+      "Mughal",
+      "red",
+      "fort",
+      "delhi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-086",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "زقورة أور من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built the Ziggurat of Ur?"
+   },
+   "a": {
+    "ar": "السومريين",
+    "en": "The Sumerians"
+   },
+   "x": [
+    {
+     "ar": "شعب الرابا نوي",
+     "en": "The Rapa Nui people"
+    },
+    {
+     "ar": "الإنكا",
+     "en": "The Inca"
+    },
+    {
+     "ar": "المايا",
+     "en": "The Maya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ziggurat of Ur",
+     "ev": [
+      "Sumerian",
+      "ziggurat",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-087",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "برسيبوليس من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built Persepolis?"
+   },
+   "a": {
+    "ar": "الفرس",
+    "en": "The Persians"
+   },
+   "x": [
+    {
+     "ar": "الأزتك",
+     "en": "The Aztecs"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The ancient Greeks"
+    },
+    {
+     "ar": "الخمير",
+     "en": "The Khmer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Persepolis",
+     "ev": [
+      "Persian",
+      "persepolis",
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-088",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "بوابة عشتار من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built the Ishtar Gate?"
+   },
+   "a": {
+    "ar": "البابليين",
+    "en": "The Babylonians"
+   },
+   "x": [
+    {
+     "ar": "الإنكا",
+     "en": "The Inca"
+    },
+    {
+     "ar": "المايا",
+     "en": "The Maya"
+    },
+    {
+     "ar": "العثمانيين",
+     "en": "The Ottomans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ishtar Gate",
+     "ev": [
+      "The Babylonians",
+      "ishtar",
+      "gate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-history-6-089",
+   "cat": "w-history",
+   "d": 3,
+   "type": "mc",
+   "set": "site-builder",
+   "q": {
+    "ar": "سور هادريان من آثار أنهي حضارة أو شعب؟",
+    "en": "Which people built Hadrian's Wall?"
+   },
+   "a": {
+    "ar": "الرومان",
+    "en": "The Romans"
+   },
+   "x": [
+    {
+     "ar": "المغول في الهند",
+     "en": "The Mughals"
+    },
+    {
+     "ar": "شعب الرابا نوي",
+     "en": "The Rapa Nui people"
+    },
+    {
+     "ar": "العثمانيين",
+     "en": "The Ottomans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hadrian's Wall",
+     "ev": [
+      "Roman",
+      "hadrian",
+      "wall"
+     ]
+    }
+   ]
+  }
+ ]
+}

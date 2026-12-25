@@ -1,0 +1,2923 @@
+{
+ "pack": "w-animals-3",
+ "questions": [
+  {
+   "id": "w-animals-3-001",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الثدييات؟",
+    "en": "Which of these is not a mammal?"
+   },
+   "a": {
+    "ar": "البطريق",
+    "en": "The penguin"
+   },
+   "x": [
+    {
+     "ar": "القنفد",
+     "en": "The hedgehog"
+    },
+    {
+     "ar": "الحوت الأزرق",
+     "en": "The blue whale"
+    },
+    {
+     "ar": "بقرة البحر (مانتي)",
+     "en": "The manatee"
+    }
+   ],
+   "why": {
+    "ar": "البطريق من الطيور، والباقي من الثدييات.",
+    "en": "The penguin is a bird; each of the others is a mammal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Penguin",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hedgehog",
+     "ev": [
+      "Hedgehog",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Blue whale",
+     "ev": [
+      "Blue whale",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manatee",
+     "ev": [
+      "Manatee",
+      "mammal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-002",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الثدييات؟",
+    "en": "Which of these is not a mammal?"
+   },
+   "a": {
+    "ar": "سمكة أبو سيف",
+    "en": "The swordfish"
+   },
+   "x": [
+    {
+     "ar": "الدولفين",
+     "en": "The dolphin"
+    },
+    {
+     "ar": "البلاتيبوس",
+     "en": "The platypus"
+    },
+    {
+     "ar": "حيوان البنغول",
+     "en": "The pangolin"
+    }
+   ],
+   "why": {
+    "ar": "سمكة أبو سيف من الأسماك، والباقي من الثدييات.",
+    "en": "The swordfish is a fish; each of the others is a mammal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Swordfish",
+     "ev": [
+      "Sword",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dolphin",
+     "ev": [
+      "Dolphin",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Platypus",
+     "ev": [
+      "Platypus",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pangolin",
+     "ev": [
+      "Pangolin",
+      "mammal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-003",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الثدييات؟",
+    "en": "Which of these is not a mammal?"
+   },
+   "a": {
+    "ar": "النملة",
+    "en": "The ant"
+   },
+   "x": [
+    {
+     "ar": "البلاتيبوس",
+     "en": "The platypus"
+    },
+    {
+     "ar": "القنفد",
+     "en": "The hedgehog"
+    },
+    {
+     "ar": "الحوت الأزرق",
+     "en": "The blue whale"
+    }
+   ],
+   "why": {
+    "ar": "النملة من الحشرات، والباقي من الثدييات.",
+    "en": "The ant is an insect; each of the others is a mammal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ant",
+     "ev": [
+      "Ant",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Platypus",
+     "ev": [
+      "Platypus",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hedgehog",
+     "ev": [
+      "Hedgehog",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Blue whale",
+     "ev": [
+      "Blue whale",
+      "mammal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-004",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الثدييات؟",
+    "en": "Which of these is not a mammal?"
+   },
+   "a": {
+    "ar": "الأكسولوتل",
+    "en": "The axolotl"
+   },
+   "x": [
+    {
+     "ar": "الخفاش",
+     "en": "The bat"
+    },
+    {
+     "ar": "حيوان البنغول",
+     "en": "The pangolin"
+    },
+    {
+     "ar": "بقرة البحر (مانتي)",
+     "en": "The manatee"
+    }
+   ],
+   "why": {
+    "ar": "الأكسولوتل من البرمائيات، والباقي من الثدييات.",
+    "en": "The axolotl is an amphibian; each of the others is a mammal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Axolotl",
+     "ev": [
+      "Axolotl",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "Bat",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pangolin",
+     "ev": [
+      "Pangolin",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manatee",
+     "ev": [
+      "Manatee",
+      "mammal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-005",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الطيور؟",
+    "en": "Which of these is not a bird?"
+   },
+   "a": {
+    "ar": "النحلة",
+    "en": "The bee"
+   },
+   "x": [
+    {
+     "ar": "البطريق",
+     "en": "The penguin"
+    },
+    {
+     "ar": "النعامة",
+     "en": "The ostrich"
+    },
+    {
+     "ar": "البومة",
+     "en": "The owl"
+    }
+   ],
+   "why": {
+    "ar": "النحلة من الحشرات، والباقي من الطيور.",
+    "en": "The bee is an insect; each of the others is a bird."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bee",
+     "ev": [
+      "Bee",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Penguin",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "Common ostrich",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Owl",
+     "ev": [
+      "Owl",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-006",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الطيور؟",
+    "en": "Which of these is not a bird?"
+   },
+   "a": {
+    "ar": "الجرادة",
+    "en": "The locust"
+   },
+   "x": [
+    {
+     "ar": "الهدهد",
+     "en": "The hoopoe"
+    },
+    {
+     "ar": "الكيوي",
+     "en": "The kiwi"
+    },
+    {
+     "ar": "الطاووس",
+     "en": "The peacock"
+    }
+   ],
+   "why": {
+    "ar": "الجرادة من الحشرات، والباقي من الطيور.",
+    "en": "The locust is an insect; each of the others is a bird."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Locust",
+     "ev": [
+      "Locust",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hoopoe",
+     "ev": [
+      "Hoopoe",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kiwi (bird)",
+     "ev": [
+      "Kiwi",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peafowl",
+     "ev": [
+      "Peafowl",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-007",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الطيور؟",
+    "en": "Which of these is not a bird?"
+   },
+   "a": {
+    "ar": "السلمندر",
+    "en": "The salamander"
+   },
+   "x": [
+    {
+     "ar": "الكيوي",
+     "en": "The kiwi"
+    },
+    {
+     "ar": "الهدهد",
+     "en": "The hoopoe"
+    },
+    {
+     "ar": "البومة",
+     "en": "The owl"
+    }
+   ],
+   "why": {
+    "ar": "السلمندر من البرمائيات، والباقي من الطيور.",
+    "en": "The salamander is an amphibian; each of the others is a bird."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salamander",
+     "ev": [
+      "Salamander",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kiwi (bird)",
+     "ev": [
+      "Kiwi",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hoopoe",
+     "ev": [
+      "Hoopoe",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Owl",
+     "ev": [
+      "Owl",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-008",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الطيور؟",
+    "en": "Which of these is not a bird?"
+   },
+   "a": {
+    "ar": "الضفدعة",
+    "en": "The frog"
+   },
+   "x": [
+    {
+     "ar": "الطاووس",
+     "en": "The peacock"
+    },
+    {
+     "ar": "البطريق",
+     "en": "The penguin"
+    },
+    {
+     "ar": "النعامة",
+     "en": "The ostrich"
+    }
+   ],
+   "why": {
+    "ar": "الضفدعة من البرمائيات، والباقي من الطيور.",
+    "en": "The frog is an amphibian; each of the others is a bird."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frog",
+     "ev": [
+      "Frog",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peafowl",
+     "ev": [
+      "Peafowl",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Penguin",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "Common ostrich",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-009",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الزواحف؟",
+    "en": "Which of these is not a reptile?"
+   },
+   "a": {
+    "ar": "الحوت الأزرق",
+    "en": "The blue whale"
+   },
+   "x": [
+    {
+     "ar": "السلحفاة",
+     "en": "The turtle"
+    },
+    {
+     "ar": "الحرباية",
+     "en": "The chameleon"
+    },
+    {
+     "ar": "التمساح",
+     "en": "The crocodile"
+    }
+   ],
+   "why": {
+    "ar": "الحوت الأزرق من الثدييات، والباقي من الزواحف.",
+    "en": "The blue whale is a mammal; each of the others is a reptile."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue whale",
+     "ev": [
+      "Blue whale",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turtle",
+     "ev": [
+      "Turtle",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chameleon",
+     "ev": [
+      "Chameleon",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crocodile",
+     "ev": [
+      "Crocodile",
+      "reptile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-010",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الزواحف؟",
+    "en": "Which of these is not a reptile?"
+   },
+   "a": {
+    "ar": "النعامة",
+    "en": "The ostrich"
+   },
+   "x": [
+    {
+     "ar": "تنين كومودو",
+     "en": "The Komodo dragon"
+    },
+    {
+     "ar": "البرص",
+     "en": "The gecko"
+    },
+    {
+     "ar": "الكوبرا",
+     "en": "The king cobra"
+    }
+   ],
+   "why": {
+    "ar": "النعامة من الطيور، والباقي من الزواحف.",
+    "en": "The ostrich is a bird; each of the others is a reptile."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "Common ostrich",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Komodo dragon",
+     "ev": [
+      "Komodo dragon",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gecko",
+     "ev": [
+      "Gecko",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "King cobra",
+     "ev": [
+      "King cobra",
+      "reptile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-011",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الزواحف؟",
+    "en": "Which of these is not a reptile?"
+   },
+   "a": {
+    "ar": "الصرصار",
+    "en": "The cockroach"
+   },
+   "x": [
+    {
+     "ar": "التمساح",
+     "en": "The crocodile"
+    },
+    {
+     "ar": "الحرباية",
+     "en": "The chameleon"
+    },
+    {
+     "ar": "البرص",
+     "en": "The gecko"
+    }
+   ],
+   "why": {
+    "ar": "الصرصار من الحشرات، والباقي من الزواحف.",
+    "en": "The cockroach is an insect; each of the others is a reptile."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cockroach",
+     "ev": [
+      "Cockroach",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crocodile",
+     "ev": [
+      "Crocodile",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chameleon",
+     "ev": [
+      "Chameleon",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gecko",
+     "ev": [
+      "Gecko",
+      "reptile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-012",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الزواحف؟",
+    "en": "Which of these is not a reptile?"
+   },
+   "a": {
+    "ar": "حيوان البنغول",
+    "en": "The pangolin"
+   },
+   "x": [
+    {
+     "ar": "تنين كومودو",
+     "en": "The Komodo dragon"
+    },
+    {
+     "ar": "الكوبرا",
+     "en": "The king cobra"
+    },
+    {
+     "ar": "السلحفاة",
+     "en": "The turtle"
+    }
+   ],
+   "why": {
+    "ar": "حيوان البنغول من الثدييات، والباقي من الزواحف.",
+    "en": "The pangolin is a mammal; each of the others is a reptile."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pangolin",
+     "ev": [
+      "Pangolin",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Komodo dragon",
+     "ev": [
+      "Komodo dragon",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "King cobra",
+     "ev": [
+      "King cobra",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turtle",
+     "ev": [
+      "Turtle",
+      "reptile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-013",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الأسماك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "الطاووس",
+    "en": "The peacock"
+   },
+   "x": [
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "The swordfish"
+    },
+    {
+     "ar": "حصان البحر",
+     "en": "The seahorse"
+    },
+    {
+     "ar": "السلمون",
+     "en": "Salmon"
+    }
+   ],
+   "why": {
+    "ar": "الطاووس من الطيور، والباقي من الأسماك.",
+    "en": "The peacock is a bird; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peafowl",
+     "ev": [
+      "Peafowl",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Swordfish",
+     "ev": [
+      "Sword",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seahorse",
+     "ev": [
+      "Seahorse",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salmon",
+     "ev": [
+      "Salmon",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-014",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الأسماك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "الدعسوقة",
+    "en": "The ladybird"
+   },
+   "x": [
+    {
+     "ar": "تعبان البحر (الأنقليس)",
+     "en": "The eel"
+    },
+    {
+     "ar": "البيرانا",
+     "en": "The piranha"
+    },
+    {
+     "ar": "القرش الأبيض",
+     "en": "The great white shark"
+    }
+   ],
+   "why": {
+    "ar": "الدعسوقة من الحشرات، والباقي من الأسماك.",
+    "en": "The ladybird is an insect; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coccinellidae",
+     "ev": [
+      "Coccinellidae",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eel",
+     "ev": [
+      "Eel",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Piranha",
+     "ev": [
+      "Piranha",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great white shark",
+     "ev": [
+      "Great white shark",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-015",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الأسماك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "الهدهد",
+    "en": "The hoopoe"
+   },
+   "x": [
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "The swordfish"
+    },
+    {
+     "ar": "البيرانا",
+     "en": "The piranha"
+    },
+    {
+     "ar": "تعبان البحر (الأنقليس)",
+     "en": "The eel"
+    }
+   ],
+   "why": {
+    "ar": "الهدهد من الطيور، والباقي من الأسماك.",
+    "en": "The hoopoe is a bird; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hoopoe",
+     "ev": [
+      "Hoopoe",
+      "bird"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Swordfish",
+     "ev": [
+      "Sword",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Piranha",
+     "ev": [
+      "Piranha",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eel",
+     "ev": [
+      "Eel",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-016",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الأسماك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "التمساح",
+    "en": "The crocodile"
+   },
+   "x": [
+    {
+     "ar": "السلمون",
+     "en": "Salmon"
+    },
+    {
+     "ar": "حصان البحر",
+     "en": "The seahorse"
+    },
+    {
+     "ar": "القرش الأبيض",
+     "en": "The great white shark"
+    }
+   ],
+   "why": {
+    "ar": "التمساح من الزواحف، والباقي من الأسماك.",
+    "en": "The crocodile is a reptile; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crocodile",
+     "ev": [
+      "Crocodile",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salmon",
+     "ev": [
+      "Salmon",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seahorse",
+     "ev": [
+      "Seahorse",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great white shark",
+     "ev": [
+      "Great white shark",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-017",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الحشرات؟",
+    "en": "Which of these is not an insect?"
+   },
+   "a": {
+    "ar": "السلحفاة",
+    "en": "The turtle"
+   },
+   "x": [
+    {
+     "ar": "النملة",
+     "en": "The ant"
+    },
+    {
+     "ar": "الفراشة",
+     "en": "The butterfly"
+    },
+    {
+     "ar": "الصرصار",
+     "en": "The cockroach"
+    }
+   ],
+   "why": {
+    "ar": "السلحفاة من الزواحف، والباقي من الحشرات.",
+    "en": "The turtle is a reptile; each of the others is an insect."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turtle",
+     "ev": [
+      "Turtle",
+      "reptile"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ant",
+     "ev": [
+      "Ant",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Butterfly",
+     "ev": [
+      "Butterfly",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cockroach",
+     "ev": [
+      "Cockroach",
+      "insect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-018",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الحشرات؟",
+    "en": "Which of these is not an insect?"
+   },
+   "a": {
+    "ar": "بقرة البحر (مانتي)",
+    "en": "The manatee"
+   },
+   "x": [
+    {
+     "ar": "الدعسوقة",
+     "en": "The ladybird"
+    },
+    {
+     "ar": "النحلة",
+     "en": "The bee"
+    },
+    {
+     "ar": "الجرادة",
+     "en": "The locust"
+    }
+   ],
+   "why": {
+    "ar": "بقرة البحر (مانتي) من الثدييات، والباقي من الحشرات.",
+    "en": "The manatee is a mammal; each of the others is an insect."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manatee",
+     "ev": [
+      "Manatee",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coccinellidae",
+     "ev": [
+      "Coccinellidae",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bee",
+     "ev": [
+      "Bee",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Locust",
+     "ev": [
+      "Locust",
+      "insect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-019",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الحشرات؟",
+    "en": "Which of these is not an insect?"
+   },
+   "a": {
+    "ar": "السلمون",
+    "en": "Salmon"
+   },
+   "x": [
+    {
+     "ar": "الدعسوقة",
+     "en": "The ladybird"
+    },
+    {
+     "ar": "النحلة",
+     "en": "The bee"
+    },
+    {
+     "ar": "الفراشة",
+     "en": "The butterfly"
+    }
+   ],
+   "why": {
+    "ar": "السلمون من الأسماك، والباقي من الحشرات.",
+    "en": "Salmon is a fish; each of the others is an insect."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salmon",
+     "ev": [
+      "Salmon",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coccinellidae",
+     "ev": [
+      "Coccinellidae",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bee",
+     "ev": [
+      "Bee",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Butterfly",
+     "ev": [
+      "Butterfly",
+      "insect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-020",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من الحشرات؟",
+    "en": "Which of these is not an insect?"
+   },
+   "a": {
+    "ar": "الخفاش",
+    "en": "The bat"
+   },
+   "x": [
+    {
+     "ar": "الجرادة",
+     "en": "The locust"
+    },
+    {
+     "ar": "الصرصار",
+     "en": "The cockroach"
+    },
+    {
+     "ar": "النملة",
+     "en": "The ant"
+    }
+   ],
+   "why": {
+    "ar": "الخفاش من الثدييات، والباقي من الحشرات.",
+    "en": "The bat is a mammal; each of the others is an insect."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "Bat",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Locust",
+     "ev": [
+      "Locust",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cockroach",
+     "ev": [
+      "Cockroach",
+      "insect"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ant",
+     "ev": [
+      "Ant",
+      "insect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-021",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من البرمائيات؟",
+    "en": "Which of these is not an amphibian?"
+   },
+   "a": {
+    "ar": "القرش الأبيض",
+    "en": "The great white shark"
+   },
+   "x": [
+    {
+     "ar": "الضفدعة",
+     "en": "The frog"
+    },
+    {
+     "ar": "الأكسولوتل",
+     "en": "The axolotl"
+    },
+    {
+     "ar": "السلمندر",
+     "en": "The salamander"
+    }
+   ],
+   "why": {
+    "ar": "القرش الأبيض من الأسماك، والباقي من البرمائيات.",
+    "en": "The great white shark is a fish; each of the others is an amphibian."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great white shark",
+     "ev": [
+      "Great white shark",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frog",
+     "ev": [
+      "Frog",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Axolotl",
+     "ev": [
+      "Axolotl",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salamander",
+     "ev": [
+      "Salamander",
+      "amphibian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-022",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-animal",
+   "q": {
+    "ar": "مين فيهم مش من البرمائيات؟",
+    "en": "Which of these is not an amphibian?"
+   },
+   "a": {
+    "ar": "الفقمة",
+    "en": "The seal"
+   },
+   "x": [
+    {
+     "ar": "السلمندر",
+     "en": "The salamander"
+    },
+    {
+     "ar": "الأكسولوتل",
+     "en": "The axolotl"
+    },
+    {
+     "ar": "الضفدعة",
+     "en": "The frog"
+    }
+   ],
+   "why": {
+    "ar": "الفقمة من الثدييات، والباقي من البرمائيات.",
+    "en": "The seal is a mammal; each of the others is an amphibian."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pinniped",
+     "ev": [
+      "Pinniped",
+      "mammal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salamander",
+     "ev": [
+      "Salamander",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Axolotl",
+     "ev": [
+      "Axolotl",
+      "amphibian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frog",
+     "ev": [
+      "Frog",
+      "amphibian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-023",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الزرافة موطنه الأصلي فين؟",
+    "en": "Where is the giraffe native to?"
+   },
+   "a": {
+    "ar": "أفريقيا",
+    "en": "Africa"
+   },
+   "x": [
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا الشمالية",
+     "en": "North America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "giraffe",
+     "ev": [
+      "Africa",
+      "giraffe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-024",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الباندا العملاقة موطنه الأصلي فين؟",
+    "en": "Where is the giant panda native to?"
+   },
+   "a": {
+    "ar": "آسيا",
+    "en": "Asia"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "giant panda",
+     "ev": [
+      "Asia",
+      "giant",
+      "pandas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-026",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "set": "animal-continent",
+   "q": {
+    "ar": "البطريق الإمبراطور موطنه الطبيعي القطب الجنوبي.",
+    "en": "The emperor penguin comes from Antarctica."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "emperor penguin",
+     "ev": [
+      "Antarctica",
+      "emperor",
+      "penguin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-028",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "اللاما موطنه الأصلي فين؟",
+    "en": "Where is the llama native to?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "llama",
+     "ev": [
+      "South America",
+      "llamas",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-029",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الليمور حلقي الديل موطنه الأصلي فين؟",
+    "en": "Where is the ring-tailed lemur native to?"
+   },
+   "a": {
+    "ar": "مدغشقر",
+    "en": "Madagascar"
+   },
+   "x": [
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ring-tailed lemur",
+     "ev": [
+      "Madagascar",
+      "ring",
+      "tailed",
+      "lemur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-030",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "set": "animal-continent",
+   "q": {
+    "ar": "شيطان تسمانيا موطنه الطبيعي القطب الجنوبي.",
+    "en": "The Tasmanian devil comes from Antarctica."
+   },
+   "a": false,
+   "note": {
+    "ar": "شيطان تسمانيا موطنه الطبيعي أستراليا.",
+    "en": "The Tasmanian devil comes from Australia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tasmanian devil",
+     "ev": [
+      "Australia",
+      "tasmanian",
+      "devil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-031",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الأوكابي موطنه الأصلي فين؟",
+    "en": "Where is the okapi native to?"
+   },
+   "a": {
+    "ar": "أفريقيا",
+    "en": "Africa"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "okapi",
+     "ev": [
+      "Africa",
+      "okapi",
+      "natives"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-032",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الراكون موطنه الأصلي فين؟",
+    "en": "Where is the raccoon native to?"
+   },
+   "a": {
+    "ar": "أمريكا الشمالية",
+    "en": "North America"
+   },
+   "x": [
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "raccoon",
+     "ev": [
+      "North America",
+      "raccoon",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-033",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الأناكوندا الخضرا موطنه الأصلي فين؟",
+    "en": "Where is the green anaconda native to?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "green anaconda",
+     "ev": [
+      "South America",
+      "green",
+      "anaconda",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-034",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "set": "animal-continent",
+   "q": {
+    "ar": "النمر البنغالي موطنه الطبيعي آسيا.",
+    "en": "The Bengal tiger comes from Asia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bengal tiger",
+     "ev": [
+      "Asia",
+      "bengal",
+      "tiger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-035",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "البلاتيبوس موطنه الأصلي فين؟",
+    "en": "Where is the platypus native to?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أمريكا الشمالية",
+     "en": "North America"
+    },
+    {
+     "ar": "أمريكا الجنوبية",
+     "en": "South America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "platypus",
+     "ev": [
+      "Australia",
+      "platypus",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-036",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "إنسان الغاب موطنه الأصلي فين؟",
+    "en": "Where is the orangutan native to?"
+   },
+   "a": {
+    "ar": "آسيا",
+    "en": "Asia"
+   },
+   "x": [
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا الشمالية",
+     "en": "North America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "orangutan",
+     "ev": [
+      "Asia",
+      "orangutans",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-037",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الجاجوار موطنه الأصلي فين؟",
+    "en": "Where is the jaguar native to?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaguar",
+     "ev": [
+      "South America",
+      "jaguar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-038",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "set": "animal-continent",
+   "q": {
+    "ar": "نمر التلوج موطنه الطبيعي أفريقيا.",
+    "en": "The snow leopard comes from Africa."
+   },
+   "a": false,
+   "note": {
+    "ar": "نمر التلوج موطنه الطبيعي آسيا.",
+    "en": "The snow leopard comes from Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "snow leopard",
+     "ev": [
+      "Asia",
+      "snow",
+      "leopard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-039",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الظربان المخطط موطنه الأصلي فين؟",
+    "en": "Where is the striped skunk native to?"
+   },
+   "a": {
+    "ar": "أمريكا الشمالية",
+    "en": "North America"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا الجنوبية",
+     "en": "South America"
+    },
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "striped skunk",
+     "ev": [
+      "North America",
+      "striped",
+      "skunk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-040",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "سمك البيرانا موطنه الأصلي فين؟",
+    "en": "Where is the piranha native to?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    },
+    {
+     "ar": "القطب الشمالي",
+     "en": "The Arctic"
+    },
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Piranha",
+     "ev": [
+      "South America",
+      "piranhas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-041",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الآي آي موطنه الأصلي فين؟",
+    "en": "Where is the aye-aye native to?"
+   },
+   "a": {
+    "ar": "مدغشقر",
+    "en": "Madagascar"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا الشمالية",
+     "en": "North America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "aye-aye",
+     "ev": [
+      "Madagascar",
+      "aye",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-042",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الوومبات موطنه الطبيعي أستراليا.",
+    "en": "The wombat comes from Australia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "wombat",
+     "ev": [
+      "Australia",
+      "wombat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-043",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "الدب الكسلان (سلوث بير) موطنه الأصلي فين؟",
+    "en": "Where is the sloth bear native to?"
+   },
+   "a": {
+    "ar": "آسيا",
+    "en": "Asia"
+   },
+   "x": [
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "sloth bear",
+     "ev": [
+      "Asia",
+      "sloth",
+      "bear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-044",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "set": "animal-continent",
+   "q": {
+    "ar": "آكل النمل العملاق موطنه الأصلي فين؟",
+    "en": "Where is the giant anteater native to?"
+   },
+   "a": {
+    "ar": "أمريكا الجنوبية",
+    "en": "South America"
+   },
+   "x": [
+    {
+     "ar": "آسيا",
+     "en": "Asia"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "القطب الجنوبي",
+     "en": "Antarctica"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "giant anteater",
+     "ev": [
+      "South America",
+      "giant",
+      "anteater",
+      "native"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-050",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "سرعة الفهد الصياد القصوى المسجلة حوالي كام كيلو في الساعة؟",
+    "en": "Cheetahs have been clocked at about what top speed?"
+   },
+   "a": 104,
+   "unit": {
+    "ar": "كم/س",
+    "en": "km/h"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cheetah",
+     "ev": [
+      "104",
+      "cheetah",
+      "speed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-051",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الكوالا بتنام لحد كام ساعة في اليوم؟",
+    "en": "Koalas can sleep up to how many hours a day?"
+   },
+   "a": 20,
+   "unit": {
+    "ar": "ساعة",
+    "en": "hours"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koala",
+     "ev": [
+      "20",
+      "sleep",
+      "hours",
+      "day"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-052",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "فرس البحر الدكر هو اللي بيحمل ويولد.",
+    "en": "In seahorses, the male carries the babies and gives birth."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seahorse",
+     "ev": [
+      "Seahorse",
+      "male",
+      "carries"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-053",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الخفافيش كلها عميا.",
+    "en": "All bats are blind."
+   },
+   "a": false,
+   "note": {
+    "ar": "الخفافيش بتشوف، وفيه أنواع نظرها قوي.",
+    "en": "Bats can see, and some see very well."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bat",
+     "ev": [
+      "bats",
+      "seeds",
+      "well"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-054",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الفلامنجو لونه بيبقى بمبي من الأكل اللي بياكله.",
+    "en": "Flamingos turn pink because of what they eat."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flamingo",
+     "ev": [
+      "flamingos",
+      "pink",
+      "because"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-055",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "النعامة بتدفن راسها في الرمل لما تخاف.",
+    "en": "Ostriches bury their heads in the sand when afraid."
+   },
+   "a": false,
+   "note": {
+    "ar": "دي خرافة، هي بتنيم راسها على الأرض أو بتجري.",
+    "en": "It is a myth: they lie flat or run."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "Common ostrich",
+      "ostriches",
+      "heads",
+      "flat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-056",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "البقر حيوان اجتماعي وبيكوّن علاقات مع باقي القطيع.",
+    "en": "Cattle are social animals that form bonds with others in the herd."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cattle",
+     "ev": [
+      "Cattle",
+      "form"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-057",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "حيوان الكسلان بينزل من الشجرة عشان يعمل حمام حوالي مرة في الأسبوع.",
+    "en": "A sloth climbs down from its tree about once a week to go to the toilet."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sloth",
+     "ev": [
+      "Sloth",
+      "down",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-058",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "وحيد القرن قرنه من نفس مادة ضوافرنا.",
+    "en": "A rhino's horn is made of the same stuff as our nails."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rhinoceros",
+     "ev": [
+      "Rhinoceros",
+      "horns",
+      "nails",
+      "keratin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-059",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "ثعلب البحر بيستخدم حجارة عشان يكسر المحار.",
+    "en": "Sea otters use rocks to break open shellfish."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sea otter",
+     "ev": [
+      "Sea otter",
+      "otters",
+      "rocks",
+      "open"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-060",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "العنكبوت حشرة.",
+    "en": "A spider is an insect."
+   },
+   "a": false,
+   "note": {
+    "ar": "العنكبوت من العنكبيات وليه تمن رجول.",
+    "en": "It is an arachnid, with eight legs."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spider",
+     "ev": [
+      "Spider",
+      "arachnid",
+      "eight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-061",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الغراب بيفتكر وشوش الناس.",
+    "en": "Crows can remember human faces."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crow",
+     "ev": [
+      "crows",
+      "remember",
+      "human"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-063",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الزرافة لسانها غامق اللون، بين الأسود والبنفسجي.",
+    "en": "A giraffe's tongue is dark, black to purple."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giraffe",
+     "ev": [
+      "Giraffe",
+      "dark",
+      "black"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-064",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "فيه نوع قنديل بحر يقدر يرجع لطفولته من جديد.",
+    "en": "One kind of jellyfish can turn itself young again."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turritopsis dohrnii",
+     "ev": [
+      "Turritopsis dohrnii",
+      "jellyfish",
+      "can",
+      "reverting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-065",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "⭐🐟",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "نجم البحر",
+    "en": "Starfish"
+   },
+   "x": [
+    {
+     "ar": "الباندا الحمرا",
+     "en": "Red panda"
+    },
+    {
+     "ar": "آكل النمل",
+     "en": "Anteater"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Starfish",
+     "ev": [
+      "Starfish",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-066",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🗡️🐟",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "سمكة أبو سيف",
+    "en": "Swordfish"
+   },
+   "x": [
+    {
+     "ar": "حصان البحر",
+     "en": "Seahorse"
+    },
+    {
+     "ar": "نجم البحر",
+     "en": "Starfish"
+    },
+    {
+     "ar": "أسد البحر",
+     "en": "Sea lion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Swordfish",
+     "ev": [
+      "Swordfish",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-067",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌊🐴",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "حصان البحر",
+    "en": "Seahorse"
+   },
+   "x": [
+    {
+     "ar": "نجم البحر",
+     "en": "Starfish"
+    },
+    {
+     "ar": "سمكة الحجر",
+     "en": "Stonefish"
+    },
+    {
+     "ar": "قرش المطرقة",
+     "en": "Hammerhead shark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seahorse",
+     "ev": [
+      "Seahorse",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-068",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐜🍽️👅",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "آكل النمل",
+    "en": "Anteater"
+   },
+   "x": [
+    {
+     "ar": "دب قطبي",
+     "en": "Polar bear"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    },
+    {
+     "ar": "البطريق الإمبراطور",
+     "en": "Emperor penguin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anteater",
+     "ev": [
+      "Anteater",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-069",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧊🐻",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "دب قطبي",
+    "en": "Polar bear"
+   },
+   "x": [
+    {
+     "ar": "نجم البحر",
+     "en": "Starfish"
+    },
+    {
+     "ar": "سمكة الحجر",
+     "en": "Stonefish"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Polar bear",
+     "ev": [
+      "Polar bear",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-070",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🔨🦈",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "قرش المطرقة",
+    "en": "Hammerhead shark"
+   },
+   "x": [
+    {
+     "ar": "البطريق الإمبراطور",
+     "en": "Emperor penguin"
+    },
+    {
+     "ar": "الباندا الحمرا",
+     "en": "Red panda"
+    },
+    {
+     "ar": "حصان البحر",
+     "en": "Seahorse"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hammerhead shark",
+     "ev": [
+      "Hammerhead shark",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-071",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌊🦁",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "أسد البحر",
+    "en": "Sea lion"
+   },
+   "x": [
+    {
+     "ar": "سمكة الحجر",
+     "en": "Stonefish"
+    },
+    {
+     "ar": "دب قطبي",
+     "en": "Polar bear"
+    },
+    {
+     "ar": "البطريق الإمبراطور",
+     "en": "Emperor penguin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sea lion",
+     "ev": [
+      "Sea lion",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-072",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👑🐧",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "البطريق الإمبراطور",
+    "en": "Emperor penguin"
+   },
+   "x": [
+    {
+     "ar": "نجم البحر",
+     "en": "Starfish"
+    },
+    {
+     "ar": "سمكة الحجر",
+     "en": "Stonefish"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emperor penguin",
+     "ev": [
+      "Emperor penguin",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-073",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🔥🦊💻",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "الباندا الحمرا",
+    "en": "Red panda"
+   },
+   "x": [
+    {
+     "ar": "سمكة الحجر",
+     "en": "Stonefish"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    },
+    {
+     "ar": "أسد البحر",
+     "en": "Sea lion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red panda",
+     "ev": [
+      "Red panda",
+      "species"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-3-074",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🪨🐟☠️",
+   "q": {
+    "ar": "أنهي حيوان ده؟",
+    "en": "Which animal is this?"
+   },
+   "a": {
+    "ar": "سمكة الحجر",
+    "en": "Stonefish"
+   },
+   "x": [
+    {
+     "ar": "أسد البحر",
+     "en": "Sea lion"
+    },
+    {
+     "ar": "سمكة أبو سيف",
+     "en": "Swordfish"
+    },
+    {
+     "ar": "آكل النمل",
+     "en": "Anteater"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Synanceia",
+     "ev": [
+      "Stonefish",
+      "species"
+     ]
+    }
+   ]
+  }
+ ]
+}

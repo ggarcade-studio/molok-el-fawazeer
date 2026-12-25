@@ -1,0 +1,1371 @@
+{
+ "pack": "a-life-6",
+ "questions": [
+  {
+   "id": "a-life-6-007",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «زقاق المدق»؟",
+    "en": "Who wrote \"Midaq Alley\"?"
+   },
+   "a": {
+    "ar": "نجيب محفوظ",
+    "en": "Naguib Mahfouz"
+   },
+   "x": [
+    {
+     "ar": "صنع الله إبراهيم",
+     "en": "Sonallah Ibrahim"
+    },
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "زقاق المدق",
+     "ev": [
+      "نجيب محفوظ",
+      "زقاق",
+      "المدق"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-008",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«الحرافيش» من تأليف مين؟",
+    "en": "Whose book is \"The Harafish\"?"
+   },
+   "a": {
+    "ar": "نجيب محفوظ",
+    "en": "Naguib Mahfouz"
+   },
+   "x": [
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ملحمة الحرافيش",
+     "ev": [
+      "نجيب محفوظ",
+      "الحرافيش"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-009",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «ميرامار»؟",
+    "en": "Who wrote \"Miramar\"?"
+   },
+   "a": {
+    "ar": "نجيب محفوظ",
+    "en": "Naguib Mahfouz"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "أبو الفرج الأصفهاني",
+     "en": "Abu al-Faraj al-Isfahani"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ميرامار (رواية)",
+     "ev": [
+      "نجيب محفوظ",
+      "ميرامار"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-011",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «يوميات نائب في الأرياف»؟",
+    "en": "Who wrote \"Diary of a Country Prosecutor\"?"
+   },
+   "a": {
+    "ar": "توفيق الحكيم",
+    "en": "Tawfiq al-Hakim"
+   },
+   "x": [
+    {
+     "ar": "جبران خليل جبران",
+     "en": "Kahlil Gibran"
+    },
+    {
+     "ar": "أبو العلاء المعري",
+     "en": "Al-Ma'arri"
+    },
+    {
+     "ar": "أحمد مراد",
+     "en": "Ahmed Mourad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يوميات نائب في الأرياف",
+     "ev": [
+      "توفيق الحكيم",
+      "يوميات",
+      "نايب",
+      "الارياف"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-013",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «أهل الكهف (المسرحية)»؟",
+    "en": "Who wrote \"The People of the Cave\"?"
+   },
+   "a": {
+    "ar": "توفيق الحكيم",
+    "en": "Tawfiq al-Hakim"
+   },
+   "x": [
+    {
+     "ar": "ابن خلدون",
+     "en": "Ibn Khaldun"
+    },
+    {
+     "ar": "خالد الخميسي",
+     "en": "Khaled Al Khamissi"
+    },
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أهل الكهف (مسرحية)",
+     "ev": [
+      "توفيق الحكيم",
+      "اهل",
+      "الكهف",
+      "المسرحيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-014",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«في بيتنا رجل» من تأليف مين؟",
+    "en": "Whose book is \"There Is a Man in Our House\"?"
+   },
+   "a": {
+    "ar": "إحسان عبد القدوس",
+    "en": "Ihsan Abdel Quddous"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "ابن خلدون",
+     "en": "Ibn Khaldun"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "في بيتنا رجل",
+     "ev": [
+      "إحسان عبد القدوس",
+      "بيتنا",
+      "رجل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-015",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «لا أنام»؟",
+    "en": "Who wrote \"I Do Not Sleep\"?"
+   },
+   "a": {
+    "ar": "إحسان عبد القدوس",
+    "en": "Ihsan Abdel Quddous"
+   },
+   "x": [
+    {
+     "ar": "أبو الفرج الأصفهاني",
+     "en": "Abu al-Faraj al-Isfahani"
+    },
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لا أنام",
+     "ev": [
+      "إحسان عبد القدوس",
+      "انام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-016",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«أرض النفاق» من تأليف مين؟",
+    "en": "Whose book is \"Land of Hypocrisy\"?"
+   },
+   "a": {
+    "ar": "يوسف السباعي",
+    "en": "Yusuf Sibai"
+   },
+   "x": [
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    },
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أرض النفاق",
+     "ev": [
+      "يوسف السباعي",
+      "ارض",
+      "النفاق"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-018",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«السقا مات» من تأليف مين؟",
+    "en": "Whose book is \"The Water-Carrier Is Dead\"?"
+   },
+   "a": {
+    "ar": "يوسف السباعي",
+    "en": "Yusuf Sibai"
+   },
+   "x": [
+    {
+     "ar": "نجيب محفوظ",
+     "en": "Naguib Mahfouz"
+    },
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "السقا مات",
+     "ev": [
+      "يوسف السباعي",
+      "السقا",
+      "مات"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-021",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «1919»؟",
+    "en": "Who wrote \"1919\"?"
+   },
+   "a": {
+    "ar": "أحمد مراد",
+    "en": "Ahmed Mourad"
+   },
+   "x": [
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "غسان كنفاني",
+     "en": "Ghassan Kanafani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "1919 (رواية)",
+     "ev": [
+      "أحمد مراد",
+      "1919"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-024",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«موسم الهجرة إلى الشمال» من تأليف مين؟",
+    "en": "Whose book is \"Season of Migration to the North\"?"
+   },
+   "a": {
+    "ar": "الطيب صالح",
+    "en": "Tayeb Salih"
+   },
+   "x": [
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "صنع الله إبراهيم",
+     "en": "Sonallah Ibrahim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "موسم الهجرة إلى الشمال",
+     "ev": [
+      "الطيب صالح",
+      "موسم",
+      "الهجره",
+      "الي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-025",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «رجال في الشمس»؟",
+    "en": "Who wrote \"Men in the Sun\"?"
+   },
+   "a": {
+    "ar": "غسان كنفاني",
+    "en": "Ghassan Kanafani"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "ابن خلدون",
+     "en": "Ibn Khaldun"
+    },
+    {
+     "ar": "أبو الفرج الأصفهاني",
+     "en": "Abu al-Faraj al-Isfahani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رجال في الشمس",
+     "ev": [
+      "غسان كنفاني",
+      "رجال",
+      "الشمس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-026",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«عائد إلى حيفا» من تأليف مين؟",
+    "en": "Whose book is \"Returning to Haifa\"?"
+   },
+   "a": {
+    "ar": "غسان كنفاني",
+    "en": "Ghassan Kanafani"
+   },
+   "x": [
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas el-Aqqad"
+    },
+    {
+     "ar": "بهاء طاهر",
+     "en": "Bahaa Taher"
+    },
+    {
+     "ar": "محمد المنسي قنديل",
+     "en": "Mohamed Mansi Qandil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عائد إلى حيفا",
+     "ev": [
+      "غسان كنفاني",
+      "عايد",
+      "الي",
+      "حيفا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-031",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «حول العالم في 200 يوم»؟",
+    "en": "Who wrote \"Around the World in 200 Days\"?"
+   },
+   "a": {
+    "ar": "أنيس منصور",
+    "en": "Anis Mansour"
+   },
+   "x": [
+    {
+     "ar": "أحلام مستغانمي",
+     "en": "Ahlam Mosteghanemi"
+    },
+    {
+     "ar": "عباس محمود العقاد",
+     "en": "Abbas el-Aqqad"
+    },
+    {
+     "ar": "بهاء طاهر",
+     "en": "Bahaa Taher"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حول العالم في 200 يوم",
+     "ev": [
+      "أنيس منصور",
+      "200",
+      "حول",
+      "العالم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-033",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «المقدمة»؟",
+    "en": "Who wrote \"The Muqaddimah\"?"
+   },
+   "a": {
+    "ar": "ابن خلدون",
+    "en": "Ibn Khaldun"
+   },
+   "x": [
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "نجيب محفوظ",
+     "en": "Naguib Mahfouz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muqaddimah",
+     "ev": [
+      "Ibn Khaldun",
+      "muqaddimah"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-034",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«القانون في الطب» من تأليف مين؟",
+    "en": "Whose book is \"The Canon of Medicine\"?"
+   },
+   "a": {
+    "ar": "ابن سينا",
+    "en": "Avicenna"
+   },
+   "x": [
+    {
+     "ar": "طه حسين",
+     "en": "Taha Hussein"
+    },
+    {
+     "ar": "ابن المقفع",
+     "en": "Ibn al-Muqaffa"
+    },
+    {
+     "ar": "مصطفى محمود",
+     "en": "Mostafa Mahmoud"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "القانون في الطب",
+     "ev": [
+      "ابن سينا",
+      "القانون",
+      "الطب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-035",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «البخلاء»؟",
+    "en": "Who wrote \"The Book of Misers\"?"
+   },
+   "a": {
+    "ar": "الجاحظ",
+    "en": "Al-Jahiz"
+   },
+   "x": [
+    {
+     "ar": "ابن المقفع",
+     "en": "Ibn al-Muqaffa"
+    },
+    {
+     "ar": "مصطفى محمود",
+     "en": "Mostafa Mahmoud"
+    },
+    {
+     "ar": "أبو الفرج الأصفهاني",
+     "en": "Abu al-Faraj al-Isfahani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البخلاء",
+     "ev": [
+      "الجاحظ",
+      "البخلاء"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-036",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«الأغاني» من تأليف مين؟",
+    "en": "Whose book is \"The Book of Songs\"?"
+   },
+   "a": {
+    "ar": "أبو الفرج الأصفهاني",
+    "en": "Abu al-Faraj al-Isfahani"
+   },
+   "x": [
+    {
+     "ar": "ابن خلدون",
+     "en": "Ibn Khaldun"
+    },
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كتاب الأغاني",
+     "ev": [
+      "أبو الفرج الأصفهاني",
+      "الاغاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-037",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «رسالة الغفران»؟",
+    "en": "Who wrote \"The Epistle of Forgiveness\"?"
+   },
+   "a": {
+    "ar": "أبو العلاء المعري",
+    "en": "Al-Ma'arri"
+   },
+   "x": [
+    {
+     "ar": "طه حسين",
+     "en": "Taha Hussein"
+    },
+    {
+     "ar": "ابن المقفع",
+     "en": "Ibn al-Muqaffa"
+    },
+    {
+     "ar": "مصطفى محمود",
+     "en": "Mostafa Mahmoud"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رسالة الغفران",
+     "ev": [
+      "أبو العلاء المعري",
+      "رساله",
+      "الغفران"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-038",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "«مدن الملح» من تأليف مين؟",
+    "en": "Whose book is \"Cities of Salt\"?"
+   },
+   "a": {
+    "ar": "عبد الرحمن منيف",
+    "en": "Abdul Rahman Munif"
+   },
+   "x": [
+    {
+     "ar": "رضوى عاشور",
+     "en": "Radwa Ashour"
+    },
+    {
+     "ar": "علاء الأسواني",
+     "en": "Alaa Al Aswany"
+    },
+    {
+     "ar": "جبران خليل جبران",
+     "en": "Kahlil Gibran"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مدن الملح",
+     "ev": [
+      "عبد الرحمن منيف",
+      "مدن",
+      "الملح"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-039",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-book",
+   "q": {
+    "ar": "مين اللي كتب «عبقرية محمد»؟",
+    "en": "Who wrote \"The Genius of Muhammad\"?"
+   },
+   "a": {
+    "ar": "عباس محمود العقاد",
+    "en": "Abbas el-Aqqad"
+   },
+   "x": [
+    {
+     "ar": "طه حسين",
+     "en": "Taha Hussein"
+    },
+    {
+     "ar": "ابن المقفع",
+     "en": "Ibn al-Muqaffa"
+    },
+    {
+     "ar": "مصطفى محمود",
+     "en": "Mostafa Mahmoud"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عبقرية محمد",
+     "ev": [
+      "عباس محمود العقاد",
+      "عبقريه",
+      "محمد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-041",
+   "cat": "a-life",
+   "d": 1,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الشاعر نزار قباني من أنهي بلد؟",
+    "en": "Which country is the poet Nizar Qabbani from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nizar Qabbani",
+     "ev": [
+      "Syria",
+      "nizar",
+      "qabbani",
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-042",
+   "cat": "a-life",
+   "d": 1,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الشاعر محمود درويش من أنهي بلد؟",
+    "en": "Which country is the poet Mahmoud Darwish from?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mahmoud Darwish",
+     "ev": [
+      "Palestine",
+      "mahmouddarwish",
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-043",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الشاعر أبو القاسم الشابي من أنهي بلد؟",
+    "en": "Which country is the poet Aboul-Qacem Echebbi from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aboul-Qacem Echebbi",
+     "ev": [
+      "Tunisia",
+      "aboul",
+      "qacem",
+      "echebbi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-044",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "جبران خليل جبران من أنهي بلد؟",
+    "en": "Which country is Kahlil Gibran from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kahlil Gibran",
+     "ev": [
+      "Lebanon",
+      "kahlil",
+      "gibran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-045",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الشاعر بدر شاكر السياب من أنهي بلد؟",
+    "en": "Which country is the poet Badr Shakir al-Sayyab from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Badr Shakir al-Sayyab",
+     "ev": [
+      "Iraq",
+      "badr",
+      "shakir",
+      "sayyab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-046",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الكاتبة أحلام مستغانمي من أنهي بلد؟",
+    "en": "Which country is the novelist Ahlam Mosteghanemi from?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahlam Mosteghanemi",
+     "ev": [
+      "Algeria",
+      "ahlam",
+      "mosteghanemi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-047",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الكاتب الطيب صالح من أنهي بلد؟",
+    "en": "Which country is the novelist Tayeb Salih from?"
+   },
+   "a": {
+    "ar": "السودان",
+    "en": "Sudan"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tayeb Salih",
+     "ev": [
+      "Sudan",
+      "tayeb",
+      "salih",
+      "novelist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-048",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "المهندسة زها حديد من أنهي بلد؟",
+    "en": "Which country is the architect Zaha Hadid from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zaha Hadid",
+     "ev": [
+      "Iraq",
+      "zaha",
+      "hadid",
+      "architectural"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-049",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "رسام الكاريكاتير ناجي العلي (صاحب حنظلة) من أنهي بلد؟",
+    "en": "Which country is the cartoonist Naji al-Ali, creator of Handala from?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Naji al-Ali",
+     "ev": [
+      "Palestine",
+      "naji",
+      "ali",
+      "cartoonist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-050",
+   "cat": "a-life",
+   "d": 2,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الكاتبة غادة السمان من أنهي بلد؟",
+    "en": "Which country is the writer Ghada al-Samman from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghada al-Samman",
+     "ev": [
+      "Syria",
+      "ghadah",
+      "samman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-051",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الكاتب محمد شكري (الخبز الحافي) من أنهي بلد؟",
+    "en": "Which country is Mohamed Choukri, author of For Bread Alone from?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mohamed Choukri",
+     "ev": [
+      "Morocco",
+      "bread",
+      "alone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-052",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الكاتب إبراهيم الكوني من أنهي بلد؟",
+    "en": "Which country is the novelist Ibrahim al-Koni from?"
+   },
+   "a": {
+    "ar": "ليبيا",
+    "en": "Libya"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibrahim al-Koni",
+     "ev": [
+      "Libya",
+      "ibrahim",
+      "koni",
+      "novelist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-life-6-053",
+   "cat": "a-life",
+   "d": 3,
+   "type": "mc",
+   "set": "poet-country",
+   "q": {
+    "ar": "الشاعرة نازك الملائكة من أنهي بلد؟",
+    "en": "Which country is the poet Nazik al-Malaika from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nazik al-Malaika",
+     "ev": [
+      "Iraq",
+      "nazik",
+      "malaika",
+      "poet"
+     ]
+    }
+   ]
+  }
+ ]
+}

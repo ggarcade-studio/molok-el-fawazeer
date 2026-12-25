@@ -1,0 +1,722 @@
+{
+ "pack": "w-general-5",
+ "questions": [
+  {
+   "id": "w-general-5-001",
+   "cat": "w-general",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الأوليمبياد شعارها كام حلقة؟",
+    "en": "How many rings are in the Olympic symbol?"
+   },
+   "a": {
+    "ar": "5",
+    "en": "Five"
+   },
+   "x": [
+    {
+     "ar": "4",
+     "en": "Four"
+    },
+    {
+     "ar": "6",
+     "en": "Six"
+    },
+    {
+     "ar": "7",
+     "en": "Seven"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Olympic symbols",
+     "ev": [
+      "Five",
+      "olympic",
+      "rings",
+      "symbol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-002",
+   "cat": "w-general",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي بيلبس مريلة بيضا وطاقية طويلة اسمها «توك»؟",
+    "en": "Who wears a tall white hat called a toque?"
+   },
+   "a": {
+    "ar": "الطباخ",
+    "en": "A chef"
+   },
+   "x": [
+    {
+     "ar": "الدكتور",
+     "en": "A doctor"
+    },
+    {
+     "ar": "الطيار",
+     "en": "A pilot"
+    },
+    {
+     "ar": "القاضي",
+     "en": "A judge"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toque",
+     "ev": [
+      "chef",
+      "tall",
+      "white",
+      "hat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-003",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الجينز الأزرق مشهور إنه بدأ كلبس لمين؟",
+    "en": "Blue jeans were first made as tough clothes for whom?"
+   },
+   "a": {
+    "ar": "العمال",
+    "en": "Workers"
+   },
+   "x": [
+    {
+     "ar": "الراقصين",
+     "en": "Dancers"
+    },
+    {
+     "ar": "البحارة",
+     "en": "Sailors"
+    },
+    {
+     "ar": "الملوك",
+     "en": "Kings"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jeans",
+     "ev": [
+      "Workers",
+      "blue",
+      "jeans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-004",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "علم السلام الأبيض معناه إيه في الحرب؟",
+    "en": "In war, what does waving a white flag mean?"
+   },
+   "a": {
+    "ar": "استسلام أو هدنة",
+    "en": "Surrender or truce"
+   },
+   "x": [
+    {
+     "ar": "هجوم",
+     "en": "Attack"
+    },
+    {
+     "ar": "احتفال",
+     "en": "Celebration"
+    },
+    {
+     "ar": "نداء للأكل",
+     "en": "Call to eat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "White flag",
+     "ev": [
+      "Surrender or truce",
+      "white",
+      "flag"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-005",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الـSOS بشفرة مورس بتتكتب إزاي؟",
+    "en": "How is SOS written in Morse code?"
+   },
+   "a": {
+    "ar": "3 نقط، 3 شرط، 3 نقط",
+    "en": "Three dots, three dashes, three dots"
+   },
+   "x": [
+    {
+     "ar": "3 شرط بس",
+     "en": "Three dashes"
+    },
+    {
+     "ar": "نقطة وشرطة",
+     "en": "A dot and a dash"
+    },
+    {
+     "ar": "9 نقط",
+     "en": "Nine dots"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SOS",
+     "ev": [
+      "Three dots, three dashes, three dots",
+      "sos",
+      "morse",
+      "written"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-006",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "اختبار «رورشاخ» النفسي بيعرض على الناس إيه؟",
+    "en": "What does the Rorschach test show people?"
+   },
+   "a": {
+    "ar": "بقع حبر",
+    "en": "Inkblots"
+   },
+   "x": [
+    {
+     "ar": "صور قطط",
+     "en": "Cat photos"
+    },
+    {
+     "ar": "ألوان",
+     "en": "Colour cards"
+    },
+    {
+     "ar": "أرقام",
+     "en": "Numbers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rorschach test",
+     "ev": [
+      "Inkblots",
+      "rorschach",
+      "test"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-007",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«عيد الهالوين» بيتعمل يوم كام؟",
+    "en": "On which date is Halloween?"
+   },
+   "a": {
+    "ar": "31 أكتوبر",
+    "en": "31 October"
+   },
+   "x": [
+    {
+     "ar": "1 نوفمبر",
+     "en": "1 November"
+    },
+    {
+     "ar": "25 ديسمبر",
+     "en": "25 December"
+    },
+    {
+     "ar": "14 فبراير",
+     "en": "14 February"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Halloween",
+     "ev": [
+      "31 October",
+      "halloween",
+      "dates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-008",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "عيد الحب 14 في شهر إيه؟",
+    "en": "Valentine's Day falls on the 14th of which month?"
+   },
+   "a": {
+    "ar": "فبراير",
+    "en": "February"
+   },
+   "x": [
+    {
+     "ar": "مارس",
+     "en": "March"
+    },
+    {
+     "ar": "يناير",
+     "en": "January"
+    },
+    {
+     "ar": "أبريل",
+     "en": "April"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valentine's Day",
+     "ev": [
+      "February",
+      "valentine",
+      "day",
+      "14th"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-009",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "قلم الرصاص بيتعمل قلبه من إيه؟",
+    "en": "What is the core of a pencil made from?"
+   },
+   "a": {
+    "ar": "جرافيت",
+    "en": "Graphite"
+   },
+   "x": [
+    {
+     "ar": "رصاص",
+     "en": "Lead"
+    },
+    {
+     "ar": "فحم",
+     "en": "Coal"
+    },
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pencil",
+     "ev": [
+      "Graphite",
+      "core",
+      "pencil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-010",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الإزاز بيتعمل أساسًا من إيه؟",
+    "en": "What is glass mainly made from?"
+   },
+   "a": {
+    "ar": "الرمل",
+    "en": "Sand"
+   },
+   "x": [
+    {
+     "ar": "الملح",
+     "en": "Salt"
+    },
+    {
+     "ar": "الجير",
+     "en": "Chalk"
+    },
+    {
+     "ar": "التلج",
+     "en": "Ice"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Glass",
+     "ev": [
+      "Sand",
+      "glass",
+      "silicate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-011",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "السلم الموسيقي (دو ري مي…) فيه كام نوتة مختلفة؟",
+    "en": "How many different notes are in the major scale (do, re, mi…)?"
+   },
+   "a": {
+    "ar": "7",
+    "en": "Seven"
+   },
+   "x": [
+    {
+     "ar": "5",
+     "en": "Five"
+    },
+    {
+     "ar": "8",
+     "en": "Eight"
+    },
+    {
+     "ar": "10",
+     "en": "Ten"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Major scale",
+     "ev": [
+      "Seven",
+      "notes",
+      "major",
+      "scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-012",
+   "cat": "w-general",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في الطيران، الـ«جت لاج» سببه إيه؟",
+    "en": "What causes jet lag?"
+   },
+   "a": {
+    "ar": "فرق التوقيت",
+    "en": "Crossing time zones"
+   },
+   "x": [
+    {
+     "ar": "أكل الطيارة",
+     "en": "Plane food"
+    },
+    {
+     "ar": "الارتفاع",
+     "en": "Height"
+    },
+    {
+     "ar": "صوت المحرك",
+     "en": "Engine noise"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jet lag",
+     "ev": [
+      "Crossing time zones",
+      "jet",
+      "lag"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-013",
+   "cat": "w-general",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "القارة اللي ملهاش سكان أصليين هي أنتاركتيكا.",
+    "en": "Antarctica has no native human population."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Antarctica",
+     "ev": [
+      "Antarctica",
+      "populated"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-014",
+   "cat": "w-general",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أينشتاين سقط في الرياضيات وهو صغير.",
+    "en": "Einstein failed maths at school."
+   },
+   "a": false,
+   "note": {
+    "ar": "كان ممتاز في الرياضيات من صغره.",
+    "en": "He was excellent at maths from childhood."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Albert Einstein",
+     "ev": [
+      "Albert Einstein",
+      "age"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-015",
+   "cat": "w-general",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "نوبل صاحب الجايزة هو مخترع الديناميت.",
+    "en": "The man behind the Nobel Prize invented dynamite."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alfred Nobel",
+     "ev": [
+      "Alfred Nobel",
+      "prize",
+      "inventor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-016",
+   "cat": "w-general",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة السلم والتعبان أصلها من الهند.",
+    "en": "Snakes and ladders comes from India."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snakes and ladders",
+     "ev": [
+      "Snakes and ladders",
+      "indian",
+      "ancient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-017",
+   "cat": "w-general",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة الشطرنج أصلها من روسيا.",
+    "en": "Chess was first played in Russia."
+   },
+   "a": false,
+   "note": {
+    "ar": "أصل الشطرنج من الهند.",
+    "en": "It grew out of a game played in India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chess",
+     "ev": [
+      "Chess",
+      "india",
+      "chaturanga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-018",
+   "cat": "w-general",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أول تليفون محمول كان وزنه أكتر من كيلو.",
+    "en": "The first handheld mobile phone call was made on a phone weighing more than a kilo."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Motorola DynaTAC",
+     "ev": [
+      "Motorola DynaTAC",
+      "mobile",
+      "phones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-019",
+   "cat": "w-general",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "علم أمريكا فيه كام نجمة؟",
+    "en": "How many stars are on the flag of the United States?"
+   },
+   "a": 50,
+   "unit": {
+    "ar": "نجمة",
+    "en": "stars"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flag of the United States",
+     "ev": [
+      "50",
+      "united",
+      "states",
+      "stars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-020",
+   "cat": "w-general",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "علم أمريكا فيه كام خط أحمر وأبيض؟",
+    "en": "How many red and white stripes are on the US flag?"
+   },
+   "a": 13,
+   "unit": {
+    "ar": "خط",
+    "en": "stripes"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flag of the United States",
+     "ev": [
+      "13",
+      "red",
+      "white",
+      "stripe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-021",
+   "cat": "w-general",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام نقطة على زهر الطاولة كله؟",
+    "en": "How many dots are there in total on one dice?"
+   },
+   "a": 21,
+   "unit": {
+    "ar": "نقطة",
+    "en": "dots"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dice",
+     "ev": [
+      "21",
+      "dice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-general-5-022",
+   "cat": "w-general",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "في سكرابل، حرف الـQ لوحده بكام نقطة؟",
+    "en": "In English Scrabble, how many points is the letter Q worth?"
+   },
+   "a": 10,
+   "unit": {
+    "ar": "نقط",
+    "en": "points"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scrabble letter distributions",
+     "ev": [
+      "10",
+      "english",
+      "scrabble",
+      "points"
+     ]
+    }
+   ]
+  }
+ ]
+}

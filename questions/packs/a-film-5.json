@@ -1,0 +1,5128 @@
+{
+ "pack": "a-film-5",
+ "questions": [
+  {
+   "id": "a-film-5-003",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «آسف على الإزعاج»؟",
+    "en": "Who starred in \"Sorry for the Disturbance\"?"
+   },
+   "a": {
+    "ar": "أحمد حلمي",
+    "en": "Ahmed Helmy"
+   },
+   "x": [
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "آسف على الإزعاج (فيلم)",
+     "ev": [
+      "أحمد حلمي",
+      "اسف",
+      "الازعاج"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-005",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «صعيدي في الجامعة الأمريكية»؟",
+    "en": "Who starred in \"A Saidi at the American University\"?"
+   },
+   "a": {
+    "ar": "محمد هنيدي",
+    "en": "Mohamed Henedy"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "محمد هنيدي",
+      "صعيدي",
+      "الجامعه",
+      "الامريكيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-006",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «همام في أمستردام» بطولة مين؟",
+    "en": "Whose film is \"Hammam in Amsterdam\"?"
+   },
+   "a": {
+    "ar": "محمد هنيدي",
+    "en": "Mohamed Henedy"
+   },
+   "x": [
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "همام في أمستردام",
+     "ev": [
+      "محمد هنيدي",
+      "همام",
+      "امستردام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-008",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «مافيا» بطولة مين؟",
+    "en": "Whose film is \"Mafia\"?"
+   },
+   "a": {
+    "ar": "أحمد السقا",
+    "en": "Ahmed El Sakka"
+   },
+   "x": [
+    {
+     "ar": "إسماعيل يس",
+     "en": "Ismail Yassin"
+    },
+    {
+     "ar": "أمير كرارة",
+     "en": "Amir Karara"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مافيا (فيلم)",
+     "ev": [
+      "أحمد السقا",
+      "مافيا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-009",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الجزيرة»؟",
+    "en": "Who starred in \"El Gezira\"?"
+   },
+   "a": {
+    "ar": "أحمد السقا",
+    "en": "Ahmed El Sakka"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الجزيرة (فيلم)",
+     "ev": [
+      "أحمد السقا",
+      "الجزيره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-011",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الممر»؟",
+    "en": "Who starred in \"The Passage\"?"
+   },
+   "a": {
+    "ar": "أحمد عز",
+    "en": "Ahmed Ezz"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الممر (فيلم)",
+     "ev": [
+      "أحمد عز",
+      "الممر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-012",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «ولاد رزق» بطولة مين؟",
+    "en": "Whose film is \"Welad Rizk\"?"
+   },
+   "a": {
+    "ar": "أحمد عز",
+    "en": "Ahmed Ezz"
+   },
+   "x": [
+    {
+     "ar": "أمير كرارة",
+     "en": "Amir Karara"
+    },
+    {
+     "ar": "شكري سرحان",
+     "en": "Shukry Sarhan"
+    },
+    {
+     "ar": "عمر الشريف",
+     "en": "Omar Sharif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ولاد رزق (فلم)",
+     "ev": [
+      "أحمد عز",
+      "ولاد",
+      "رزق"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-014",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «واحد من الناس» بطولة مين؟",
+    "en": "Whose film is \"One of the People\"?"
+   },
+   "a": {
+    "ar": "كريم عبد العزيز",
+    "en": "Karim Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "إسماعيل يس",
+     "en": "Ismail Yassin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "واحد من الناس (فيلم)",
+     "ev": [
+      "كريم عبد العزيز",
+      "واحد",
+      "الناس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-015",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «كيرة والجن»؟",
+    "en": "Who starred in \"Kira & El Gin\"?"
+   },
+   "a": {
+    "ar": "كريم عبد العزيز",
+    "en": "Karim Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كيرة والجن",
+     "ev": [
+      "كريم عبد العزيز",
+      "كيره",
+      "والجن"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-016",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «بوحة» بطولة مين؟",
+    "en": "Whose film is \"Boha\"?"
+   },
+   "a": {
+    "ar": "محمد سعد",
+    "en": "Mohamed Saad"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بوحة (فيلم)",
+     "ev": [
+      "محمد سعد",
+      "بوحه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-017",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «كركر»؟",
+    "en": "Who starred in \"Karkar\"?"
+   },
+   "a": {
+    "ar": "محمد سعد",
+    "en": "Mohamed Saad"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كركر (فيلم)",
+     "ev": [
+      "محمد سعد",
+      "كركر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-018",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «إتش دبور» بطولة مين؟",
+    "en": "Whose film is \"H Dabour\"?"
+   },
+   "a": {
+    "ar": "أحمد مكي",
+    "en": "Ahmed Mekky"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "إتش دبور",
+     "ev": [
+      "أحمد مكي",
+      "اتش",
+      "دبور"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-019",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «لا تراجع ولا استسلام»؟",
+    "en": "Who starred in \"No Retreat, No Surrender (Egypt)\"?"
+   },
+   "a": {
+    "ar": "أحمد مكي",
+    "en": "Ahmed Mekky"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لا تراجع ولا استسلام (القبضة الدامية)",
+     "ev": [
+      "أحمد مكي",
+      "تراجع",
+      "ولا",
+      "استسلام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-022",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «مرجان أحمد مرجان» بطولة مين؟",
+    "en": "Whose film is \"Morgan Ahmed Morgan\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مرجان أحمد مرجان",
+     "ev": [
+      "عادل إمام",
+      "مرجان",
+      "احمد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-023",
+   "cat": "a-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «حسن ومرقص»؟",
+    "en": "Who starred in \"Hassan and Marcus\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حسن ومرقص",
+     "ev": [
+      "عادل إمام",
+      "حسن",
+      "ومرقص"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-024",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «زهايمر» بطولة مين؟",
+    "en": "Whose film is \"Alzheimer's\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "شكري سرحان",
+     "en": "Shukry Sarhan"
+    },
+    {
+     "ar": "عمر الشريف",
+     "en": "Omar Sharif"
+    },
+    {
+     "ar": "فريد شوقي",
+     "en": "Farid Shawqi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "زهايمر (فيلم)",
+     "ev": [
+      "عادل إمام",
+      "زهايمر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-025",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «المنسي»؟",
+    "en": "Who starred in \"El Mansy\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "المنسي (فيلم)",
+     "ev": [
+      "عادل إمام",
+      "المنسي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-026",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «طيور الظلام» بطولة مين؟",
+    "en": "Whose film is \"Birds of Darkness\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    },
+    {
+     "ar": "أحمد زكي",
+     "en": "Ahmed Zaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "طيور الظلام",
+     "ev": [
+      "عادل إمام",
+      "طيور",
+      "الظلام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-028",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «زوجة رجل مهم» بطولة مين؟",
+    "en": "Whose film is \"Wife of an Important Man\"?"
+   },
+   "a": {
+    "ar": "أحمد زكي",
+    "en": "Ahmed Zaki"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "زوجة رجل مهم",
+     "ev": [
+      "أحمد زكي",
+      "زوجه",
+      "رجل",
+      "مهم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-030",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «النمر الأسود» بطولة مين؟",
+    "en": "Whose film is \"The Black Tiger\"?"
+   },
+   "a": {
+    "ar": "أحمد زكي",
+    "en": "Ahmed Zaki"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "النمر الأسود (فيلم)",
+     "ev": [
+      "أحمد زكي",
+      "النمر",
+      "الاسود"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-031",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الهروب»؟",
+    "en": "Who starred in \"The Escape\"?"
+   },
+   "a": {
+    "ar": "أحمد زكي",
+    "en": "Ahmed Zaki"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الهروب (فلم)",
+     "ev": [
+      "أحمد زكي",
+      "الهروب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-034",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الساحر» بطولة مين؟",
+    "en": "Whose film is \"The Magician\"?"
+   },
+   "a": {
+    "ar": "محمود عبد العزيز",
+    "en": "Mahmoud Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الساحر (فيلم)",
+     "ev": [
+      "محمود عبد العزيز",
+      "الساحر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-035",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الرصاصة لا تزال في جيبي»؟",
+    "en": "Who starred in \"The Bullet Is Still in My Pocket\"?"
+   },
+   "a": {
+    "ar": "محمود ياسين",
+    "en": "Mahmoud Yassin"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الرصاصة لا تزال في جيبي",
+     "ev": [
+      "محمود ياسين",
+      "الرصاصه",
+      "تزال",
+      "جيبي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-036",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «معبودة الجماهير» بطولة مين؟",
+    "en": "Whose film is \"The Idol of the Masses\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "معبودة الجماهير",
+     "ev": [
+      "عبد الحليم حافظ",
+      "معبوده",
+      "الجماهير"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-037",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «أبي فوق الشجرة»؟",
+    "en": "Who starred in \"My Father Is up a Tree\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "إسماعيل يس",
+     "en": "Ismail Yassin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أبي فوق الشجرة",
+     "ev": [
+      "عبد الحليم حافظ",
+      "ابي",
+      "فوق",
+      "الشجره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-038",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الخطايا» بطولة مين؟",
+    "en": "Whose film is \"The Sins\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "أحمد حلمي",
+     "en": "Ahmed Helmy"
+    },
+    {
+     "ar": "كريم عبد العزيز",
+     "en": "Karim Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الخطايا (فيلم)",
+     "ev": [
+      "عبد الحليم حافظ",
+      "الخطايا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-039",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الرجل الثاني»؟",
+    "en": "Who starred in \"The Second Man\"?"
+   },
+   "a": {
+    "ar": "رشدي أباظة",
+    "en": "Rushdy Abaza"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الرجل الثاني (فيلم)",
+     "ev": [
+      "رشدي أباظة",
+      "الرجل",
+      "الثاني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-041",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «صراع في الوادي»؟",
+    "en": "Who starred in \"Struggle in the Valley\"?"
+   },
+   "a": {
+    "ar": "عمر الشريف",
+    "en": "Omar Sharif"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صراع في الوادي",
+     "ev": [
+      "عمر الشريف",
+      "صراع",
+      "الوادي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-042",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «رصيف نمرة 5» بطولة مين؟",
+    "en": "Whose film is \"Pier Number 5\"?"
+   },
+   "a": {
+    "ar": "فريد شوقي",
+    "en": "Farid Shawqi"
+   },
+   "x": [
+    {
+     "ar": "محمود ياسين",
+     "en": "Mahmoud Yassin"
+    },
+    {
+     "ar": "رشدي أباظة",
+     "en": "Rushdy Abaza"
+    },
+    {
+     "ar": "عبد الحليم حافظ",
+     "en": "Abdel Halim Hafez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رصيف نمرة 5",
+     "ev": [
+      "فريد شوقي",
+      "رصيف",
+      "نمره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-043",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «اللص والكلاب»؟",
+    "en": "Who starred in \"The Thief and the Dogs\"?"
+   },
+   "a": {
+    "ar": "شكري سرحان",
+    "en": "Shukry Sarhan"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اللص والكلاب (فيلم)",
+     "ev": [
+      "شكري سرحان",
+      "اللص",
+      "والكلاب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-044",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «دعاء الكروان» بطولة مين؟",
+    "en": "Whose film is \"The Nightingale's Prayer\"?"
+   },
+   "a": {
+    "ar": "فاتن حمامة",
+    "en": "Faten Hamama"
+   },
+   "x": [
+    {
+     "ar": "منى زكي",
+     "en": "Mona Zaki"
+    },
+    {
+     "ar": "نادية الجندي",
+     "en": "Nadia El Gendy"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "دعاء الكروان (فيلم)",
+     "ev": [
+      "فاتن حمامة",
+      "دعاء",
+      "الكروان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-045",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الحرام»؟",
+    "en": "Who starred in \"The Sin\"?"
+   },
+   "a": {
+    "ar": "فاتن حمامة",
+    "en": "Faten Hamama"
+   },
+   "x": [
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdel Aziz"
+    },
+    {
+     "ar": "يسرا",
+     "en": "Yousra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الحرام (فيلم)",
+     "ev": [
+      "فاتن حمامة",
+      "الحرام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-046",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «إمبراطورية ميم» بطولة مين؟",
+    "en": "Whose film is \"Empire M\"?"
+   },
+   "a": {
+    "ar": "فاتن حمامة",
+    "en": "Faten Hamama"
+   },
+   "x": [
+    {
+     "ar": "هند رستم",
+     "en": "Hind Rostom"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    },
+    {
+     "ar": "منى زكي",
+     "en": "Mona Zaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "إمبراطورية ميم",
+     "ev": [
+      "فاتن حمامة",
+      "إمبراطورية ميم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-047",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «صغيرة على الحب»؟",
+    "en": "Who starred in \"Too Young for Love\"?"
+   },
+   "a": {
+    "ar": "سعاد حسني",
+    "en": "Soad Hosny"
+   },
+   "x": [
+    {
+     "ar": "هند رستم",
+     "en": "Hind Rostom"
+    },
+    {
+     "ar": "فاتن حمامة",
+     "en": "Faten Hamama"
+    },
+    {
+     "ar": "نادية الجندي",
+     "en": "Nadia El Gendy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صغيرة على الحب",
+     "ev": [
+      "سعاد حسني",
+      "صغيره",
+      "الحب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-048",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الكرنك» بطولة مين؟",
+    "en": "Whose film is \"Karnak Café\"?"
+   },
+   "a": {
+    "ar": "سعاد حسني",
+    "en": "Soad Hosny"
+   },
+   "x": [
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdel Aziz"
+    },
+    {
+     "ar": "يسرا",
+     "en": "Yousra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الكرنك (فيلم)",
+     "ev": [
+      "سعاد حسني",
+      "الكرنك"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-049",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «مراتي مدير عام»؟",
+    "en": "Who starred in \"My Wife, the Director General\"?"
+   },
+   "a": {
+    "ar": "شادية",
+    "en": "Shadia"
+   },
+   "x": [
+    {
+     "ar": "منى زكي",
+     "en": "Mona Zaki"
+    },
+    {
+     "ar": "فاتن حمامة",
+     "en": "Faten Hamama"
+    },
+    {
+     "ar": "نادية الجندي",
+     "en": "Nadia El Gendy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مراتي مدير عام",
+     "ev": [
+      "شادية",
+      "مراتي",
+      "مدير",
+      "عام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-051",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «خمسة باب»؟",
+    "en": "Who starred in \"Khamsa Bab (Gate Five)\"?"
+   },
+   "a": {
+    "ar": "نادية الجندي",
+    "en": "Nadia El Gendy"
+   },
+   "x": [
+    {
+     "ar": "فاتن حمامة",
+     "en": "Faten Hamama"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "خمسة باب (فيلم)",
+     "ev": [
+      "نادية الجندي",
+      "خمسه",
+      "باب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-052",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «سهر الليالي» بطولة مين؟",
+    "en": "Whose film is \"Sleepless Nights\"?"
+   },
+   "a": {
+    "ar": "منى زكي",
+    "en": "Mona Zaki"
+   },
+   "x": [
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdel Aziz"
+    },
+    {
+     "ar": "يسرا",
+     "en": "Yousra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سهر الليالي",
+     "ev": [
+      "منى زكي",
+      "سهر",
+      "الليالي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-053",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «احكي يا شهرزاد»؟",
+    "en": "Who starred in \"Scheherazade, Tell Me a Story\"?"
+   },
+   "a": {
+    "ar": "منى زكي",
+    "en": "Mona Zaki"
+   },
+   "x": [
+    {
+     "ar": "فاتن حمامة",
+     "en": "Faten Hamama"
+    },
+    {
+     "ar": "نادية الجندي",
+     "en": "Nadia El Gendy"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "احكي يا شهرزاد",
+     "ev": [
+      "منى زكي",
+      "احكي",
+      "شهرزاد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-054",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «الدادة دودي» بطولة مين؟",
+    "en": "Whose film is \"Nanny Doody\"?"
+   },
+   "a": {
+    "ar": "ياسمين عبد العزيز",
+    "en": "Yasmin Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "منى زكي",
+     "en": "Mona Zaki"
+    },
+    {
+     "ar": "فاتن حمامة",
+     "en": "Faten Hamama"
+    },
+    {
+     "ar": "نادية الجندي",
+     "en": "Nadia El Gendy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الدادة دودي",
+     "ev": [
+      "ياسمين عبد العزيز",
+      "الداده",
+      "دودي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-055",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «الثلاثة يشتغلونها»؟",
+    "en": "Who starred in \"Three Guys on Her Case\"?"
+   },
+   "a": {
+    "ar": "ياسمين عبد العزيز",
+    "en": "Yasmin Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "منى زكي",
+     "en": "Mona Zaki"
+    },
+    {
+     "ar": "هند رستم",
+     "en": "Hind Rostom"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الثلاثة يشتغلونها",
+     "ev": [
+      "ياسمين عبد العزيز",
+      "الثلاثه",
+      "يشتغلونها"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-057",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «حرب كرموز»؟",
+    "en": "Who starred in \"Karmouz War\"?"
+   },
+   "a": {
+    "ar": "أمير كرارة",
+    "en": "Amir Karara"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    },
+    {
+     "ar": "محمد سعد",
+     "en": "Mohamed Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حرب كرموز",
+     "ev": [
+      "أمير كرارة",
+      "حرب",
+      "كرموز"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-058",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «هروب اضطراري» بطولة مين؟",
+    "en": "Whose film is \"Forced Escape\"?"
+   },
+   "a": {
+    "ar": "أحمد السقا",
+    "en": "Ahmed El Sakka"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "أحمد داود",
+     "en": "Ahmed Dawood"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "هروب اضطراري",
+     "ev": [
+      "أحمد السقا",
+      "هروب",
+      "اضطراري"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-059",
+   "cat": "a-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "مين بطل فيلم «هيبتا»؟",
+    "en": "Who starred in \"Hepta\"?"
+   },
+   "a": {
+    "ar": "أحمد داود",
+    "en": "Ahmed Dawood"
+   },
+   "x": [
+    {
+     "ar": "هشام ماجد",
+     "en": "Hesham Maged"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "هيبتا (فيلم)",
+     "ev": [
+      "أحمد داود",
+      "هيبتا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-060",
+   "cat": "a-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-star",
+   "q": {
+    "ar": "فيلم «باب الحديد» بطولة مين؟",
+    "en": "Whose film is \"Cairo Station\"?"
+   },
+   "a": {
+    "ar": "هند رستم",
+    "en": "Hind Rostom"
+   },
+   "x": [
+    {
+     "ar": "سعاد حسني",
+     "en": "Soad Hosny"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "ياسمين عبد العزيز",
+     "en": "Yasmin Abdel Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "باب الحديد (فيلم)",
+     "ev": [
+      "هند رستم",
+      "باب",
+      "الحديد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-061",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عادل إمام؟",
+    "en": "Which of these is not an Adel Emam film?"
+   },
+   "a": {
+    "ar": "شارع الحب",
+    "en": "Street of Love"
+   },
+   "x": [
+    {
+     "ar": "عريس من جهة أمنية",
+     "en": "A Groom from the Security Services"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    },
+    {
+     "ar": "بخيت وعديلة",
+     "en": "Bakhit and Adeela"
+    }
+   ],
+   "why": {
+    "ar": "شارع الحب من أفلام عبد الحليم حافظ، والباقي من أفلام عادل إمام.",
+    "en": "Street of Love is an Abdel Halim Hafez film; each of the others is an Adel Emam film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شارع الحب (فلم)",
+     "ev": [
+      "شارع الحب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عريس من جهة أمنية",
+     "ev": [
+      "عريس من جهة أمنية",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "الإرهاب والكباب",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "بخيت وعديلة",
+     "ev": [
+      "بخيت وعديلة",
+      "عادل إمام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-062",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عادل إمام؟",
+    "en": "Which of these is not an Adel Emam film?"
+   },
+   "a": {
+    "ar": "يا أنا يا خالتي",
+    "en": "Me or My Aunt"
+   },
+   "x": [
+    {
+     "ar": "السفارة في العمارة",
+     "en": "The Embassy in the Building"
+    },
+    {
+     "ar": "التجربة الدنماركية",
+     "en": "The Danish Experiment"
+    },
+    {
+     "ar": "اللعب مع الكبار",
+     "en": "Playing with the Big Boys"
+    }
+   ],
+   "why": {
+    "ar": "يا أنا يا خالتي من أفلام محمد هنيدي، والباقي من أفلام عادل إمام.",
+    "en": "Me or My Aunt is a Mohamed Henedy film; each of the others is an Adel Emam film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يا أنا يا خالتي",
+     "ev": [
+      "يا أنا يا خالتي",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "السفارة في العمارة",
+     "ev": [
+      "السفارة في العمارة",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "التجربة الدنماركية",
+     "ev": [
+      "التجربة الدنماركية",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "اللعب مع الكبار (فلم)",
+     "ev": [
+      "اللعب مع الكبار",
+      "عادل إمام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-063",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عادل إمام؟",
+    "en": "Which of these is not an Adel Emam film?"
+   },
+   "a": {
+    "ar": "النمر الأسود",
+    "en": "The Black Tiger"
+   },
+   "x": [
+    {
+     "ar": "عريس من جهة أمنية",
+     "en": "A Groom from the Security Services"
+    },
+    {
+     "ar": "بخيت وعديلة",
+     "en": "Bakhit and Adeela"
+    },
+    {
+     "ar": "اللعب مع الكبار",
+     "en": "Playing with the Big Boys"
+    }
+   ],
+   "why": {
+    "ar": "النمر الأسود من أفلام أحمد زكي، والباقي من أفلام عادل إمام.",
+    "en": "The Black Tiger is an Ahmed Zaki film; each of the others is an Adel Emam film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "النمر الأسود (فيلم)",
+     "ev": [
+      "النمر الأسود",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عريس من جهة أمنية",
+     "ev": [
+      "عريس من جهة أمنية",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "بخيت وعديلة",
+     "ev": [
+      "بخيت وعديلة",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "اللعب مع الكبار (فلم)",
+     "ev": [
+      "اللعب مع الكبار",
+      "عادل إمام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-064",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عادل إمام؟",
+    "en": "Which of these is not an Adel Emam film?"
+   },
+   "a": {
+    "ar": "الباشا تلميذ",
+    "en": "The Pasha Is a Student"
+   },
+   "x": [
+    {
+     "ar": "السفارة في العمارة",
+     "en": "The Embassy in the Building"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    },
+    {
+     "ar": "التجربة الدنماركية",
+     "en": "The Danish Experiment"
+    }
+   ],
+   "why": {
+    "ar": "الباشا تلميذ من أفلام كريم عبد العزيز، والباقي من أفلام عادل إمام.",
+    "en": "The Pasha Is a Student is a Karim Abdel Aziz film; each of the others is an Adel Emam film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الباشا تلميذ",
+     "ev": [
+      "الباشا تلميذ",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "السفارة في العمارة",
+     "ev": [
+      "السفارة في العمارة",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "الإرهاب والكباب",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "التجربة الدنماركية",
+     "ev": [
+      "التجربة الدنماركية",
+      "عادل إمام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-065",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد حلمي؟",
+    "en": "Which of these is not an Ahmed Helmy film?"
+   },
+   "a": {
+    "ar": "التجربة الدنماركية",
+    "en": "The Danish Experiment"
+   },
+   "x": [
+    {
+     "ar": "جعلتني مجرما",
+     "en": "You Made Me a Criminal"
+    },
+    {
+     "ar": "عسل إسود",
+     "en": "Asal Eswed"
+    },
+    {
+     "ar": "زكي شان",
+     "en": "Zaki Chan"
+    }
+   ],
+   "why": {
+    "ar": "التجربة الدنماركية من أفلام عادل إمام، والباقي من أفلام أحمد حلمي.",
+    "en": "The Danish Experiment is an Adel Emam film; each of the others is an Ahmed Helmy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "التجربة الدنماركية",
+     "ev": [
+      "التجربة الدنماركية",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "جعلتني مجرما (فلم)",
+     "ev": [
+      "جعلتني مجرما",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "عسل إسود",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "زكي شان",
+     "ev": [
+      "زكي شان",
+      "أحمد حلمي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-066",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد حلمي؟",
+    "en": "Which of these is not an Ahmed Helmy film?"
+   },
+   "a": {
+    "ar": "الإرهاب والكباب",
+    "en": "Terrorism and Kebab"
+   },
+   "x": [
+    {
+     "ar": "ألف مبروك",
+     "en": "Alf Mabrouk"
+    },
+    {
+     "ar": "مطب صناعي",
+     "en": "Speed Bump"
+    },
+    {
+     "ar": "ظرف طارق",
+     "en": "Zarf Tarek"
+    }
+   ],
+   "why": {
+    "ar": "الإرهاب والكباب من أفلام عادل إمام، والباقي من أفلام أحمد حلمي.",
+    "en": "Terrorism and Kebab is an Adel Emam film; each of the others is an Ahmed Helmy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "الإرهاب والكباب",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ألف مبروك (فيلم)",
+     "ev": [
+      "ألف مبروك",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مطب صناعي",
+     "ev": [
+      "مطب صناعي",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ظرف طارق",
+     "ev": [
+      "ظرف طارق",
+      "أحمد حلمي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-067",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد حلمي؟",
+    "en": "Which of these is not an Ahmed Helmy film?"
+   },
+   "a": {
+    "ar": "شورت وفانلة وكاب",
+    "en": "Shorts, T-Shirt and a Cap"
+   },
+   "x": [
+    {
+     "ar": "ألف مبروك",
+     "en": "Alf Mabrouk"
+    },
+    {
+     "ar": "مطب صناعي",
+     "en": "Speed Bump"
+    },
+    {
+     "ar": "جعلتني مجرما",
+     "en": "You Made Me a Criminal"
+    }
+   ],
+   "why": {
+    "ar": "شورت وفانلة وكاب من أفلام أحمد السقا، والباقي من أفلام أحمد حلمي.",
+    "en": "Shorts, T-Shirt and a Cap is an Ahmed El Sakka film; each of the others is an Ahmed Helmy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شورت وفانلة وكاب",
+     "ev": [
+      "شورت وفانلة وكاب",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ألف مبروك (فيلم)",
+     "ev": [
+      "ألف مبروك",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مطب صناعي",
+     "ev": [
+      "مطب صناعي",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "جعلتني مجرما (فلم)",
+     "ev": [
+      "جعلتني مجرما",
+      "أحمد حلمي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-068",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد حلمي؟",
+    "en": "Which of these is not an Ahmed Helmy film?"
+   },
+   "a": {
+    "ar": "يوم من عمري",
+    "en": "A Day of My Life"
+   },
+   "x": [
+    {
+     "ar": "زكي شان",
+     "en": "Zaki Chan"
+    },
+    {
+     "ar": "ظرف طارق",
+     "en": "Zarf Tarek"
+    },
+    {
+     "ar": "عسل إسود",
+     "en": "Asal Eswed"
+    }
+   ],
+   "why": {
+    "ar": "يوم من عمري من أفلام عبد الحليم حافظ، والباقي من أفلام أحمد حلمي.",
+    "en": "A Day of My Life is an Abdel Halim Hafez film; each of the others is an Ahmed Helmy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يوم من عمري",
+     "ev": [
+      "يوم من عمري",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "زكي شان",
+     "ev": [
+      "زكي شان",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ظرف طارق",
+     "ev": [
+      "ظرف طارق",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "عسل إسود",
+      "أحمد حلمي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-069",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام محمد هنيدي؟",
+    "en": "Which of these is not a Mohamed Henedy film?"
+   },
+   "a": {
+    "ar": "الوسادة الخالية",
+    "en": "The Empty Pillow"
+   },
+   "x": [
+    {
+     "ar": "عسكر في المعسكر",
+     "en": "Askar fel Moaskar"
+    },
+    {
+     "ar": "وش إجرام",
+     "en": "Wesh Egram"
+    },
+    {
+     "ar": "يا أنا يا خالتي",
+     "en": "Me or My Aunt"
+    }
+   ],
+   "why": {
+    "ar": "الوسادة الخالية من أفلام عبد الحليم حافظ، والباقي من أفلام محمد هنيدي.",
+    "en": "The Empty Pillow is an Abdel Halim Hafez film; each of the others is a Mohamed Henedy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الوسادة الخالية (فيلم)",
+     "ev": [
+      "الوسادة الخالية",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عسكر في المعسكر",
+     "ev": [
+      "عسكر في المعسكر",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "وش إجرام",
+     "ev": [
+      "وش إجرام",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "يا أنا يا خالتي",
+     "ev": [
+      "يا أنا يا خالتي",
+      "محمد هنيدي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-070",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام محمد هنيدي؟",
+    "en": "Which of these is not a Mohamed Henedy film?"
+   },
+   "a": {
+    "ar": "لحن الوفاء",
+    "en": "Song of Loyalty"
+   },
+   "x": [
+    {
+     "ar": "صعيدي في الجامعة الأمريكية",
+     "en": "A Saidi at the American University"
+    },
+    {
+     "ar": "فول الصين العظيم",
+     "en": "The Great Beans of China"
+    },
+    {
+     "ar": "رمضان مبروك أبو العلمين حمودة",
+     "en": "Ramadan Mabrouk Abul-Alamein Hamouda"
+    }
+   ],
+   "why": {
+    "ar": "لحن الوفاء من أفلام عبد الحليم حافظ، والباقي من أفلام محمد هنيدي.",
+    "en": "Song of Loyalty is an Abdel Halim Hafez film; each of the others is a Mohamed Henedy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لحن الوفاء",
+     "ev": [
+      "لحن الوفاء",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "صعيدي في الجامعة الأمريكية",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "فول الصين العظيم",
+     "ev": [
+      "فول الصين العظيم",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "رمضان مبروك أبو العلمين حمودة",
+     "ev": [
+      "رمضان مبروك أبو العلمين حمودة",
+      "محمد هنيدي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-071",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام محمد هنيدي؟",
+    "en": "Which of these is not a Mohamed Henedy film?"
+   },
+   "a": {
+    "ar": "حكاية حب",
+    "en": "A Love Story"
+   },
+   "x": [
+    {
+     "ar": "يا أنا يا خالتي",
+     "en": "Me or My Aunt"
+    },
+    {
+     "ar": "صعيدي في الجامعة الأمريكية",
+     "en": "A Saidi at the American University"
+    },
+    {
+     "ar": "فول الصين العظيم",
+     "en": "The Great Beans of China"
+    }
+   ],
+   "why": {
+    "ar": "حكاية حب من أفلام عبد الحليم حافظ، والباقي من أفلام محمد هنيدي.",
+    "en": "A Love Story is an Abdel Halim Hafez film; each of the others is a Mohamed Henedy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حكاية حب",
+     "ev": [
+      "حكاية حب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "يا أنا يا خالتي",
+     "ev": [
+      "يا أنا يا خالتي",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "صعيدي في الجامعة الأمريكية",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "فول الصين العظيم",
+     "ev": [
+      "فول الصين العظيم",
+      "محمد هنيدي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-072",
+   "cat": "a-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام محمد هنيدي؟",
+    "en": "Which of these is not a Mohamed Henedy film?"
+   },
+   "a": {
+    "ar": "زكي شان",
+    "en": "Zaki Chan"
+   },
+   "x": [
+    {
+     "ar": "وش إجرام",
+     "en": "Wesh Egram"
+    },
+    {
+     "ar": "عسكر في المعسكر",
+     "en": "Askar fel Moaskar"
+    },
+    {
+     "ar": "رمضان مبروك أبو العلمين حمودة",
+     "en": "Ramadan Mabrouk Abul-Alamein Hamouda"
+    }
+   ],
+   "why": {
+    "ar": "زكي شان من أفلام أحمد حلمي، والباقي من أفلام محمد هنيدي.",
+    "en": "Zaki Chan is an Ahmed Helmy film; each of the others is a Mohamed Henedy film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "زكي شان",
+     "ev": [
+      "زكي شان",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "وش إجرام",
+     "ev": [
+      "وش إجرام",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عسكر في المعسكر",
+     "ev": [
+      "عسكر في المعسكر",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "رمضان مبروك أبو العلمين حمودة",
+     "ev": [
+      "رمضان مبروك أبو العلمين حمودة",
+      "محمد هنيدي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-073",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد السقا؟",
+    "en": "Which of these is not an Ahmed El Sakka film?"
+   },
+   "a": {
+    "ar": "جعلتني مجرما",
+    "en": "You Made Me a Criminal"
+   },
+   "x": [
+    {
+     "ar": "المصلحة",
+     "en": "El Maslaha"
+    },
+    {
+     "ar": "أفريكانو",
+     "en": "Africano"
+    },
+    {
+     "ar": "تيمور وشفيقة",
+     "en": "Taymour and Shafika"
+    }
+   ],
+   "why": {
+    "ar": "جعلتني مجرما من أفلام أحمد حلمي، والباقي من أفلام أحمد السقا.",
+    "en": "You Made Me a Criminal is an Ahmed Helmy film; each of the others is an Ahmed El Sakka film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "جعلتني مجرما (فلم)",
+     "ev": [
+      "جعلتني مجرما",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المصلحة (فيلم)",
+     "ev": [
+      "المصلحة",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أفريكانو",
+     "ev": [
+      "أفريكانو",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "تيمور وشفيقة",
+     "ev": [
+      "تيمور وشفيقة",
+      "أحمد السقا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-074",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد السقا؟",
+    "en": "Which of these is not an Ahmed El Sakka film?"
+   },
+   "a": {
+    "ar": "اضحك الصورة تطلع حلوة",
+    "en": "Smile, the Picture Will Come Out Fine"
+   },
+   "x": [
+    {
+     "ar": "مافيا",
+     "en": "Mafia"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    },
+    {
+     "ar": "عن العشق والهوى",
+     "en": "About Love and Passion"
+    }
+   ],
+   "why": {
+    "ar": "اضحك الصورة تطلع حلوة من أفلام أحمد زكي، والباقي من أفلام أحمد السقا.",
+    "en": "Smile, the Picture Will Come Out Fine is an Ahmed Zaki film; each of the others is an Ahmed El Sakka film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اضحك الصورة تطلع حلوة (فلم)",
+     "ev": [
+      "اضحك الصورة تطلع حلوة",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مافيا (فيلم)",
+     "ev": [
+      "مافيا",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "شورت وفانلة وكاب",
+     "ev": [
+      "شورت وفانلة وكاب",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عن العشق والهوى",
+     "ev": [
+      "عن العشق والهوى",
+      "أحمد السقا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-075",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد السقا؟",
+    "en": "Which of these is not an Ahmed El Sakka film?"
+   },
+   "a": {
+    "ar": "ضد الحكومة",
+    "en": "Against the Government"
+   },
+   "x": [
+    {
+     "ar": "مافيا",
+     "en": "Mafia"
+    },
+    {
+     "ar": "أفريكانو",
+     "en": "Africano"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    }
+   ],
+   "why": {
+    "ar": "ضد الحكومة من أفلام أحمد زكي، والباقي من أفلام أحمد السقا.",
+    "en": "Against the Government is an Ahmed Zaki film; each of the others is an Ahmed El Sakka film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ضد الحكومة",
+     "ev": [
+      "ضد الحكومة",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مافيا (فيلم)",
+     "ev": [
+      "مافيا",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أفريكانو",
+     "ev": [
+      "أفريكانو",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "شورت وفانلة وكاب",
+     "ev": [
+      "شورت وفانلة وكاب",
+      "أحمد السقا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-076",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد السقا؟",
+    "en": "Which of these is not an Ahmed El Sakka film?"
+   },
+   "a": {
+    "ar": "أبو علي",
+    "en": "Abu Ali"
+   },
+   "x": [
+    {
+     "ar": "تيمور وشفيقة",
+     "en": "Taymour and Shafika"
+    },
+    {
+     "ar": "المصلحة",
+     "en": "El Maslaha"
+    },
+    {
+     "ar": "عن العشق والهوى",
+     "en": "About Love and Passion"
+    }
+   ],
+   "why": {
+    "ar": "أبو علي من أفلام كريم عبد العزيز، والباقي من أفلام أحمد السقا.",
+    "en": "Abu Ali is a Karim Abdel Aziz film; each of the others is an Ahmed El Sakka film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أبو علي (فيلم)",
+     "ev": [
+      "أبو علي",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "تيمور وشفيقة",
+     "ev": [
+      "تيمور وشفيقة",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المصلحة (فيلم)",
+     "ev": [
+      "المصلحة",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عن العشق والهوى",
+     "ev": [
+      "عن العشق والهوى",
+      "أحمد السقا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-077",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد زكي؟",
+    "en": "Which of these is not an Ahmed Zaki film?"
+   },
+   "a": {
+    "ar": "فول الصين العظيم",
+    "en": "The Great Beans of China"
+   },
+   "x": [
+    {
+     "ar": "اضحك الصورة تطلع حلوة",
+     "en": "Smile, the Picture Will Come Out Fine"
+    },
+    {
+     "ar": "البيضة والحجر",
+     "en": "The Egg and the Stone"
+    },
+    {
+     "ar": "النمر الأسود",
+     "en": "The Black Tiger"
+    }
+   ],
+   "why": {
+    "ar": "فول الصين العظيم من أفلام محمد هنيدي، والباقي من أفلام أحمد زكي.",
+    "en": "The Great Beans of China is a Mohamed Henedy film; each of the others is an Ahmed Zaki film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فول الصين العظيم",
+     "ev": [
+      "فول الصين العظيم",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "اضحك الصورة تطلع حلوة (فلم)",
+     "ev": [
+      "اضحك الصورة تطلع حلوة",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "البيضة والحجر",
+     "ev": [
+      "البيضة والحجر",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "النمر الأسود (فيلم)",
+     "ev": [
+      "النمر الأسود",
+      "أحمد زكي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-078",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد زكي؟",
+    "en": "Which of these is not an Ahmed Zaki film?"
+   },
+   "a": {
+    "ar": "ألف مبروك",
+    "en": "Alf Mabrouk"
+   },
+   "x": [
+    {
+     "ar": "أرض الخوف",
+     "en": "Land of Fear"
+    },
+    {
+     "ar": "مستر كاراتيه",
+     "en": "Mr. Karate"
+    },
+    {
+     "ar": "ضد الحكومة",
+     "en": "Against the Government"
+    }
+   ],
+   "why": {
+    "ar": "ألف مبروك من أفلام أحمد حلمي، والباقي من أفلام أحمد زكي.",
+    "en": "Alf Mabrouk is an Ahmed Helmy film; each of the others is an Ahmed Zaki film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ألف مبروك (فيلم)",
+     "ev": [
+      "ألف مبروك",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أرض الخوف (فلم)",
+     "ev": [
+      "أرض الخوف",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مستر كاراتيه",
+     "ev": [
+      "مستر كاراتيه",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ضد الحكومة",
+     "ev": [
+      "ضد الحكومة",
+      "أحمد زكي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-079",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد زكي؟",
+    "en": "Which of these is not an Ahmed Zaki film?"
+   },
+   "a": {
+    "ar": "المصلحة",
+    "en": "El Maslaha"
+   },
+   "x": [
+    {
+     "ar": "أرض الخوف",
+     "en": "Land of Fear"
+    },
+    {
+     "ar": "ضد الحكومة",
+     "en": "Against the Government"
+    },
+    {
+     "ar": "اضحك الصورة تطلع حلوة",
+     "en": "Smile, the Picture Will Come Out Fine"
+    }
+   ],
+   "why": {
+    "ar": "المصلحة من أفلام أحمد السقا، والباقي من أفلام أحمد زكي.",
+    "en": "El Maslaha is an Ahmed El Sakka film; each of the others is an Ahmed Zaki film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "المصلحة (فيلم)",
+     "ev": [
+      "المصلحة",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أرض الخوف (فلم)",
+     "ev": [
+      "أرض الخوف",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ضد الحكومة",
+     "ev": [
+      "ضد الحكومة",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "اضحك الصورة تطلع حلوة (فلم)",
+     "ev": [
+      "اضحك الصورة تطلع حلوة",
+      "أحمد زكي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-080",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أحمد زكي؟",
+    "en": "Which of these is not an Ahmed Zaki film?"
+   },
+   "a": {
+    "ar": "البنات والصيف",
+    "en": "Girls and Summer"
+   },
+   "x": [
+    {
+     "ar": "البيضة والحجر",
+     "en": "The Egg and the Stone"
+    },
+    {
+     "ar": "مستر كاراتيه",
+     "en": "Mr. Karate"
+    },
+    {
+     "ar": "النمر الأسود",
+     "en": "The Black Tiger"
+    }
+   ],
+   "why": {
+    "ar": "البنات والصيف من أفلام عبد الحليم حافظ، والباقي من أفلام أحمد زكي.",
+    "en": "Girls and Summer is an Abdel Halim Hafez film; each of the others is an Ahmed Zaki film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البنات والصيف (فلم)",
+     "ev": [
+      "البنات والصيف",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "البيضة والحجر",
+     "ev": [
+      "البيضة والحجر",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "مستر كاراتيه",
+     "ev": [
+      "مستر كاراتيه",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "النمر الأسود (فيلم)",
+     "ev": [
+      "النمر الأسود",
+      "أحمد زكي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-081",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez film?"
+   },
+   "a": {
+    "ar": "بيت الروبي",
+    "en": "House of Ruby"
+   },
+   "x": [
+    {
+     "ar": "يوم من عمري",
+     "en": "A Day of My Life"
+    },
+    {
+     "ar": "البنات والصيف",
+     "en": "Girls and Summer"
+    },
+    {
+     "ar": "لحن الوفاء",
+     "en": "Song of Loyalty"
+    }
+   ],
+   "why": {
+    "ar": "بيت الروبي من أفلام كريم عبد العزيز، والباقي من أفلام عبد الحليم حافظ.",
+    "en": "House of Ruby is a Karim Abdel Aziz film; each of the others is an Abdel Halim Hafez film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بيت الروبي (فلم)",
+     "ev": [
+      "بيت الروبي",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "يوم من عمري",
+     "ev": [
+      "يوم من عمري",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "البنات والصيف (فلم)",
+     "ev": [
+      "البنات والصيف",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "لحن الوفاء",
+     "ev": [
+      "لحن الوفاء",
+      "عبد الحليم حافظ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-082",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez film?"
+   },
+   "a": {
+    "ar": "عسل إسود",
+    "en": "Asal Eswed"
+   },
+   "x": [
+    {
+     "ar": "شارع الحب",
+     "en": "Street of Love"
+    },
+    {
+     "ar": "حكاية حب",
+     "en": "A Love Story"
+    },
+    {
+     "ar": "الوسادة الخالية",
+     "en": "The Empty Pillow"
+    }
+   ],
+   "why": {
+    "ar": "عسل إسود من أفلام أحمد حلمي، والباقي من أفلام عبد الحليم حافظ.",
+    "en": "Asal Eswed is an Ahmed Helmy film; each of the others is an Abdel Halim Hafez film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "عسل إسود",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "شارع الحب (فلم)",
+     "ev": [
+      "شارع الحب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "حكاية حب",
+     "ev": [
+      "حكاية حب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الوسادة الخالية (فيلم)",
+     "ev": [
+      "الوسادة الخالية",
+      "عبد الحليم حافظ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-083",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez film?"
+   },
+   "a": {
+    "ar": "البيضة والحجر",
+    "en": "The Egg and the Stone"
+   },
+   "x": [
+    {
+     "ar": "يوم من عمري",
+     "en": "A Day of My Life"
+    },
+    {
+     "ar": "شارع الحب",
+     "en": "Street of Love"
+    },
+    {
+     "ar": "البنات والصيف",
+     "en": "Girls and Summer"
+    }
+   ],
+   "why": {
+    "ar": "البيضة والحجر من أفلام أحمد زكي، والباقي من أفلام عبد الحليم حافظ.",
+    "en": "The Egg and the Stone is an Ahmed Zaki film; each of the others is an Abdel Halim Hafez film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البيضة والحجر",
+     "ev": [
+      "البيضة والحجر",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "يوم من عمري",
+     "ev": [
+      "يوم من عمري",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "شارع الحب (فلم)",
+     "ev": [
+      "شارع الحب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "البنات والصيف (فلم)",
+     "ev": [
+      "البنات والصيف",
+      "عبد الحليم حافظ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-084",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez film?"
+   },
+   "a": {
+    "ar": "مطب صناعي",
+    "en": "Speed Bump"
+   },
+   "x": [
+    {
+     "ar": "لحن الوفاء",
+     "en": "Song of Loyalty"
+    },
+    {
+     "ar": "حكاية حب",
+     "en": "A Love Story"
+    },
+    {
+     "ar": "الوسادة الخالية",
+     "en": "The Empty Pillow"
+    }
+   ],
+   "why": {
+    "ar": "مطب صناعي من أفلام أحمد حلمي، والباقي من أفلام عبد الحليم حافظ.",
+    "en": "Speed Bump is an Ahmed Helmy film; each of the others is an Abdel Halim Hafez film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مطب صناعي",
+     "ev": [
+      "مطب صناعي",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "لحن الوفاء",
+     "ev": [
+      "لحن الوفاء",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "حكاية حب",
+     "ev": [
+      "حكاية حب",
+      "عبد الحليم حافظ"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الوسادة الخالية (فيلم)",
+     "ev": [
+      "الوسادة الخالية",
+      "عبد الحليم حافظ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-085",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كريم عبد العزيز؟",
+    "en": "Which of these is not a Karim Abdel Aziz film?"
+   },
+   "a": {
+    "ar": "عسكر في المعسكر",
+    "en": "Askar fel Moaskar"
+   },
+   "x": [
+    {
+     "ar": "الفيل الأزرق",
+     "en": "The Blue Elephant"
+    },
+    {
+     "ar": "نادي الرجال السري",
+     "en": "The Men's Secret Club"
+    },
+    {
+     "ar": "الباشا تلميذ",
+     "en": "The Pasha Is a Student"
+    }
+   ],
+   "why": {
+    "ar": "عسكر في المعسكر من أفلام محمد هنيدي، والباقي من أفلام كريم عبد العزيز.",
+    "en": "Askar fel Moaskar is a Mohamed Henedy film; each of the others is a Karim Abdel Aziz film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عسكر في المعسكر",
+     "ev": [
+      "عسكر في المعسكر",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الفيل الأزرق (فيلم)",
+     "ev": [
+      "الفيل الأزرق",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "نادي الرجال السري",
+     "ev": [
+      "نادي الرجال السري",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الباشا تلميذ",
+     "ev": [
+      "الباشا تلميذ",
+      "كريم عبد العزيز"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-086",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كريم عبد العزيز؟",
+    "en": "Which of these is not a Karim Abdel Aziz film?"
+   },
+   "a": {
+    "ar": "الأرض",
+    "en": "The Land"
+   },
+   "x": [
+    {
+     "ar": "ولاد العم",
+     "en": "Cousins"
+    },
+    {
+     "ar": "بيت الروبي",
+     "en": "House of Ruby"
+    },
+    {
+     "ar": "أبو علي",
+     "en": "Abu Ali"
+    }
+   ],
+   "why": {
+    "ar": "الأرض من إخراج يوسف شاهين، والباقي من أفلام كريم عبد العزيز.",
+    "en": "The Land is a film directed by Youssef Chahine; each of the others is a Karim Abdel Aziz film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الأرض (فيلم)",
+     "ev": [
+      "الأرض",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ولاد العم",
+     "ev": [
+      "ولاد العم",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "بيت الروبي (فلم)",
+     "ev": [
+      "بيت الروبي",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أبو علي (فيلم)",
+     "ev": [
+      "أبو علي",
+      "كريم عبد العزيز"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-087",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كريم عبد العزيز؟",
+    "en": "Which of these is not a Karim Abdel Aziz film?"
+   },
+   "a": {
+    "ar": "عريس من جهة أمنية",
+    "en": "A Groom from the Security Services"
+   },
+   "x": [
+    {
+     "ar": "ولاد العم",
+     "en": "Cousins"
+    },
+    {
+     "ar": "الباشا تلميذ",
+     "en": "The Pasha Is a Student"
+    },
+    {
+     "ar": "الفيل الأزرق",
+     "en": "The Blue Elephant"
+    }
+   ],
+   "why": {
+    "ar": "عريس من جهة أمنية من أفلام عادل إمام، والباقي من أفلام كريم عبد العزيز.",
+    "en": "A Groom from the Security Services is an Adel Emam film; each of the others is a Karim Abdel Aziz film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عريس من جهة أمنية",
+     "ev": [
+      "عريس من جهة أمنية",
+      "عادل إمام"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ولاد العم",
+     "ev": [
+      "ولاد العم",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الباشا تلميذ",
+     "ev": [
+      "الباشا تلميذ",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الفيل الأزرق (فيلم)",
+     "ev": [
+      "الفيل الأزرق",
+      "كريم عبد العزيز"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-088",
+   "cat": "a-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كريم عبد العزيز؟",
+    "en": "Which of these is not a Karim Abdel Aziz film?"
+   },
+   "a": {
+    "ar": "مستر كاراتيه",
+    "en": "Mr. Karate"
+   },
+   "x": [
+    {
+     "ar": "نادي الرجال السري",
+     "en": "The Men's Secret Club"
+    },
+    {
+     "ar": "بيت الروبي",
+     "en": "House of Ruby"
+    },
+    {
+     "ar": "أبو علي",
+     "en": "Abu Ali"
+    }
+   ],
+   "why": {
+    "ar": "مستر كاراتيه من أفلام أحمد زكي، والباقي من أفلام كريم عبد العزيز.",
+    "en": "Mr. Karate is an Ahmed Zaki film; each of the others is a Karim Abdel Aziz film."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مستر كاراتيه",
+     "ev": [
+      "مستر كاراتيه",
+      "أحمد زكي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "نادي الرجال السري",
+     "ev": [
+      "نادي الرجال السري",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "بيت الروبي (فلم)",
+     "ev": [
+      "بيت الروبي",
+      "كريم عبد العزيز"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أبو علي (فيلم)",
+     "ev": [
+      "أبو علي",
+      "كريم عبد العزيز"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-089",
+   "cat": "a-film",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من إخراج يوسف شاهين؟",
+    "en": "Which of these is not a film directed by Youssef Chahine?"
+   },
+   "a": {
+    "ar": "تيمور وشفيقة",
+    "en": "Taymour and Shafika"
+   },
+   "x": [
+    {
+     "ar": "المهاجر",
+     "en": "The Emigrant"
+    },
+    {
+     "ar": "عودة الابن الضال",
+     "en": "The Return of the Prodigal Son"
+    },
+    {
+     "ar": "إسكندرية ليه؟",
+     "en": "Alexandria... Why?"
+    }
+   ],
+   "why": {
+    "ar": "تيمور وشفيقة من أفلام أحمد السقا، والباقي من إخراج يوسف شاهين.",
+    "en": "Taymour and Shafika is an Ahmed El Sakka film; each of the others is a film directed by Youssef Chahine."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "تيمور وشفيقة",
+     "ev": [
+      "تيمور وشفيقة",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المهاجر (فيلم)",
+     "ev": [
+      "المهاجر",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عودة الابن الضال (فيلم)",
+     "ev": [
+      "عودة الابن الضال",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "إسكندرية ليه (فلم)",
+     "ev": [
+      "إسكندرية ليه",
+      "يوسف شاهين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-090",
+   "cat": "a-film",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من إخراج يوسف شاهين؟",
+    "en": "Which of these is not a film directed by Youssef Chahine?"
+   },
+   "a": {
+    "ar": "أفريكانو",
+    "en": "Africano"
+   },
+   "x": [
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station"
+    },
+    {
+     "ar": "الأرض",
+     "en": "The Land"
+    },
+    {
+     "ar": "المصير",
+     "en": "Destiny"
+    }
+   ],
+   "why": {
+    "ar": "أفريكانو من أفلام أحمد السقا، والباقي من إخراج يوسف شاهين.",
+    "en": "Africano is an Ahmed El Sakka film; each of the others is a film directed by Youssef Chahine."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أفريكانو",
+     "ev": [
+      "أفريكانو",
+      "أحمد السقا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "باب الحديد (فيلم)",
+     "ev": [
+      "باب الحديد",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الأرض (فيلم)",
+     "ev": [
+      "الأرض",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المصير (فيلم)",
+     "ev": [
+      "المصير",
+      "يوسف شاهين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-091",
+   "cat": "a-film",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من إخراج يوسف شاهين؟",
+    "en": "Which of these is not a film directed by Youssef Chahine?"
+   },
+   "a": {
+    "ar": "صعيدي في الجامعة الأمريكية",
+    "en": "A Saidi at the American University"
+   },
+   "x": [
+    {
+     "ar": "المصير",
+     "en": "Destiny"
+    },
+    {
+     "ar": "الأرض",
+     "en": "The Land"
+    },
+    {
+     "ar": "عودة الابن الضال",
+     "en": "The Return of the Prodigal Son"
+    }
+   ],
+   "why": {
+    "ar": "صعيدي في الجامعة الأمريكية من أفلام محمد هنيدي، والباقي من إخراج يوسف شاهين.",
+    "en": "A Saidi at the American University is a Mohamed Henedy film; each of the others is a film directed by Youssef Chahine."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "صعيدي في الجامعة الأمريكية",
+      "محمد هنيدي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المصير (فيلم)",
+     "ev": [
+      "المصير",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الأرض (فيلم)",
+     "ev": [
+      "الأرض",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عودة الابن الضال (فيلم)",
+     "ev": [
+      "عودة الابن الضال",
+      "يوسف شاهين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-092",
+   "cat": "a-film",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-film-star",
+   "q": {
+    "ar": "مين فيهم مش من إخراج يوسف شاهين؟",
+    "en": "Which of these is not a film directed by Youssef Chahine?"
+   },
+   "a": {
+    "ar": "ظرف طارق",
+    "en": "Zarf Tarek"
+   },
+   "x": [
+    {
+     "ar": "إسكندرية ليه؟",
+     "en": "Alexandria... Why?"
+    },
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station"
+    },
+    {
+     "ar": "المهاجر",
+     "en": "The Emigrant"
+    }
+   ],
+   "why": {
+    "ar": "ظرف طارق من أفلام أحمد حلمي، والباقي من إخراج يوسف شاهين.",
+    "en": "Zarf Tarek is an Ahmed Helmy film; each of the others is a film directed by Youssef Chahine."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ظرف طارق",
+     "ev": [
+      "ظرف طارق",
+      "أحمد حلمي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "إسكندرية ليه (فلم)",
+     "ev": [
+      "إسكندرية ليه",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "باب الحديد (فيلم)",
+     "ev": [
+      "باب الحديد",
+      "يوسف شاهين"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المهاجر (فيلم)",
+     "ev": [
+      "المهاجر",
+      "يوسف شاهين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-093",
+   "cat": "a-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🍯⬛",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "عسل إسود",
+    "en": "Asal Eswed (Black Honey)"
+   },
+   "x": [
+    {
+     "ar": "اضحك الصورة تطلع حلوة",
+     "en": "Smile, the Picture Will Come Out Fine"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    },
+    {
+     "ar": "شيء من الخوف",
+     "en": "A Taste of Fear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "عسل إسود",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-095",
+   "cat": "a-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🏝️🔫👨‍🌾",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "الجزيرة",
+    "en": "El Gezira (The Island)"
+   },
+   "x": [
+    {
+     "ar": "مراتي مدير عام",
+     "en": "My Wife, the Director General"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    },
+    {
+     "ar": "اللص والكلاب",
+     "en": "The Thief and the Dogs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الجزيرة (فيلم)",
+     "ev": [
+      "الجزيرة",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-096",
+   "cat": "a-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🥙💣🏢",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "الإرهاب والكباب",
+    "en": "Terrorism and Kebab"
+   },
+   "x": [
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station (The Iron Gate)"
+    },
+    {
+     "ar": "اللص والكلاب",
+     "en": "The Thief and the Dogs"
+    },
+    {
+     "ar": "الجزيرة",
+     "en": "El Gezira (The Island)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "الإرهاب والكباب",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-097",
+   "cat": "a-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🤵🎓😎💰",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "مرجان أحمد مرجان",
+    "en": "Morgan Ahmed Morgan"
+   },
+   "x": [
+    {
+     "ar": "شيء من الخوف",
+     "en": "A Taste of Fear"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    },
+    {
+     "ar": "اضحك الصورة تطلع حلوة",
+     "en": "Smile, the Picture Will Come Out Fine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مرجان أحمد مرجان",
+     "ev": [
+      "مرجان أحمد مرجان",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-098",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐯⚫🥊",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "النمر الأسود",
+    "en": "The Black Tiger"
+   },
+   "x": [
+    {
+     "ar": "سهر الليالي",
+     "en": "Sleepless Nights"
+    },
+    {
+     "ar": "مراتي مدير عام",
+     "en": "My Wife, the Director General"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "النمر الأسود (فيلم)",
+     "ev": [
+      "النمر الأسود",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-099",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👨🌳⬆️",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "أبي فوق الشجرة",
+    "en": "My Father Is up a Tree"
+   },
+   "x": [
+    {
+     "ar": "النمر الأسود",
+     "en": "The Black Tiger"
+    },
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station (The Iron Gate)"
+    },
+    {
+     "ar": "مراتي مدير عام",
+     "en": "My Wife, the Director General"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أبي فوق الشجرة",
+     "ev": [
+      "أبي فوق الشجرة",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-100",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚌👨‍✈️",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "سواق الأتوبيس",
+    "en": "The Bus Driver"
+   },
+   "x": [
+    {
+     "ar": "رد قلبي",
+     "en": "Give My Heart Back"
+    },
+    {
+     "ar": "أبي فوق الشجرة",
+     "en": "My Father Is up a Tree"
+    },
+    {
+     "ar": "اللص والكلاب",
+     "en": "The Thief and the Dogs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سواق الأتوبيس (فلم)",
+     "ev": [
+      "سواق الأتوبيس",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-101",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🥚🪨",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "البيضة والحجر",
+    "en": "The Egg and the Stone"
+   },
+   "x": [
+    {
+     "ar": "الجزيرة",
+     "en": "El Gezira (The Island)"
+    },
+    {
+     "ar": "مرجان أحمد مرجان",
+     "en": "Morgan Ahmed Morgan"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البيضة والحجر",
+     "ev": [
+      "البيضة والحجر",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-102",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "😁📸✨",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "اضحك الصورة تطلع حلوة",
+    "en": "Smile, the Picture Will Come Out Fine"
+   },
+   "x": [
+    {
+     "ar": "سهر الليالي",
+     "en": "Sleepless Nights"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    },
+    {
+     "ar": "أبي فوق الشجرة",
+     "en": "My Father Is up a Tree"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اضحك الصورة تطلع حلوة (فلم)",
+     "ev": [
+      "اضحك الصورة تطلع حلوة",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-103",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🩳👕🧢",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "شورت وفانلة وكاب",
+    "en": "Shorts, T-Shirt and a Cap"
+   },
+   "x": [
+    {
+     "ar": "مرجان أحمد مرجان",
+     "en": "Morgan Ahmed Morgan"
+    },
+    {
+     "ar": "اللص والكلاب",
+     "en": "The Thief and the Dogs"
+    },
+    {
+     "ar": "النمر الأسود",
+     "en": "The Black Tiger"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شورت وفانلة وكاب",
+     "ev": [
+      "شورت وفانلة وكاب",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-104",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🫘🇨🇳",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "فول الصين العظيم",
+    "en": "The Great Beans of China"
+   },
+   "x": [
+    {
+     "ar": "مراتي مدير عام",
+     "en": "My Wife, the Director General"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فول الصين العظيم",
+     "ev": [
+      "فول الصين العظيم",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-105",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌙🌙😍😢",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "سهر الليالي",
+    "en": "Sleepless Nights"
+   },
+   "x": [
+    {
+     "ar": "أبي فوق الشجرة",
+     "en": "My Father Is up a Tree"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    },
+    {
+     "ar": "اللص والكلاب",
+     "en": "The Thief and the Dogs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سهر الليالي",
+     "ev": [
+      "سهر الليالي",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-106",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚪🔩🚂",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "باب الحديد",
+    "en": "Cairo Station (The Iron Gate)"
+   },
+   "x": [
+    {
+     "ar": "الجزيرة",
+     "en": "El Gezira (The Island)"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    },
+    {
+     "ar": "مراتي مدير عام",
+     "en": "My Wife, the Director General"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "باب الحديد (فيلم)",
+     "ev": [
+      "باب الحديد",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-107",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦅🌑",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "طيور الظلام",
+    "en": "Birds of Darkness"
+   },
+   "x": [
+    {
+     "ar": "الجزيرة",
+     "en": "El Gezira (The Island)"
+    },
+    {
+     "ar": "شيء من الخوف",
+     "en": "A Taste of Fear"
+    },
+    {
+     "ar": "فول الصين العظيم",
+     "en": "The Great Beans of China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "طيور الظلام",
+     "ev": [
+      "طيور الظلام",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-108",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🥷🐕📖",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "اللص والكلاب",
+    "en": "The Thief and the Dogs"
+   },
+   "x": [
+    {
+     "ar": "الفيل الأزرق",
+     "en": "The Blue Elephant"
+    },
+    {
+     "ar": "الوسادة الخالية",
+     "en": "The Empty Pillow"
+    },
+    {
+     "ar": "شيء من الخوف",
+     "en": "A Taste of Fear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اللص والكلاب (فيلم)",
+     "ev": [
+      "اللص والكلاب",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-109",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "❤️🔙",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "رد قلبي",
+    "en": "Give My Heart Back"
+   },
+   "x": [
+    {
+     "ar": "شيء من الخوف",
+     "en": "A Taste of Fear"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    },
+    {
+     "ar": "عسل إسود",
+     "en": "Asal Eswed (Black Honey)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رد قلبي",
+     "ev": [
+      "رد قلبي",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-110",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🛏️🚫👤",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "الوسادة الخالية",
+    "en": "The Empty Pillow"
+   },
+   "x": [
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station (The Iron Gate)"
+    },
+    {
+     "ar": "النمر الأسود",
+     "en": "The Black Tiger"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الوسادة الخالية (فيلم)",
+     "ev": [
+      "الوسادة الخالية",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-111",
+   "cat": "a-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👩‍💼👑💍",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "مراتي مدير عام",
+    "en": "My Wife, the Director General"
+   },
+   "x": [
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مراتي مدير عام",
+     "ev": [
+      "مراتي مدير عام",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-112",
+   "cat": "a-film",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "😨🤏",
+   "q": {
+    "ar": "فيلم مصري إيه ده؟",
+    "en": "Which Egyptian film is this?"
+   },
+   "a": {
+    "ar": "شيء من الخوف",
+    "en": "A Taste of Fear"
+   },
+   "x": [
+    {
+     "ar": "الوسادة الخالية",
+     "en": "The Empty Pillow"
+    },
+    {
+     "ar": "طيور الظلام",
+     "en": "Birds of Darkness"
+    },
+    {
+     "ar": "شورت وفانلة وكاب",
+     "en": "Shorts, T-Shirt and a Cap"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شيء من الخوف",
+     "ev": [
+      "شيء من الخوف",
+      "فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-113",
+   "cat": "a-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام المصرية دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "البريء",
+     "en": "The Innocent",
+     "v": "1986"
+    },
+    {
+     "ar": "الإرهاب والكباب",
+     "en": "Terrorism and Kebab",
+     "v": "1992"
+    },
+    {
+     "ar": "الناظر",
+     "en": "El Nazer",
+     "v": "2000"
+    },
+    {
+     "ar": "عمارة يعقوبيان",
+     "en": "The Yacoubian Building",
+     "v": "2006"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البريء (فيلم)",
+     "ev": [
+      "1986",
+      "البريء"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "1992",
+      "الارهاب",
+      "والكباب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الناظر (فيلم)",
+     "ev": [
+      "2000",
+      "الناظر"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عمارة يعقوبيان (فيلم)",
+     "ev": [
+      "2006",
+      "عماره",
+      "يعقوبيان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-114",
+   "cat": "a-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام المصرية دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "غزل البنات",
+     "en": "The Flirtation of Girls",
+     "v": "1949"
+    },
+    {
+     "ar": "المومياء",
+     "en": "The Night of Counting the Years",
+     "v": "1969"
+    },
+    {
+     "ar": "صعيدي في الجامعة الأمريكية",
+     "en": "A Saidi at the American University",
+     "v": "1998"
+    },
+    {
+     "ar": "كيرة والجن",
+     "en": "Kira & El Gin",
+     "v": "2022"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "غزل البنات (فيلم)",
+     "ev": [
+      "1949",
+      "flirtation",
+      "girls",
+      "غزل"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المومياء (فيلم 1969)",
+     "ev": [
+      "1969",
+      "المومياء"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "1998",
+      "صعيدي",
+      "الجامعه",
+      "الامريكيه"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "كيرة والجن",
+     "ev": [
+      "2022",
+      "كيره",
+      "والجن"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-115",
+   "cat": "a-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام المصرية دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ابن حميدو",
+     "en": "Ibn Hamido",
+     "v": "1957"
+    },
+    {
+     "ar": "الكرنك",
+     "en": "Karnak Café",
+     "v": "1975"
+    },
+    {
+     "ar": "عسل إسود",
+     "en": "Asal Eswed",
+     "v": "2010"
+    },
+    {
+     "ar": "الممر",
+     "en": "The Passage",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ابن حميدو",
+     "ev": [
+      "1957",
+      "ابن",
+      "حميدو"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الكرنك (فيلم)",
+     "ev": [
+      "1975",
+      "karnak",
+      "الكرنك"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "2010",
+      "عسل",
+      "اسود",
+      "فلم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الممر (فيلم)",
+     "ev": [
+      "2019",
+      "الممر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-116",
+   "cat": "a-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام المصرية دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "خلي بالك من زوزو",
+     "en": "Watch Out for ZouZou",
+     "v": "1972"
+    },
+    {
+     "ar": "الكيت كات",
+     "en": "Kit Kat",
+     "v": "1991"
+    },
+    {
+     "ar": "المصير",
+     "en": "Destiny",
+     "v": "1997"
+    },
+    {
+     "ar": "الجزيرة",
+     "en": "El Gezira",
+     "v": "2007"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "خلي بالك من زوزو (فلم)",
+     "ev": [
+      "1972",
+      "خلي",
+      "بالك",
+      "زوزو"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الكيت كات (فيلم)",
+     "ev": [
+      "1991",
+      "الكيت",
+      "كات"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "المصير (فيلم)",
+     "ev": [
+      "1997",
+      "المصير"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الجزيرة (فيلم)",
+     "ev": [
+      "2007",
+      "الجزيره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-117",
+   "cat": "a-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام المصرية دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "باب الحديد",
+     "en": "Cairo Station",
+     "v": "1958"
+    },
+    {
+     "ar": "سواق الأتوبيس",
+     "en": "The Bus Driver",
+     "v": "1982"
+    },
+    {
+     "ar": "ناصر 56",
+     "en": "Nasser 56",
+     "v": "1996"
+    },
+    {
+     "ar": "الفيل الأزرق",
+     "en": "The Blue Elephant",
+     "v": "2014"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "باب الحديد (فيلم)",
+     "ev": [
+      "1958",
+      "cairo",
+      "station",
+      "باب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "سواق الأتوبيس (فلم)",
+     "ev": [
+      "1982",
+      "سواق",
+      "الاتوبيس",
+      "فلم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "ناصر 56",
+     "ev": [
+      "1996",
+      "ناصر"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الفيل الأزرق (فيلم)",
+     "ev": [
+      "2014",
+      "الفيلم",
+      "الازرق"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-118",
+   "cat": "a-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم «صعيدي في الجامعة الأمريكية» اتعرض سنة كام؟",
+    "en": "In which year did \"A Saidi at the American University\" come out?"
+   },
+   "a": 1998,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "صعيدي في الجامعة الأمريكية",
+     "ev": [
+      "1998",
+      "صعيدي",
+      "الجامعه",
+      "الامريكيه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-119",
+   "cat": "a-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم «الناظر» اتعرض سنة كام؟",
+    "en": "In which year did \"El Nazer\" come out?"
+   },
+   "a": 2000,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الناظر (فيلم)",
+     "ev": [
+      "2000",
+      "الناظر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-120",
+   "cat": "a-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم «عسل إسود» اتعرض سنة كام؟",
+    "en": "In which year did \"Asal Eswed\" come out?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عسل إسود (فلم)",
+     "ev": [
+      "2010",
+      "عسل",
+      "اسود"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-film-5-121",
+   "cat": "a-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم «الإرهاب والكباب» اتعرض سنة كام؟",
+    "en": "In which year did \"Terrorism and Kebab\" come out?"
+   },
+   "a": 1992,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الإرهاب والكباب",
+     "ev": [
+      "1992",
+      "الارهاب",
+      "والكباب"
+     ]
+    }
+   ]
+  }
+ ]
+}

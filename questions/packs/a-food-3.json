@@ -1,0 +1,2055 @@
+{
+ "pack": "a-food-3",
+ "questions": [
+  {
+   "id": "a-food-3-001",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش حلويات؟",
+    "en": "Which of these is not a sweet?"
+   },
+   "a": {
+    "ar": "عيش بلدي",
+    "en": "Aish baladi"
+   },
+   "x": [
+    {
+     "ar": "بسبوسة",
+     "en": "Basbousa"
+    },
+    {
+     "ar": "قطايف",
+     "en": "Qatayef"
+    },
+    {
+     "ar": "لقمة القاضي",
+     "en": "Luqmat al-Qadi"
+    }
+   ],
+   "why": {
+    "ar": "عيش بلدي نوع عيش أو فطير، والباقي حلويات.",
+    "en": "Aish baladi is a kind of bread or pastry; each of the others is a sweet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eish baladi",
+     "ev": [
+      "Eish baladi",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Basbousa",
+     "ev": [
+      "Basbousa",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qatayef",
+     "ev": [
+      "Qatayef",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lokma",
+     "ev": [
+      "Lokma",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-002",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش حلويات؟",
+    "en": "Which of these is not a sweet?"
+   },
+   "a": {
+    "ar": "خبز الطابون",
+    "en": "Taboon bread"
+   },
+   "x": [
+    {
+     "ar": "مهلبية",
+     "en": "Muhallebi"
+    },
+    {
+     "ar": "بقلاوة",
+     "en": "Baklava"
+    },
+    {
+     "ar": "كنافة",
+     "en": "Kunafa"
+    }
+   ],
+   "why": {
+    "ar": "خبز الطابون نوع عيش أو فطير، والباقي حلويات.",
+    "en": "Taboon bread is a kind of bread or pastry; each of the others is a sweet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taboon bread",
+     "ev": [
+      "Taboon",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhallebi",
+     "ev": [
+      "Muhallebi",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baklava",
+     "ev": [
+      "Baklava",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Knafeh",
+     "ev": [
+      "Knafeh",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-003",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش حلويات؟",
+    "en": "Which of these is not a sweet?"
+   },
+   "a": {
+    "ar": "بابا غنوج",
+    "en": "Baba ghanoush"
+   },
+   "x": [
+    {
+     "ar": "قطايف",
+     "en": "Qatayef"
+    },
+    {
+     "ar": "كنافة",
+     "en": "Kunafa"
+    },
+    {
+     "ar": "بقلاوة",
+     "en": "Baklava"
+    }
+   ],
+   "why": {
+    "ar": "بابا غنوج سلطة أو مقبلات، والباقي حلويات.",
+    "en": "Baba ghanoush is a salad or dip; each of the others is a sweet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baba ghanoush",
+     "ev": [
+      "Baba ghanoush",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qatayef",
+     "ev": [
+      "Qatayef",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Knafeh",
+     "ev": [
+      "Knafeh",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baklava",
+     "ev": [
+      "Baklava",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-004",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش حلويات؟",
+    "en": "Which of these is not a sweet?"
+   },
+   "a": {
+    "ar": "برياني",
+    "en": "Biryani"
+   },
+   "x": [
+    {
+     "ar": "مهلبية",
+     "en": "Muhallebi"
+    },
+    {
+     "ar": "لقمة القاضي",
+     "en": "Luqmat al-Qadi"
+    },
+    {
+     "ar": "بسبوسة",
+     "en": "Basbousa"
+    }
+   ],
+   "why": {
+    "ar": "برياني طبق رئيسي بالرز، والباقي حلويات.",
+    "en": "Biryani is a rice dish; each of the others is a sweet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Biryani",
+     "ev": [
+      "Biryani",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhallebi",
+     "ev": [
+      "Muhallebi",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lokma",
+     "ev": [
+      "Lokma",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Basbousa",
+     "ev": [
+      "Basbousa",
+      "dessert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-005",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش سلطة أو مقبلات؟",
+    "en": "Which of these is not a salad or dip?"
+   },
+   "a": {
+    "ar": "كنافة",
+    "en": "Kunafa"
+   },
+   "x": [
+    {
+     "ar": "فتوش",
+     "en": "Fattoush"
+    },
+    {
+     "ar": "لبنة",
+     "en": "Labneh"
+    },
+    {
+     "ar": "محمرة",
+     "en": "Muhammara"
+    }
+   ],
+   "why": {
+    "ar": "كنافة حلويات، والباقي سلطة أو مقبلات.",
+    "en": "Kunafa is a sweet; each of the others is a salad or dip."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knafeh",
+     "ev": [
+      "Knafeh",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fattoush",
+     "ev": [
+      "Fattoush",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Labneh",
+     "ev": [
+      "Labneh",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhammara",
+     "ev": [
+      "Muhammara",
+      "dip"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-006",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش سلطة أو مقبلات؟",
+    "en": "Which of these is not a salad or dip?"
+   },
+   "a": {
+    "ar": "عيران",
+    "en": "Ayran"
+   },
+   "x": [
+    {
+     "ar": "حمص بالطحينة",
+     "en": "Hummus"
+    },
+    {
+     "ar": "تبولة",
+     "en": "Tabbouleh"
+    },
+    {
+     "ar": "بابا غنوج",
+     "en": "Baba ghanoush"
+    }
+   ],
+   "why": {
+    "ar": "عيران مشروب، والباقي سلطة أو مقبلات.",
+    "en": "Ayran is a drink; each of the others is a salad or dip."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ayran",
+     "ev": [
+      "Ayran",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hummus",
+     "ev": [
+      "Hummus",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabbouleh",
+     "ev": [
+      "Tabbouleh",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baba ghanoush",
+     "ev": [
+      "Baba ghanoush",
+      "dip"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-007",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش سلطة أو مقبلات؟",
+    "en": "Which of these is not a salad or dip?"
+   },
+   "a": {
+    "ar": "منسف",
+    "en": "Mansaf"
+   },
+   "x": [
+    {
+     "ar": "محمرة",
+     "en": "Muhammara"
+    },
+    {
+     "ar": "فتوش",
+     "en": "Fattoush"
+    },
+    {
+     "ar": "تبولة",
+     "en": "Tabbouleh"
+    }
+   ],
+   "why": {
+    "ar": "منسف طبق رئيسي بالرز، والباقي سلطة أو مقبلات.",
+    "en": "Mansaf is a rice dish; each of the others is a salad or dip."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mansaf",
+     "ev": [
+      "Mansaf",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muhammara",
+     "ev": [
+      "Muhammara",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fattoush",
+     "ev": [
+      "Fattoush",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabbouleh",
+     "ev": [
+      "Tabbouleh",
+      "dip"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-008",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش سلطة أو مقبلات؟",
+    "en": "Which of these is not a salad or dip?"
+   },
+   "a": {
+    "ar": "مناقيش",
+    "en": "Manakish"
+   },
+   "x": [
+    {
+     "ar": "حمص بالطحينة",
+     "en": "Hummus"
+    },
+    {
+     "ar": "لبنة",
+     "en": "Labneh"
+    },
+    {
+     "ar": "بابا غنوج",
+     "en": "Baba ghanoush"
+    }
+   ],
+   "why": {
+    "ar": "مناقيش نوع عيش أو فطير، والباقي سلطة أو مقبلات.",
+    "en": "Manakish is a kind of bread or pastry; each of the others is a salad or dip."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manakish",
+     "ev": [
+      "Manakish",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hummus",
+     "ev": [
+      "Hummus",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Labneh",
+     "ev": [
+      "Labneh",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baba ghanoush",
+     "ev": [
+      "Baba ghanoush",
+      "dip"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-009",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش طبق رئيسي بالرز؟",
+    "en": "Which of these is not a rice dish?"
+   },
+   "a": {
+    "ar": "مهلبية",
+    "en": "Muhallebi"
+   },
+   "x": [
+    {
+     "ar": "برياني",
+     "en": "Biryani"
+    },
+    {
+     "ar": "مقلوبة",
+     "en": "Maqluba"
+    },
+    {
+     "ar": "كشري",
+     "en": "Koshary"
+    }
+   ],
+   "why": {
+    "ar": "مهلبية حلويات، والباقي طبق رئيسي بالرز.",
+    "en": "Muhallebi is a sweet; each of the others is a rice dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhallebi",
+     "ev": [
+      "Muhallebi",
+      "dessert"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Biryani",
+     "ev": [
+      "Biryani",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maqluba",
+     "ev": [
+      "Maqluba",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Koshary",
+     "ev": [
+      "Koshary",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-010",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش طبق رئيسي بالرز؟",
+    "en": "Which of these is not a rice dish?"
+   },
+   "a": {
+    "ar": "فتوش",
+    "en": "Fattoush"
+   },
+   "x": [
+    {
+     "ar": "منسف",
+     "en": "Mansaf"
+    },
+    {
+     "ar": "مندي",
+     "en": "Mandi"
+    },
+    {
+     "ar": "كبسة",
+     "en": "Kabsa"
+    }
+   ],
+   "why": {
+    "ar": "فتوش سلطة أو مقبلات، والباقي طبق رئيسي بالرز.",
+    "en": "Fattoush is a salad or dip; each of the others is a rice dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fattoush",
+     "ev": [
+      "Fattoush",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mansaf",
+     "ev": [
+      "Mansaf",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mandi (food)",
+     "ev": [
+      "Mandi",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kabsa",
+     "ev": [
+      "Kabsa",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-011",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش طبق رئيسي بالرز؟",
+    "en": "Which of these is not a rice dish?"
+   },
+   "a": {
+    "ar": "تبولة",
+    "en": "Tabbouleh"
+   },
+   "x": [
+    {
+     "ar": "مقلوبة",
+     "en": "Maqluba"
+    },
+    {
+     "ar": "كبسة",
+     "en": "Kabsa"
+    },
+    {
+     "ar": "منسف",
+     "en": "Mansaf"
+    }
+   ],
+   "why": {
+    "ar": "تبولة سلطة أو مقبلات، والباقي طبق رئيسي بالرز.",
+    "en": "Tabbouleh is a salad or dip; each of the others is a rice dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tabbouleh",
+     "ev": [
+      "Tabbouleh",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maqluba",
+     "ev": [
+      "Maqluba",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kabsa",
+     "ev": [
+      "Kabsa",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mansaf",
+     "ev": [
+      "Mansaf",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-012",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش طبق رئيسي بالرز؟",
+    "en": "Which of these is not a rice dish?"
+   },
+   "a": {
+    "ar": "خبز الصاج (مرقوق)",
+    "en": "Markook"
+   },
+   "x": [
+    {
+     "ar": "برياني",
+     "en": "Biryani"
+    },
+    {
+     "ar": "مندي",
+     "en": "Mandi"
+    },
+    {
+     "ar": "كشري",
+     "en": "Koshary"
+    }
+   ],
+   "why": {
+    "ar": "خبز الصاج (مرقوق) نوع عيش أو فطير، والباقي طبق رئيسي بالرز.",
+    "en": "Markook is a kind of bread or pastry; each of the others is a rice dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Markook",
+     "ev": [
+      "Markook",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Biryani",
+     "ev": [
+      "Biryani",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mandi (food)",
+     "ev": [
+      "Mandi",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Koshary",
+     "ev": [
+      "Koshary",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-013",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش نوع عيش أو فطير؟",
+    "en": "Which of these is not a kind of bread or pastry?"
+   },
+   "a": {
+    "ar": "كبسة",
+    "en": "Kabsa"
+   },
+   "x": [
+    {
+     "ar": "خبز الصاج (مرقوق)",
+     "en": "Markook"
+    },
+    {
+     "ar": "سميط",
+     "en": "Simit"
+    },
+    {
+     "ar": "عيش بلدي",
+     "en": "Aish baladi"
+    }
+   ],
+   "why": {
+    "ar": "كبسة طبق رئيسي بالرز، والباقي نوع عيش أو فطير.",
+    "en": "Kabsa is a rice dish; each of the others is a kind of bread or pastry."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kabsa",
+     "ev": [
+      "Kabsa",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Markook",
+     "ev": [
+      "Markook",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Simit",
+     "ev": [
+      "Simit",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eish baladi",
+     "ev": [
+      "Eish baladi",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-014",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش نوع عيش أو فطير؟",
+    "en": "Which of these is not a kind of bread or pastry?"
+   },
+   "a": {
+    "ar": "كشري",
+    "en": "Koshary"
+   },
+   "x": [
+    {
+     "ar": "مناقيش",
+     "en": "Manakish"
+    },
+    {
+     "ar": "فطير مشلتت",
+     "en": "Feteer meshaltet"
+    },
+    {
+     "ar": "خبز الطابون",
+     "en": "Taboon bread"
+    }
+   ],
+   "why": {
+    "ar": "كشري طبق رئيسي بالرز، والباقي نوع عيش أو فطير.",
+    "en": "Koshary is a rice dish; each of the others is a kind of bread or pastry."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koshary",
+     "ev": [
+      "Koshary",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manakish",
+     "ev": [
+      "Manakish",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Feteer meshaltet",
+     "ev": [
+      "Feteer meshaltet",
+      "pastry"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taboon bread",
+     "ev": [
+      "Taboon",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-015",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش نوع عيش أو فطير؟",
+    "en": "Which of these is not a kind of bread or pastry?"
+   },
+   "a": {
+    "ar": "مقلوبة",
+    "en": "Maqluba"
+   },
+   "x": [
+    {
+     "ar": "مناقيش",
+     "en": "Manakish"
+    },
+    {
+     "ar": "خبز الطابون",
+     "en": "Taboon bread"
+    },
+    {
+     "ar": "فطير مشلتت",
+     "en": "Feteer meshaltet"
+    }
+   ],
+   "why": {
+    "ar": "مقلوبة طبق رئيسي بالرز، والباقي نوع عيش أو فطير.",
+    "en": "Maqluba is a rice dish; each of the others is a kind of bread or pastry."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maqluba",
+     "ev": [
+      "Maqluba",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manakish",
+     "ev": [
+      "Manakish",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taboon bread",
+     "ev": [
+      "Taboon",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Feteer meshaltet",
+     "ev": [
+      "Feteer meshaltet",
+      "pastry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-016",
+   "cat": "a-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش نوع عيش أو فطير؟",
+    "en": "Which of these is not a kind of bread or pastry?"
+   },
+   "a": {
+    "ar": "لبنة",
+    "en": "Labneh"
+   },
+   "x": [
+    {
+     "ar": "عيش بلدي",
+     "en": "Aish baladi"
+    },
+    {
+     "ar": "سميط",
+     "en": "Simit"
+    },
+    {
+     "ar": "خبز الصاج (مرقوق)",
+     "en": "Markook"
+    }
+   ],
+   "why": {
+    "ar": "لبنة سلطة أو مقبلات، والباقي نوع عيش أو فطير.",
+    "en": "Labneh is a salad or dip; each of the others is a kind of bread or pastry."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Labneh",
+     "ev": [
+      "Labneh",
+      "dip"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eish baladi",
+     "ev": [
+      "Eish baladi",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Simit",
+     "ev": [
+      "Simit",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Markook",
+     "ev": [
+      "Markook",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-017",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش مشروب؟",
+    "en": "Which of these is not a drink?"
+   },
+   "a": {
+    "ar": "فطير مشلتت",
+    "en": "Feteer meshaltet"
+   },
+   "x": [
+    {
+     "ar": "عيران",
+     "en": "Ayran"
+    },
+    {
+     "ar": "قهوة تركي",
+     "en": "Turkish coffee"
+    },
+    {
+     "ar": "كركديه",
+     "en": "Hibiscus tea"
+    }
+   ],
+   "why": {
+    "ar": "فطير مشلتت نوع عيش أو فطير، والباقي مشروب.",
+    "en": "Feteer meshaltet is a kind of bread or pastry; each of the others is a drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Feteer meshaltet",
+     "ev": [
+      "Feteer meshaltet",
+      "pastry"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ayran",
+     "ev": [
+      "Ayran",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turkish coffee",
+     "ev": [
+      "Turkish coffee",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hibiscus tea",
+     "ev": [
+      "Hibiscus tea",
+      "drink"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-018",
+   "cat": "a-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-food",
+   "q": {
+    "ar": "مين فيهم مش مشروب؟",
+    "en": "Which of these is not a drink?"
+   },
+   "a": {
+    "ar": "مندي",
+    "en": "Mandi"
+   },
+   "x": [
+    {
+     "ar": "سحلب",
+     "en": "Sahlab"
+    },
+    {
+     "ar": "عيران",
+     "en": "Ayran"
+    },
+    {
+     "ar": "قهوة تركي",
+     "en": "Turkish coffee"
+    }
+   ],
+   "why": {
+    "ar": "مندي طبق رئيسي بالرز، والباقي مشروب.",
+    "en": "Mandi is a rice dish; each of the others is a drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mandi (food)",
+     "ev": [
+      "Mandi",
+      "rice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salep",
+     "ev": [
+      "Salep",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ayran",
+     "ev": [
+      "Ayran",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turkish coffee",
+     "ev": [
+      "Turkish coffee",
+      "drink"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-020",
+   "cat": "a-food",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "الحواوشي أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for hawawshi?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "hawawshi",
+     "ev": [
+      "Egypt",
+      "hawawshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-021",
+   "cat": "a-food",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "الكشري أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for koshary?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "koshary",
+     "ev": [
+      "Egypt",
+      "koshary"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-022",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "المسخن أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for musakhan?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "musakhan",
+     "ev": [
+      "Palestine",
+      "musakhan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-023",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "المسقوف (السمك المشوي) أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for masgouf?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "masgouf",
+     "ev": [
+      "Iraq",
+      "masgouf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-024",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "البسطيلة أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for pastilla?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "pastilla",
+     "ev": [
+      "Morocco",
+      "pastilla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-025",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "البريك أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for brik?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "brik",
+     "ev": [
+      "Tunisia",
+      "brik"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-026",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "الطاجين بالبرقوق أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for the tagine?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tajine",
+     "ev": [
+      "Morocco",
+      "tagine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-027",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "الفطير المشلتت أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for feteer meshaltet?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "feteer meshaltet",
+     "ev": [
+      "Egypt",
+      "feteer",
+      "meshaltet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-030",
+   "cat": "a-food",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "البازين أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for bazeen?"
+   },
+   "a": {
+    "ar": "ليبيا",
+    "en": "Libya"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    },
+    {
+     "ar": "اليمن",
+     "en": "Yemen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "bazeen",
+     "ev": [
+      "Libya",
+      "bazeen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-031",
+   "cat": "a-food",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-dish-country",
+   "q": {
+    "ar": "الطنجية المراكشية أكلة مشهورة بيها أنهي بلد؟",
+    "en": "Which country is famous for tanjia?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "tanjia",
+     "ev": [
+      "Morocco",
+      "tanjia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-032",
+   "cat": "a-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الطماطم أصلها من مصر القديمة.",
+    "en": "Tomatoes were first grown in ancient Egypt."
+   },
+   "a": false,
+   "note": {
+    "ar": "الطماطم أصلها من أمريكا الجنوبية والوسطى.",
+    "en": "They come from western South America and Mexico."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tomato",
+     "ev": [
+      "Tomato",
+      "south",
+      "america"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-033",
+   "cat": "a-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الفول والطعمية أكلات بتتعمل من بقوليات.",
+    "en": "Ful medames and falafel are both made from pulses."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Falafel",
+     "ev": [
+      "Falafel",
+      "chickpea",
+      "fava",
+      "beans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-034",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "البطاطس كانت موجودة في مصر من أيام الفراعنة.",
+    "en": "Potatoes have been eaten in Egypt since the pharaohs."
+   },
+   "a": false,
+   "note": {
+    "ar": "البطاطس أصلها من جبال الأنديز في أمريكا الجنوبية.",
+    "en": "Potatoes come from the Andes in South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Potato",
+     "ev": [
+      "potatoes",
+      "andes",
+      "south"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-035",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "القهوة انتشرت في العالم عن طريق اليمن.",
+    "en": "Coffee spread to the world by way of Yemen."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "History of coffee",
+     "ev": [
+      "History of coffee",
+      "yemen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-036",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "ورق العنب المحشي بيتاكل في تركيا واليونان كمان.",
+    "en": "Stuffed vine leaves are eaten in Turkey and Greece too."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dolma",
+     "ev": [
+      "Dolma",
+      "stuffed",
+      "turkish",
+      "greek"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-037",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الكسكسي أكلة أصلها من الهند.",
+    "en": "Couscous comes originally from India."
+   },
+   "a": false,
+   "note": {
+    "ar": "الكسكسي أكلة شمال أفريقيا.",
+    "en": "It is a North African dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Couscous",
+     "ev": [
+      "Couscous",
+      "north",
+      "african",
+      "maghreb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-038",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الكشري المصري فيه رز ومكرونة وعدس مع بعض.",
+    "en": "Egyptian koshary mixes rice, pasta and lentils in one bowl."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koshary",
+     "ev": [
+      "Koshary",
+      "egyptian",
+      "rice",
+      "lentils"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-039",
+   "cat": "a-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "السمسم هو اللي بتتعمل منه الطحينة.",
+    "en": "Tahini is made from sesame seeds."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tahini",
+     "ev": [
+      "Tahini",
+      "sesame",
+      "seeds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-040",
+   "cat": "a-food",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "البامية من نفس عيلة القطن والكركديه.",
+    "en": "Okra belongs to the same plant family as cotton and hibiscus."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Okra",
+     "ev": [
+      "Okra",
+      "plant",
+      "family",
+      "hibiscus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-041",
+   "cat": "a-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الملوخية ورق نبات اسمه بالإنجليزي إيه؟",
+    "en": "Molokhia is made from the leaves of which plant?"
+   },
+   "a": {
+    "ar": "jute",
+    "en": "Jute"
+   },
+   "x": [
+    {
+     "ar": "spinach",
+     "en": "Spinach"
+    },
+    {
+     "ar": "mint",
+     "en": "Mint"
+    },
+    {
+     "ar": "grape",
+     "en": "Grapevine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mulukhiyah",
+     "ev": [
+      "Jute",
+      "molokhiyya",
+      "corchorus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-042",
+   "cat": "a-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "البابا غنوج أساسه إيه؟",
+    "en": "What is baba ghanoush made from?"
+   },
+   "a": {
+    "ar": "باذنجان",
+    "en": "Eggplant"
+   },
+   "x": [
+    {
+     "ar": "كوسة",
+     "en": "Zucchini"
+    },
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "فول",
+     "en": "Fava beans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baba ghanoush",
+     "ev": [
+      "Eggplant",
+      "baba",
+      "ghanouj",
+      "tahini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-043",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الفسيخ في الأصل سمكة إيه؟",
+    "en": "Which fish is Egyptian fesikh traditionally made from?"
+   },
+   "a": {
+    "ar": "بوري",
+    "en": "Mullet"
+   },
+   "x": [
+    {
+     "ar": "بلطي",
+     "en": "Tilapia"
+    },
+    {
+     "ar": "سردين",
+     "en": "Sardine"
+    },
+    {
+     "ar": "ماكريل",
+     "en": "Mackerel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fesikh",
+     "ev": [
+      "Mullet",
+      "egyptian",
+      "fish",
+      "fesikh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-044",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الحلاوة الطحينية أساسها إيه؟",
+    "en": "What is Egyptian halawa (halva) mainly made from?"
+   },
+   "a": {
+    "ar": "السمسم",
+    "en": "Sesame"
+   },
+   "x": [
+    {
+     "ar": "اللوز",
+     "en": "Almonds"
+    },
+    {
+     "ar": "الحمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "جوز الهند",
+     "en": "Coconut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Halva",
+     "ev": [
+      "Sesame",
+      "halawa",
+      "halva",
+      "tahini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-045",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أم علي أصلها حلويات من أنهي بلد؟",
+    "en": "Which country does the dessert Om Ali come from?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Umm Ali",
+     "ev": [
+      "Egypt",
+      "ali",
+      "dessert",
+      "nationa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-food-3-046",
+   "cat": "a-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الكركديه ده زهرة نبات إيه؟",
+    "en": "Karkadeh is a tea made from which flower?"
+   },
+   "a": {
+    "ar": "الهيبسكس",
+    "en": "Hibiscus"
+   },
+   "x": [
+    {
+     "ar": "الورد",
+     "en": "Rose"
+    },
+    {
+     "ar": "الياسمين",
+     "en": "Jasmine"
+    },
+    {
+     "ar": "اللوتس",
+     "en": "Lotus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hibiscus tea",
+     "ev": [
+      "Hibiscus",
+      "karkade",
+      "tea",
+      "flowers"
+     ]
+    }
+   ]
+  }
+ ]
+}

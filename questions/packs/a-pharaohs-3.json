@@ -1,0 +1,1178 @@
+{
+ "pack": "a-pharaohs-3",
+ "questions": [
+  {
+   "id": "a-pharaohs-3-001",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش من آلهة المصريين القدماء؟",
+    "en": "Which of these is not an ancient Egyptian deity?"
+   },
+   "a": {
+    "ar": "بيبي التاني",
+    "en": "Pepi II"
+   },
+   "x": [
+    {
+     "ar": "تحوت",
+     "en": "Thoth"
+    },
+    {
+     "ar": "ست",
+     "en": "Set"
+    },
+    {
+     "ar": "أنوبيس",
+     "en": "Anubis"
+    }
+   ],
+   "why": {
+    "ar": "بيبي التاني ملك مصري قديم، والباقي من آلهة المصريين القدماء.",
+    "en": "Pepi II is an ancient Egyptian king; each of the others is an ancient Egyptian deity."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pepi II Neferkare",
+     "ev": [
+      "Pepi II Neferkare",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thoth",
+     "ev": [
+      "Thoth",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Set (deity)",
+     "ev": [
+      "Set",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anubis",
+     "ev": [
+      "Anubis",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-002",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش من آلهة المصريين القدماء؟",
+    "en": "Which of these is not an ancient Egyptian deity?"
+   },
+   "a": {
+    "ar": "نفرتاري",
+    "en": "Nefertari"
+   },
+   "x": [
+    {
+     "ar": "سوبك",
+     "en": "Sobek"
+    },
+    {
+     "ar": "باستت",
+     "en": "Bastet"
+    },
+    {
+     "ar": "حتحور",
+     "en": "Hathor"
+    }
+   ],
+   "why": {
+    "ar": "نفرتاري ملكة مصرية قديمة، والباقي من آلهة المصريين القدماء.",
+    "en": "Nefertari is an ancient Egyptian queen; each of the others is an ancient Egyptian deity."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nefertari",
+     "ev": [
+      "Nefertari",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sobek",
+     "ev": [
+      "Sobek",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "Bastet",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hathor",
+     "ev": [
+      "Hathor",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-003",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش من آلهة المصريين القدماء؟",
+    "en": "Which of these is not an ancient Egyptian deity?"
+   },
+   "a": {
+    "ar": "مرنبتاح",
+    "en": "Merneptah"
+   },
+   "x": [
+    {
+     "ar": "باستت",
+     "en": "Bastet"
+    },
+    {
+     "ar": "أنوبيس",
+     "en": "Anubis"
+    },
+    {
+     "ar": "حتحور",
+     "en": "Hathor"
+    }
+   ],
+   "why": {
+    "ar": "مرنبتاح ملك مصري قديم، والباقي من آلهة المصريين القدماء.",
+    "en": "Merneptah is an ancient Egyptian king; each of the others is an ancient Egyptian deity."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Merneptah",
+     "ev": [
+      "Merneptah",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "Bastet",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anubis",
+     "ev": [
+      "Anubis",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hathor",
+     "ev": [
+      "Hathor",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-004",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش من آلهة المصريين القدماء؟",
+    "en": "Which of these is not an ancient Egyptian deity?"
+   },
+   "a": {
+    "ar": "عنخ إسن آمون",
+    "en": "Ankhesenamun"
+   },
+   "x": [
+    {
+     "ar": "تحوت",
+     "en": "Thoth"
+    },
+    {
+     "ar": "ست",
+     "en": "Set"
+    },
+    {
+     "ar": "سوبك",
+     "en": "Sobek"
+    }
+   ],
+   "why": {
+    "ar": "عنخ إسن آمون ملكة مصرية قديمة، والباقي من آلهة المصريين القدماء.",
+    "en": "Ankhesenamun is an ancient Egyptian queen; each of the others is an ancient Egyptian deity."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ankhesenamun",
+     "ev": [
+      "Ankhesenamun",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thoth",
+     "ev": [
+      "Thoth",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Set (deity)",
+     "ev": [
+      "Set",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sobek",
+     "ev": [
+      "Sobek",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-005",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملكة مصرية قديمة؟",
+    "en": "Which of these is not an ancient Egyptian queen?"
+   },
+   "a": {
+    "ar": "سنفرو",
+    "en": "Sneferu"
+   },
+   "x": [
+    {
+     "ar": "أحمس نفرتاري",
+     "en": "Ahmose-Nefertari"
+    },
+    {
+     "ar": "تي",
+     "en": "Tiye"
+    },
+    {
+     "ar": "نفرتاري",
+     "en": "Nefertari"
+    }
+   ],
+   "why": {
+    "ar": "سنفرو ملك مصري قديم، والباقي ملكة مصرية قديمة.",
+    "en": "Sneferu is an ancient Egyptian king; each of the others is an ancient Egyptian queen."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sneferu",
+     "ev": [
+      "Sneferu",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmose-Nefertari",
+     "ev": [
+      "Ahmose-Nefertari",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiye",
+     "ev": [
+      "Tiye",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nefertari",
+     "ev": [
+      "Nefertari",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-006",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملكة مصرية قديمة؟",
+    "en": "Which of these is not an ancient Egyptian queen?"
+   },
+   "a": {
+    "ar": "أنوبيس",
+    "en": "Anubis"
+   },
+   "x": [
+    {
+     "ar": "حتب حرس",
+     "en": "Hetepheres"
+    },
+    {
+     "ar": "عنخ إسن آمون",
+     "en": "Ankhesenamun"
+    },
+    {
+     "ar": "نفرتيتي",
+     "en": "Nefertiti"
+    }
+   ],
+   "why": {
+    "ar": "أنوبيس من آلهة المصريين القدماء، والباقي ملكة مصرية قديمة.",
+    "en": "Anubis is an ancient Egyptian deity; each of the others is an ancient Egyptian queen."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anubis",
+     "ev": [
+      "Anubis",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hetepheres I",
+     "ev": [
+      "Hetepheres I",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ankhesenamun",
+     "ev": [
+      "Ankhesenamun",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nefertiti",
+     "ev": [
+      "Nefertiti",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-007",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملكة مصرية قديمة؟",
+    "en": "Which of these is not an ancient Egyptian queen?"
+   },
+   "a": {
+    "ar": "سوبك",
+    "en": "Sobek"
+   },
+   "x": [
+    {
+     "ar": "حتب حرس",
+     "en": "Hetepheres"
+    },
+    {
+     "ar": "أحمس نفرتاري",
+     "en": "Ahmose-Nefertari"
+    },
+    {
+     "ar": "تي",
+     "en": "Tiye"
+    }
+   ],
+   "why": {
+    "ar": "سوبك من آلهة المصريين القدماء، والباقي ملكة مصرية قديمة.",
+    "en": "Sobek is an ancient Egyptian deity; each of the others is an ancient Egyptian queen."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sobek",
+     "ev": [
+      "Sobek",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hetepheres I",
+     "ev": [
+      "Hetepheres I",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ahmose-Nefertari",
+     "ev": [
+      "Ahmose-Nefertari",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiye",
+     "ev": [
+      "Tiye",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-008",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملكة مصرية قديمة؟",
+    "en": "Which of these is not an ancient Egyptian queen?"
+   },
+   "a": {
+    "ar": "باستت",
+    "en": "Bastet"
+   },
+   "x": [
+    {
+     "ar": "نفرتاري",
+     "en": "Nefertari"
+    },
+    {
+     "ar": "نفرتيتي",
+     "en": "Nefertiti"
+    },
+    {
+     "ar": "عنخ إسن آمون",
+     "en": "Ankhesenamun"
+    }
+   ],
+   "why": {
+    "ar": "باستت من آلهة المصريين القدماء، والباقي ملكة مصرية قديمة.",
+    "en": "Bastet is an ancient Egyptian deity; each of the others is an ancient Egyptian queen."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "Bastet",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nefertari",
+     "ev": [
+      "Nefertari",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nefertiti",
+     "ev": [
+      "Nefertiti",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ankhesenamun",
+     "ev": [
+      "Ankhesenamun",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-009",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملك مصري قديم؟",
+    "en": "Which of these is not an ancient Egyptian king?"
+   },
+   "a": {
+    "ar": "نفرتيتي",
+    "en": "Nefertiti"
+   },
+   "x": [
+    {
+     "ar": "مرنبتاح",
+     "en": "Merneptah"
+    },
+    {
+     "ar": "زوسر",
+     "en": "Djoser"
+    },
+    {
+     "ar": "خفرع",
+     "en": "Khafre"
+    }
+   ],
+   "why": {
+    "ar": "نفرتيتي ملكة مصرية قديمة، والباقي ملك مصري قديم.",
+    "en": "Nefertiti is an ancient Egyptian queen; each of the others is an ancient Egyptian king."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nefertiti",
+     "ev": [
+      "Nefertiti",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Merneptah",
+     "ev": [
+      "Merneptah",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Djoser",
+     "ev": [
+      "Djoser",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Khafre",
+     "ev": [
+      "Khafre",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-010",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملك مصري قديم؟",
+    "en": "Which of these is not an ancient Egyptian king?"
+   },
+   "a": {
+    "ar": "تحوت",
+    "en": "Thoth"
+   },
+   "x": [
+    {
+     "ar": "أمنحتب التالت",
+     "en": "Amenhotep III"
+    },
+    {
+     "ar": "بيبي التاني",
+     "en": "Pepi II"
+    },
+    {
+     "ar": "سنفرو",
+     "en": "Sneferu"
+    }
+   ],
+   "why": {
+    "ar": "تحوت من آلهة المصريين القدماء، والباقي ملك مصري قديم.",
+    "en": "Thoth is an ancient Egyptian deity; each of the others is an ancient Egyptian king."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thoth",
+     "ev": [
+      "Thoth",
+      "deity"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amenhotep III",
+     "ev": [
+      "Amenhotep III",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pepi II Neferkare",
+     "ev": [
+      "Pepi II Neferkare",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sneferu",
+     "ev": [
+      "Sneferu",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-011",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملك مصري قديم؟",
+    "en": "Which of these is not an ancient Egyptian king?"
+   },
+   "a": {
+    "ar": "تي",
+    "en": "Tiye"
+   },
+   "x": [
+    {
+     "ar": "سنفرو",
+     "en": "Sneferu"
+    },
+    {
+     "ar": "مرنبتاح",
+     "en": "Merneptah"
+    },
+    {
+     "ar": "خفرع",
+     "en": "Khafre"
+    }
+   ],
+   "why": {
+    "ar": "تي ملكة مصرية قديمة، والباقي ملك مصري قديم.",
+    "en": "Tiye is an ancient Egyptian queen; each of the others is an ancient Egyptian king."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiye",
+     "ev": [
+      "Tiye",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sneferu",
+     "ev": [
+      "Sneferu",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Merneptah",
+     "ev": [
+      "Merneptah",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Khafre",
+     "ev": [
+      "Khafre",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-012",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-pharaoh-god",
+   "q": {
+    "ar": "مين من دول مش ملك مصري قديم؟",
+    "en": "Which of these is not an ancient Egyptian king?"
+   },
+   "a": {
+    "ar": "أحمس نفرتاري",
+    "en": "Ahmose-Nefertari"
+   },
+   "x": [
+    {
+     "ar": "بيبي التاني",
+     "en": "Pepi II"
+    },
+    {
+     "ar": "زوسر",
+     "en": "Djoser"
+    },
+    {
+     "ar": "أمنحتب التالت",
+     "en": "Amenhotep III"
+    }
+   ],
+   "why": {
+    "ar": "أحمس نفرتاري ملكة مصرية قديمة، والباقي ملك مصري قديم.",
+    "en": "Ahmose-Nefertari is an ancient Egyptian queen; each of the others is an ancient Egyptian king."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmose-Nefertari",
+     "ev": [
+      "Ahmose-Nefertari",
+      "queen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pepi II Neferkare",
+     "ev": [
+      "Pepi II Neferkare",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Djoser",
+     "ev": [
+      "Djoser",
+      "pharaoh"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amenhotep III",
+     "ev": [
+      "Amenhotep III",
+      "pharaoh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-013",
+   "cat": "a-pharaohs",
+   "d": 1,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا حورس براس أو شكل إيه؟",
+    "en": "The Egyptian deity Horus was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "صقر",
+    "en": "A falcon"
+   },
+   "x": [
+    {
+     "ar": "ابن آوى",
+     "en": "A jackal"
+    },
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "جعران",
+     "en": "A scarab beetle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Horus",
+     "ev": [
+      "A falcon",
+      "egyptians",
+      "horus",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-014",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا باستت براس أو شكل إيه؟",
+    "en": "The Egyptian deity Bastet was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "قطة",
+    "en": "A cat"
+   },
+   "x": [
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "صقر",
+     "en": "A falcon"
+    },
+    {
+     "ar": "كوبرا",
+     "en": "A cobra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bastet",
+     "ev": [
+      "A cat",
+      "egyptian",
+      "bastet",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-016",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا حتحور براس أو شكل إيه؟",
+    "en": "The Egyptian deity Hathor was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "بقرة",
+    "en": "A cow"
+   },
+   "x": [
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "تمساح",
+     "en": "A crocodile"
+    },
+    {
+     "ar": "أبو منجل",
+     "en": "An ibis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hathor",
+     "ev": [
+      "cow",
+      "egyptian",
+      "hathor",
+      "headdress"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-017",
+   "cat": "a-pharaohs",
+   "d": 2,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا خنوم براس أو شكل إيه؟",
+    "en": "The Egyptian deity Khnum was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "كبش",
+    "en": "A ram"
+   },
+   "x": [
+    {
+     "ar": "نسر",
+     "en": "A vulture"
+    },
+    {
+     "ar": "كوبرا",
+     "en": "A cobra"
+    },
+    {
+     "ar": "فرس نهر",
+     "en": "A hippopotamus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khnum",
+     "ev": [
+      "A ram",
+      "egyptian",
+      "khnum",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-018",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا خبري براس أو شكل إيه؟",
+    "en": "The Egyptian deity Khepri was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "جعران",
+    "en": "A scarab beetle"
+   },
+   "x": [
+    {
+     "ar": "صقر",
+     "en": "A falcon"
+    },
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "ابن آوى",
+     "en": "A jackal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khepri",
+     "ev": [
+      "scarab",
+      "egyptian",
+      "khepri",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-020",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا واجت براس أو شكل إيه؟",
+    "en": "The Egyptian deity Wadjet was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "كوبرا",
+    "en": "A cobra"
+   },
+   "x": [
+    {
+     "ar": "صقر",
+     "en": "A falcon"
+    },
+    {
+     "ar": "ابن آوى",
+     "en": "A jackal"
+    },
+    {
+     "ar": "جعران",
+     "en": "A scarab beetle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wadjet",
+     "ev": [
+      "cobra",
+      "egyptian",
+      "wadjet",
+      "shown"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-021",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا نخبت براس أو شكل إيه؟",
+    "en": "The Egyptian deity Nekhbet was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "نسر",
+    "en": "A vulture"
+   },
+   "x": [
+    {
+     "ar": "تمساح",
+     "en": "A crocodile"
+    },
+    {
+     "ar": "أبو منجل",
+     "en": "An ibis"
+    },
+    {
+     "ar": "لبؤة",
+     "en": "A lioness"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nekhbet",
+     "ev": [
+      "vulture",
+      "egyptian",
+      "nekhbet",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-022",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا سركت براس أو شكل إيه؟",
+    "en": "The Egyptian deity Serket was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "عقرب",
+    "en": "A scorpion"
+   },
+   "x": [
+    {
+     "ar": "قطة",
+     "en": "A cat"
+    },
+    {
+     "ar": "بقرة",
+     "en": "A cow"
+    },
+    {
+     "ar": "كبش",
+     "en": "A ram"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Serket",
+     "ev": [
+      "A scorpion",
+      "egyptian",
+      "serket",
+      "deity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-pharaohs-3-023",
+   "cat": "a-pharaohs",
+   "d": 3,
+   "type": "mc",
+   "set": "god-animal",
+   "q": {
+    "ar": "المصريين القدماء كانوا بيرسموا عبب (أبوفيس) براس أو شكل إيه؟",
+    "en": "The Egyptian deity Apep was shown with the head or form of what?"
+   },
+   "a": {
+    "ar": "تعبان ضخم",
+    "en": "A giant snake"
+   },
+   "x": [
+    {
+     "ar": "نسر",
+     "en": "A vulture"
+    },
+    {
+     "ar": "قطة",
+     "en": "A cat"
+    },
+    {
+     "ar": "بقرة",
+     "en": "A cow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apep",
+     "ev": [
+      "snake",
+      "egyptian",
+      "apep",
+      "deity"
+     ]
+    }
+   ]
+  }
+ ]
+}

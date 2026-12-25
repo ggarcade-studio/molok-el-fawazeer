@@ -1,0 +1,3474 @@
+{
+ "pack": "a-geo-5",
+ "questions": [
+  {
+   "id": "a-geo-5-001",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في المغرب؟",
+    "en": "Which of these cities is not in Morocco?"
+   },
+   "a": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "x": [
+    {
+     "ar": "فاس",
+     "en": "Fez"
+    },
+    {
+     "ar": "الدار البيضاء",
+     "en": "Casablanca"
+    },
+    {
+     "ar": "مكناس",
+     "en": "Meknes"
+    }
+   ],
+   "why": {
+    "ar": "الزقازيق في الدلتا، والباقي في المغرب.",
+    "en": "Zagazig is in the Nile Delta; each of the others is in Morocco."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zagazig",
+     "ev": [
+      "Zagazig",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fez, Morocco",
+     "ev": [
+      "Fez,",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Casablanca",
+     "ev": [
+      "Casablanca",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Meknes",
+     "ev": [
+      "Meknes",
+      "Morocco"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-002",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في المغرب؟",
+    "en": "Which of these cities is not in Morocco?"
+   },
+   "a": {
+    "ar": "البصرة",
+    "en": "Basra"
+   },
+   "x": [
+    {
+     "ar": "أغادير",
+     "en": "Agadir"
+    },
+    {
+     "ar": "طنجة",
+     "en": "Tangier"
+    },
+    {
+     "ar": "مراكش",
+     "en": "Marrakesh"
+    }
+   ],
+   "why": {
+    "ar": "البصرة في العراق، والباقي في المغرب.",
+    "en": "Basra is in Iraq; each of the others is in Morocco."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Basra",
+     "ev": [
+      "Basra",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Agadir",
+     "ev": [
+      "Agadir",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tangier",
+     "ev": [
+      "Tangier",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marrakesh",
+     "ev": [
+      "Marrakesh",
+      "Morocco"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-003",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في المغرب؟",
+    "en": "Which of these cities is not in Morocco?"
+   },
+   "a": {
+    "ar": "أربيل",
+    "en": "Erbil"
+   },
+   "x": [
+    {
+     "ar": "فاس",
+     "en": "Fez"
+    },
+    {
+     "ar": "أغادير",
+     "en": "Agadir"
+    },
+    {
+     "ar": "مراكش",
+     "en": "Marrakesh"
+    }
+   ],
+   "why": {
+    "ar": "أربيل في العراق، والباقي في المغرب.",
+    "en": "Erbil is in Iraq; each of the others is in Morocco."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Erbil",
+     "ev": [
+      "Erbil",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fez, Morocco",
+     "ev": [
+      "Fez,",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Agadir",
+     "ev": [
+      "Agadir",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marrakesh",
+     "ev": [
+      "Marrakesh",
+      "Morocco"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-004",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في المغرب؟",
+    "en": "Which of these cities is not in Morocco?"
+   },
+   "a": {
+    "ar": "وهران",
+    "en": "Oran"
+   },
+   "x": [
+    {
+     "ar": "مكناس",
+     "en": "Meknes"
+    },
+    {
+     "ar": "طنجة",
+     "en": "Tangier"
+    },
+    {
+     "ar": "الدار البيضاء",
+     "en": "Casablanca"
+    }
+   ],
+   "why": {
+    "ar": "وهران في الجزائر، والباقي في المغرب.",
+    "en": "Oran is in Algeria; each of the others is in Morocco."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oran",
+     "ev": [
+      "Oran",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Meknes",
+     "ev": [
+      "Meknes",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tangier",
+     "ev": [
+      "Tangier",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Casablanca",
+     "ev": [
+      "Casablanca",
+      "Morocco"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-005",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الجزائر؟",
+    "en": "Which of these cities is not in Algeria?"
+   },
+   "a": {
+    "ar": "النجف",
+    "en": "Najaf"
+   },
+   "x": [
+    {
+     "ar": "تلمسان",
+     "en": "Tlemcen"
+    },
+    {
+     "ar": "سطيف",
+     "en": "Sétif"
+    },
+    {
+     "ar": "بجاية",
+     "en": "Béjaïa"
+    }
+   ],
+   "why": {
+    "ar": "النجف في العراق، والباقي في الجزائر.",
+    "en": "Najaf is in Iraq; each of the others is in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Najaf",
+     "ev": [
+      "Najaf",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tlemcen",
+     "ev": [
+      "Tlemcen",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sétif",
+     "ev": [
+      "Sétif",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Béjaïa",
+     "ev": [
+      "Béjaïa",
+      "Algeria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-006",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الجزائر؟",
+    "en": "Which of these cities is not in Algeria?"
+   },
+   "a": {
+    "ar": "مراكش",
+    "en": "Marrakesh"
+   },
+   "x": [
+    {
+     "ar": "قسنطينة",
+     "en": "Constantine"
+    },
+    {
+     "ar": "عنابة",
+     "en": "Annaba"
+    },
+    {
+     "ar": "وهران",
+     "en": "Oran"
+    }
+   ],
+   "why": {
+    "ar": "مراكش في المغرب، والباقي في الجزائر.",
+    "en": "Marrakesh is in Morocco; each of the others is in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marrakesh",
+     "ev": [
+      "Marrakesh",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine, Algeria",
+     "ev": [
+      "Constantine,",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Annaba",
+     "ev": [
+      "Annaba",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oran",
+     "ev": [
+      "Oran",
+      "Algeria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-007",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الجزائر؟",
+    "en": "Which of these cities is not in Algeria?"
+   },
+   "a": {
+    "ar": "الشارقة",
+    "en": "Sharjah"
+   },
+   "x": [
+    {
+     "ar": "وهران",
+     "en": "Oran"
+    },
+    {
+     "ar": "سطيف",
+     "en": "Sétif"
+    },
+    {
+     "ar": "تلمسان",
+     "en": "Tlemcen"
+    }
+   ],
+   "why": {
+    "ar": "الشارقة في الإمارات، والباقي في الجزائر.",
+    "en": "Sharjah is in the UAE; each of the others is in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sharjah",
+     "ev": [
+      "Sharjah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oran",
+     "ev": [
+      "Oran",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sétif",
+     "ev": [
+      "Sétif",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tlemcen",
+     "ev": [
+      "Tlemcen",
+      "Algeria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-008",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الجزائر؟",
+    "en": "Which of these cities is not in Algeria?"
+   },
+   "a": {
+    "ar": "صيدا",
+    "en": "Sidon"
+   },
+   "x": [
+    {
+     "ar": "عنابة",
+     "en": "Annaba"
+    },
+    {
+     "ar": "قسنطينة",
+     "en": "Constantine"
+    },
+    {
+     "ar": "بجاية",
+     "en": "Béjaïa"
+    }
+   ],
+   "why": {
+    "ar": "صيدا في لبنان، والباقي في الجزائر.",
+    "en": "Sidon is in Lebanon; each of the others is in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sidon",
+     "ev": [
+      "Sidon",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Annaba",
+     "ev": [
+      "Annaba",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine, Algeria",
+     "ev": [
+      "Constantine,",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Béjaïa",
+     "ev": [
+      "Béjaïa",
+      "Algeria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-009",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تونس؟",
+    "en": "Which of these cities is not in Tunisia?"
+   },
+   "a": {
+    "ar": "جبيل",
+    "en": "Byblos"
+   },
+   "x": [
+    {
+     "ar": "صفاقس",
+     "en": "Sfax"
+    },
+    {
+     "ar": "القيروان",
+     "en": "Kairouan"
+    },
+    {
+     "ar": "المنستير",
+     "en": "Monastir"
+    }
+   ],
+   "why": {
+    "ar": "جبيل في لبنان، والباقي في تونس.",
+    "en": "Byblos is in Lebanon; each of the others is in Tunisia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Byblos",
+     "ev": [
+      "Byblos",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sfax",
+     "ev": [
+      "Sfax",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kairouan",
+     "ev": [
+      "Kairouan",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monastir, Tunisia",
+     "ev": [
+      "Monastir,",
+      "Tunisia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-010",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تونس؟",
+    "en": "Which of these cities is not in Tunisia?"
+   },
+   "a": {
+    "ar": "طنجة",
+    "en": "Tangier"
+   },
+   "x": [
+    {
+     "ar": "سوسة",
+     "en": "Sousse"
+    },
+    {
+     "ar": "قابس",
+     "en": "Gabès"
+    },
+    {
+     "ar": "بنزرت",
+     "en": "Bizerte"
+    }
+   ],
+   "why": {
+    "ar": "طنجة في المغرب، والباقي في تونس.",
+    "en": "Tangier is in Morocco; each of the others is in Tunisia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tangier",
+     "ev": [
+      "Tangier",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sousse",
+     "ev": [
+      "Sousse",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gabès",
+     "ev": [
+      "Gabès",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bizerte",
+     "ev": [
+      "Bizerte",
+      "Tunisia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-011",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تونس؟",
+    "en": "Which of these cities is not in Tunisia?"
+   },
+   "a": {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   "x": [
+    {
+     "ar": "صفاقس",
+     "en": "Sfax"
+    },
+    {
+     "ar": "القيروان",
+     "en": "Kairouan"
+    },
+    {
+     "ar": "المنستير",
+     "en": "Monastir"
+    }
+   ],
+   "why": {
+    "ar": "دبي في الإمارات، والباقي في تونس.",
+    "en": "Dubai is in the UAE; each of the others is in Tunisia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dubai",
+     "ev": [
+      "Dubai",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sfax",
+     "ev": [
+      "Sfax",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kairouan",
+     "ev": [
+      "Kairouan",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monastir, Tunisia",
+     "ev": [
+      "Monastir,",
+      "Tunisia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-012",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تونس؟",
+    "en": "Which of these cities is not in Tunisia?"
+   },
+   "a": {
+    "ar": "عجمان",
+    "en": "Ajman"
+   },
+   "x": [
+    {
+     "ar": "سوسة",
+     "en": "Sousse"
+    },
+    {
+     "ar": "قابس",
+     "en": "Gabès"
+    },
+    {
+     "ar": "بنزرت",
+     "en": "Bizerte"
+    }
+   ],
+   "why": {
+    "ar": "عجمان في الإمارات، والباقي في تونس.",
+    "en": "Ajman is in the UAE; each of the others is in Tunisia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ajman",
+     "ev": [
+      "Ajman",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sousse",
+     "ev": [
+      "Sousse",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gabès",
+     "ev": [
+      "Gabès",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bizerte",
+     "ev": [
+      "Bizerte",
+      "Tunisia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-013",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في السعودية؟",
+    "en": "Which of these cities is not in Saudi Arabia?"
+   },
+   "a": {
+    "ar": "فاس",
+    "en": "Fez"
+   },
+   "x": [
+    {
+     "ar": "أبها",
+     "en": "Abha"
+    },
+    {
+     "ar": "تبوك",
+     "en": "Tabuk"
+    },
+    {
+     "ar": "جدة",
+     "en": "Jeddah"
+    }
+   ],
+   "why": {
+    "ar": "فاس في المغرب، والباقي في السعودية.",
+    "en": "Fez is in Morocco; each of the others is in Saudi Arabia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fez, Morocco",
+     "ev": [
+      "Fez,",
+      "Morocco"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abha",
+     "ev": [
+      "Abha",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabuk, Saudi Arabia",
+     "ev": [
+      "Tabuk,",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jeddah",
+     "ev": [
+      "Jeddah",
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-014",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في السعودية؟",
+    "en": "Which of these cities is not in Saudi Arabia?"
+   },
+   "a": {
+    "ar": "بجاية",
+    "en": "Béjaïa"
+   },
+   "x": [
+    {
+     "ar": "المدينة المنورة",
+     "en": "Medina"
+    },
+    {
+     "ar": "الطائف",
+     "en": "Taif"
+    },
+    {
+     "ar": "الدمام",
+     "en": "Dammam"
+    }
+   ],
+   "why": {
+    "ar": "بجاية في الجزائر، والباقي في السعودية.",
+    "en": "Béjaïa is in Algeria; each of the others is in Saudi Arabia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Béjaïa",
+     "ev": [
+      "Béjaïa",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Medina",
+     "ev": [
+      "Medina",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taif",
+     "ev": [
+      "Taif",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dammam",
+     "ev": [
+      "Dammam",
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-015",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في السعودية؟",
+    "en": "Which of these cities is not in Saudi Arabia?"
+   },
+   "a": {
+    "ar": "دير الزور",
+    "en": "Deir ez-Zor"
+   },
+   "x": [
+    {
+     "ar": "أبها",
+     "en": "Abha"
+    },
+    {
+     "ar": "المدينة المنورة",
+     "en": "Medina"
+    },
+    {
+     "ar": "جدة",
+     "en": "Jeddah"
+    }
+   ],
+   "why": {
+    "ar": "دير الزور في سوريا، والباقي في السعودية.",
+    "en": "Deir ez-Zor is in Syria; each of the others is in Saudi Arabia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Deir ez-Zor",
+     "ev": [
+      "Deir ez-Zor",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Abha",
+     "ev": [
+      "Abha",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Medina",
+     "ev": [
+      "Medina",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jeddah",
+     "ev": [
+      "Jeddah",
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-016",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في السعودية؟",
+    "en": "Which of these cities is not in Saudi Arabia?"
+   },
+   "a": {
+    "ar": "زحلة",
+    "en": "Zahlé"
+   },
+   "x": [
+    {
+     "ar": "الدمام",
+     "en": "Dammam"
+    },
+    {
+     "ar": "الطائف",
+     "en": "Taif"
+    },
+    {
+     "ar": "تبوك",
+     "en": "Tabuk"
+    }
+   ],
+   "why": {
+    "ar": "زحلة في لبنان، والباقي في السعودية.",
+    "en": "Zahlé is in Lebanon; each of the others is in Saudi Arabia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zahlé",
+     "ev": [
+      "Zahlé",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dammam",
+     "ev": [
+      "Dammam",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taif",
+     "ev": [
+      "Taif",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabuk, Saudi Arabia",
+     "ev": [
+      "Tabuk,",
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-017",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في سوريا؟",
+    "en": "Which of these cities is not in Syria?"
+   },
+   "a": {
+    "ar": "المدينة المنورة",
+    "en": "Medina"
+   },
+   "x": [
+    {
+     "ar": "حلب",
+     "en": "Aleppo"
+    },
+    {
+     "ar": "اللاذقية",
+     "en": "Latakia"
+    },
+    {
+     "ar": "دير الزور",
+     "en": "Deir ez-Zor"
+    }
+   ],
+   "why": {
+    "ar": "المدينة المنورة في السعودية، والباقي في سوريا.",
+    "en": "Medina is in Saudi Arabia; each of the others is in Syria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Medina",
+     "ev": [
+      "Medina",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aleppo",
+     "ev": [
+      "Aleppo",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Latakia",
+     "ev": [
+      "Latakia",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deir ez-Zor",
+     "ev": [
+      "Deir ez-Zor",
+      "Syria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-018",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في سوريا؟",
+    "en": "Which of these cities is not in Syria?"
+   },
+   "a": {
+    "ar": "الطائف",
+    "en": "Taif"
+   },
+   "x": [
+    {
+     "ar": "طرطوس",
+     "en": "Tartus"
+    },
+    {
+     "ar": "حماة",
+     "en": "Hama"
+    },
+    {
+     "ar": "حمص",
+     "en": "Homs"
+    }
+   ],
+   "why": {
+    "ar": "الطائف في السعودية، والباقي في سوريا.",
+    "en": "Taif is in Saudi Arabia; each of the others is in Syria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taif",
+     "ev": [
+      "Taif",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tartus",
+     "ev": [
+      "Tartus",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hama",
+     "ev": [
+      "Hama",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Homs",
+     "ev": [
+      "Homs",
+      "Syria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-019",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في سوريا؟",
+    "en": "Which of these cities is not in Syria?"
+   },
+   "a": {
+    "ar": "سوسة",
+    "en": "Sousse"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Homs"
+    },
+    {
+     "ar": "حماة",
+     "en": "Hama"
+    },
+    {
+     "ar": "طرطوس",
+     "en": "Tartus"
+    }
+   ],
+   "why": {
+    "ar": "سوسة في تونس، والباقي في سوريا.",
+    "en": "Sousse is in Tunisia; each of the others is in Syria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sousse",
+     "ev": [
+      "Sousse",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Homs",
+     "ev": [
+      "Homs",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hama",
+     "ev": [
+      "Hama",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tartus",
+     "ev": [
+      "Tartus",
+      "Syria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-020",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في سوريا؟",
+    "en": "Which of these cities is not in Syria?"
+   },
+   "a": {
+    "ar": "المنصورة",
+    "en": "Mansoura"
+   },
+   "x": [
+    {
+     "ar": "دير الزور",
+     "en": "Deir ez-Zor"
+    },
+    {
+     "ar": "حلب",
+     "en": "Aleppo"
+    },
+    {
+     "ar": "اللاذقية",
+     "en": "Latakia"
+    }
+   ],
+   "why": {
+    "ar": "المنصورة في الدلتا، والباقي في سوريا.",
+    "en": "Mansoura is in the Nile Delta; each of the others is in Syria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mansoura, Egypt",
+     "ev": [
+      "Mansoura, Egypt",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deir ez-Zor",
+     "ev": [
+      "Deir ez-Zor",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aleppo",
+     "ev": [
+      "Aleppo",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Latakia",
+     "ev": [
+      "Latakia",
+      "Syria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-021",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في العراق؟",
+    "en": "Which of these cities is not in Iraq?"
+   },
+   "a": {
+    "ar": "بنزرت",
+    "en": "Bizerte"
+   },
+   "x": [
+    {
+     "ar": "أربيل",
+     "en": "Erbil"
+    },
+    {
+     "ar": "النجف",
+     "en": "Najaf"
+    },
+    {
+     "ar": "الموصل",
+     "en": "Mosul"
+    }
+   ],
+   "why": {
+    "ar": "بنزرت في تونس، والباقي في العراق.",
+    "en": "Bizerte is in Tunisia; each of the others is in Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bizerte",
+     "ev": [
+      "Bizerte",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Erbil",
+     "ev": [
+      "Erbil",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Najaf",
+     "ev": [
+      "Najaf",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mosul",
+     "ev": [
+      "Mosul",
+      "Iraq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-022",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في العراق؟",
+    "en": "Which of these cities is not in Iraq?"
+   },
+   "a": {
+    "ar": "الفجيرة",
+    "en": "Fujairah"
+   },
+   "x": [
+    {
+     "ar": "كركوك",
+     "en": "Kirkuk"
+    },
+    {
+     "ar": "البصرة",
+     "en": "Basra"
+    },
+    {
+     "ar": "كربلاء",
+     "en": "Karbala"
+    }
+   ],
+   "why": {
+    "ar": "الفجيرة في الإمارات، والباقي في العراق.",
+    "en": "Fujairah is in the UAE; each of the others is in Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fujairah",
+     "ev": [
+      "Fujairah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kirkuk",
+     "ev": [
+      "Kirkuk",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Basra",
+     "ev": [
+      "Basra",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Karbala",
+     "ev": [
+      "Karbala",
+      "Iraq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-023",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في العراق؟",
+    "en": "Which of these cities is not in Iraq?"
+   },
+   "a": {
+    "ar": "تبوك",
+    "en": "Tabuk"
+   },
+   "x": [
+    {
+     "ar": "البصرة",
+     "en": "Basra"
+    },
+    {
+     "ar": "النجف",
+     "en": "Najaf"
+    },
+    {
+     "ar": "أربيل",
+     "en": "Erbil"
+    }
+   ],
+   "why": {
+    "ar": "تبوك في السعودية، والباقي في العراق.",
+    "en": "Tabuk is in Saudi Arabia; each of the others is in Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tabuk, Saudi Arabia",
+     "ev": [
+      "Tabuk,",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Basra",
+     "ev": [
+      "Basra",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Najaf",
+     "ev": [
+      "Najaf",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Erbil",
+     "ev": [
+      "Erbil",
+      "Iraq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-024",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في العراق؟",
+    "en": "Which of these cities is not in Iraq?"
+   },
+   "a": {
+    "ar": "حماة",
+    "en": "Hama"
+   },
+   "x": [
+    {
+     "ar": "كربلاء",
+     "en": "Karbala"
+    },
+    {
+     "ar": "كركوك",
+     "en": "Kirkuk"
+    },
+    {
+     "ar": "الموصل",
+     "en": "Mosul"
+    }
+   ],
+   "why": {
+    "ar": "حماة في سوريا، والباقي في العراق.",
+    "en": "Hama is in Syria; each of the others is in Iraq."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hama",
+     "ev": [
+      "Hama",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Karbala",
+     "ev": [
+      "Karbala",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kirkuk",
+     "ev": [
+      "Kirkuk",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mosul",
+     "ev": [
+      "Mosul",
+      "Iraq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-025",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في لبنان؟",
+    "en": "Which of these cities is not in Lebanon?"
+   },
+   "a": {
+    "ar": "حمص",
+    "en": "Homs"
+   },
+   "x": [
+    {
+     "ar": "صيدا",
+     "en": "Sidon"
+    },
+    {
+     "ar": "صور",
+     "en": "Tyre"
+    },
+    {
+     "ar": "جونية",
+     "en": "Jounieh"
+    }
+   ],
+   "why": {
+    "ar": "حمص في سوريا، والباقي في لبنان.",
+    "en": "Homs is in Syria; each of the others is in Lebanon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Homs",
+     "ev": [
+      "Homs",
+      "Syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sidon",
+     "ev": [
+      "Sidon",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyre, Lebanon",
+     "ev": [
+      "Tyre,",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jounieh",
+     "ev": [
+      "Jounieh",
+      "Lebanon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-026",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في لبنان؟",
+    "en": "Which of these cities is not in Lebanon?"
+   },
+   "a": {
+    "ar": "كركوك",
+    "en": "Kirkuk"
+   },
+   "x": [
+    {
+     "ar": "زحلة",
+     "en": "Zahlé"
+    },
+    {
+     "ar": "جبيل",
+     "en": "Byblos"
+    },
+    {
+     "ar": "بعلبك",
+     "en": "Baalbek"
+    }
+   ],
+   "why": {
+    "ar": "كركوك في العراق، والباقي في لبنان.",
+    "en": "Kirkuk is in Iraq; each of the others is in Lebanon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kirkuk",
+     "ev": [
+      "Kirkuk",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zahlé",
+     "ev": [
+      "Zahlé",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Byblos",
+     "ev": [
+      "Byblos",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baalbek",
+     "ev": [
+      "Baalbek",
+      "Lebanon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-027",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في لبنان؟",
+    "en": "Which of these cities is not in Lebanon?"
+   },
+   "a": {
+    "ar": "قسنطينة",
+    "en": "Constantine"
+   },
+   "x": [
+    {
+     "ar": "جبيل",
+     "en": "Byblos"
+    },
+    {
+     "ar": "صيدا",
+     "en": "Sidon"
+    },
+    {
+     "ar": "بعلبك",
+     "en": "Baalbek"
+    }
+   ],
+   "why": {
+    "ar": "قسنطينة في الجزائر، والباقي في لبنان.",
+    "en": "Constantine is in Algeria; each of the others is in Lebanon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Constantine, Algeria",
+     "ev": [
+      "Constantine,",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Byblos",
+     "ev": [
+      "Byblos",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sidon",
+     "ev": [
+      "Sidon",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baalbek",
+     "ev": [
+      "Baalbek",
+      "Lebanon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-028",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في لبنان؟",
+    "en": "Which of these cities is not in Lebanon?"
+   },
+   "a": {
+    "ar": "الموصل",
+    "en": "Mosul"
+   },
+   "x": [
+    {
+     "ar": "زحلة",
+     "en": "Zahlé"
+    },
+    {
+     "ar": "صور",
+     "en": "Tyre"
+    },
+    {
+     "ar": "جونية",
+     "en": "Jounieh"
+    }
+   ],
+   "why": {
+    "ar": "الموصل في العراق، والباقي في لبنان.",
+    "en": "Mosul is in Iraq; each of the others is in Lebanon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mosul",
+     "ev": [
+      "Mosul",
+      "Iraq"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zahlé",
+     "ev": [
+      "Zahlé",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyre, Lebanon",
+     "ev": [
+      "Tyre,",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jounieh",
+     "ev": [
+      "Jounieh",
+      "Lebanon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-030",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الصعيد؟",
+    "en": "Which of these cities is not in Upper Egypt?"
+   },
+   "a": {
+    "ar": "قابس",
+    "en": "Gabès"
+   },
+   "x": [
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "أسيوط",
+     "en": "Asyut"
+    }
+   ],
+   "why": {
+    "ar": "قابس في تونس، والباقي في الصعيد.",
+    "en": "Gabès is in Tunisia; each of the others is in Upper Egypt."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gabès",
+     "ev": [
+      "Gabès",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qena",
+     "ev": [
+      "Qena",
+      "Upper Egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aswan",
+     "ev": [
+      "Aswan",
+      "Upper Egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Asyut",
+     "ev": [
+      "Asyut",
+      "Upper Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-031",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الصعيد؟",
+    "en": "Which of these cities is not in Upper Egypt?"
+   },
+   "a": {
+    "ar": "سطيف",
+    "en": "Sétif"
+   },
+   "x": [
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "أسيوط",
+     "en": "Asyut"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    }
+   ],
+   "why": {
+    "ar": "سطيف في الجزائر، والباقي في الصعيد.",
+    "en": "Sétif is in Algeria; each of the others is in Upper Egypt."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sétif",
+     "ev": [
+      "Sétif",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aswan",
+     "ev": [
+      "Aswan",
+      "Upper Egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Asyut",
+     "ev": [
+      "Asyut",
+      "Upper Egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qena",
+     "ev": [
+      "Qena",
+      "Upper Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-034",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الدلتا؟",
+    "en": "Which of these cities is not in the Nile Delta?"
+   },
+   "a": {
+    "ar": "الدمام",
+    "en": "Dammam"
+   },
+   "x": [
+    {
+     "ar": "المحلة الكبرى",
+     "en": "El Mahalla El Kubra"
+    },
+    {
+     "ar": "الزقازيق",
+     "en": "Zagazig"
+    },
+    {
+     "ar": "كفر الشيخ",
+     "en": "Kafr El Sheikh"
+    }
+   ],
+   "why": {
+    "ar": "الدمام في السعودية، والباقي في الدلتا.",
+    "en": "Dammam is in Saudi Arabia; each of the others is in the Nile Delta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dammam",
+     "ev": [
+      "Dammam",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "El Mahalla El Kubra",
+     "ev": [
+      "El Mahalla El Kubra",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zagazig",
+     "ev": [
+      "Zagazig",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kafr El Sheikh",
+     "ev": [
+      "Kafr El Sheikh",
+      "Nile Delta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-035",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الدلتا؟",
+    "en": "Which of these cities is not in the Nile Delta?"
+   },
+   "a": {
+    "ar": "عنابة",
+    "en": "Annaba"
+   },
+   "x": [
+    {
+     "ar": "الزقازيق",
+     "en": "Zagazig"
+    },
+    {
+     "ar": "كفر الشيخ",
+     "en": "Kafr El Sheikh"
+    },
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    }
+   ],
+   "why": {
+    "ar": "عنابة في الجزائر، والباقي في الدلتا.",
+    "en": "Annaba is in Algeria; each of the others is in the Nile Delta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Annaba",
+     "ev": [
+      "Annaba",
+      "Algeria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zagazig",
+     "ev": [
+      "Zagazig",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kafr El Sheikh",
+     "ev": [
+      "Kafr El Sheikh",
+      "Nile Delta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mansoura, Egypt",
+     "ev": [
+      "Mansoura, Egypt",
+      "Nile Delta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-037",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الإمارات؟",
+    "en": "Which of these cities is not in the UAE?"
+   },
+   "a": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "x": [
+    {
+     "ar": "الفجيرة",
+     "en": "Fujairah"
+    },
+    {
+     "ar": "رأس الخيمة",
+     "en": "Ras Al Khaimah"
+    },
+    {
+     "ar": "دبي",
+     "en": "Dubai"
+    }
+   ],
+   "why": {
+    "ar": "أسيوط في الصعيد، والباقي في الإمارات.",
+    "en": "Asyut is in Upper Egypt; each of the others is in the UAE."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Asyut",
+     "ev": [
+      "Asyut",
+      "Upper Egypt"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fujairah",
+     "ev": [
+      "Fujairah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ras Al Khaimah",
+     "ev": [
+      "Ras Al Khaimah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dubai",
+     "ev": [
+      "Dubai",
+      "United Arab Emirates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-039",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الإمارات؟",
+    "en": "Which of these cities is not in the UAE?"
+   },
+   "a": {
+    "ar": "بعلبك",
+    "en": "Baalbek"
+   },
+   "x": [
+    {
+     "ar": "العين",
+     "en": "Al Ain"
+    },
+    {
+     "ar": "دبي",
+     "en": "Dubai"
+    },
+    {
+     "ar": "الشارقة",
+     "en": "Sharjah"
+    }
+   ],
+   "why": {
+    "ar": "بعلبك في لبنان، والباقي في الإمارات.",
+    "en": "Baalbek is in Lebanon; each of the others is in the UAE."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baalbek",
+     "ev": [
+      "Baalbek",
+      "Lebanon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al Ain",
+     "ev": [
+      "Al Ain",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dubai",
+     "ev": [
+      "Dubai",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sharjah",
+     "ev": [
+      "Sharjah",
+      "United Arab Emirates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-040",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الإمارات؟",
+    "en": "Which of these cities is not in the UAE?"
+   },
+   "a": {
+    "ar": "المنستير",
+    "en": "Monastir"
+   },
+   "x": [
+    {
+     "ar": "الفجيرة",
+     "en": "Fujairah"
+    },
+    {
+     "ar": "رأس الخيمة",
+     "en": "Ras Al Khaimah"
+    },
+    {
+     "ar": "عجمان",
+     "en": "Ajman"
+    }
+   ],
+   "why": {
+    "ar": "المنستير في تونس، والباقي في الإمارات.",
+    "en": "Monastir is in Tunisia; each of the others is in the UAE."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monastir, Tunisia",
+     "ev": [
+      "Monastir,",
+      "Tunisia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fujairah",
+     "ev": [
+      "Fujairah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ras Al Khaimah",
+     "ev": [
+      "Ras Al Khaimah",
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ajman",
+     "ev": [
+      "Ajman",
+      "United Arab Emirates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-041",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة السعودية إيه؟",
+    "en": "What is the capital of Saudi Arabia?"
+   },
+   "a": {
+    "ar": "الرياض",
+    "en": "Riyadh"
+   },
+   "x": [
+    {
+     "ar": "مقديشو",
+     "en": "Mogadishu"
+    },
+    {
+     "ar": "طرابلس",
+     "en": "Tripoli"
+    },
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saudi Arabia",
+     "ev": [
+      "Riyadh",
+      "saudi",
+      "arabia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-042",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة الإمارات إيه؟",
+    "en": "What is the capital of the UAE?"
+   },
+   "a": {
+    "ar": "أبوظبي",
+    "en": "Abu Dhabi"
+   },
+   "x": [
+    {
+     "ar": "بغداد",
+     "en": "Baghdad"
+    },
+    {
+     "ar": "نواكشوط",
+     "en": "Nouakchott"
+    },
+    {
+     "ar": "مقديشو",
+     "en": "Mogadishu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "United Arab Emirates",
+     "ev": [
+      "Abu Dhabi",
+      "uae",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-044",
+   "cat": "a-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة العراق إيه؟",
+    "en": "What is the capital of Iraq?"
+   },
+   "a": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Amman"
+    },
+    {
+     "ar": "الرباط",
+     "en": "Rabat"
+    },
+    {
+     "ar": "صنعاء",
+     "en": "Sanaa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iraq",
+     "ev": [
+      "Baghdad",
+      "iraq",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-047",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة البحرين إيه؟",
+    "en": "What is the capital of Bahrain?"
+   },
+   "a": {
+    "ar": "المنامة",
+    "en": "Manama"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Amman"
+    },
+    {
+     "ar": "الرباط",
+     "en": "Rabat"
+    },
+    {
+     "ar": "صنعاء",
+     "en": "Sanaa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bahrain",
+     "ev": [
+      "Manama",
+      "bahrain",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-048",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة ليبيا إيه؟",
+    "en": "What is the capital of Libya?"
+   },
+   "a": {
+    "ar": "طرابلس",
+    "en": "Tripoli"
+   },
+   "x": [
+    {
+     "ar": "دمشق",
+     "en": "Damascus"
+    },
+    {
+     "ar": "بيروت",
+     "en": "Beirut"
+    },
+    {
+     "ar": "أبوظبي",
+     "en": "Abu Dhabi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Libya",
+     "ev": [
+      "Tripoli",
+      "libya",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-049",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة السودان إيه؟",
+    "en": "What is the capital of Sudan?"
+   },
+   "a": {
+    "ar": "الخرطوم",
+    "en": "Khartoum"
+   },
+   "x": [
+    {
+     "ar": "طرابلس",
+     "en": "Tripoli"
+    },
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    },
+    {
+     "ar": "نواكشوط",
+     "en": "Nouakchott"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sudan",
+     "ev": [
+      "Khartoum",
+      "sudan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-050",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة الصومال إيه؟",
+    "en": "What is the capital of Somalia?"
+   },
+   "a": {
+    "ar": "مقديشو",
+    "en": "Mogadishu"
+   },
+   "x": [
+    {
+     "ar": "جيبوتي",
+     "en": "Djibouti City"
+    },
+    {
+     "ar": "دمشق",
+     "en": "Damascus"
+    },
+    {
+     "ar": "أبوظبي",
+     "en": "Abu Dhabi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Somalia",
+     "ev": [
+      "Mogadishu",
+      "somaliland",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-051",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة موريتانيا إيه؟",
+    "en": "What is the capital of Mauritania?"
+   },
+   "a": {
+    "ar": "نواكشوط",
+    "en": "Nouakchott"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Amman"
+    },
+    {
+     "ar": "الرباط",
+     "en": "Rabat"
+    },
+    {
+     "ar": "صنعاء",
+     "en": "Sanaa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mauritania",
+     "ev": [
+      "Nouakchott",
+      "mauritania",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-052",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-capital",
+   "q": {
+    "ar": "عاصمة جزر القمر إيه؟",
+    "en": "What is the capital of the Comoros?"
+   },
+   "a": {
+    "ar": "موروني",
+    "en": "Moroni"
+   },
+   "x": [
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "الخرطوم",
+     "en": "Khartoum"
+    },
+    {
+     "ar": "نواكشوط",
+     "en": "Nouakchott"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Comoros",
+     "ev": [
+      "Moroni",
+      "comoros",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-054",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "في الصومال بيدفعوا بإيه؟",
+    "en": "What currency is used in Somalia?"
+   },
+   "a": {
+    "ar": "شلن",
+    "en": "Somali shilling"
+   },
+   "x": [
+    {
+     "ar": "درهم مغربي",
+     "en": "Moroccan dirham"
+    },
+    {
+     "ar": "درهم إماراتي",
+     "en": "UAE dirham"
+    },
+    {
+     "ar": "دينار جزائري",
+     "en": "Algerian dinar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Somalia",
+     "ev": [
+      "Somali shilling",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-055",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "arab-currency",
+   "q": {
+    "ar": "في جيبوتي بيدفعوا بإيه؟",
+    "en": "What currency is used in Djibouti?"
+   },
+   "a": {
+    "ar": "فرنك",
+    "en": "Djiboutian franc"
+   },
+   "x": [
+    {
+     "ar": "شلن",
+     "en": "Somali shilling"
+    },
+    {
+     "ar": "أوقية",
+     "en": "Ouguiya"
+    },
+    {
+     "ar": "دينار جزائري",
+     "en": "Algerian dinar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Djibouti",
+     "ev": [
+      "Djiboutian franc",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-059",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-in",
+   "q": {
+    "ar": "الواحات الداخلة في أنهي محافظة أو مدينة؟",
+    "en": "Where in Egypt is Dakhla Oasis?"
+   },
+   "a": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "x": [
+    {
+     "ar": "البحيرة",
+     "en": "Beheira"
+    },
+    {
+     "ar": "البحر الأحمر",
+     "en": "The Red Sea coast"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dakhla Oasis",
+     "ev": [
+      "New Valley",
+      "egypt",
+      "dakhla",
+      "oasis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-061",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-in",
+   "q": {
+    "ar": "بني حسن الأثرية في أنهي محافظة أو مدينة؟",
+    "en": "Where in Egypt is Beni Hasan?"
+   },
+   "a": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "x": [
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    },
+    {
+     "ar": "الأقصر",
+     "en": "Luxor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beni Hasan",
+     "ev": [
+      "Minya",
+      "egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-063",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-in",
+   "q": {
+    "ar": "راس محمد في أنهي محافظة أو مدينة؟",
+    "en": "Where in Egypt is Ras Mohammed?"
+   },
+   "a": {
+    "ar": "جنوب سينا",
+    "en": "South Sinai"
+   },
+   "x": [
+    {
+     "ar": "الفيوم",
+     "en": "Faiyum"
+    },
+    {
+     "ar": "البحر الأحمر",
+     "en": "The Red Sea coast"
+    },
+    {
+     "ar": "أسوان",
+     "en": "Aswan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ras Muhammad National Park",
+     "ev": [
+      "South Sinai",
+      "egyptian",
+      "ras"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-068",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-in",
+   "q": {
+    "ar": "مرسى علم في أنهي محافظة أو مدينة؟",
+    "en": "Where in Egypt is Marsa Alam?"
+   },
+   "a": {
+    "ar": "البحر الأحمر",
+    "en": "The Red Sea coast"
+   },
+   "x": [
+    {
+     "ar": "الإسماعيلية",
+     "en": "Ismailia"
+    },
+    {
+     "ar": "البحيرة",
+     "en": "Beheira"
+    },
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marsa Alam",
+     "ev": [
+      "Red Sea",
+      "egypt",
+      "marsa",
+      "alam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-069",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-in",
+   "q": {
+    "ar": "صان الحجر (تانيس) في أنهي محافظة أو مدينة؟",
+    "en": "Where in Egypt is Tanis?"
+   },
+   "a": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "x": [
+    {
+     "ar": "مطروح",
+     "en": "Matrouh"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "إدفو",
+     "en": "Edfu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tanis",
+     "ev": [
+      "Sharqia",
+      "egypt",
+      "tanis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-074",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "مدينة تدمر الأثرية في سوريا.",
+    "en": "Palmyra is in Syria."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palmyra",
+     "ev": [
+      "Syria",
+      "palmyra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-077",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "مدينة شفشاون الزرقا في أنهي بلد عربي؟",
+    "en": "Which Arab country is Chefchaouen in?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "البحرين",
+     "en": "Bahrain"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chefchaouen",
+     "ev": [
+      "Morocco",
+      "arabic",
+      "chefchaouen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-078",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "مسرح الجم في الجزائر.",
+    "en": "The amphitheatre of El Jem is in Algeria."
+   },
+   "a": false,
+   "note": {
+    "ar": "مسرح الجم في تونس.",
+    "en": "The amphitheatre of El Jem is in Tunisia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amphitheatre of El Jem",
+     "ev": [
+      "Tunisia",
+      "jem",
+      "amphitheater"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-080",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "صخرة الروشة في أنهي بلد عربي؟",
+    "en": "Which Arab country is the Raouché rocks in?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "موريتانيا",
+     "en": "Mauritania"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Raouché",
+     "ev": [
+      "Lebanon",
+      "raouche"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-081",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "قلعة الحصن في أنهي بلد عربي؟",
+    "en": "Which Arab country is Krak des Chevaliers in?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Krak des Chevaliers",
+     "ev": [
+      "Syria",
+      "arab",
+      "krak",
+      "chevaliers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-082",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "جبل طوبقال في المغرب.",
+    "en": "Mount Toubkal is in Morocco."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toubkal",
+     "ev": [
+      "Morocco",
+      "mountains",
+      "toubkal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-084",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "جزيرة فيلكا في أنهي بلد عربي؟",
+    "en": "Which Arab country is Failaka Island in?"
+   },
+   "a": {
+    "ar": "الكويت",
+    "en": "Kuwait"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Failaka Island",
+     "ev": [
+      "Kuwait",
+      "arabic",
+      "failaka",
+      "island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-085",
+   "cat": "a-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "مدينة أريحا في أنهي بلد عربي؟",
+    "en": "Which Arab country is Jericho in?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "البحرين",
+     "en": "Bahrain"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "موريتانيا",
+     "en": "Mauritania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jericho",
+     "ev": [
+      "Palestine",
+      "arabic",
+      "jericho"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-086",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "وادي مزاب في فلسطين.",
+    "en": "The M'zab Valley is in Palestine."
+   },
+   "a": false,
+   "note": {
+    "ar": "وادي مزاب في الجزائر.",
+    "en": "The M'zab Valley is in Algeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "M'zab",
+     "ev": [
+      "Algeria",
+      "valley",
+      "zab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-087",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "طاسيلي ناجر في أنهي بلد عربي؟",
+    "en": "Which Arab country is Tassili n'Ajjer in?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tassili n'Ajjer",
+     "ev": [
+      "Algeria",
+      "tassili",
+      "ajjer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-088",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "عين الصحرا (قلب الريشات) في أنهي بلد عربي؟",
+    "en": "Which Arab country is the Richat Structure in?"
+   },
+   "a": {
+    "ar": "موريتانيا",
+    "en": "Mauritania"
+   },
+   "x": [
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Richat Structure",
+     "ev": [
+      "Mauritania",
+      "richat",
+      "structure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-090",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "رأس الجنز بتاع السلاحف في عمان.",
+    "en": "Ras al-Jinz is in Oman."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ras al-Jinz",
+     "ev": [
+      "Oman",
+      "ras",
+      "jinz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-091",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "قلعة الزبارة في أنهي بلد عربي؟",
+    "en": "Which Arab country is Zubarah in?"
+   },
+   "a": {
+    "ar": "قطر",
+    "en": "Qatar"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zubarah",
+     "ev": [
+      "Qatar",
+      "arabic",
+      "zubarah"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-geo-5-092",
+   "cat": "a-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "landmark-arab",
+   "q": {
+    "ar": "شجرة الحياة في أنهي بلد عربي؟",
+    "en": "Which Arab country is the Tree of Life in?"
+   },
+   "a": {
+    "ar": "البحرين",
+    "en": "Bahrain"
+   },
+   "x": [
+    {
+     "ar": "ليبيا",
+     "en": "Libya"
+    },
+    {
+     "ar": "قطر",
+     "en": "Qatar"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tree of Life (Bahrain)",
+     "ev": [
+      "Bahrain",
+      "arabian",
+      "tree",
+      "life"
+     ]
+    }
+   ]
+  }
+ ]
+}

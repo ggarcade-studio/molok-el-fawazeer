@@ -1,0 +1,4250 @@
+{
+ "pack": "w-games-6",
+ "questions": [
+  {
+   "id": "w-games-6-001",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار WWW معناه إيه؟",
+    "en": "What does WWW stand for?"
+   },
+   "a": {
+    "ar": "World Wide Web",
+    "en": "World Wide Web"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "World Wide Web",
+     "ev": [
+      "World Wide Web",
+      "www",
+      "standard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-004",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف GTA اختصار لإيه؟",
+    "en": "GTA is short for what?"
+   },
+   "a": {
+    "ar": "Grand Theft Auto",
+    "en": "Grand Theft Auto"
+   },
+   "x": [
+    {
+     "ar": "First-Person Shooter",
+     "en": "First-Person Shooter"
+    },
+    {
+     "ar": "Massively Multiplayer Online",
+     "en": "Massively Multiplayer Online"
+    },
+    {
+     "ar": "Non-Player Character",
+     "en": "Non-Player Character"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grand Theft Auto",
+     "ev": [
+      "Grand Theft Auto",
+      "gta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-005",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار VR معناه إيه؟",
+    "en": "What does VR stand for?"
+   },
+   "a": {
+    "ar": "Virtual Reality",
+    "en": "Virtual Reality"
+   },
+   "x": [
+    {
+     "ar": "HyperText Markup Language",
+     "en": "HyperText Markup Language"
+    },
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Virtual reality",
+     "ev": [
+      "Virtual Reality",
+      "standard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-006",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف PDF اختصار لإيه؟",
+    "en": "PDF is short for what?"
+   },
+   "a": {
+    "ar": "Portable Document Format",
+    "en": "Portable Document Format"
+   },
+   "x": [
+    {
+     "ar": "Virtual Reality",
+     "en": "Virtual Reality"
+    },
+    {
+     "ar": "HyperText Markup Language",
+     "en": "HyperText Markup Language"
+    },
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PDF",
+     "ev": [
+      "Portable Document Format",
+      "pdf",
+      "short"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-007",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار RAM معناه إيه؟",
+    "en": "What does RAM stand for?"
+   },
+   "a": {
+    "ar": "Random-Access Memory",
+    "en": "Random-Access Memory"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Random-access memory",
+     "ev": [
+      "RAM",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-008",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف CPU اختصار لإيه؟",
+    "en": "CPU is short for what?"
+   },
+   "a": {
+    "ar": "Central Processing Unit",
+    "en": "Central Processing Unit"
+   },
+   "x": [
+    {
+     "ar": "Virtual Reality",
+     "en": "Virtual Reality"
+    },
+    {
+     "ar": "HyperText Markup Language",
+     "en": "HyperText Markup Language"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Central processing unit",
+     "ev": [
+      "CPU",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-009",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار SMS معناه إيه؟",
+    "en": "What does SMS stand for?"
+   },
+   "a": {
+    "ar": "Short Message Service",
+    "en": "Short Message Service"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SMS",
+     "ev": [
+      "Short Message Service",
+      "sms",
+      "standardized"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-010",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف VPN اختصار لإيه؟",
+    "en": "VPN is short for what?"
+   },
+   "a": {
+    "ar": "Virtual Private Network",
+    "en": "Virtual Private Network"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Virtual private network",
+     "ev": [
+      "VPN",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-011",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار ATM معناه إيه؟",
+    "en": "What does ATM stand for?"
+   },
+   "a": {
+    "ar": "Automated Teller Machine",
+    "en": "Automated Teller Machine"
+   },
+   "x": [
+    {
+     "ar": "Quick Response",
+     "en": "Quick Response"
+    },
+    {
+     "ar": "Light-Emitting Diode",
+     "en": "Light-Emitting Diode"
+    },
+    {
+     "ar": "Personal Identification Number",
+     "en": "Personal Identification Number"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Automated teller machine",
+     "ev": [
+      "ATM",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-012",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف LED اختصار لإيه؟",
+    "en": "LED is short for what?"
+   },
+   "a": {
+    "ar": "Light-Emitting Diode",
+    "en": "Light-Emitting Diode"
+   },
+   "x": [
+    {
+     "ar": "Quick Response",
+     "en": "Quick Response"
+    },
+    {
+     "ar": "Automated Teller Machine",
+     "en": "Automated Teller Machine"
+    },
+    {
+     "ar": "Personal Identification Number",
+     "en": "Personal Identification Number"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Light-emitting diode",
+     "ev": [
+      "LED",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-013",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار NPC معناه إيه؟",
+    "en": "What does NPC stand for?"
+   },
+   "a": {
+    "ar": "Non-Player Character",
+    "en": "Non-Player Character"
+   },
+   "x": [
+    {
+     "ar": "First-Person Shooter",
+     "en": "First-Person Shooter"
+    },
+    {
+     "ar": "Grand Theft Auto",
+     "en": "Grand Theft Auto"
+    },
+    {
+     "ar": "Massively Multiplayer Online",
+     "en": "Massively Multiplayer Online"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Non-player character",
+     "ev": [
+      "Non-Player Character",
+      "npc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-014",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف RPG اختصار لإيه؟",
+    "en": "RPG is short for what?"
+   },
+   "a": {
+    "ar": "Role-Playing Game",
+    "en": "Role-Playing Game"
+   },
+   "x": [
+    {
+     "ar": "First-Person Shooter",
+     "en": "First-Person Shooter"
+    },
+    {
+     "ar": "Grand Theft Auto",
+     "en": "Grand Theft Auto"
+    },
+    {
+     "ar": "Massively Multiplayer Online",
+     "en": "Massively Multiplayer Online"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Role-playing video game",
+     "ev": [
+      "Role-Playing Game",
+      "rpg",
+      "short"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-015",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار QR (في QR code) معناه إيه؟",
+    "en": "What does QR (in \"QR code\") stand for?"
+   },
+   "a": {
+    "ar": "Quick Response",
+    "en": "Quick Response"
+   },
+   "x": [
+    {
+     "ar": "Automated Teller Machine",
+     "en": "Automated Teller Machine"
+    },
+    {
+     "ar": "Light-Emitting Diode",
+     "en": "Light-Emitting Diode"
+    },
+    {
+     "ar": "Personal Identification Number",
+     "en": "Personal Identification Number"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "QR code",
+     "ev": [
+      "Quick Response",
+      "code"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-016",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف PIN اختصار لإيه؟",
+    "en": "PIN is short for what?"
+   },
+   "a": {
+    "ar": "Personal Identification Number",
+    "en": "Personal Identification Number"
+   },
+   "x": [
+    {
+     "ar": "Quick Response",
+     "en": "Quick Response"
+    },
+    {
+     "ar": "Automated Teller Machine",
+     "en": "Automated Teller Machine"
+    },
+    {
+     "ar": "Light-Emitting Diode",
+     "en": "Light-Emitting Diode"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Personal identification number",
+     "ev": [
+      "Personal Identification Number",
+      "pin",
+      "short"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-017",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار GPU معناه إيه؟",
+    "en": "What does GPU stand for?"
+   },
+   "a": {
+    "ar": "Graphics Processing Unit",
+    "en": "Graphics Processing Unit"
+   },
+   "x": [
+    {
+     "ar": "Virtual Reality",
+     "en": "Virtual Reality"
+    },
+    {
+     "ar": "HyperText Markup Language",
+     "en": "HyperText Markup Language"
+    },
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Graphics processing unit",
+     "ev": [
+      "GPU",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-018",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف GIF اختصار لإيه؟",
+    "en": "GIF is short for what?"
+   },
+   "a": {
+    "ar": "Graphics Interchange Format",
+    "en": "Graphics Interchange Format"
+   },
+   "x": [
+    {
+     "ar": "HyperText Markup Language",
+     "en": "HyperText Markup Language"
+    },
+    {
+     "ar": "Virtual Reality",
+     "en": "Virtual Reality"
+    },
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "GIF",
+     "ev": [
+      "Graphics Interchange Format",
+      "gif"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-019",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار URL معناه إيه؟",
+    "en": "What does URL stand for?"
+   },
+   "a": {
+    "ar": "Uniform Resource Locator",
+    "en": "Uniform Resource Locator"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "URL",
+     "ev": [
+      "Uniform Resource Locator",
+      "url",
+      "standard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-020",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف HTML اختصار لإيه؟",
+    "en": "HTML is short for what?"
+   },
+   "a": {
+    "ar": "HyperText Markup Language",
+    "en": "HyperText Markup Language"
+   },
+   "x": [
+    {
+     "ar": "Central Processing Unit",
+     "en": "Central Processing Unit"
+    },
+    {
+     "ar": "Graphics Interchange Format",
+     "en": "Graphics Interchange Format"
+    },
+    {
+     "ar": "Global Positioning System",
+     "en": "Global Positioning System"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "HTML",
+     "ev": [
+      "HyperText Markup Language",
+      "html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-021",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "اختصار SIM معناه إيه؟",
+    "en": "What does SIM stand for?"
+   },
+   "a": {
+    "ar": "Subscriber Identity Module",
+    "en": "Subscriber Identity Module"
+   },
+   "x": [
+    {
+     "ar": "Automated Teller Machine",
+     "en": "Automated Teller Machine"
+    },
+    {
+     "ar": "Light-Emitting Diode",
+     "en": "Light-Emitting Diode"
+    },
+    {
+     "ar": "Personal Identification Number",
+     "en": "Personal Identification Number"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SIM card",
+     "ev": [
+      "Subscriber Identity Module",
+      "sim",
+      "standard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-022",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "stands-for",
+   "q": {
+    "ar": "الحروف MMO اختصار لإيه؟",
+    "en": "MMO is short for what?"
+   },
+   "a": {
+    "ar": "Massively Multiplayer Online",
+    "en": "Massively Multiplayer Online"
+   },
+   "x": [
+    {
+     "ar": "First-Person Shooter",
+     "en": "First-Person Shooter"
+    },
+    {
+     "ar": "Grand Theft Auto",
+     "en": "Grand Theft Auto"
+    },
+    {
+     "ar": "Non-Player Character",
+     "en": "Non-Player Character"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Massively multiplayer online game",
+     "ev": [
+      "MMO",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-024",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "أبل ورا تأسيسها مين؟",
+    "en": "Which founder is behind Apple?"
+   },
+   "a": {
+    "ar": "ستيف جوبز",
+    "en": "Steve Jobs"
+   },
+   "x": [
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    },
+    {
+     "ar": "دانيال إيك",
+     "en": "Daniel Ek"
+    },
+    {
+     "ar": "جاك ما",
+     "en": "Jack Ma"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apple Inc.",
+     "ev": [
+      "Steve Jobs",
+      "apple",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-026",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "أمازون ورا تأسيسها مين؟",
+    "en": "Which founder is behind Amazon?"
+   },
+   "a": {
+    "ar": "جيف بيزوس",
+    "en": "Jeff Bezos"
+   },
+   "x": [
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    },
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "كيفن سيستروم",
+     "en": "Kevin Systrom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amazon (company)",
+     "ev": [
+      "Jeff Bezos",
+      "amazon",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-028",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "جوجل ورا تأسيسها مين؟",
+    "en": "Which founder is behind Google?"
+   },
+   "a": {
+    "ar": "سيرجي برين",
+    "en": "Sergey Brin"
+   },
+   "x": [
+    {
+     "ar": "سام ألتمان",
+     "en": "Sam Altman"
+    },
+    {
+     "ar": "جاك دورسي",
+     "en": "Jack Dorsey"
+    },
+    {
+     "ar": "ستيف تشين",
+     "en": "Steve Chen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Google",
+     "ev": [
+      "Sergey Brin",
+      "googleplex",
+      "founders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-029",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس تويتر؟",
+    "en": "Who founded or co-founded Twitter?"
+   },
+   "a": {
+    "ar": "جاك دورسي",
+    "en": "Jack Dorsey"
+   },
+   "x": [
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    },
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "كيفن سيستروم",
+     "en": "Kevin Systrom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twitter",
+     "ev": [
+      "Jack Dorsey",
+      "twitter",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-030",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "تليجرام ورا تأسيسها مين؟",
+    "en": "Which founder is behind Telegram?"
+   },
+   "a": {
+    "ar": "بافيل دوروف",
+    "en": "Pavel Durov"
+   },
+   "x": [
+    {
+     "ar": "تشانج يي مينج",
+     "en": "Zhang Yiming"
+    },
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "كيفن سيستروم",
+     "en": "Kevin Systrom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Telegram (software)",
+     "ev": [
+      "Pavel Durov",
+      "telegram",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-031",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس علي بابا؟",
+    "en": "Who founded or co-founded Alibaba?"
+   },
+   "a": {
+    "ar": "جاك ما",
+    "en": "Jack Ma"
+   },
+   "x": [
+    {
+     "ar": "تشانج يي مينج",
+     "en": "Zhang Yiming"
+    },
+    {
+     "ar": "ريد هاستنجز",
+     "en": "Reed Hastings"
+    },
+    {
+     "ar": "سام ألتمان",
+     "en": "Sam Altman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alibaba Group",
+     "ev": [
+      "Jack Ma",
+      "alibaba",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-033",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس سناب شات؟",
+    "en": "Who founded or co-founded Snapchat?"
+   },
+   "a": {
+    "ar": "إيفان شبيجل",
+    "en": "Evan Spiegel"
+   },
+   "x": [
+    {
+     "ar": "جيب نيويل",
+     "en": "Gabe Newell"
+    },
+    {
+     "ar": "لويس فون آن",
+     "en": "Luis von Ahn"
+    },
+    {
+     "ar": "ريد هاستنجز",
+     "en": "Reed Hastings"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snapchat",
+     "ev": [
+      "Evan Spiegel",
+      "snapchat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-034",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "إنستجرام ورا تأسيسها مين؟",
+    "en": "Which founder is behind Instagram?"
+   },
+   "a": {
+    "ar": "كيفن سيستروم",
+    "en": "Kevin Systrom"
+   },
+   "x": [
+    {
+     "ar": "تشانج يي مينج",
+     "en": "Zhang Yiming"
+    },
+    {
+     "ar": "دانيال إيك",
+     "en": "Daniel Ek"
+    },
+    {
+     "ar": "جاك ما",
+     "en": "Jack Ma"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Instagram",
+     "ev": [
+      "Kevin Systrom",
+      "instagram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-035",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس واتساب؟",
+    "en": "Who founded or co-founded WhatsApp?"
+   },
+   "a": {
+    "ar": "جان كوم",
+    "en": "Jan Koum"
+   },
+   "x": [
+    {
+     "ar": "ريد هاستنجز",
+     "en": "Reed Hastings"
+    },
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "سام ألتمان",
+     "en": "Sam Altman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WhatsApp",
+     "ev": [
+      "Jan Koum",
+      "whatsapp",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-036",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "سبوتيفاي ورا تأسيسها مين؟",
+    "en": "Which founder is behind Spotify?"
+   },
+   "a": {
+    "ar": "دانيال إيك",
+    "en": "Daniel Ek"
+   },
+   "x": [
+    {
+     "ar": "جاك دورسي",
+     "en": "Jack Dorsey"
+    },
+    {
+     "ar": "جيب نيويل",
+     "en": "Gabe Newell"
+    },
+    {
+     "ar": "سيرجي برين",
+     "en": "Sergey Brin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spotify",
+     "ev": [
+      "Daniel Ek",
+      "spotify",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-037",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس نتفليكس؟",
+    "en": "Who founded or co-founded Netflix?"
+   },
+   "a": {
+    "ar": "ريد هاستنجز",
+    "en": "Reed Hastings"
+   },
+   "x": [
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "سام ألتمان",
+     "en": "Sam Altman"
+    },
+    {
+     "ar": "جاك دورسي",
+     "en": "Jack Dorsey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Netflix, Inc.",
+     "ev": [
+      "Reed Hastings",
+      "netflix",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-038",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "أوبن إيه آي ورا تأسيسها مين؟",
+    "en": "Which founder is behind OpenAI?"
+   },
+   "a": {
+    "ar": "سام ألتمان",
+    "en": "Sam Altman"
+   },
+   "x": [
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    },
+    {
+     "ar": "جيف بيزوس",
+     "en": "Jeff Bezos"
+    },
+    {
+     "ar": "بافيل دوروف",
+     "en": "Pavel Durov"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "OpenAI",
+     "ev": [
+      "Sam Altman",
+      "openai",
+      "founders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-039",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس إنفيديا؟",
+    "en": "Who founded or co-founded Nvidia?"
+   },
+   "a": {
+    "ar": "جينسن هوانج",
+    "en": "Jensen Huang"
+   },
+   "x": [
+    {
+     "ar": "جيب نيويل",
+     "en": "Gabe Newell"
+    },
+    {
+     "ar": "لويس فون آن",
+     "en": "Luis von Ahn"
+    },
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nvidia",
+     "ev": [
+      "Jensen Huang",
+      "nvidia",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-040",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "يوتيوب ورا تأسيسها مين؟",
+    "en": "Which founder is behind YouTube?"
+   },
+   "a": {
+    "ar": "ستيف تشين",
+    "en": "Steve Chen"
+   },
+   "x": [
+    {
+     "ar": "دانيال إيك",
+     "en": "Daniel Ek"
+    },
+    {
+     "ar": "جاك ما",
+     "en": "Jack Ma"
+    },
+    {
+     "ar": "ترافيس كالانيك",
+     "en": "Travis Kalanick"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "Steve Chen",
+      "youtube",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-041",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس أوبر؟",
+    "en": "Who founded or co-founded Uber?"
+   },
+   "a": {
+    "ar": "ترافيس كالانيك",
+    "en": "Travis Kalanick"
+   },
+   "x": [
+    {
+     "ar": "دانيال إيك",
+     "en": "Daniel Ek"
+    },
+    {
+     "ar": "جاك ما",
+     "en": "Jack Ma"
+    },
+    {
+     "ar": "تشانج يي مينج",
+     "en": "Zhang Yiming"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uber",
+     "ev": [
+      "Travis Kalanick",
+      "uber",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-042",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "فالف (صاحبة ستيم) ورا تأسيسها مين؟",
+    "en": "Which founder is behind Valve (which runs Steam)?"
+   },
+   "a": {
+    "ar": "جيب نيويل",
+    "en": "Gabe Newell"
+   },
+   "x": [
+    {
+     "ar": "لويس فون آن",
+     "en": "Luis von Ahn"
+    },
+    {
+     "ar": "سيرجي برين",
+     "en": "Sergey Brin"
+    },
+    {
+     "ar": "ستيف تشين",
+     "en": "Steve Chen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valve Corporation",
+     "ev": [
+      "Gabe Newell",
+      "valve",
+      "steam",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-043",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس ديل؟",
+    "en": "Who founded or co-founded Dell?"
+   },
+   "a": {
+    "ar": "مايكل ديل",
+    "en": "Michael Dell"
+   },
+   "x": [
+    {
+     "ar": "إيفان شبيجل",
+     "en": "Evan Spiegel"
+    },
+    {
+     "ar": "جيف بيزوس",
+     "en": "Jeff Bezos"
+    },
+    {
+     "ar": "بافيل دوروف",
+     "en": "Pavel Durov"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dell",
+     "ev": [
+      "Michael Dell",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-044",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "بايت دانس (صاحبة تيك توك) ورا تأسيسها مين؟",
+    "en": "Which founder is behind ByteDance (owner of TikTok)?"
+   },
+   "a": {
+    "ar": "تشانج يي مينج",
+    "en": "Zhang Yiming"
+   },
+   "x": [
+    {
+     "ar": "سام ألتمان",
+     "en": "Sam Altman"
+    },
+    {
+     "ar": "جاك دورسي",
+     "en": "Jack Dorsey"
+    },
+    {
+     "ar": "جيب نيويل",
+     "en": "Gabe Newell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ByteDance",
+     "ev": [
+      "Zhang Yiming",
+      "bytedance",
+      "tiktok",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-045",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "tech-founder",
+   "q": {
+    "ar": "مين اللي أسس أو شارك في تأسيس دوولينجو؟",
+    "en": "Who founded or co-founded Duolingo?"
+   },
+   "a": {
+    "ar": "لويس فون آن",
+    "en": "Luis von Ahn"
+   },
+   "x": [
+    {
+     "ar": "جيب نيويل",
+     "en": "Gabe Newell"
+    },
+    {
+     "ar": "سيرجي برين",
+     "en": "Sergey Brin"
+    },
+    {
+     "ar": "ستيف تشين",
+     "en": "Steve Chen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Duolingo",
+     "ev": [
+      "Luis von Ahn",
+      "duolingo",
+      "founder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-046",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "باك مان",
+     "en": "Pac-Man",
+     "v": "1980"
+    },
+    {
+     "ar": "كومودور 64",
+     "en": "the Commodore 64",
+     "v": "1982"
+    },
+    {
+     "ar": "نوكيا 3310",
+     "en": "the Nokia 3310",
+     "v": "2000"
+    },
+    {
+     "ar": "آيباد",
+     "en": "the iPad",
+     "v": "2010"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pac-Man",
+     "ev": [
+      "1980",
+      "pac",
+      "man"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Commodore 64",
+     "ev": [
+      "1982",
+      "commodore"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nokia 3310",
+     "ev": [
+      "2000",
+      "nokia",
+      "3310"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "IPad (1st generation)",
+     "ev": [
+      "2010",
+      "ipad",
+      "1stgen",
+      "generation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-047",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "جيم بوي",
+     "en": "the Game Boy",
+     "v": "1989"
+    },
+    {
+     "ar": "التاماجوتشي",
+     "en": "the Tamagotchi",
+     "v": "1996"
+    },
+    {
+     "ar": "ويكيبيديا",
+     "en": "Wikipedia",
+     "v": "2001"
+    },
+    {
+     "ar": "نينتندو وي",
+     "en": "the Wii",
+     "v": "2006"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Game Boy",
+     "ev": [
+      "1989",
+      "boy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tamagotchi",
+     "ev": [
+      "1996",
+      "tamagotchi"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wikipedia",
+     "ev": [
+      "2001",
+      "wikipedia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wii",
+     "ev": [
+      "2006",
+      "wii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-048",
+   "cat": "w-games",
+   "d": 1,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول آيفون",
+     "en": "the first iPhone",
+     "v": "2007"
+    },
+    {
+     "ar": "إنستجرام",
+     "en": "Instagram",
+     "v": "2010"
+    },
+    {
+     "ar": "كاندي كراش",
+     "en": "Candy Crush Saga",
+     "v": "2012"
+    },
+    {
+     "ar": "ببجي",
+     "en": "PUBG",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IPhone (1st generation)",
+     "ev": [
+      "2007",
+      "iphone",
+      "1st",
+      "generation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Instagram",
+     "ev": [
+      "2010",
+      "instagram"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Candy Crush Saga",
+     "ev": [
+      "2012",
+      "candy",
+      "crush",
+      "saga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PUBG: Battlegrounds",
+     "ev": [
+      "2017",
+      "pubg",
+      "battlegrounds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-049",
+   "cat": "w-games",
+   "d": 1,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "بونج",
+     "en": "Pong",
+     "v": "1972"
+    },
+    {
+     "ar": "يوتيوب",
+     "en": "YouTube",
+     "v": "2005"
+    },
+    {
+     "ar": "ماينكرافت",
+     "en": "Minecraft",
+     "v": "2011"
+    },
+    {
+     "ar": "بوكيمون جو",
+     "en": "Pokémon Go",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pong",
+     "ev": [
+      "1972",
+      "pong"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "2005",
+      "youtube"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Minecraft",
+     "ev": [
+      "2011",
+      "minecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pokémon Go",
+     "ev": [
+      "2016",
+      "pokemon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-050",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول إكس بوكس",
+     "en": "the first Xbox",
+     "v": "2001"
+    },
+    {
+     "ar": "جيميل",
+     "en": "Gmail",
+     "v": "2004"
+    },
+    {
+     "ar": "بلاي ستيشن 3",
+     "en": "the PlayStation 3",
+     "v": "2006"
+    },
+    {
+     "ar": "فورتنايت",
+     "en": "Fortnite",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Xbox (console)",
+     "ev": [
+      "2001",
+      "xbox",
+      "consoles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gmail",
+     "ev": [
+      "2004",
+      "gmail"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PlayStation 3",
+     "ev": [
+      "2006",
+      "playstation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fortnite",
+     "ev": [
+      "2017",
+      "fortnight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-051",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تتريس",
+     "en": "Tetris",
+     "v": "1985"
+    },
+    {
+     "ar": "ويندوز 95",
+     "en": "Windows 95",
+     "v": "1995"
+    },
+    {
+     "ar": "فيسبوك",
+     "en": "Facebook",
+     "v": "2004"
+    },
+    {
+     "ar": "أنجري بيردز",
+     "en": "Angry Birds",
+     "v": "2009"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tetris",
+     "ev": [
+      "1985",
+      "tetris"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Windows 95",
+     "ev": [
+      "1995",
+      "windows"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Facebook",
+     "ev": [
+      "2004",
+      "facebook"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Angry Birds (video game)",
+     "ev": [
+      "2009",
+      "angry",
+      "birds",
+      "video"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-052",
+   "cat": "w-games",
+   "d": 3,
+   "type": "order",
+   "set": "tech-order",
+   "q": {
+    "ar": "رتبهم من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الووكمان",
+     "en": "the Walkman",
+     "v": "1979"
+    },
+    {
+     "ar": "سونيك",
+     "en": "Sonic the Hedgehog",
+     "v": "1991"
+    },
+    {
+     "ar": "دوم",
+     "en": "Doom",
+     "v": "1993"
+    },
+    {
+     "ar": "هاف لايف",
+     "en": "Half-Life",
+     "v": "1998"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Walkman",
+     "ev": [
+      "1979",
+      "walkman"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sonic the Hedgehog (1991 video game)",
+     "ev": [
+      "1991",
+      "sonic",
+      "hedgehog",
+      "video"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Doom (1993 video game)",
+     "ev": [
+      "1993",
+      "doom"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Half-Life (video game)",
+     "ev": [
+      "1998",
+      "half",
+      "life",
+      "video"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-054",
+   "cat": "w-games",
+   "d": 1,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "إنستجرام ظهر سنة كام؟",
+    "en": "In which year did Instagram first come out?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Instagram",
+     "ev": [
+      "2010",
+      "instagram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-057",
+   "cat": "w-games",
+   "d": 1,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "باك مان ظهر سنة كام؟",
+    "en": "In which year did Pac-Man first come out?"
+   },
+   "a": 1980,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pac-Man",
+     "ev": [
+      "1980",
+      "pac",
+      "man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-058",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "نوكيا 3310 ظهر سنة كام؟",
+    "en": "In which year did the Nokia 3310 first come out?"
+   },
+   "a": 2000,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nokia 3310",
+     "ev": [
+      "2000",
+      "nokia",
+      "3310",
+      "outh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-059",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "أول إكس بوكس ظهر سنة كام؟",
+    "en": "In which year did the first Xbox first come out?"
+   },
+   "a": 2001,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Xbox (console)",
+     "ev": [
+      "2001",
+      "xbox"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-060",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "أنجري بيردز ظهر سنة كام؟",
+    "en": "In which year did Angry Birds first come out?"
+   },
+   "a": 2009,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angry Birds (video game)",
+     "ev": [
+      "2009",
+      "angry",
+      "birds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-061",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "الووكمان ظهر سنة كام؟",
+    "en": "In which year did the Walkman first come out?"
+   },
+   "a": 1979,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Walkman",
+     "ev": [
+      "1979",
+      "walkman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-062",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "set": "tech-order-num",
+   "q": {
+    "ar": "التاماجوتشي ظهر سنة كام؟",
+    "en": "In which year did the Tamagotchi first come out?"
+   },
+   "a": 1996,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tamagotchi",
+     "ev": [
+      "1996",
+      "tamagotchi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-063",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب نينتندو؟",
+    "en": "Which of these is not a Nintendo game?"
+   },
+   "a": {
+    "ar": "رينبو سيكس سيج",
+    "en": "Rainbow Six Siege"
+   },
+   "x": [
+    {
+     "ar": "ماريو كارت",
+     "en": "Mario Kart"
+    },
+    {
+     "ar": "دونكي كونج",
+     "en": "Donkey Kong"
+    },
+    {
+     "ar": "سبلاتون",
+     "en": "Splatoon"
+    }
+   ],
+   "why": {
+    "ar": "رينبو سيكس سيج من ألعاب يوبي سوفت، والباقي من ألعاب نينتندو.",
+    "en": "Rainbow Six Siege is a Ubisoft game; each of the others is a Nintendo game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tom Clancy's Rainbow Six Siege",
+     "ev": [
+      "Tom Clancy's Rainbow Six Siege",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mario Kart",
+     "ev": [
+      "Mario Kart",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Donkey Kong (1981 video game)",
+     "ev": [
+      "Donkey Kong",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Splatoon",
+     "ev": [
+      "Splatoon",
+      "Nintendo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-064",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب نينتندو؟",
+    "en": "Which of these is not a Nintendo game?"
+   },
+   "a": {
+    "ar": "باتلفيلد",
+    "en": "Battlefield"
+   },
+   "x": [
+    {
+     "ar": "وي سبورتس",
+     "en": "Wii Sports"
+    },
+    {
+     "ar": "زيلدا",
+     "en": "The Legend of Zelda"
+    },
+    {
+     "ar": "أنيمال كروسينج",
+     "en": "Animal Crossing"
+    }
+   ],
+   "why": {
+    "ar": "باتلفيلد من ألعاب إي إيه، والباقي من ألعاب نينتندو.",
+    "en": "Battlefield is an EA game; each of the others is a Nintendo game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Battlefield (video game series)",
+     "ev": [
+      "Battlefield",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wii Sports",
+     "ev": [
+      "Wii Sports",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Legend of Zelda",
+     "ev": [
+      "Legend of Zelda",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Animal Crossing",
+     "ev": [
+      "Animal Crossing",
+      "Nintendo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-065",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب نينتندو؟",
+    "en": "Which of these is not a Nintendo game?"
+   },
+   "a": {
+    "ar": "نيد فور سبيد",
+    "en": "Need for Speed"
+   },
+   "x": [
+    {
+     "ar": "دونكي كونج",
+     "en": "Donkey Kong"
+    },
+    {
+     "ar": "وي سبورتس",
+     "en": "Wii Sports"
+    },
+    {
+     "ar": "أنيمال كروسينج",
+     "en": "Animal Crossing"
+    }
+   ],
+   "why": {
+    "ar": "نيد فور سبيد من ألعاب إي إيه، والباقي من ألعاب نينتندو.",
+    "en": "Need for Speed is an EA game; each of the others is a Nintendo game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Need for Speed",
+     "ev": [
+      "Need for Speed",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Donkey Kong (1981 video game)",
+     "ev": [
+      "Donkey Kong",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wii Sports",
+     "ev": [
+      "Wii Sports",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Animal Crossing",
+     "ev": [
+      "Animal Crossing",
+      "Nintendo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-066",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب نينتندو؟",
+    "en": "Which of these is not a Nintendo game?"
+   },
+   "a": {
+    "ar": "جران توريزمو",
+    "en": "Gran Turismo"
+   },
+   "x": [
+    {
+     "ar": "سبلاتون",
+     "en": "Splatoon"
+    },
+    {
+     "ar": "ماريو كارت",
+     "en": "Mario Kart"
+    },
+    {
+     "ar": "زيلدا",
+     "en": "The Legend of Zelda"
+    }
+   ],
+   "why": {
+    "ar": "جران توريزمو من ألعاب سوني، والباقي من ألعاب نينتندو.",
+    "en": "Gran Turismo is a Sony game; each of the others is a Nintendo game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gran Turismo (1997 video game)",
+     "ev": [
+      "Gran Turismo",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Splatoon",
+     "ev": [
+      "Splatoon",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mario Kart",
+     "ev": [
+      "Mario Kart",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Legend of Zelda",
+     "ev": [
+      "Legend of Zelda",
+      "Nintendo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-067",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب سوني؟",
+    "en": "Which of these is not a Sony game?"
+   },
+   "a": {
+    "ar": "ماكس بين 3",
+    "en": "Max Payne 3"
+   },
+   "x": [
+    {
+     "ar": "هورايزون زيرو دون",
+     "en": "Horizon Zero Dawn"
+    },
+    {
+     "ar": "جران توريزمو",
+     "en": "Gran Turismo"
+    },
+    {
+     "ar": "ذا لاست أوف أس",
+     "en": "The Last of Us"
+    }
+   ],
+   "why": {
+    "ar": "ماكس بين 3 من ألعاب روكستار، والباقي من ألعاب سوني.",
+    "en": "Max Payne 3 is a Rockstar game; each of the others is a Sony game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Max Payne 3",
+     "ev": [
+      "Max Payne 3",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Horizon Zero Dawn",
+     "ev": [
+      "Horizon Zero Dawn",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gran Turismo (1997 video game)",
+     "ev": [
+      "Gran Turismo",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Last of Us",
+     "ev": [
+      "Last of Us",
+      "Sony"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-068",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب سوني؟",
+    "en": "Which of these is not a Sony game?"
+   },
+   "a": {
+    "ar": "رايمان",
+    "en": "Rayman"
+   },
+   "x": [
+    {
+     "ar": "راتشيت آند كلانك",
+     "en": "Ratchet & Clank"
+    },
+    {
+     "ar": "جود أوف وور",
+     "en": "God of War"
+    },
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    }
+   ],
+   "why": {
+    "ar": "رايمان من ألعاب يوبي سوفت، والباقي من ألعاب سوني.",
+    "en": "Rayman is a Ubisoft game; each of the others is a Sony game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rayman",
+     "ev": [
+      "Rayman",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ratchet & Clank",
+     "ev": [
+      "Ratchet & Clank",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "God of War (2018 video game)",
+     "ev": [
+      "God of War",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uncharted",
+     "ev": [
+      "Uncharted",
+      "Sony"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-069",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب سوني؟",
+    "en": "Which of these is not a Sony game?"
+   },
+   "a": {
+    "ar": "فار كراي",
+    "en": "Far Cry"
+   },
+   "x": [
+    {
+     "ar": "جود أوف وور",
+     "en": "God of War"
+    },
+    {
+     "ar": "ذا لاست أوف أس",
+     "en": "The Last of Us"
+    },
+    {
+     "ar": "جران توريزمو",
+     "en": "Gran Turismo"
+    }
+   ],
+   "why": {
+    "ar": "فار كراي من ألعاب يوبي سوفت، والباقي من ألعاب سوني.",
+    "en": "Far Cry is a Ubisoft game; each of the others is a Sony game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Far Cry",
+     "ev": [
+      "Far Cry",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "God of War (2018 video game)",
+     "ev": [
+      "God of War",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Last of Us",
+     "ev": [
+      "Last of Us",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gran Turismo (1997 video game)",
+     "ev": [
+      "Gran Turismo",
+      "Sony"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-070",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب سوني؟",
+    "en": "Which of these is not a Sony game?"
+   },
+   "a": {
+    "ar": "جاست دانس",
+    "en": "Just Dance"
+   },
+   "x": [
+    {
+     "ar": "راتشيت آند كلانك",
+     "en": "Ratchet & Clank"
+    },
+    {
+     "ar": "هورايزون زيرو دون",
+     "en": "Horizon Zero Dawn"
+    },
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    }
+   ],
+   "why": {
+    "ar": "جاست دانس من ألعاب يوبي سوفت، والباقي من ألعاب سوني.",
+    "en": "Just Dance is a Ubisoft game; each of the others is a Sony game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Just Dance (video game series)",
+     "ev": [
+      "Just Dance",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ratchet & Clank",
+     "ev": [
+      "Ratchet & Clank",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Horizon Zero Dawn",
+     "ev": [
+      "Horizon Zero Dawn",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uncharted",
+     "ev": [
+      "Uncharted",
+      "Sony"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-071",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب روكستار؟",
+    "en": "Which of these is not a Rockstar game?"
+   },
+   "a": {
+    "ar": "ذا لاست أوف أس",
+    "en": "The Last of Us"
+   },
+   "x": [
+    {
+     "ar": "إل إيه نوار",
+     "en": "L.A. Noire"
+    },
+    {
+     "ar": "ريد ديد ريدمبشن",
+     "en": "Red Dead Redemption"
+    },
+    {
+     "ar": "بولي",
+     "en": "Bully"
+    }
+   ],
+   "why": {
+    "ar": "ذا لاست أوف أس من ألعاب سوني، والباقي من ألعاب روكستار.",
+    "en": "The Last of Us is a Sony game; each of the others is a Rockstar game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Last of Us",
+     "ev": [
+      "Last of Us",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "L.A. Noire",
+     "ev": [
+      "L.A. Noire",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red Dead Redemption",
+     "ev": [
+      "Red Dead Redemption",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bully (video game)",
+     "ev": [
+      "Bully",
+      "Rockstar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-072",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب روكستار؟",
+    "en": "Which of these is not a Rockstar game?"
+   },
+   "a": {
+    "ar": "أنشارتد",
+    "en": "Uncharted"
+   },
+   "x": [
+    {
+     "ar": "ماكس بين 3",
+     "en": "Max Payne 3"
+    },
+    {
+     "ar": "مان هانت",
+     "en": "Manhunt"
+    },
+    {
+     "ar": "جي تي إيه: سان أندرياس",
+     "en": "GTA: San Andreas"
+    }
+   ],
+   "why": {
+    "ar": "أنشارتد من ألعاب سوني، والباقي من ألعاب روكستار.",
+    "en": "Uncharted is a Sony game; each of the others is a Rockstar game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uncharted",
+     "ev": [
+      "Uncharted",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Max Payne 3",
+     "ev": [
+      "Max Payne 3",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manhunt (video game)",
+     "ev": [
+      "Manhunt",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Grand Theft Auto: San Andreas",
+     "ev": [
+      "Grand Theft Auto: San Andreas",
+      "Rockstar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-073",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب روكستار؟",
+    "en": "Which of these is not a Rockstar game?"
+   },
+   "a": {
+    "ar": "أساسنز كريد",
+    "en": "Assassin's Creed"
+   },
+   "x": [
+    {
+     "ar": "جي تي إيه: سان أندرياس",
+     "en": "GTA: San Andreas"
+    },
+    {
+     "ar": "ريد ديد ريدمبشن",
+     "en": "Red Dead Redemption"
+    },
+    {
+     "ar": "بولي",
+     "en": "Bully"
+    }
+   ],
+   "why": {
+    "ar": "أساسنز كريد من ألعاب يوبي سوفت، والباقي من ألعاب روكستار.",
+    "en": "Assassin's Creed is a Ubisoft game; each of the others is a Rockstar game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Assassin's Creed",
+     "ev": [
+      "Assassin's Creed",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Grand Theft Auto: San Andreas",
+     "ev": [
+      "Grand Theft Auto: San Andreas",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red Dead Redemption",
+     "ev": [
+      "Red Dead Redemption",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bully (video game)",
+     "ev": [
+      "Bully",
+      "Rockstar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-074",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب روكستار؟",
+    "en": "Which of these is not a Rockstar game?"
+   },
+   "a": {
+    "ar": "هورايزون زيرو دون",
+    "en": "Horizon Zero Dawn"
+   },
+   "x": [
+    {
+     "ar": "ماكس بين 3",
+     "en": "Max Payne 3"
+    },
+    {
+     "ar": "إل إيه نوار",
+     "en": "L.A. Noire"
+    },
+    {
+     "ar": "مان هانت",
+     "en": "Manhunt"
+    }
+   ],
+   "why": {
+    "ar": "هورايزون زيرو دون من ألعاب سوني، والباقي من ألعاب روكستار.",
+    "en": "Horizon Zero Dawn is a Sony game; each of the others is a Rockstar game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Horizon Zero Dawn",
+     "ev": [
+      "Horizon Zero Dawn",
+      "Sony"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Max Payne 3",
+     "ev": [
+      "Max Payne 3",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "L.A. Noire",
+     "ev": [
+      "L.A. Noire",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Manhunt (video game)",
+     "ev": [
+      "Manhunt",
+      "Rockstar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-075",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب يوبي سوفت؟",
+    "en": "Which of these is not a Ubisoft game?"
+   },
+   "a": {
+    "ar": "إل إيه نوار",
+    "en": "L.A. Noire"
+   },
+   "x": [
+    {
+     "ar": "جاست دانس",
+     "en": "Just Dance"
+    },
+    {
+     "ar": "واتش دوجز",
+     "en": "Watch Dogs"
+    },
+    {
+     "ar": "رينبو سيكس سيج",
+     "en": "Rainbow Six Siege"
+    }
+   ],
+   "why": {
+    "ar": "إل إيه نوار من ألعاب روكستار، والباقي من ألعاب يوبي سوفت.",
+    "en": "L.A. Noire is a Rockstar game; each of the others is a Ubisoft game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "L.A. Noire",
+     "ev": [
+      "L.A. Noire",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Just Dance (video game series)",
+     "ev": [
+      "Just Dance",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Watch Dogs",
+     "ev": [
+      "Watch Dogs",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tom Clancy's Rainbow Six Siege",
+     "ev": [
+      "Tom Clancy's Rainbow Six Siege",
+      "Ubisoft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-076",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب يوبي سوفت؟",
+    "en": "Which of these is not a Ubisoft game?"
+   },
+   "a": {
+    "ar": "ريد ديد ريدمبشن",
+    "en": "Red Dead Redemption"
+   },
+   "x": [
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "فار كراي",
+     "en": "Far Cry"
+    },
+    {
+     "ar": "رايمان",
+     "en": "Rayman"
+    }
+   ],
+   "why": {
+    "ar": "ريد ديد ريدمبشن من ألعاب روكستار، والباقي من ألعاب يوبي سوفت.",
+    "en": "Red Dead Redemption is a Rockstar game; each of the others is a Ubisoft game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Dead Redemption",
+     "ev": [
+      "Red Dead Redemption",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Assassin's Creed",
+     "ev": [
+      "Assassin's Creed",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Far Cry",
+     "ev": [
+      "Far Cry",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rayman",
+     "ev": [
+      "Rayman",
+      "Ubisoft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-077",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب يوبي سوفت؟",
+    "en": "Which of these is not a Ubisoft game?"
+   },
+   "a": {
+    "ar": "زيلدا",
+    "en": "The Legend of Zelda"
+   },
+   "x": [
+    {
+     "ar": "جاست دانس",
+     "en": "Just Dance"
+    },
+    {
+     "ar": "فار كراي",
+     "en": "Far Cry"
+    },
+    {
+     "ar": "واتش دوجز",
+     "en": "Watch Dogs"
+    }
+   ],
+   "why": {
+    "ar": "زيلدا من ألعاب نينتندو، والباقي من ألعاب يوبي سوفت.",
+    "en": "The Legend of Zelda is a Nintendo game; each of the others is a Ubisoft game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Legend of Zelda",
+     "ev": [
+      "Legend of Zelda",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Just Dance (video game series)",
+     "ev": [
+      "Just Dance",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Far Cry",
+     "ev": [
+      "Far Cry",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Watch Dogs",
+     "ev": [
+      "Watch Dogs",
+      "Ubisoft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-078",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب يوبي سوفت؟",
+    "en": "Which of these is not a Ubisoft game?"
+   },
+   "a": {
+    "ar": "أيبكس ليجندز",
+    "en": "Apex Legends"
+   },
+   "x": [
+    {
+     "ar": "رينبو سيكس سيج",
+     "en": "Rainbow Six Siege"
+    },
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "رايمان",
+     "en": "Rayman"
+    }
+   ],
+   "why": {
+    "ar": "أيبكس ليجندز من ألعاب إي إيه، والباقي من ألعاب يوبي سوفت.",
+    "en": "Apex Legends is an EA game; each of the others is a Ubisoft game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apex Legends",
+     "ev": [
+      "Apex Legends",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tom Clancy's Rainbow Six Siege",
+     "ev": [
+      "Tom Clancy's Rainbow Six Siege",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Assassin's Creed",
+     "ev": [
+      "Assassin's Creed",
+      "Ubisoft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rayman",
+     "ev": [
+      "Rayman",
+      "Ubisoft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-079",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب إي إيه؟",
+    "en": "Which of these is not an EA game?"
+   },
+   "a": {
+    "ar": "ماريو كارت",
+    "en": "Mario Kart"
+   },
+   "x": [
+    {
+     "ar": "بلانتس ضد زومبيز",
+     "en": "Plants vs. Zombies"
+    },
+    {
+     "ar": "أيبكس ليجندز",
+     "en": "Apex Legends"
+    },
+    {
+     "ar": "ذا سيمز",
+     "en": "The Sims"
+    }
+   ],
+   "why": {
+    "ar": "ماريو كارت من ألعاب نينتندو، والباقي من ألعاب إي إيه.",
+    "en": "Mario Kart is a Nintendo game; each of the others is an EA game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mario Kart",
+     "ev": [
+      "Mario Kart",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Plants vs. Zombies",
+     "ev": [
+      "Plants vs. Zombies",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apex Legends",
+     "ev": [
+      "Apex Legends",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Sims",
+     "ev": [
+      "Sims",
+      "Electronic Arts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-080",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب إي إيه؟",
+    "en": "Which of these is not an EA game?"
+   },
+   "a": {
+    "ar": "مان هانت",
+    "en": "Manhunt"
+   },
+   "x": [
+    {
+     "ar": "باتلفيلد",
+     "en": "Battlefield"
+    },
+    {
+     "ar": "نيد فور سبيد",
+     "en": "Need for Speed"
+    },
+    {
+     "ar": "فيفا 98",
+     "en": "FIFA 98"
+    }
+   ],
+   "why": {
+    "ar": "مان هانت من ألعاب روكستار، والباقي من ألعاب إي إيه.",
+    "en": "Manhunt is a Rockstar game; each of the others is an EA game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manhunt (video game)",
+     "ev": [
+      "Manhunt",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battlefield (video game series)",
+     "ev": [
+      "Battlefield",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Need for Speed",
+     "ev": [
+      "Need for Speed",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "FIFA: Road to World Cup 98",
+     "ev": [
+      "FIFA: Road to World Cup 98",
+      "Electronic Arts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-081",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب إي إيه؟",
+    "en": "Which of these is not an EA game?"
+   },
+   "a": {
+    "ar": "سبلاتون",
+    "en": "Splatoon"
+   },
+   "x": [
+    {
+     "ar": "ذا سيمز",
+     "en": "The Sims"
+    },
+    {
+     "ar": "نيد فور سبيد",
+     "en": "Need for Speed"
+    },
+    {
+     "ar": "باتلفيلد",
+     "en": "Battlefield"
+    }
+   ],
+   "why": {
+    "ar": "سبلاتون من ألعاب نينتندو، والباقي من ألعاب إي إيه.",
+    "en": "Splatoon is a Nintendo game; each of the others is an EA game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Splatoon",
+     "ev": [
+      "Splatoon",
+      "Nintendo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Sims",
+     "ev": [
+      "Sims",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Need for Speed",
+     "ev": [
+      "Need for Speed",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battlefield (video game series)",
+     "ev": [
+      "Battlefield",
+      "Electronic Arts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-082",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-game",
+   "q": {
+    "ar": "مين فيهم مش من ألعاب إي إيه؟",
+    "en": "Which of these is not an EA game?"
+   },
+   "a": {
+    "ar": "بولي",
+    "en": "Bully"
+   },
+   "x": [
+    {
+     "ar": "أيبكس ليجندز",
+     "en": "Apex Legends"
+    },
+    {
+     "ar": "بلانتس ضد زومبيز",
+     "en": "Plants vs. Zombies"
+    },
+    {
+     "ar": "فيفا 98",
+     "en": "FIFA 98"
+    }
+   ],
+   "why": {
+    "ar": "بولي من ألعاب روكستار، والباقي من ألعاب إي إيه.",
+    "en": "Bully is a Rockstar game; each of the others is an EA game."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bully (video game)",
+     "ev": [
+      "Bully",
+      "Rockstar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apex Legends",
+     "ev": [
+      "Apex Legends",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Plants vs. Zombies",
+     "ev": [
+      "Plants vs. Zombies",
+      "Electronic Arts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "FIFA: Road to World Cup 98",
+     "ev": [
+      "FIFA: Road to World Cup 98",
+      "Electronic Arts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-083",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لويجي من أنهي لعبة؟",
+    "en": "Which game is Luigi from?"
+   },
+   "a": {
+    "ar": "سوبر ماريو",
+    "en": "Super Mario"
+   },
+   "x": [
+    {
+     "ar": "هيتمان",
+     "en": "Hitman"
+    },
+    {
+     "ar": "بورتال",
+     "en": "Portal"
+    },
+    {
+     "ar": "تيكن",
+     "en": "Tekken"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Luigi",
+     "ev": [
+      "Mario",
+      "luigi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-084",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل الأميرة بيتش في أنهي لعبة؟",
+    "en": "In which game would you meet Princess Peach?"
+   },
+   "a": {
+    "ar": "سوبر ماريو",
+    "en": "Super Mario"
+   },
+   "x": [
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "مورتال كومبات",
+     "en": "Mortal Kombat"
+    },
+    {
+     "ar": "ريزدنت إيفل",
+     "en": "Resident Evil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Princess Peach",
+     "ev": [
+      "Super Mario",
+      "princess",
+      "peach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-085",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "لينك من أنهي لعبة؟",
+    "en": "Which game is Link from?"
+   },
+   "a": {
+    "ar": "زيلدا",
+    "en": "The Legend of Zelda"
+   },
+   "x": [
+    {
+     "ar": "جود أوف وور",
+     "en": "God of War"
+    },
+    {
+     "ar": "جي تي إيه",
+     "en": "Grand Theft Auto"
+    },
+    {
+     "ar": "ليج أوف ليجيندز",
+     "en": "League of Legends"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Link (The Legend of Zelda)",
+     "ev": [
+      "The Legend of Zelda",
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-087",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "سب زيرو من أنهي لعبة؟",
+    "en": "Which game is Sub-Zero from?"
+   },
+   "a": {
+    "ar": "مورتال كومبات",
+    "en": "Mortal Kombat"
+   },
+   "x": [
+    {
+     "ar": "هيتمان",
+     "en": "Hitman"
+    },
+    {
+     "ar": "بورتال",
+     "en": "Portal"
+    },
+    {
+     "ar": "تيكن",
+     "en": "Tekken"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sub-Zero (Mortal Kombat)",
+     "ev": [
+      "Mortal Kombat",
+      "sub",
+      "zero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-088",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل ستيف والكريبر في أنهي لعبة؟",
+    "en": "In which game would you meet Steve and the Creeper?"
+   },
+   "a": {
+    "ar": "ماينكرافت",
+    "en": "Minecraft"
+   },
+   "x": [
+    {
+     "ar": "هيلو",
+     "en": "Halo"
+    },
+    {
+     "ar": "ذا لاست أوف أس",
+     "en": "The Last of Us"
+    },
+    {
+     "ar": "تومب رايدر",
+     "en": "Tomb Raider"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Creeper (Minecraft)",
+     "ev": [
+      "Minecraft",
+      "creepers",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-089",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "تيلز من أنهي لعبة؟",
+    "en": "Which game is Tails from?"
+   },
+   "a": {
+    "ar": "سونيك",
+    "en": "Sonic the Hedgehog"
+   },
+   "x": [
+    {
+     "ar": "أمونج أس",
+     "en": "Among Us"
+    },
+    {
+     "ar": "كراش بانديكوت",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "سوبر ماريو",
+     "en": "Super Mario"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tails (Sonic the Hedgehog)",
+     "ev": [
+      "Sonic the Hedgehog",
+      "tails"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-090",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل إيلي وجول في أنهي لعبة؟",
+    "en": "In which game would you meet Ellie and Joel?"
+   },
+   "a": {
+    "ar": "ذا لاست أوف أس",
+    "en": "The Last of Us"
+   },
+   "x": [
+    {
+     "ar": "هيلو",
+     "en": "Halo"
+    },
+    {
+     "ar": "تومب رايدر",
+     "en": "Tomb Raider"
+    },
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ellie (The Last of Us)",
+     "ev": [
+      "The Last of Us",
+      "ellie",
+      "joel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-093",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "ريو وتشون لي من أنهي لعبة؟",
+    "en": "Which game is Ryu and Chun-Li from?"
+   },
+   "a": {
+    "ar": "ستريت فايتر",
+    "en": "Street Fighter"
+   },
+   "x": [
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    },
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    },
+    {
+     "ar": "أندرتيل",
+     "en": "Undertale"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chun-Li",
+     "ev": [
+      "Street Fighter",
+      "ryu",
+      "chun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-094",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل هيهاتشي ميشيما في أنهي لعبة؟",
+    "en": "In which game would you meet Heihachi Mishima?"
+   },
+   "a": {
+    "ar": "تيكن",
+    "en": "Tekken"
+   },
+   "x": [
+    {
+     "ar": "هيلو",
+     "en": "Halo"
+    },
+    {
+     "ar": "ذا لاست أوف أس",
+     "en": "The Last of Us"
+    },
+    {
+     "ar": "تومب رايدر",
+     "en": "Tomb Raider"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heihachi Mishima",
+     "ev": [
+      "Tekken",
+      "heihachi",
+      "mishima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-095",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "ليون كينيدي من أنهي لعبة؟",
+    "en": "Which game is Leon S. Kennedy from?"
+   },
+   "a": {
+    "ar": "ريزدنت إيفل",
+    "en": "Resident Evil"
+   },
+   "x": [
+    {
+     "ar": "أمونج أس",
+     "en": "Among Us"
+    },
+    {
+     "ar": "كراش بانديكوت",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "سوبر ماريو",
+     "en": "Super Mario"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leon S. Kennedy",
+     "ev": [
+      "Resident Evil",
+      "leon",
+      "kennedy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-096",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل سوليد سنيك في أنهي لعبة؟",
+    "en": "In which game would you meet Solid Snake?"
+   },
+   "a": {
+    "ar": "ميتال جير",
+    "en": "Metal Gear"
+   },
+   "x": [
+    {
+     "ar": "أمونج أس",
+     "en": "Among Us"
+    },
+    {
+     "ar": "كراش بانديكوت",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "سوبر ماريو",
+     "en": "Super Mario"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Solid Snake",
+     "ev": [
+      "Metal Gear",
+      "solid",
+      "snake",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-097",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "إيزيو أوديتوري من أنهي لعبة؟",
+    "en": "Which game is Ezio Auditore from?"
+   },
+   "a": {
+    "ar": "أساسنز كريد",
+    "en": "Assassin's Creed"
+   },
+   "x": [
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    },
+    {
+     "ar": "أندرتيل",
+     "en": "Undertale"
+    },
+    {
+     "ar": "هيلو",
+     "en": "Halo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ezio Auditore da Firenze",
+     "ev": [
+      "Assassin's Creed",
+      "ezio",
+      "auditore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-098",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل آرثر مورجان في أنهي لعبة؟",
+    "en": "In which game would you meet Arthur Morgan?"
+   },
+   "a": {
+    "ar": "ريد ديد ريدمبشن",
+    "en": "Red Dead Redemption"
+   },
+   "x": [
+    {
+     "ar": "ماينكرافت",
+     "en": "Minecraft"
+    },
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "مورتال كومبات",
+     "en": "Mortal Kombat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arthur Morgan (Red Dead Redemption)",
+     "ev": [
+      "Red Dead Redemption",
+      "arthur",
+      "morgan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-101",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "تريفور فيليبس من أنهي لعبة؟",
+    "en": "Which game is Trevor Philips from?"
+   },
+   "a": {
+    "ar": "جي تي إيه",
+    "en": "Grand Theft Auto"
+   },
+   "x": [
+    {
+     "ar": "ماينكرافت",
+     "en": "Minecraft"
+    },
+    {
+     "ar": "هيتمان",
+     "en": "Hitman"
+    },
+    {
+     "ar": "بورتال",
+     "en": "Portal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trevor Philips",
+     "ev": [
+      "Grand Theft Auto",
+      "trevor",
+      "philips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-102",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل دكتور نيو كورتكس في أنهي لعبة؟",
+    "en": "In which game would you meet Doctor Neo Cortex?"
+   },
+   "a": {
+    "ar": "كراش بانديكوت",
+    "en": "Crash Bandicoot"
+   },
+   "x": [
+    {
+     "ar": "ماينكرافت",
+     "en": "Minecraft"
+    },
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "مورتال كومبات",
+     "en": "Mortal Kombat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doctor Neo Cortex",
+     "ev": [
+      "Crash Bandicoot",
+      "doctor",
+      "neo",
+      "cortex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-103",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "جينكس من أنهي لعبة؟",
+    "en": "Which game is Jinx from?"
+   },
+   "a": {
+    "ar": "ليج أوف ليجيندز",
+    "en": "League of Legends"
+   },
+   "x": [
+    {
+     "ar": "أنشارتد",
+     "en": "Uncharted"
+    },
+    {
+     "ar": "أندرتيل",
+     "en": "Undertale"
+    },
+    {
+     "ar": "هيلو",
+     "en": "Halo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jinx (League of Legends)",
+     "ev": [
+      "League of Legends",
+      "jinx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-104",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "هتقابل جلادوس في أنهي لعبة؟",
+    "en": "In which game would you meet GLaDOS?"
+   },
+   "a": {
+    "ar": "بورتال",
+    "en": "Portal"
+   },
+   "x": [
+    {
+     "ar": "جود أوف وور",
+     "en": "God of War"
+    },
+    {
+     "ar": "جي تي إيه",
+     "en": "Grand Theft Auto"
+    },
+    {
+     "ar": "ليج أوف ليجيندز",
+     "en": "League of Legends"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "GLaDOS",
+     "ev": [
+      "Portal",
+      "glados"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-6-105",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "set": "character-game",
+   "q": {
+    "ar": "سانس من أنهي لعبة؟",
+    "en": "Which game is Sans from?"
+   },
+   "a": {
+    "ar": "أندرتيل",
+    "en": "Undertale"
+   },
+   "x": [
+    {
+     "ar": "أساسنز كريد",
+     "en": "Assassin's Creed"
+    },
+    {
+     "ar": "مورتال كومبات",
+     "en": "Mortal Kombat"
+    },
+    {
+     "ar": "ريزدنت إيفل",
+     "en": "Resident Evil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sans (Undertale)",
+     "ev": [
+      "Undertale",
+      "sans"
+     ]
+    }
+   ]
+  }
+ ]
+}

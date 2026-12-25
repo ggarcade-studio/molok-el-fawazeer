@@ -1,0 +1,1849 @@
+{
+ "pack": "w-space-3",
+ "questions": [
+  {
+   "id": "w-space-3-001",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "رواد ناسا بيستخدموا إيه بدل عيش السندوتشات في الفضاء عشان الفتافيت؟",
+    "en": "What do NASA astronauts use instead of sandwich bread to avoid crumbs?"
+   },
+   "a": {
+    "ar": "عيش التورتيلا",
+    "en": "Tortillas"
+   },
+   "x": [
+    {
+     "ar": "البسكوت",
+     "en": "Crackers"
+    },
+    {
+     "ar": "العيش الفينو",
+     "en": "Baguettes"
+    },
+    {
+     "ar": "الكرواسون",
+     "en": "Croissants"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Space food",
+     "ev": [
+      "tortillas",
+      "crumbs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-002",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رائد الفضاء John Young هرّب أكل إيه معاه في مهمة Gemini 3؟",
+    "en": "What food did astronaut John Young smuggle onto Gemini 3?"
+   },
+   "a": {
+    "ar": "سندوتش لحمة",
+    "en": "A corned beef sandwich"
+   },
+   "x": [
+    {
+     "ar": "علبة شوكولاتة",
+     "en": "A box of chocolate"
+    },
+    {
+     "ar": "برطمان مربى",
+     "en": "A jar of jam"
+    },
+    {
+     "ar": "كيس فشار",
+     "en": "A bag of popcorn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gemini 3",
+     "ev": [
+      "corned beef sandwich",
+      "Young"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-003",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي مشروب بودرة اتشهر جدًا بعد ما ناسا خدته في رحلاتها؟",
+    "en": "Which powdered drink became famous after NASA flew it?"
+   },
+   "a": {
+    "ar": "Tang",
+    "en": "Tang"
+   },
+   "x": [
+    {
+     "ar": "نسكويك",
+     "en": "Nesquik"
+    },
+    {
+     "ar": "Kool-Aid",
+     "en": "Kool-Aid"
+    },
+    {
+     "ar": "أوفالتين",
+     "en": "Ovaltine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tang (drink)",
+     "ev": [
+      "Tang",
+      "Glenn",
+      "Gemini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-004",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "القطة الوحيدة اللي راحت الفضاء ورجعت سليمة كانت بتاعة أنهي دولة؟",
+    "en": "Which country sent the only cat to survive a trip to space?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "The United States"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Félicette",
+     "ev": [
+      "France",
+      "French",
+      "cat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-005",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شمبانزي ناسا اللي طلع الفضاء سنة 1961 كان اسمه إيه؟",
+    "en": "What was the name of the chimpanzee NASA sent to space in 1961?"
+   },
+   "a": {
+    "ar": "هام",
+    "en": "Ham"
+   },
+   "x": [
+    {
+     "ar": "كوكو",
+     "en": "Koko"
+    },
+    {
+     "ar": "تشيتا",
+     "en": "Cheetah"
+    },
+    {
+     "ar": "بوبو",
+     "en": "Bubbles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ham (chimpanzee)",
+     "ev": [
+      "Ham",
+      "1961",
+      "chimpanzee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-006",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "سنة 1968 بعثة Zond 5 السوفيتية لفت حوالين القمر ورجعت بأنهي ركاب؟",
+    "en": "Which passengers did the Soviet Zond 5 carry around the Moon in 1968?"
+   },
+   "a": {
+    "ar": "سلاحف",
+    "en": "Tortoises"
+   },
+   "x": [
+    {
+     "ar": "أرانب",
+     "en": "Rabbits"
+    },
+    {
+     "ar": "ببغاوات",
+     "en": "Parrots"
+    },
+    {
+     "ar": "قطط",
+     "en": "Cats"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zond 5",
+     "ev": [
+      "tortoises",
+      "Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-007",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "آلان شيبرد لعب رياضة إيه على سطح القمر في مهمة Apollo 14؟",
+    "en": "Which sport did Alan Shepard play on the Moon during Apollo 14?"
+   },
+   "a": {
+    "ar": "الجولف",
+    "en": "Golf"
+   },
+   "x": [
+    {
+     "ar": "التنس",
+     "en": "Tennis"
+    },
+    {
+     "ar": "البيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "الكورة",
+     "en": "Football"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alan Shepard",
+     "ev": [
+      "golf",
+      "Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-008",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "رائد Apollo 15 ديفيد سكوت رمى على القمر شاكوش ومعاه إيه عشان يثبت إنهم هيوقعوا مع بعض؟",
+    "en": "On Apollo 15, David Scott dropped a hammer and what else to show they fall together?"
+   },
+   "a": {
+    "ar": "ريشة",
+    "en": "A feather"
+   },
+   "x": [
+    {
+     "ar": "ورقة شجر",
+     "en": "A leaf"
+    },
+    {
+     "ar": "كورة",
+     "en": "A ball"
+    },
+    {
+     "ar": "منديل",
+     "en": "A tissue"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "David Scott",
+     "ev": [
+      "feather",
+      "hammer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-009",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "رائد الفضاء Charlie Duke ساب إيه على سطح القمر؟",
+    "en": "What did astronaut Charlie Duke leave on the Moon?"
+   },
+   "a": {
+    "ar": "صورة لعيلته",
+    "en": "A photo of his family"
+   },
+   "x": [
+    {
+     "ar": "ساعته",
+     "en": "His watch"
+    },
+    {
+     "ar": "دبلة جوازه",
+     "en": "His wedding ring"
+    },
+    {
+     "ar": "جواب لمامته",
+     "en": "A letter to his mother"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charles Duke",
+     "ev": [
+      "photo",
+      "family",
+      "Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-010",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كوكب أورانوس اتقلب على جنبه. ميله حوالي كام درجة؟",
+    "en": "Uranus is tipped on its side. Roughly how big is its axial tilt?"
+   },
+   "a": {
+    "ar": "98",
+    "en": "98 degrees"
+   },
+   "x": [
+    {
+     "ar": "45",
+     "en": "45 degrees"
+    },
+    {
+     "ar": "23",
+     "en": "23 degrees"
+    },
+    {
+     "ar": "180",
+     "en": "180 degrees"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "98",
+      "axial tilt",
+      "97.77"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-011",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "البنت اللي اقترحت اسم بلوتو كان عندها كام سنة؟",
+    "en": "How old was the girl who suggested the name Pluto?"
+   },
+   "a": {
+    "ar": "11",
+    "en": "11"
+   },
+   "x": [
+    {
+     "ar": "7",
+     "en": "7"
+    },
+    {
+     "ar": "16",
+     "en": "16"
+    },
+    {
+     "ar": "20",
+     "en": "20"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venetia Burney",
+     "ev": [
+      "11",
+      "Pluto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-012",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "ويليام هيرشل مكتشف أورانوس كان عايز يسميه على اسم مين؟",
+    "en": "After whom did William Herschel want to name the planet Uranus?"
+   },
+   "a": {
+    "ar": "ملك إنجلترا جورج التالت",
+    "en": "King George III"
+   },
+   "x": [
+    {
+     "ar": "مراته",
+     "en": "His wife"
+    },
+    {
+     "ar": "إسحاق نيوتن",
+     "en": "Isaac Newton"
+    },
+    {
+     "ar": "نابليون",
+     "en": "Napoleon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "George III",
+      "Herschel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-013",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي كوكب يومه أطول من سنته؟",
+    "en": "On which planet is a day longer than a year?"
+   },
+   "a": {
+    "ar": "الزهرة",
+    "en": "Venus"
+   },
+   "x": [
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "sidereal day",
+      "longer than"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-014",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي قمر لزحل عنده غلاف جوي تخين وبحيرات من الميثان؟",
+    "en": "Which moon of Saturn has a thick atmosphere and lakes of methane?"
+   },
+   "a": {
+    "ar": "تيتان",
+    "en": "Titan"
+   },
+   "x": [
+    {
+     "ar": "إنسيلادوس",
+     "en": "Enceladus"
+    },
+    {
+     "ar": "ميماس",
+     "en": "Mimas"
+    },
+    {
+     "ar": "ريا",
+     "en": "Rhea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titan (moon)",
+     "ev": [
+      "Titan",
+      "methane",
+      "lakes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-015",
+   "cat": "w-space",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "غروب الشمس على المريخ بيبان لونه أزرق.",
+    "en": "Sunsets on Mars look blue."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sunset",
+     "ev": [
+      "Mars",
+      "blue"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-016",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "كثافة زحل أقل من كثافة المية.",
+    "en": "Saturn is less dense than water."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "less dense than water",
+      "saturn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-017",
+   "cat": "w-space",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "ناسا صرفت ملايين على قلم يكتب في الفضاء والسوفيت استخدموا قلم رصاص وخلاص.",
+    "en": "NASA spent millions developing a space pen while the Soviets just used pencils."
+   },
+   "a": false,
+   "note": {
+    "ar": "شركة Fisher عملت القلم على حسابها، والاتنين اشتروه بعد كده.",
+    "en": "The Fisher company paid for the pen itself, and both programmes later bought it."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Space Pen",
+     "ev": [
+      "Fisher",
+      "NASA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-018",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الشمس كوكب كبير.",
+    "en": "The Sun is a large planet."
+   },
+   "a": false,
+   "note": {
+    "ar": "الشمس نجم.",
+    "en": "The Sun is a star."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "star",
+      "sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-019",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الضوء بياخد حوالي 8 دقايق عشان يوصل من الشمس للأرض.",
+    "en": "Light takes about 8 minutes to get from the Sun to the Earth."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "8 minutes",
+      "light",
+      "sun",
+      "earth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-020",
+   "cat": "w-space",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "في 2001 شركة Pizza Hut وصلت بيتزا لمحطة الفضاء الدولية.",
+    "en": "In 2001 Pizza Hut delivered a pizza to the International Space Station."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pizza Hut",
+     "ev": [
+      "2001",
+      "International Space Station"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-021",
+   "cat": "w-space",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "كام واحد مشي على سطح القمر؟",
+    "en": "How many people have walked on the Moon in the Apollo programme?"
+   },
+   "a": 12,
+   "unit": {
+    "ar": "رائد",
+    "en": "astronauts"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "List of Apollo astronauts",
+     "ev": [
+      "12 people",
+      "walked"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-022",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "فاليري بولياكوف قعد في الفضاء رحلة واحدة رقم قياسي. كانت كام يوم؟",
+    "en": "Valeri Polyakov's record single spaceflight lasted how many days?"
+   },
+   "a": 437,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valeri Polyakov",
+     "ev": [
+      "437",
+      "days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-023",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "السماء متقسمة رسميًا لكام كوكبة نجوم؟",
+    "en": "Into how many official constellations is the sky divided?"
+   },
+   "a": 88,
+   "unit": {
+    "ar": "كوكبة",
+    "en": "constellations"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IAU designated constellations",
+     "ev": [
+      "88",
+      "constellations",
+      "sky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-024",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "مذنب هالي بيرجع يتشاف من الأرض كل كام سنة تقريبًا؟",
+    "en": "About every how many years does Halley's Comet return?"
+   },
+   "a": 76,
+   "unit": {
+    "ar": "سنة",
+    "en": "years"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Halley's Comet",
+     "ev": [
+      "76 years",
+      "halley",
+      "comet",
+      "every"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-025",
+   "cat": "w-space",
+   "d": 3,
+   "type": "order",
+   "q": {
+    "ar": "رتب إطلاق الحاجات دي من الأقدم للأحدث",
+    "en": "Put these launches in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "مسبار Pioneer 10",
+     "en": "Pioneer 10",
+     "v": "1972"
+    },
+    {
+     "ar": "أول رحلة لمكوك الفضاء",
+     "en": "First Space Shuttle flight",
+     "v": "1981"
+    },
+    {
+     "ar": "مسبار New Horizons لبلوتو",
+     "en": "New Horizons to Pluto",
+     "v": "2006"
+    },
+    {
+     "ar": "تلسكوب James Webb",
+     "en": "James Webb Space Telescope",
+     "v": "2021"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pioneer 10",
+     "ev": [
+      "1972",
+      "pioneer",
+      "launch"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "STS-1",
+     "ev": [
+      "1981",
+      "spaceflight",
+      "shuttle",
+      "sts"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "2006",
+      "new",
+      "horizons",
+      "pluto"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Webb Space Telescope",
+     "ev": [
+      "2021",
+      "james",
+      "webb",
+      "space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-026",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب رواد الفضاء دول حسب أول إنجاز ليهم، من الأقدم للأحدث",
+    "en": "Put these space firsts in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "أول ست في الفضاء، فالنتينا تيريشكوفا",
+     "en": "First woman in space, Tereshkova",
+     "v": "1963"
+    },
+    {
+     "ar": "أول سير في الفضاء، أليكسي ليونوف",
+     "en": "First spacewalk, Leonov",
+     "v": "1965"
+    },
+    {
+     "ar": "أول رائد فضاء عربي، سلطان بن سلمان",
+     "en": "First Arab in space, Sultan bin Salman",
+     "v": "1985"
+    },
+    {
+     "ar": "أول سايح فضاء، Dennis Tito",
+     "en": "First space tourist, Dennis Tito",
+     "v": "2001"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valentina Tereshkova",
+     "ev": [
+      "1963",
+      "tereshkova",
+      "valentina",
+      "woman"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alexei Leonov",
+     "ev": [
+      "1965",
+      "leonov",
+      "alexei",
+      "spacewalk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sultan bin Salman Al Saud",
+     "ev": [
+      "1985",
+      "sultan",
+      "salman",
+      "saudi"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dennis Tito",
+     "ev": [
+      "2001",
+      "dennis",
+      "tito",
+      "space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-027",
+   "cat": "w-space",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اتطلقت من الأرض سنة 1977.",
+     "en": "I left Earth in 1977."
+    },
+    {
+     "ar": "شايلة أسطوانة دهب فيها أصوات من كوكبكم.",
+     "en": "I carry a golden record with sounds from your planet."
+    },
+    {
+     "ar": "صورت الأرض كأنها نقطة زرقا باهتة.",
+     "en": "I photographed Earth as a pale blue dot."
+    },
+    {
+     "ar": "أنا أبعد حاجة صنعها الإنسان عن الأرض، ورقمي واحد.",
+     "en": "I am the farthest human-made object, and my number is one."
+    }
+   ],
+   "a": {
+    "ar": "Voyager 1",
+    "en": "Voyager 1"
+   },
+   "x": [
+    {
+     "ar": "Pioneer 10",
+     "en": "Pioneer 10"
+    },
+    {
+     "ar": "Cassini",
+     "en": "Cassini"
+    },
+    {
+     "ar": "New Horizons",
+     "en": "New Horizons"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Voyager 1",
+     "ev": [
+      "Voyager 1",
+      "farthest",
+      "Earth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-028",
+   "cat": "w-space",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "مجرتنا اسمها «درب ___»",
+    "en": "Our galaxy is called the ___ Way."
+   },
+   "a": {
+    "ar": "التبانة",
+    "en": "Milky"
+   },
+   "x": [
+    {
+     "ar": "النجوم",
+     "en": "Starry"
+    },
+    {
+     "ar": "الفضة",
+     "en": "Silver"
+    },
+    {
+     "ar": "القمر",
+     "en": "Lunar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Milky Way",
+     "ev": [
+      "Milky",
+      "galaxy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-029",
+   "cat": "w-space",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "نظرية نشأة الكون اسمها «الانفجار ___»",
+    "en": "The theory of how the universe began is the Big ___ theory."
+   },
+   "a": {
+    "ar": "العظيم",
+    "en": "Bang"
+   },
+   "x": [
+    {
+     "ar": "الصامت",
+     "en": "Boom"
+    },
+    {
+     "ar": "المفاجئ",
+     "en": "Blast"
+    },
+    {
+     "ar": "الأخير",
+     "en": "Burst"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Big Bang",
+     "ev": [
+      "Bang",
+      "Hoyle",
+      "universe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-030",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة astronaut جاية من اليونانية ومعناها الحرفي إيه؟",
+    "en": "The word astronaut comes from Greek and literally means what?"
+   },
+   "a": {
+    "ar": "بحار النجوم",
+    "en": "Star sailor"
+   },
+   "x": [
+    {
+     "ar": "طيار السما",
+     "en": "Sky pilot"
+    },
+    {
+     "ar": "صياد الكواكب",
+     "en": "Planet hunter"
+    },
+    {
+     "ar": "ابن القمر",
+     "en": "Son of the Moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Astronaut",
+     "ev": [
+      "star",
+      "sailor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-031",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ليه Apollo 13 ما نزلتش على القمر؟",
+    "en": "Why did Apollo 13 not land on the Moon?"
+   },
+   "a": {
+    "ar": "خزان أكسجين انفجر",
+    "en": "An oxygen tank exploded"
+   },
+   "x": [
+    {
+     "ar": "الأكل خلص",
+     "en": "The food ran out"
+    },
+    {
+     "ar": "نيزك خبطها",
+     "en": "A meteor hit it"
+    },
+    {
+     "ar": "الرادار باظ",
+     "en": "The radar failed"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apollo 13",
+     "ev": [
+      "oxygen tank",
+      "Apollo 13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-032",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "محطة الفضاء الأمريكية Skylab لما وقعت سنة 1979 حطامها نزل في أنهي دولة؟",
+    "en": "When the Skylab station fell in 1979, debris landed in which country?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Skylab",
+     "ev": [
+      "Australia",
+      "1979",
+      "debris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-033",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "المسبار Mars Climate Orbiter ضاع سنة 1999 بسبب لخبطة في إيه؟",
+    "en": "The Mars Climate Orbiter was lost in 1999 because of a mix-up over what?"
+   },
+   "a": {
+    "ar": "وحدات القياس",
+    "en": "Units of measurement"
+   },
+   "x": [
+    {
+     "ar": "التوقيت",
+     "en": "Time zones"
+    },
+    {
+     "ar": "أسماء الملفات",
+     "en": "File names"
+    },
+    {
+     "ar": "أرقام الترددات",
+     "en": "Radio frequencies"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mars Climate Orbiter",
+     "ev": [
+      "units",
+      "newton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-037",
+   "cat": "w-space",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🦴🛰️🔴👁️",
+   "q": {
+    "ar": "أنهي فيلم فضاء ده؟",
+    "en": "Which space film is this?"
+   },
+   "a": {
+    "ar": "2001: A Space Odyssey",
+    "en": "2001: A Space Odyssey"
+   },
+   "x": [
+    {
+     "ar": "Gravity",
+     "en": "Gravity"
+    },
+    {
+     "ar": "The Martian",
+     "en": "The Martian"
+    },
+    {
+     "ar": "Interstellar",
+     "en": "Interstellar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2001: A Space Odyssey (film)",
+     "ev": [
+      "2001: A Space Odyssey",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-039",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رواد الفضاء الروس بعد الهبوط في أماكن بعيدة كانوا بيشيلوا معاهم إيه للحماية من الحيوانات؟",
+    "en": "Soviet cosmonauts carried what, in case they landed among wild animals?"
+   },
+   "a": {
+    "ar": "مسدس",
+    "en": "A gun"
+   },
+   "x": [
+    {
+     "ar": "رمح",
+     "en": "A spear"
+    },
+    {
+     "ar": "قوس وسهم",
+     "en": "A bow and arrows"
+    },
+    {
+     "ar": "مقلاع",
+     "en": "A slingshot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "TP-82",
+     "ev": [
+      "gun",
+      "cosmonaut",
+      "pistol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-040",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مين أول واحد أكل في الفضاء أكل من أنابيب شبه معجون الأسنان؟",
+    "en": "Which spaceman was the first to eat in space, from toothpaste-like tubes?"
+   },
+   "a": {
+    "ar": "جاجارين",
+    "en": "Gagarin"
+   },
+   "x": [
+    {
+     "ar": "جون جلين",
+     "en": "John Glenn"
+    },
+    {
+     "ar": "آلان شيبرد",
+     "en": "Alan Shepard"
+    },
+    {
+     "ar": "تيتوف",
+     "en": "Titov"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Space food",
+     "ev": [
+      "Gagarin",
+      "tubes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-041",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المريخ اسمه «الكوكب الأحمر». لونه ده جاي من إيه؟",
+    "en": "Mars is the \"Red Planet\". What gives it that colour?"
+   },
+   "a": {
+    "ar": "صدأ الحديد",
+    "en": "Iron oxide (rust)"
+   },
+   "x": [
+    {
+     "ar": "الحمم البركانية",
+     "en": "Lava"
+    },
+    {
+     "ar": "نباتات حمرا",
+     "en": "Red plants"
+    },
+    {
+     "ar": "ضوء الشمس بس",
+     "en": "Only sunlight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "iron oxide",
+      "red"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-042",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول تلسكوب معروف، قبل ما جاليليو يستخدمه، ظهر في أنهي بلد؟",
+    "en": "The first known telescopes appeared in which country, before Galileo used one?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "The Netherlands"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "History of the telescope",
+     "ev": [
+      "Netherlands",
+      "1608"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-043",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "كام مرة تقريبًا بتشوف محطة الفضاء الدولية شروق الشمس في اليوم الواحد؟",
+    "en": "About how many sunrises does the International Space Station see each day?"
+   },
+   "a": 16,
+   "unit": {
+    "ar": "مرة",
+    "en": "times"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "International Space Station",
+     "ev": [
+      "16",
+      "sunrises"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-044",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "واحدة من جراء كلبة الفضاء Strelka اتهدت لبنت مين؟",
+    "en": "A puppy of space dog Strelka was given to the daughter of which leader?"
+   },
+   "a": {
+    "ar": "كينيدي",
+    "en": "Kennedy"
+   },
+   "x": [
+    {
+     "ar": "ديجول",
+     "en": "De Gaulle"
+    },
+    {
+     "ar": "كاسترو",
+     "en": "Castro"
+    },
+    {
+     "ar": "تشرشل",
+     "en": "Churchill"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pushinka",
+     "ev": [
+      "Kennedy",
+      "Strelka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-045",
+   "cat": "w-space",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كتلة المشتري أكبر من كتلة كل الكواكب التانية مع بعض.",
+    "en": "Jupiter is more massive than all the other planets combined."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "2.5 times",
+      "combined"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-046",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "مفيش جاذبية خالص على القمر.",
+    "en": "There is no gravity at all on the Moon."
+   },
+   "a": false,
+   "note": {
+    "ar": "القمر عليه جاذبية حوالي سدس جاذبية الأرض.",
+    "en": "The Moon has about one sixth of Earth's gravity."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moon",
+     "ev": [
+      "gravity",
+      "one-sixth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-047",
+   "cat": "w-space",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "سديم السرطان هو بقايا انفجار نجم شافه الفلكيين سنة 1054.",
+    "en": "The Crab Nebula is the remains of a star explosion recorded in 1054."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crab Nebula",
+     "ev": [
+      "1054",
+      "supernova"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-048",
+   "cat": "w-space",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🚀🌕🔥😰",
+   "q": {
+    "ar": "أنهي فيلم فضاء ده؟",
+    "en": "Which space film is this?"
+   },
+   "a": {
+    "ar": "Apollo 13",
+    "en": "Apollo 13"
+   },
+   "x": [
+    {
+     "ar": "Alien",
+     "en": "Alien"
+    },
+    {
+     "ar": "Hidden Figures",
+     "en": "Hidden Figures"
+    },
+    {
+     "ar": "E.T.",
+     "en": "E.T. the Extra-Terrestrial"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apollo 13 (film)",
+     "ev": [
+      "Apollo 13",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-049",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👽🚀🥚🚫🔊",
+   "q": {
+    "ar": "أنهي فيلم فضاء ده؟",
+    "en": "Which space film is this?"
+   },
+   "a": {
+    "ar": "Alien",
+    "en": "Alien"
+   },
+   "x": [
+    {
+     "ar": "Apollo 13",
+     "en": "Apollo 13"
+    },
+    {
+     "ar": "E.T.",
+     "en": "E.T. the Extra-Terrestrial"
+    },
+    {
+     "ar": "Hidden Figures",
+     "en": "Hidden Figures"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alien (film)",
+     "ev": [
+      "Alien",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-050",
+   "cat": "w-space",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧒👽🚲🌕",
+   "q": {
+    "ar": "أنهي فيلم فضاء ده؟",
+    "en": "Which space film is this?"
+   },
+   "a": {
+    "ar": "E.T.",
+    "en": "E.T. the Extra-Terrestrial"
+   },
+   "x": [
+    {
+     "ar": "Apollo 13",
+     "en": "Apollo 13"
+    },
+    {
+     "ar": "Alien",
+     "en": "Alien"
+    },
+    {
+     "ar": "Hidden Figures",
+     "en": "Hidden Figures"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "E.T. the Extra-Terrestrial",
+     "ev": [
+      "E.T. the Extra-Terrestrial",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-051",
+   "cat": "w-space",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👩‍🚀🔢🖥️",
+   "q": {
+    "ar": "أنهي فيلم فضاء ده؟",
+    "en": "Which space film is this?"
+   },
+   "a": {
+    "ar": "Hidden Figures",
+    "en": "Hidden Figures"
+   },
+   "x": [
+    {
+     "ar": "Apollo 13",
+     "en": "Apollo 13"
+    },
+    {
+     "ar": "E.T.",
+     "en": "E.T. the Extra-Terrestrial"
+    },
+    {
+     "ar": "Alien",
+     "en": "Alien"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hidden Figures",
+     "ev": [
+      "Hidden Figures",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-052",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «planet» أصلها يوناني ومعناها إيه؟",
+    "en": "The word \"planet\" comes from Greek and means what?"
+   },
+   "a": {
+    "ar": "التائه",
+    "en": "Wanderer"
+   },
+   "x": [
+    {
+     "ar": "الكرة",
+     "en": "Ball"
+    },
+    {
+     "ar": "المنور",
+     "en": "Shining one"
+    },
+    {
+     "ar": "الحارس",
+     "en": "Guardian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Planet",
+     "ev": [
+      "wanderer",
+      "Greek"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-053",
+   "cat": "w-space",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "المشتري اتسمى على ملك الآلهة الروماني. طب المريخ بالإنجليزي Mars على اسم إله إيه؟",
+    "en": "Mars is named after the Roman god of what?"
+   },
+   "a": {
+    "ar": "الحرب",
+    "en": "war"
+   },
+   "x": [
+    {
+     "ar": "البحر",
+     "en": "the sea"
+    },
+    {
+     "ar": "الحب",
+     "en": "love"
+    },
+    {
+     "ar": "الزراعة",
+     "en": "farming"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "god of war",
+      "mars",
+      "roman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-054",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي قمر من أقمار زحل بيطلع نافورات مية من قطبه الجنوبي؟",
+    "en": "Which moon of Saturn shoots jets of water from its south pole?"
+   },
+   "a": {
+    "ar": "إنسيلادوس",
+    "en": "Enceladus"
+   },
+   "x": [
+    {
+     "ar": "ميماس",
+     "en": "Mimas"
+    },
+    {
+     "ar": "ريا",
+     "en": "Rhea"
+    },
+    {
+     "ar": "ديون",
+     "en": "Dione"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Enceladus",
+     "ev": [
+      "Enceladus",
+      "south pol",
+      "plumes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-055",
+   "cat": "w-space",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أثر الانفجارات مش بيتسمع في الفضاء لإن الصوت محتاج وسط يتنقل فيه.",
+    "en": "Explosions can't be heard in the vacuum of space because sound needs a medium."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sound",
+     "ev": [
+      "vacuum",
+      "medium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-3-056",
+   "cat": "w-space",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "فيه سحابة غاز في الفضاء فيها مادة من اللي بتدي توت العليق طعمه.",
+    "en": "A gas cloud near the centre of the galaxy contains a chemical that helps give raspberries their taste."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sagittarius B2",
+     "ev": [
+      "ethyl formate",
+      "raspberr"
+     ]
+    }
+   ]
+  }
+ ]
+}

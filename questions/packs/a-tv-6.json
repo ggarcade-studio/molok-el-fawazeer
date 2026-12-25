@@ -1,0 +1,1294 @@
+{
+ "pack": "a-tv-6",
+ "questions": [
+  {
+   "id": "a-tv-6-003",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «البرنس»؟",
+    "en": "Who starred in the series \"El Prince\"?"
+   },
+   "a": {
+    "ar": "محمد رمضان",
+    "en": "Mohamed Ramadan"
+   },
+   "x": [
+    {
+     "ar": "أحمد أمين",
+     "en": "Ahmed Amin"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "البرنس (مسلسل)",
+     "ev": [
+      "محمد رمضان",
+      "البرنس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-004",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «جعفر العمدة» بطولة مين؟",
+    "en": "Whose series is \"Gaafar El Omda\"?"
+   },
+   "a": {
+    "ar": "محمد رمضان",
+    "en": "Mohamed Ramadan"
+   },
+   "x": [
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "عمرو سعد",
+     "en": "Amr Saad"
+    },
+    {
+     "ar": "أحمد عز",
+     "en": "Ahmed Ezz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "جعفر العمدة",
+     "ev": [
+      "محمد رمضان",
+      "جعفر",
+      "العمده"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-012",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «بـ100 وش» بطولة مين؟",
+    "en": "Whose series is \"Be 100 Wesh\"?"
+   },
+   "a": {
+    "ar": "نيللي كريم",
+    "en": "Nelly Karim"
+   },
+   "x": [
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    },
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    },
+    {
+     "ar": "حنان ترك",
+     "en": "Hanan Turk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بـ100 وش",
+     "ev": [
+      "نيللي كريم",
+      "ب100"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-014",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «لعبة نيوتن» بطولة مين؟",
+    "en": "Whose series is \"Newton's Cradle\"?"
+   },
+   "a": {
+    "ar": "منى زكي",
+    "en": "Mona Zaki"
+   },
+   "x": [
+    {
+     "ar": "هند صبري",
+     "en": "Hend Sabry"
+    },
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    },
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لعبة نيوتن",
+     "ev": [
+      "منى زكي",
+      "لعبه",
+      "نيوتن"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-017",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «ونوس»؟",
+    "en": "Who starred in the series \"Wannous\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "أحمد أمين",
+     "en": "Ahmed Amin"
+    },
+    {
+     "ar": "آسر ياسين",
+     "en": "Asser Yassin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ونوس (مسلسل)",
+     "ev": [
+      "يحيى الفخراني",
+      "ونوس"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-019",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «عباس الأبيض في اليوم الأسود»؟",
+    "en": "Who starred in the series \"Abbas El Abyad\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "صلاح السعدني",
+     "en": "Salah El-Saadany"
+    },
+    {
+     "ar": "عمرو سعد",
+     "en": "Amr Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عباس الأبيض في اليوم الأسود",
+     "ev": [
+      "يحيى الفخراني",
+      "عباس",
+      "الابيض",
+      "اليوم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-020",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «يتربى في عزو» بطولة مين؟",
+    "en": "Whose series is \"Yetraba Fi Ezzo\"?"
+   },
+   "a": {
+    "ar": "يحيى الفخراني",
+    "en": "Yehia El-Fakharany"
+   },
+   "x": [
+    {
+     "ar": "مصطفى شعبان",
+     "en": "Moustafa Shaaban"
+    },
+    {
+     "ar": "أمير كرارة",
+     "en": "Amir Karara"
+    },
+    {
+     "ar": "عمرو سعد",
+     "en": "Amr Saad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "يتربى في عزو",
+     "ev": [
+      "يحيى الفخراني",
+      "يتربي",
+      "عزو"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-021",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «فرقة ناجي عطا الله»؟",
+    "en": "Who starred in the series \"Naji Atallah's Team\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    },
+    {
+     "ar": "أحمد أمين",
+     "en": "Ahmed Amin"
+    },
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فرقة ناجي عطا الله",
+     "ev": [
+      "عادل إمام",
+      "فرقه",
+      "ناجي",
+      "عطا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-022",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «أستاذ ورئيس قسم» بطولة مين؟",
+    "en": "Whose series is \"Professor and Head of Department\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "أحمد أمين",
+     "en": "Ahmed Amin"
+    },
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "مصطفى شعبان",
+     "en": "Moustafa Shaaban"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أستاذ ورئيس قسم (مسلسل)",
+     "ev": [
+      "عادل إمام",
+      "استاذ",
+      "ورييس",
+      "قسم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-023",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «عفاريت عدلي علام»؟",
+    "en": "Who starred in the series \"Afarit Adly Allam\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "آسر ياسين",
+     "en": "Asser Yassin"
+    },
+    {
+     "ar": "طارق لطفي",
+     "en": "Tarek Lotfy"
+    },
+    {
+     "ar": "جمال سليمان",
+     "en": "Jamal Suliman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عفاريت عدلي علام (مسلسل)",
+     "ev": [
+      "عادل إمام",
+      "عفاريت",
+      "عدلي",
+      "علام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-024",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «دموع في عيون وقحة» بطولة مين؟",
+    "en": "Whose series is \"Tears in Insolent Eyes\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "أحمد أمين",
+     "en": "Ahmed Amin"
+    },
+    {
+     "ar": "عمرو يوسف",
+     "en": "Amr Youssef"
+    },
+    {
+     "ar": "محمد رمضان",
+     "en": "Mohamed Ramadan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "دموع في عيون وقحة",
+     "ev": [
+      "عادل إمام",
+      "دموع",
+      "عيون",
+      "وقحه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-026",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «نيللي وشريهان» بطولة مين؟",
+    "en": "Whose series is \"Nelly & Sherihan\"?"
+   },
+   "a": {
+    "ar": "دنيا سمير غانم",
+    "en": "Donia Samir Ghanem"
+   },
+   "x": [
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    },
+    {
+     "ar": "حنان ترك",
+     "en": "Hanan Turk"
+    },
+    {
+     "ar": "نيللي كريم",
+     "en": "Nelly Karim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نيللي وشريهان (مسلسل)",
+     "ev": [
+      "دنيا سمير غانم",
+      "نيللي",
+      "وشريهان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-027",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «اللي مالوش كبير»؟",
+    "en": "Who starred in the series \"Elly Malosh Kebeer\"?"
+   },
+   "a": {
+    "ar": "ياسمين عبد العزيز",
+    "en": "Yasmin Abdel Aziz"
+   },
+   "x": [
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    },
+    {
+     "ar": "غادة عبد الرازق",
+     "en": "Ghada Abdel Razek"
+    },
+    {
+     "ar": "حنان ترك",
+     "en": "Hanan Turk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "اللي مالوش كبير",
+     "ev": [
+      "ياسمين عبد العزيز",
+      "مالوش",
+      "كبير"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-033",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل «الصفارة»؟",
+    "en": "Who starred in the series \"El Soffara\"?"
+   },
+   "a": {
+    "ar": "أحمد أمين",
+    "en": "Ahmed Amin"
+   },
+   "x": [
+    {
+     "ar": "محمود عبد العزيز",
+     "en": "Mahmoud Abdel Aziz"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "نور الشريف",
+     "en": "Nour El-Sherif"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الصفارة (مسلسل)",
+     "ev": [
+      "أحمد أمين",
+      "الصفاره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-034",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مسلسل «مع سبق الإصرار» بطولة مين؟",
+    "en": "Whose series is \"With Premeditation\"?"
+   },
+   "a": {
+    "ar": "غادة عبد الرازق",
+    "en": "Ghada Abdel Razek"
+   },
+   "x": [
+    {
+     "ar": "دنيا سمير غانم",
+     "en": "Donia Samir Ghanem"
+    },
+    {
+     "ar": "حنان ترك",
+     "en": "Hanan Turk"
+    },
+    {
+     "ar": "نيللي كريم",
+     "en": "Nelly Karim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مع سبق الإصرار (مسلسل)",
+     "ev": [
+      "غادة عبد الرازق",
+      "سبق",
+      "الاصرار"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-036",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian series in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "لن أعيش في جلباب أبي",
+     "en": "I Won't Live in My Father's Robe",
+     "v": "1996"
+    },
+    {
+     "ar": "أم كلثوم",
+     "en": "Umm Kulthum",
+     "v": "1999"
+    },
+    {
+     "ar": "الملك فاروق",
+     "en": "King Farouk",
+     "v": "2007"
+    },
+    {
+     "ar": "الحشاشين",
+     "en": "The Assassins",
+     "v": "2024"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لن أعيش في جلباب أبي (مسلسل)",
+     "ev": [
+      "1996",
+      "اعيش",
+      "جلباب",
+      "ابي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أم كلثوم (مسلسل)",
+     "ev": [
+      "1999",
+      "كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الملك فاروق (مسلسل)",
+     "ev": [
+      "2007",
+      "الملك",
+      "فاروق"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الحشاشين (مسلسل)",
+     "ev": [
+      "2024",
+      "الحشاشين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-037",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian series in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "رأفت الهجان",
+     "en": "Raafat El-Haggan",
+     "v": "1988"
+    },
+    {
+     "ar": "أرابيسك",
+     "en": "Arabesque",
+     "v": "1994"
+    },
+    {
+     "ar": "جراند أوتيل",
+     "en": "Grand Hotel",
+     "v": "2016"
+    },
+    {
+     "ar": "الاختيار",
+     "en": "The Choice",
+     "v": "2020"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رأفت الهجان (مسلسل)",
+     "ev": [
+      "1988",
+      "رافت",
+      "الهجان"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أرابيسك (مسلسل)",
+     "ev": [
+      "1994",
+      "ارابيسك"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "جراند أوتيل (مسلسل)",
+     "ev": [
+      "2016",
+      "grand",
+      "hotel",
+      "جراند"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الاختيار (مسلسل)",
+     "ev": [
+      "2020",
+      "الاختيار"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-038",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي من الأقدم للأحدث.",
+    "en": "Put these Egyptian series in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الضوء الشارد",
+     "en": "The Stray Light",
+     "v": "1998"
+    },
+    {
+     "ar": "الكبير أوي",
+     "en": "El Kabeer Awy",
+     "v": "2010"
+    },
+    {
+     "ar": "سجن النسا",
+     "en": "Women's Prison",
+     "v": "2014"
+    },
+    {
+     "ar": "تحت الوصاية",
+     "en": "Under Guardianship",
+     "v": "2023"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الضوء الشارد",
+     "ev": [
+      "1998",
+      "الضوء",
+      "الشارد"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "الكبير أوي",
+     "ev": [
+      "2010",
+      "الكبير",
+      "اوي"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "سجن النسا (مسلسل)",
+     "ev": [
+      "2014",
+      "سجن",
+      "النسا"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "تحت الوصاية (مسلسل)",
+     "ev": [
+      "2023",
+      "تحت",
+      "الوصايه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-039",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل «رأفت الهجان» اتعرض أول مرة سنة كام؟",
+    "en": "In which year did \"Raafat El-Haggan\" first air?"
+   },
+   "a": 1988,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رأفت الهجان (مسلسل)",
+     "ev": [
+      "1988",
+      "رافت",
+      "الهجان",
+      "مره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-040",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل «لن أعيش في جلباب أبي» اتعرض أول مرة سنة كام؟",
+    "en": "In which year did \"I Won't Live in My Father's Robe\" first air?"
+   },
+   "a": 1996,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لن أعيش في جلباب أبي (مسلسل)",
+     "ev": [
+      "1996",
+      "اعيش",
+      "جلباب",
+      "ابي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-041",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل «عائلة الحاج متولي» اتعرض أول مرة سنة كام؟",
+    "en": "In which year did \"Hajj Metwalli's Family\" first air?"
+   },
+   "a": 2001,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عائلة الحاج متولي",
+     "ev": [
+      "2001",
+      "عايله",
+      "الحاج",
+      "متولي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-043",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «الواد سيد الشغال» بطولة مين؟",
+    "en": "Who led the cast of the play \"Sayed the Servant\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "دريد لحام",
+     "en": "Duraid Lahham"
+    },
+    {
+     "ar": "سعيد صالح",
+     "en": "Saeed Saleh"
+    },
+    {
+     "ar": "سمير غانم",
+     "en": "Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الواد سيد الشغال",
+     "ev": [
+      "عادل إمام",
+      "مسرحيه",
+      "الواد",
+      "سيد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-044",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «الزعيم» بطولة مين؟",
+    "en": "Who led the cast of the play \"The Leader\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "دريد لحام",
+     "en": "Duraid Lahham"
+    },
+    {
+     "ar": "سعيد صالح",
+     "en": "Saeed Saleh"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الزعيم (مسرحية)",
+     "ev": [
+      "عادل إمام",
+      "مسرحيه",
+      "الزعيم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-045",
+   "cat": "a-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «شاهد ما شافش حاجة» بطولة مين؟",
+    "en": "Who led the cast of the play \"The Witness Who Saw Nothing\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "دريد لحام",
+     "en": "Duraid Lahham"
+    },
+    {
+     "ar": "سعيد صالح",
+     "en": "Saeed Saleh"
+    },
+    {
+     "ar": "سمير غانم",
+     "en": "Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "شاهد ما شافش حاجة",
+     "ev": [
+      "عادل إمام",
+      "مسرحيه",
+      "شاهد",
+      "شافش"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-046",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «سك على بناتك» بطولة مين؟",
+    "en": "Who led the cast of the play \"Sok Ala Banatak\"?"
+   },
+   "a": {
+    "ar": "فؤاد المهندس",
+    "en": "Fouad el-Mohandes"
+   },
+   "x": [
+    {
+     "ar": "نجيب الريحاني",
+     "en": "Naguib el-Rihani"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    },
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سك على بناتك",
+     "ev": [
+      "فؤاد المهندس",
+      "مسرحيه",
+      "بناتك"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-047",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «المتزوجون» بطولة مين؟",
+    "en": "Who led the cast of the play \"The Married\"?"
+   },
+   "a": {
+    "ar": "سمير غانم",
+    "en": "Samir Ghanem"
+   },
+   "x": [
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "نجيب الريحاني",
+     "en": "Naguib el-Rihani"
+    },
+    {
+     "ar": "شادية",
+     "en": "Shadia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "المتزوجون (مسرحية)",
+     "ev": [
+      "سمير غانم",
+      "مسرحيه",
+      "المتزوجون"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-048",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «تخاريف» بطولة مين؟",
+    "en": "Who led the cast of the play \"Takhareef\"?"
+   },
+   "a": {
+    "ar": "محمد صبحي",
+    "en": "Mohamed Sobhi"
+   },
+   "x": [
+    {
+     "ar": "أحمد بدير",
+     "en": "Ahmed Bedier"
+    },
+    {
+     "ar": "شريهان",
+     "en": "Sherihan"
+    },
+    {
+     "ar": "فؤاد المهندس",
+     "en": "Fouad el-Mohandes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "تخاريف (مسرحية)",
+     "ev": [
+      "محمد صبحي",
+      "مسرحيه",
+      "تخاريف"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-049",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «الهمجي» بطولة مين؟",
+    "en": "Who led the cast of the play \"The Savage\"?"
+   },
+   "a": {
+    "ar": "محمد صبحي",
+    "en": "Mohamed Sobhi"
+   },
+   "x": [
+    {
+     "ar": "عادل إمام",
+     "en": "Adel Emam"
+    },
+    {
+     "ar": "شريهان",
+     "en": "Sherihan"
+    },
+    {
+     "ar": "فؤاد المهندس",
+     "en": "Fouad el-Mohandes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الهمجي",
+     "ev": [
+      "محمد صبحي",
+      "مسرحيه",
+      "الهمجي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-050",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «العيال كبرت» بطولة مين؟",
+    "en": "Who led the cast of the play \"The Kids Have Grown Up\"?"
+   },
+   "a": {
+    "ar": "سعيد صالح",
+    "en": "Saeed Saleh"
+   },
+   "x": [
+    {
+     "ar": "أحمد بدير",
+     "en": "Ahmed Bedier"
+    },
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "نجيب الريحاني",
+     "en": "Naguib el-Rihani"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "العيال كبرت",
+     "ev": [
+      "سعيد صالح",
+      "مسرحيه",
+      "العيال",
+      "كبرت"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-051",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «كأسك يا وطن» بطولة مين؟",
+    "en": "Who led the cast of the play \"Cheers, My Country\"?"
+   },
+   "a": {
+    "ar": "دريد لحام",
+    "en": "Duraid Lahham"
+   },
+   "x": [
+    {
+     "ar": "أحمد بدير",
+     "en": "Ahmed Bedier"
+    },
+    {
+     "ar": "سعيد صالح",
+     "en": "Saeed Saleh"
+    },
+    {
+     "ar": "سمير غانم",
+     "en": "Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كاسك يا وطن",
+     "ev": [
+      "دريد لحام",
+      "مسرحيه",
+      "كاسك",
+      "وطن"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tv-6-052",
+   "cat": "a-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "play-star",
+   "q": {
+    "ar": "مسرحية «بودي جارد» بطولة مين؟",
+    "en": "Who led the cast of the play \"Bodyguard\"?"
+   },
+   "a": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "x": [
+    {
+     "ar": "دريد لحام",
+     "en": "Duraid Lahham"
+    },
+    {
+     "ar": "سعيد صالح",
+     "en": "Saeed Saleh"
+    },
+    {
+     "ar": "سمير غانم",
+     "en": "Samir Ghanem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بودي جارد (مسرحية)",
+     "ev": [
+      "عادل إمام",
+      "مسرحيه",
+      "بودي",
+      "جارد"
+     ]
+    }
+   ]
+  }
+ ]
+}

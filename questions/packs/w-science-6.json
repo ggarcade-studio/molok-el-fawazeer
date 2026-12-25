@@ -1,0 +1,4943 @@
+{
+ "pack": "w-science-6",
+ "questions": [
+  {
+   "id": "w-science-6-001",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة الفولت بنقيس بيها إيه؟",
+    "en": "What do we measure in volts?"
+   },
+   "a": {
+    "ar": "الجهد الكهربي",
+    "en": "Voltage"
+   },
+   "x": [
+    {
+     "ar": "قوة الزلازل",
+     "en": "Strength of earthquakes"
+    },
+    {
+     "ar": "حجم البيانات",
+     "en": "Amount of data"
+    },
+    {
+     "ar": "التردد",
+     "en": "Frequency"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volt",
+     "ev": [
+      "Voltage",
+      "measurement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-002",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الوات، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in watts, what is being measured?"
+   },
+   "a": {
+    "ar": "القدرة",
+    "en": "Power"
+   },
+   "x": [
+    {
+     "ar": "حرارة الشطة",
+     "en": "Heat of chili peppers"
+    },
+    {
+     "ar": "كمية البترول",
+     "en": "Quantity of oil"
+    },
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Watt",
+     "ev": [
+      "Power",
+      "given",
+      "watts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-003",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة الديسيبل بنقيس بيها إيه؟",
+    "en": "What do we measure in decibels?"
+   },
+   "a": {
+    "ar": "شدة الصوت",
+    "en": "Loudness of sound"
+   },
+   "x": [
+    {
+     "ar": "عمق المية",
+     "en": "Depth of water"
+    },
+    {
+     "ar": "القوة",
+     "en": "Force"
+    },
+    {
+     "ar": "طول الحصان",
+     "en": "Height of horses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Decibel",
+     "ev": [
+      "sound",
+      "measurements",
+      "decibel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-004",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال البايت، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in bytes, what is being measured?"
+   },
+   "a": {
+    "ar": "حجم البيانات",
+    "en": "Amount of data"
+   },
+   "x": [
+    {
+     "ar": "التردد",
+     "en": "Frequency"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    },
+    {
+     "ar": "الجهد الكهربي",
+     "en": "Voltage"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Byte",
+     "ev": [
+      "data",
+      "bytes",
+      "measures"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-005",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة النيوتن بنقيس بيها إيه؟",
+    "en": "What do we measure in newtons?"
+   },
+   "a": {
+    "ar": "القوة",
+    "en": "Force"
+   },
+   "x": [
+    {
+     "ar": "المقاومة الكهربية",
+     "en": "Electrical resistance"
+    },
+    {
+     "ar": "الضغط",
+     "en": "Pressure"
+    },
+    {
+     "ar": "وزن الأحجار الكريمة",
+     "en": "Weight of gemstones"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Newton (unit)",
+     "ev": [
+      "Force",
+      "measur",
+      "newton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-006",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الأمبير، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in amperes, what is being measured?"
+   },
+   "a": {
+    "ar": "شدة التيار",
+    "en": "Electric current"
+   },
+   "x": [
+    {
+     "ar": "سرعة السفن",
+     "en": "Speed of ships"
+    },
+    {
+     "ar": "قوة الزلازل",
+     "en": "Strength of earthquakes"
+    },
+    {
+     "ar": "عمق المية",
+     "en": "Depth of water"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ampere",
+     "ev": [
+      "Electric current",
+      "ampere",
+      "measurement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-007",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة الأوم بنقيس بيها إيه؟",
+    "en": "What do we measure in ohms?"
+   },
+   "a": {
+    "ar": "المقاومة الكهربية",
+    "en": "Electrical resistance"
+   },
+   "x": [
+    {
+     "ar": "المسافات بين النجوم",
+     "en": "Distances between stars"
+    },
+    {
+     "ar": "وزن الأحجار الكريمة",
+     "en": "Weight of gemstones"
+    },
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ohm",
+     "ev": [
+      "resistance",
+      "measurement",
+      "ohms"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-008",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الهرتز، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in hertz, what is being measured?"
+   },
+   "a": {
+    "ar": "التردد",
+    "en": "Frequency"
+   },
+   "x": [
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    },
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    },
+    {
+     "ar": "المقاومة الكهربية",
+     "en": "Electrical resistance"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hertz",
+     "ev": [
+      "Frequency",
+      "hertz",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-009",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة الباسكال بنقيس بيها إيه؟",
+    "en": "What do we measure in pascals?"
+   },
+   "a": {
+    "ar": "الضغط",
+    "en": "Pressure"
+   },
+   "x": [
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    },
+    {
+     "ar": "المسافات بين النجوم",
+     "en": "Distances between stars"
+    },
+    {
+     "ar": "المقاومة الكهربية",
+     "en": "Electrical resistance"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pascal (unit)",
+     "ev": [
+      "Pressure",
+      "measures",
+      "pascal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-010",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الجول، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in joules, what is being measured?"
+   },
+   "a": {
+    "ar": "الطاقة",
+    "en": "Energy"
+   },
+   "x": [
+    {
+     "ar": "حجم البيانات",
+     "en": "Amount of data"
+    },
+    {
+     "ar": "التردد",
+     "en": "Frequency"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joule",
+     "ev": [
+      "Energy",
+      "given",
+      "measures"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-011",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة القيراط بنقيس بيها إيه؟",
+    "en": "What do we measure in carats?"
+   },
+   "a": {
+    "ar": "وزن الأحجار الكريمة",
+    "en": "Weight of gemstones"
+   },
+   "x": [
+    {
+     "ar": "الضغط",
+     "en": "Pressure"
+    },
+    {
+     "ar": "سرعة السفن",
+     "en": "Speed of ships"
+    },
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carat (mass)",
+     "ev": [
+      "gemstones",
+      "Carat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-012",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال العقدة البحرية، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in knots, what is being measured?"
+   },
+   "a": {
+    "ar": "سرعة السفن",
+    "en": "Speed of ships"
+   },
+   "x": [
+    {
+     "ar": "حجم البيانات",
+     "en": "Amount of data"
+    },
+    {
+     "ar": "التردد",
+     "en": "Frequency"
+    },
+    {
+     "ar": "درجة الحرارة",
+     "en": "Temperature"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knot (unit)",
+     "ev": [
+      "speed",
+      "given",
+      "knots",
+      "measured"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-013",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة السنة الضوئية بنقيس بيها إيه؟",
+    "en": "What do we measure in light-years?"
+   },
+   "a": {
+    "ar": "المسافات بين النجوم",
+    "en": "Distances between stars"
+   },
+   "x": [
+    {
+     "ar": "المقاومة الكهربية",
+     "en": "Electrical resistance"
+    },
+    {
+     "ar": "وزن الأحجار الكريمة",
+     "en": "Weight of gemstones"
+    },
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Light-year",
+     "ev": [
+      "distance",
+      "light",
+      "years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-014",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال البرميل، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in barrels, what is being measured?"
+   },
+   "a": {
+    "ar": "كمية البترول",
+    "en": "Quantity of oil"
+   },
+   "x": [
+    {
+     "ar": "قوة الزلازل",
+     "en": "Strength of earthquakes"
+    },
+    {
+     "ar": "سرعة السفن",
+     "en": "Speed of ships"
+    },
+    {
+     "ar": "المسافات بين النجوم",
+     "en": "Distances between stars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barrel (unit)",
+     "ev": [
+      "oil",
+      "barrel",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-015",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة مقياس ريختر بنقيس بيها إيه؟",
+    "en": "What do we measure in the Richter scale?"
+   },
+   "a": {
+    "ar": "قوة الزلازل",
+    "en": "Strength of earthquakes"
+   },
+   "x": [
+    {
+     "ar": "حرارة الشطة",
+     "en": "Heat of chili peppers"
+    },
+    {
+     "ar": "كمية البترول",
+     "en": "Quantity of oil"
+    },
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Richter scale",
+     "ev": [
+      "Strength of earthquakes",
+      "richter",
+      "measure",
+      "scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-016",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الكلفن، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in kelvins, what is being measured?"
+   },
+   "a": {
+    "ar": "درجة الحرارة",
+    "en": "Temperature"
+   },
+   "x": [
+    {
+     "ar": "عمق المية",
+     "en": "Depth of water"
+    },
+    {
+     "ar": "القوة",
+     "en": "Force"
+    },
+    {
+     "ar": "طول الحصان",
+     "en": "Height of horses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kelvin",
+     "ev": [
+      "Temperature",
+      "kelvin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-017",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة سكوفيل بنقيس بيها إيه؟",
+    "en": "What do we measure in Scoville units?"
+   },
+   "a": {
+    "ar": "حرارة الشطة",
+    "en": "Heat of chili peppers"
+   },
+   "x": [
+    {
+     "ar": "شدة التيار",
+     "en": "Electric current"
+    },
+    {
+     "ar": "سرعة السفن",
+     "en": "Speed of ships"
+    },
+    {
+     "ar": "عمق المية",
+     "en": "Depth of water"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scoville scale",
+     "ev": [
+      "chili peppers",
+      "scoville",
+      "measurement",
+      "units"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-018",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الكانديلا، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in candelas, what is being measured?"
+   },
+   "a": {
+    "ar": "شدة الإضاءة",
+    "en": "Luminous intensity (brightness)"
+   },
+   "x": [
+    {
+     "ar": "حرارة الشطة",
+     "en": "Heat of chili peppers"
+    },
+    {
+     "ar": "كمية البترول",
+     "en": "Quantity of oil"
+    },
+    {
+     "ar": "قوة الزلازل",
+     "en": "Strength of earthquakes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Candela",
+     "ev": [
+      "luminous intensity",
+      "candela",
+      "measures"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-019",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة القامة البحرية (فاذوم) بنقيس بيها إيه؟",
+    "en": "What do we measure in fathoms?"
+   },
+   "a": {
+    "ar": "عمق المية",
+    "en": "Depth of water"
+   },
+   "x": [
+    {
+     "ar": "سرعة السفن",
+     "en": "Speed of ships"
+    },
+    {
+     "ar": "حجم البيانات",
+     "en": "Amount of data"
+    },
+    {
+     "ar": "التردد",
+     "en": "Frequency"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fathom",
+     "ev": [
+      "Depth of water",
+      "measurement",
+      "fathom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-020",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال مقياس بوفورت، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in the Beaufort scale, what is being measured?"
+   },
+   "a": {
+    "ar": "سرعة الرياح",
+    "en": "Wind speed"
+   },
+   "x": [
+    {
+     "ar": "المسافات بين النجوم",
+     "en": "Distances between stars"
+    },
+    {
+     "ar": "قوة الزلازل",
+     "en": "Strength of earthquakes"
+    },
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beaufort scale",
+     "ev": [
+      "Wind speed",
+      "beaufort",
+      "scale",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-021",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "وحدة البيكريل بنقيس بيها إيه؟",
+    "en": "What do we measure in becquerels?"
+   },
+   "a": {
+    "ar": "النشاط الإشعاعي",
+    "en": "Radioactivity"
+   },
+   "x": [
+    {
+     "ar": "الضغط",
+     "en": "Pressure"
+    },
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    },
+    {
+     "ar": "المقاومة الكهربية",
+     "en": "Electrical resistance"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Becquerel",
+     "ev": [
+      "Radioactivity",
+      "becquerel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-022",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "unit-measures",
+   "q": {
+    "ar": "لو حد قال الشبر (هاند)، يبقى بيتكلم عن قياس إيه؟",
+    "en": "If something is given in hands, what is being measured?"
+   },
+   "a": {
+    "ar": "طول الحصان",
+    "en": "Height of horses"
+   },
+   "x": [
+    {
+     "ar": "الطاقة",
+     "en": "Energy"
+    },
+    {
+     "ar": "حرارة الشطة",
+     "en": "Heat of chili peppers"
+    },
+    {
+     "ar": "كمية البترول",
+     "en": "Quantity of oil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hand (unit)",
+     "ev": [
+      "height",
+      "handsbreadth",
+      "measurement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-023",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "H₂O اسمه إيه في حياتنا العادية؟",
+    "en": "What is H₂O better known as?"
+   },
+   "a": {
+    "ar": "المية",
+    "en": "Water"
+   },
+   "x": [
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "مية الأكسجين",
+     "en": "Hydrogen peroxide"
+    },
+    {
+     "ar": "الصدا",
+     "en": "Rust"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Water",
+     "ev": [
+      "Water",
+      "h2o"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-024",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي CO₂ ده بتاع إيه؟",
+    "en": "CO₂ is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "ثاني أكسيد الكربون",
+    "en": "Carbon dioxide"
+   },
+   "x": [
+    {
+     "ar": "الصدا",
+     "en": "Rust"
+    },
+    {
+     "ar": "ملح الطعام",
+     "en": "Table salt"
+    },
+    {
+     "ar": "الرمل",
+     "en": "Sand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carbon dioxide",
+     "ev": [
+      "CO₂",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-025",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "NaCl اسمه إيه في حياتنا العادية؟",
+    "en": "What is NaCl better known as?"
+   },
+   "a": {
+    "ar": "ملح الطعام",
+    "en": "Table salt"
+   },
+   "x": [
+    {
+     "ar": "الصدا",
+     "en": "Rust"
+    },
+    {
+     "ar": "الرمل",
+     "en": "Sand"
+    },
+    {
+     "ar": "بيكربونات الصوديوم (بيكنج صودا)",
+     "en": "Baking soda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sodium chloride",
+     "ev": [
+      "Table salt",
+      "nacl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-026",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي NaHCO₃ ده بتاع إيه؟",
+    "en": "NaHCO₃ is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "بيكربونات الصوديوم (بيكنج صودا)",
+    "en": "Baking soda"
+   },
+   "x": [
+    {
+     "ar": "الصدا",
+     "en": "Rust"
+    },
+    {
+     "ar": "ملح الطعام",
+     "en": "Table salt"
+    },
+    {
+     "ar": "الرمل",
+     "en": "Sand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sodium bicarbonate",
+     "ev": [
+      "Baking soda",
+      "chemical",
+      "formula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-027",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "H₂O₂ اسمه إيه في حياتنا العادية؟",
+    "en": "What is H₂O₂ better known as?"
+   },
+   "a": {
+    "ar": "مية الأكسجين",
+    "en": "Hydrogen peroxide"
+   },
+   "x": [
+    {
+     "ar": "سكر الجلوكوز",
+     "en": "Glucose"
+    },
+    {
+     "ar": "الخل",
+     "en": "Vinegar"
+    },
+    {
+     "ar": "الطباشير والحجر الجيري",
+     "en": "Chalk and limestone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hydrogen peroxide",
+     "ev": [
+      "H₂O₂",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-028",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي NH₃ ده بتاع إيه؟",
+    "en": "NH₃ is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "نشادر",
+    "en": "Ammonia"
+   },
+   "x": [
+    {
+     "ar": "ثاني أكسيد الكربون",
+     "en": "Carbon dioxide"
+    },
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "الطباشير والحجر الجيري",
+     "en": "Chalk and limestone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ammonia",
+     "ev": [
+      "NH₃",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-029",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "CH₄ اسمه إيه في حياتنا العادية؟",
+    "en": "What is CH₄ better known as?"
+   },
+   "a": {
+    "ar": "غاز الميثان",
+    "en": "Methane"
+   },
+   "x": [
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "نشادر",
+     "en": "Ammonia"
+    },
+    {
+     "ar": "الكلور (المبيض)",
+     "en": "Bleach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Methane",
+     "ev": [
+      "Methane",
+      "ch4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-030",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي O₃ ده بتاع إيه؟",
+    "en": "O₃ is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "الأوزون",
+    "en": "Ozone"
+   },
+   "x": [
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "ثاني أكسيد الكربون",
+     "en": "Carbon dioxide"
+    },
+    {
+     "ar": "نشادر",
+     "en": "Ammonia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ozone",
+     "ev": [
+      "Ozone",
+      "chemical",
+      "formula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-031",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "N₂O اسمه إيه في حياتنا العادية؟",
+    "en": "What is N₂O better known as?"
+   },
+   "a": {
+    "ar": "غاز الضحك",
+    "en": "Laughing gas"
+   },
+   "x": [
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "نشادر",
+     "en": "Ammonia"
+    },
+    {
+     "ar": "سكر الجلوكوز",
+     "en": "Glucose"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nitrous oxide",
+     "ev": [
+      "Laughing gas",
+      "n2o"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-032",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي NaClO ده بتاع إيه؟",
+    "en": "NaClO is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "الكلور (المبيض)",
+    "en": "Bleach"
+   },
+   "x": [
+    {
+     "ar": "غاز الميثان",
+     "en": "Methane"
+    },
+    {
+     "ar": "ثاني أكسيد الكربون",
+     "en": "Carbon dioxide"
+    },
+    {
+     "ar": "نشادر",
+     "en": "Ammonia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sodium hypochlorite",
+     "ev": [
+      "Bleach",
+      "naclo",
+      "formulation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-033",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "CaCO₃ اسمه إيه في حياتنا العادية؟",
+    "en": "What is CaCO₃ better known as?"
+   },
+   "a": {
+    "ar": "الطباشير والحجر الجيري",
+    "en": "Chalk and limestone"
+   },
+   "x": [
+    {
+     "ar": "الصدا",
+     "en": "Rust"
+    },
+    {
+     "ar": "ملح الطعام",
+     "en": "Table salt"
+    },
+    {
+     "ar": "الرمل",
+     "en": "Sand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Calcium carbonate",
+     "ev": [
+      "chalk",
+      "caco3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-034",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "الرمز الكيميائي SiO₂ ده بتاع إيه؟",
+    "en": "SiO₂ is the chemical formula of what?"
+   },
+   "a": {
+    "ar": "الرمل",
+    "en": "Sand"
+   },
+   "x": [
+    {
+     "ar": "أول أكسيد الكربون",
+     "en": "Carbon monoxide"
+    },
+    {
+     "ar": "نشادر",
+     "en": "Ammonia"
+    },
+    {
+     "ar": "الطباشير والحجر الجيري",
+     "en": "Chalk and limestone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Silicon dioxide",
+     "ev": [
+      "Sand",
+      "sio2",
+      "chemical",
+      "formula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-035",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "chemical-name",
+   "q": {
+    "ar": "Fe₂O₃ اسمه إيه في حياتنا العادية؟",
+    "en": "What is Fe₂O₃ better known as?"
+   },
+   "a": {
+    "ar": "الصدا",
+    "en": "Rust"
+   },
+   "x": [
+    {
+     "ar": "الطباشير والحجر الجيري",
+     "en": "Chalk and limestone"
+    },
+    {
+     "ar": "غاز الضحك",
+     "en": "Laughing gas"
+    },
+    {
+     "ar": "الأوزون",
+     "en": "Ozone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron(III) oxide",
+     "ev": [
+      "Rust",
+      "fe2o3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-036",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Au بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Au?"
+   },
+   "a": {
+    "ar": "الدهب",
+    "en": "Gold"
+   },
+   "x": [
+    {
+     "ar": "الزئبق",
+     "en": "Mercury"
+    },
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "المغنيسيوم",
+     "en": "Magnesium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gold",
+     "ev": [
+      "Gold",
+      "element"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-038",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز H بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is H?"
+   },
+   "a": {
+    "ar": "الهيدروجين",
+    "en": "Hydrogen"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hydrogen",
+     "ev": [
+      "Hydrogen",
+      "period",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-048",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Zn بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Zn?"
+   },
+   "a": {
+    "ar": "الزنك",
+    "en": "Zinc"
+   },
+   "x": [
+    {
+     "ar": "الهيليوم",
+     "en": "Helium"
+    },
+    {
+     "ar": "اليود",
+     "en": "Iodine"
+    },
+    {
+     "ar": "المغنيسيوم",
+     "en": "Magnesium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zinc",
+     "ev": [
+      "Zinc",
+      "periodic",
+      "table",
+      "element"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-049",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Al بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Al?"
+   },
+   "a": {
+    "ar": "الألومنيوم",
+    "en": "Aluminium"
+   },
+   "x": [
+    {
+     "ar": "الكلور",
+     "en": "Chlorine"
+    },
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "البلاتين",
+     "en": "Platinum"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aluminium",
+     "ev": [
+      "Aluminium",
+      "periodicals",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-050",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Li بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Li?"
+   },
+   "a": {
+    "ar": "الليثيوم",
+    "en": "Lithium"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "المغنيسيوم",
+     "en": "Magnesium"
+    },
+    {
+     "ar": "البوتاسيوم",
+     "en": "Potassium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lithium",
+     "ev": [
+      "Lithium",
+      "periodic",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-051",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Si بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Si?"
+   },
+   "a": {
+    "ar": "السيليكون",
+    "en": "Silicon"
+   },
+   "x": [
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "الرصاص",
+     "en": "Lead"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Silicon",
+     "ev": [
+      "Silicon",
+      "periodic",
+      "table",
+      "element"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-052",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز U بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is U?"
+   },
+   "a": {
+    "ar": "اليورانيوم",
+    "en": "Uranium"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "السيليكون",
+     "en": "Silicon"
+    },
+    {
+     "ar": "النيتروجين",
+     "en": "Nitrogen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranium",
+     "ev": [
+      "Uranium",
+      "periodic",
+      "table",
+      "element"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-054",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز W بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is W?"
+   },
+   "a": {
+    "ar": "التنجستن",
+    "en": "Tungsten"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "الألومنيوم",
+     "en": "Aluminium"
+    },
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tungsten",
+     "ev": [
+      "Tungsten",
+      "periodic",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-055",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز P بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is P?"
+   },
+   "a": {
+    "ar": "الفوسفور",
+    "en": "Phosphorus"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "السيليكون",
+     "en": "Silicon"
+    },
+    {
+     "ar": "التنجستن",
+     "en": "Tungsten"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Phosphorus",
+     "ev": [
+      "Phosphorus",
+      "period",
+      "table",
+      "element"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-056",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Pt بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Pt?"
+   },
+   "a": {
+    "ar": "البلاتين",
+    "en": "Platinum"
+   },
+   "x": [
+    {
+     "ar": "الكلور",
+     "en": "Chlorine"
+    },
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Platinum",
+     "ev": [
+      "Platinum",
+      "periodic",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-057",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "element",
+   "q": {
+    "ar": "في الجدول الدوري، الرمز Ni بتاع أنهي عنصر؟",
+    "en": "On the periodic table, which element is Ni?"
+   },
+   "a": {
+    "ar": "النيكل",
+    "en": "Nickel"
+   },
+   "x": [
+    {
+     "ar": "القصدير",
+     "en": "Tin"
+    },
+    {
+     "ar": "الكربون",
+     "en": "Carbon"
+    },
+    {
+     "ar": "النحاس",
+     "en": "Copper"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nickel",
+     "ev": [
+      "Nickel",
+      "periodicals",
+      "table",
+      "elements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-058",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في نظرية النسبية؟",
+    "en": "Who is credited with the theory of relativity?"
+   },
+   "a": {
+    "ar": "ألبرت أينشتاين",
+    "en": "Albert Einstein"
+   },
+   "x": [
+    {
+     "ar": "ابن الهيثم",
+     "en": "Ibn al-Haytham"
+    },
+    {
+     "ar": "ماركوني",
+     "en": "Guglielmo Marconi"
+    },
+    {
+     "ar": "ألفريد فيجنر",
+     "en": "Alfred Wegener"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Theory of relativity",
+     "ev": [
+      "Albert Einstein",
+      "theory",
+      "relativity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-059",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف البنسلين؟",
+    "en": "Who is credited with the discovery of penicillin?"
+   },
+   "a": {
+    "ar": "ألكسندر فليمنج",
+    "en": "Alexander Fleming"
+   },
+   "x": [
+    {
+     "ar": "فريدريك بانتنج",
+     "en": "Frederick Banting"
+    },
+    {
+     "ar": "ألبرت أينشتاين",
+     "en": "Albert Einstein"
+    },
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penicillin",
+     "ev": [
+      "Alexander Fleming",
+      "discovered",
+      "penicillin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-060",
+   "cat": "w-science",
+   "d": 1,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في نظرية التطور بالانتخاب الطبيعي؟",
+    "en": "Who is credited with evolution by natural selection?"
+   },
+   "a": {
+    "ar": "تشارلز داروين",
+    "en": "Charles Darwin"
+   },
+   "x": [
+    {
+     "ar": "إدوين هابل",
+     "en": "Edwin Hubble"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    },
+    {
+     "ar": "جريجور مندل",
+     "en": "Gregor Mendel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Natural selection",
+     "ev": [
+      "Charles Darwin",
+      "evolution",
+      "natural",
+      "selection"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-061",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف الراديوم؟",
+    "en": "Who is credited with the discovery of radium?"
+   },
+   "a": {
+    "ar": "ماري كوري",
+    "en": "Marie Curie"
+   },
+   "x": [
+    {
+     "ar": "فريدريك بانتنج",
+     "en": "Frederick Banting"
+    },
+    {
+     "ar": "ديميتري مندلييف",
+     "en": "Dmitri Mendeleev"
+    },
+    {
+     "ar": "فيرنر هايزنبرج",
+     "en": "Werner Heisenberg"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Radium",
+     "ev": [
+      "Marie Curie",
+      "discovery",
+      "radium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-062",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في قوانين الوراثة على البسلة؟",
+    "en": "Who is credited with the laws of heredity, using pea plants?"
+   },
+   "a": {
+    "ar": "جريجور مندل",
+    "en": "Gregor Mendel"
+   },
+   "x": [
+    {
+     "ar": "ماركوني",
+     "en": "Guglielmo Marconi"
+    },
+    {
+     "ar": "الخوارزمي",
+     "en": "Al-Khwarizmi"
+    },
+    {
+     "ar": "ألفريد فيجنر",
+     "en": "Alfred Wegener"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mendelian inheritance",
+     "ev": [
+      "Gregor Mendel",
+      "laws",
+      "heredity",
+      "pea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-063",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف أشعة إكس؟",
+    "en": "Who is credited with the discovery of X-rays?"
+   },
+   "a": {
+    "ar": "فيلهلم رونتجن",
+    "en": "Wilhelm Röntgen"
+   },
+   "x": [
+    {
+     "ar": "تشارلز داروين",
+     "en": "Charles Darwin"
+    },
+    {
+     "ar": "إدوين هابل",
+     "en": "Edwin Hubble"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "X-ray",
+     "ev": [
+      "Wilhelm Röntgen",
+      "discovered",
+      "rays"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-064",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في البسترة؟",
+    "en": "Who is credited with pasteurisation?"
+   },
+   "a": {
+    "ar": "لويس باستير",
+    "en": "Louis Pasteur"
+   },
+   "x": [
+    {
+     "ar": "ألبرت أينشتاين",
+     "en": "Albert Einstein"
+    },
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie"
+    },
+    {
+     "ar": "ألفريد نوبل",
+     "en": "Alfred Nobel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pasteurization",
+     "ev": [
+      "Louis Pasteur",
+      "pasteurization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-065",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في البطارية الكهربية الأولى؟",
+    "en": "Who is credited with the first electric battery?"
+   },
+   "a": {
+    "ar": "أليساندرو فولتا",
+    "en": "Alessandro Volta"
+   },
+   "x": [
+    {
+     "ar": "جوزيف طومسون",
+     "en": "J. J. Thomson"
+    },
+    {
+     "ar": "فيرنر هايزنبرج",
+     "en": "Werner Heisenberg"
+    },
+    {
+     "ar": "إرنست رذرفورد",
+     "en": "Ernest Rutherford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Voltaic pile",
+     "ev": [
+      "Alessandro Volta",
+      "electricity",
+      "battery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-066",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في قانون الطفو؟",
+    "en": "Who is credited with the principle of buoyancy?"
+   },
+   "a": {
+    "ar": "أرشميدس",
+    "en": "Archimedes"
+   },
+   "x": [
+    {
+     "ar": "الخوارزمي",
+     "en": "Al-Khwarizmi"
+    },
+    {
+     "ar": "ألفريد فيجنر",
+     "en": "Alfred Wegener"
+    },
+    {
+     "ar": "ألكسندر جراهام بيل",
+     "en": "Alexander Graham Bell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Archimedes' principle",
+     "ev": [
+      "Archimedes",
+      "principle",
+      "buoyancy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-067",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في تأسيس علم الجبر؟",
+    "en": "Who is credited with founding algebra as a subject?"
+   },
+   "a": {
+    "ar": "الخوارزمي",
+    "en": "Al-Khwarizmi"
+   },
+   "x": [
+    {
+     "ar": "مايكل فاراداي",
+     "en": "Michael Faraday"
+    },
+    {
+     "ar": "إدوين هابل",
+     "en": "Edwin Hubble"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Algebra",
+     "ev": [
+      "Al-Khwarizmi",
+      "algebraic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-068",
+   "cat": "w-science",
+   "d": 2,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في تلغراف الراديو (اللاسلكي)؟",
+    "en": "Who is credited with radio telegraphy?"
+   },
+   "a": {
+    "ar": "ماركوني",
+    "en": "Guglielmo Marconi"
+   },
+   "x": [
+    {
+     "ar": "فريدريك بانتنج",
+     "en": "Frederick Banting"
+    },
+    {
+     "ar": "فيرنر هايزنبرج",
+     "en": "Werner Heisenberg"
+    },
+    {
+     "ar": "إرنست رذرفورد",
+     "en": "Ernest Rutherford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wireless telegraphy",
+     "ev": [
+      "Marconi",
+      "radiotelegraphy",
+      "telegram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-069",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف الإلكترون؟",
+    "en": "Who is credited with the discovery of the electron?"
+   },
+   "a": {
+    "ar": "جوزيف طومسون",
+    "en": "J. J. Thomson"
+   },
+   "x": [
+    {
+     "ar": "فيرنر هايزنبرج",
+     "en": "Werner Heisenberg"
+    },
+    {
+     "ar": "إرنست رذرفورد",
+     "en": "Ernest Rutherford"
+    },
+    {
+     "ar": "كوبرنيكوس",
+     "en": "Nicolaus Copernicus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Electron",
+     "ev": [
+      "J. J. Thomson",
+      "discovered",
+      "electron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-070",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف نواة الذرة؟",
+    "en": "Who is credited with the discovery of the atomic nucleus?"
+   },
+   "a": {
+    "ar": "إرنست رذرفورد",
+    "en": "Ernest Rutherford"
+   },
+   "x": [
+    {
+     "ar": "أرشميدس",
+     "en": "Archimedes"
+    },
+    {
+     "ar": "ديميتري مندلييف",
+     "en": "Dmitri Mendeleev"
+    },
+    {
+     "ar": "ابن الهيثم",
+     "en": "Ibn al-Haytham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atomic nucleus",
+     "ev": [
+      "Ernest Rutherford",
+      "discovered",
+      "atomic",
+      "nucleus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-071",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في مبدأ عدم اليقين؟",
+    "en": "Who is credited with the uncertainty principle?"
+   },
+   "a": {
+    "ar": "فيرنر هايزنبرج",
+    "en": "Werner Heisenberg"
+   },
+   "x": [
+    {
+     "ar": "إدوين هابل",
+     "en": "Edwin Hubble"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    },
+    {
+     "ar": "جريجور مندل",
+     "en": "Gregor Mendel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uncertainty principle",
+     "ev": [
+      "Werner Heisenberg",
+      "uncertainty",
+      "principle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-072",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف الأنسولين؟",
+    "en": "Who is credited with the discovery of insulin?"
+   },
+   "a": {
+    "ar": "فريدريك بانتنج",
+    "en": "Frederick Banting"
+   },
+   "x": [
+    {
+     "ar": "كوبرنيكوس",
+     "en": "Nicolaus Copernicus"
+    },
+    {
+     "ar": "أرشميدس",
+     "en": "Archimedes"
+    },
+    {
+     "ar": "الخوارزمي",
+     "en": "Al-Khwarizmi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "Frederick Banting",
+      "credited",
+      "discovery",
+      "insulin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-073",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في نظرية انجراف القارات؟",
+    "en": "Who is credited with the theory of continental drift?"
+   },
+   "a": {
+    "ar": "ألفريد فيجنر",
+    "en": "Alfred Wegener"
+   },
+   "x": [
+    {
+     "ar": "ألبرت أينشتاين",
+     "en": "Albert Einstein"
+    },
+    {
+     "ar": "فيلهلم رونتجن",
+     "en": "Wilhelm Röntgen"
+    },
+    {
+     "ar": "ديميتري مندلييف",
+     "en": "Dmitri Mendeleev"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Continental drift",
+     "ev": [
+      "Alfred Wegener",
+      "continents",
+      "drifted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-074",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في اكتشاف إن الكون بيتمدد؟",
+    "en": "Who is credited with finding evidence that the universe expands?"
+   },
+   "a": {
+    "ar": "إدوين هابل",
+    "en": "Edwin Hubble"
+   },
+   "x": [
+    {
+     "ar": "ألبرت أينشتاين",
+     "en": "Albert Einstein"
+    },
+    {
+     "ar": "ألكسندر جراهام بيل",
+     "en": "Alexander Graham Bell"
+    },
+    {
+     "ar": "جيمس واط",
+     "en": "James Watt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hubble's law",
+     "ev": [
+      "Edwin Hubble",
+      "universe",
+      "expanding"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-075",
+   "cat": "w-science",
+   "d": 3,
+   "type": "mc",
+   "set": "discovery",
+   "q": {
+    "ar": "مين اللي ليه الفضل في كتاب المناظر في البصريات؟",
+    "en": "Who is credited with the Book of Optics?"
+   },
+   "a": {
+    "ar": "ابن الهيثم",
+    "en": "Ibn al-Haytham"
+   },
+   "x": [
+    {
+     "ar": "تشارلز داروين",
+     "en": "Charles Darwin"
+    },
+    {
+     "ar": "إدوين هابل",
+     "en": "Edwin Hubble"
+    },
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Book of Optics",
+     "ev": [
+      "Ibn al-Haytham",
+      "optics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-076",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من المعادن؟",
+    "en": "Which of these is not a metal?"
+   },
+   "a": {
+    "ar": "السيكويا",
+    "en": "Sequoia"
+   },
+   "x": [
+    {
+     "ar": "النحاس",
+     "en": "Copper"
+    },
+    {
+     "ar": "الزنك",
+     "en": "Zinc"
+    },
+    {
+     "ar": "النيكل",
+     "en": "Nickel"
+    }
+   ],
+   "why": {
+    "ar": "السيكويا شجرة، والباقي من المعادن.",
+    "en": "Sequoia is a tree; each of the others is a metal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sequoiadendron giganteum",
+     "ev": [
+      "Sequoiadendron giganteum",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Copper",
+     "ev": [
+      "Copper",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zinc",
+     "ev": [
+      "Zinc",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nickel",
+     "ev": [
+      "Nickel",
+      "metal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-077",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من المعادن؟",
+    "en": "Which of these is not a metal?"
+   },
+   "a": {
+    "ar": "ألتوكيومولوس",
+    "en": "Altocumulus"
+   },
+   "x": [
+    {
+     "ar": "التيتانيوم",
+     "en": "Titanium"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    }
+   ],
+   "why": {
+    "ar": "ألتوكيومولوس نوع سحاب، والباقي من المعادن.",
+    "en": "Altocumulus is a kind of cloud; each of the others is a metal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Altocumulus cloud",
+     "ev": [
+      "Altocumulus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanium",
+     "ev": [
+      "Titanium",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iron",
+     "ev": [
+      "Iron",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gold",
+     "ev": [
+      "Gold",
+      "metal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-078",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من المعادن؟",
+    "en": "Which of these is not a metal?"
+   },
+   "a": {
+    "ar": "الزهرة",
+    "en": "Venus"
+   },
+   "x": [
+    {
+     "ar": "النحاس",
+     "en": "Copper"
+    },
+    {
+     "ar": "النيكل",
+     "en": "Nickel"
+    },
+    {
+     "ar": "التيتانيوم",
+     "en": "Titanium"
+    }
+   ],
+   "why": {
+    "ar": "الزهرة كوكب، والباقي من المعادن.",
+    "en": "Venus is a planet; each of the others is a metal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Copper",
+     "ev": [
+      "Copper",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nickel",
+     "ev": [
+      "Nickel",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanium",
+     "ev": [
+      "Titanium",
+      "metal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-079",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من المعادن؟",
+    "en": "Which of these is not a metal?"
+   },
+   "a": {
+    "ar": "الأكسجين",
+    "en": "Oxygen"
+   },
+   "x": [
+    {
+     "ar": "الزنك",
+     "en": "Zinc"
+    },
+    {
+     "ar": "الدهب",
+     "en": "Gold"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    }
+   ],
+   "why": {
+    "ar": "الأكسجين من الغازات، والباقي من المعادن.",
+    "en": "Oxygen is a gas; each of the others is a metal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oxygen",
+     "ev": [
+      "Oxygen",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zinc",
+     "ev": [
+      "Zinc",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gold",
+     "ev": [
+      "Gold",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iron",
+     "ev": [
+      "Iron",
+      "metal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-080",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من الغازات؟",
+    "en": "Which of these is not a gas?"
+   },
+   "a": {
+    "ar": "الأرز اللبناني",
+    "en": "Cedar of Lebanon"
+   },
+   "x": [
+    {
+     "ar": "النيتروجين",
+     "en": "Nitrogen"
+    },
+    {
+     "ar": "الأرجون",
+     "en": "Argon"
+    },
+    {
+     "ar": "الأكسجين",
+     "en": "Oxygen"
+    }
+   ],
+   "why": {
+    "ar": "الأرز اللبناني شجرة، والباقي من الغازات.",
+    "en": "Cedar of Lebanon is a tree; each of the others is a gas."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cedrus libani",
+     "ev": [
+      "Cedrus libani",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nitrogen",
+     "ev": [
+      "Nitrogen",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Argon",
+     "ev": [
+      "Argon",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oxygen",
+     "ev": [
+      "Oxygen",
+      "gas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-081",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من الغازات؟",
+    "en": "Which of these is not a gas?"
+   },
+   "a": {
+    "ar": "زحل",
+    "en": "Saturn"
+   },
+   "x": [
+    {
+     "ar": "الهيليوم",
+     "en": "Helium"
+    },
+    {
+     "ar": "الأوزون",
+     "en": "Ozone"
+    },
+    {
+     "ar": "الميثان",
+     "en": "Methane"
+    }
+   ],
+   "why": {
+    "ar": "زحل كوكب، والباقي من الغازات.",
+    "en": "Saturn is a planet; each of the others is a gas."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Helium",
+     "ev": [
+      "Helium",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ozone",
+     "ev": [
+      "Ozone",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Methane",
+     "ev": [
+      "Methane",
+      "gas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-082",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من الغازات؟",
+    "en": "Which of these is not a gas?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "النيتروجين",
+     "en": "Nitrogen"
+    },
+    {
+     "ar": "الميثان",
+     "en": "Methane"
+    },
+    {
+     "ar": "الهيليوم",
+     "en": "Helium"
+    }
+   ],
+   "why": {
+    "ar": "المشتري كوكب، والباقي من الغازات.",
+    "en": "Jupiter is a planet; each of the others is a gas."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nitrogen",
+     "ev": [
+      "Nitrogen",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Methane",
+     "ev": [
+      "Methane",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Helium",
+     "ev": [
+      "Helium",
+      "gas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-083",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش من الغازات؟",
+    "en": "Which of these is not a gas?"
+   },
+   "a": {
+    "ar": "ترايسيراتوبس",
+    "en": "Triceratops"
+   },
+   "x": [
+    {
+     "ar": "الأكسجين",
+     "en": "Oxygen"
+    },
+    {
+     "ar": "الأوزون",
+     "en": "Ozone"
+    },
+    {
+     "ar": "الأرجون",
+     "en": "Argon"
+    }
+   ],
+   "why": {
+    "ar": "ترايسيراتوبس ديناصور، والباقي من الغازات.",
+    "en": "Triceratops is a dinosaur; each of the others is a gas."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Triceratops",
+     "ev": [
+      "Triceratops",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oxygen",
+     "ev": [
+      "Oxygen",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ozone",
+     "ev": [
+      "Ozone",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Argon",
+     "ev": [
+      "Argon",
+      "gas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-084",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "نيمبوستراتوس",
+    "en": "Nimbostratus"
+   },
+   "x": [
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    }
+   ],
+   "why": {
+    "ar": "نيمبوستراتوس نوع سحاب، والباقي كوكب.",
+    "en": "Nimbostratus is a kind of cloud; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nimbostratus cloud",
+     "ev": [
+      "Nimbostratus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-085",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "السفير",
+    "en": "Sapphire"
+   },
+   "x": [
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    }
+   ],
+   "why": {
+    "ar": "السفير حجر كريم، والباقي كوكب.",
+    "en": "Sapphire is a gemstone; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sapphire",
+     "ev": [
+      "Sapphire",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mercury (planet)",
+     "ev": [
+      "Mercury",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-086",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "الميثان",
+    "en": "Methane"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    }
+   ],
+   "why": {
+    "ar": "الميثان من الغازات، والباقي كوكب.",
+    "en": "Methane is a gas; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Methane",
+     "ev": [
+      "Methane",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-087",
+   "cat": "w-science",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "سبينوصور",
+    "en": "Spinosaurus"
+   },
+   "x": [
+    {
+     "ar": "عطارد",
+     "en": "Mercury"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    }
+   ],
+   "why": {
+    "ar": "سبينوصور ديناصور، والباقي كوكب.",
+    "en": "Spinosaurus is a dinosaur; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spinosaurus",
+     "ev": [
+      "Spinosaurus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mercury (planet)",
+     "ev": [
+      "Mercury",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-088",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش ديناصور؟",
+    "en": "Which of these is not a dinosaur?"
+   },
+   "a": {
+    "ar": "البلوط",
+    "en": "Oak"
+   },
+   "x": [
+    {
+     "ar": "سبينوصور",
+     "en": "Spinosaurus"
+    },
+    {
+     "ar": "ترايسيراتوبس",
+     "en": "Triceratops"
+    },
+    {
+     "ar": "ديبلودوكس",
+     "en": "Diplodocus"
+    }
+   ],
+   "why": {
+    "ar": "البلوط شجرة، والباقي ديناصور.",
+    "en": "Oak is a tree; each of the others is a dinosaur."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oak",
+     "ev": [
+      "Oak",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spinosaurus",
+     "ev": [
+      "Spinosaurus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triceratops",
+     "ev": [
+      "Triceratops",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Diplodocus",
+     "ev": [
+      "Diplodocus",
+      "dinosaur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-089",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش ديناصور؟",
+    "en": "Which of these is not a dinosaur?"
+   },
+   "a": {
+    "ar": "الياقوت الأحمر",
+    "en": "Ruby"
+   },
+   "x": [
+    {
+     "ar": "تيرانوصور",
+     "en": "Tyrannosaurus"
+    },
+    {
+     "ar": "ستيجوصور",
+     "en": "Stegosaurus"
+    },
+    {
+     "ar": "فيلوسيرابتور",
+     "en": "Velociraptor"
+    }
+   ],
+   "why": {
+    "ar": "الياقوت الأحمر حجر كريم، والباقي ديناصور.",
+    "en": "Ruby is a gemstone; each of the others is a dinosaur."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ruby",
+     "ev": [
+      "Ruby",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyrannosaurus",
+     "ev": [
+      "Tyrannosaurus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stegosaurus",
+     "ev": [
+      "Stegosaurus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Velociraptor",
+     "ev": [
+      "Velociraptor",
+      "dinosaur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-090",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش ديناصور؟",
+    "en": "Which of these is not a dinosaur?"
+   },
+   "a": {
+    "ar": "الأوبال",
+    "en": "Opal"
+   },
+   "x": [
+    {
+     "ar": "ترايسيراتوبس",
+     "en": "Triceratops"
+    },
+    {
+     "ar": "ديبلودوكس",
+     "en": "Diplodocus"
+    },
+    {
+     "ar": "ستيجوصور",
+     "en": "Stegosaurus"
+    }
+   ],
+   "why": {
+    "ar": "الأوبال حجر كريم، والباقي ديناصور.",
+    "en": "Opal is a gemstone; each of the others is a dinosaur."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Opal",
+     "ev": [
+      "Opal",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triceratops",
+     "ev": [
+      "Triceratops",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Diplodocus",
+     "ev": [
+      "Diplodocus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stegosaurus",
+     "ev": [
+      "Stegosaurus",
+      "dinosaur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-091",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش ديناصور؟",
+    "en": "Which of these is not a dinosaur?"
+   },
+   "a": {
+    "ar": "القيقب",
+    "en": "Maple"
+   },
+   "x": [
+    {
+     "ar": "سبينوصور",
+     "en": "Spinosaurus"
+    },
+    {
+     "ar": "فيلوسيرابتور",
+     "en": "Velociraptor"
+    },
+    {
+     "ar": "تيرانوصور",
+     "en": "Tyrannosaurus"
+    }
+   ],
+   "why": {
+    "ar": "القيقب شجرة، والباقي ديناصور.",
+    "en": "Maple is a tree; each of the others is a dinosaur."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maple",
+     "ev": [
+      "Maple",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spinosaurus",
+     "ev": [
+      "Spinosaurus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Velociraptor",
+     "ev": [
+      "Velociraptor",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyrannosaurus",
+     "ev": [
+      "Tyrannosaurus",
+      "dinosaur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-092",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش حجر كريم؟",
+    "en": "Which of these is not a gemstone?"
+   },
+   "a": {
+    "ar": "الباوباب",
+    "en": "Baobab"
+   },
+   "x": [
+    {
+     "ar": "السفير",
+     "en": "Sapphire"
+    },
+    {
+     "ar": "الأوبال",
+     "en": "Opal"
+    },
+    {
+     "ar": "الجمشت",
+     "en": "Amethyst"
+    }
+   ],
+   "why": {
+    "ar": "الباوباب شجرة، والباقي حجر كريم.",
+    "en": "Baobab is a tree; each of the others is a gemstone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adansonia",
+     "ev": [
+      "Adansonia",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sapphire",
+     "ev": [
+      "Sapphire",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Opal",
+     "ev": [
+      "Opal",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amethyst",
+     "ev": [
+      "Amethyst",
+      "gemstone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-093",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش حجر كريم؟",
+    "en": "Which of these is not a gemstone?"
+   },
+   "a": {
+    "ar": "التيتانيوم",
+    "en": "Titanium"
+   },
+   "x": [
+    {
+     "ar": "التوباز",
+     "en": "Topaz"
+    },
+    {
+     "ar": "الزمرد",
+     "en": "Emerald"
+    },
+    {
+     "ar": "الياقوت الأحمر",
+     "en": "Ruby"
+    }
+   ],
+   "why": {
+    "ar": "التيتانيوم من المعادن، والباقي حجر كريم.",
+    "en": "Titanium is a metal; each of the others is a gemstone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titanium",
+     "ev": [
+      "Titanium",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Topaz",
+     "ev": [
+      "Topaz",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Emerald",
+     "ev": [
+      "Emerald",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ruby",
+     "ev": [
+      "Ruby",
+      "gemstone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-094",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش حجر كريم؟",
+    "en": "Which of these is not a gemstone?"
+   },
+   "a": {
+    "ar": "أورانوس",
+    "en": "Uranus"
+   },
+   "x": [
+    {
+     "ar": "الياقوت الأحمر",
+     "en": "Ruby"
+    },
+    {
+     "ar": "السفير",
+     "en": "Sapphire"
+    },
+    {
+     "ar": "الجمشت",
+     "en": "Amethyst"
+    }
+   ],
+   "why": {
+    "ar": "أورانوس كوكب، والباقي حجر كريم.",
+    "en": "Uranus is a planet; each of the others is a gemstone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ruby",
+     "ev": [
+      "Ruby",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sapphire",
+     "ev": [
+      "Sapphire",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amethyst",
+     "ev": [
+      "Amethyst",
+      "gemstone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-095",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش حجر كريم؟",
+    "en": "Which of these is not a gemstone?"
+   },
+   "a": {
+    "ar": "الدهب",
+    "en": "Gold"
+   },
+   "x": [
+    {
+     "ar": "الأوبال",
+     "en": "Opal"
+    },
+    {
+     "ar": "التوباز",
+     "en": "Topaz"
+    },
+    {
+     "ar": "الزمرد",
+     "en": "Emerald"
+    }
+   ],
+   "why": {
+    "ar": "الدهب من المعادن، والباقي حجر كريم.",
+    "en": "Gold is a metal; each of the others is a gemstone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gold",
+     "ev": [
+      "Gold",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Opal",
+     "ev": [
+      "Opal",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Topaz",
+     "ev": [
+      "Topaz",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Emerald",
+     "ev": [
+      "Emerald",
+      "gemstone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-096",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش شجرة؟",
+    "en": "Which of these is not a tree?"
+   },
+   "a": {
+    "ar": "الزمرد",
+    "en": "Emerald"
+   },
+   "x": [
+    {
+     "ar": "السيكويا",
+     "en": "Sequoia"
+    },
+    {
+     "ar": "الباوباب",
+     "en": "Baobab"
+    },
+    {
+     "ar": "القيقب",
+     "en": "Maple"
+    }
+   ],
+   "why": {
+    "ar": "الزمرد حجر كريم، والباقي شجرة.",
+    "en": "Emerald is a gemstone; each of the others is a tree."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emerald",
+     "ev": [
+      "Emerald",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sequoiadendron giganteum",
+     "ev": [
+      "Sequoiadendron giganteum",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adansonia",
+     "ev": [
+      "Adansonia",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maple",
+     "ev": [
+      "Maple",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-097",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش شجرة؟",
+    "en": "Which of these is not a tree?"
+   },
+   "a": {
+    "ar": "النيتروجين",
+    "en": "Nitrogen"
+   },
+   "x": [
+    {
+     "ar": "الكافور",
+     "en": "Eucalyptus"
+    },
+    {
+     "ar": "البلوط",
+     "en": "Oak"
+    },
+    {
+     "ar": "الأرز اللبناني",
+     "en": "Cedar of Lebanon"
+    }
+   ],
+   "why": {
+    "ar": "النيتروجين من الغازات، والباقي شجرة.",
+    "en": "Nitrogen is a gas; each of the others is a tree."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nitrogen",
+     "ev": [
+      "Nitrogen",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eucalyptus",
+     "ev": [
+      "Eucalyptus",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oak",
+     "ev": [
+      "Oak",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cedrus libani",
+     "ev": [
+      "Cedrus libani",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-098",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش شجرة؟",
+    "en": "Which of these is not a tree?"
+   },
+   "a": {
+    "ar": "ديبلودوكس",
+    "en": "Diplodocus"
+   },
+   "x": [
+    {
+     "ar": "الأرز اللبناني",
+     "en": "Cedar of Lebanon"
+    },
+    {
+     "ar": "السيكويا",
+     "en": "Sequoia"
+    },
+    {
+     "ar": "البلوط",
+     "en": "Oak"
+    }
+   ],
+   "why": {
+    "ar": "ديبلودوكس ديناصور، والباقي شجرة.",
+    "en": "Diplodocus is a dinosaur; each of the others is a tree."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diplodocus",
+     "ev": [
+      "Diplodocus",
+      "dinosaur"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cedrus libani",
+     "ev": [
+      "Cedrus libani",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sequoiadendron giganteum",
+     "ev": [
+      "Sequoiadendron giganteum",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oak",
+     "ev": [
+      "Oak",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-099",
+   "cat": "w-science",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش شجرة؟",
+    "en": "Which of these is not a tree?"
+   },
+   "a": {
+    "ar": "الزنك",
+    "en": "Zinc"
+   },
+   "x": [
+    {
+     "ar": "الكافور",
+     "en": "Eucalyptus"
+    },
+    {
+     "ar": "الباوباب",
+     "en": "Baobab"
+    },
+    {
+     "ar": "القيقب",
+     "en": "Maple"
+    }
+   ],
+   "why": {
+    "ar": "الزنك من المعادن، والباقي شجرة.",
+    "en": "Zinc is a metal; each of the others is a tree."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zinc",
+     "ev": [
+      "Zinc",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eucalyptus",
+     "ev": [
+      "Eucalyptus",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adansonia",
+     "ev": [
+      "Adansonia",
+      "tree"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maple",
+     "ev": [
+      "Maple",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-100",
+   "cat": "w-science",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش نوع سحاب؟",
+    "en": "Which of these is not a kind of cloud?"
+   },
+   "a": {
+    "ar": "الجمشت",
+    "en": "Amethyst"
+   },
+   "x": [
+    {
+     "ar": "نيمبوستراتوس",
+     "en": "Nimbostratus"
+    },
+    {
+     "ar": "الطبقي (ستراتوس)",
+     "en": "Stratus"
+    },
+    {
+     "ar": "الركام (كيومولوس)",
+     "en": "Cumulus"
+    }
+   ],
+   "why": {
+    "ar": "الجمشت حجر كريم، والباقي نوع سحاب.",
+    "en": "Amethyst is a gemstone; each of the others is a kind of cloud."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amethyst",
+     "ev": [
+      "Amethyst",
+      "gemstone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nimbostratus cloud",
+     "ev": [
+      "Nimbostratus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stratus cloud",
+     "ev": [
+      "Stratus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumulus cloud",
+     "ev": [
+      "Cumulus",
+      "cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-101",
+   "cat": "w-science",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش نوع سحاب؟",
+    "en": "Which of these is not a kind of cloud?"
+   },
+   "a": {
+    "ar": "الحديد",
+    "en": "Iron"
+   },
+   "x": [
+    {
+     "ar": "السمحاق (سيروس)",
+     "en": "Cirrus"
+    },
+    {
+     "ar": "المزن الركامي (كيومولونيمبوس)",
+     "en": "Cumulonimbus"
+    },
+    {
+     "ar": "ألتوكيومولوس",
+     "en": "Altocumulus"
+    }
+   ],
+   "why": {
+    "ar": "الحديد من المعادن، والباقي نوع سحاب.",
+    "en": "Iron is a metal; each of the others is a kind of cloud."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron",
+     "ev": [
+      "Iron",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cirrus cloud",
+     "ev": [
+      "Cirrus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumulonimbus cloud",
+     "ev": [
+      "Cumulonimbus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Altocumulus cloud",
+     "ev": [
+      "Altocumulus",
+      "cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-102",
+   "cat": "w-science",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش نوع سحاب؟",
+    "en": "Which of these is not a kind of cloud?"
+   },
+   "a": {
+    "ar": "الهيليوم",
+    "en": "Helium"
+   },
+   "x": [
+    {
+     "ar": "نيمبوستراتوس",
+     "en": "Nimbostratus"
+    },
+    {
+     "ar": "المزن الركامي (كيومولونيمبوس)",
+     "en": "Cumulonimbus"
+    },
+    {
+     "ar": "الطبقي (ستراتوس)",
+     "en": "Stratus"
+    }
+   ],
+   "why": {
+    "ar": "الهيليوم من الغازات، والباقي نوع سحاب.",
+    "en": "Helium is a gas; each of the others is a kind of cloud."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Helium",
+     "ev": [
+      "Helium",
+      "gas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nimbostratus cloud",
+     "ev": [
+      "Nimbostratus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumulonimbus cloud",
+     "ev": [
+      "Cumulonimbus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stratus cloud",
+     "ev": [
+      "Stratus",
+      "cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-103",
+   "cat": "w-science",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-science",
+   "q": {
+    "ar": "مين فيهم مش نوع سحاب؟",
+    "en": "Which of these is not a kind of cloud?"
+   },
+   "a": {
+    "ar": "النحاس",
+    "en": "Copper"
+   },
+   "x": [
+    {
+     "ar": "ألتوكيومولوس",
+     "en": "Altocumulus"
+    },
+    {
+     "ar": "السمحاق (سيروس)",
+     "en": "Cirrus"
+    },
+    {
+     "ar": "الركام (كيومولوس)",
+     "en": "Cumulus"
+    }
+   ],
+   "why": {
+    "ar": "النحاس من المعادن، والباقي نوع سحاب.",
+    "en": "Copper is a metal; each of the others is a kind of cloud."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Copper",
+     "ev": [
+      "Copper",
+      "metal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Altocumulus cloud",
+     "ev": [
+      "Altocumulus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cirrus cloud",
+     "ev": [
+      "Cirrus",
+      "cloud"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumulus cloud",
+     "ev": [
+      "Cumulus",
+      "cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-104",
+   "cat": "w-science",
+   "d": 1,
+   "type": "order",
+   "set": "invention-order",
+   "q": {
+    "ar": "رتب الاختراعات دي من الأقدم للأحدث.",
+    "en": "Put these inventions in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "المترو (لندن)",
+     "en": "the first underground railway",
+     "v": "1863"
+    },
+    {
+     "ar": "التليفون",
+     "en": "the telephone",
+     "v": "1876"
+    },
+    {
+     "ar": "طيارة الأخوين رايت",
+     "en": "the Wright brothers' plane",
+     "v": "1903"
+    },
+    {
+     "ar": "الويب (WWW)",
+     "en": "the World Wide Web",
+     "v": "1989"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "London Underground",
+     "ev": [
+      "1863",
+      "underground",
+      "london",
+      "railway"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Telephone",
+     "ev": [
+      "1876",
+      "telephone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wright Flyer",
+     "ev": [
+      "1903",
+      "wright",
+      "flyer",
+      "brothers"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "World Wide Web",
+     "ev": [
+      "1989",
+      "wide",
+      "web",
+      "www"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-105",
+   "cat": "w-science",
+   "d": 3,
+   "type": "order",
+   "set": "invention-order",
+   "q": {
+    "ar": "رتب الاختراعات دي من الأقدم للأحدث.",
+    "en": "Put these inventions in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "منطاد الهوا السخن",
+     "en": "the hot air balloon",
+     "v": "1783"
+    },
+    {
+     "ar": "طريقة برايل",
+     "en": "Braille",
+     "v": "1824"
+    },
+    {
+     "ar": "لمبة إديسون",
+     "en": "Edison's light bulb",
+     "v": "1879"
+    },
+    {
+     "ar": "البنسلين",
+     "en": "penicillin",
+     "v": "1928"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hot air balloon",
+     "ev": [
+      "1783",
+      "hot",
+      "air",
+      "balloon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Braille",
+     "ev": [
+      "1824",
+      "braille"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Incandescent light bulb",
+     "ev": [
+      "1879",
+      "edison",
+      "lightbulb",
+      "invented"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penicillin",
+     "ev": [
+      "1928",
+      "penicillin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-106",
+   "cat": "w-science",
+   "d": 2,
+   "type": "order",
+   "set": "invention-order",
+   "q": {
+    "ar": "رتب الاختراعات دي من الأقدم للأحدث.",
+    "en": "Put these inventions in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الديناميت",
+     "en": "dynamite",
+     "v": "1867"
+    },
+    {
+     "ar": "الميكروويف في السوق",
+     "en": "the microwave oven on sale",
+     "v": "1947"
+    },
+    {
+     "ar": "مكعب روبيك",
+     "en": "the Rubik's Cube",
+     "v": "1974"
+    },
+    {
+     "ar": "أول نعجة مستنسخة (دوللي)",
+     "en": "Dolly the cloned sheep",
+     "v": "1996"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dynamite",
+     "ev": [
+      "1867",
+      "dynamite",
+      "inventions"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Microwave oven",
+     "ev": [
+      "1947",
+      "microwave",
+      "oven",
+      "inventor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rubik's Cube",
+     "ev": [
+      "1974",
+      "rubik",
+      "cube",
+      "invented"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dolly (sheep)",
+     "ev": [
+      "1996",
+      "dolly",
+      "cloned",
+      "sheep"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-107",
+   "cat": "w-science",
+   "d": 2,
+   "type": "order",
+   "set": "invention-order",
+   "q": {
+    "ar": "رتب الاختراعات دي من الأقدم للأحدث.",
+    "en": "Put these inventions in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "السماعة الطبية",
+     "en": "the stethoscope",
+     "v": "1816"
+    },
+    {
+     "ar": "القلم الجاف",
+     "en": "the ballpoint pen patent",
+     "v": "1888"
+    },
+    {
+     "ar": "أول قمر صناعي (سبوتنيك)",
+     "en": "the first satellite, Sputnik",
+     "v": "1957"
+    },
+    {
+     "ar": "تليفون المحمول الأول",
+     "en": "the first handheld mobile phone",
+     "v": "1973"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stethoscope",
+     "ev": [
+      "1816",
+      "stethoscope",
+      "inventor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ballpoint pen",
+     "ev": [
+      "1888",
+      "ballpoint",
+      "pen",
+      "patent"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sputnik 1",
+     "ev": [
+      "1957",
+      "sputnik",
+      "satellite"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mobile phone",
+     "ev": [
+      "1973",
+      "mobile",
+      "handheld",
+      "phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-108",
+   "cat": "w-science",
+   "d": 3,
+   "type": "order",
+   "set": "invention-order",
+   "q": {
+    "ar": "رتب الاختراعات دي من الأقدم للأحدث.",
+    "en": "Put these inventions in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "آلة الطباعة بالحروف المتحركة في أوروبا",
+     "en": "Gutenberg's printing press",
+     "v": "1440"
+    },
+    {
+     "ar": "الشريط اللاصق (سكوتش)",
+     "en": "Scotch Tape",
+     "v": "1930"
+    },
+    {
+     "ar": "الترانزستور",
+     "en": "the transistor",
+     "v": "1947"
+    },
+    {
+     "ar": "أول زراعة قلب بشري",
+     "en": "the first human heart transplant",
+     "v": "1967"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Printing press",
+     "ev": [
+      "1440",
+      "gutenberg",
+      "printing",
+      "press"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scotch Tape",
+     "ev": [
+      "1930",
+      "scotch",
+      "tape",
+      "inventor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Transistor",
+     "ev": [
+      "1947",
+      "transistor",
+      "inventor"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Heart transplantation",
+     "ev": [
+      "1967",
+      "heart",
+      "transplant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-109",
+   "cat": "w-science",
+   "d": 1,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "التليفون اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did the telephone first appear?"
+   },
+   "a": 1876,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Telephone",
+     "ev": [
+      "1876",
+      "telephone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-110",
+   "cat": "w-science",
+   "d": 1,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "تليفون المحمول الأول اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did the first handheld mobile phone first appear?"
+   },
+   "a": 1973,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mobile phone",
+     "ev": [
+      "1973",
+      "handheld",
+      "mobile",
+      "phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-111",
+   "cat": "w-science",
+   "d": 2,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "الديناميت اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did dynamite first appear?"
+   },
+   "a": 1867,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dynamite",
+     "ev": [
+      "1867",
+      "dynamite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-112",
+   "cat": "w-science",
+   "d": 2,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "البنسلين اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did penicillin first appear?"
+   },
+   "a": 1928,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penicillin",
+     "ev": [
+      "1928",
+      "penicillin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-113",
+   "cat": "w-science",
+   "d": 2,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "أول نعجة مستنسخة (دوللي) اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did Dolly the cloned sheep first appear?"
+   },
+   "a": 1996,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dolly (sheep)",
+     "ev": [
+      "1996",
+      "dolly",
+      "cloned",
+      "sheep"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-science-6-114",
+   "cat": "w-science",
+   "d": 3,
+   "type": "num",
+   "set": "invention-order-num",
+   "q": {
+    "ar": "السماعة الطبية اتعمل لأول مرة سنة كام؟",
+    "en": "In which year did the stethoscope first appear?"
+   },
+   "a": 1816,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stethoscope",
+     "ev": [
+      "1816",
+      "stethoscope"
+     ]
+    }
+   ]
+  }
+ ]
+}

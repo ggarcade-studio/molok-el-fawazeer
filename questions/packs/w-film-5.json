@@ -1,0 +1,6728 @@
+{
+ "pack": "w-film-5",
+ "questions": [
+  {
+   "id": "w-film-5-001",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الطيب والشرس والقبيح",
+     "en": "The Good, the Bad and the Ugly",
+     "v": "1966"
+    },
+    {
+     "ar": "شريك",
+     "en": "Shrek",
+     "v": "2001"
+    },
+    {
+     "ar": "فروزن",
+     "en": "Frozen",
+     "v": "2013"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Good, the Bad and the Ugly",
+     "ev": [
+      "1966",
+      "good",
+      "bad",
+      "ugly"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shrek",
+     "ev": [
+      "2001",
+      "shrek",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frozen (2013 film)",
+     "ev": [
+      "2013",
+      "frozen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coco (2017 film)",
+     "ev": [
+      "2017",
+      "coco",
+      "films"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-002",
+   "cat": "w-film",
+   "d": 1,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "كينج كونج الأصلي",
+     "en": "the original King Kong",
+     "v": "1933"
+    },
+    {
+     "ar": "الفك المفترس",
+     "en": "Jaws",
+     "v": "1975"
+    },
+    {
+     "ar": "المدمر",
+     "en": "The Terminator",
+     "v": "1984"
+    },
+    {
+     "ar": "جلادياتور",
+     "en": "Gladiator",
+     "v": "2000"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "King Kong (1933 film)",
+     "ev": [
+      "1933",
+      "king",
+      "kong"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jaws (film)",
+     "ev": [
+      "1975",
+      "jaws"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Terminator",
+     "ev": [
+      "1984",
+      "terminator"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gladiator (2000 film)",
+     "ev": [
+      "2000",
+      "gladiator"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-003",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تاكسي درايفر",
+     "en": "Taxi Driver",
+     "v": "1976"
+    },
+    {
+     "ar": "سبايدر مان (توبي ماجواير)",
+     "en": "Spider-Man (Tobey Maguire)",
+     "v": "2002"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception",
+     "v": "2010"
+    },
+    {
+     "ar": "إنترستيلر",
+     "en": "Interstellar",
+     "v": "2014"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taxi Driver",
+     "ev": [
+      "1976",
+      "taxi",
+      "drivers"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spider-Man (2002 film)",
+     "ev": [
+      "2002",
+      "spider",
+      "man",
+      "tobey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "2010",
+      "inception",
+      "putative",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Interstellar (film)",
+     "ev": [
+      "2014",
+      "interstellar",
+      "films"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-004",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "بريتي وومن",
+     "en": "Pretty Woman",
+     "v": "1990"
+    },
+    {
+     "ar": "حديقة الديناصورات",
+     "en": "Jurassic Park",
+     "v": "1993"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic",
+     "v": "1997"
+    },
+    {
+     "ar": "البحث عن نيمو",
+     "en": "Finding Nemo",
+     "v": "2003"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pretty Woman",
+     "ev": [
+      "1990",
+      "pretty",
+      "woman"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jurassic Park (film)",
+     "ev": [
+      "1993",
+      "jurassic",
+      "park"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "1997",
+      "titanic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Finding Nemo",
+     "ev": [
+      "2003",
+      "finding",
+      "nemo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-005",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ذا شاينينج",
+     "en": "The Shining",
+     "v": "1980"
+    },
+    {
+     "ar": "جومانجي (روبن ويليامز)",
+     "en": "Jumanji (Robin Williams)",
+     "v": "1995"
+    },
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix",
+     "v": "1999"
+    },
+    {
+     "ar": "ذا نوت بوك",
+     "en": "The Notebook",
+     "v": "2004"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Shining (film)",
+     "ev": [
+      "1980",
+      "shining"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jumanji",
+     "ev": [
+      "1995",
+      "jumanji",
+      "william",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "1999",
+      "matrix"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Notebook",
+     "ev": [
+      "2004",
+      "notebook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-006",
+   "cat": "w-film",
+   "d": 3,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "ديرتي دانسينج",
+     "en": "Dirty Dancing",
+     "v": "1987"
+    },
+    {
+     "ar": "صمت الحملان",
+     "en": "The Silence of the Lambs",
+     "v": "1991"
+    },
+    {
+     "ar": "فورست جامب",
+     "en": "Forrest Gump",
+     "v": "1994"
+    },
+    {
+     "ar": "أفاتار",
+     "en": "Avatar",
+     "v": "2009"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dirty Dancing",
+     "ev": [
+      "1987",
+      "dirty",
+      "dancing"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Silence of the Lambs (film)",
+     "ev": [
+      "1991",
+      "silence",
+      "lambs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "1994",
+      "forrest",
+      "gump"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Avatar (2009 film)",
+     "ev": [
+      "2009",
+      "avatar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-007",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "صوت الموسيقى",
+     "en": "The Sound of Music",
+     "v": "1965"
+    },
+    {
+     "ar": "الأسد الملك",
+     "en": "The Lion King",
+     "v": "1994"
+    },
+    {
+     "ar": "مين إن بلاك",
+     "en": "Men in Black",
+     "v": "1997"
+    },
+    {
+     "ar": "باربي",
+     "en": "Barbie",
+     "v": "2023"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Sound of Music (film)",
+     "ev": [
+      "1965",
+      "sound",
+      "music"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Lion King",
+     "ev": [
+      "1994",
+      "lion",
+      "king",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Men in Black (1997 film)",
+     "ev": [
+      "1997",
+      "men",
+      "black"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Barbie (film)",
+     "ev": [
+      "2023",
+      "barbie",
+      "films"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-008",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "ألين (الفضائي)",
+     "en": "Alien",
+     "v": "1979"
+    },
+    {
+     "ar": "إي تي",
+     "en": "E.T. the Extra-Terrestrial",
+     "v": "1982"
+    },
+    {
+     "ar": "كازينو رويال",
+     "en": "Casino Royale",
+     "v": "2006"
+    },
+    {
+     "ar": "لا لا لاند",
+     "en": "La La Land",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alien (film)",
+     "ev": [
+      "1979",
+      "aliens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "E.T. the Extra-Terrestrial",
+     "ev": [
+      "1982",
+      "extra",
+      "terrestrial"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Casino Royale (2006 film)",
+     "ev": [
+      "2006",
+      "casino",
+      "royale"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "La La Land",
+     "ev": [
+      "2016",
+      "land"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-009",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ذهب مع الريح",
+     "en": "Gone with the Wind",
+     "v": "1939"
+    },
+    {
+     "ar": "توب جان",
+     "en": "Top Gun",
+     "v": "1986"
+    },
+    {
+     "ar": "مليون دولار بيبي",
+     "en": "Million Dollar Baby",
+     "v": "2004"
+    },
+    {
+     "ar": "الجوكر",
+     "en": "Joker",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gone with the Wind (film)",
+     "ev": [
+      "1939",
+      "gone",
+      "wind"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Top Gun",
+     "ev": [
+      "1986",
+      "top",
+      "gun",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Million Dollar Baby",
+     "ev": [
+      "2004",
+      "million",
+      "dollar",
+      "baby"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Joker (2019 film)",
+     "ev": [
+      "2019",
+      "joker",
+      "films"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-010",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "سايكو",
+     "en": "Psycho",
+     "v": "1960"
+    },
+    {
+     "ar": "سكريم",
+     "en": "Scream",
+     "v": "1996"
+    },
+    {
+     "ar": "سلمدوج مليونير",
+     "en": "Slumdog Millionaire",
+     "v": "2008"
+    },
+    {
+     "ar": "بلاك بانثر",
+     "en": "Black Panther",
+     "v": "2018"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Psycho (1960 film)",
+     "ev": [
+      "1960",
+      "psycho",
+      "outstanding"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scream (1996 film)",
+     "ev": [
+      "1996",
+      "scream"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Slumdog Millionaire",
+     "ev": [
+      "2008",
+      "slumdog",
+      "millionaire"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Panther (film)",
+     "ev": [
+      "2018",
+      "black",
+      "panther"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-011",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "رتب الأفلام دي من الأقدم للأحدث.",
+    "en": "Put these films in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "روكي",
+     "en": "Rocky",
+     "v": "1976"
+    },
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future",
+     "v": "1985"
+    },
+    {
+     "ar": "داي هارد",
+     "en": "Die Hard",
+     "v": "1988"
+    },
+    {
+     "ar": "باراسايت",
+     "en": "Parasite",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocky",
+     "ev": [
+      "1976",
+      "rocky"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Back to the Future",
+     "ev": [
+      "1985",
+      "back",
+      "future"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Die Hard",
+     "ev": [
+      "1988",
+      "die",
+      "hard",
+      "films"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Parasite (2019 film)",
+     "ev": [
+      "2019",
+      "parasite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-012",
+   "cat": "w-film",
+   "d": 2,
+   "type": "order",
+   "set": "film-order",
+   "q": {
+    "ar": "أنهي فيلم نزل الأول؟ رتبهم من الأقدم للأحدث.",
+    "en": "Which film came out first? Oldest to newest."
+   },
+   "items": [
+    {
+     "ar": "كازابلانكا",
+     "en": "Casablanca",
+     "v": "1942"
+    },
+    {
+     "ar": "جريس",
+     "en": "Grease",
+     "v": "1978"
+    },
+    {
+     "ar": "سكارفيس",
+     "en": "Scarface",
+     "v": "1983"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone",
+     "v": "1990"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Casablanca (film)",
+     "ev": [
+      "1942",
+      "casablanca"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Grease (film)",
+     "ev": [
+      "1978",
+      "grease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scarface (1983 film)",
+     "ev": [
+      "1983",
+      "scarface"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Home Alone",
+     "ev": [
+      "1990",
+      "home",
+      "alone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-013",
+   "cat": "w-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم الفك المفترس نزل سنة كام؟",
+    "en": "In which year did Jaws come out?"
+   },
+   "a": 1975,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaws (film)",
+     "ev": [
+      "1975",
+      "jaws"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-014",
+   "cat": "w-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم ماتريكس نزل سنة كام؟",
+    "en": "In which year did The Matrix come out?"
+   },
+   "a": 1999,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "1999",
+      "matrix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-016",
+   "cat": "w-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم المدمر نزل سنة كام؟",
+    "en": "In which year did The Terminator come out?"
+   },
+   "a": 1984,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Terminator",
+     "ev": [
+      "1984",
+      "terminator"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-017",
+   "cat": "w-film",
+   "d": 1,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم وحدي في المنزل نزل سنة كام؟",
+    "en": "In which year did Home Alone come out?"
+   },
+   "a": 1990,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Home Alone",
+     "ev": [
+      "1990",
+      "home",
+      "alone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-018",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم روكي نزل سنة كام؟",
+    "en": "In which year did Rocky come out?"
+   },
+   "a": 1976,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocky",
+     "ev": [
+      "1976",
+      "rocky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-019",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم العودة إلى المستقبل نزل سنة كام؟",
+    "en": "In which year did Back to the Future come out?"
+   },
+   "a": 1985,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Back to the Future",
+     "ev": [
+      "1985",
+      "back",
+      "future"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-021",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم إنسبشن نزل سنة كام؟",
+    "en": "In which year did Inception come out?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "2010",
+      "inception"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-022",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم داي هارد نزل سنة كام؟",
+    "en": "In which year did Die Hard come out?"
+   },
+   "a": 1988,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Die Hard",
+     "ev": [
+      "1988",
+      "die",
+      "hard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-023",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم سبايدر مان (توبي ماجواير) نزل سنة كام؟",
+    "en": "In which year did Spider-Man (Tobey Maguire) come out?"
+   },
+   "a": 2002,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spider-Man (2002 film)",
+     "ev": [
+      "2002",
+      "spider",
+      "man",
+      "tobey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-024",
+   "cat": "w-film",
+   "d": 2,
+   "type": "num",
+   "set": "film-order-num",
+   "q": {
+    "ar": "فيلم جومانجي (روبن ويليامز) نزل سنة كام؟",
+    "en": "In which year did Jumanji (Robin Williams) come out?"
+   },
+   "a": 1995,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jumanji",
+     "ev": [
+      "1995",
+      "jumanji",
+      "william"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-025",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم هانكس؟",
+    "en": "Which of these is not a Tom Hanks film?"
+   },
+   "a": {
+    "ar": "دامب آند دامبر",
+    "en": "Dumb and Dumber"
+   },
+   "x": [
+    {
+     "ar": "فورست جامب",
+     "en": "Forrest Gump"
+    },
+    {
+     "ar": "إنقاذ الجندي رايان",
+     "en": "Saving Private Ryan"
+    },
+    {
+     "ar": "كابتن فيليبس",
+     "en": "Captain Phillips"
+    }
+   ],
+   "why": {
+    "ar": "دامب آند دامبر من أفلام جيم كاري، والباقي من أفلام توم هانكس.",
+    "en": "Dumb and Dumber is a Jim Carrey film; each of the others is a Tom Hanks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dumb and Dumber",
+     "ev": [
+      "Dumb and Dumber",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Forrest Gump",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saving Private Ryan",
+     "ev": [
+      "Saving Private Ryan",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain Phillips (film)",
+     "ev": [
+      "Captain Phillips",
+      "Tom Hanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-026",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم هانكس؟",
+    "en": "Which of these is not a Tom Hanks film?"
+   },
+   "a": {
+    "ar": "إنسبشن",
+    "en": "Inception"
+   },
+   "x": [
+    {
+     "ar": "ذا تيرمينال",
+     "en": "The Terminal"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    },
+    {
+     "ar": "الميل الأخضر",
+     "en": "The Green Mile"
+    }
+   ],
+   "why": {
+    "ar": "إنسبشن من أفلام ليوناردو ديكابريو، والباقي من أفلام توم هانكس.",
+    "en": "Inception is a Leonardo DiCaprio film; each of the others is a Tom Hanks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "Inception",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Terminal",
+     "ev": [
+      "Terminal",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cast Away",
+     "ev": [
+      "Cast Away",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Green Mile (film)",
+     "ev": [
+      "Green Mile",
+      "Tom Hanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-027",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم هانكس؟",
+    "en": "Which of these is not a Tom Hanks film?"
+   },
+   "a": {
+    "ar": "القناع",
+    "en": "The Mask"
+   },
+   "x": [
+    {
+     "ar": "ذا تيرمينال",
+     "en": "The Terminal"
+    },
+    {
+     "ar": "إنقاذ الجندي رايان",
+     "en": "Saving Private Ryan"
+    },
+    {
+     "ar": "فورست جامب",
+     "en": "Forrest Gump"
+    }
+   ],
+   "why": {
+    "ar": "القناع من أفلام جيم كاري، والباقي من أفلام توم هانكس.",
+    "en": "The Mask is a Jim Carrey film; each of the others is a Tom Hanks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Mask (1994 film)",
+     "ev": [
+      "Mask",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Terminal",
+     "ev": [
+      "Terminal",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saving Private Ryan",
+     "ev": [
+      "Saving Private Ryan",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Forrest Gump",
+      "Tom Hanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-028",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم هانكس؟",
+    "en": "Which of these is not a Tom Hanks film?"
+   },
+   "a": {
+    "ar": "بروس أولمايتي",
+    "en": "Bruce Almighty"
+   },
+   "x": [
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    },
+    {
+     "ar": "الميل الأخضر",
+     "en": "The Green Mile"
+    },
+    {
+     "ar": "كابتن فيليبس",
+     "en": "Captain Phillips"
+    }
+   ],
+   "why": {
+    "ar": "بروس أولمايتي من أفلام جيم كاري، والباقي من أفلام توم هانكس.",
+    "en": "Bruce Almighty is a Jim Carrey film; each of the others is a Tom Hanks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bruce Almighty",
+     "ev": [
+      "Bruce Almighty",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cast Away",
+     "ev": [
+      "Cast Away",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Green Mile (film)",
+     "ev": [
+      "Green Mile",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain Phillips (film)",
+     "ev": [
+      "Captain Phillips",
+      "Tom Hanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-029",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ليوناردو ديكابريو؟",
+    "en": "Which of these is not a Leonardo DiCaprio film?"
+   },
+   "a": {
+    "ar": "السائح",
+    "en": "The Tourist"
+   },
+   "x": [
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    },
+    {
+     "ar": "ذئب وول ستريت",
+     "en": "The Wolf of Wall Street"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    }
+   ],
+   "why": {
+    "ar": "السائح من أفلام جوني ديب، والباقي من أفلام ليوناردو ديكابريو.",
+    "en": "The Tourist is a Johnny Depp film; each of the others is a Leonardo DiCaprio film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Tourist (2010 film)",
+     "ev": [
+      "Tourist",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "Inception",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Wolf of Wall Street (2013 film)",
+     "ev": [
+      "Wolf of Wall Street",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "Titanic",
+      "Leonardo DiCaprio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-030",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ليوناردو ديكابريو؟",
+    "en": "Which of these is not a Leonardo DiCaprio film?"
+   },
+   "a": {
+    "ar": "ذا تيرمينال",
+    "en": "The Terminal"
+   },
+   "x": [
+    {
+     "ar": "بلاد دايموند",
+     "en": "Blood Diamond"
+    },
+    {
+     "ar": "ذا ريفينانت",
+     "en": "The Revenant"
+    },
+    {
+     "ar": "شاتر آيلاند",
+     "en": "Shutter Island"
+    }
+   ],
+   "why": {
+    "ar": "ذا تيرمينال من أفلام توم هانكس، والباقي من أفلام ليوناردو ديكابريو.",
+    "en": "The Terminal is a Tom Hanks film; each of the others is a Leonardo DiCaprio film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Terminal",
+     "ev": [
+      "Terminal",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Blood Diamond",
+     "ev": [
+      "Blood Diamond",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Revenant (2015 film)",
+     "ev": [
+      "Revenant",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shutter Island (film)",
+     "ev": [
+      "Shutter Island",
+      "Leonardo DiCaprio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-031",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ليوناردو ديكابريو؟",
+    "en": "Which of these is not a Leonardo DiCaprio film?"
+   },
+   "a": {
+    "ar": "الميل الأخضر",
+    "en": "The Green Mile"
+   },
+   "x": [
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "شاتر آيلاند",
+     "en": "Shutter Island"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    }
+   ],
+   "why": {
+    "ar": "الميل الأخضر من أفلام توم هانكس، والباقي من أفلام ليوناردو ديكابريو.",
+    "en": "The Green Mile is a Tom Hanks film; each of the others is a Leonardo DiCaprio film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Green Mile (film)",
+     "ev": [
+      "Green Mile",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "Titanic",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shutter Island (film)",
+     "ev": [
+      "Shutter Island",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "Inception",
+      "Leonardo DiCaprio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-032",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ليوناردو ديكابريو؟",
+    "en": "Which of these is not a Leonardo DiCaprio film?"
+   },
+   "a": {
+    "ar": "مين إن بلاك",
+    "en": "Men in Black"
+   },
+   "x": [
+    {
+     "ar": "ذا ريفينانت",
+     "en": "The Revenant"
+    },
+    {
+     "ar": "بلاد دايموند",
+     "en": "Blood Diamond"
+    },
+    {
+     "ar": "ذئب وول ستريت",
+     "en": "The Wolf of Wall Street"
+    }
+   ],
+   "why": {
+    "ar": "مين إن بلاك من أفلام ويل سميث، والباقي من أفلام ليوناردو ديكابريو.",
+    "en": "Men in Black is a Will Smith film; each of the others is a Leonardo DiCaprio film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Men in Black (1997 film)",
+     "ev": [
+      "Men in Black",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Revenant (2015 film)",
+     "ev": [
+      "Revenant",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Blood Diamond",
+     "ev": [
+      "Blood Diamond",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Wolf of Wall Street (2013 film)",
+     "ev": [
+      "Wolf of Wall Street",
+      "Leonardo DiCaprio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-033",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ويل سميث؟",
+    "en": "Which of these is not a Will Smith film?"
+   },
+   "a": {
+    "ar": "كولاتيرال",
+    "en": "Collateral"
+   },
+   "x": [
+    {
+     "ar": "مين إن بلاك",
+     "en": "Men in Black"
+    },
+    {
+     "ar": "هيتش",
+     "en": "Hitch"
+    },
+    {
+     "ar": "البحث عن السعادة",
+     "en": "The Pursuit of Happyness"
+    }
+   ],
+   "why": {
+    "ar": "كولاتيرال من أفلام توم كروز، والباقي من أفلام ويل سميث.",
+    "en": "Collateral is a Tom Cruise film; each of the others is a Will Smith film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Collateral (film)",
+     "ev": [
+      "Collateral",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Men in Black (1997 film)",
+     "ev": [
+      "Men in Black",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hitch (film)",
+     "ev": [
+      "Hitch",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Pursuit of Happyness",
+     "ev": [
+      "Pursuit of Happyness",
+      "Will Smith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-034",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ويل سميث؟",
+    "en": "Which of these is not a Will Smith film?"
+   },
+   "a": {
+    "ar": "ترومان شو",
+    "en": "The Truman Show"
+   },
+   "x": [
+    {
+     "ar": "أنا أسطورة",
+     "en": "I Am Legend"
+    },
+    {
+     "ar": "هانكوك",
+     "en": "Hancock"
+    },
+    {
+     "ar": "آي روبوت",
+     "en": "I, Robot"
+    }
+   ],
+   "why": {
+    "ar": "ترومان شو من أفلام جيم كاري، والباقي من أفلام ويل سميث.",
+    "en": "The Truman Show is a Jim Carrey film; each of the others is a Will Smith film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Truman Show",
+     "ev": [
+      "Truman Show",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "I Am Legend (film)",
+     "ev": [
+      "I Am Legend",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hancock (film)",
+     "ev": [
+      "Hancock",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "I, Robot (film)",
+     "ev": [
+      "I, Robot",
+      "Will Smith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-035",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ويل سميث؟",
+    "en": "Which of these is not a Will Smith film?"
+   },
+   "a": {
+    "ar": "تشارلي ومصنع الشوكولاتة",
+    "en": "Charlie and the Chocolate Factory"
+   },
+   "x": [
+    {
+     "ar": "هانكوك",
+     "en": "Hancock"
+    },
+    {
+     "ar": "هيتش",
+     "en": "Hitch"
+    },
+    {
+     "ar": "البحث عن السعادة",
+     "en": "The Pursuit of Happyness"
+    }
+   ],
+   "why": {
+    "ar": "تشارلي ومصنع الشوكولاتة من أفلام جوني ديب، والباقي من أفلام ويل سميث.",
+    "en": "Charlie and the Chocolate Factory is a Johnny Depp film; each of the others is a Will Smith film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory (film)",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hancock (film)",
+     "ev": [
+      "Hancock",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hitch (film)",
+     "ev": [
+      "Hitch",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Pursuit of Happyness",
+     "ev": [
+      "Pursuit of Happyness",
+      "Will Smith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-036",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام ويل سميث؟",
+    "en": "Which of these is not a Will Smith film?"
+   },
+   "a": {
+    "ar": "قراصنة الكاريبي",
+    "en": "Pirates of the Caribbean"
+   },
+   "x": [
+    {
+     "ar": "مين إن بلاك",
+     "en": "Men in Black"
+    },
+    {
+     "ar": "آي روبوت",
+     "en": "I, Robot"
+    },
+    {
+     "ar": "أنا أسطورة",
+     "en": "I Am Legend"
+    }
+   ],
+   "why": {
+    "ar": "قراصنة الكاريبي من أفلام جوني ديب، والباقي من أفلام ويل سميث.",
+    "en": "Pirates of the Caribbean is a Johnny Depp film; each of the others is a Will Smith film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+     "ev": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Men in Black (1997 film)",
+     "ev": [
+      "Men in Black",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "I, Robot (film)",
+     "ev": [
+      "I, Robot",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "I Am Legend (film)",
+     "ev": [
+      "I Am Legend",
+      "Will Smith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-037",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم كروز؟",
+    "en": "Which of these is not a Tom Cruise film?"
+   },
+   "a": {
+    "ar": "ترو لايز",
+    "en": "True Lies"
+   },
+   "x": [
+    {
+     "ar": "كولاتيرال",
+     "en": "Collateral"
+    },
+    {
+     "ar": "الساموراي الأخير",
+     "en": "The Last Samurai"
+    },
+    {
+     "ar": "مينوريتي ريبورت",
+     "en": "Minority Report"
+    }
+   ],
+   "why": {
+    "ar": "ترو لايز من أفلام أرنولد شوارزنيجر، والباقي من أفلام توم كروز.",
+    "en": "True Lies is an Arnold Schwarzenegger film; each of the others is a Tom Cruise film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "True Lies",
+     "ev": [
+      "True Lies",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Collateral (film)",
+     "ev": [
+      "Collateral",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Last Samurai",
+     "ev": [
+      "Last Samurai",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Minority Report (film)",
+     "ev": [
+      "Minority Report",
+      "Tom Cruise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-038",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم كروز؟",
+    "en": "Which of these is not a Tom Cruise film?"
+   },
+   "a": {
+    "ar": "دوني براسكو",
+    "en": "Donnie Brasco"
+   },
+   "x": [
+    {
+     "ar": "توب جان",
+     "en": "Top Gun"
+    },
+    {
+     "ar": "جيري ماجواير",
+     "en": "Jerry Maguire"
+    },
+    {
+     "ar": "إيدج أوف تومورو",
+     "en": "Edge of Tomorrow"
+    }
+   ],
+   "why": {
+    "ar": "دوني براسكو من أفلام جوني ديب، والباقي من أفلام توم كروز.",
+    "en": "Donnie Brasco is a Johnny Depp film; each of the others is a Tom Cruise film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Donnie Brasco (film)",
+     "ev": [
+      "Donnie Brasco",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Top Gun",
+     "ev": [
+      "Top Gun",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jerry Maguire",
+     "ev": [
+      "Jerry Maguire",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Edge of Tomorrow",
+     "ev": [
+      "Edge of Tomorrow",
+      "Tom Cruise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-039",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم كروز؟",
+    "en": "Which of these is not a Tom Cruise film?"
+   },
+   "a": {
+    "ar": "المدمر",
+    "en": "The Terminator"
+   },
+   "x": [
+    {
+     "ar": "الساموراي الأخير",
+     "en": "The Last Samurai"
+    },
+    {
+     "ar": "جيري ماجواير",
+     "en": "Jerry Maguire"
+    },
+    {
+     "ar": "مينوريتي ريبورت",
+     "en": "Minority Report"
+    }
+   ],
+   "why": {
+    "ar": "المدمر من أفلام أرنولد شوارزنيجر، والباقي من أفلام توم كروز.",
+    "en": "The Terminator is an Arnold Schwarzenegger film; each of the others is a Tom Cruise film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Terminator",
+     "ev": [
+      "Terminator",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Last Samurai",
+     "ev": [
+      "Last Samurai",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jerry Maguire",
+     "ev": [
+      "Jerry Maguire",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Minority Report (film)",
+     "ev": [
+      "Minority Report",
+      "Tom Cruise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-040",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام توم كروز؟",
+    "en": "Which of these is not a Tom Cruise film?"
+   },
+   "a": {
+    "ar": "هيتش",
+    "en": "Hitch"
+   },
+   "x": [
+    {
+     "ar": "توب جان",
+     "en": "Top Gun"
+    },
+    {
+     "ar": "كولاتيرال",
+     "en": "Collateral"
+    },
+    {
+     "ar": "إيدج أوف تومورو",
+     "en": "Edge of Tomorrow"
+    }
+   ],
+   "why": {
+    "ar": "هيتش من أفلام ويل سميث، والباقي من أفلام توم كروز.",
+    "en": "Hitch is a Will Smith film; each of the others is a Tom Cruise film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hitch (film)",
+     "ev": [
+      "Hitch",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Top Gun",
+     "ev": [
+      "Top Gun",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Collateral (film)",
+     "ev": [
+      "Collateral",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Edge of Tomorrow",
+     "ev": [
+      "Edge of Tomorrow",
+      "Tom Cruise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-041",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جيم كاري؟",
+    "en": "Which of these is not a Jim Carrey film?"
+   },
+   "a": {
+    "ar": "بريداتور",
+    "en": "Predator"
+   },
+   "x": [
+    {
+     "ar": "ترومان شو",
+     "en": "The Truman Show"
+    },
+    {
+     "ar": "لاير لاير",
+     "en": "Liar Liar"
+    },
+    {
+     "ar": "بروس أولمايتي",
+     "en": "Bruce Almighty"
+    }
+   ],
+   "why": {
+    "ar": "بريداتور من أفلام أرنولد شوارزنيجر، والباقي من أفلام جيم كاري.",
+    "en": "Predator is an Arnold Schwarzenegger film; each of the others is a Jim Carrey film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Predator (film)",
+     "ev": [
+      "Predator",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Truman Show",
+     "ev": [
+      "Truman Show",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Liar Liar",
+     "ev": [
+      "Liar Liar",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bruce Almighty",
+     "ev": [
+      "Bruce Almighty",
+      "Jim Carrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-042",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جيم كاري؟",
+    "en": "Which of these is not a Jim Carrey film?"
+   },
+   "a": {
+    "ar": "محامي الشيطان",
+    "en": "The Devil's Advocate"
+   },
+   "x": [
+    {
+     "ar": "إيس فنتورا",
+     "en": "Ace Ventura: Pet Detective"
+    },
+    {
+     "ar": "القناع",
+     "en": "The Mask"
+    },
+    {
+     "ar": "دامب آند دامبر",
+     "en": "Dumb and Dumber"
+    }
+   ],
+   "why": {
+    "ar": "محامي الشيطان من أفلام كيانو ريفز، والباقي من أفلام جيم كاري.",
+    "en": "The Devil's Advocate is a Keanu Reeves film; each of the others is a Jim Carrey film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Devil's Advocate (1997 film)",
+     "ev": [
+      "Devil's Advocate",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ace Ventura: Pet Detective",
+     "ev": [
+      "Ace Ventura: Pet Detective",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Mask (1994 film)",
+     "ev": [
+      "Mask",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dumb and Dumber",
+     "ev": [
+      "Dumb and Dumber",
+      "Jim Carrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-043",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جيم كاري؟",
+    "en": "Which of these is not a Jim Carrey film?"
+   },
+   "a": {
+    "ar": "بلاد دايموند",
+    "en": "Blood Diamond"
+   },
+   "x": [
+    {
+     "ar": "دامب آند دامبر",
+     "en": "Dumb and Dumber"
+    },
+    {
+     "ar": "لاير لاير",
+     "en": "Liar Liar"
+    },
+    {
+     "ar": "إيس فنتورا",
+     "en": "Ace Ventura: Pet Detective"
+    }
+   ],
+   "why": {
+    "ar": "بلاد دايموند من أفلام ليوناردو ديكابريو، والباقي من أفلام جيم كاري.",
+    "en": "Blood Diamond is a Leonardo DiCaprio film; each of the others is a Jim Carrey film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blood Diamond",
+     "ev": [
+      "Blood Diamond",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dumb and Dumber",
+     "ev": [
+      "Dumb and Dumber",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Liar Liar",
+     "ev": [
+      "Liar Liar",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ace Ventura: Pet Detective",
+     "ev": [
+      "Ace Ventura: Pet Detective",
+      "Jim Carrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-044",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جيم كاري؟",
+    "en": "Which of these is not a Jim Carrey film?"
+   },
+   "a": {
+    "ar": "ماتريكس",
+    "en": "The Matrix"
+   },
+   "x": [
+    {
+     "ar": "ترومان شو",
+     "en": "The Truman Show"
+    },
+    {
+     "ar": "القناع",
+     "en": "The Mask"
+    },
+    {
+     "ar": "بروس أولمايتي",
+     "en": "Bruce Almighty"
+    }
+   ],
+   "why": {
+    "ar": "ماتريكس من أفلام كيانو ريفز، والباقي من أفلام جيم كاري.",
+    "en": "The Matrix is a Keanu Reeves film; each of the others is a Jim Carrey film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "Matrix",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Truman Show",
+     "ev": [
+      "Truman Show",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Mask (1994 film)",
+     "ev": [
+      "Mask",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bruce Almighty",
+     "ev": [
+      "Bruce Almighty",
+      "Jim Carrey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-045",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جوني ديب؟",
+    "en": "Which of these is not a Johnny Depp film?"
+   },
+   "a": {
+    "ar": "كوماندو",
+    "en": "Commando"
+   },
+   "x": [
+    {
+     "ar": "سويني تود",
+     "en": "Sweeney Todd"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    },
+    {
+     "ar": "السائح",
+     "en": "The Tourist"
+    }
+   ],
+   "why": {
+    "ar": "كوماندو من أفلام أرنولد شوارزنيجر، والباقي من أفلام جوني ديب.",
+    "en": "Commando is an Arnold Schwarzenegger film; each of the others is a Johnny Depp film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Commando (1985 film)",
+     "ev": [
+      "Commando",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sweeney Todd: The Demon Barber of Fleet Street (2007 film)",
+     "ev": [
+      "Sweeney Todd: The Demon Barber of Fleet Street",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+     "ev": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Tourist (2010 film)",
+     "ev": [
+      "Tourist",
+      "Johnny Depp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-046",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جوني ديب؟",
+    "en": "Which of these is not a Johnny Depp film?"
+   },
+   "a": {
+    "ar": "لاير لاير",
+    "en": "Liar Liar"
+   },
+   "x": [
+    {
+     "ar": "إدوارد ذو الأيادي المقصات",
+     "en": "Edward Scissorhands"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    },
+    {
+     "ar": "دوني براسكو",
+     "en": "Donnie Brasco"
+    }
+   ],
+   "why": {
+    "ar": "لاير لاير من أفلام جيم كاري، والباقي من أفلام جوني ديب.",
+    "en": "Liar Liar is a Jim Carrey film; each of the others is a Johnny Depp film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liar Liar",
+     "ev": [
+      "Liar Liar",
+      "Jim Carrey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Edward Scissorhands",
+     "ev": [
+      "Edward Scissorhands",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory (film)",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Donnie Brasco (film)",
+     "ev": [
+      "Donnie Brasco",
+      "Johnny Depp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-047",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جوني ديب؟",
+    "en": "Which of these is not a Johnny Depp film?"
+   },
+   "a": {
+    "ar": "الساموراي الأخير",
+    "en": "The Last Samurai"
+   },
+   "x": [
+    {
+     "ar": "إدوارد ذو الأيادي المقصات",
+     "en": "Edward Scissorhands"
+    },
+    {
+     "ar": "السائح",
+     "en": "The Tourist"
+    },
+    {
+     "ar": "دوني براسكو",
+     "en": "Donnie Brasco"
+    }
+   ],
+   "why": {
+    "ar": "الساموراي الأخير من أفلام توم كروز، والباقي من أفلام جوني ديب.",
+    "en": "The Last Samurai is a Tom Cruise film; each of the others is a Johnny Depp film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Last Samurai",
+     "ev": [
+      "Last Samurai",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Edward Scissorhands",
+     "ev": [
+      "Edward Scissorhands",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Tourist (2010 film)",
+     "ev": [
+      "Tourist",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Donnie Brasco (film)",
+     "ev": [
+      "Donnie Brasco",
+      "Johnny Depp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-048",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام جوني ديب؟",
+    "en": "Which of these is not a Johnny Depp film?"
+   },
+   "a": {
+    "ar": "أنا أسطورة",
+    "en": "I Am Legend"
+   },
+   "x": [
+    {
+     "ar": "سويني تود",
+     "en": "Sweeney Todd"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    }
+   ],
+   "why": {
+    "ar": "أنا أسطورة من أفلام ويل سميث، والباقي من أفلام جوني ديب.",
+    "en": "I Am Legend is a Will Smith film; each of the others is a Johnny Depp film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "I Am Legend (film)",
+     "ev": [
+      "I Am Legend",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sweeney Todd: The Demon Barber of Fleet Street (2007 film)",
+     "ev": [
+      "Sweeney Todd: The Demon Barber of Fleet Street",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory (film)",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+     "ev": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Johnny Depp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-049",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أرنولد شوارزنيجر؟",
+    "en": "Which of these is not an Arnold Schwarzenegger film?"
+   },
+   "a": {
+    "ar": "البحث عن السعادة",
+    "en": "The Pursuit of Happyness"
+   },
+   "x": [
+    {
+     "ar": "بريداتور",
+     "en": "Predator"
+    },
+    {
+     "ar": "ترو لايز",
+     "en": "True Lies"
+    },
+    {
+     "ar": "كوماندو",
+     "en": "Commando"
+    }
+   ],
+   "why": {
+    "ar": "البحث عن السعادة من أفلام ويل سميث، والباقي من أفلام أرنولد شوارزنيجر.",
+    "en": "The Pursuit of Happyness is a Will Smith film; each of the others is an Arnold Schwarzenegger film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Pursuit of Happyness",
+     "ev": [
+      "Pursuit of Happyness",
+      "Will Smith"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Predator (film)",
+     "ev": [
+      "Predator",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "True Lies",
+     "ev": [
+      "True Lies",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Commando (1985 film)",
+     "ev": [
+      "Commando",
+      "Arnold Schwarzenegger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-050",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أرنولد شوارزنيجر؟",
+    "en": "Which of these is not an Arnold Schwarzenegger film?"
+   },
+   "a": {
+    "ar": "كونستانتين",
+    "en": "Constantine"
+   },
+   "x": [
+    {
+     "ar": "توتال ريكول",
+     "en": "Total Recall"
+    },
+    {
+     "ar": "كيندرجارتن كوب",
+     "en": "Kindergarten Cop"
+    },
+    {
+     "ar": "المدمر",
+     "en": "The Terminator"
+    }
+   ],
+   "why": {
+    "ar": "كونستانتين من أفلام كيانو ريفز، والباقي من أفلام أرنولد شوارزنيجر.",
+    "en": "Constantine is a Keanu Reeves film; each of the others is an Arnold Schwarzenegger film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Constantine (film)",
+     "ev": [
+      "Constantine",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Total Recall (1990 film)",
+     "ev": [
+      "Total Recall",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kindergarten Cop",
+     "ev": [
+      "Kindergarten Cop",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Terminator",
+     "ev": [
+      "Terminator",
+      "Arnold Schwarzenegger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-051",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أرنولد شوارزنيجر؟",
+    "en": "Which of these is not an Arnold Schwarzenegger film?"
+   },
+   "a": {
+    "ar": "مينوريتي ريبورت",
+    "en": "Minority Report"
+   },
+   "x": [
+    {
+     "ar": "كوماندو",
+     "en": "Commando"
+    },
+    {
+     "ar": "توتال ريكول",
+     "en": "Total Recall"
+    },
+    {
+     "ar": "المدمر",
+     "en": "The Terminator"
+    }
+   ],
+   "why": {
+    "ar": "مينوريتي ريبورت من أفلام توم كروز، والباقي من أفلام أرنولد شوارزنيجر.",
+    "en": "Minority Report is a Tom Cruise film; each of the others is an Arnold Schwarzenegger film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minority Report (film)",
+     "ev": [
+      "Minority Report",
+      "Tom Cruise"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Commando (1985 film)",
+     "ev": [
+      "Commando",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Total Recall (1990 film)",
+     "ev": [
+      "Total Recall",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Terminator",
+     "ev": [
+      "Terminator",
+      "Arnold Schwarzenegger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-052",
+   "cat": "w-film",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام أرنولد شوارزنيجر؟",
+    "en": "Which of these is not an Arnold Schwarzenegger film?"
+   },
+   "a": {
+    "ar": "فورست جامب",
+    "en": "Forrest Gump"
+   },
+   "x": [
+    {
+     "ar": "بريداتور",
+     "en": "Predator"
+    },
+    {
+     "ar": "كيندرجارتن كوب",
+     "en": "Kindergarten Cop"
+    },
+    {
+     "ar": "ترو لايز",
+     "en": "True Lies"
+    }
+   ],
+   "why": {
+    "ar": "فورست جامب من أفلام توم هانكس، والباقي من أفلام أرنولد شوارزنيجر.",
+    "en": "Forrest Gump is a Tom Hanks film; each of the others is an Arnold Schwarzenegger film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Forrest Gump",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Predator (film)",
+     "ev": [
+      "Predator",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kindergarten Cop",
+     "ev": [
+      "Kindergarten Cop",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "True Lies",
+     "ev": [
+      "True Lies",
+      "Arnold Schwarzenegger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-053",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كيانو ريفز؟",
+    "en": "Which of these is not a Keanu Reeves film?"
+   },
+   "a": {
+    "ar": "توتال ريكول",
+    "en": "Total Recall"
+   },
+   "x": [
+    {
+     "ar": "البحيرة (ذا ليك هاوس)",
+     "en": "The Lake House"
+    },
+    {
+     "ar": "محامي الشيطان",
+     "en": "The Devil's Advocate"
+    },
+    {
+     "ar": "جون ويك",
+     "en": "John Wick"
+    }
+   ],
+   "why": {
+    "ar": "توتال ريكول من أفلام أرنولد شوارزنيجر، والباقي من أفلام كيانو ريفز.",
+    "en": "Total Recall is an Arnold Schwarzenegger film; each of the others is a Keanu Reeves film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Total Recall (1990 film)",
+     "ev": [
+      "Total Recall",
+      "Arnold Schwarzenegger"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Lake House (film)",
+     "ev": [
+      "Lake House",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Devil's Advocate (1997 film)",
+     "ev": [
+      "Devil's Advocate",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "John Wick (film)",
+     "ev": [
+      "John Wick",
+      "Keanu Reeves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-054",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كيانو ريفز؟",
+    "en": "Which of these is not a Keanu Reeves film?"
+   },
+   "a": {
+    "ar": "سويني تود",
+    "en": "Sweeney Todd"
+   },
+   "x": [
+    {
+     "ar": "كونستانتين",
+     "en": "Constantine"
+    },
+    {
+     "ar": "سبيد",
+     "en": "Speed"
+    },
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    }
+   ],
+   "why": {
+    "ar": "سويني تود من أفلام جوني ديب، والباقي من أفلام كيانو ريفز.",
+    "en": "Sweeney Todd is a Johnny Depp film; each of the others is a Keanu Reeves film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sweeney Todd: The Demon Barber of Fleet Street (2007 film)",
+     "ev": [
+      "Sweeney Todd: The Demon Barber of Fleet Street",
+      "Johnny Depp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine (film)",
+     "ev": [
+      "Constantine",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Speed (1994 film)",
+     "ev": [
+      "Speed",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "Matrix",
+      "Keanu Reeves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-055",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كيانو ريفز؟",
+    "en": "Which of these is not a Keanu Reeves film?"
+   },
+   "a": {
+    "ar": "ذا ريفينانت",
+    "en": "The Revenant"
+   },
+   "x": [
+    {
+     "ar": "محامي الشيطان",
+     "en": "The Devil's Advocate"
+    },
+    {
+     "ar": "كونستانتين",
+     "en": "Constantine"
+    },
+    {
+     "ar": "جون ويك",
+     "en": "John Wick"
+    }
+   ],
+   "why": {
+    "ar": "ذا ريفينانت من أفلام ليوناردو ديكابريو، والباقي من أفلام كيانو ريفز.",
+    "en": "The Revenant is a Leonardo DiCaprio film; each of the others is a Keanu Reeves film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Revenant (2015 film)",
+     "ev": [
+      "Revenant",
+      "Leonardo DiCaprio"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Devil's Advocate (1997 film)",
+     "ev": [
+      "Devil's Advocate",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Constantine (film)",
+     "ev": [
+      "Constantine",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "John Wick (film)",
+     "ev": [
+      "John Wick",
+      "Keanu Reeves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-056",
+   "cat": "w-film",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-star",
+   "q": {
+    "ar": "مين فيهم مش من أفلام كيانو ريفز؟",
+    "en": "Which of these is not a Keanu Reeves film?"
+   },
+   "a": {
+    "ar": "كابتن فيليبس",
+    "en": "Captain Phillips"
+   },
+   "x": [
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    },
+    {
+     "ar": "سبيد",
+     "en": "Speed"
+    },
+    {
+     "ar": "البحيرة (ذا ليك هاوس)",
+     "en": "The Lake House"
+    }
+   ],
+   "why": {
+    "ar": "كابتن فيليبس من أفلام توم هانكس، والباقي من أفلام كيانو ريفز.",
+    "en": "Captain Phillips is a Tom Hanks film; each of the others is a Keanu Reeves film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain Phillips (film)",
+     "ev": [
+      "Captain Phillips",
+      "Tom Hanks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Matrix",
+     "ev": [
+      "Matrix",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Speed (1994 film)",
+     "ev": [
+      "Speed",
+      "Keanu Reeves"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Lake House (film)",
+     "ev": [
+      "Lake House",
+      "Keanu Reeves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-057",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية نيو من أنهي فيلم؟",
+    "en": "Which film is the character Neo from?"
+   },
+   "a": {
+    "ar": "ماتريكس",
+    "en": "The Matrix"
+   },
+   "x": [
+    {
+     "ar": "فوق",
+     "en": "Up"
+    },
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neo (The Matrix)",
+     "ev": [
+      "The Matrix",
+      "neo",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-058",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل جاك سبارو في أنهي فيلم؟",
+    "en": "In which film would you meet Jack Sparrow?"
+   },
+   "a": {
+    "ar": "قراصنة الكاريبي",
+    "en": "Pirates of the Caribbean"
+   },
+   "x": [
+    {
+     "ar": "فوق",
+     "en": "Up"
+    },
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jack Sparrow",
+     "ev": [
+      "Pirates of the Caribbean",
+      "jack",
+      "sparrow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-059",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية جولوم من أنهي فيلم؟",
+    "en": "Which film is the character Gollum from?"
+   },
+   "a": {
+    "ar": "سيد الخواتم",
+    "en": "The Lord of the Rings"
+   },
+   "x": [
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    },
+    {
+     "ar": "الأب الروحي",
+     "en": "The Godfather"
+    },
+    {
+     "ar": "صمت الحملان",
+     "en": "The Silence of the Lambs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gollum",
+     "ev": [
+      "The Lord of the Rings",
+      "gollum",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-060",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل جاندالف في أنهي فيلم؟",
+    "en": "In which film would you meet Gandalf?"
+   },
+   "a": {
+    "ar": "سيد الخواتم",
+    "en": "The Lord of the Rings"
+   },
+   "x": [
+    {
+     "ar": "توايلايت",
+     "en": "Twilight"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gandalf",
+     "ev": [
+      "The Lord of the Rings",
+      "gandalf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-061",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية هيرميون جرينجر من أنهي فيلم؟",
+    "en": "Which film is the character Hermione Granger from?"
+   },
+   "a": {
+    "ar": "هاري بوتر",
+    "en": "Harry Potter"
+   },
+   "x": [
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "جلادياتور",
+     "en": "Gladiator"
+    },
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hermione Granger",
+     "ev": [
+      "Harry Potter",
+      "hermione",
+      "granger",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-062",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل دارث فيدر في أنهي فيلم؟",
+    "en": "In which film would you meet Darth Vader?"
+   },
+   "a": {
+    "ar": "حرب النجوم",
+    "en": "Star Wars"
+   },
+   "x": [
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "روكي",
+     "en": "Rocky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Darth Vader",
+     "ev": [
+      "Star Wars",
+      "darth",
+      "vader"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-063",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية يودا من أنهي فيلم؟",
+    "en": "Which film is the character Yoda from?"
+   },
+   "a": {
+    "ar": "حرب النجوم",
+    "en": "Star Wars"
+   },
+   "x": [
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    },
+    {
+     "ar": "فوق",
+     "en": "Up"
+    },
+    {
+     "ar": "الأب الروحي",
+     "en": "The Godfather"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yoda",
+     "ev": [
+      "Star Wars",
+      "yoda",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-064",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل سيد (الكسلان) في أنهي فيلم؟",
+    "en": "In which film would you meet Sid the sloth?"
+   },
+   "a": {
+    "ar": "العصر الجليدي",
+    "en": "Ice Age"
+   },
+   "x": [
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "فارس الظلام",
+     "en": "The Dark Knight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ice Age (2002 film)",
+     "ev": [
+      "Ice Age",
+      "sid",
+      "sloth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-065",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية باز يطير من أنهي فيلم؟",
+    "en": "Which film is the character Buzz Lightyear from?"
+   },
+   "a": {
+    "ar": "حكاية لعبة",
+    "en": "Toy Story"
+   },
+   "x": [
+    {
+     "ar": "العصر الجليدي",
+     "en": "Ice Age"
+    },
+    {
+     "ar": "زوتوبيا",
+     "en": "Zootopia"
+    },
+    {
+     "ar": "توايلايت",
+     "en": "Twilight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Buzz Lightyear",
+     "ev": [
+      "Toy Story",
+      "buzz",
+      "lightyear",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-066",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل أولاف في أنهي فيلم؟",
+    "en": "In which film would you meet Olaf?"
+   },
+   "a": {
+    "ar": "فروزن",
+    "en": "Frozen"
+   },
+   "x": [
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "روكي",
+     "en": "Rocky"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Olaf (Frozen)",
+     "ev": [
+      "Frozen",
+      "olaf",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-067",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية كاتنيس إيفردين من أنهي فيلم؟",
+    "en": "Which film is the character Katniss Everdeen from?"
+   },
+   "a": {
+    "ar": "ألعاب الجوع",
+    "en": "The Hunger Games"
+   },
+   "x": [
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Katniss Everdeen",
+     "ev": [
+      "The Hunger Games",
+      "katniss",
+      "everdeen",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-068",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل إدوارد كولين في أنهي فيلم؟",
+    "en": "In which film would you meet Edward Cullen?"
+   },
+   "a": {
+    "ar": "توايلايت",
+    "en": "Twilight"
+   },
+   "x": [
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "صمت الحملان",
+     "en": "The Silence of the Lambs"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edward Cullen",
+     "ev": [
+      "Twilight",
+      "edward",
+      "cullen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-069",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية جرو بتاع المينيونز من أنهي فيلم؟",
+    "en": "Which film is the character Gru from?"
+   },
+   "a": {
+    "ar": "أنا الحقير",
+    "en": "Despicable Me"
+   },
+   "x": [
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "سايكو",
+     "en": "Psycho"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Despicable Me (film)",
+     "ev": [
+      "Despicable Me",
+      "gru",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-070",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل دوري في أنهي فيلم؟",
+    "en": "In which film would you meet Dory?"
+   },
+   "a": {
+    "ar": "البحث عن نيمو",
+    "en": "Finding Nemo"
+   },
+   "x": [
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    },
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dory (Finding Nemo)",
+     "ev": [
+      "Finding Nemo",
+      "dory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-071",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية دون كورليوني من أنهي فيلم؟",
+    "en": "Which film is the character Vito Corleone from?"
+   },
+   "a": {
+    "ar": "الأب الروحي",
+    "en": "The Godfather"
+   },
+   "x": [
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "فارس الظلام",
+     "en": "The Dark Knight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vito Corleone",
+     "ev": [
+      "The Godfather",
+      "vito",
+      "corleone",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-072",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل توني مونتانا في أنهي فيلم؟",
+    "en": "In which film would you meet Tony Montana?"
+   },
+   "a": {
+    "ar": "سكارفيس",
+    "en": "Scarface"
+   },
+   "x": [
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tony Montana",
+     "ev": [
+      "Scarface",
+      "tony",
+      "montana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-073",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية نورمان بيتس من أنهي فيلم؟",
+    "en": "Which film is the character Norman Bates from?"
+   },
+   "a": {
+    "ar": "سايكو",
+    "en": "Psycho"
+   },
+   "x": [
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "فوق",
+     "en": "Up"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Norman Bates",
+     "ev": [
+      "Psycho",
+      "norman",
+      "bates",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-074",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل هانيبال ليكتر في أنهي فيلم؟",
+    "en": "In which film would you meet Hannibal Lecter?"
+   },
+   "a": {
+    "ar": "صمت الحملان",
+    "en": "The Silence of the Lambs"
+   },
+   "x": [
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hannibal Lecter",
+     "ev": [
+      "The Silence of the Lambs",
+      "hannibal",
+      "lecter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-075",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية مارتي ماكفلاي من أنهي فيلم؟",
+    "en": "Which film is the character Marty McFly from?"
+   },
+   "a": {
+    "ar": "العودة إلى المستقبل",
+    "en": "Back to the Future"
+   },
+   "x": [
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    },
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marty McFly",
+     "ev": [
+      "Back to the Future",
+      "marty",
+      "mcfly",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-076",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل كيفن ماكاليستر في أنهي فيلم؟",
+    "en": "In which film would you meet Kevin McCallister?"
+   },
+   "a": {
+    "ar": "وحدي في المنزل",
+    "en": "Home Alone"
+   },
+   "x": [
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    },
+    {
+     "ar": "توايلايت",
+     "en": "Twilight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kevin McCallister",
+     "ev": [
+      "Home Alone",
+      "kevin",
+      "mccallister"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-077",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية جاك دوسون من أنهي فيلم؟",
+    "en": "Which film is the character Jack Dawson from?"
+   },
+   "a": {
+    "ar": "تيتانيك",
+    "en": "Titanic"
+   },
+   "x": [
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    },
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titanic (1997 film)",
+     "ev": [
+      "Titanic",
+      "jack",
+      "dawson",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-078",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل ماكسيموس في أنهي فيلم؟",
+    "en": "In which film would you meet Maximus?"
+   },
+   "a": {
+    "ar": "جلادياتور",
+    "en": "Gladiator"
+   },
+   "x": [
+    {
+     "ar": "فوق",
+     "en": "Up"
+    },
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    },
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gladiator (2000 film)",
+     "ev": [
+      "Gladiator",
+      "maximus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-079",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية بول أتريديز من أنهي فيلم؟",
+    "en": "Which film is the character Paul Atreides from?"
+   },
+   "a": {
+    "ar": "ديون (كثيب)",
+    "en": "Dune"
+   },
+   "x": [
+    {
+     "ar": "الأب الروحي",
+     "en": "The Godfather"
+    },
+    {
+     "ar": "صمت الحملان",
+     "en": "The Silence of the Lambs"
+    },
+    {
+     "ar": "شركة المرعبين",
+     "en": "Monsters, Inc."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paul Atreides",
+     "ev": [
+      "Dune",
+      "paul",
+      "atreides",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-080",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل لوميير الشمعدان في أنهي فيلم؟",
+    "en": "In which film would you meet Lumière the candlestick?"
+   },
+   "a": {
+    "ar": "الجميلة والوحش",
+    "en": "Beauty and the Beast"
+   },
+   "x": [
+    {
+     "ar": "فوق",
+     "en": "Up"
+    },
+    {
+     "ar": "العصر الجليدي",
+     "en": "Ice Age"
+    },
+    {
+     "ar": "حكاية لعبة",
+     "en": "Toy Story"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beauty and the Beast (1991 film)",
+     "ev": [
+      "Beauty and the Beast",
+      "lumiere",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-081",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية مايك وازوسكي من أنهي فيلم؟",
+    "en": "Which film is the character Mike Wazowski from?"
+   },
+   "a": {
+    "ar": "شركة المرعبين",
+    "en": "Monsters, Inc."
+   },
+   "x": [
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monsters, Inc.",
+     "ev": [
+      "Monsters, Inc.",
+      "mike",
+      "wazowski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-082",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل الأرنبة جودي هوبس في أنهي فيلم؟",
+    "en": "In which film would you meet Judy Hopps?"
+   },
+   "a": {
+    "ar": "زوتوبيا",
+    "en": "Zootopia"
+   },
+   "x": [
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    },
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "سايكو",
+     "en": "Psycho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Judy Hopps",
+     "ev": [
+      "Zootopia",
+      "judy",
+      "hopps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-083",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية ويلي وونكا من أنهي فيلم؟",
+    "en": "Which film is the character Willy Wonka from?"
+   },
+   "a": {
+    "ar": "تشارلي ومصنع الشوكولاتة",
+    "en": "Charlie and the Chocolate Factory"
+   },
+   "x": [
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "فارس الظلام",
+     "en": "The Dark Knight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Willy Wonka",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "willy",
+      "wonka",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-084",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل أبولو كريد في أنهي فيلم؟",
+    "en": "In which film would you meet Apollo Creed?"
+   },
+   "a": {
+    "ar": "روكي",
+    "en": "Rocky"
+   },
+   "x": [
+    {
+     "ar": "توايلايت",
+     "en": "Twilight"
+    },
+    {
+     "ar": "جلادياتور",
+     "en": "Gladiator"
+    },
+    {
+     "ar": "العصر الجليدي",
+     "en": "Ice Age"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apollo Creed",
+     "ev": [
+      "Rocky",
+      "apollo",
+      "creed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-085",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية نيتيري من أنهي فيلم؟",
+    "en": "Which film is the character Neytiri from?"
+   },
+   "a": {
+    "ar": "أفاتار",
+    "en": "Avatar"
+   },
+   "x": [
+    {
+     "ar": "تيتانيك",
+     "en": "Titanic"
+    },
+    {
+     "ar": "جلادياتور",
+     "en": "Gladiator"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avatar (2009 film)",
+     "ev": [
+      "Avatar",
+      "neytiri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-086",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل هارفي دينت في أنهي فيلم؟",
+    "en": "In which film would you meet Harvey Dent?"
+   },
+   "a": {
+    "ar": "فارس الظلام",
+    "en": "The Dark Knight"
+   },
+   "x": [
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "روكي",
+     "en": "Rocky"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Dark Knight",
+     "ev": [
+      "The Dark Knight",
+      "harvey",
+      "dent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-087",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية كارل العجوز صاحب البالونات من أنهي فيلم؟",
+    "en": "Which film is the character Carl Fredricksen from?"
+   },
+   "a": {
+    "ar": "فوق",
+    "en": "Up"
+   },
+   "x": [
+    {
+     "ar": "توايلايت",
+     "en": "Twilight"
+    },
+    {
+     "ar": "الأب الروحي",
+     "en": "The Godfather"
+    },
+    {
+     "ar": "صمت الحملان",
+     "en": "The Silence of the Lambs"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Up (2009 film)",
+     "ev": [
+      "Up",
+      "carl",
+      "fredricksen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-088",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل أجنت سميث في أنهي فيلم؟",
+    "en": "In which film would you meet Agent Smith?"
+   },
+   "a": {
+    "ar": "ماتريكس",
+    "en": "The Matrix"
+   },
+   "x": [
+    {
+     "ar": "العودة إلى المستقبل",
+     "en": "Back to the Future"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "فارس الظلام",
+     "en": "The Dark Knight"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Agent Smith",
+     "ev": [
+      "The Matrix",
+      "agent",
+      "smith",
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-089",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "شخصية الملازم دان من أنهي فيلم؟",
+    "en": "Which film is the character Lieutenant Dan from?"
+   },
+   "a": {
+    "ar": "فورست جامب",
+    "en": "Forrest Gump"
+   },
+   "x": [
+    {
+     "ar": "العصر الجليدي",
+     "en": "Ice Age"
+    },
+    {
+     "ar": "حكاية لعبة",
+     "en": "Toy Story"
+    },
+    {
+     "ar": "زوتوبيا",
+     "en": "Zootopia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Forrest Gump",
+      "character"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-090",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-character",
+   "q": {
+    "ar": "هتقابل الصياد كوينت في أنهي فيلم؟",
+    "en": "In which film would you meet Quint the shark hunter?"
+   },
+   "a": {
+    "ar": "الفك المفترس",
+    "en": "Jaws"
+   },
+   "x": [
+    {
+     "ar": "أفاتار",
+     "en": "Avatar"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    },
+    {
+     "ar": "فروزن",
+     "en": "Frozen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaws (film)",
+     "ev": [
+      "Jaws",
+      "quint",
+      "would",
+      "shark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-093",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم باربي؟",
+    "en": "Who directed Barbie?"
+   },
+   "a": {
+    "ar": "جريتا جيرويج",
+    "en": "Greta Gerwig"
+   },
+   "x": [
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    },
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock"
+    },
+    {
+     "ar": "كريس كولومبوس",
+     "en": "Chris Columbus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Barbie (film)",
+     "ev": [
+      "Greta Gerwig",
+      "barbie",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-094",
+   "cat": "w-film",
+   "d": 1,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم أوبنهايمر من إخراج مين؟",
+    "en": "Whose film is Oppenheimer, as director?"
+   },
+   "a": {
+    "ar": "كريستوفر نولان",
+    "en": "Christopher Nolan"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "تود فيليبس",
+     "en": "Todd Phillips"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oppenheimer (film)",
+     "ev": [
+      "Christopher Nolan",
+      "oppenheimer",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-096",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم قائمة شندلر من إخراج مين؟",
+    "en": "Whose film is Schindler's List, as director?"
+   },
+   "a": {
+    "ar": "ستيفن سبيلبرج",
+    "en": "Steven Spielberg"
+   },
+   "x": [
+    {
+     "ar": "جيمس كاميرون",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon Ho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Schindler's List",
+     "ev": [
+      "Steven Spielberg",
+      "schindler",
+      "list",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-097",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم دنكيرك؟",
+    "en": "Who directed Dunkirk?"
+   },
+   "a": {
+    "ar": "كريستوفر نولان",
+    "en": "Christopher Nolan"
+   },
+   "x": [
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon Ho"
+    },
+    {
+     "ar": "جاي ريتشي",
+     "en": "Guy Ritchie"
+    },
+    {
+     "ar": "جريتا جيرويج",
+     "en": "Greta Gerwig"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dunkirk (2017 film)",
+     "ev": [
+      "Christopher Nolan",
+      "dunkirk",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-100",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم دجانجو أنتشيند من إخراج مين؟",
+    "en": "Whose film is Django Unchained, as director?"
+   },
+   "a": {
+    "ar": "كوينتين تارانتينو",
+    "en": "Quentin Tarantino"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Django Unchained",
+     "ev": [
+      "Quentin Tarantino",
+      "django",
+      "unchained",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-103",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم المريخي؟",
+    "en": "Who directed The Martian?"
+   },
+   "a": {
+    "ar": "ريدلي سكوت",
+    "en": "Ridley Scott"
+   },
+   "x": [
+    {
+     "ar": "تود فيليبس",
+     "en": "Todd Phillips"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "هاياو ميازاكي",
+     "en": "Hayao Miyazaki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Martian (film)",
+     "ev": [
+      "Ridley Scott",
+      "martian",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-105",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم ذا سوشيال نتورك؟",
+    "en": "Who directed The Social Network?"
+   },
+   "a": {
+    "ar": "ديفيد فينشر",
+    "en": "David Fincher"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "داميان شازيل",
+     "en": "Damien Chazelle"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Social Network",
+     "ev": [
+      "David Fincher",
+      "social",
+      "network",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-108",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم الطيور من إخراج مين؟",
+    "en": "Whose film is The Birds, as director?"
+   },
+   "a": {
+    "ar": "ألفريد هيتشكوك",
+    "en": "Alfred Hitchcock"
+   },
+   "x": [
+    {
+     "ar": "كريس كولومبوس",
+     "en": "Chris Columbus"
+    },
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Birds (film)",
+     "ev": [
+      "Alfred Hitchcock",
+      "birds",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-109",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم بيتلجوس؟",
+    "en": "Who directed Beetlejuice?"
+   },
+   "a": {
+    "ar": "تيم بيرتون",
+    "en": "Tim Burton"
+   },
+   "x": [
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "هاياو ميازاكي",
+     "en": "Hayao Miyazaki"
+    },
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beetlejuice",
+     "ev": [
+      "Tim Burton",
+      "beetlejuice",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-110",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم القيامة الآن من إخراج مين؟",
+    "en": "Whose film is Apocalypse Now, as director?"
+   },
+   "a": {
+    "ar": "فرانسيس فورد كوبولا",
+    "en": "Francis Ford Coppola"
+   },
+   "x": [
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    },
+    {
+     "ar": "ستانلي كوبريك",
+     "en": "Stanley Kubrick"
+    },
+    {
+     "ar": "دارين أرونوفسكي",
+     "en": "Darren Aronofsky"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apocalypse Now",
+     "ev": [
+      "Francis Ford Coppola",
+      "apocalypse",
+      "now",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-111",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم ترانسفورمرز؟",
+    "en": "Who directed Transformers?"
+   },
+   "a": {
+    "ar": "مايكل باي",
+    "en": "Michael Bay"
+   },
+   "x": [
+    {
+     "ar": "دينيس فيلنوف",
+     "en": "Denis Villeneuve"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Transformers (film)",
+     "ev": [
+      "Michael Bay",
+      "transformers07",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-113",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم الشعوذة؟",
+    "en": "Who directed The Conjuring?"
+   },
+   "a": {
+    "ar": "جيمس وان",
+    "en": "James Wan"
+   },
+   "x": [
+    {
+     "ar": "تشارلي شابلن",
+     "en": "Charlie Chaplin"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    },
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "en": "Francis Ford Coppola"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Conjuring",
+     "ev": [
+      "James Wan",
+      "conjuring",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-117",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم أضواء المدينة؟",
+    "en": "Who directed City Lights?"
+   },
+   "a": {
+    "ar": "تشارلي شابلن",
+    "en": "Charlie Chaplin"
+   },
+   "x": [
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon Ho"
+    },
+    {
+     "ar": "جاي ريتشي",
+     "en": "Guy Ritchie"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "City Lights",
+     "ev": [
+      "Charlie Chaplin",
+      "lights",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-118",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم الأزمنة الحديثة من إخراج مين؟",
+    "en": "Whose film is Modern Times, as director?"
+   },
+   "a": {
+    "ar": "تشارلي شابلن",
+    "en": "Charlie Chaplin"
+   },
+   "x": [
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    },
+    {
+     "ar": "ريدلي سكوت",
+     "en": "Ridley Scott"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Modern Times (film)",
+     "ev": [
+      "Charlie Chaplin",
+      "modern",
+      "times",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-119",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم البجعة السوداء؟",
+    "en": "Who directed Black Swan?"
+   },
+   "a": {
+    "ar": "دارين أرونوفسكي",
+    "en": "Darren Aronofsky"
+   },
+   "x": [
+    {
+     "ar": "داميان شازيل",
+     "en": "Damien Chazelle"
+    },
+    {
+     "ar": "جيمس كاميرون",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "تشارلي شابلن",
+     "en": "Charlie Chaplin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Swan (film)",
+     "ev": [
+      "Darren Aronofsky",
+      "black",
+      "swan",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-120",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم شرلوك هولمز من إخراج مين؟",
+    "en": "Whose film is Sherlock Holmes, as director?"
+   },
+   "a": {
+    "ar": "جاي ريتشي",
+    "en": "Guy Ritchie"
+   },
+   "x": [
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock"
+    },
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon Ho"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherlock Holmes (2009 film)",
+     "ev": [
+      "Guy Ritchie",
+      "sherlock",
+      "holmes",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-121",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم العودة إلى المستقبل؟",
+    "en": "Who directed Back to the Future?"
+   },
+   "a": {
+    "ar": "روبرت زيميكس",
+    "en": "Robert Zemeckis"
+   },
+   "x": [
+    {
+     "ar": "كوينتين تارانتينو",
+     "en": "Quentin Tarantino"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "مايكل باي",
+     "en": "Michael Bay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Back to the Future",
+     "ev": [
+      "Robert Zemeckis",
+      "back",
+      "future",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-122",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم وحدي في المنزل من إخراج مين؟",
+    "en": "Whose film is Home Alone, as director?"
+   },
+   "a": {
+    "ar": "كريس كولومبوس",
+    "en": "Chris Columbus"
+   },
+   "x": [
+    {
+     "ar": "بيتر جاكسون",
+     "en": "Peter Jackson"
+    },
+    {
+     "ar": "ستيفن سبيلبرج",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "تود فيليبس",
+     "en": "Todd Phillips"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Home Alone",
+     "ev": [
+      "Chris Columbus",
+      "home",
+      "alone",
+      "directed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-124",
+   "cat": "w-film",
+   "d": 2,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم الجوكر من إخراج مين؟",
+    "en": "Whose film is Joker, as director?"
+   },
+   "a": {
+    "ar": "تود فيليبس",
+    "en": "Todd Phillips"
+   },
+   "x": [
+    {
+     "ar": "دارين أرونوفسكي",
+     "en": "Darren Aronofsky"
+    },
+    {
+     "ar": "جورج لوكاس",
+     "en": "George Lucas"
+    },
+    {
+     "ar": "كريستوفر نولان",
+     "en": "Christopher Nolan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joker (2019 film)",
+     "ev": [
+      "Todd Phillips",
+      "joker",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-125",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم ويبلاش؟",
+    "en": "Who directed Whiplash?"
+   },
+   "a": {
+    "ar": "داميان شازيل",
+    "en": "Damien Chazelle"
+   },
+   "x": [
+    {
+     "ar": "تشارلي شابلن",
+     "en": "Charlie Chaplin"
+    },
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "en": "Francis Ford Coppola"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Whiplash (2014 film)",
+     "ev": [
+      "Damien Chazelle",
+      "whiplash",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-126",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم سبيس أوديسي 2001 من إخراج مين؟",
+    "en": "Whose film is 2001: A Space Odyssey, as director?"
+   },
+   "a": {
+    "ar": "ستانلي كوبريك",
+    "en": "Stanley Kubrick"
+   },
+   "x": [
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    },
+    {
+     "ar": "هاياو ميازاكي",
+     "en": "Hayao Miyazaki"
+    },
+    {
+     "ar": "جريتا جيرويج",
+     "en": "Greta Gerwig"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2001: A Space Odyssey",
+     "ev": [
+      "Stanley Kubrick",
+      "2001",
+      "space",
+      "odyssey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-127",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم جران تورينو؟",
+    "en": "Who directed Gran Torino?"
+   },
+   "a": {
+    "ar": "كلينت إيستوود",
+    "en": "Clint Eastwood"
+   },
+   "x": [
+    {
+     "ar": "ديفيد فينشر",
+     "en": "David Fincher"
+    },
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gran Torino",
+     "ev": [
+      "Clint Eastwood",
+      "grande",
+      "torino",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-129",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم أميريكان جرافيتي؟",
+    "en": "Who directed American Graffiti?"
+   },
+   "a": {
+    "ar": "جورج لوكاس",
+    "en": "George Lucas"
+   },
+   "x": [
+    {
+     "ar": "ريدلي سكوت",
+     "en": "Ridley Scott"
+    },
+    {
+     "ar": "مارتن سكورسيزي",
+     "en": "Martin Scorsese"
+    },
+    {
+     "ar": "كوينتين تارانتينو",
+     "en": "Quentin Tarantino"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "American Graffiti",
+     "ev": [
+      "George Lucas",
+      "american",
+      "graffiti",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-130",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "فيلم كينج كونج 2005 من إخراج مين؟",
+    "en": "Whose film is King Kong (2005), as director?"
+   },
+   "a": {
+    "ar": "بيتر جاكسون",
+    "en": "Peter Jackson"
+   },
+   "x": [
+    {
+     "ar": "بونج جون هو",
+     "en": "Bong Joon Ho"
+    },
+    {
+     "ar": "جاي ريتشي",
+     "en": "Guy Ritchie"
+    },
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "en": "Francis Ford Coppola"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "King Kong (2005 film)",
+     "ev": [
+      "Peter Jackson",
+      "king",
+      "kong",
+      "2005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-131",
+   "cat": "w-film",
+   "d": 3,
+   "type": "mc",
+   "set": "film-director",
+   "q": {
+    "ar": "مين مخرج فيلم ألين 2 (أليينز)؟",
+    "en": "Who directed Aliens?"
+   },
+   "a": {
+    "ar": "جيمس كاميرون",
+    "en": "James Cameron"
+   },
+   "x": [
+    {
+     "ar": "روبرت زيميكس",
+     "en": "Robert Zemeckis"
+    },
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "en": "Francis Ford Coppola"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "en": "Tim Burton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aliens (film)",
+     "ev": [
+      "James Cameron",
+      "aliens",
+      "director"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-132",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🦈🏖️😱",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "الفك المفترس",
+    "en": "Jaws"
+   },
+   "x": [
+    {
+     "ar": "ذات الرداء الأحمر",
+     "en": "Red Riding Hood"
+    },
+    {
+     "ar": "تاكسي درايفر",
+     "en": "Taxi Driver"
+    },
+    {
+     "ar": "فاست آند فيوريوس",
+     "en": "Fast & Furious"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaws (film)",
+     "ev": [
+      "Jaws",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-133",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👻🚫🔫",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "صائدو الأشباح",
+    "en": "Ghostbusters"
+   },
+   "x": [
+    {
+     "ar": "حديقة الديناصورات",
+     "en": "Jurassic Park"
+    },
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "حكاية نحلة",
+     "en": "Bee Movie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghostbusters (1984 film)",
+     "ev": [
+      "Ghostbusters",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-134",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧙‍♂️💍🌋",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "سيد الخواتم",
+    "en": "The Lord of the Rings"
+   },
+   "x": [
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "تاكسي درايفر",
+     "en": "Taxi Driver"
+    },
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Lord of the Rings (film series)",
+     "ev": [
+      "Lord of the Rings",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-137",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🤡🎈🌧️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "إت",
+    "en": "It"
+   },
+   "x": [
+    {
+     "ar": "راتاتوي",
+     "en": "Ratatouille"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "المريخي",
+     "en": "The Martian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "It (2017 film)",
+     "ev": [
+      "It",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-140",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🏴‍☠️🚢🗺️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "قراصنة الكاريبي",
+    "en": "Pirates of the Caribbean"
+   },
+   "x": [
+    {
+     "ar": "الفك المفترس",
+     "en": "Jaws"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    },
+    {
+     "ar": "كونغ فو باندا",
+     "en": "Kung Fu Panda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pirates of the Caribbean (film series)",
+     "ev": [
+      "Pirates of the Caribbean",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-141",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🎅🚂❄️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "بولار إكسبريس",
+    "en": "The Polar Express"
+   },
+   "x": [
+    {
+     "ar": "إي تي",
+     "en": "E.T."
+    },
+    {
+     "ar": "فاست آند فيوريوس",
+     "en": "Fast & Furious"
+    },
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Polar Express (film)",
+     "ev": [
+      "Polar Express",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-142",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👧🐺👵",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "ذات الرداء الأحمر",
+    "en": "Red Riding Hood"
+   },
+   "x": [
+    {
+     "ar": "كونغ فو باندا",
+     "en": "Kung Fu Panda"
+    },
+    {
+     "ar": "روكي",
+     "en": "Rocky"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Riding Hood (2011 film)",
+     "ev": [
+      "Red Riding Hood",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-143",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👠🕛🎃",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "سندريلا",
+    "en": "Cinderella"
+   },
+   "x": [
+    {
+     "ar": "صائدو الأشباح",
+     "en": "Ghostbusters"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    },
+    {
+     "ar": "ذا وولف أوف وول ستريت",
+     "en": "The Wolf of Wall Street"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cinderella (1950 film)",
+     "ev": [
+      "Cinderella",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-144",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🦍🏙️✈️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "كينج كونج",
+    "en": "King Kong"
+   },
+   "x": [
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "جومانجي",
+     "en": "Jumanji"
+    },
+    {
+     "ar": "بولار إكسبريس",
+     "en": "The Polar Express"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "King Kong (1933 film)",
+     "ev": [
+      "King Kong",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-145",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🚕🗽🔫",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "تاكسي درايفر",
+    "en": "Taxi Driver"
+   },
+   "x": [
+    {
+     "ar": "فورست جامب",
+     "en": "Forrest Gump"
+    },
+    {
+     "ar": "سيد الخواتم",
+     "en": "The Lord of the Rings"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taxi Driver",
+     "ev": [
+      "Taxi Driver",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-146",
+   "cat": "w-film",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🥊🇺🇸🏃‍♂️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "روكي",
+    "en": "Rocky"
+   },
+   "x": [
+    {
+     "ar": "كونغ فو باندا",
+     "en": "Kung Fu Panda"
+    },
+    {
+     "ar": "كينج كونج",
+     "en": "King Kong"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocky",
+     "ev": [
+      "Rocky",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-147",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "⏰🚗⚡👴",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "العودة إلى المستقبل",
+    "en": "Back to the Future"
+   },
+   "x": [
+    {
+     "ar": "جومانجي",
+     "en": "Jumanji"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    },
+    {
+     "ar": "كينج كونج",
+     "en": "King Kong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Back to the Future",
+     "ev": [
+      "Back to the Future",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-149",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏃‍♂️🍫🪶🪑",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "فورست جامب",
+    "en": "Forrest Gump"
+   },
+   "x": [
+    {
+     "ar": "صائدو الأشباح",
+     "en": "Ghostbusters"
+    },
+    {
+     "ar": "الفك المفترس",
+     "en": "Jaws"
+    },
+    {
+     "ar": "ثور",
+     "en": "Thor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Forrest Gump",
+     "ev": [
+      "Forrest Gump",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-153",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👨‍🦲🐯🚤🌊",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "حياة باي",
+    "en": "Life of Pi"
+   },
+   "x": [
+    {
+     "ar": "صائدو الأشباح",
+     "en": "Ghostbusters"
+    },
+    {
+     "ar": "الفك المفترس",
+     "en": "Jaws"
+    },
+    {
+     "ar": "المريخي",
+     "en": "The Martian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Life of Pi (film)",
+     "ev": [
+      "Life of Pi",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-154",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👔🐴💵",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "ذا وولف أوف وول ستريت",
+    "en": "The Wolf of Wall Street"
+   },
+   "x": [
+    {
+     "ar": "روكي",
+     "en": "Rocky"
+    },
+    {
+     "ar": "فاست آند فيوريوس",
+     "en": "Fast & Furious"
+    },
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Wolf of Wall Street (2013 film)",
+     "ev": [
+      "Wolf of Wall Street",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-155",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦢🩰🖤",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "البجعة السوداء",
+    "en": "Black Swan"
+   },
+   "x": [
+    {
+     "ar": "سيد الخواتم",
+     "en": "The Lord of the Rings"
+    },
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "إت",
+     "en": "It"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Swan (film)",
+     "ev": [
+      "Black Swan",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-156",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "💣☢️👨‍🔬",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "أوبنهايمر",
+    "en": "Oppenheimer"
+   },
+   "x": [
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "جومانجي",
+     "en": "Jumanji"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oppenheimer (film)",
+     "ev": [
+      "Oppenheimer",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-157",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏝️🏐🧔",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "كاست أواي",
+    "en": "Cast Away"
+   },
+   "x": [
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "حكاية لعبة",
+     "en": "Toy Story"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cast Away",
+     "ev": [
+      "Cast Away",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-158",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏠👦🎄🪤",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "وحدي في المنزل",
+    "en": "Home Alone"
+   },
+   "x": [
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    },
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "إنترستيلر",
+     "en": "Interstellar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Home Alone",
+     "ev": [
+      "Home Alone",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-159",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👽🚲🌕",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "إي تي",
+    "en": "E.T."
+   },
+   "x": [
+    {
+     "ar": "حديقة الديناصورات",
+     "en": "Jurassic Park"
+    },
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "بولار إكسبريس",
+     "en": "The Polar Express"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "E.T. the Extra-Terrestrial",
+     "ev": [
+      "E.T.",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-160",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🃏😂🚬",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "الجوكر",
+    "en": "Joker"
+   },
+   "x": [
+    {
+     "ar": "كينج كونج",
+     "en": "King Kong"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    },
+    {
+     "ar": "ذا وولف أوف وول ستريت",
+     "en": "The Wolf of Wall Street"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joker (2019 film)",
+     "ev": [
+      "Joker",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-161",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧸👦🚀🤠",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "حكاية لعبة",
+    "en": "Toy Story"
+   },
+   "x": [
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "البجعة السوداء",
+     "en": "Black Swan"
+    },
+    {
+     "ar": "راتاتوي",
+     "en": "Ratatouille"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toy Story",
+     "ev": [
+      "Toy Story",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-162",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🎲🌴🦏",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "جومانجي",
+    "en": "Jumanji"
+   },
+   "x": [
+    {
+     "ar": "إنترستيلر",
+     "en": "Interstellar"
+    },
+    {
+     "ar": "إنسبشن",
+     "en": "Inception"
+    },
+    {
+     "ar": "فاست آند فيوريوس",
+     "en": "Fast & Furious"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jumanji",
+     "ev": [
+      "Jumanji",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-163",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐝🎬⚖️",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "حكاية نحلة",
+    "en": "Bee Movie"
+   },
+   "x": [
+    {
+     "ar": "صائدو الأشباح",
+     "en": "Ghostbusters"
+    },
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bee Movie",
+     "ev": [
+      "Bee Movie",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-164",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚗🏁💨👨‍🦲",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "فاست آند فيوريوس",
+    "en": "Fast & Furious"
+   },
+   "x": [
+    {
+     "ar": "قراصنة الكاريبي",
+     "en": "Pirates of the Caribbean"
+    },
+    {
+     "ar": "أوبنهايمر",
+     "en": "Oppenheimer"
+    },
+    {
+     "ar": "حكاية لعبة",
+     "en": "Toy Story"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fast & Furious",
+     "ev": [
+      "Fast & Furious",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-165",
+   "cat": "w-film",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦸‍♂️🔨⚡",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "ثور",
+    "en": "Thor"
+   },
+   "x": [
+    {
+     "ar": "النافذة الخلفية",
+     "en": "Rear Window"
+    },
+    {
+     "ar": "أوبنهايمر",
+     "en": "Oppenheimer"
+    },
+    {
+     "ar": "جومانجي",
+     "en": "Jumanji"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thor (film)",
+     "ev": [
+      "Thor",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-166",
+   "cat": "w-film",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🕴️🌀😴",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "إنسبشن",
+    "en": "Inception"
+   },
+   "x": [
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    },
+    {
+     "ar": "كاست أواي",
+     "en": "Cast Away"
+    },
+    {
+     "ar": "ثور",
+     "en": "Thor"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inception",
+     "ev": [
+      "Inception",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-167",
+   "cat": "w-film",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "👨‍🦽🪟🔭",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "النافذة الخلفية",
+    "en": "Rear Window"
+   },
+   "x": [
+    {
+     "ar": "الفك المفترس",
+     "en": "Jaws"
+    },
+    {
+     "ar": "إي تي",
+     "en": "E.T."
+    },
+    {
+     "ar": "البجعة السوداء",
+     "en": "Black Swan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rear Window",
+     "ev": [
+      "Rear Window",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-film-5-168",
+   "cat": "w-film",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🍊⏰🥛",
+   "q": {
+    "ar": "فيلم إيه ده؟",
+    "en": "Which film is this?"
+   },
+   "a": {
+    "ar": "البرتقالة الآلية",
+    "en": "A Clockwork Orange"
+   },
+   "x": [
+    {
+     "ar": "وحدي في المنزل",
+     "en": "Home Alone"
+    },
+    {
+     "ar": "ماتريكس",
+     "en": "The Matrix"
+    },
+    {
+     "ar": "كينج كونج",
+     "en": "King Kong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Clockwork Orange (film)",
+     "ev": [
+      "Clockwork Orange",
+      "film"
+     ]
+    }
+   ]
+  }
+ ]
+}

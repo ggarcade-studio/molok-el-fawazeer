@@ -1,0 +1,4723 @@
+{
+ "pack": "w-tv-6",
+ "questions": [
+  {
+   "id": "w-tv-6-001",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية راكيل جرين من أنهي مسلسل؟",
+    "en": "Which series is Rachel Green from?"
+   },
+   "a": {
+    "ar": "فريندز",
+    "en": "Friends"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "ساينفيلد",
+     "en": "Seinfeld"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rachel Green",
+     "ev": [
+      "Friends",
+      "rachel",
+      "green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-002",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف تشاندلر بينج في أنهي مسلسل؟",
+    "en": "In which series does Chandler Bing appear?"
+   },
+   "a": {
+    "ar": "فريندز",
+    "en": "Friends"
+   },
+   "x": [
+    {
+     "ar": "سترينجر ثينجز",
+     "en": "Stranger Things"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    },
+    {
+     "ar": "ساكسيشن",
+     "en": "Succession"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chandler Bing",
+     "ev": [
+      "Friends",
+      "chandler",
+      "bing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-003",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية تيريون لانستر من أنهي مسلسل؟",
+    "en": "Which series is Tyrion Lannister from?"
+   },
+   "a": {
+    "ar": "صراع العروش",
+    "en": "Game of Thrones"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    },
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tyrion Lannister",
+     "ev": [
+      "Game of Thrones",
+      "tyrion",
+      "lannister"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-004",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف جيسي بينكمان في أنهي مسلسل؟",
+    "en": "In which series does Jesse Pinkman appear?"
+   },
+   "a": {
+    "ar": "بريكنج باد",
+    "en": "Breaking Bad"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    },
+    {
+     "ar": "فايكنجز",
+     "en": "Vikings"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jesse Pinkman",
+     "ev": [
+      "Breaking Bad",
+      "jesse",
+      "pinkman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-005",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية سول جودمان من أنهي مسلسل؟",
+    "en": "Which series is Saul Goodman from?"
+   },
+   "a": {
+    "ar": "بريكنج باد",
+    "en": "Breaking Bad"
+   },
+   "x": [
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    },
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saul Goodman",
+     "ev": [
+      "Breaking Bad",
+      "saul",
+      "goodman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-006",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف البروفيسور في أنهي مسلسل؟",
+    "en": "In which series does The Professor appear?"
+   },
+   "a": {
+    "ar": "لا كاسا دي بابيل",
+    "en": "Money Heist"
+   },
+   "x": [
+    {
+     "ar": "سترينجر ثينجز",
+     "en": "Stranger Things"
+    },
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    },
+    {
+     "ar": "ذا ماندالوريان",
+     "en": "The Mandalorian"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Professor (Money Heist)",
+     "ev": [
+      "Money Heist",
+      "professor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-007",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية توماس شيلبي من أنهي مسلسل؟",
+    "en": "Which series is Thomas Shelby from?"
+   },
+   "a": {
+    "ar": "بيكي بلايندرز",
+    "en": "Peaky Blinders"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "ذا ماندالوريان",
+     "en": "The Mandalorian"
+    },
+    {
+     "ar": "بريكنج باد",
+     "en": "Breaking Bad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tommy Shelby",
+     "ev": [
+      "Peaky Blinders",
+      "thomas",
+      "shelby"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-008",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف مايكل سكوفيلد في أنهي مسلسل؟",
+    "en": "In which series does Michael Scofield appear?"
+   },
+   "a": {
+    "ar": "بريزون بريك",
+    "en": "Prison Break"
+   },
+   "x": [
+    {
+     "ar": "سترينجر ثينجز",
+     "en": "Stranger Things"
+    },
+    {
+     "ar": "بريكنج باد",
+     "en": "Breaking Bad"
+    },
+    {
+     "ar": "ذا بيج بانج ثيوري",
+     "en": "The Big Bang Theory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Scofield",
+     "ev": [
+      "Prison Break",
+      "michaelscofieldprisonbreakseason2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-009",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية داستن هندرسون من أنهي مسلسل؟",
+    "en": "Which series is Dustin Henderson from?"
+   },
+   "a": {
+    "ar": "سترينجر ثينجز",
+    "en": "Stranger Things"
+   },
+   "x": [
+    {
+     "ar": "ذا ويتشر",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "بريكنج باد",
+     "en": "Breaking Bad"
+    },
+    {
+     "ar": "ذا بيج بانج ثيوري",
+     "en": "The Big Bang Theory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dustin Henderson",
+     "ev": [
+      "Stranger Things",
+      "dustin",
+      "henderson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-010",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف تيد موسبي في أنهي مسلسل؟",
+    "en": "In which series does Ted Mosby appear?"
+   },
+   "a": {
+    "ar": "How I Met Your Mother",
+    "en": "How I Met Your Mother"
+   },
+   "x": [
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    },
+    {
+     "ar": "سترينجر ثينجز",
+     "en": "Stranger Things"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ted Mosby",
+     "ev": [
+      "How I Met Your Mother",
+      "ted",
+      "mosby"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-011",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية هارفي سبيكتر من أنهي مسلسل؟",
+    "en": "Which series is Harvey Specter from?"
+   },
+   "a": {
+    "ar": "سوتس",
+    "en": "Suits"
+   },
+   "x": [
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    },
+    {
+     "ar": "ذا أوفيس",
+     "en": "The Office"
+    },
+    {
+     "ar": "بريزون بريك",
+     "en": "Prison Break"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harvey Specter",
+     "ev": [
+      "Suits",
+      "harvey",
+      "specter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-012",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف ريك جرايمز في أنهي مسلسل؟",
+    "en": "In which series does Rick Grimes appear?"
+   },
+   "a": {
+    "ar": "ذا ووكينج ديد",
+    "en": "The Walking Dead"
+   },
+   "x": [
+    {
+     "ar": "ساكسيشن",
+     "en": "Succession"
+    },
+    {
+     "ar": "بروكلين ناين ناين",
+     "en": "Brooklyn Nine-Nine"
+    },
+    {
+     "ar": "جرايز أناتومي",
+     "en": "Grey's Anatomy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rick Grimes",
+     "ev": [
+      "The Walking Dead",
+      "rick",
+      "grimes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-013",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية داريل ديكسون من أنهي مسلسل؟",
+    "en": "Which series is Daryl Dixon from?"
+   },
+   "a": {
+    "ar": "ذا ووكينج ديد",
+    "en": "The Walking Dead"
+   },
+   "x": [
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    },
+    {
+     "ar": "فايكنجز",
+     "en": "Vikings"
+    },
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Daryl Dixon",
+     "ev": [
+      "The Walking Dead",
+      "daryl",
+      "dixon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-014",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف جون لوك الأصلع في أنهي مسلسل؟",
+    "en": "In which series does John Locke appear?"
+   },
+   "a": {
+    "ar": "لوست",
+    "en": "Lost"
+   },
+   "x": [
+    {
+     "ar": "ذا ووكينج ديد",
+     "en": "The Walking Dead"
+    },
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    },
+    {
+     "ar": "ذا أوفيس",
+     "en": "The Office"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "John Locke (Lost)",
+     "ev": [
+      "Lost",
+      "john",
+      "locke"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-015",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية جلوريا بريتشيت من أنهي مسلسل؟",
+    "en": "Which series is Gloria Pritchett from?"
+   },
+   "a": {
+    "ar": "مودرن فاميلي",
+    "en": "Modern Family"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "يوميات مصاص دماء",
+     "en": "The Vampire Diaries"
+    },
+    {
+     "ar": "ذا أوفيس",
+     "en": "The Office"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gloria Delgado-Pritchett",
+     "ev": [
+      "Modern Family",
+      "gloria",
+      "pritchett"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-016",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف راجنار لوثبروك في أنهي مسلسل؟",
+    "en": "In which series does Ragnar Lothbrok appear?"
+   },
+   "a": {
+    "ar": "فايكنجز",
+    "en": "Vikings"
+   },
+   "x": [
+    {
+     "ar": "بروكلين ناين ناين",
+     "en": "Brooklyn Nine-Nine"
+    },
+    {
+     "ar": "ذا ماندالوريان",
+     "en": "The Mandalorian"
+    },
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vikings (TV series)",
+     "ev": [
+      "Vikings",
+      "ragnar",
+      "lothbrok",
+      "appearance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-018",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف إيلينا جيلبرت في أنهي مسلسل؟",
+    "en": "In which series does Elena Gilbert appear?"
+   },
+   "a": {
+    "ar": "يوميات مصاص دماء",
+    "en": "The Vampire Diaries"
+   },
+   "x": [
+    {
+     "ar": "بروكلين ناين ناين",
+     "en": "Brooklyn Nine-Nine"
+    },
+    {
+     "ar": "ساينفيلد",
+     "en": "Seinfeld"
+    },
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Elena Gilbert",
+     "ev": [
+      "The Vampire Diaries",
+      "elena",
+      "gilbert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-019",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية ميريديث جراي من أنهي مسلسل؟",
+    "en": "Which series is Meredith Grey from?"
+   },
+   "a": {
+    "ar": "جرايز أناتومي",
+    "en": "Grey's Anatomy"
+   },
+   "x": [
+    {
+     "ar": "How I Met Your Mother",
+     "en": "How I Met Your Mother"
+    },
+    {
+     "ar": "هاوس",
+     "en": "House"
+    },
+    {
+     "ar": "لا كاسا دي بابيل",
+     "en": "Money Heist"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meredith Grey",
+     "ev": [
+      "Grey's Anatomy",
+      "meredith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-020",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف بيني جارة العلماء في أنهي مسلسل؟",
+    "en": "In which series does Penny appear?"
+   },
+   "a": {
+    "ar": "ذا بيج بانج ثيوري",
+    "en": "The Big Bang Theory"
+   },
+   "x": [
+    {
+     "ar": "ساينفيلد",
+     "en": "Seinfeld"
+    },
+    {
+     "ar": "جرايز أناتومي",
+     "en": "Grey's Anatomy"
+    },
+    {
+     "ar": "How I Met Your Mother",
+     "en": "How I Met Your Mother"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penny (The Big Bang Theory)",
+     "ev": [
+      "The Big Bang Theory",
+      "penny"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-021",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية كرامر من أنهي مسلسل؟",
+    "en": "Which series is Kramer from?"
+   },
+   "a": {
+    "ar": "ساينفيلد",
+    "en": "Seinfeld"
+   },
+   "x": [
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    },
+    {
+     "ar": "ذا أوفيس",
+     "en": "The Office"
+    },
+    {
+     "ar": "بريزون بريك",
+     "en": "Prison Break"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cosmo Kramer",
+     "ev": [
+      "Seinfeld",
+      "kramer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-022",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف جيك بيرالتا في أنهي مسلسل؟",
+    "en": "In which series does Jake Peralta appear?"
+   },
+   "a": {
+    "ar": "بروكلين ناين ناين",
+    "en": "Brooklyn Nine-Nine"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "فريندز",
+     "en": "Friends"
+    },
+    {
+     "ar": "جرايز أناتومي",
+     "en": "Grey's Anatomy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jake Peralta",
+     "ev": [
+      "Brooklyn Nine-Nine",
+      "jake",
+      "peralta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-023",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية كيندال روي من أنهي مسلسل؟",
+    "en": "Which series is Kendall Roy from?"
+   },
+   "a": {
+    "ar": "ساكسيشن",
+    "en": "Succession"
+   },
+   "x": [
+    {
+     "ar": "ذا ويتشر",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    },
+    {
+     "ar": "ذا أوفيس",
+     "en": "The Office"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kendall Roy",
+     "ev": [
+      "Succession",
+      "kendall",
+      "roy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-024",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف جروجو (بيبي يودا) في أنهي مسلسل؟",
+    "en": "In which series does Grogu (Baby Yoda) appear?"
+   },
+   "a": {
+    "ar": "ذا ماندالوريان",
+    "en": "The Mandalorian"
+   },
+   "x": [
+    {
+     "ar": "فايكنجز",
+     "en": "Vikings"
+    },
+    {
+     "ar": "ذا ووكينج ديد",
+     "en": "The Walking Dead"
+    },
+    {
+     "ar": "لوست",
+     "en": "Lost"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grogu",
+     "ev": [
+      "The Mandalorian",
+      "grogue",
+      "baby",
+      "yoda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-025",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية جوس فرينج صاحب مطاعم الفراخ من أنهي مسلسل؟",
+    "en": "Which series is Gus Fring from?"
+   },
+   "a": {
+    "ar": "بريكنج باد",
+    "en": "Breaking Bad"
+   },
+   "x": [
+    {
+     "ar": "ساينفيلد",
+     "en": "Seinfeld"
+    },
+    {
+     "ar": "جرايز أناتومي",
+     "en": "Grey's Anatomy"
+    },
+    {
+     "ar": "How I Met Your Mother",
+     "en": "How I Met Your Mother"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gus Fring",
+     "ev": [
+      "Breaking Bad",
+      "gustavo",
+      "fring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-026",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "هتشوف كريد براتون في أنهي مسلسل؟",
+    "en": "In which series does Creed Bratton appear?"
+   },
+   "a": {
+    "ar": "ذا أوفيس",
+    "en": "The Office"
+   },
+   "x": [
+    {
+     "ar": "ذا ويتشر",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "بريكنج باد",
+     "en": "Breaking Bad"
+    },
+    {
+     "ar": "ذا بيج بانج ثيوري",
+     "en": "The Big Bang Theory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Creed Bratton (character)",
+     "ev": [
+      "The Office",
+      "creed",
+      "bratton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-027",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "character-series",
+   "q": {
+    "ar": "شخصية لورد فاريس من أنهي مسلسل؟",
+    "en": "Which series is Lord Varys from?"
+   },
+   "a": {
+    "ar": "صراع العروش",
+    "en": "Game of Thrones"
+   },
+   "x": [
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday"
+    },
+    {
+     "ar": "ذا ويتشر",
+     "en": "The Witcher"
+    },
+    {
+     "ar": "مودرن فاميلي",
+     "en": "Modern Family"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Varys",
+     "ev": [
+      "Game of Thrones",
+      "lord",
+      "varys"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-028",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل قيامة أرطغرل من أنهي بلد؟",
+    "en": "Which country is the series Diriliş: Ertuğrul from?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diriliş: Ertuğrul",
+     "ev": [
+      "Turkey",
+      "dirilis",
+      "ertugrul"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-029",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل حب أعمى (كارا سيفدا) من أنهي بلد؟",
+    "en": "Which country is the series Kara Sevda from?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kara Sevda",
+     "ev": [
+      "Turkey",
+      "kara",
+      "sevda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-030",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل العشق الممنوع من أنهي بلد؟",
+    "en": "Which country is the series Aşk-ı Memnu from?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aşk-ı Memnu (2008 TV series)",
+     "ev": [
+      "Turkey",
+      "ask",
+      "memnu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-032",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل المؤسس عثمان من أنهي بلد؟",
+    "en": "Which country is the series Kuruluş: Osman from?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kuruluş: Osman",
+     "ev": [
+      "Turkey",
+      "kurulus",
+      "osman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-033",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل لوبين من أنهي بلد؟",
+    "en": "Which country is the series Lupin from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    },
+    {
+     "ar": "بولندا",
+     "en": "Poland"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lupin (French TV series)",
+     "ev": [
+      "France",
+      "lupin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-034",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل إيليت من أنهي بلد؟",
+    "en": "Which country is the series Elite from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Elite (TV series)",
+     "ev": [
+      "Spain",
+      "elite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-035",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "tf",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل سكويد جيم إنتاج تركيا.",
+    "en": "The series Squid Game is from Turkey."
+   },
+   "a": false,
+   "note": {
+    "ar": "مسلسل سكويد جيم إنتاج كوريا الجنوبية.",
+    "en": "The series Squid Game is from South Korea."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Squid Game",
+     "ev": [
+      "South Korea",
+      "squid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-036",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل كينجدوم (الزومبي) من أنهي بلد؟",
+    "en": "Which country is the series Kingdom from?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kingdom (South Korean TV series)",
+     "ev": [
+      "South Korea",
+      "kingdom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-037",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل ذا جلوري من أنهي بلد؟",
+    "en": "Which country is the series The Glory from?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Glory (TV series)",
+     "ev": [
+      "South Korea",
+      "glory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-038",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل ترو بيوتي من أنهي بلد؟",
+    "en": "Which country is the series True Beauty from?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "True Beauty (South Korean TV series)",
+     "ev": [
+      "South Korea",
+      "beauty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-039",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "tf",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل بلاك ميرور إنتاج بريطانيا.",
+    "en": "The series Black Mirror is from the United Kingdom."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Mirror",
+     "ev": [
+      "United Kingdom",
+      "black",
+      "mirror"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-040",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل شيرلوك من أنهي بلد؟",
+    "en": "Which country is the series Sherlock from?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherlock (TV series)",
+     "ev": [
+      "United Kingdom",
+      "sherlock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-041",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل داونتون آبي من أنهي بلد؟",
+    "en": "Which country is the series Downton Abbey from?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Downton Abbey",
+     "ev": [
+      "United Kingdom",
+      "downton",
+      "abbey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-042",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل دكتور هو من أنهي بلد؟",
+    "en": "Which country is the series Doctor Who from?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doctor Who",
+     "ev": [
+      "United Kingdom",
+      "doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-043",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "tf",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل بيتي القبيحة الأصلي إنتاج المكسيك.",
+    "en": "The series Yo soy Betty, la fea is from Mexico."
+   },
+   "a": false,
+   "note": {
+    "ar": "مسلسل بيتي القبيحة الأصلي إنتاج كولومبيا.",
+    "en": "The series Yo soy Betty, la fea is from Colombia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yo soy Betty, la fea",
+     "ev": [
+      "Colombia",
+      "betty",
+      "soy",
+      "fea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-044",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل بورجن من أنهي بلد؟",
+    "en": "Which country is the series Borgen from?"
+   },
+   "a": {
+    "ar": "الدنمارك",
+    "en": "Denmark"
+   },
+   "x": [
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Borgen (TV series)",
+     "ev": [
+      "Denmark",
+      "borgen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-045",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل راجناروك من أنهي بلد؟",
+    "en": "Which country is the series Ragnarok from?"
+   },
+   "a": {
+    "ar": "النرويج",
+    "en": "Norway"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ragnarok (TV series)",
+     "ev": [
+      "Norway",
+      "ragnarok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-046",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل فيس أبيس من أنهي بلد؟",
+    "en": "Which country is the series Vis a vis (Locked Up) from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    },
+    {
+     "ar": "بولندا",
+     "en": "Poland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Locked Up (TV series)",
+     "ev": [
+      "Spain",
+      "locked",
+      "vis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-047",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "tf",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل ميدنايت داينر إنتاج اليابان.",
+    "en": "The series Midnight Diner is from Japan."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Midnight Diner (Japanese TV series)",
+     "ev": [
+      "Japan",
+      "midnight",
+      "diner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-048",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل روزاليندا من أنهي بلد؟",
+    "en": "Which country is the series Rosalinda from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rosalinda (Mexican TV series)",
+     "ev": [
+      "Mexico",
+      "rosalinda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-049",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-country",
+   "q": {
+    "ar": "مسلسل ماريا لا ديل باريو من أنهي بلد؟",
+    "en": "Which country is the series María la del Barrio from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "María la del Barrio",
+     "ev": [
+      "Mexico",
+      "maria",
+      "barrio",
+      "del"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-054",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل إميلي في باريس؟",
+    "en": "Who stars in the series Emily in Paris?"
+   },
+   "a": {
+    "ar": "ليلي كولينز",
+    "en": "Lily Collins"
+   },
+   "x": [
+    {
+     "ar": "سارة ميشيل جيلر",
+     "en": "Sarah Michelle Gellar"
+    },
+    {
+     "ar": "جينا أورتيجا",
+     "en": "Jenna Ortega"
+    },
+    {
+     "ar": "سارة جيسيكا باركر",
+     "en": "Sarah Jessica Parker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emily in Paris",
+     "ev": [
+      "Lily Collins",
+      "emily",
+      "paris",
+      "stars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-055",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل شيرلوك؟",
+    "en": "Who has the leading role in Sherlock?"
+   },
+   "a": {
+    "ar": "بينيديكت كامبرباتش",
+    "en": "Benedict Cumberbatch"
+   },
+   "x": [
+    {
+     "ar": "إنجين ألتان دوزياتان",
+     "en": "Engin Altan Düzyatan"
+    },
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    },
+    {
+     "ar": "هنري كافيل",
+     "en": "Henry Cavill"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherlock (TV series)",
+     "ev": [
+      "Benedict Cumberbatch",
+      "sherlock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-056",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل هاوس؟",
+    "en": "Who stars in the series House?"
+   },
+   "a": {
+    "ar": "هيو لوري",
+    "en": "Hugh Laurie"
+   },
+   "x": [
+    {
+     "ar": "رامي مالك",
+     "en": "Rami Malek"
+    },
+    {
+     "ar": "ويل سميث",
+     "en": "Will Smith"
+    },
+    {
+     "ar": "خالد أرغنتش",
+     "en": "Halit Ergenç"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "House (TV series)",
+     "ev": [
+      "Hugh Laurie",
+      "house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-058",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل ذا ويتشر (أول تلات مواسم)؟",
+    "en": "Who stars in the series The Witcher (first three seasons)?"
+   },
+   "a": {
+    "ar": "هنري كافيل",
+    "en": "Henry Cavill"
+   },
+   "x": [
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    },
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    },
+    {
+     "ar": "بينيديكت كامبرباتش",
+     "en": "Benedict Cumberbatch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Witcher (TV series)",
+     "ev": [
+      "Henry Cavill",
+      "witcher",
+      "stars",
+      "season"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-059",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل ديكستر؟",
+    "en": "Who has the leading role in Dexter?"
+   },
+   "a": {
+    "ar": "مايكل سي هول",
+    "en": "Michael C. Hall"
+   },
+   "x": [
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    },
+    {
+     "ar": "كيفر ساذرلاند",
+     "en": "Kiefer Sutherland"
+    },
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dexter (TV series)",
+     "ev": [
+      "Michael C. Hall",
+      "dexter",
+      "roles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-060",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل بريزون بريك؟",
+    "en": "Who stars in the series Prison Break?"
+   },
+   "a": {
+    "ar": "وينتورث ميلر",
+    "en": "Wentworth Miller"
+   },
+   "x": [
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    },
+    {
+     "ar": "هنري كافيل",
+     "en": "Henry Cavill"
+    },
+    {
+     "ar": "بينيديكت كامبرباتش",
+     "en": "Benedict Cumberbatch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Prison Break",
+     "ev": [
+      "Wentworth Miller",
+      "prison",
+      "break"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-061",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل مستر روبوت؟",
+    "en": "Who has the leading role in Mr. Robot?"
+   },
+   "a": {
+    "ar": "رامي مالك",
+    "en": "Rami Malek"
+   },
+   "x": [
+    {
+     "ar": "لي جونج جاي",
+     "en": "Lee Jung-jae"
+    },
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    },
+    {
+     "ar": "رامي يوسف",
+     "en": "Ramy Youssef"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mr. Robot",
+     "ev": [
+      "Rami Malek",
+      "robot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-062",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل رامي؟",
+    "en": "Who stars in the series Ramy?"
+   },
+   "a": {
+    "ar": "رامي يوسف",
+    "en": "Ramy Youssef"
+   },
+   "x": [
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    },
+    {
+     "ar": "إنجين ألتان دوزياتان",
+     "en": "Engin Altan Düzyatan"
+    },
+    {
+     "ar": "مايكل سي هول",
+     "en": "Michael C. Hall"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramy (TV series)",
+     "ev": [
+      "Ramy Youssef",
+      "stars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-063",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل ذا لاست أوف أس؟",
+    "en": "Who has the leading role in The Last of Us?"
+   },
+   "a": {
+    "ar": "بيدرو باسكال",
+    "en": "Pedro Pascal"
+   },
+   "x": [
+    {
+     "ar": "كيفانش تاتليتوج (مهند)",
+     "en": "Kıvanç Tatlıtuğ"
+    },
+    {
+     "ar": "لي مين هو",
+     "en": "Lee Min-ho"
+    },
+    {
+     "ar": "لي جونج جاي",
+     "en": "Lee Jung-jae"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Last of Us (TV series)",
+     "ev": [
+      "Pedro Pascal",
+      "Last of Us"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-064",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل هاوس أوف كاردز؟",
+    "en": "Who stars in the series House of Cards?"
+   },
+   "a": {
+    "ar": "كيفن سبيسي",
+    "en": "Kevin Spacey"
+   },
+   "x": [
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    },
+    {
+     "ar": "بريان كرانستون",
+     "en": "Bryan Cranston"
+    },
+    {
+     "ar": "رامي مالك",
+     "en": "Rami Malek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "House of Cards (American TV series)",
+     "ev": [
+      "Kevin Spacey",
+      "house",
+      "cards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-065",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل يو؟",
+    "en": "Who has the leading role in You?"
+   },
+   "a": {
+    "ar": "بين بادجلي",
+    "en": "Penn Badgley"
+   },
+   "x": [
+    {
+     "ar": "بريان كرانستون",
+     "en": "Bryan Cranston"
+    },
+    {
+     "ar": "لي مين هو",
+     "en": "Lee Min-ho"
+    },
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "You (TV series)",
+     "ev": [
+      "Penn Badgley",
+      "You"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-066",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل جرايز أناتومي؟",
+    "en": "Who stars in the series Grey's Anatomy?"
+   },
+   "a": {
+    "ar": "إيلين بومبيو",
+    "en": "Ellen Pompeo"
+   },
+   "x": [
+    {
+     "ar": "سارة ميشيل جيلر",
+     "en": "Sarah Michelle Gellar"
+    },
+    {
+     "ar": "جينا أورتيجا",
+     "en": "Jenna Ortega"
+    },
+    {
+     "ar": "سارة جيسيكا باركر",
+     "en": "Sarah Jessica Parker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grey's Anatomy",
+     "ev": [
+      "Ellen Pompeo",
+      "grey",
+      "anatomy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-067",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل ذا كراون (الموسم الأول)؟",
+    "en": "Who has the leading role in The Crown (season one)?"
+   },
+   "a": {
+    "ar": "كلير فوي",
+    "en": "Claire Foy"
+   },
+   "x": [
+    {
+     "ar": "إليزابيث موس",
+     "en": "Elisabeth Moss"
+    },
+    {
+     "ar": "ليلي كولينز",
+     "en": "Lily Collins"
+    },
+    {
+     "ar": "سارة ميشيل جيلر",
+     "en": "Sarah Michelle Gellar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Crown (TV series)",
+     "ev": [
+      "Claire Foy",
+      "crown",
+      "seasons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-068",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل سكس آند ذا سيتي؟",
+    "en": "Who stars in the series Sex and the City?"
+   },
+   "a": {
+    "ar": "سارة جيسيكا باركر",
+    "en": "Sarah Jessica Parker"
+   },
+   "x": [
+    {
+     "ar": "ليلي كولينز",
+     "en": "Lily Collins"
+    },
+    {
+     "ar": "إليزابيث موس",
+     "en": "Elisabeth Moss"
+    },
+    {
+     "ar": "كلير فوي",
+     "en": "Claire Foy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sex and the City",
+     "ev": [
+      "Sarah Jessica Parker",
+      "sex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-069",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل حريم السلطان؟",
+    "en": "Who has the leading role in Magnificent Century?"
+   },
+   "a": {
+    "ar": "خالد أرغنتش",
+    "en": "Halit Ergenç"
+   },
+   "x": [
+    {
+     "ar": "بريان كرانستون",
+     "en": "Bryan Cranston"
+    },
+    {
+     "ar": "إنجين ألتان دوزياتان",
+     "en": "Engin Altan Düzyatan"
+    },
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhteşem Yüzyıl",
+     "ev": [
+      "Halit Ergenç",
+      "magnificent",
+      "role"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-070",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل العشق الممنوع؟",
+    "en": "Who stars in the series Aşk-ı Memnu?"
+   },
+   "a": {
+    "ar": "كيفانش تاتليتوج (مهند)",
+    "en": "Kıvanç Tatlıtuğ"
+   },
+   "x": [
+    {
+     "ar": "بريان كرانستون",
+     "en": "Bryan Cranston"
+    },
+    {
+     "ar": "لي جونج جاي",
+     "en": "Lee Jung-jae"
+    },
+    {
+     "ar": "رامي يوسف",
+     "en": "Ramy Youssef"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aşk-ı Memnu (2008 TV series)",
+     "ev": [
+      "Kıvanç Tatlıtuğ",
+      "ask",
+      "memnu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-071",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل قيامة أرطغرل؟",
+    "en": "Who has the leading role in Diriliş: Ertuğrul?"
+   },
+   "a": {
+    "ar": "إنجين ألتان دوزياتان",
+    "en": "Engin Altan Düzyatan"
+   },
+   "x": [
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    },
+    {
+     "ar": "روان أتكينسون",
+     "en": "Rowan Atkinson"
+    },
+    {
+     "ar": "كيفر ساذرلاند",
+     "en": "Kiefer Sutherland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diriliş: Ertuğrul",
+     "ev": [
+      "Engin Altan Düzyatan",
+      "dirilis",
+      "ertugrul"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-073",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل 24؟",
+    "en": "Who has the leading role in 24?"
+   },
+   "a": {
+    "ar": "كيفر ساذرلاند",
+    "en": "Kiefer Sutherland"
+   },
+   "x": [
+    {
+     "ar": "عمر سي",
+     "en": "Omar Sy"
+    },
+    {
+     "ar": "لي مين هو",
+     "en": "Lee Min-ho"
+    },
+    {
+     "ar": "بريان كرانستون",
+     "en": "Bryan Cranston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "24 (TV series)",
+     "ev": [
+      "Kiefer Sutherland",
+      "role"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-074",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل ذا هاندميدز تيل؟",
+    "en": "Who stars in the series The Handmaid's Tale?"
+   },
+   "a": {
+    "ar": "إليزابيث موس",
+    "en": "Elisabeth Moss"
+   },
+   "x": [
+    {
+     "ar": "سارة ميشيل جيلر",
+     "en": "Sarah Michelle Gellar"
+    },
+    {
+     "ar": "جينا أورتيجا",
+     "en": "Jenna Ortega"
+    },
+    {
+     "ar": "سارة جيسيكا باركر",
+     "en": "Sarah Jessica Parker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Handmaid's Tale (TV series)",
+     "ev": [
+      "Elisabeth Moss",
+      "handmaid",
+      "tale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-075",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل بافي قاتلة مصاصي الدماء؟",
+    "en": "Who has the leading role in Buffy the Vampire Slayer?"
+   },
+   "a": {
+    "ar": "سارة ميشيل جيلر",
+    "en": "Sarah Michelle Gellar"
+   },
+   "x": [
+    {
+     "ar": "جينا أورتيجا",
+     "en": "Jenna Ortega"
+    },
+    {
+     "ar": "سارة جيسيكا باركر",
+     "en": "Sarah Jessica Parker"
+    },
+    {
+     "ar": "إيلين بومبيو",
+     "en": "Ellen Pompeo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Buffy the Vampire Slayer",
+     "ev": [
+      "Sarah Michelle Gellar",
+      "buffy",
+      "vampire",
+      "slayer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-076",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين بطل مسلسل ليجند أوف ذا بلو سي؟",
+    "en": "Who stars in the series Legend of the Blue Sea?"
+   },
+   "a": {
+    "ar": "لي مين هو",
+    "en": "Lee Min-ho"
+   },
+   "x": [
+    {
+     "ar": "بين بادجلي",
+     "en": "Penn Badgley"
+    },
+    {
+     "ar": "كيفانش تاتليتوج (مهند)",
+     "en": "Kıvanç Tatlıtuğ"
+    },
+    {
+     "ar": "ستيف كاريل",
+     "en": "Steve Carell"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Legend of the Blue Sea",
+     "ev": [
+      "Lee Min-ho",
+      "legend",
+      "blue",
+      "sea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-077",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "mc",
+   "set": "series-star",
+   "q": {
+    "ar": "مين النجم الأساسي في مسلسل ما ذنب فاطمة جول؟",
+    "en": "Who has the leading role in Fatmagül'ün Suçu Ne??"
+   },
+   "a": {
+    "ar": "إنجين أكيوريك",
+    "en": "Engin Akyürek"
+   },
+   "x": [
+    {
+     "ar": "لي جونج جاي",
+     "en": "Lee Jung-jae"
+    },
+    {
+     "ar": "رامي يوسف",
+     "en": "Ramy Youssef"
+    },
+    {
+     "ar": "مايكل سي هول",
+     "en": "Michael C. Hall"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fatmagül'ün Suçu Ne?",
+     "ev": [
+      "Engin Akyürek",
+      "fatmagul",
+      "sucu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-078",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "آي لاف لوسي",
+     "en": "I Love Lucy",
+     "v": "1951"
+    },
+    {
+     "ar": "ساينفيلد",
+     "en": "Seinfeld",
+     "v": "1989"
+    },
+    {
+     "ar": "ذا بيج بانج ثيوري",
+     "en": "The Big Bang Theory",
+     "v": "2007"
+    },
+    {
+     "ar": "ذا ووكينج ديد",
+     "en": "The Walking Dead",
+     "v": "2010"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "I Love Lucy",
+     "ev": [
+      "1951",
+      "love",
+      "lucy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seinfeld",
+     "ev": [
+      "1989",
+      "seinfeld"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Big Bang Theory",
+     "ev": [
+      "2007",
+      "big",
+      "bang",
+      "theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Walking Dead (TV series)",
+     "ev": [
+      "2010",
+      "walking",
+      "dead"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-079",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "مستر بين",
+     "en": "Mr. Bean",
+     "v": "1990"
+    },
+    {
+     "ar": "ذا أوفيس الأمريكي",
+     "en": "The American Office",
+     "v": "2005"
+    },
+    {
+     "ar": "بيكي بلايندرز",
+     "en": "Peaky Blinders",
+     "v": "2013"
+    },
+    {
+     "ar": "سكويد جيم",
+     "en": "Squid Game",
+     "v": "2021"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mr. Bean",
+     "ev": [
+      "1990",
+      "bean"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Office (American TV series)",
+     "ev": [
+      "2005",
+      "american",
+      "office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peaky Blinders (TV series)",
+     "ev": [
+      "2013",
+      "peaky",
+      "blinders"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Squid Game",
+     "ev": [
+      "2021",
+      "squid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-080",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "كولومبو",
+     "en": "Columbo",
+     "v": "1971"
+    },
+    {
+     "ar": "فريندز",
+     "en": "Friends",
+     "v": "1994"
+    },
+    {
+     "ar": "لوست",
+     "en": "Lost",
+     "v": "2004"
+    },
+    {
+     "ar": "صراع العروش",
+     "en": "Game of Thrones",
+     "v": "2011"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Columbo",
+     "ev": [
+      "1971",
+      "columbo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Friends",
+     "ev": [
+      "1994",
+      "friendship"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lost (2004 TV series)",
+     "ev": [
+      "2004",
+      "lost"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Game of Thrones",
+     "ev": [
+      "2011",
+      "thrones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-081",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "شارع سمسم",
+     "en": "Sesame Street",
+     "v": "1969"
+    },
+    {
+     "ar": "نايت رايدر",
+     "en": "Knight Rider",
+     "v": "1982"
+    },
+    {
+     "ar": "ماكجايفر الأصلي",
+     "en": "the original MacGyver",
+     "v": "1985"
+    },
+    {
+     "ar": "ذا سيمبسونز",
+     "en": "The Simpsons",
+     "v": "1989"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sesame Street",
+     "ev": [
+      "1969",
+      "sesame",
+      "street"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Knight Rider (1982 TV series)",
+     "ev": [
+      "1982",
+      "knight",
+      "rider"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "MacGyver (1985 TV series)",
+     "ev": [
+      "1985",
+      "macgyver",
+      "original"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Simpsons",
+     "ev": [
+      "1989",
+      "simpsons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-082",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "إكس فايلز",
+     "en": "The X-Files",
+     "v": "1993"
+    },
+    {
+     "ar": "بريزون بريك",
+     "en": "Prison Break",
+     "v": "2005"
+    },
+    {
+     "ar": "بريكنج باد",
+     "en": "Breaking Bad",
+     "v": "2008"
+    },
+    {
+     "ar": "وينزداي",
+     "en": "Wednesday",
+     "v": "2022"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The X-Files",
+     "ev": [
+      "1993",
+      "files"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Prison Break",
+     "ev": [
+      "2005",
+      "prison",
+      "breakout"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Breaking Bad",
+     "ev": [
+      "2008",
+      "breaking",
+      "bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wednesday (TV series)",
+     "ev": [
+      "2022",
+      "wednesday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-083",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ستار تريك الأصلي",
+     "en": "the original Star Trek",
+     "v": "1966"
+    },
+    {
+     "ar": "ذا كوزبي شو",
+     "en": "The Cosby Show",
+     "v": "1984"
+    },
+    {
+     "ar": "هاو آي ميت يور مذر",
+     "en": "How I Met Your Mother",
+     "v": "2005"
+    },
+    {
+     "ar": "سترينجر ثينجز",
+     "en": "Stranger Things",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Star Trek: The Original Series",
+     "ev": [
+      "1966",
+      "original",
+      "starts",
+      "trek"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Cosby Show",
+     "ev": [
+      "1984",
+      "cosby"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "How I Met Your Mother",
+     "ev": [
+      "2005",
+      "how",
+      "met",
+      "mother"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stranger Things",
+     "ev": [
+      "2016",
+      "stranger",
+      "things"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-084",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "order",
+   "set": "series-order",
+   "q": {
+    "ar": "رتب المسلسلات دي حسب بداية عرضها، الأقدم الأول.",
+    "en": "Put these series in order of when they started, oldest first."
+   },
+   "items": [
+    {
+     "ar": "دالاس",
+     "en": "Dallas",
+     "v": "1978"
+    },
+    {
+     "ar": "باي ووتش",
+     "en": "Baywatch",
+     "v": "1989"
+    },
+    {
+     "ar": "ذا سوبرانوز",
+     "en": "The Sopranos",
+     "v": "1999"
+    },
+    {
+     "ar": "لا كاسا دي بابيل",
+     "en": "Money Heist",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dallas (TV series)",
+     "ev": [
+      "1978",
+      "dallas"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baywatch",
+     "ev": [
+      "1989",
+      "baywatch"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Sopranos",
+     "ev": [
+      "1999",
+      "sopranos"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Money Heist",
+     "ev": [
+      "2017",
+      "money",
+      "heist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-086",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل بريكنج باد بدأ سنة كام؟",
+    "en": "In which year did Breaking Bad start?"
+   },
+   "a": 2008,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Breaking Bad",
+     "ev": [
+      "2008",
+      "breaking",
+      "bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-087",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل سترينجر ثينجز بدأ سنة كام؟",
+    "en": "In which year did Stranger Things start?"
+   },
+   "a": 2016,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stranger Things",
+     "ev": [
+      "2016",
+      "stranger",
+      "things"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-088",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل مستر بين بدأ سنة كام؟",
+    "en": "In which year did Mr. Bean start?"
+   },
+   "a": 1990,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mr. Bean",
+     "ev": [
+      "1990",
+      "bean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-089",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل هاو آي ميت يور مذر بدأ سنة كام؟",
+    "en": "In which year did How I Met Your Mother start?"
+   },
+   "a": 2005,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "How I Met Your Mother",
+     "ev": [
+      "2005",
+      "how",
+      "met",
+      "mother"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-090",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل ذا بيج بانج ثيوري بدأ سنة كام؟",
+    "en": "In which year did The Big Bang Theory start?"
+   },
+   "a": 2007,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Big Bang Theory",
+     "ev": [
+      "2007",
+      "big",
+      "bang",
+      "theory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-091",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل ذا ووكينج ديد بدأ سنة كام؟",
+    "en": "In which year did The Walking Dead start?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Walking Dead (TV series)",
+     "ev": [
+      "2010",
+      "walking",
+      "dead"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-092",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل لا كاسا دي بابيل بدأ سنة كام؟",
+    "en": "In which year did Money Heist start?"
+   },
+   "a": 2017,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Money Heist",
+     "ev": [
+      "2017",
+      "money",
+      "heist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-093",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل نايت رايدر بدأ سنة كام؟",
+    "en": "In which year did Knight Rider start?"
+   },
+   "a": 1982,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Knight Rider (1982 TV series)",
+     "ev": [
+      "1982",
+      "knight",
+      "rider"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-094",
+   "cat": "w-tv",
+   "d": 3,
+   "type": "num",
+   "set": "series-order-num",
+   "q": {
+    "ar": "مسلسل شارع سمسم بدأ سنة كام؟",
+    "en": "In which year did Sesame Street start?"
+   },
+   "a": 1969,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sesame Street",
+     "ev": [
+      "1969",
+      "sesame",
+      "street"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-095",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات فريندز؟",
+    "en": "Which of these is not a Friends character?"
+   },
+   "a": {
+    "ar": "بيرناديت",
+    "en": "Bernadette Rostenkowski"
+   },
+   "x": [
+    {
+     "ar": "تشاندلر بينج",
+     "en": "Chandler Bing"
+    },
+    {
+     "ar": "فيبي بوفيه",
+     "en": "Phoebe Buffay"
+    },
+    {
+     "ar": "مونيكا جيلر",
+     "en": "Monica Geller"
+    }
+   ],
+   "why": {
+    "ar": "بيرناديت من شخصيات ذا بيج بانج ثيوري، والباقي من شخصيات فريندز.",
+    "en": "Bernadette Rostenkowski is a Big Bang Theory character; each of the others is a Friends character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bernadette Rostenkowski-Wolowitz",
+     "ev": [
+      "Bernadette Rostenkowski-Wolowitz",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chandler Bing",
+     "ev": [
+      "Chandler Bing",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Phoebe Buffay",
+     "ev": [
+      "Phoebe Buffay",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monica Geller",
+     "ev": [
+      "Monica Geller",
+      "Friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-096",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات فريندز؟",
+    "en": "Which of these is not a Friends character?"
+   },
+   "a": {
+    "ar": "سول جودمان",
+    "en": "Saul Goodman"
+   },
+   "x": [
+    {
+     "ar": "روس جيلر",
+     "en": "Ross Geller"
+    },
+    {
+     "ar": "جوي تريبياني",
+     "en": "Joey Tribbiani"
+    },
+    {
+     "ar": "راكيل جرين",
+     "en": "Rachel Green"
+    }
+   ],
+   "why": {
+    "ar": "سول جودمان من شخصيات بريكنج باد، والباقي من شخصيات فريندز.",
+    "en": "Saul Goodman is a Breaking Bad character; each of the others is a Friends character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saul Goodman",
+     "ev": [
+      "Saul Goodman",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ross Geller",
+     "ev": [
+      "Ross Geller",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Joey Tribbiani",
+     "ev": [
+      "Joey Tribbiani",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rachel Green",
+     "ev": [
+      "Rachel Green",
+      "Friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-097",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات فريندز؟",
+    "en": "Which of these is not a Friends character?"
+   },
+   "a": {
+    "ar": "جيم هالبرت",
+    "en": "Jim Halpert"
+   },
+   "x": [
+    {
+     "ar": "مونيكا جيلر",
+     "en": "Monica Geller"
+    },
+    {
+     "ar": "تشاندلر بينج",
+     "en": "Chandler Bing"
+    },
+    {
+     "ar": "فيبي بوفيه",
+     "en": "Phoebe Buffay"
+    }
+   ],
+   "why": {
+    "ar": "جيم هالبرت من شخصيات ذا أوفيس، والباقي من شخصيات فريندز.",
+    "en": "Jim Halpert is a character from The Office; each of the others is a Friends character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jim Halpert",
+     "ev": [
+      "Jim Halpert",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Monica Geller",
+     "ev": [
+      "Monica Geller",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chandler Bing",
+     "ev": [
+      "Chandler Bing",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Phoebe Buffay",
+     "ev": [
+      "Phoebe Buffay",
+      "Friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-098",
+   "cat": "w-tv",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات فريندز؟",
+    "en": "Which of these is not a Friends character?"
+   },
+   "a": {
+    "ar": "راج كوثرابالي",
+    "en": "Raj Koothrappali"
+   },
+   "x": [
+    {
+     "ar": "روس جيلر",
+     "en": "Ross Geller"
+    },
+    {
+     "ar": "جوي تريبياني",
+     "en": "Joey Tribbiani"
+    },
+    {
+     "ar": "راكيل جرين",
+     "en": "Rachel Green"
+    }
+   ],
+   "why": {
+    "ar": "راج كوثرابالي من شخصيات ذا بيج بانج ثيوري، والباقي من شخصيات فريندز.",
+    "en": "Raj Koothrappali is a Big Bang Theory character; each of the others is a Friends character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Raj Koothrappali",
+     "ev": [
+      "Raj Koothrappali",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ross Geller",
+     "ev": [
+      "Ross Geller",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Joey Tribbiani",
+     "ev": [
+      "Joey Tribbiani",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rachel Green",
+     "ev": [
+      "Rachel Green",
+      "Friends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-099",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات صراع العروش؟",
+    "en": "Which of these is not a Game of Thrones character?"
+   },
+   "a": {
+    "ar": "هانك شريدر",
+    "en": "Hank Schrader"
+   },
+   "x": [
+    {
+     "ar": "سانسا ستارك",
+     "en": "Sansa Stark"
+    },
+    {
+     "ar": "جون سنو",
+     "en": "Jon Snow"
+    },
+    {
+     "ar": "تيريون لانستر",
+     "en": "Tyrion Lannister"
+    }
+   ],
+   "why": {
+    "ar": "هانك شريدر من شخصيات بريكنج باد، والباقي من شخصيات صراع العروش.",
+    "en": "Hank Schrader is a Breaking Bad character; each of the others is a Game of Thrones character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hank Schrader",
+     "ev": [
+      "Hank Schrader",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sansa Stark",
+     "ev": [
+      "Sansa Stark",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jon Snow (character)",
+     "ev": [
+      "Jon Snow",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyrion Lannister",
+     "ev": [
+      "Tyrion Lannister",
+      "Game of Thrones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-100",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات صراع العروش؟",
+    "en": "Which of these is not a Game of Thrones character?"
+   },
+   "a": {
+    "ar": "ليونارد هوفستادتر",
+    "en": "Leonard Hofstadter"
+   },
+   "x": [
+    {
+     "ar": "سيرسي لانستر",
+     "en": "Cersei Lannister"
+    },
+    {
+     "ar": "دينيريس تارجيريان",
+     "en": "Daenerys Targaryen"
+    },
+    {
+     "ar": "آريا ستارك",
+     "en": "Arya Stark"
+    }
+   ],
+   "why": {
+    "ar": "ليونارد هوفستادتر من شخصيات ذا بيج بانج ثيوري، والباقي من شخصيات صراع العروش.",
+    "en": "Leonard Hofstadter is a Big Bang Theory character; each of the others is a Game of Thrones character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leonard Hofstadter",
+     "ev": [
+      "Leonard Hofstadter",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cersei Lannister",
+     "ev": [
+      "Cersei Lannister",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Daenerys Targaryen",
+     "ev": [
+      "Daenerys Targaryen",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Arya Stark",
+     "ev": [
+      "Arya Stark",
+      "Game of Thrones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-101",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات صراع العروش؟",
+    "en": "Which of these is not a Game of Thrones character?"
+   },
+   "a": {
+    "ar": "مونيكا جيلر",
+    "en": "Monica Geller"
+   },
+   "x": [
+    {
+     "ar": "سانسا ستارك",
+     "en": "Sansa Stark"
+    },
+    {
+     "ar": "آريا ستارك",
+     "en": "Arya Stark"
+    },
+    {
+     "ar": "دينيريس تارجيريان",
+     "en": "Daenerys Targaryen"
+    }
+   ],
+   "why": {
+    "ar": "مونيكا جيلر من شخصيات فريندز، والباقي من شخصيات صراع العروش.",
+    "en": "Monica Geller is a Friends character; each of the others is a Game of Thrones character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monica Geller",
+     "ev": [
+      "Monica Geller",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sansa Stark",
+     "ev": [
+      "Sansa Stark",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Arya Stark",
+     "ev": [
+      "Arya Stark",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Daenerys Targaryen",
+     "ev": [
+      "Daenerys Targaryen",
+      "Game of Thrones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-102",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات صراع العروش؟",
+    "en": "Which of these is not a Game of Thrones character?"
+   },
+   "a": {
+    "ar": "مايكل سكوت",
+    "en": "Michael Scott"
+   },
+   "x": [
+    {
+     "ar": "تيريون لانستر",
+     "en": "Tyrion Lannister"
+    },
+    {
+     "ar": "جون سنو",
+     "en": "Jon Snow"
+    },
+    {
+     "ar": "سيرسي لانستر",
+     "en": "Cersei Lannister"
+    }
+   ],
+   "why": {
+    "ar": "مايكل سكوت من شخصيات ذا أوفيس، والباقي من شخصيات صراع العروش.",
+    "en": "Michael Scott is a character from The Office; each of the others is a Game of Thrones character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Scott (The Office)",
+     "ev": [
+      "Michael Scott",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyrion Lannister",
+     "ev": [
+      "Tyrion Lannister",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jon Snow (character)",
+     "ev": [
+      "Jon Snow",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cersei Lannister",
+     "ev": [
+      "Cersei Lannister",
+      "Game of Thrones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-103",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا بيج بانج ثيوري؟",
+    "en": "Which of these is not a Big Bang Theory character?"
+   },
+   "a": {
+    "ar": "تشاندلر بينج",
+    "en": "Chandler Bing"
+   },
+   "x": [
+    {
+     "ar": "إيمي فارا فاولر",
+     "en": "Amy Farrah Fowler"
+    },
+    {
+     "ar": "بيرناديت",
+     "en": "Bernadette Rostenkowski"
+    },
+    {
+     "ar": "ليونارد هوفستادتر",
+     "en": "Leonard Hofstadter"
+    }
+   ],
+   "why": {
+    "ar": "تشاندلر بينج من شخصيات فريندز، والباقي من شخصيات ذا بيج بانج ثيوري.",
+    "en": "Chandler Bing is a Friends character; each of the others is a Big Bang Theory character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chandler Bing",
+     "ev": [
+      "Chandler Bing",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amy Farrah Fowler",
+     "ev": [
+      "Amy Farrah Fowler",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bernadette Rostenkowski-Wolowitz",
+     "ev": [
+      "Bernadette Rostenkowski-Wolowitz",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leonard Hofstadter",
+     "ev": [
+      "Leonard Hofstadter",
+      "Big Bang Theory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-104",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا بيج بانج ثيوري؟",
+    "en": "Which of these is not a Big Bang Theory character?"
+   },
+   "a": {
+    "ar": "مايك إيرمانتراوت",
+    "en": "Mike Ehrmantraut"
+   },
+   "x": [
+    {
+     "ar": "هاوارد ولوويتز",
+     "en": "Howard Wolowitz"
+    },
+    {
+     "ar": "شيلدون كوبر",
+     "en": "Sheldon Cooper"
+    },
+    {
+     "ar": "راج كوثرابالي",
+     "en": "Raj Koothrappali"
+    }
+   ],
+   "why": {
+    "ar": "مايك إيرمانتراوت من شخصيات بريكنج باد، والباقي من شخصيات ذا بيج بانج ثيوري.",
+    "en": "Mike Ehrmantraut is a Breaking Bad character; each of the others is a Big Bang Theory character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mike Ehrmantraut",
+     "ev": [
+      "Mike Ehrmantraut",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Howard Wolowitz",
+     "ev": [
+      "Howard Wolowitz",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sheldon Cooper",
+     "ev": [
+      "Sheldon Cooper",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Raj Koothrappali",
+     "ev": [
+      "Raj Koothrappali",
+      "Big Bang Theory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-105",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا بيج بانج ثيوري؟",
+    "en": "Which of these is not a Big Bang Theory character?"
+   },
+   "a": {
+    "ar": "جوي تريبياني",
+    "en": "Joey Tribbiani"
+   },
+   "x": [
+    {
+     "ar": "شيلدون كوبر",
+     "en": "Sheldon Cooper"
+    },
+    {
+     "ar": "ليونارد هوفستادتر",
+     "en": "Leonard Hofstadter"
+    },
+    {
+     "ar": "هاوارد ولوويتز",
+     "en": "Howard Wolowitz"
+    }
+   ],
+   "why": {
+    "ar": "جوي تريبياني من شخصيات فريندز، والباقي من شخصيات ذا بيج بانج ثيوري.",
+    "en": "Joey Tribbiani is a Friends character; each of the others is a Big Bang Theory character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joey Tribbiani",
+     "ev": [
+      "Joey Tribbiani",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sheldon Cooper",
+     "ev": [
+      "Sheldon Cooper",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leonard Hofstadter",
+     "ev": [
+      "Leonard Hofstadter",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Howard Wolowitz",
+     "ev": [
+      "Howard Wolowitz",
+      "Big Bang Theory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-106",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا بيج بانج ثيوري؟",
+    "en": "Which of these is not a Big Bang Theory character?"
+   },
+   "a": {
+    "ar": "سيرسي لانستر",
+    "en": "Cersei Lannister"
+   },
+   "x": [
+    {
+     "ar": "راج كوثرابالي",
+     "en": "Raj Koothrappali"
+    },
+    {
+     "ar": "بيرناديت",
+     "en": "Bernadette Rostenkowski"
+    },
+    {
+     "ar": "إيمي فارا فاولر",
+     "en": "Amy Farrah Fowler"
+    }
+   ],
+   "why": {
+    "ar": "سيرسي لانستر من شخصيات صراع العروش، والباقي من شخصيات ذا بيج بانج ثيوري.",
+    "en": "Cersei Lannister is a Game of Thrones character; each of the others is a Big Bang Theory character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cersei Lannister",
+     "ev": [
+      "Cersei Lannister",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Raj Koothrappali",
+     "ev": [
+      "Raj Koothrappali",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bernadette Rostenkowski-Wolowitz",
+     "ev": [
+      "Bernadette Rostenkowski-Wolowitz",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amy Farrah Fowler",
+     "ev": [
+      "Amy Farrah Fowler",
+      "Big Bang Theory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-107",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات بريكنج باد؟",
+    "en": "Which of these is not a Breaking Bad character?"
+   },
+   "a": {
+    "ar": "جون سنو",
+    "en": "Jon Snow"
+   },
+   "x": [
+    {
+     "ar": "سول جودمان",
+     "en": "Saul Goodman"
+    },
+    {
+     "ar": "سكايلر وايت",
+     "en": "Skyler White"
+    },
+    {
+     "ar": "هانك شريدر",
+     "en": "Hank Schrader"
+    }
+   ],
+   "why": {
+    "ar": "جون سنو من شخصيات صراع العروش، والباقي من شخصيات بريكنج باد.",
+    "en": "Jon Snow is a Game of Thrones character; each of the others is a Breaking Bad character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jon Snow (character)",
+     "ev": [
+      "Jon Snow",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saul Goodman",
+     "ev": [
+      "Saul Goodman",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Skyler White",
+     "ev": [
+      "Skyler White",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hank Schrader",
+     "ev": [
+      "Hank Schrader",
+      "Breaking Bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-108",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات بريكنج باد؟",
+    "en": "Which of these is not a Breaking Bad character?"
+   },
+   "a": {
+    "ar": "شيلدون كوبر",
+    "en": "Sheldon Cooper"
+   },
+   "x": [
+    {
+     "ar": "جيسي بينكمان",
+     "en": "Jesse Pinkman"
+    },
+    {
+     "ar": "والتر وايت",
+     "en": "Walter White"
+    },
+    {
+     "ar": "مايك إيرمانتراوت",
+     "en": "Mike Ehrmantraut"
+    }
+   ],
+   "why": {
+    "ar": "شيلدون كوبر من شخصيات ذا بيج بانج ثيوري، والباقي من شخصيات بريكنج باد.",
+    "en": "Sheldon Cooper is a Big Bang Theory character; each of the others is a Breaking Bad character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sheldon Cooper",
+     "ev": [
+      "Sheldon Cooper",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jesse Pinkman",
+     "ev": [
+      "Jesse Pinkman",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Walter White (Breaking Bad)",
+     "ev": [
+      "Walter White",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mike Ehrmantraut",
+     "ev": [
+      "Mike Ehrmantraut",
+      "Breaking Bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-109",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات بريكنج باد؟",
+    "en": "Which of these is not a Breaking Bad character?"
+   },
+   "a": {
+    "ar": "فيبي بوفيه",
+    "en": "Phoebe Buffay"
+   },
+   "x": [
+    {
+     "ar": "هانك شريدر",
+     "en": "Hank Schrader"
+    },
+    {
+     "ar": "مايك إيرمانتراوت",
+     "en": "Mike Ehrmantraut"
+    },
+    {
+     "ar": "سول جودمان",
+     "en": "Saul Goodman"
+    }
+   ],
+   "why": {
+    "ar": "فيبي بوفيه من شخصيات فريندز، والباقي من شخصيات بريكنج باد.",
+    "en": "Phoebe Buffay is a Friends character; each of the others is a Breaking Bad character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Phoebe Buffay",
+     "ev": [
+      "Phoebe Buffay",
+      "Friends"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hank Schrader",
+     "ev": [
+      "Hank Schrader",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mike Ehrmantraut",
+     "ev": [
+      "Mike Ehrmantraut",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saul Goodman",
+     "ev": [
+      "Saul Goodman",
+      "Breaking Bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-110",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات بريكنج باد؟",
+    "en": "Which of these is not a Breaking Bad character?"
+   },
+   "a": {
+    "ar": "تيريون لانستر",
+    "en": "Tyrion Lannister"
+   },
+   "x": [
+    {
+     "ar": "سكايلر وايت",
+     "en": "Skyler White"
+    },
+    {
+     "ar": "جيسي بينكمان",
+     "en": "Jesse Pinkman"
+    },
+    {
+     "ar": "والتر وايت",
+     "en": "Walter White"
+    }
+   ],
+   "why": {
+    "ar": "تيريون لانستر من شخصيات صراع العروش، والباقي من شخصيات بريكنج باد.",
+    "en": "Tyrion Lannister is a Game of Thrones character; each of the others is a Breaking Bad character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tyrion Lannister",
+     "ev": [
+      "Tyrion Lannister",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Skyler White",
+     "ev": [
+      "Skyler White",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jesse Pinkman",
+     "ev": [
+      "Jesse Pinkman",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Walter White (Breaking Bad)",
+     "ev": [
+      "Walter White",
+      "Breaking Bad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-111",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا أوفيس؟",
+    "en": "Which of these is not a character from The Office?"
+   },
+   "a": {
+    "ar": "آريا ستارك",
+    "en": "Arya Stark"
+   },
+   "x": [
+    {
+     "ar": "دوايت شروت",
+     "en": "Dwight Schrute"
+    },
+    {
+     "ar": "جيم هالبرت",
+     "en": "Jim Halpert"
+    },
+    {
+     "ar": "كيفن مالون",
+     "en": "Kevin Malone"
+    }
+   ],
+   "why": {
+    "ar": "آريا ستارك من شخصيات صراع العروش، والباقي من شخصيات ذا أوفيس.",
+    "en": "Arya Stark is a Game of Thrones character; each of the others is a character from The Office."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arya Stark",
+     "ev": [
+      "Arya Stark",
+      "Game of Thrones"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dwight Schrute",
+     "ev": [
+      "Dwight Schrute",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jim Halpert",
+     "ev": [
+      "Jim Halpert",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kevin Malone",
+     "ev": [
+      "Kevin Malone",
+      "Office"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-112",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا أوفيس؟",
+    "en": "Which of these is not a character from The Office?"
+   },
+   "a": {
+    "ar": "جيسي بينكمان",
+    "en": "Jesse Pinkman"
+   },
+   "x": [
+    {
+     "ar": "بام بيزلي",
+     "en": "Pam Beesly"
+    },
+    {
+     "ar": "أنجيلا مارتن",
+     "en": "Angela Martin"
+    },
+    {
+     "ar": "مايكل سكوت",
+     "en": "Michael Scott"
+    }
+   ],
+   "why": {
+    "ar": "جيسي بينكمان من شخصيات بريكنج باد، والباقي من شخصيات ذا أوفيس.",
+    "en": "Jesse Pinkman is a Breaking Bad character; each of the others is a character from The Office."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jesse Pinkman",
+     "ev": [
+      "Jesse Pinkman",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pam Beesly",
+     "ev": [
+      "Pam Beesly",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Angela Martin",
+     "ev": [
+      "Angela Martin",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Scott (The Office)",
+     "ev": [
+      "Michael Scott",
+      "Office"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-113",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا أوفيس؟",
+    "en": "Which of these is not a character from The Office?"
+   },
+   "a": {
+    "ar": "والتر وايت",
+    "en": "Walter White"
+   },
+   "x": [
+    {
+     "ar": "أنجيلا مارتن",
+     "en": "Angela Martin"
+    },
+    {
+     "ar": "كيفن مالون",
+     "en": "Kevin Malone"
+    },
+    {
+     "ar": "بام بيزلي",
+     "en": "Pam Beesly"
+    }
+   ],
+   "why": {
+    "ar": "والتر وايت من شخصيات بريكنج باد، والباقي من شخصيات ذا أوفيس.",
+    "en": "Walter White is a Breaking Bad character; each of the others is a character from The Office."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Walter White (Breaking Bad)",
+     "ev": [
+      "Walter White",
+      "Breaking Bad"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Angela Martin",
+     "ev": [
+      "Angela Martin",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kevin Malone",
+     "ev": [
+      "Kevin Malone",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pam Beesly",
+     "ev": [
+      "Pam Beesly",
+      "Office"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-tv-6-114",
+   "cat": "w-tv",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-series",
+   "q": {
+    "ar": "مين فيهم مش من شخصيات ذا أوفيس؟",
+    "en": "Which of these is not a character from The Office?"
+   },
+   "a": {
+    "ar": "هاوارد ولوويتز",
+    "en": "Howard Wolowitz"
+   },
+   "x": [
+    {
+     "ar": "مايكل سكوت",
+     "en": "Michael Scott"
+    },
+    {
+     "ar": "جيم هالبرت",
+     "en": "Jim Halpert"
+    },
+    {
+     "ar": "دوايت شروت",
+     "en": "Dwight Schrute"
+    }
+   ],
+   "why": {
+    "ar": "هاوارد ولوويتز من شخصيات ذا بيج بانج ثيوري، والباقي من شخصيات ذا أوفيس.",
+    "en": "Howard Wolowitz is a Big Bang Theory character; each of the others is a character from The Office."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Howard Wolowitz",
+     "ev": [
+      "Howard Wolowitz",
+      "Big Bang Theory"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Scott (The Office)",
+     "ev": [
+      "Michael Scott",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jim Halpert",
+     "ev": [
+      "Jim Halpert",
+      "Office"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dwight Schrute",
+     "ev": [
+      "Dwight Schrute",
+      "Office"
+     ]
+    }
+   ]
+  }
+ ]
+}

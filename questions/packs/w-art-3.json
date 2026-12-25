@@ -1,0 +1,3725 @@
+{
+ "pack": "w-art-3",
+ "questions": [
+  {
+   "id": "w-art-3-002",
+   "cat": "w-art",
+   "d": 1,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «هاملت» لمين؟",
+    "en": "Whose book is \"Hamlet\"?"
+   },
+   "a": {
+    "ar": "ويليام شكسبير",
+    "en": "William Shakespeare"
+   },
+   "x": [
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    },
+    {
+     "ar": "إدجار آلان بو",
+     "en": "Edgar Allan Poe"
+    },
+    {
+     "ar": "سكوت فيتزجيرالد",
+     "en": "F. Scott Fitzgerald"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hamlet",
+     "ev": [
+      "William Shakespeare",
+      "hamlet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-009",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «عطيل»؟",
+    "en": "Who wrote \"Othello\"?"
+   },
+   "a": {
+    "ar": "ويليام شكسبير",
+    "en": "William Shakespeare"
+   },
+   "x": [
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    },
+    {
+     "ar": "ألبير كامو",
+     "en": "Albert Camus"
+    },
+    {
+     "ar": "جيمس كلير",
+     "en": "James Clear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Othello",
+     "ev": [
+      "William Shakespeare",
+      "othello"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-012",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «آمال عظيمة» لمين؟",
+    "en": "Whose book is \"Great Expectations\"?"
+   },
+   "a": {
+    "ar": "تشارلز ديكنز",
+    "en": "Charles Dickens"
+   },
+   "x": [
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "إرنست همنجواي",
+     "en": "Ernest Hemingway"
+    },
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Expectations",
+     "ev": [
+      "Charles Dickens",
+      "great",
+      "expectations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-013",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «ثم لم يبق أحد»؟",
+    "en": "Who wrote \"And Then There Were None\"?"
+   },
+   "a": {
+    "ar": "أجاثا كريستي",
+    "en": "Agatha Christie"
+   },
+   "x": [
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "ميجيل دي ثيربانتس",
+     "en": "Miguel de Cervantes"
+    },
+    {
+     "ar": "هيرمان ميلفيل",
+     "en": "Herman Melville"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "And Then There Were None",
+     "ev": [
+      "Agatha Christie",
+      "none"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-014",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «جريمة على النيل» لمين؟",
+    "en": "Whose book is \"Death on the Nile\"?"
+   },
+   "a": {
+    "ar": "أجاثا كريستي",
+    "en": "Agatha Christie"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    },
+    {
+     "ar": "إيميلي برونتي",
+     "en": "Emily Brontë"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Death on the Nile",
+     "ev": [
+      "Agatha Christie",
+      "death",
+      "nile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-015",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «1984»؟",
+    "en": "Who wrote \"Nineteen Eighty-Four\"?"
+   },
+   "a": {
+    "ar": "جورج أورويل",
+    "en": "George Orwell"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "إيميلي برونتي",
+     "en": "Emily Brontë"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nineteen Eighty-Four",
+     "ev": [
+      "George Orwell",
+      "nineteen",
+      "eighty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-018",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «الجريمة والعقاب» لمين؟",
+    "en": "Whose book is \"Crime and Punishment\"?"
+   },
+   "a": {
+    "ar": "فيودور دوستويفسكي",
+    "en": "Fyodor Dostoevsky"
+   },
+   "x": [
+    {
+     "ar": "سكوت فيتزجيرالد",
+     "en": "F. Scott Fitzgerald"
+    },
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crime and Punishment",
+     "ev": [
+      "Fyodor Dostoevsky",
+      "crime",
+      "punishment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-019",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الإخوة كارامازوف»؟",
+    "en": "Who wrote \"The Brothers Karamazov\"?"
+   },
+   "a": {
+    "ar": "فيودور دوستويفسكي",
+    "en": "Fyodor Dostoevsky"
+   },
+   "x": [
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Brothers Karamazov",
+     "ev": [
+      "Fyodor Dostoevsky",
+      "brothers",
+      "karamazov"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-021",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الهوبيت»؟",
+    "en": "Who wrote \"The Hobbit\"?"
+   },
+   "a": {
+    "ar": "تولكين",
+    "en": "J. R. R. Tolkien"
+   },
+   "x": [
+    {
+     "ar": "إليف شافاق",
+     "en": "Elif Shafak"
+    },
+    {
+     "ar": "برام ستوكر",
+     "en": "Bram Stoker"
+    },
+    {
+     "ar": "سون تزو",
+     "en": "Sun Tzu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Hobbit",
+     "ev": [
+      "J. R. R. Tolkien",
+      "hobbit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-022",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «إت (الشيء)» لمين؟",
+    "en": "Whose book is \"It\"?"
+   },
+   "a": {
+    "ar": "ستيفن كينج",
+    "en": "Stephen King"
+   },
+   "x": [
+    {
+     "ar": "ميجيل دي ثيربانتس",
+     "en": "Miguel de Cervantes"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "It (novel)",
+     "ev": [
+      "Stephen King",
+      "It"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-023",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «ملائكة وشياطين»؟",
+    "en": "Who wrote \"Angels & Demons\"?"
+   },
+   "a": {
+    "ar": "دان براون",
+    "en": "Dan Brown"
+   },
+   "x": [
+    {
+     "ar": "لويس كارول",
+     "en": "Lewis Carroll"
+    },
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    },
+    {
+     "ar": "إدجار آلان بو",
+     "en": "Edgar Allan Poe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angels & Demons",
+     "ev": [
+      "Dan Brown",
+      "angels",
+      "demons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-024",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «العجوز والبحر» لمين؟",
+    "en": "Whose book is \"The Old Man and the Sea\"?"
+   },
+   "a": {
+    "ar": "إرنست همنجواي",
+    "en": "Ernest Hemingway"
+   },
+   "x": [
+    {
+     "ar": "جي كي رولينج",
+     "en": "J. K. Rowling"
+    },
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens"
+    },
+    {
+     "ar": "ميكافيللي",
+     "en": "Niccolò Machiavelli"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Old Man and the Sea",
+     "ev": [
+      "Ernest Hemingway",
+      "old",
+      "man",
+      "sea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-030",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «عشرين ألف فرسخ تحت البحر» لمين؟",
+    "en": "Whose book is \"Twenty Thousand Leagues Under the Sea\"?"
+   },
+   "a": {
+    "ar": "جول فيرن",
+    "en": "Jules Verne"
+   },
+   "x": [
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "ميجيل دي ثيربانتس",
+     "en": "Miguel de Cervantes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twenty Thousand Leagues Under the Seas",
+     "ev": [
+      "Jules Verne",
+      "twenty",
+      "thousand",
+      "leagues"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-031",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «آلة الزمن»؟",
+    "en": "Who wrote \"The Time Machine\"?"
+   },
+   "a": {
+    "ar": "هـ. ج. ويلز",
+    "en": "H. G. Wells"
+   },
+   "x": [
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    },
+    {
+     "ar": "إدجار آلان بو",
+     "en": "Edgar Allan Poe"
+    },
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Time Machine",
+     "ev": [
+      "H. G. Wells",
+      "time",
+      "machine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-033",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «صورة دوريان جراي»؟",
+    "en": "Who wrote \"The Picture of Dorian Gray\"?"
+   },
+   "a": {
+    "ar": "أوسكار وايلد",
+    "en": "Oscar Wilde"
+   },
+   "x": [
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Picture of Dorian Gray",
+     "ev": [
+      "Oscar Wilde",
+      "picture",
+      "dorian",
+      "gray"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-034",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «توم سوير» لمين؟",
+    "en": "Whose book is \"The Adventures of Tom Sawyer\"?"
+   },
+   "a": {
+    "ar": "مارك توين",
+    "en": "Mark Twain"
+   },
+   "x": [
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "جابرييل جارسيا ماركيز",
+     "en": "Gabriel García Márquez"
+    },
+    {
+     "ar": "سوزان كولينز",
+     "en": "Suzanne Collins"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Adventures of Tom Sawyer",
+     "ev": [
+      "Mark Twain",
+      "adventures",
+      "tom",
+      "sawyer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-039",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «ماتيلدا»؟",
+    "en": "Who wrote \"Matilda\"?"
+   },
+   "a": {
+    "ar": "رولد دال",
+    "en": "Roald Dahl"
+   },
+   "x": [
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Matilda (novel)",
+     "ev": [
+      "Roald Dahl",
+      "matilda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-043",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «ألعاب الجوع»؟",
+    "en": "Who wrote \"The Hunger Games\"?"
+   },
+   "a": {
+    "ar": "سوزان كولينز",
+    "en": "Suzanne Collins"
+   },
+   "x": [
+    {
+     "ar": "هاروكي موراكامي",
+     "en": "Haruki Murakami"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Hunger Games (novel)",
+     "ev": [
+      "Suzanne Collins",
+      "hunger",
+      "games"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-044",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «توايلايت» لمين؟",
+    "en": "Whose book is \"Twilight\"?"
+   },
+   "a": {
+    "ar": "ستيفاني ماير",
+    "en": "Stephenie Meyer"
+   },
+   "x": [
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    },
+    {
+     "ar": "ألبير كامو",
+     "en": "Albert Camus"
+    },
+    {
+     "ar": "جيمس كلير",
+     "en": "James Clear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twilight (Meyer novel)",
+     "ev": [
+      "Stephenie Meyer",
+      "twilight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-047",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «موبي ديك»؟",
+    "en": "Who wrote \"Moby-Dick\"?"
+   },
+   "a": {
+    "ar": "هيرمان ميلفيل",
+    "en": "Herman Melville"
+   },
+   "x": [
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "إليف شافاق",
+     "en": "Elif Shafak"
+    },
+    {
+     "ar": "برام ستوكر",
+     "en": "Bram Stoker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moby-Dick",
+     "ev": [
+      "Herman Melville",
+      "moby",
+      "dick"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-051",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «فن الحرب»؟",
+    "en": "Who wrote \"The Art of War\"?"
+   },
+   "a": {
+    "ar": "سون تزو",
+    "en": "Sun Tzu"
+   },
+   "x": [
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    },
+    {
+     "ar": "إدجار آلان بو",
+     "en": "Edgar Allan Poe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Art of War",
+     "ev": [
+      "Sun Tzu",
+      "art",
+      "war"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-052",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «الأمير» لمين؟",
+    "en": "Whose book is \"The Prince\"?"
+   },
+   "a": {
+    "ar": "ميكافيللي",
+    "en": "Niccolò Machiavelli"
+   },
+   "x": [
+    {
+     "ar": "يوفال نوح هراري",
+     "en": "Yuval Noah Harari"
+    },
+    {
+     "ar": "سكوت فيتزجيرالد",
+     "en": "F. Scott Fitzgerald"
+    },
+    {
+     "ar": "جورج ر. ر. مارتن",
+     "en": "George R. R. Martin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Prince",
+     "ev": [
+      "Niccolò Machiavelli",
+      "prince"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-053",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «الإلياذة»؟",
+    "en": "Who wrote \"The Iliad\"?"
+   },
+   "a": {
+    "ar": "هوميروس",
+    "en": "Homer"
+   },
+   "x": [
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    },
+    {
+     "ar": "هاربر لي",
+     "en": "Harper Lee"
+    },
+    {
+     "ar": "إدجار آلان بو",
+     "en": "Edgar Allan Poe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iliad",
+     "ev": [
+      "Homer",
+      "iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-054",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «الكوميديا الإلهية» لمين؟",
+    "en": "Whose book is \"The Divine Comedy\"?"
+   },
+   "a": {
+    "ar": "دانتي",
+    "en": "Dante Alighieri"
+   },
+   "x": [
+    {
+     "ar": "جابرييل جارسيا ماركيز",
+     "en": "Gabriel García Márquez"
+    },
+    {
+     "ar": "سوزان كولينز",
+     "en": "Suzanne Collins"
+    },
+    {
+     "ar": "أجاثا كريستي",
+     "en": "Agatha Christie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Divine Comedy",
+     "ev": [
+      "Dante Alighieri",
+      "divine",
+      "comedy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-055",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «جاتسبي العظيم»؟",
+    "en": "Who wrote \"The Great Gatsby\"?"
+   },
+   "a": {
+    "ar": "سكوت فيتزجيرالد",
+    "en": "F. Scott Fitzgerald"
+   },
+   "x": [
+    {
+     "ar": "جي كي رولينج",
+     "en": "J. K. Rowling"
+    },
+    {
+     "ar": "ميجيل دي ثيربانتس",
+     "en": "Miguel de Cervantes"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Great Gatsby",
+     "ev": [
+      "F. Scott Fitzgerald",
+      "great",
+      "gatsby"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-056",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «أن تقتل طائرًا بريئًا» لمين؟",
+    "en": "Whose book is \"To Kill a Mockingbird\"?"
+   },
+   "a": {
+    "ar": "هاربر لي",
+    "en": "Harper Lee"
+   },
+   "x": [
+    {
+     "ar": "ميكافيللي",
+     "en": "Niccolò Machiavelli"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    },
+    {
+     "ar": "تولكين",
+     "en": "J. R. R. Tolkien"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "To Kill a Mockingbird",
+     "ev": [
+      "Harper Lee",
+      "kill",
+      "mockingbird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-057",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «مرتفعات وذرنج»؟",
+    "en": "Who wrote \"Wuthering Heights\"?"
+   },
+   "a": {
+    "ar": "إيميلي برونتي",
+    "en": "Emily Brontë"
+   },
+   "x": [
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    },
+    {
+     "ar": "ألبير كامو",
+     "en": "Albert Camus"
+    },
+    {
+     "ar": "جيمس كلير",
+     "en": "James Clear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wuthering Heights",
+     "ev": [
+      "Emily Brontë",
+      "wuthering",
+      "heights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-058",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «الغراب» لمين؟",
+    "en": "Whose book is \"The Raven\"?"
+   },
+   "a": {
+    "ar": "إدجار آلان بو",
+    "en": "Edgar Allan Poe"
+   },
+   "x": [
+    {
+     "ar": "هيرمان ميلفيل",
+     "en": "Herman Melville"
+    },
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    },
+    {
+     "ar": "ألبير كامو",
+     "en": "Albert Camus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Raven",
+     "ev": [
+      "Edgar Allan Poe",
+      "raven"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-059",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «كافكا على الشاطئ»؟",
+    "en": "Who wrote \"Kafka on the Shore\"?"
+   },
+   "a": {
+    "ar": "هاروكي موراكامي",
+    "en": "Haruki Murakami"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "إيميلي برونتي",
+     "en": "Emily Brontë"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kafka on the Shore",
+     "ev": [
+      "Haruki Murakami",
+      "kafka",
+      "shore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-061",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «العادات الذرية»؟",
+    "en": "Who wrote \"Atomic Habits\"?"
+   },
+   "a": {
+    "ar": "جيمس كلير",
+    "en": "James Clear"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "إيميلي برونتي",
+     "en": "Emily Brontë"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atomic Habits",
+     "ev": [
+      "James Clear",
+      "atomic",
+      "habits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-062",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «العادات السبع للناس الأكثر فعالية» لمين؟",
+    "en": "Whose book is \"The 7 Habits of Highly Effective People\"?"
+   },
+   "a": {
+    "ar": "ستيفن كوفي",
+    "en": "Stephen Covey"
+   },
+   "x": [
+    {
+     "ar": "هاروكي موراكامي",
+     "en": "Haruki Murakami"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare"
+    },
+    {
+     "ar": "دان براون",
+     "en": "Dan Brown"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The 7 Habits of Highly Effective People",
+     "ev": [
+      "Stephen Covey",
+      "habits",
+      "highly",
+      "effective"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-063",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «دكتور جيكل ومستر هايد»؟",
+    "en": "Who wrote \"Dr Jekyll and Mr Hyde\"?"
+   },
+   "a": {
+    "ar": "روبرت لويس ستيفنسون",
+    "en": "Robert Louis Stevenson"
+   },
+   "x": [
+    {
+     "ar": "جين أوستن",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "إيميلي برونتي",
+     "en": "Emily Brontë"
+    },
+    {
+     "ar": "باولو كويلو",
+     "en": "Paulo Coelho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Strange Case of Dr Jekyll and Mr Hyde",
+     "ev": [
+      "Robert Louis Stevenson",
+      "jekyll",
+      "hyde"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-064",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "رواية أو كتاب «الخطأ في أقدارنا» لمين؟",
+    "en": "Whose book is \"The Fault in Our Stars\"?"
+   },
+   "a": {
+    "ar": "جون جرين",
+    "en": "John Green"
+   },
+   "x": [
+    {
+     "ar": "روبرت لويس ستيفنسون",
+     "en": "Robert Louis Stevenson"
+    },
+    {
+     "ar": "خالد حسيني",
+     "en": "Khaled Hosseini"
+    },
+    {
+     "ar": "أنطوان دي سانت إكزوبيري",
+     "en": "Antoine de Saint-Exupéry"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Fault in Our Stars",
+     "ev": [
+      "John Green",
+      "fault",
+      "stars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-065",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "book-author",
+   "q": {
+    "ar": "مين اللي كتب «أغنية الجليد والنار»؟",
+    "en": "Who wrote \"A Song of Ice and Fire\"?"
+   },
+   "a": {
+    "ar": "جورج ر. ر. مارتن",
+    "en": "George R. R. Martin"
+   },
+   "x": [
+    {
+     "ar": "ميكافيللي",
+     "en": "Niccolò Machiavelli"
+    },
+    {
+     "ar": "ماري شيلي",
+     "en": "Mary Shelley"
+    },
+    {
+     "ar": "سكوت فيتزجيرالد",
+     "en": "F. Scott Fitzgerald"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Song of Ice and Fire",
+     "ev": [
+      "George R. R. Martin",
+      "song",
+      "ice",
+      "fire"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-067",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف أورسيه في أنهي مدينة؟",
+    "en": "Which city is the Musée d'Orsay in?"
+   },
+   "a": {
+    "ar": "باريس",
+    "en": "Paris"
+   },
+   "x": [
+    {
+     "ar": "واشنطن",
+     "en": "Washington, D.C."
+    },
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Musée d'Orsay",
+     "ev": [
+      "Paris",
+      "musee",
+      "orsay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-068",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف البرادو في أنهي مدينة؟",
+    "en": "Which city is the Prado in?"
+   },
+   "a": {
+    "ar": "مدريد",
+    "en": "Madrid"
+   },
+   "x": [
+    {
+     "ar": "سانت بطرسبرج",
+     "en": "Saint Petersburg"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Museo del Prado",
+     "ev": [
+      "Madrid",
+      "prado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-069",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف المتروبوليتان في أنهي مدينة؟",
+    "en": "Which city is the Met in?"
+   },
+   "a": {
+    "ar": "نيويورك",
+    "en": "New York"
+   },
+   "x": [
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    },
+    {
+     "ar": "فيينا",
+     "en": "Vienna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Metropolitan Museum of Art",
+     "ev": [
+      "New York",
+      "metropolitan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-070",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف الموما (الفن الحديث) في أنهي مدينة؟",
+    "en": "Which city is MoMA in?"
+   },
+   "a": {
+    "ar": "نيويورك",
+    "en": "New York"
+   },
+   "x": [
+    {
+     "ar": "سانت بطرسبرج",
+     "en": "Saint Petersburg"
+    },
+    {
+     "ar": "أمستردام",
+     "en": "Amsterdam"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Museum of Modern Art",
+     "ev": [
+      "New York",
+      "moma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-071",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف الأوفيزي في أنهي مدينة؟",
+    "en": "Which city is the Uffizi in?"
+   },
+   "a": {
+    "ar": "فلورنسا",
+    "en": "Florence"
+   },
+   "x": [
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uffizi",
+     "ev": [
+      "Florence",
+      "uffizi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-072",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف فان جوخ في أنهي مدينة؟",
+    "en": "Which city is the Van Gogh Museum in?"
+   },
+   "a": {
+    "ar": "أمستردام",
+    "en": "Amsterdam"
+   },
+   "x": [
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Van Gogh Museum",
+     "ev": [
+      "Amsterdam",
+      "van",
+      "gogh",
+      "museums"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-073",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف ريكز في أنهي مدينة؟",
+    "en": "Which city is the Rijksmuseum in?"
+   },
+   "a": {
+    "ar": "أمستردام",
+    "en": "Amsterdam"
+   },
+   "x": [
+    {
+     "ar": "واشنطن",
+     "en": "Washington, D.C."
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rijksmuseum",
+     "ev": [
+      "Amsterdam",
+      "rijksmuseum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-074",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف الأرميتاج في أنهي مدينة؟",
+    "en": "Which city is the Hermitage in?"
+   },
+   "a": {
+    "ar": "سانت بطرسبرج",
+    "en": "Saint Petersburg"
+   },
+   "x": [
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    },
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hermitage Museum",
+     "ev": [
+      "Saint Petersburg",
+      "hermitage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-075",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف مدام توسو الأصلي في أنهي مدينة؟",
+    "en": "Which city is the original Madame Tussauds in?"
+   },
+   "a": {
+    "ar": "لندن",
+    "en": "London"
+   },
+   "x": [
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    },
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Madame Tussauds",
+     "ev": [
+      "London",
+      "madame",
+      "tussaud",
+      "original"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-076",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف تيت مودرن في أنهي مدينة؟",
+    "en": "Which city is Tate Modern in?"
+   },
+   "a": {
+    "ar": "لندن",
+    "en": "London"
+   },
+   "x": [
+    {
+     "ar": "سانت بطرسبرج",
+     "en": "Saint Petersburg"
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tate Modern",
+     "ev": [
+      "London",
+      "tate",
+      "modern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-077",
+   "cat": "w-art",
+   "d": 2,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف توب كابي في أنهي مدينة؟",
+    "en": "Which city is Topkapı Palace in?"
+   },
+   "a": {
+    "ar": "إسطنبول",
+    "en": "Istanbul"
+   },
+   "x": [
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    },
+    {
+     "ar": "واشنطن",
+     "en": "Washington, D.C."
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Topkapı Palace",
+     "ev": [
+      "Istanbul",
+      "topkapi",
+      "palace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-078",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف بيرجامون في أنهي مدينة؟",
+    "en": "Which city is the Pergamon Museum in?"
+   },
+   "a": {
+    "ar": "برلين",
+    "en": "Berlin"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pergamon Museum",
+     "ev": [
+      "Berlin",
+      "pergamon",
+      "museum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-079",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف متحف الآثار المصرية (المتحف المصري الإيطالي) في أنهي مدينة؟",
+    "en": "Which city is the Museo Egizio in?"
+   },
+   "a": {
+    "ar": "تورينو",
+    "en": "Turin"
+   },
+   "x": [
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "واشنطن",
+     "en": "Washington, D.C."
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Museo Egizio",
+     "ev": [
+      "Turin",
+      "museo",
+      "egizio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-080",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف ألبرتينا في أنهي مدينة؟",
+    "en": "Which city is the Albertina in?"
+   },
+   "a": {
+    "ar": "فيينا",
+    "en": "Vienna"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    },
+    {
+     "ar": "لندن",
+     "en": "London"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Albertina",
+     "ev": [
+      "Vienna",
+      "albertinaplatz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-081",
+   "cat": "w-art",
+   "d": 3,
+   "type": "mc",
+   "set": "museum-city",
+   "q": {
+    "ar": "متحف مونك في أنهي مدينة؟",
+    "en": "Which city is the Munch Museum in?"
+   },
+   "a": {
+    "ar": "أوسلو",
+    "en": "Oslo"
+   },
+   "x": [
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    },
+    {
+     "ar": "واشنطن",
+     "en": "Washington, D.C."
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Munch Museum",
+     "ev": [
+      "Oslo",
+      "munch",
+      "museum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-082",
+   "cat": "w-art",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من مسرحيات شكسبير؟",
+    "en": "Which of these is not a Shakespeare play?"
+   },
+   "a": {
+    "ar": "العملاق الكبير الودود",
+    "en": "The BFG"
+   },
+   "x": [
+    {
+     "ar": "ماكبث",
+     "en": "Macbeth"
+    },
+    {
+     "ar": "هاملت",
+     "en": "Hamlet"
+    },
+    {
+     "ar": "العاصفة",
+     "en": "The Tempest"
+    }
+   ],
+   "why": {
+    "ar": "العملاق الكبير الودود من كتب رولد دال، والباقي من مسرحيات شكسبير.",
+    "en": "The BFG is a Roald Dahl book; each of the others is a Shakespeare play."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The BFG",
+     "ev": [
+      "BFG",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macbeth",
+     "ev": [
+      "Macbeth",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hamlet",
+     "ev": [
+      "Hamlet",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Tempest",
+     "ev": [
+      "Tempest",
+      "Shakespeare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-083",
+   "cat": "w-art",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من مسرحيات شكسبير؟",
+    "en": "Which of these is not a Shakespeare play?"
+   },
+   "a": {
+    "ar": "الجزيرة الغامضة",
+    "en": "The Mysterious Island"
+   },
+   "x": [
+    {
+     "ar": "الملك لير",
+     "en": "King Lear"
+    },
+    {
+     "ar": "حلم ليلة صيف",
+     "en": "A Midsummer Night's Dream"
+    },
+    {
+     "ar": "عطيل",
+     "en": "Othello"
+    }
+   ],
+   "why": {
+    "ar": "الجزيرة الغامضة من روايات جول فيرن، والباقي من مسرحيات شكسبير.",
+    "en": "The Mysterious Island is a Jules Verne novel; each of the others is a Shakespeare play."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Mysterious Island",
+     "ev": [
+      "Mysterious Island",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "King Lear",
+     "ev": [
+      "King Lear",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "A Midsummer Night's Dream",
+     "ev": [
+      "Midsummer Night's Dream",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Othello",
+     "ev": [
+      "Othello",
+      "Shakespeare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-084",
+   "cat": "w-art",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من مسرحيات شكسبير؟",
+    "en": "Which of these is not a Shakespeare play?"
+   },
+   "a": {
+    "ar": "ثم لم يبق أحد",
+    "en": "And Then There Were None"
+   },
+   "x": [
+    {
+     "ar": "حلم ليلة صيف",
+     "en": "A Midsummer Night's Dream"
+    },
+    {
+     "ar": "الملك لير",
+     "en": "King Lear"
+    },
+    {
+     "ar": "العاصفة",
+     "en": "The Tempest"
+    }
+   ],
+   "why": {
+    "ar": "ثم لم يبق أحد من روايات أجاثا كريستي، والباقي من مسرحيات شكسبير.",
+    "en": "And Then There Were None is an Agatha Christie novel; each of the others is a Shakespeare play."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "And Then There Were None",
+     "ev": [
+      "And Then There Were None",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "A Midsummer Night's Dream",
+     "ev": [
+      "Midsummer Night's Dream",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "King Lear",
+     "ev": [
+      "King Lear",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Tempest",
+     "ev": [
+      "Tempest",
+      "Shakespeare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-085",
+   "cat": "w-art",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من مسرحيات شكسبير؟",
+    "en": "Which of these is not a Shakespeare play?"
+   },
+   "a": {
+    "ar": "ترنيمة عيد الميلاد",
+    "en": "A Christmas Carol"
+   },
+   "x": [
+    {
+     "ar": "ماكبث",
+     "en": "Macbeth"
+    },
+    {
+     "ar": "هاملت",
+     "en": "Hamlet"
+    },
+    {
+     "ar": "عطيل",
+     "en": "Othello"
+    }
+   ],
+   "why": {
+    "ar": "ترنيمة عيد الميلاد من روايات تشارلز ديكنز، والباقي من مسرحيات شكسبير.",
+    "en": "A Christmas Carol is a Charles Dickens novel; each of the others is a Shakespeare play."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Christmas Carol",
+     "ev": [
+      "Christmas Carol",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macbeth",
+     "ev": [
+      "Macbeth",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hamlet",
+     "ev": [
+      "Hamlet",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Othello",
+     "ev": [
+      "Othello",
+      "Shakespeare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-086",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات تشارلز ديكنز؟",
+    "en": "Which of these is not a Charles Dickens novel?"
+   },
+   "a": {
+    "ar": "عطيل",
+    "en": "Othello"
+   },
+   "x": [
+    {
+     "ar": "ديفيد كوبرفيلد",
+     "en": "David Copperfield"
+    },
+    {
+     "ar": "آمال عظيمة",
+     "en": "Great Expectations"
+    },
+    {
+     "ar": "أوقات عصيبة",
+     "en": "Hard Times"
+    }
+   ],
+   "why": {
+    "ar": "عطيل من مسرحيات شكسبير، والباقي من روايات تشارلز ديكنز.",
+    "en": "Othello is a Shakespeare play; each of the others is a Charles Dickens novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Othello",
+     "ev": [
+      "Othello",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "David Copperfield",
+     "ev": [
+      "David Copperfield",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great Expectations",
+     "ev": [
+      "Great Expectations",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hard Times (novel)",
+     "ev": [
+      "Hard Times",
+      "Dickens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-087",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات تشارلز ديكنز؟",
+    "en": "Which of these is not a Charles Dickens novel?"
+   },
+   "a": {
+    "ar": "جيمس والخوخة العملاقة",
+    "en": "James and the Giant Peach"
+   },
+   "x": [
+    {
+     "ar": "ترنيمة عيد الميلاد",
+     "en": "A Christmas Carol"
+    },
+    {
+     "ar": "أوليفر تويست",
+     "en": "Oliver Twist"
+    },
+    {
+     "ar": "المنزل الكئيب",
+     "en": "Bleak House"
+    }
+   ],
+   "why": {
+    "ar": "جيمس والخوخة العملاقة من كتب رولد دال، والباقي من روايات تشارلز ديكنز.",
+    "en": "James and the Giant Peach is a Roald Dahl book; each of the others is a Charles Dickens novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "James and the Giant Peach",
+     "ev": [
+      "James and the Giant Peach",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "A Christmas Carol",
+     "ev": [
+      "Christmas Carol",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oliver Twist",
+     "ev": [
+      "Oliver Twist",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bleak House",
+     "ev": [
+      "Bleak House",
+      "Dickens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-088",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات تشارلز ديكنز؟",
+    "en": "Which of these is not a Charles Dickens novel?"
+   },
+   "a": {
+    "ar": "الساحرات",
+    "en": "The Witches"
+   },
+   "x": [
+    {
+     "ar": "ديفيد كوبرفيلد",
+     "en": "David Copperfield"
+    },
+    {
+     "ar": "أوقات عصيبة",
+     "en": "Hard Times"
+    },
+    {
+     "ar": "المنزل الكئيب",
+     "en": "Bleak House"
+    }
+   ],
+   "why": {
+    "ar": "الساحرات من كتب رولد دال، والباقي من روايات تشارلز ديكنز.",
+    "en": "The Witches is a Roald Dahl book; each of the others is a Charles Dickens novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Witches (novel)",
+     "ev": [
+      "Witches",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "David Copperfield",
+     "ev": [
+      "David Copperfield",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hard Times (novel)",
+     "ev": [
+      "Hard Times",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bleak House",
+     "ev": [
+      "Bleak House",
+      "Dickens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-089",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات تشارلز ديكنز؟",
+    "en": "Which of these is not a Charles Dickens novel?"
+   },
+   "a": {
+    "ar": "هاملت",
+    "en": "Hamlet"
+   },
+   "x": [
+    {
+     "ar": "آمال عظيمة",
+     "en": "Great Expectations"
+    },
+    {
+     "ar": "أوليفر تويست",
+     "en": "Oliver Twist"
+    },
+    {
+     "ar": "ترنيمة عيد الميلاد",
+     "en": "A Christmas Carol"
+    }
+   ],
+   "why": {
+    "ar": "هاملت من مسرحيات شكسبير، والباقي من روايات تشارلز ديكنز.",
+    "en": "Hamlet is a Shakespeare play; each of the others is a Charles Dickens novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hamlet",
+     "ev": [
+      "Hamlet",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Great Expectations",
+     "ev": [
+      "Great Expectations",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oliver Twist",
+     "ev": [
+      "Oliver Twist",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "A Christmas Carol",
+     "ev": [
+      "Christmas Carol",
+      "Dickens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-090",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات أجاثا كريستي؟",
+    "en": "Which of these is not an Agatha Christie novel?"
+   },
+   "a": {
+    "ar": "ثعلب رائع",
+    "en": "Fantastic Mr Fox"
+   },
+   "x": [
+    {
+     "ar": "جرائم الأبجدية",
+     "en": "The A.B.C. Murders"
+    },
+    {
+     "ar": "جريمة على النيل",
+     "en": "Death on the Nile"
+    },
+    {
+     "ar": "ثم لم يبق أحد",
+     "en": "And Then There Were None"
+    }
+   ],
+   "why": {
+    "ar": "ثعلب رائع من كتب رولد دال، والباقي من روايات أجاثا كريستي.",
+    "en": "Fantastic Mr Fox is a Roald Dahl book; each of the others is an Agatha Christie novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fantastic Mr Fox",
+     "ev": [
+      "Fantastic Mr Fox",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The A.B.C. Murders",
+     "ev": [
+      "A.B.C. Murders",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Death on the Nile",
+     "ev": [
+      "Death on the Nile",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "And Then There Were None",
+     "ev": [
+      "And Then There Were None",
+      "Agatha Christie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-091",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات أجاثا كريستي؟",
+    "en": "Which of these is not an Agatha Christie novel?"
+   },
+   "a": {
+    "ar": "من الأرض للقمر",
+    "en": "From the Earth to the Moon"
+   },
+   "x": [
+    {
+     "ar": "موعد مع الموت",
+     "en": "Appointment with Death"
+    },
+    {
+     "ar": "مقتل روجر أكرويد",
+     "en": "The Murder of Roger Ackroyd"
+    },
+    {
+     "ar": "جريمة في بلاد الرافدين",
+     "en": "Murder in Mesopotamia"
+    }
+   ],
+   "why": {
+    "ar": "من الأرض للقمر من روايات جول فيرن، والباقي من روايات أجاثا كريستي.",
+    "en": "From the Earth to the Moon is a Jules Verne novel; each of the others is an Agatha Christie novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "From the Earth to the Moon",
+     "ev": [
+      "From the Earth to the Moon",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Appointment with Death",
+     "ev": [
+      "Appointment with Death",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Murder of Roger Ackroyd",
+     "ev": [
+      "Murder of Roger Ackroyd",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Murder in Mesopotamia",
+     "ev": [
+      "Murder in Mesopotamia",
+      "Agatha Christie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-092",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات أجاثا كريستي؟",
+    "en": "Which of these is not an Agatha Christie novel?"
+   },
+   "a": {
+    "ar": "العاصفة",
+    "en": "The Tempest"
+   },
+   "x": [
+    {
+     "ar": "جرائم الأبجدية",
+     "en": "The A.B.C. Murders"
+    },
+    {
+     "ar": "جريمة على النيل",
+     "en": "Death on the Nile"
+    },
+    {
+     "ar": "جريمة في بلاد الرافدين",
+     "en": "Murder in Mesopotamia"
+    }
+   ],
+   "why": {
+    "ar": "العاصفة من مسرحيات شكسبير، والباقي من روايات أجاثا كريستي.",
+    "en": "The Tempest is a Shakespeare play; each of the others is an Agatha Christie novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Tempest",
+     "ev": [
+      "Tempest",
+      "Shakespeare"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The A.B.C. Murders",
+     "ev": [
+      "A.B.C. Murders",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Death on the Nile",
+     "ev": [
+      "Death on the Nile",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Murder in Mesopotamia",
+     "ev": [
+      "Murder in Mesopotamia",
+      "Agatha Christie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-093",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات أجاثا كريستي؟",
+    "en": "Which of these is not an Agatha Christie novel?"
+   },
+   "a": {
+    "ar": "المنزل الكئيب",
+    "en": "Bleak House"
+   },
+   "x": [
+    {
+     "ar": "ثم لم يبق أحد",
+     "en": "And Then There Were None"
+    },
+    {
+     "ar": "موعد مع الموت",
+     "en": "Appointment with Death"
+    },
+    {
+     "ar": "مقتل روجر أكرويد",
+     "en": "The Murder of Roger Ackroyd"
+    }
+   ],
+   "why": {
+    "ar": "المنزل الكئيب من روايات تشارلز ديكنز، والباقي من روايات أجاثا كريستي.",
+    "en": "Bleak House is a Charles Dickens novel; each of the others is an Agatha Christie novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bleak House",
+     "ev": [
+      "Bleak House",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "And Then There Were None",
+     "ev": [
+      "And Then There Were None",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Appointment with Death",
+     "ev": [
+      "Appointment with Death",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Murder of Roger Ackroyd",
+     "ev": [
+      "Murder of Roger Ackroyd",
+      "Agatha Christie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-094",
+   "cat": "w-art",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من كتب رولد دال؟",
+    "en": "Which of these is not a Roald Dahl book?"
+   },
+   "a": {
+    "ar": "جريمة في بلاد الرافدين",
+    "en": "Murder in Mesopotamia"
+   },
+   "x": [
+    {
+     "ar": "جيمس والخوخة العملاقة",
+     "en": "James and the Giant Peach"
+    },
+    {
+     "ar": "الساحرات",
+     "en": "The Witches"
+    },
+    {
+     "ar": "العملاق الكبير الودود",
+     "en": "The BFG"
+    }
+   ],
+   "why": {
+    "ar": "جريمة في بلاد الرافدين من روايات أجاثا كريستي، والباقي من كتب رولد دال.",
+    "en": "Murder in Mesopotamia is an Agatha Christie novel; each of the others is a Roald Dahl book."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Murder in Mesopotamia",
+     "ev": [
+      "Murder in Mesopotamia",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James and the Giant Peach",
+     "ev": [
+      "James and the Giant Peach",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Witches (novel)",
+     "ev": [
+      "Witches",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The BFG",
+     "ev": [
+      "BFG",
+      "Roald Dahl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-095",
+   "cat": "w-art",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من كتب رولد دال؟",
+    "en": "Which of these is not a Roald Dahl book?"
+   },
+   "a": {
+    "ar": "ديفيد كوبرفيلد",
+    "en": "David Copperfield"
+   },
+   "x": [
+    {
+     "ar": "ماتيلدا",
+     "en": "Matilda"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    },
+    {
+     "ar": "ثعلب رائع",
+     "en": "Fantastic Mr Fox"
+    }
+   ],
+   "why": {
+    "ar": "ديفيد كوبرفيلد من روايات تشارلز ديكنز، والباقي من كتب رولد دال.",
+    "en": "David Copperfield is a Charles Dickens novel; each of the others is a Roald Dahl book."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "David Copperfield",
+     "ev": [
+      "David Copperfield",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Matilda (novel)",
+     "ev": [
+      "Matilda",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fantastic Mr Fox",
+     "ev": [
+      "Fantastic Mr Fox",
+      "Roald Dahl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-096",
+   "cat": "w-art",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من كتب رولد دال؟",
+    "en": "Which of these is not a Roald Dahl book?"
+   },
+   "a": {
+    "ar": "موعد مع الموت",
+    "en": "Appointment with Death"
+   },
+   "x": [
+    {
+     "ar": "العملاق الكبير الودود",
+     "en": "The BFG"
+    },
+    {
+     "ar": "ثعلب رائع",
+     "en": "Fantastic Mr Fox"
+    },
+    {
+     "ar": "تشارلي ومصنع الشوكولاتة",
+     "en": "Charlie and the Chocolate Factory"
+    }
+   ],
+   "why": {
+    "ar": "موعد مع الموت من روايات أجاثا كريستي، والباقي من كتب رولد دال.",
+    "en": "Appointment with Death is an Agatha Christie novel; each of the others is a Roald Dahl book."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Appointment with Death",
+     "ev": [
+      "Appointment with Death",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The BFG",
+     "ev": [
+      "BFG",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fantastic Mr Fox",
+     "ev": [
+      "Fantastic Mr Fox",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Roald Dahl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-097",
+   "cat": "w-art",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من كتب رولد دال؟",
+    "en": "Which of these is not a Roald Dahl book?"
+   },
+   "a": {
+    "ar": "مقتل روجر أكرويد",
+    "en": "The Murder of Roger Ackroyd"
+   },
+   "x": [
+    {
+     "ar": "جيمس والخوخة العملاقة",
+     "en": "James and the Giant Peach"
+    },
+    {
+     "ar": "الساحرات",
+     "en": "The Witches"
+    },
+    {
+     "ar": "ماتيلدا",
+     "en": "Matilda"
+    }
+   ],
+   "why": {
+    "ar": "مقتل روجر أكرويد من روايات أجاثا كريستي، والباقي من كتب رولد دال.",
+    "en": "The Murder of Roger Ackroyd is an Agatha Christie novel; each of the others is a Roald Dahl book."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Murder of Roger Ackroyd",
+     "ev": [
+      "Murder of Roger Ackroyd",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James and the Giant Peach",
+     "ev": [
+      "James and the Giant Peach",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Witches (novel)",
+     "ev": [
+      "Witches",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Matilda (novel)",
+     "ev": [
+      "Matilda",
+      "Roald Dahl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-098",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات جول فيرن؟",
+    "en": "Which of these is not a Jules Verne novel?"
+   },
+   "a": {
+    "ar": "تشارلي ومصنع الشوكولاتة",
+    "en": "Charlie and the Chocolate Factory"
+   },
+   "x": [
+    {
+     "ar": "حول العالم في 80 يوم",
+     "en": "Around the World in Eighty Days"
+    },
+    {
+     "ar": "الجزيرة الغامضة",
+     "en": "The Mysterious Island"
+    },
+    {
+     "ar": "رحلة إلى مركز الأرض",
+     "en": "Journey to the Center of the Earth"
+    }
+   ],
+   "why": {
+    "ar": "تشارلي ومصنع الشوكولاتة من كتب رولد دال، والباقي من روايات جول فيرن.",
+    "en": "Charlie and the Chocolate Factory is a Roald Dahl book; each of the others is a Jules Verne novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charlie and the Chocolate Factory",
+     "ev": [
+      "Charlie and the Chocolate Factory",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "Around the World in Eighty Days",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Mysterious Island",
+     "ev": [
+      "Mysterious Island",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Journey to the Center of the Earth",
+     "ev": [
+      "Journey to the Center of the Earth",
+      "Jules Verne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-099",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات جول فيرن؟",
+    "en": "Which of these is not a Jules Verne novel?"
+   },
+   "a": {
+    "ar": "ماتيلدا",
+    "en": "Matilda"
+   },
+   "x": [
+    {
+     "ar": "خمسة أسابيع في بالون",
+     "en": "Five Weeks in a Balloon"
+    },
+    {
+     "ar": "من الأرض للقمر",
+     "en": "From the Earth to the Moon"
+    },
+    {
+     "ar": "عشرين ألف فرسخ تحت البحر",
+     "en": "Twenty Thousand Leagues Under the Sea"
+    }
+   ],
+   "why": {
+    "ar": "ماتيلدا من كتب رولد دال، والباقي من روايات جول فيرن.",
+    "en": "Matilda is a Roald Dahl book; each of the others is a Jules Verne novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Matilda (novel)",
+     "ev": [
+      "Matilda",
+      "Roald Dahl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Five Weeks in a Balloon",
+     "ev": [
+      "Five Weeks in a Balloon",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "From the Earth to the Moon",
+     "ev": [
+      "From the Earth to the Moon",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Twenty Thousand Leagues Under the Seas",
+     "ev": [
+      "Twenty Thousand Leagues Under the Seas",
+      "Jules Verne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-100",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات جول فيرن؟",
+    "en": "Which of these is not a Jules Verne novel?"
+   },
+   "a": {
+    "ar": "آمال عظيمة",
+    "en": "Great Expectations"
+   },
+   "x": [
+    {
+     "ar": "من الأرض للقمر",
+     "en": "From the Earth to the Moon"
+    },
+    {
+     "ar": "خمسة أسابيع في بالون",
+     "en": "Five Weeks in a Balloon"
+    },
+    {
+     "ar": "رحلة إلى مركز الأرض",
+     "en": "Journey to the Center of the Earth"
+    }
+   ],
+   "why": {
+    "ar": "آمال عظيمة من روايات تشارلز ديكنز، والباقي من روايات جول فيرن.",
+    "en": "Great Expectations is a Charles Dickens novel; each of the others is a Jules Verne novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Expectations",
+     "ev": [
+      "Great Expectations",
+      "Dickens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "From the Earth to the Moon",
+     "ev": [
+      "From the Earth to the Moon",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Five Weeks in a Balloon",
+     "ev": [
+      "Five Weeks in a Balloon",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Journey to the Center of the Earth",
+     "ev": [
+      "Journey to the Center of the Earth",
+      "Jules Verne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-101",
+   "cat": "w-art",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-book",
+   "q": {
+    "ar": "مين فيهم مش من روايات جول فيرن؟",
+    "en": "Which of these is not a Jules Verne novel?"
+   },
+   "a": {
+    "ar": "جرائم الأبجدية",
+    "en": "The A.B.C. Murders"
+   },
+   "x": [
+    {
+     "ar": "حول العالم في 80 يوم",
+     "en": "Around the World in Eighty Days"
+    },
+    {
+     "ar": "عشرين ألف فرسخ تحت البحر",
+     "en": "Twenty Thousand Leagues Under the Sea"
+    },
+    {
+     "ar": "الجزيرة الغامضة",
+     "en": "The Mysterious Island"
+    }
+   ],
+   "why": {
+    "ar": "جرائم الأبجدية من روايات أجاثا كريستي، والباقي من روايات جول فيرن.",
+    "en": "The A.B.C. Murders is an Agatha Christie novel; each of the others is a Jules Verne novel."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The A.B.C. Murders",
+     "ev": [
+      "A.B.C. Murders",
+      "Agatha Christie"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "Around the World in Eighty Days",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Twenty Thousand Leagues Under the Seas",
+     "ev": [
+      "Twenty Thousand Leagues Under the Seas",
+      "Jules Verne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Mysterious Island",
+     "ev": [
+      "Mysterious Island",
+      "Jules Verne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-103",
+   "cat": "w-art",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐷🐴🚜",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "مزرعة الحيوان",
+    "en": "Animal Farm"
+   },
+   "x": [
+    {
+     "ar": "دراكولا",
+     "en": "Dracula"
+    },
+    {
+     "ar": "جريمة في قطار الشرق السريع",
+     "en": "Murder on the Orient Express"
+    },
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Animal Farm",
+     "ev": [
+      "Animal Farm",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-104",
+   "cat": "w-art",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧛‍♂️🩸🏰",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "دراكولا",
+    "en": "Dracula"
+   },
+   "x": [
+    {
+     "ar": "أليس في بلاد العجائب",
+     "en": "Alice in Wonderland"
+    },
+    {
+     "ar": "مزرعة الحيوان",
+     "en": "Animal Farm"
+    },
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dracula",
+     "ev": [
+      "Dracula",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-107",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌍8️⃣0️⃣📅🎈",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "حول العالم في 80 يوم",
+    "en": "Around the World in Eighty Days"
+   },
+   "x": [
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    },
+    {
+     "ar": "مزرعة الحيوان",
+     "en": "Animal Farm"
+    },
+    {
+     "ar": "الأمير الصغير",
+     "en": "The Little Prince"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Around the World in Eighty Days",
+     "ev": [
+      "Around the World in Eighty Days",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-108",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🕰️🚀🔮",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "آلة الزمن",
+    "en": "The Time Machine"
+   },
+   "x": [
+    {
+     "ar": "الجريمة والعقاب",
+     "en": "Crime and Punishment"
+    },
+    {
+     "ar": "العجوز والبحر",
+     "en": "The Old Man and the Sea"
+    },
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Time Machine",
+     "ev": [
+      "Time Machine",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-110",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏝️👣🦜",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "روبنسون كروزو",
+    "en": "Robinson Crusoe"
+   },
+   "x": [
+    {
+     "ar": "أليس في بلاد العجائب",
+     "en": "Alice in Wonderland"
+    },
+    {
+     "ar": "العجوز والبحر",
+     "en": "The Old Man and the Sea"
+    },
+    {
+     "ar": "موبي ديك",
+     "en": "Moby-Dick"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robinson Crusoe",
+     "ev": [
+      "Robinson Crusoe",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-111",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "💥☮️",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "الحرب والسلام",
+    "en": "War and Peace"
+   },
+   "x": [
+    {
+     "ar": "دراكولا",
+     "en": "Dracula"
+    },
+    {
+     "ar": "مزرعة الحيوان",
+     "en": "Animal Farm"
+    },
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "War and Peace",
+     "ev": [
+      "War and Peace",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-112",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🔪⚖️😰",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "الجريمة والعقاب",
+    "en": "Crime and Punishment"
+   },
+   "x": [
+    {
+     "ar": "المسخ",
+     "en": "The Metamorphosis"
+    },
+    {
+     "ar": "جزيرة الكنز",
+     "en": "Treasure Island"
+    },
+    {
+     "ar": "روبنسون كروزو",
+     "en": "Robinson Crusoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crime and Punishment",
+     "ev": [
+      "Crime and Punishment",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-113",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🪲🛏️😱",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "المسخ",
+    "en": "The Metamorphosis"
+   },
+   "x": [
+    {
+     "ar": "آلة الزمن",
+     "en": "The Time Machine"
+    },
+    {
+     "ar": "دراكولا",
+     "en": "Dracula"
+    },
+    {
+     "ar": "روبنسون كروزو",
+     "en": "Robinson Crusoe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Metamorphosis",
+     "ev": [
+      "Metamorphosis",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-114",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚂🔪🕵️",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "جريمة في قطار الشرق السريع",
+    "en": "Murder on the Orient Express"
+   },
+   "x": [
+    {
+     "ar": "العجوز والبحر",
+     "en": "The Old Man and the Sea"
+    },
+    {
+     "ar": "دراكولا",
+     "en": "Dracula"
+    },
+    {
+     "ar": "موبي ديك",
+     "en": "Moby-Dick"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Murder on the Orient Express",
+     "ev": [
+      "Murder on the Orient Express",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-115",
+   "cat": "w-art",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏝️💰🏴‍☠️",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "جزيرة الكنز",
+    "en": "Treasure Island"
+   },
+   "x": [
+    {
+     "ar": "عداء الطائرة الورقية",
+     "en": "The Kite Runner"
+    },
+    {
+     "ar": "جريمة في قطار الشرق السريع",
+     "en": "Murder on the Orient Express"
+    },
+    {
+     "ar": "الحرب والسلام",
+     "en": "War and Peace"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Treasure Island",
+     "ev": [
+      "Treasure Island",
+      "novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-art-3-116",
+   "cat": "w-art",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🪁🏃‍♂️🇦🇫",
+   "q": {
+    "ar": "أنهي كتاب أو رواية دي؟",
+    "en": "Which book is this?"
+   },
+   "a": {
+    "ar": "عداء الطائرة الورقية",
+    "en": "The Kite Runner"
+   },
+   "x": [
+    {
+     "ar": "حول العالم في 80 يوم",
+     "en": "Around the World in Eighty Days"
+    },
+    {
+     "ar": "جزيرة الكنز",
+     "en": "Treasure Island"
+    },
+    {
+     "ar": "المسخ",
+     "en": "The Metamorphosis"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Kite Runner",
+     "ev": [
+      "Kite Runner",
+      "novel"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2571 @@
+{
+ "pack": "w-space-4",
+ "questions": [
+  {
+   "id": "w-space-4-001",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "السمبريرو",
+    "en": "The Sombrero"
+   },
+   "x": [
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    }
+   ],
+   "why": {
+    "ar": "السمبريرو مجرة، والباقي كوكب.",
+    "en": "The Sombrero is a galaxy; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sombrero Galaxy",
+     "ev": [
+      "Sombrero",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-002",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "تايتان",
+    "en": "Titan"
+   },
+   "x": [
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    },
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    }
+   ],
+   "why": {
+    "ar": "تايتان قمر، والباقي كوكب.",
+    "en": "Titan is a moon; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Titan (moon)",
+     "ev": [
+      "Titan",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "Mars",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-003",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "فوبوس",
+    "en": "Phobos"
+   },
+   "x": [
+    {
+     "ar": "نبتون",
+     "en": "Neptune"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars"
+    }
+   ],
+   "why": {
+    "ar": "فوبوس قمر، والباقي كوكب.",
+    "en": "Phobos is a moon; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Phobos (moon)",
+     "ev": [
+      "Phobos",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "Mars",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-004",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكب؟",
+    "en": "Which of these is not a planet?"
+   },
+   "a": {
+    "ar": "منكب الجوزاء",
+    "en": "Betelgeuse"
+   },
+   "x": [
+    {
+     "ar": "الزهرة",
+     "en": "Venus"
+    },
+    {
+     "ar": "أورانوس",
+     "en": "Uranus"
+    },
+    {
+     "ar": "زحل",
+     "en": "Saturn"
+    }
+   ],
+   "why": {
+    "ar": "منكب الجوزاء نجم، والباقي كوكب.",
+    "en": "Betelgeuse is a star; each of the others is a planet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Betelgeuse",
+     "ev": [
+      "Betelgeuse",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Venus",
+     "ev": [
+      "Venus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-005",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش قمر؟",
+    "en": "Which of these is not a moon?"
+   },
+   "a": {
+    "ar": "الشعرى اليمانية (سيريوس)",
+    "en": "Sirius"
+   },
+   "x": [
+    {
+     "ar": "آيو",
+     "en": "Io"
+    },
+    {
+     "ar": "تايتان",
+     "en": "Titan"
+    },
+    {
+     "ar": "أوروبا",
+     "en": "Europa"
+    }
+   ],
+   "why": {
+    "ar": "الشعرى اليمانية (سيريوس) نجم، والباقي قمر.",
+    "en": "Sirius is a star; each of the others is a moon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sirius",
+     "ev": [
+      "Sirius",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Io (moon)",
+     "ev": [
+      "Io",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titan (moon)",
+     "ev": [
+      "Titan",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Europa (moon)",
+     "ev": [
+      "Europa",
+      "moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-006",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش قمر؟",
+    "en": "Which of these is not a moon?"
+   },
+   "a": {
+    "ar": "بروكسيما سنتوري",
+    "en": "Proxima Centauri"
+   },
+   "x": [
+    {
+     "ar": "جانيميد",
+     "en": "Ganymede"
+    },
+    {
+     "ar": "فوبوس",
+     "en": "Phobos"
+    },
+    {
+     "ar": "إنسيلادوس",
+     "en": "Enceladus"
+    }
+   ],
+   "why": {
+    "ar": "بروكسيما سنتوري نجم، والباقي قمر.",
+    "en": "Proxima Centauri is a star; each of the others is a moon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Proxima Centauri",
+     "ev": [
+      "Proxima Centauri",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ganymede (moon)",
+     "ev": [
+      "Ganymede",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Phobos (moon)",
+     "ev": [
+      "Phobos",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Enceladus",
+     "ev": [
+      "Enceladus",
+      "moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-007",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش قمر؟",
+    "en": "Which of these is not a moon?"
+   },
+   "a": {
+    "ar": "العقرب",
+    "en": "Scorpius"
+   },
+   "x": [
+    {
+     "ar": "تايتان",
+     "en": "Titan"
+    },
+    {
+     "ar": "إنسيلادوس",
+     "en": "Enceladus"
+    },
+    {
+     "ar": "فوبوس",
+     "en": "Phobos"
+    }
+   ],
+   "why": {
+    "ar": "العقرب كوكبة نجوم، والباقي قمر.",
+    "en": "Scorpius is a constellation; each of the others is a moon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scorpius",
+     "ev": [
+      "Scorpius",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titan (moon)",
+     "ev": [
+      "Titan",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Enceladus",
+     "ev": [
+      "Enceladus",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Phobos (moon)",
+     "ev": [
+      "Phobos",
+      "moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-008",
+   "cat": "w-space",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش قمر؟",
+    "en": "Which of these is not a moon?"
+   },
+   "a": {
+    "ar": "نيو هورايزونز",
+    "en": "New Horizons"
+   },
+   "x": [
+    {
+     "ar": "أوروبا",
+     "en": "Europa"
+    },
+    {
+     "ar": "جانيميد",
+     "en": "Ganymede"
+    },
+    {
+     "ar": "آيو",
+     "en": "Io"
+    }
+   ],
+   "why": {
+    "ar": "نيو هورايزونز مركبة أو تلسكوب، والباقي قمر.",
+    "en": "New Horizons is a spacecraft or telescope; each of the others is a moon."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "New Horizons",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Europa (moon)",
+     "ev": [
+      "Europa",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ganymede (moon)",
+     "ev": [
+      "Ganymede",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Io (moon)",
+     "ev": [
+      "Io",
+      "moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-009",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش نجم؟",
+    "en": "Which of these is not a star?"
+   },
+   "a": {
+    "ar": "إنسيلادوس",
+    "en": "Enceladus"
+   },
+   "x": [
+    {
+     "ar": "بروكسيما سنتوري",
+     "en": "Proxima Centauri"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The Sun"
+    },
+    {
+     "ar": "منكب الجوزاء",
+     "en": "Betelgeuse"
+    }
+   ],
+   "why": {
+    "ar": "إنسيلادوس قمر، والباقي نجم.",
+    "en": "Enceladus is a moon; each of the others is a star."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Enceladus",
+     "ev": [
+      "Enceladus",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Proxima Centauri",
+     "ev": [
+      "Proxima Centauri",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "Sun",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Betelgeuse",
+     "ev": [
+      "Betelgeuse",
+      "star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-010",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش نجم؟",
+    "en": "Which of these is not a star?"
+   },
+   "a": {
+    "ar": "ذات الكرسي",
+    "en": "Cassiopeia"
+   },
+   "x": [
+    {
+     "ar": "ريجل (رجل الجبار)",
+     "en": "Rigel"
+    },
+    {
+     "ar": "النجم القطبي",
+     "en": "Polaris"
+    },
+    {
+     "ar": "الشعرى اليمانية (سيريوس)",
+     "en": "Sirius"
+    }
+   ],
+   "why": {
+    "ar": "ذات الكرسي كوكبة نجوم، والباقي نجم.",
+    "en": "Cassiopeia is a constellation; each of the others is a star."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cassiopeia (constellation)",
+     "ev": [
+      "Cassiopeia",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rigel",
+     "ev": [
+      "Rigel",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Polaris",
+     "ev": [
+      "Polaris",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sirius",
+     "ev": [
+      "Sirius",
+      "star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-011",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش نجم؟",
+    "en": "Which of these is not a star?"
+   },
+   "a": {
+    "ar": "سحابة ماجلان الكبرى",
+    "en": "The Large Magellanic Cloud"
+   },
+   "x": [
+    {
+     "ar": "الشعرى اليمانية (سيريوس)",
+     "en": "Sirius"
+    },
+    {
+     "ar": "الشمس",
+     "en": "The Sun"
+    },
+    {
+     "ar": "منكب الجوزاء",
+     "en": "Betelgeuse"
+    }
+   ],
+   "why": {
+    "ar": "سحابة ماجلان الكبرى مجرة، والباقي نجم.",
+    "en": "The Large Magellanic Cloud is a galaxy; each of the others is a star."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Large Magellanic Cloud",
+     "ev": [
+      "Large Magellanic Cloud",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sirius",
+     "ev": [
+      "Sirius",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "Sun",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Betelgeuse",
+     "ev": [
+      "Betelgeuse",
+      "star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-012",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش نجم؟",
+    "en": "Which of these is not a star?"
+   },
+   "a": {
+    "ar": "أورانوس",
+    "en": "Uranus"
+   },
+   "x": [
+    {
+     "ar": "ريجل (رجل الجبار)",
+     "en": "Rigel"
+    },
+    {
+     "ar": "بروكسيما سنتوري",
+     "en": "Proxima Centauri"
+    },
+    {
+     "ar": "النجم القطبي",
+     "en": "Polaris"
+    }
+   ],
+   "why": {
+    "ar": "أورانوس كوكب، والباقي نجم.",
+    "en": "Uranus is a planet; each of the others is a star."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uranus",
+     "ev": [
+      "Uranus",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rigel",
+     "ev": [
+      "Rigel",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Proxima Centauri",
+     "ev": [
+      "Proxima Centauri",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Polaris",
+     "ev": [
+      "Polaris",
+      "star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-013",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكبة نجوم؟",
+    "en": "Which of these is not a constellation?"
+   },
+   "a": {
+    "ar": "الشمس",
+    "en": "The Sun"
+   },
+   "x": [
+    {
+     "ar": "الدب الأكبر",
+     "en": "Ursa Major"
+    },
+    {
+     "ar": "الثور",
+     "en": "Taurus"
+    },
+    {
+     "ar": "الأسد",
+     "en": "Leo"
+    }
+   ],
+   "why": {
+    "ar": "الشمس نجم، والباقي كوكبة نجوم.",
+    "en": "The Sun is a star; each of the others is a constellation."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sun",
+     "ev": [
+      "Sun",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ursa Major",
+     "ev": [
+      "Ursa Major",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taurus (constellation)",
+     "ev": [
+      "Taurus",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leo (constellation)",
+     "ev": [
+      "Leo",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-014",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكبة نجوم؟",
+    "en": "Which of these is not a constellation?"
+   },
+   "a": {
+    "ar": "درب التبانة",
+    "en": "The Milky Way"
+   },
+   "x": [
+    {
+     "ar": "الجبار (أوريون)",
+     "en": "Orion"
+    },
+    {
+     "ar": "العقرب",
+     "en": "Scorpius"
+    },
+    {
+     "ar": "ذات الكرسي",
+     "en": "Cassiopeia"
+    }
+   ],
+   "why": {
+    "ar": "درب التبانة مجرة، والباقي كوكبة نجوم.",
+    "en": "The Milky Way is a galaxy; each of the others is a constellation."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Milky Way",
+     "ev": [
+      "Milky Way",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Orion (constellation)",
+     "ev": [
+      "Orion",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scorpius",
+     "ev": [
+      "Scorpius",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cassiopeia (constellation)",
+     "ev": [
+      "Cassiopeia",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-015",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكبة نجوم؟",
+    "en": "Which of these is not a constellation?"
+   },
+   "a": {
+    "ar": "آيو",
+    "en": "Io"
+   },
+   "x": [
+    {
+     "ar": "العقرب",
+     "en": "Scorpius"
+    },
+    {
+     "ar": "الثور",
+     "en": "Taurus"
+    },
+    {
+     "ar": "الدب الأكبر",
+     "en": "Ursa Major"
+    }
+   ],
+   "why": {
+    "ar": "آيو قمر، والباقي كوكبة نجوم.",
+    "en": "Io is a moon; each of the others is a constellation."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Io (moon)",
+     "ev": [
+      "Io",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scorpius",
+     "ev": [
+      "Scorpius",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taurus (constellation)",
+     "ev": [
+      "Taurus",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ursa Major",
+     "ev": [
+      "Ursa Major",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-016",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش كوكبة نجوم؟",
+    "en": "Which of these is not a constellation?"
+   },
+   "a": {
+    "ar": "نبتون",
+    "en": "Neptune"
+   },
+   "x": [
+    {
+     "ar": "ذات الكرسي",
+     "en": "Cassiopeia"
+    },
+    {
+     "ar": "الجبار (أوريون)",
+     "en": "Orion"
+    },
+    {
+     "ar": "الأسد",
+     "en": "Leo"
+    }
+   ],
+   "why": {
+    "ar": "نبتون كوكب، والباقي كوكبة نجوم.",
+    "en": "Neptune is a planet; each of the others is a constellation."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "Neptune",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cassiopeia (constellation)",
+     "ev": [
+      "Cassiopeia",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Orion (constellation)",
+     "ev": [
+      "Orion",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leo (constellation)",
+     "ev": [
+      "Leo",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-017",
+   "cat": "w-space",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مجرة؟",
+    "en": "Which of these is not a galaxy?"
+   },
+   "a": {
+    "ar": "المريخ",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "مجرة الدوامة",
+     "en": "The Whirlpool"
+    },
+    {
+     "ar": "السمبريرو",
+     "en": "The Sombrero"
+    },
+    {
+     "ar": "سحابة ماجلان الكبرى",
+     "en": "The Large Magellanic Cloud"
+    }
+   ],
+   "why": {
+    "ar": "المريخ كوكب، والباقي مجرة.",
+    "en": "Mars is a planet; each of the others is a galaxy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mars",
+     "ev": [
+      "Mars",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Whirlpool Galaxy",
+     "ev": [
+      "Whirlpool",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sombrero Galaxy",
+     "ev": [
+      "Sombrero",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Large Magellanic Cloud",
+     "ev": [
+      "Large Magellanic Cloud",
+      "galaxy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-018",
+   "cat": "w-space",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مجرة؟",
+    "en": "Which of these is not a galaxy?"
+   },
+   "a": {
+    "ar": "الدب الأكبر",
+    "en": "Ursa Major"
+   },
+   "x": [
+    {
+     "ar": "مجرة المثلث",
+     "en": "Triangulum"
+    },
+    {
+     "ar": "درب التبانة",
+     "en": "The Milky Way"
+    },
+    {
+     "ar": "أندروميدا",
+     "en": "Andromeda"
+    }
+   ],
+   "why": {
+    "ar": "الدب الأكبر كوكبة نجوم، والباقي مجرة.",
+    "en": "Ursa Major is a constellation; each of the others is a galaxy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ursa Major",
+     "ev": [
+      "Ursa Major",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triangulum Galaxy",
+     "ev": [
+      "Triangulum",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Milky Way",
+     "ev": [
+      "Milky Way",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andromeda Galaxy",
+     "ev": [
+      "Andromeda",
+      "galaxy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-019",
+   "cat": "w-space",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مجرة؟",
+    "en": "Which of these is not a galaxy?"
+   },
+   "a": {
+    "ar": "ريجل (رجل الجبار)",
+    "en": "Rigel"
+   },
+   "x": [
+    {
+     "ar": "مجرة الدوامة",
+     "en": "The Whirlpool"
+    },
+    {
+     "ar": "مجرة المثلث",
+     "en": "Triangulum"
+    },
+    {
+     "ar": "السمبريرو",
+     "en": "The Sombrero"
+    }
+   ],
+   "why": {
+    "ar": "ريجل (رجل الجبار) نجم، والباقي مجرة.",
+    "en": "Rigel is a star; each of the others is a galaxy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rigel",
+     "ev": [
+      "Rigel",
+      "star"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Whirlpool Galaxy",
+     "ev": [
+      "Whirlpool",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triangulum Galaxy",
+     "ev": [
+      "Triangulum",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sombrero Galaxy",
+     "ev": [
+      "Sombrero",
+      "galaxy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-020",
+   "cat": "w-space",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مجرة؟",
+    "en": "Which of these is not a galaxy?"
+   },
+   "a": {
+    "ar": "زحل",
+    "en": "Saturn"
+   },
+   "x": [
+    {
+     "ar": "أندروميدا",
+     "en": "Andromeda"
+    },
+    {
+     "ar": "درب التبانة",
+     "en": "The Milky Way"
+    },
+    {
+     "ar": "سحابة ماجلان الكبرى",
+     "en": "The Large Magellanic Cloud"
+    }
+   ],
+   "why": {
+    "ar": "زحل كوكب، والباقي مجرة.",
+    "en": "Saturn is a planet; each of the others is a galaxy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saturn",
+     "ev": [
+      "Saturn",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andromeda Galaxy",
+     "ev": [
+      "Andromeda",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Milky Way",
+     "ev": [
+      "Milky Way",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Large Magellanic Cloud",
+     "ev": [
+      "Large Magellanic Cloud",
+      "galaxy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-021",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مركبة أو تلسكوب؟",
+    "en": "Which of these is not a spacecraft or telescope?"
+   },
+   "a": {
+    "ar": "أوروبا",
+    "en": "Europa"
+   },
+   "x": [
+    {
+     "ar": "كيوريوسيتي",
+     "en": "Curiosity"
+    },
+    {
+     "ar": "جيمس ويب",
+     "en": "James Webb"
+    },
+    {
+     "ar": "كاسيني",
+     "en": "Cassini"
+    }
+   ],
+   "why": {
+    "ar": "أوروبا قمر، والباقي مركبة أو تلسكوب.",
+    "en": "Europa is a moon; each of the others is a spacecraft or telescope."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Europa (moon)",
+     "ev": [
+      "Europa",
+      "moon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "Curiosity",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Webb Space Telescope",
+     "ev": [
+      "James Webb Space Telescope",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cassini–Huygens",
+     "ev": [
+      "Cassini–Huygens",
+      "spacecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-022",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مركبة أو تلسكوب؟",
+    "en": "Which of these is not a spacecraft or telescope?"
+   },
+   "a": {
+    "ar": "الجبار (أوريون)",
+    "en": "Orion"
+   },
+   "x": [
+    {
+     "ar": "هابل",
+     "en": "Hubble"
+    },
+    {
+     "ar": "فوياجر 1",
+     "en": "Voyager 1"
+    },
+    {
+     "ar": "نيو هورايزونز",
+     "en": "New Horizons"
+    }
+   ],
+   "why": {
+    "ar": "الجبار (أوريون) كوكبة نجوم، والباقي مركبة أو تلسكوب.",
+    "en": "Orion is a constellation; each of the others is a spacecraft or telescope."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orion (constellation)",
+     "ev": [
+      "Orion",
+      "constellation"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hubble Space Telescope",
+     "ev": [
+      "Hubble Space Telescope",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Voyager 1",
+     "ev": [
+      "Voyager 1",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "New Horizons",
+      "spacecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-023",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مركبة أو تلسكوب؟",
+    "en": "Which of these is not a spacecraft or telescope?"
+   },
+   "a": {
+    "ar": "مجرة المثلث",
+    "en": "Triangulum"
+   },
+   "x": [
+    {
+     "ar": "هابل",
+     "en": "Hubble"
+    },
+    {
+     "ar": "كيوريوسيتي",
+     "en": "Curiosity"
+    },
+    {
+     "ar": "كاسيني",
+     "en": "Cassini"
+    }
+   ],
+   "why": {
+    "ar": "مجرة المثلث مجرة، والباقي مركبة أو تلسكوب.",
+    "en": "Triangulum is a galaxy; each of the others is a spacecraft or telescope."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Triangulum Galaxy",
+     "ev": [
+      "Triangulum",
+      "galaxy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hubble Space Telescope",
+     "ev": [
+      "Hubble Space Telescope",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "Curiosity",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cassini–Huygens",
+     "ev": [
+      "Cassini–Huygens",
+      "spacecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-024",
+   "cat": "w-space",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-space",
+   "q": {
+    "ar": "مين فيهم مش مركبة أو تلسكوب؟",
+    "en": "Which of these is not a spacecraft or telescope?"
+   },
+   "a": {
+    "ar": "المشتري",
+    "en": "Jupiter"
+   },
+   "x": [
+    {
+     "ar": "فوياجر 1",
+     "en": "Voyager 1"
+    },
+    {
+     "ar": "نيو هورايزونز",
+     "en": "New Horizons"
+    },
+    {
+     "ar": "جيمس ويب",
+     "en": "James Webb"
+    }
+   ],
+   "why": {
+    "ar": "المشتري كوكب، والباقي مركبة أو تلسكوب.",
+    "en": "Jupiter is a planet; each of the others is a spacecraft or telescope."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jupiter",
+     "ev": [
+      "Jupiter",
+      "planet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Voyager 1",
+     "ev": [
+      "Voyager 1",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "New Horizons",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Webb Space Telescope",
+     "ev": [
+      "James Webb Space Telescope",
+      "spacecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-025",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "set": "space-order",
+   "q": {
+    "ar": "رتب محطات غزو الفضاء دي من الأقدم للأحدث.",
+    "en": "Put these space milestones in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "اكتشاف بلوتو",
+     "en": "Pluto is discovered",
+     "v": "1930"
+    },
+    {
+     "ar": "سبوتنيك، أول قمر صناعي",
+     "en": "Sputnik, the first satellite",
+     "v": "1957"
+    },
+    {
+     "ar": "كيوريوسيتي ينزل على المريخ",
+     "en": "Curiosity lands on Mars",
+     "v": "2012"
+    },
+    {
+     "ar": "إطلاق تلسكوب جيمس ويب",
+     "en": "The James Webb telescope is launched",
+     "v": "2021"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pluto",
+     "ev": [
+      "1930",
+      "pluto",
+      "discoverer",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sputnik 1",
+     "ev": [
+      "1957",
+      "sputnik",
+      "satellite",
+      "space"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "2012",
+      "curiosity",
+      "mars",
+      "rover"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "James Webb Space Telescope",
+     "ev": [
+      "2021",
+      "james",
+      "webb",
+      "telescope"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-026",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "set": "space-order",
+   "q": {
+    "ar": "رتب محطات غزو الفضاء دي من الأقدم للأحدث.",
+    "en": "Put these space milestones in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "الكلبة لايكا في الفضاء",
+     "en": "Laika the dog goes to space",
+     "v": "1957"
+    },
+    {
+     "ar": "إطلاق فوياجر",
+     "en": "The Voyagers are launched",
+     "v": "1977"
+    },
+    {
+     "ar": "أول جزء من محطة الفضاء الدولية",
+     "en": "The first piece of the Space Station",
+     "v": "1998"
+    },
+    {
+     "ar": "أول صورة لثقب أسود",
+     "en": "The first image of a black hole",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Laika",
+     "ev": [
+      "1957",
+      "laika",
+      "dog",
+      "space"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Voyager 1",
+     "ev": [
+      "1977",
+      "voyager",
+      "launched"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "International Space Station",
+     "ev": [
+      "1998",
+      "station",
+      "international",
+      "spacex"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black hole",
+     "ev": [
+      "2019",
+      "black",
+      "image",
+      "hole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-027",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "set": "space-order",
+   "q": {
+    "ar": "رتب محطات غزو الفضاء دي من الأقدم للأحدث.",
+    "en": "Put these space milestones in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول إنسان في الفضاء (جاجارين)",
+     "en": "First human in space (Gagarin)",
+     "v": "1961"
+    },
+    {
+     "ar": "إطلاق تلسكوب هابل",
+     "en": "The Hubble telescope is launched",
+     "v": "1990"
+    },
+    {
+     "ar": "أول سايح فضاء",
+     "en": "The first space tourist",
+     "v": "2001"
+    },
+    {
+     "ar": "مسبار الأمل الإماراتي يوصل المريخ",
+     "en": "The UAE's Hope probe reaches Mars",
+     "v": "2021"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yuri Gagarin",
+     "ev": [
+      "1961",
+      "gagarin",
+      "yuri",
+      "human"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hubble Space Telescope",
+     "ev": [
+      "1990",
+      "hubble",
+      "telescope",
+      "launched"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dennis Tito",
+     "ev": [
+      "2001",
+      "dennis",
+      "tito",
+      "space"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Emirates Mars Mission",
+     "ev": [
+      "2021",
+      "uae",
+      "hope",
+      "mars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-028",
+   "cat": "w-space",
+   "d": 2,
+   "type": "order",
+   "set": "space-order",
+   "q": {
+    "ar": "رتب محطات غزو الفضاء دي من الأقدم للأحدث.",
+    "en": "Put these space milestones in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "اكتشاف نبتون",
+     "en": "Neptune is discovered",
+     "v": "1846"
+    },
+    {
+     "ar": "أول إنسان على القمر",
+     "en": "First people on the Moon",
+     "v": "1969"
+    },
+    {
+     "ar": "بلوتو يبطل يبقى كوكب",
+     "en": "Pluto stops being a planet",
+     "v": "2006"
+    },
+    {
+     "ar": "مسبار نيو هورايزونز يوصل بلوتو",
+     "en": "New Horizons reaches Pluto",
+     "v": "2015"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "1846",
+      "neptune",
+      "discovery"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apollo 11",
+     "ev": [
+      "1969",
+      "moon",
+      "apollo",
+      "put"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pluto",
+     "ev": [
+      "2006",
+      "pluto",
+      "planetary",
+      "spacecraft"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Horizons",
+     "ev": [
+      "2015",
+      "new",
+      "horizons",
+      "pluto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-029",
+   "cat": "w-space",
+   "d": 1,
+   "type": "num",
+   "set": "space-order-num",
+   "q": {
+    "ar": "أول إنسان في الفضاء (جاجارين): كان سنة كام؟",
+    "en": "First human in space (Gagarin): in which year?"
+   },
+   "a": 1961,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yuri Gagarin",
+     "ev": [
+      "1961",
+      "gagarina",
+      "space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-030",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "set": "space-order-num",
+   "q": {
+    "ar": "سبوتنيك، أول قمر صناعي: كان سنة كام؟",
+    "en": "Sputnik, the first satellite: in which year?"
+   },
+   "a": 1957,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sputnik 1",
+     "ev": [
+      "1957",
+      "sputnik",
+      "satellite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-031",
+   "cat": "w-space",
+   "d": 2,
+   "type": "num",
+   "set": "space-order-num",
+   "q": {
+    "ar": "كيوريوسيتي ينزل على المريخ: كان سنة كام؟",
+    "en": "Curiosity lands on Mars: in which year?"
+   },
+   "a": 2012,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Curiosity (rover)",
+     "ev": [
+      "2012",
+      "curiosity",
+      "mars"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-032",
+   "cat": "w-space",
+   "d": 3,
+   "type": "num",
+   "set": "space-order-num",
+   "q": {
+    "ar": "اكتشاف نبتون: كان سنة كام؟",
+    "en": "Neptune is discovered: in which year?"
+   },
+   "a": 1846,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neptune",
+     "ev": [
+      "1846",
+      "neptune",
+      "discovery"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-033",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Leo شكلها على إيه؟",
+    "en": "What does the constellation Leo represent?"
+   },
+   "a": {
+    "ar": "أسد",
+    "en": "A lion"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leo (constellation)",
+     "ev": [
+      "lion",
+      "leo",
+      "constellation",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-034",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Taurus شكلها على إيه؟",
+    "en": "What does the constellation Taurus represent?"
+   },
+   "a": {
+    "ar": "ثور",
+    "en": "A bull"
+   },
+   "x": [
+    {
+     "ar": "رامي سهام",
+     "en": "An archer"
+    },
+    {
+     "ar": "تنين",
+     "en": "A dragon"
+    },
+    {
+     "ar": "صياد",
+     "en": "A hunter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taurus (constellation)",
+     "ev": [
+      "bull",
+      "taurus",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-035",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Cancer شكلها على إيه؟",
+    "en": "What does the constellation Cancer represent?"
+   },
+   "a": {
+    "ar": "سرطان (كابوريا)",
+    "en": "A crab"
+   },
+   "x": [
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "كبش",
+     "en": "A ram"
+    },
+    {
+     "ar": "نسر",
+     "en": "An eagle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cancer (constellation)",
+     "ev": [
+      "crab",
+      "cancer",
+      "constellation",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-036",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Gemini شكلها على إيه؟",
+    "en": "What does the constellation Gemini represent?"
+   },
+   "a": {
+    "ar": "توأم",
+    "en": "Twins"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gemini (constellation)",
+     "ev": [
+      "Twins",
+      "gemini",
+      "constellations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-037",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Libra شكلها على إيه؟",
+    "en": "What does the constellation Libra represent?"
+   },
+   "a": {
+    "ar": "ميزان",
+    "en": "Weighing scales"
+   },
+   "x": [
+    {
+     "ar": "كبش",
+     "en": "A ram"
+    },
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Libra (constellation)",
+     "ev": [
+      "Weighing scales",
+      "libra",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-038",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Pisces شكلها على إيه؟",
+    "en": "What does the constellation Pisces represent?"
+   },
+   "a": {
+    "ar": "سمكتين",
+    "en": "Two fish"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pisces (constellation)",
+     "ev": [
+      "fish",
+      "pisces",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-039",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Aries شكلها على إيه؟",
+    "en": "What does the constellation Aries represent?"
+   },
+   "a": {
+    "ar": "كبش",
+    "en": "A ram"
+   },
+   "x": [
+    {
+     "ar": "رامي سهام",
+     "en": "An archer"
+    },
+    {
+     "ar": "تنين",
+     "en": "A dragon"
+    },
+    {
+     "ar": "صياد",
+     "en": "A hunter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aries (constellation)",
+     "ev": [
+      "A ram",
+      "aries",
+      "constellations",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-040",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Sagittarius شكلها على إيه؟",
+    "en": "What does the constellation Sagittarius represent?"
+   },
+   "a": {
+    "ar": "رامي سهام",
+    "en": "An archer"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sagittarius (constellation)",
+     "ev": [
+      "archer",
+      "sagittarius",
+      "constellations",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-041",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Orion شكلها على إيه؟",
+    "en": "What does the constellation Orion represent?"
+   },
+   "a": {
+    "ar": "صياد",
+    "en": "A hunter"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orion (constellation)",
+     "ev": [
+      "A hunter",
+      "orion",
+      "constellations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-042",
+   "cat": "w-space",
+   "d": 2,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Ursa Major شكلها على إيه؟",
+    "en": "What does the constellation Ursa Major represent?"
+   },
+   "a": {
+    "ar": "دب",
+    "en": "A bear"
+   },
+   "x": [
+    {
+     "ar": "ميزان",
+     "en": "Weighing scales"
+    },
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "نسر",
+     "en": "An eagle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ursa Major",
+     "ev": [
+      "bear",
+      "ursa",
+      "major",
+      "constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-043",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Cygnus شكلها على إيه؟",
+    "en": "What does the constellation Cygnus represent?"
+   },
+   "a": {
+    "ar": "بجعة",
+    "en": "A swan"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    },
+    {
+     "ar": "سرطان (كابوريا)",
+     "en": "A crab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cygnus (constellation)",
+     "ev": [
+      "A swan",
+      "cygnus",
+      "constellation",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-044",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Aquila شكلها على إيه؟",
+    "en": "What does the constellation Aquila represent?"
+   },
+   "a": {
+    "ar": "نسر",
+    "en": "An eagle"
+   },
+   "x": [
+    {
+     "ar": "كبش",
+     "en": "A ram"
+    },
+    {
+     "ar": "رامي سهام",
+     "en": "An archer"
+    },
+    {
+     "ar": "حصان مجنح",
+     "en": "A winged horse"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aquila (constellation)",
+     "ev": [
+      "eagle",
+      "aquila",
+      "constellation",
+      "represents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-045",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Lyra شكلها على إيه؟",
+    "en": "What does the constellation Lyra represent?"
+   },
+   "a": {
+    "ar": "قيثارة",
+    "en": "A lyre"
+   },
+   "x": [
+    {
+     "ar": "نسر",
+     "en": "An eagle"
+    },
+    {
+     "ar": "حصان مجنح",
+     "en": "A winged horse"
+    },
+    {
+     "ar": "توأم",
+     "en": "Twins"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lyra",
+     "ev": [
+      "A lyre",
+      "lyra",
+      "constellations",
+      "represented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-space-4-047",
+   "cat": "w-space",
+   "d": 3,
+   "type": "mc",
+   "set": "constellation-shape",
+   "q": {
+    "ar": "كوكبة Draco شكلها على إيه؟",
+    "en": "What does the constellation Draco represent?"
+   },
+   "a": {
+    "ar": "تنين",
+    "en": "A dragon"
+   },
+   "x": [
+    {
+     "ar": "عقرب",
+     "en": "A scorpion"
+    },
+    {
+     "ar": "دب",
+     "en": "A bear"
+    },
+    {
+     "ar": "ثور",
+     "en": "A bull"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Draco (constellation)",
+     "ev": [
+      "dragon",
+      "draco",
+      "constellation"
+     ]
+    }
+   ]
+  }
+ ]
+}

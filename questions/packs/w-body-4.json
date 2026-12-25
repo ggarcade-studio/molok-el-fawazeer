@@ -1,0 +1,2669 @@
+{
+ "pack": "w-body-4",
+ "questions": [
+  {
+   "id": "w-body-4-001",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضمة؟",
+    "en": "Which of these is not a bone?"
+   },
+   "a": {
+    "ar": "الكورتيزول",
+    "en": "Cortisol"
+   },
+   "x": [
+    {
+     "ar": "العصعص",
+     "en": "The tailbone (coccyx)"
+    },
+    {
+     "ar": "القص",
+     "en": "The sternum"
+    },
+    {
+     "ar": "الترقوة",
+     "en": "The clavicle"
+    }
+   ],
+   "why": {
+    "ar": "الكورتيزول هرمون، والباقي عضمة.",
+    "en": "Cortisol is a hormone; each of the others is a bone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cortisol",
+     "ev": [
+      "Cortisol",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coccyx",
+     "ev": [
+      "Coccyx",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sternum",
+     "ev": [
+      "Sternum",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Clavicle",
+     "ev": [
+      "Clavicle",
+      "bone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-002",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضمة؟",
+    "en": "Which of these is not a bone?"
+   },
+   "a": {
+    "ar": "ضرس العقل",
+    "en": "The wisdom tooth"
+   },
+   "x": [
+    {
+     "ar": "الفخذ (فيمر)",
+     "en": "The femur"
+    },
+    {
+     "ar": "لوح الكتف",
+     "en": "The scapula"
+    },
+    {
+     "ar": "الشظية",
+     "en": "The fibula"
+    }
+   ],
+   "why": {
+    "ar": "ضرس العقل نوع سنان، والباقي عضمة.",
+    "en": "The wisdom tooth is a kind of tooth; each of the others is a bone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wisdom tooth",
+     "ev": [
+      "Wisdom",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Femur",
+     "ev": [
+      "Femur",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scapula",
+     "ev": [
+      "Scapula",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fibula",
+     "ev": [
+      "Fibula",
+      "bone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-003",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضمة؟",
+    "en": "Which of these is not a bone?"
+   },
+   "a": {
+    "ar": "البايسبس",
+    "en": "The biceps"
+   },
+   "x": [
+    {
+     "ar": "الشظية",
+     "en": "The fibula"
+    },
+    {
+     "ar": "لوح الكتف",
+     "en": "The scapula"
+    },
+    {
+     "ar": "الفخذ (فيمر)",
+     "en": "The femur"
+    }
+   ],
+   "why": {
+    "ar": "البايسبس عضلة، والباقي عضمة.",
+    "en": "The biceps is a muscle; each of the others is a bone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Biceps",
+     "ev": [
+      "Biceps",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fibula",
+     "ev": [
+      "Fibula",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Scapula",
+     "ev": [
+      "Scapula",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Femur",
+     "ev": [
+      "Femur",
+      "bone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-004",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضمة؟",
+    "en": "Which of these is not a bone?"
+   },
+   "a": {
+    "ar": "الغدة الصنوبرية",
+    "en": "The pineal"
+   },
+   "x": [
+    {
+     "ar": "العصعص",
+     "en": "The tailbone (coccyx)"
+    },
+    {
+     "ar": "الترقوة",
+     "en": "The clavicle"
+    },
+    {
+     "ar": "القص",
+     "en": "The sternum"
+    }
+   ],
+   "why": {
+    "ar": "الغدة الصنوبرية غدة، والباقي عضمة.",
+    "en": "The pineal is a gland; each of the others is a bone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pineal gland",
+     "ev": [
+      "Pineal",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coccyx",
+     "ev": [
+      "Coccyx",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Clavicle",
+     "ev": [
+      "Clavicle",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sternum",
+     "ev": [
+      "Sternum",
+      "bone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-005",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضلة؟",
+    "en": "Which of these is not a muscle?"
+   },
+   "a": {
+    "ar": "التستوستيرون",
+    "en": "Testosterone"
+   },
+   "x": [
+    {
+     "ar": "الدالية (الكتف)",
+     "en": "The deltoid"
+    },
+    {
+     "ar": "الترايسبس",
+     "en": "The triceps"
+    },
+    {
+     "ar": "الحجاب الحاجز",
+     "en": "The diaphragm"
+    }
+   ],
+   "why": {
+    "ar": "التستوستيرون هرمون، والباقي عضلة.",
+    "en": "Testosterone is a hormone; each of the others is a muscle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Testosterone",
+     "ev": [
+      "Testosterone",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deltoid muscle",
+     "ev": [
+      "Deltoid",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triceps",
+     "ev": [
+      "Triceps",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thoracic diaphragm",
+     "ev": [
+      "Thoracic diaphragm",
+      "muscle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-006",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضلة؟",
+    "en": "Which of these is not a muscle?"
+   },
+   "a": {
+    "ar": "العصعص",
+    "en": "The tailbone (coccyx)"
+   },
+   "x": [
+    {
+     "ar": "البايسبس",
+     "en": "The biceps"
+    },
+    {
+     "ar": "عضلة الصدر الكبيرة",
+     "en": "The pectoralis major"
+    },
+    {
+     "ar": "عضلة المؤخرة الكبرى",
+     "en": "The gluteus maximus"
+    }
+   ],
+   "why": {
+    "ar": "العصعص عضمة، والباقي عضلة.",
+    "en": "The tailbone (coccyx) is a bone; each of the others is a muscle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coccyx",
+     "ev": [
+      "Coccyx",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Biceps",
+     "ev": [
+      "Biceps",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pectoralis major",
+     "ev": [
+      "Pectoralis major",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gluteus maximus",
+     "ev": [
+      "Gluteus maximus",
+      "muscle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-007",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضلة؟",
+    "en": "Which of these is not a muscle?"
+   },
+   "a": {
+    "ar": "الفخذ (فيمر)",
+    "en": "The femur"
+   },
+   "x": [
+    {
+     "ar": "عضلة الصدر الكبيرة",
+     "en": "The pectoralis major"
+    },
+    {
+     "ar": "الترايسبس",
+     "en": "The triceps"
+    },
+    {
+     "ar": "عضلة المؤخرة الكبرى",
+     "en": "The gluteus maximus"
+    }
+   ],
+   "why": {
+    "ar": "الفخذ (فيمر) عضمة، والباقي عضلة.",
+    "en": "The femur is a bone; each of the others is a muscle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Femur",
+     "ev": [
+      "Femur",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pectoralis major",
+     "ev": [
+      "Pectoralis major",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Triceps",
+     "ev": [
+      "Triceps",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gluteus maximus",
+     "ev": [
+      "Gluteus maximus",
+      "muscle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-008",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش عضلة؟",
+    "en": "Which of these is not a muscle?"
+   },
+   "a": {
+    "ar": "الملاريا",
+    "en": "Malaria"
+   },
+   "x": [
+    {
+     "ar": "الدالية (الكتف)",
+     "en": "The deltoid"
+    },
+    {
+     "ar": "البايسبس",
+     "en": "The biceps"
+    },
+    {
+     "ar": "الحجاب الحاجز",
+     "en": "The diaphragm"
+    }
+   ],
+   "why": {
+    "ar": "الملاريا مرض، والباقي عضلة.",
+    "en": "Malaria is a disease; each of the others is a muscle."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Malaria",
+     "ev": [
+      "Malaria",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deltoid muscle",
+     "ev": [
+      "Deltoid",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Biceps",
+     "ev": [
+      "Biceps",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thoracic diaphragm",
+     "ev": [
+      "Thoracic diaphragm",
+      "muscle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-009",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش هرمون؟",
+    "en": "Which of these is not a hormone?"
+   },
+   "a": {
+    "ar": "لوح الكتف",
+    "en": "The scapula"
+   },
+   "x": [
+    {
+     "ar": "الإستروجين",
+     "en": "Estrogen"
+    },
+    {
+     "ar": "التستوستيرون",
+     "en": "Testosterone"
+    },
+    {
+     "ar": "الأدرينالين",
+     "en": "Adrenaline"
+    }
+   ],
+   "why": {
+    "ar": "لوح الكتف عضمة، والباقي هرمون.",
+    "en": "The scapula is a bone; each of the others is a hormone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scapula",
+     "ev": [
+      "Scapula",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Estrogen",
+     "ev": [
+      "Estrogen",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Testosterone",
+     "ev": [
+      "Testosterone",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adrenaline",
+     "ev": [
+      "Adrenaline",
+      "hormone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-010",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش هرمون؟",
+    "en": "Which of these is not a hormone?"
+   },
+   "a": {
+    "ar": "القاطع",
+    "en": "The incisor"
+   },
+   "x": [
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin"
+    },
+    {
+     "ar": "الميلاتونين",
+     "en": "Melatonin"
+    },
+    {
+     "ar": "الكورتيزول",
+     "en": "Cortisol"
+    }
+   ],
+   "why": {
+    "ar": "القاطع نوع سنان، والباقي هرمون.",
+    "en": "The incisor is a kind of tooth; each of the others is a hormone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Incisor",
+     "ev": [
+      "Incisor",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "Insulin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Melatonin",
+     "ev": [
+      "Melatonin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cortisol",
+     "ev": [
+      "Cortisol",
+      "hormone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-011",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش هرمون؟",
+    "en": "Which of these is not a hormone?"
+   },
+   "a": {
+    "ar": "الدالية (الكتف)",
+    "en": "The deltoid"
+   },
+   "x": [
+    {
+     "ar": "الميلاتونين",
+     "en": "Melatonin"
+    },
+    {
+     "ar": "الأدرينالين",
+     "en": "Adrenaline"
+    },
+    {
+     "ar": "التستوستيرون",
+     "en": "Testosterone"
+    }
+   ],
+   "why": {
+    "ar": "الدالية (الكتف) عضلة، والباقي هرمون.",
+    "en": "The deltoid is a muscle; each of the others is a hormone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Deltoid muscle",
+     "ev": [
+      "Deltoid",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Melatonin",
+     "ev": [
+      "Melatonin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adrenaline",
+     "ev": [
+      "Adrenaline",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Testosterone",
+     "ev": [
+      "Testosterone",
+      "hormone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-012",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش هرمون؟",
+    "en": "Which of these is not a hormone?"
+   },
+   "a": {
+    "ar": "الحصبة",
+    "en": "Measles"
+   },
+   "x": [
+    {
+     "ar": "الكورتيزول",
+     "en": "Cortisol"
+    },
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin"
+    },
+    {
+     "ar": "الإستروجين",
+     "en": "Estrogen"
+    }
+   ],
+   "why": {
+    "ar": "الحصبة مرض، والباقي هرمون.",
+    "en": "Measles is a disease; each of the others is a hormone."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Measles",
+     "ev": [
+      "Measles",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cortisol",
+     "ev": [
+      "Cortisol",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "Insulin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Estrogen",
+     "ev": [
+      "Estrogen",
+      "hormone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-013",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش غدة؟",
+    "en": "Which of these is not a gland?"
+   },
+   "a": {
+    "ar": "السل",
+    "en": "Tuberculosis"
+   },
+   "x": [
+    {
+     "ar": "الغدة الصنوبرية",
+     "en": "The pineal"
+    },
+    {
+     "ar": "الغدة الجار درقية",
+     "en": "The parathyroid"
+    },
+    {
+     "ar": "الغدة النخامية",
+     "en": "The pituitary"
+    }
+   ],
+   "why": {
+    "ar": "السل مرض، والباقي غدة.",
+    "en": "Tuberculosis is a disease; each of the others is a gland."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tuberculosis",
+     "ev": [
+      "Tuberculosis",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pineal gland",
+     "ev": [
+      "Pineal",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Parathyroid gland",
+     "ev": [
+      "Parathyroid",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pituitary gland",
+     "ev": [
+      "Pituitary",
+      "gland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-014",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش غدة؟",
+    "en": "Which of these is not a gland?"
+   },
+   "a": {
+    "ar": "الضرس",
+    "en": "The molar"
+   },
+   "x": [
+    {
+     "ar": "الغدة الدرقية",
+     "en": "The thyroid"
+    },
+    {
+     "ar": "الغدد اللعابية",
+     "en": "The salivary glands"
+    },
+    {
+     "ar": "الغدة الكظرية",
+     "en": "The adrenal"
+    }
+   ],
+   "why": {
+    "ar": "الضرس نوع سنان، والباقي غدة.",
+    "en": "The molar is a kind of tooth; each of the others is a gland."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Molar (tooth)",
+     "ev": [
+      "Molar",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thyroid",
+     "ev": [
+      "Thyroid",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salivary gland",
+     "ev": [
+      "Salivary",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adrenal gland",
+     "ev": [
+      "Adrenal",
+      "gland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-015",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش غدة؟",
+    "en": "Which of these is not a gland?"
+   },
+   "a": {
+    "ar": "الأدرينالين",
+    "en": "Adrenaline"
+   },
+   "x": [
+    {
+     "ar": "الغدة الصنوبرية",
+     "en": "The pineal"
+    },
+    {
+     "ar": "الغدة النخامية",
+     "en": "The pituitary"
+    },
+    {
+     "ar": "الغدة الجار درقية",
+     "en": "The parathyroid"
+    }
+   ],
+   "why": {
+    "ar": "الأدرينالين هرمون، والباقي غدة.",
+    "en": "Adrenaline is a hormone; each of the others is a gland."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adrenaline",
+     "ev": [
+      "Adrenaline",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pineal gland",
+     "ev": [
+      "Pineal",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pituitary gland",
+     "ev": [
+      "Pituitary",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Parathyroid gland",
+     "ev": [
+      "Parathyroid",
+      "gland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-016",
+   "cat": "w-body",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش غدة؟",
+    "en": "Which of these is not a gland?"
+   },
+   "a": {
+    "ar": "الناب",
+    "en": "The canine"
+   },
+   "x": [
+    {
+     "ar": "الغدد اللعابية",
+     "en": "The salivary glands"
+    },
+    {
+     "ar": "الغدة الدرقية",
+     "en": "The thyroid"
+    },
+    {
+     "ar": "الغدة الكظرية",
+     "en": "The adrenal"
+    }
+   ],
+   "why": {
+    "ar": "الناب نوع سنان، والباقي غدة.",
+    "en": "The canine is a kind of tooth; each of the others is a gland."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Canine tooth",
+     "ev": [
+      "Canine",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salivary gland",
+     "ev": [
+      "Salivary",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thyroid",
+     "ev": [
+      "Thyroid",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adrenal gland",
+     "ev": [
+      "Adrenal",
+      "gland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-017",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش نوع سنان؟",
+    "en": "Which of these is not a kind of tooth?"
+   },
+   "a": {
+    "ar": "الغدة الجار درقية",
+    "en": "The parathyroid"
+   },
+   "x": [
+    {
+     "ar": "ضرس العقل",
+     "en": "The wisdom tooth"
+    },
+    {
+     "ar": "القاطع",
+     "en": "The incisor"
+    },
+    {
+     "ar": "الضرس",
+     "en": "The molar"
+    }
+   ],
+   "why": {
+    "ar": "الغدة الجار درقية غدة، والباقي نوع سنان.",
+    "en": "The parathyroid is a gland; each of the others is a kind of tooth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parathyroid gland",
+     "ev": [
+      "Parathyroid",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wisdom tooth",
+     "ev": [
+      "Wisdom",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Incisor",
+     "ev": [
+      "Incisor",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Molar (tooth)",
+     "ev": [
+      "Molar",
+      "tooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-018",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش نوع سنان؟",
+    "en": "Which of these is not a kind of tooth?"
+   },
+   "a": {
+    "ar": "الشظية",
+    "en": "The fibula"
+   },
+   "x": [
+    {
+     "ar": "السنان اللبنية",
+     "en": "The milk tooth"
+    },
+    {
+     "ar": "الضاحك",
+     "en": "The premolar"
+    },
+    {
+     "ar": "الناب",
+     "en": "The canine"
+    }
+   ],
+   "why": {
+    "ar": "الشظية عضمة، والباقي نوع سنان.",
+    "en": "The fibula is a bone; each of the others is a kind of tooth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fibula",
+     "ev": [
+      "Fibula",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deciduous teeth",
+     "ev": [
+      "Deciduous teeth",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Premolar",
+     "ev": [
+      "Premolar",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Canine tooth",
+     "ev": [
+      "Canine",
+      "tooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-019",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش نوع سنان؟",
+    "en": "Which of these is not a kind of tooth?"
+   },
+   "a": {
+    "ar": "عضلة الصدر الكبيرة",
+    "en": "The pectoralis major"
+   },
+   "x": [
+    {
+     "ar": "ضرس العقل",
+     "en": "The wisdom tooth"
+    },
+    {
+     "ar": "الناب",
+     "en": "The canine"
+    },
+    {
+     "ar": "القاطع",
+     "en": "The incisor"
+    }
+   ],
+   "why": {
+    "ar": "عضلة الصدر الكبيرة عضلة، والباقي نوع سنان.",
+    "en": "The pectoralis major is a muscle; each of the others is a kind of tooth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pectoralis major",
+     "ev": [
+      "Pectoralis major",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wisdom tooth",
+     "ev": [
+      "Wisdom",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Canine tooth",
+     "ev": [
+      "Canine",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Incisor",
+     "ev": [
+      "Incisor",
+      "tooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-020",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش نوع سنان؟",
+    "en": "Which of these is not a kind of tooth?"
+   },
+   "a": {
+    "ar": "الأنسولين",
+    "en": "Insulin"
+   },
+   "x": [
+    {
+     "ar": "السنان اللبنية",
+     "en": "The milk tooth"
+    },
+    {
+     "ar": "الضاحك",
+     "en": "The premolar"
+    },
+    {
+     "ar": "الضرس",
+     "en": "The molar"
+    }
+   ],
+   "why": {
+    "ar": "الأنسولين هرمون، والباقي نوع سنان.",
+    "en": "Insulin is a hormone; each of the others is a kind of tooth."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "Insulin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deciduous teeth",
+     "ev": [
+      "Deciduous teeth",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Premolar",
+     "ev": [
+      "Premolar",
+      "tooth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Molar (tooth)",
+     "ev": [
+      "Molar",
+      "tooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-021",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش مرض؟",
+    "en": "Which of these is not a disease?"
+   },
+   "a": {
+    "ar": "الحجاب الحاجز",
+    "en": "The diaphragm"
+   },
+   "x": [
+    {
+     "ar": "الجديري المائي",
+     "en": "Chickenpox"
+    },
+    {
+     "ar": "الحصبة",
+     "en": "Measles"
+    },
+    {
+     "ar": "السل",
+     "en": "Tuberculosis"
+    }
+   ],
+   "why": {
+    "ar": "الحجاب الحاجز عضلة، والباقي مرض.",
+    "en": "The diaphragm is a muscle; each of the others is a disease."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thoracic diaphragm",
+     "ev": [
+      "Thoracic diaphragm",
+      "muscle"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chickenpox",
+     "ev": [
+      "Chickenpox",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Measles",
+     "ev": [
+      "Measles",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tuberculosis",
+     "ev": [
+      "Tuberculosis",
+      "disease"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-022",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش مرض؟",
+    "en": "Which of these is not a disease?"
+   },
+   "a": {
+    "ar": "الغدد اللعابية",
+    "en": "The salivary glands"
+   },
+   "x": [
+    {
+     "ar": "الملاريا",
+     "en": "Malaria"
+    },
+    {
+     "ar": "التيفود",
+     "en": "Typhoid"
+    },
+    {
+     "ar": "الكوليرا",
+     "en": "Cholera"
+    }
+   ],
+   "why": {
+    "ar": "الغدد اللعابية غدة، والباقي مرض.",
+    "en": "The salivary glands is a gland; each of the others is a disease."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salivary gland",
+     "ev": [
+      "Salivary",
+      "gland"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Malaria",
+     "ev": [
+      "Malaria",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Typhoid fever",
+     "ev": [
+      "Typhoid fever",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cholera",
+     "ev": [
+      "Cholera",
+      "disease"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-023",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش مرض؟",
+    "en": "Which of these is not a disease?"
+   },
+   "a": {
+    "ar": "الميلاتونين",
+    "en": "Melatonin"
+   },
+   "x": [
+    {
+     "ar": "السل",
+     "en": "Tuberculosis"
+    },
+    {
+     "ar": "التيفود",
+     "en": "Typhoid"
+    },
+    {
+     "ar": "الحصبة",
+     "en": "Measles"
+    }
+   ],
+   "why": {
+    "ar": "الميلاتونين هرمون، والباقي مرض.",
+    "en": "Melatonin is a hormone; each of the others is a disease."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Melatonin",
+     "ev": [
+      "Melatonin",
+      "hormone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tuberculosis",
+     "ev": [
+      "Tuberculosis",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Typhoid fever",
+     "ev": [
+      "Typhoid fever",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Measles",
+     "ev": [
+      "Measles",
+      "disease"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-024",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-body",
+   "q": {
+    "ar": "مين فيهم مش مرض؟",
+    "en": "Which of these is not a disease?"
+   },
+   "a": {
+    "ar": "الترقوة",
+    "en": "The clavicle"
+   },
+   "x": [
+    {
+     "ar": "الملاريا",
+     "en": "Malaria"
+    },
+    {
+     "ar": "الجديري المائي",
+     "en": "Chickenpox"
+    },
+    {
+     "ar": "الكوليرا",
+     "en": "Cholera"
+    }
+   ],
+   "why": {
+    "ar": "الترقوة عضمة، والباقي مرض.",
+    "en": "The clavicle is a bone; each of the others is a disease."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Clavicle",
+     "ev": [
+      "Clavicle",
+      "bone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Malaria",
+     "ev": [
+      "Malaria",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chickenpox",
+     "ev": [
+      "Chickenpox",
+      "disease"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cholera",
+     "ev": [
+      "Cholera",
+      "disease"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-025",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـCardiologist بنروحله عشان إيه؟",
+    "en": "What does a cardiologist look after?"
+   },
+   "a": {
+    "ar": "القلب",
+    "en": "The heart"
+   },
+   "x": [
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    },
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    },
+    {
+     "ar": "العين",
+     "en": "The eyes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cardiology",
+     "ev": [
+      "The heart",
+      "cardiology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-026",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـDermatologist بنروحله عشان إيه؟",
+    "en": "What does a dermatologist look after?"
+   },
+   "a": {
+    "ar": "الجلد",
+    "en": "The skin"
+   },
+   "x": [
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    },
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    },
+    {
+     "ar": "الكلى",
+     "en": "The kidneys"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dermatology",
+     "ev": [
+      "skin",
+      "dermatology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-027",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـPaediatrician بنروحله عشان إيه؟",
+    "en": "What does a paediatrician look after?"
+   },
+   "a": {
+    "ar": "الأطفال",
+    "en": "Children"
+   },
+   "x": [
+    {
+     "ar": "الدم",
+     "en": "The blood"
+    },
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    },
+    {
+     "ar": "القلب",
+     "en": "The heart"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pediatrics",
+     "ev": [
+      "Children",
+      "paediatrician"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-028",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـOphthalmologist بنروحله عشان إيه؟",
+    "en": "What does an ophthalmologist look after?"
+   },
+   "a": {
+    "ar": "العين",
+    "en": "The eyes"
+   },
+   "x": [
+    {
+     "ar": "الحساسية والمناعة",
+     "en": "Allergies"
+    },
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    },
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ophthalmology",
+     "ev": [
+      "The eyes",
+      "ophthalmologists"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-029",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـNeurologist بنروحله عشان إيه؟",
+    "en": "What does a neurologist look after?"
+   },
+   "a": {
+    "ar": "المخ والأعصاب",
+    "en": "The brain and nerves"
+   },
+   "x": [
+    {
+     "ar": "الهرمونات والغدد",
+     "en": "Hormones and glands"
+    },
+    {
+     "ar": "العين",
+     "en": "The eyes"
+    },
+    {
+     "ar": "كبار السن",
+     "en": "Older people"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neurology",
+     "ev": [
+      "brain",
+      "neurological"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-030",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـOrthopaedist بنروحله عشان إيه؟",
+    "en": "What does an orthopaedist look after?"
+   },
+   "a": {
+    "ar": "العضم والمفاصل",
+    "en": "Bones and joints"
+   },
+   "x": [
+    {
+     "ar": "المعدة والأمعاء",
+     "en": "The stomach and gut"
+    },
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    },
+    {
+     "ar": "الكلى",
+     "en": "The kidneys"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orthopedic surgery",
+     "ev": [
+      "bone",
+      "orthopedic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-031",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـOncologist بنروحله عشان إيه؟",
+    "en": "What does an oncologist look after?"
+   },
+   "a": {
+    "ar": "الأورام",
+    "en": "Cancer"
+   },
+   "x": [
+    {
+     "ar": "الدم",
+     "en": "The blood"
+    },
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    },
+    {
+     "ar": "الأطفال",
+     "en": "Children"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oncology",
+     "ev": [
+      "Cancer",
+      "oncology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-032",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـOrthodontist بنروحله عشان إيه؟",
+    "en": "What does an orthodontist look after?"
+   },
+   "a": {
+    "ar": "تقويم السنان",
+    "en": "Straightening teeth"
+   },
+   "x": [
+    {
+     "ar": "المعدة والأمعاء",
+     "en": "The stomach and gut"
+    },
+    {
+     "ar": "الدم",
+     "en": "The blood"
+    },
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orthodontics",
+     "ev": [
+      "Straightening teeth",
+      "orthodontics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-033",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـGastroenterologist بنروحله عشان إيه؟",
+    "en": "What does a gastroenterologist look after?"
+   },
+   "a": {
+    "ar": "المعدة والأمعاء",
+    "en": "The stomach and gut"
+   },
+   "x": [
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    },
+    {
+     "ar": "الحساسية والمناعة",
+     "en": "Allergies"
+    },
+    {
+     "ar": "العين",
+     "en": "The eyes"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gastroenterology",
+     "ev": [
+      "stomach",
+      "gastrointestinal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-034",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـNephrologist بنروحله عشان إيه؟",
+    "en": "What does a nephrologist look after?"
+   },
+   "a": {
+    "ar": "الكلى",
+    "en": "The kidneys"
+   },
+   "x": [
+    {
+     "ar": "الهرمونات والغدد",
+     "en": "Hormones and glands"
+    },
+    {
+     "ar": "العين",
+     "en": "The eyes"
+    },
+    {
+     "ar": "كبار السن",
+     "en": "Older people"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nephrology",
+     "ev": [
+      "The kidneys",
+      "nephrologist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-035",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـHaematologist بنروحله عشان إيه؟",
+    "en": "What does a haematologist look after?"
+   },
+   "a": {
+    "ar": "الدم",
+    "en": "The blood"
+   },
+   "x": [
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    },
+    {
+     "ar": "الأطفال",
+     "en": "Children"
+    },
+    {
+     "ar": "القلب",
+     "en": "The heart"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hematology",
+     "ev": [
+      "blood",
+      "haematology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-036",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـPodiatrist بنروحله عشان إيه؟",
+    "en": "What does a podiatrist look after?"
+   },
+   "a": {
+    "ar": "القدم",
+    "en": "The feet"
+   },
+   "x": [
+    {
+     "ar": "الدم",
+     "en": "The blood"
+    },
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    },
+    {
+     "ar": "الأطفال",
+     "en": "Children"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Podiatry",
+     "ev": [
+      "feet",
+      "podiatric"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-037",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـAudiologist بنروحله عشان إيه؟",
+    "en": "What does an audiologist look after?"
+   },
+   "a": {
+    "ar": "الودان والسمع",
+    "en": "Hearing"
+   },
+   "x": [
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    },
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    },
+    {
+     "ar": "الكلى",
+     "en": "The kidneys"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Audiology",
+     "ev": [
+      "Hearing",
+      "audiological"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-038",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـPulmonologist بنروحله عشان إيه؟",
+    "en": "What does a pulmonologist look after?"
+   },
+   "a": {
+    "ar": "الرئة والتنفس",
+    "en": "The lungs"
+   },
+   "x": [
+    {
+     "ar": "الكلى",
+     "en": "The kidneys"
+    },
+    {
+     "ar": "الحساسية والمناعة",
+     "en": "Allergies"
+    },
+    {
+     "ar": "العضم والمفاصل",
+     "en": "Bones and joints"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pulmonology",
+     "ev": [
+      "The lungs",
+      "pulmonary"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-039",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـEndocrinologist بنروحله عشان إيه؟",
+    "en": "What does an endocrinologist look after?"
+   },
+   "a": {
+    "ar": "الهرمونات والغدد",
+    "en": "Hormones and glands"
+   },
+   "x": [
+    {
+     "ar": "الأورام",
+     "en": "Cancer"
+    },
+    {
+     "ar": "الكلى",
+     "en": "The kidneys"
+    },
+    {
+     "ar": "المعدة والأمعاء",
+     "en": "The stomach and gut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Endocrinology",
+     "ev": [
+      "hormones",
+      "endocrinology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-040",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـGeriatrician بنروحله عشان إيه؟",
+    "en": "What does a geriatrician look after?"
+   },
+   "a": {
+    "ar": "كبار السن",
+    "en": "Older people"
+   },
+   "x": [
+    {
+     "ar": "الدم",
+     "en": "The blood"
+    },
+    {
+     "ar": "المخ والأعصاب",
+     "en": "The brain and nerves"
+    },
+    {
+     "ar": "الأطفال",
+     "en": "Children"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Geriatrics",
+     "ev": [
+      "Older people",
+      "geriatrician"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-041",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "doctor-for",
+   "q": {
+    "ar": "دكتور الـHepatologist بنروحله عشان إيه؟",
+    "en": "What does a hepatologist look after?"
+   },
+   "a": {
+    "ar": "الكبد",
+    "en": "The liver"
+   },
+   "x": [
+    {
+     "ar": "العين",
+     "en": "The eyes"
+    },
+    {
+     "ar": "كبار السن",
+     "en": "Older people"
+    },
+    {
+     "ar": "تقويم السنان",
+     "en": "Straightening teeth"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hepatology",
+     "ev": [
+      "liver",
+      "hepatology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-042",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص فيتامين C ممكن يسبب إيه؟",
+    "en": "A lack of vitamin C can cause what?"
+   },
+   "a": {
+    "ar": "الإسقربوط (نزيف اللثة)",
+    "en": "Scurvy"
+   },
+   "x": [
+    {
+     "ar": "الأنيميا",
+     "en": "Anaemia"
+    },
+    {
+     "ar": "تضخم الغدة الدرقية",
+     "en": "Goitre (goiter)"
+    },
+    {
+     "ar": "الكساح (لين العضم)",
+     "en": "Rickets"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin C",
+     "ev": [
+      "Scurvy",
+      "lack",
+      "vitamin",
+      "canada"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-043",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص فيتامين D ممكن يسبب إيه؟",
+    "en": "A lack of vitamin D can cause what?"
+   },
+   "a": {
+    "ar": "الكساح (لين العضم)",
+    "en": "Rickets"
+   },
+   "x": [
+    {
+     "ar": "الأنيميا",
+     "en": "Anaemia"
+    },
+    {
+     "ar": "تضخم الغدة الدرقية",
+     "en": "Goitre (goiter)"
+    },
+    {
+     "ar": "الإسقربوط (نزيف اللثة)",
+     "en": "Scurvy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin D",
+     "ev": [
+      "Rickets",
+      "vitamin",
+      "can",
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-044",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص فيتامين A ممكن يسبب إيه؟",
+    "en": "A lack of vitamin A can cause what?"
+   },
+   "a": {
+    "ar": "العشى الليلي",
+    "en": "Night blindness"
+   },
+   "x": [
+    {
+     "ar": "الكساح (لين العضم)",
+     "en": "Rickets"
+    },
+    {
+     "ar": "الأنيميا",
+     "en": "Anaemia"
+    },
+    {
+     "ar": "تضخم الغدة الدرقية",
+     "en": "Goitre (goiter)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin A",
+     "ev": [
+      "Night blindness",
+      "vitamin",
+      "can"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-045",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص الحديد ممكن يسبب إيه؟",
+    "en": "A lack of iron can cause what?"
+   },
+   "a": {
+    "ar": "الأنيميا",
+    "en": "Anaemia"
+   },
+   "x": [
+    {
+     "ar": "البري بري",
+     "en": "Beriberi"
+    },
+    {
+     "ar": "الكساح (لين العضم)",
+     "en": "Rickets"
+    },
+    {
+     "ar": "النزيف وضعف تجلط الدم",
+     "en": "Bleeding"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron deficiency",
+     "ev": [
+      "Anaemia",
+      "iron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-046",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص اليود ممكن يسبب إيه؟",
+    "en": "A lack of iodine can cause what?"
+   },
+   "a": {
+    "ar": "تضخم الغدة الدرقية",
+    "en": "Goitre (goiter)"
+   },
+   "x": [
+    {
+     "ar": "النزيف وضعف تجلط الدم",
+     "en": "Bleeding"
+    },
+    {
+     "ar": "العشى الليلي",
+     "en": "Night blindness"
+    },
+    {
+     "ar": "البري بري",
+     "en": "Beriberi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iodine deficiency",
+     "ev": [
+      "goiter",
+      "iodine",
+      "causes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-047",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص فيتامين B1 ممكن يسبب إيه؟",
+    "en": "A lack of vitamin B1 can cause what?"
+   },
+   "a": {
+    "ar": "البري بري",
+    "en": "Beriberi"
+   },
+   "x": [
+    {
+     "ar": "الأنيميا",
+     "en": "Anaemia"
+    },
+    {
+     "ar": "تضخم الغدة الدرقية",
+     "en": "Goitre (goiter)"
+    },
+    {
+     "ar": "الإسقربوط (نزيف اللثة)",
+     "en": "Scurvy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thiamine",
+     "ev": [
+      "Beriberi",
+      "vitamin",
+      "can",
+      "caused"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-048",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "set": "vitamin-lack",
+   "q": {
+    "ar": "نقص فيتامين K ممكن يسبب إيه؟",
+    "en": "A lack of vitamin K can cause what?"
+   },
+   "a": {
+    "ar": "النزيف وضعف تجلط الدم",
+    "en": "Bleeding"
+   },
+   "x": [
+    {
+     "ar": "الكساح (لين العضم)",
+     "en": "Rickets"
+    },
+    {
+     "ar": "البري بري",
+     "en": "Beriberi"
+    },
+    {
+     "ar": "الأنيميا",
+     "en": "Anaemia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vitamin K",
+     "ev": [
+      "Bleeding",
+      "vitamin",
+      "cannot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-049",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "القلب بيبدأ يدق قبل ما البيبي يتولد بشهور.",
+    "en": "A baby's heart starts beating months before birth."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heart",
+     "ev": [
+      "Heart",
+      "starts",
+      "beating",
+      "embryo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-051",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "مفيش اتنين معروف إن عندهم نفس بصمة الصباع.",
+    "en": "No two people are known to have the same fingerprints."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fingerprint",
+     "ev": [
+      "Fingerprint",
+      "unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-052",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الكبد يقدر يكبر تاني لو اتشال منه حتة.",
+    "en": "The liver can grow back after part of it is removed."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Liver",
+     "ev": [
+      "Liver",
+      "can",
+      "growth",
+      "removed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-054",
+   "cat": "w-body",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "المعدة بتحمي نفسها من الحمض بتاعها بطبقة مخاط.",
+    "en": "The stomach protects itself from its own acid with a layer of mucus."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stomach",
+     "ev": [
+      "Stomach",
+      "protective",
+      "acidic",
+      "layer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-4-055",
+   "cat": "w-body",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "فيه ناس عندها ضلع زيادة عند الرقبة.",
+    "en": "Some people are born with an extra rib near the neck."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cervical rib",
+     "ev": [
+      "Cervical rib",
+      "neck"
+     ]
+    }
+   ]
+  }
+ ]
+}

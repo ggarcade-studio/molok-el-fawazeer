@@ -55,7 +55,7 @@ All share these fields: `id` (`<pack name>-<number>`, for example `a-film-1-014`
 | `who` | "Who am I?", clues appear one at a time for fewer points | `clues` (four, hardest first, in the first person), `a`, `x` |
 | `fill` | Complete the proverb, title or line | `q` with the gap written `___`, `a`, `x` |
 | `emoji` | Work out a title from emoji | `emoji`, `q`, `a`, `x` |
-| `pic` | Name what is in a photo or flag | Built from Wikidata, not written by hand: `npm run questions:pictures` (faces, cities, landmarks, dishes, flags) and `npm run questions:photos` (animals, paintings, instruments, cars, sports and more, from the list in `scripts/data/photos.txt`). The `w-flags` category holds only these |
+| `pic` | Name what is in a photo or flag | Built from Wikidata, not written by hand: `npm run questions:pictures` (faces, cities, landmarks, dishes, flags) and `npm run questions:photos` (people, animals, paintings, places, food, cars, logos, countries on a map and more, from the list in `scripts/data/photos.txt`; look at every new photo, and put the title of a bad one in `photos-no.txt`). The `w-flags` category holds only these |
 
 Notes on each:
 
@@ -106,9 +106,19 @@ s: Cheetah | fastest land animal
 q: رتب الكواكب من الأصغر للأكبر | Put these planets in order, smallest first
 i: عطارد | Mercury | 4,879 km | Mercury (planet)
 ...three more i: lines
+
+== asks
+1 | أنهي حيوان أسرع على الأرض؟ | Which land animal is the fastest? | الفهد الصياد / Cheetah | الأسد / Lion ; الغزال / Gazelle ; الحصان / Horse | Cheetah | fastest, speed
+
+== odds
+k: odd-animal
+g: bird | من الطيور | a bird | bird
+g: fish | من الأسماك | a fish | fish
+bird | البطريق | The penguin | Penguin
+fish | السلمون | Salmon
 ```
 
-Every text is `Arabic | English`; the number after the type is the difficulty; `s:` names the article (`ar:عادل إمام` for the Arabic one) and, after it, words the article itself uses. The top of the script lists the lines every type takes, and the `table` block, which makes many questions of one shape from one line each.
+Every text is `Arabic | English`; the number after the type is the difficulty; `s:` names the article (`ar:عادل إمام` for the Arabic one) and, after it, words the article itself uses. The top of the script lists the lines every type takes, and the blocks that make a question from one line each: `asks`, `fills`, `tfs`, `nums` and `emojis` for questions written by hand, and `table`, `ranks` ("put these in order") and `odds` ("which of these is not…") for lists of facts. A row of a list whose fact the library already asks about, in any words, is left out by itself. `--brief` prints only what needs a look.
 
 ```bash
 node scripts/draft-pack.mjs drafts/w-animals-1.txt     # the file name starts with the category
