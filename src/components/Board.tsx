@@ -13,7 +13,7 @@ import { CategoryTag, Clock } from "./Parts";
 import { useLang } from "./Providers";
 
 /** The rubber stamp that lands on the card at the reveal. */
-export type Stamp = "right" | "wrong" | "none" | "closest" | "far" | "almost";
+export type Stamp = "right" | "wrong" | "none" | "closest" | "far" | "almost" | "fooled";
 
 interface BoardProps {
   q: PublicQuestion;
@@ -28,6 +28,8 @@ interface BoardProps {
   big?: boolean;
   /** A buzzer question appearing a word at a time, on this device's clock. */
   reading?: { from: number; until: number } | null;
+  /** The answers under the card already show the real one in this phone's language (a bluff question), so the card does not say it again. */
+  answerBelow?: boolean;
 }
 
 /** How far a question is through appearing, from 0 to 1, refreshed while it appears. */
@@ -117,7 +119,7 @@ function Photo({ q, clock, clear }: { q: PublicQuestion; clock: BoardProps["cloc
   );
 }
 
-export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps) {
+export function Board({ q, sol, clock, stamp, banner, big, reading, answerBelow }: BoardProps) {
   const { lang, t, ql, sayQ, qattrs } = useLang();
   const text = sayQ(q.text);
   const size = text.length > 105 ? "qtext-small" : text.length > 60 ? "qtext-long" : "";
@@ -129,7 +131,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
   const slots = wordsIn(readText.replace(/___/g, " ")) + (q.emoji || q.big ? 1 : 0);
   const shown = progress >= 1 ? Infinity : Math.min(slots, 1 + Math.floor(progress * slots));
   const lastOn = shown > slots - 1;
-  const stampText = { right: t.right, wrong: t.wrong, none: t.timeUp, closest: t.closest, far: t.notClosest, almost: t.almost };
+  const stampText = { right: t.right, wrong: t.wrong, none: t.timeUp, closest: t.closest, far: t.notClosest, almost: t.almost, fooled: t.fooled };
 
   let body: React.ReactNode;
   if (q.type === "say") {
@@ -181,7 +183,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
     );
   } else {
     // "Complete the …": the gap fills in with the answer at the reveal.
-    const parts = q.type === "fill" ? text.split("___") : [text];
+    const parts = q.type === "fill" || q.type === "bluff" ? text.split("___") : [text];
     const firsts = parts.map((_, i) => wordsIn(parts.slice(0, i).join(" ")));
     body = (
       <>
@@ -191,7 +193,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
             {q.emoji}
           </p>
         )}
-        {q.type !== "pic" && q.type !== "emoji" && <p className="qask">{TYPE_TEXT[lang][q.type].ask}</p>}
+        {q.type !== "pic" && q.type !== "emoji" && !(q.type === "bluff" && sol) && <p className="qask">{q.type === "bluff" && !q.options ? t.bluffWrite : TYPE_TEXT[lang][q.type].ask}</p>}
         <h2 className={`qtext ${q.type === "pic" || q.type === "emoji" ? "qtext-small" : size}`} {...qattrs}>
           {parts.map((part, i) => (
             <span key={i}>
@@ -246,9 +248,9 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
       )}
 
       {/* A sung line or three names have no answer to show: the stamp and the judge's call say it all. */}
-      {sol && (q.type !== "order" || sol.note) && !(q.type === "say" && q.kind !== "backwards") && (
+      {sol && ((q.type !== "order" && !answerBelow) || sol.note) && !(q.type === "say" && q.kind !== "backwards") && (
         <div className="answer-band">
-          {q.type !== "order" && (
+          {q.type !== "order" && !answerBelow && (
             <>
               <small>{t.theAnswer}</small>
               <b className="answer-text" {...qattrs}>
@@ -265,7 +267,7 @@ export function Board({ q, sol, clock, stamp, banner, big, reading }: BoardProps
       )}
 
       {sol && stamp && (
-        <div className={`stamp ${stamp === "right" || stamp === "closest" ? "stamp-right" : "stamp-wrong"}`} role="status">
+        <div className={`stamp ${q.type === "bluff" ? "stamp-corner" : ""} ${stamp === "right" || stamp === "closest" ? "stamp-right" : "stamp-wrong"}`} role="status">
           {stampText[stamp]}
         </div>
       )}

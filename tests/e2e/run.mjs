@@ -150,6 +150,10 @@ async function api(method, urlPath, body) {
   }
   return { status: res.status, json };
 }
+/** A crew's code, as a phone makes one for itself. */
+const newCrew = () => Array.from(crypto.getRandomValues(new Uint8Array(5)), (b) => b.toString(16).padStart(2, "0")).join("");
+/** The crew a browser page plays as. */
+const crewOn = (page) => page.evaluate(() => localStorage.getItem("molok-fawazeer:crew"));
 const newRoom = async (format = "all", crew = undefined) => (await api("POST", "/api/rooms", { format, crew })).json.code;
 const joinApi = async (code, name) => (await api("POST", `/api/rooms/${code}/join`, { name })).json;
 const act = (code, seat, type, extra = {}) => api("POST", `/api/rooms/${code}/action`, { pid: seat.pid, token: seat.token, type, ...extra });
@@ -216,7 +220,7 @@ async function bot(code, name) {
 }
 
 // Twists off unless a test asks for them, and a short game.
-const PLAIN = { speed: false, joker: false, pick: false, wager: false, questions: 10, seconds: 30 };
+const PLAIN = { speed: false, joker: false, pick: false, wager: false, bluff: false, questions: 10, seconds: 30 };
 
 // ---------- answers ----------
 
@@ -418,9 +422,9 @@ test("api: photos are served under a random address, and an unknown one is a 404
 });
 
 test("api: crews remember what they have seen, and a one-phone deal avoids it", async () => {
-  const before = (await api("GET", "/api/crews")).json;
-  equal(before.total, LIBRARY.length, "the library size");
-  equal(before.crews[0].id, "main", "the default crew");
+  const stranger = newCrew();
+  const before = (await api("GET", `/api/crews?crew=${stranger}`)).json;
+  equal([before.total, before.exists], [LIBRARY.length, false], "the library size, and a crew nobody has played as");
   const made = (await api("POST", "/api/crews", { name: "  Test   crew " })).json.crew;
   equal(made.name, "Test crew", "the tidied crew name");
   equal((await api("POST", "/api/crews", { name: " " })).status, 400, "a crew without a name");
@@ -440,13 +444,47 @@ test("api: crews remember what they have seen, and a one-phone deal avoids it", 
   equal(after.stock.total - after.stock.fresh, 10, "seen in this category");
   equal(after.crews.find((c) => c.id === made.id).seen, 10, "seen by the crew");
   // Asked for by name: on Cloudflare only the chosen crew's count is worked out (see cloudflare/src/data.ts).
-  equal((await api("GET", "/api/crews?crew=main")).json.crews.find((c) => c.id === "main").seen, before.crews[0].seen, "the other crew is untouched");
+  equal((await api("GET", `/api/crews?crew=${stranger}`)).json.stock.fresh, LIBRARY.length, "another crew is untouched");
 
   const again = (await api("POST", "/api/deal", { crew: made.id, cats: ["a-proverbs"], n: 10, show: false })).json.questions;
   assert(!again.some((q) => ids.includes(q.id)), "a second deal repeats a question the crew has seen");
 
   equal((await api("POST", "/api/crews", { reset: made.id })).json.ok, true, "reset");
   equal((await api("GET", `/api/crews?crew=${made.id}`)).json.crews.find((c) => c.id === made.id).seen, 0, "seen after a reset");
+});
+
+test("api: a crew is private: it is never listed, and only its code opens it", async () => {
+  const made = (await api("POST", "/api/crews", { name: "Secret crew" })).json;
+  assert(/^[0-9a-f]{10}$/.test(made.crew.id), `odd crew code ${made.crew.id}`);
+  assert(!("crews" in made), "making a crew lists the others");
+  for (const path of ["/api/crews", "/api/crews?crew=main", `/api/crews?crew=${newCrew()}`, "/api/crews?crew=nope&mine=main,nope"]) {
+    const res = (await api("GET", path)).json;
+    assert(!JSON.stringify(res).includes("Secret crew") && !JSON.stringify(res).includes(made.crew.id), `${path} gives the crew away`);
+    equal(res.crews.length, 1, `${path}: only the crew asked about`);
+  }
+  // Two requests that name no crew are two crews, not one that strangers share.
+  const [one, two] = [(await api("GET", "/api/crews")).json.crew, (await api("GET", "/api/crews")).json.crew];
+  assert(one !== two, "a shared default crew");
+  const opened = (await api("GET", `/api/crews?crew=${made.crew.id}`)).json;
+  equal([opened.exists, opened.crews[0].name], [true, "Secret crew"], "the crew, by its code");
+  // A phone's list of crews goes in a cookie, for when the browser clears the page's own storage.
+  const res = await fetch(`${BASE}/api/crews?crew=${made.crew.id}&mine=${one}`);
+  assert((res.headers.get("set-cookie") ?? "").startsWith(`molok-crews=${made.crew.id}.${one};`), `cookie ${res.headers.get("set-cookie")}`);
+});
+
+test("api: a question the host reports is gone for that crew, and no other", async () => {
+  const [ours, theirs] = [newCrew(), newCrew()];
+  const code = await newRoom("all", ours);
+  const host = await bot(code, "Hamada");
+  await act(code, host, "settings", { ...PLAIN, types: ["tf"] });
+  await act(code, host, "start");
+  const { q } = await until(() => host.feed.view.phase === "question" && host.feed.view, "a question");
+  await act(code, host, "answer", { answer: answerFor(q, "right") });
+  await until(() => host.feed.view.phase === "reveal", "the reveal");
+  await act(code, host, "flag");
+  const total = async (crew) => (await api("GET", `/api/crews?crew=${crew}`)).json.total;
+  await until(async () => (await total(ours)) === LIBRARY.length - 1, "one question fewer for the crew that reported it", 35_000);
+  equal(await total(theirs), LIBRARY.length, "another crew's library");
 });
 
 test("api: the host's network addresses are listed for the lobby link", async () => {
@@ -624,6 +662,35 @@ test("home: the crew shows how many questions are still new, and a new crew star
   equal(page.problems, [], "errors on screen");
 });
 
+test("home: every phone starts with a crew of its own, and the code opens it on another phone", async () => {
+  const [mine, friend] = [await open("/en", { viewport: SMALL_PHONE }), await open("/en")];
+  await mine.locator("[data-crew-code] button").waitFor();
+  await friend.locator("[data-crew-code] button").waitFor();
+  const [a, b] = [await crewOn(mine), await crewOn(friend)];
+  assert(/^[0-9a-f]{10}$/.test(a) && a !== b, `crews ${a} and ${b}`);
+  equal((await mine.locator("[data-crew-code] button").textContent()).trim(), `${a.slice(0, 5)}-${a.slice(5)}`.toUpperCase(), "the code on the page");
+  await api("POST", "/api/seen", { crew: a, ids: LIBRARY.slice(0, 7).map((q) => q.id) });
+
+  await friend.getByRole("button", { name: "I have a code" }).click();
+  await friend.getByLabel("Crew code").fill("00000-00000");
+  await friend.getByRole("button", { name: "Open", exact: true }).click();
+  await friend.getByText("No crew has played with this code").waitFor();
+  equal(await crewOn(friend), b, "a wrong code changes nothing");
+  await friend.getByLabel("Crew code").fill(` ${a.slice(0, 5)} ${a.slice(5)}`);
+  await friend.getByRole("button", { name: "Open", exact: true }).click();
+  await until(async () => (await crewOn(friend)) === a, "the other phone's crew");
+  await until(async () => (await friend.locator("[data-stock]").getAttribute("data-stock")) === `${LIBRARY.length - 7}/${LIBRARY.length}`, "what that crew has seen");
+  equal(await friend.locator("#crew option").count(), 2, "both crews to choose from");
+
+  // The browser clears the page's storage, but not the server's cookie: the crews are still there.
+  await friend.evaluate(() => localStorage.clear());
+  await friend.reload({ waitUntil: "networkidle" });
+  await until(async () => (await crewOn(friend)) === a, "the crew to come back from the cookie");
+  equal(await friend.locator("#crew option").count(), 2, "both crews after the storage was cleared");
+  assert(await mine.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), "the crew box fits a small phone");
+  equal([...mine.problems, ...friend.problems], [], "errors on screen");
+});
+
 // ======================================================================
 // online: everyone answers
 // ======================================================================
@@ -682,7 +749,8 @@ test("online: the lobby shows everyone, only the host can change settings or rem
 });
 
 test("online: a full game between two browsers, with jokers, reactions, a refresh and the invite", async () => {
-  const { code, host } = await hostRoom({ settings: { types: ["mc", "tf", "fill"], joker: true, speed: true }, viewport: PHONE });
+  const crew = newCrew();
+  const { code, host } = await hostRoom({ crew, settings: { types: ["mc", "tf", "fill"], joker: true, speed: true }, viewport: PHONE });
   const guest = await seatInBrowser(code, "Mokhtar", { viewport: PHONE });
   await host.getByRole("button", { name: "Start the game" }).click();
 
@@ -756,7 +824,7 @@ test("online: a full game between two browsers, with jokers, reactions, a refres
   equal(await host.locator(".confetti").count(), 1, "confetti for the winner");
 
   // The crew has now seen those ten.
-  equal((await api("GET", "/api/crews")).json.crews[0].seen >= 10, true, "questions remembered as seen");
+  equal((await api("GET", `/api/crews?crew=${crew}`)).json.crews[0].seen, 10, "questions remembered as seen");
 
   // The final screen lists the game's questions: all right on one phone, all wrong with what was said on the other.
   equal((await host.locator("[data-recap-score]").textContent()).trim(), "10 right of 10", "the host's score in the list");
@@ -997,6 +1065,102 @@ test("online: the show round, the players taking turns to judge from their phone
   equal(new Set(judged).size, 2, "each player judged one prompt, the host included");
   equal(host.problems, [], "errors on the host's screen");
   equal(guest.problems, [], "errors on the guest's screen");
+});
+
+/** Plays the first round (true or false) and stops at the bluff round's title card. */
+async function toBluffRound(code, host, others) {
+  let q = await start(code, host);
+  for (let asked = 0; asked < 5; asked++) {
+    await act(code, host.seat, "answer", { answer: answerFor(q, "right") });
+    for (const other of others) await act(code, other.seat ?? other, "answer", { answer: answerFor(q, "wrong") });
+    await phase(host, "reveal");
+    await skip(code, host);
+    if (asked < 4) q = await question(host, q.key);
+  }
+  await phase(host, "scores");
+  await skip(code, host);
+  await until(() => host.feed.view.cat === "x-bluff", "the bluff round");
+}
+
+test("online: the bluff round: everyone makes an answer up, then looks for the real one", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["tf"], questions: 20, show: false, bluff: true }, viewport: PHONE });
+  const guest = await seatInBrowser(code, "Mokhtar", { viewport: SMALL_PHONE });
+  const salma = await bot(code, "Salma"); // her phone shows Arabic; the other two make it an English round
+  await toBluffRound(code, host, [guest, salma]);
+  await host.locator("[data-bluff-rules]").getByText("Everyone makes up a false answer").waitFor();
+  assert(await fits(guest), "the title card should fit a small phone");
+  await skip(code, host);
+  await phase(host, "write");
+  const real = byId.get(host.feed.view.q.id).a.en;
+  const box = (page) => page.getByRole("textbox", { name: "Your bluff" });
+  const send = (page) => page.locator(".dock").getByRole("button", { name: "Send" }).click();
+
+  // The real answer and another language come back with the reason.
+  await host.locator(".qcard").getByText("Make up an answer they will believe").waitFor();
+  await box(host).fill(real.toLowerCase());
+  await send(host);
+  await host.locator('[data-lie-note="truth"]').waitFor();
+  await box(host).fill("الحوت الأزرق");
+  equal(await host.locator("[data-lie-note]").count(), 0, "the last no is gone once you type again");
+  await send(host);
+  await host.locator('[data-lie-note="lang"]').waitFor();
+  await box(host).fill("the blue whale");
+  await send(host);
+  await host.locator("[data-lie-sent]").getByText("the blue whale").waitFor();
+  assert(await fits(guest), "writing should fit a small phone");
+  assert(!salma.feed.raw.includes("blue whale") && !salma.feed.raw.includes(real), "an answer reached another player early");
+  await box(guest).fill("Napoleon");
+  await box(guest).press("Enter");
+  await act(code, salma, "lie", { text: "A melon" });
+
+  const voting = await phase(host, "question");
+  equal(voting.q.options.length, 4, "three made-up answers and the real one");
+  await host.locator(".bluff-opt").first().waitFor();
+  assert(await host.locator(".bluff-opt", { hasText: "BLUE WHALE" }).isDisabled(), "you cannot vote for your own");
+  equal(await host.locator("[data-help]").count(), 0, "no help tools in a bluff round");
+  assert(await fits(guest), "the vote should fit a small phone");
+  await host.locator(".bluff-opt").filter({ has: host.getByText(new RegExp(`^${real.replace(/^(the|an?) /i, "").replace(/[^A-Za-z0-9 ]/g, ".")}$`, "i")) }).click();
+  await guest.locator(".bluff-opt", { hasText: "BLUE WHALE" }).click();
+  await act(code, salma, "answer", { answer: voting.q.options.findIndex((o) => o.en === "BLUE WHALE") });
+
+  await host.locator(".stamp").waitFor();
+  equal([await stampText(host), await stampText(guest)], ["Right!", "Fooled!"], "the stamps");
+  await host.locator('[data-fooled="2"]').getByText("Fooled 2").waitFor();
+  equal(await host.locator('[data-bluff="lie"]').count(), 3, "every made-up answer is owned up to");
+  await guest.locator('[data-bluff="lie"]', { hasText: "BLUE WHALE" }).getByText("Hamada").waitFor();
+  equal(host.feed.view.players.find((p) => p.id === host.seat.pid).delta, 200, "100 for the real one and 50 for each player fooled");
+  assert((await fits(host)) && (await fits(guest)), "the reveal should fit both phones");
+  equal([...host.problems, ...guest.problems], [], "errors on screen");
+});
+
+test("online: a bluff round fits a small phone and a big screen with ten people at the table", async () => {
+  const { code, host } = await hostRoom({ settings: { types: ["tf"], questions: 20, show: false, bluff: true }, viewport: SMALL_PHONE });
+  const bots = [];
+  for (let i = 0; i < 9; i++) {
+    bots.push(await bot(code, `Player ${i + 2}`));
+    await act(code, bots[i], "lang", { lang: "en" });
+  }
+  const screen = await open(`/en/room/${code}/screen`, { viewport: { width: 1366, height: 768 } });
+  await toBluffRound(code, host, bots);
+  await skip(code, host);
+  await phase(host, "write");
+  await screen.getByText("0 of 10 have written theirs").waitFor();
+  await act(code, host.seat, "lie", { text: "A fairly long answer that goes on a bit" });
+  for (const [i, b] of bots.entries()) await act(code, b, "lie", { text: `${["Someone", "Something", "Somewhere"][i % 3]} quite long, number ${i + 2}` });
+  const { q } = await phase(host, "question");
+  equal(q.options.length, 11, "ten made-up answers and the real one");
+  await host.locator(".bluff-opt").nth(10).waitFor();
+  assert(await fits(host), "eleven answers should fit a small phone");
+  const inView = (page) => page.locator(".bluff-opt").evaluateAll((all) => all.every((el) => { const r = el.getBoundingClientRect(); const d = el.closest(".dock").getBoundingClientRect(); return r.top >= d.top - 1 && r.bottom <= d.bottom + 8 && r.bottom <= innerHeight; }));
+  assert(await inView(host), "every answer can be seen without scrolling");
+  assert((await fits(screen)) && (await inView(screen)), "the big screen shows them all");
+  const mine = q.options.findIndex((o) => o.en.startsWith("FAIRLY LONG"));
+  for (const b of bots) await act(code, b, "answer", { answer: mine });
+  await act(code, host.seat, "answer", { answer: (mine + 1) % 11 });
+  await host.locator(".stamp").waitFor();
+  await screen.locator('[data-bluff="real"]').waitFor();
+  assert((await fits(host)) && (await fits(screen)), "the reveal should fit");
+  equal([...host.problems, ...screen.problems], [], "errors on screen");
 });
 
 test("online: a tie at the top is played off with one closest-number question", async () => {
@@ -1471,7 +1635,7 @@ test("one phone: turns go round, right answers score, and the crew remembers the
   await page.locator('[data-type="mc"]').click();
   await page.locator('[data-type="tf"]').click();
   await page.locator('[data-type="order"]').click();
-  const before = (await api("GET", "/api/crews")).json.crews[0].seen;
+  const crew = await crewOn(page);
   await page.getByRole("button", { name: "Start the game" }).click();
   await until(() => dealt.length === 20, "twenty questions to be dealt");
 
@@ -1503,7 +1667,7 @@ test("one phone: turns go round, right answers score, and the crew remembers the
   // Show-round prompts are made up fresh, so only the library questions are remembered.
   const fromLibrary = dealt.filter((q) => q.type !== "say").length;
   assert(fromLibrary < 20, "a one-phone game mixes in show-round turns");
-  await until(async () => (await api("GET", "/api/crews")).json.crews[0].seen === before + fromLibrary, "the library questions to be remembered");
+  await until(async () => (await api("GET", `/api/crews?crew=${crew}`)).json.crews[0].seen === fromLibrary, "the library questions to be remembered");
   await page.getByRole("button", { name: "Play again" }).click();
   await page.getByRole("heading", { name: "Hand the phone to Hamada" }).waitFor();
   equal(page.problems, [], "errors on screen");

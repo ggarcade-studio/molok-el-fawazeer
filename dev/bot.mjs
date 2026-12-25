@@ -7,7 +7,7 @@
 // Each bot joins and plays whatever the room asks: it answers every question
 // after a short random wait (right about half the time, since it peeks at the
 // library on disk), buzzes in buzzer games, commits to a "who am I?" on a
-// random clue, bets on the last question, picks a topic when it is last, and
+// random clue, makes an answer up in a bluff round, bets on the last question, picks a topic when it is last, and
 // now and then sends a reaction. Stop them with Ctrl+C.
 
 import { readFileSync } from "node:fs";
@@ -24,6 +24,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const library = new Map(JSON.parse(readFileSync(path.join(ROOT, "src", "data", "library.json"), "utf8")).questions.map((q) => [q.id, q]));
 const NAMES = ["عمر", "ليلى", "مصطفى", "سلمى", "كريم", "نور", "Hassan", "Mariam", "يوسف"];
 const REACTIONS = ["😂", "🔥", "😱", "👑", "يا حلاوة!", "حرام عليك!", "عاش!", "يا خسارة!"];
+const LIES = { ar: ["الكابتن ماجد", "نابليون", "بطيخ", "جدتي", "المريخ", "عبد الحليم", "سمك مشوي", "1973", "الديناصورات", "طنطا"], en: ["Captain Tsubasa", "Napoleon", "A watermelon", "My grandma", "Mars", "Elvis", "Grilled fish", "1973", "Dinosaurs", "Tanta"] };
 const room = `${base}/api/rooms/${code.toUpperCase()}`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const chance = (p) => Math.random() < p;
@@ -89,6 +90,15 @@ async function runBot(name) {
         once(`pick:${s.round}`, () => sleep(1500 + Math.random() * 3000).then(() => act("pick", { cat: s.pick.choices[Math.floor(Math.random() * s.pick.choices.length)] })));
       } else if (s.phase === "wager" && s.yours.bet === null) {
         once("wager", () => sleep(1000 + Math.random() * 4000).then(() => act("bet", { amount: chance(0.5) ? s.yours.maxBet : 0 })));
+      } else if (s.phase === "write" && s.yours.lie === null) {
+        // Another word if the last one was sent back.
+        const list = LIES[s.bluff.lang];
+        once(`lie:${q.key}:${s.yours.lieNote}`, () => sleep(1500 + Math.random() * 6000).then(() => act("lie", { text: list[Math.floor(Math.random() * list.length)] })));
+      } else if (s.phase === "question" && q?.type === "bluff") {
+        if (s.yours.answer === null) {
+          const open = q.options.map((_, i) => i).filter((i) => i !== s.yours.own);
+          once(`vote:${q.key}`, () => sleep(1500 + Math.random() * 5000).then(() => act("answer", { answer: open[Math.floor(Math.random() * open.length)] })));
+        }
       } else if (s.phase === "question" && q) {
         const joker = s.yours.jokers > 0 && chance(0.12);
         if (q.mode === "buzz") {

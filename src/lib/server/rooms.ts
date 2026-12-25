@@ -1,15 +1,14 @@
 import "server-only";
 import type { Staged } from "../engine";
 import type { Question, RoomEvent } from "../types";
-import { getCrew, markSeen } from "./crews";
-import { flagQuestion } from "./flags";
+import { flagQuestion, getCrew, markSeen } from "./crews";
 import { imageKey, isWarm, warm } from "./images";
-import { library } from "./library";
+import { libraryFor } from "./library";
 import * as engine from "./room-engine";
 import { EMPTY_ROOM_MS, HOST_GRACE_MS, randomCode, ROOM_IDLE_MS, RoomError, type Room } from "./room-engine";
 import { recordAnswers } from "./stats";
 
-export { ANSWER_MS, cleanName, INTRO_MS, PICK_MS, REVEAL_MS, RoomError, SCORES_MS, WAGER_MS } from "./room-engine";
+export { ANSWER_MS, BLUFF_INTRO_MS, BLUFF_REVEAL_MS, cleanName, INTRO_MS, PICK_MS, REVEAL_MS, RoomError, SCORES_MS, WAGER_MS } from "./room-engine";
 
 // Online rooms live in this server's memory. That is all a party needs: one
 // Node process (your PC behind a tunnel, or any always-on host) holds every
@@ -48,7 +47,7 @@ function send(held: Held | undefined, pid: string | null, event: RoomEvent) {
 }
 
 engine.setRoomDeps({
-  library,
+  library: libraryFor,
   seen: (crew) => getCrew(crew).seen,
   markSeen,
   flagQuestion,

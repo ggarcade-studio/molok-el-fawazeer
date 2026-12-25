@@ -1,4 +1,5 @@
 import categories from "@/data/categories.json";
+import type { LieProblem } from "./bluff";
 
 export type Lang = "ar" | "en";
 export const LANGS: Lang[] = ["ar", "en"];
@@ -25,7 +26,9 @@ export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
 export const SHOW_CATEGORY: Category = { id: "x-show", group: "world", icon: "🎤", ar: "جولة الشو", en: "Show round" };
 /** A mixed round: five questions, each on a different topic. */
 export const MIX_CATEGORY: Category = { id: "x-mix", group: "world", icon: "🍹", ar: "جولة كوكتيل", en: "Mixed round" };
-const SPECIAL = [SHOW_CATEGORY, MIX_CATEGORY];
+/** The bluff round: everyone makes an answer up, then looks for the real one. */
+export const BLUFF_CATEGORY: Category = { id: "x-bluff", group: "world", icon: "🤥", ar: "جولة الفبركة", en: "Bluff round" };
+const SPECIAL = [SHOW_CATEGORY, MIX_CATEGORY, BLUFF_CATEGORY];
 export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id === id) ?? SPECIAL.find((c) => c.id === id) ?? null;
 
 /**
@@ -37,8 +40,10 @@ export const categoryOf = (id: string | null) => CATEGORIES.find((c) => c.id ===
  *  pic    name what is in a photo
  *  say    the show round: buzz, say it out loud, a player judges
  *         (not in the library; made up fresh for each game)
+ *  bluff  the bluff round: write a false answer, then vote for the real one
+ *         (a library question of four choices or a gap, asked another way)
  */
-export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic" | "say";
+export type QType = "mc" | "tf" | "num" | "order" | "odd" | "who" | "fill" | "emoji" | "pic" | "say" | "bluff";
 export const QTYPES: QType[] = ["mc", "pic", "tf", "fill", "odd", "who", "num", "order", "emoji"];
 /** Types answered by picking one of four options. */
 export const OPTION_TYPES: QType[] = ["mc", "odd", "who", "fill", "emoji", "pic"];
@@ -121,6 +126,7 @@ export interface GameSettings {
   peek: boolean; // one peek at how the others answered, per player per game
   show: boolean; // a show round said out loud, the players taking turns to judge, in games of 20 questions or more
   mixed: boolean; // a round where every question is on a different topic, in games of 30 questions or more
+  bluff: boolean; // a round where everyone makes answers up and votes for the real one, in games of 20 questions or more
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -139,6 +145,7 @@ export const DEFAULT_SETTINGS: GameSettings = {
   peek: true,
   show: true,
   mixed: true,
+  bluff: true,
 };
 export const SECOND_CHOICES = [15, 20, 30];
 export const TEAM_CHOICES = [0, 2, 3, 4];
@@ -208,7 +215,8 @@ export interface Solution {
 
 // ---- an online room, as sent to each player ----
 
-export type RoomPhase = "lobby" | "pick" | "intro" | "wager" | "question" | "reveal" | "scores" | "done";
+/** write: a bluff question is up and everyone is making an answer up; the vote is a "question". */
+export type RoomPhase = "lobby" | "pick" | "intro" | "wager" | "write" | "question" | "reveal" | "scores" | "done";
 
 export interface RoomPlayerView {
   id: string;
@@ -258,6 +266,8 @@ export interface RoomView {
   judge: string | null;
   /** A buzzer question appearing a word at a time, on the server's clock: the buzzer opens at `until`. */
   reading: { from: number; until: number } | null;
+  /** A bluff question: the language all its answers are in and, at the reveal, who made each option up (nobody: the real one, or the game's own). */
+  bluff: { lang: Lang; authors: string[][] | null } | null;
   nextAt: number;
   hold: boolean;
   now: number;
@@ -283,6 +293,12 @@ export interface RoomView {
     peek: number[] | null;
     /** A show-round prompt's judge sees the answer to judge by, if there is one. */
     judge: { key: Bi | null } | null;
+    /** The question language the server knows for this phone; a bluff round is played in the one most of the room reads. */
+    lang: Lang;
+    /** A bluff question: the answer you made up, what was wrong with the last try, and which option it became. */
+    lie: string | null;
+    lieNote: LieProblem | null;
+    own: number | null;
   };
 }
 

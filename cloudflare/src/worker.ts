@@ -8,6 +8,7 @@
 // The main module may export only the handler and the Durable Object class: the
 // runtime treats every export as an entry point.
 
+import { crewCookie, crewIdFrom, crewIdsIn, crewsInCookie } from "../../src/lib/crew-id";
 import { DEAL_BODY_CHARS, dealHand } from "../../src/lib/deal";
 import { stockOf } from "../../src/lib/engine";
 import { langRedirect } from "../../src/lib/lang-redirect";
@@ -32,7 +33,7 @@ interface TestVars {
 let workerRequests = 0;
 /** A room that does not answer within 8 seconds is reported as busy rather than left hanging. */
 const STORAGE_TIMEOUT_MS = 8000;
-/** How old this isolate's copy of the reported questions and earned difficulties may be. */
+/** How old this isolate's copy of the questions taken out of play and earned difficulties may be. */
 const LIBRARY_FRESH_MS = 10 * 60 * 1000;
 /** How old this isolate's copy of a crew's seen questions may be for the home page's count. */
 const SEEN_FRESH_MS = 30 * 1000;
@@ -81,7 +82,7 @@ const roomOf = (env: Env, code: string) => env.ROOM.get(env.ROOM.idFromName(code
 async function createRoom(request: Request, env: Env): Promise<Response> {
   const body = await readBody(request);
   if (!body) return json({ error: "bad-request" }, 400);
-  const crew = await data.resolveCrew(env.DB, body.crew);
+  const crew = crewIdFrom(body.crew);
   for (let i = 0; i < 10; i++) {
     const code = randomCode();
     const { status, body: answer } = await roomOf(env, code).create(code, body.format, crew);
@@ -91,32 +92,34 @@ async function createRoom(request: Request, env: Env): Promise<Response> {
 }
 
 /**
- * Crews are the groups of friends whose seen questions the game remembers.
- * GET lists them with the size of the library; with ?crew=&cats=&types= it also
- * says how many questions fit those choices and how many are unseen. POST
- * {name} adds a crew; POST {reset: id} forgets what a crew has seen.
+ * Crews are the groups of friends whose seen questions the game remembers. Each
+ * is known only by its code, so this never lists crews: a phone asks about the
+ * ones it has the codes of (as src/app/api/crews/route.ts on the Node server).
+ * POST {name} makes a crew; POST {reset: code} forgets what a crew has seen.
  */
 async function crews(request: Request, env: Env, url: URL): Promise<Response> {
   const db = env.DB;
   if (request.method === "POST") {
     const body = await readBody(request);
     if (!body) return json({ error: "bad-request" }, 400);
-    if (typeof body.reset === "string") {
-      const done = await data.resetCrew(db, body.reset);
-      return json({ ok: done, crews: await data.listCrews(db, body.reset) });
-    }
+    if (typeof body.reset === "string") return json({ ok: await data.resetCrew(db, body.reset) });
     const crew = await data.addCrew(db, body.name);
-    if (!crew) return json({ error: "bad-request" }, 400);
-    await data.loadSeen(db, crew.id, SEEN_FRESH_MS);
-    return json({ crew, crews: await data.listCrews(db, crew.id) });
+    return crew ? json({ crew }) : json({ error: "bad-request" }, 400);
   }
   await data.loadLibrary(db, LIBRARY_FRESH_MS);
   const pick = (name: string, known: string[]) => (url.searchParams.get(name) ?? "").split(",").filter((v) => known.includes(v));
-  const crew = await data.resolveCrew(db, url.searchParams.get("crew"));
-  const seen = await data.loadSeen(db, crew, SEEN_FRESH_MS);
-  const all = data.library();
+  const crew = crewIdFrom(url.searchParams.get("crew"));
+  const mine = crewIdsIn(`${crew},${url.searchParams.get("mine") ?? ""}`, ",");
+  const { seen } = await data.loadCrew(db, crew, SEEN_FRESH_MS);
+  const all = data.libraryFor(crew);
   const stock = stockOf(all, pick("cats", CATEGORY_IDS), pick("types", QTYPES) as QType[], seen);
-  return json({ crews: await data.listCrews(db, crew), total: all.length, crew, stock });
+  const known = await data.crewsWith(db, mine, crew);
+  // Someone has made, or played as, a crew with this code. A mistyped code is one nobody has.
+  const exists = Boolean(known[0].name) || seen.size > 0;
+  const answer = json({ crews: known, total: all.length, crew, exists, stock });
+  // The phone's crews, kept in a cookie too: a browser may clear a page's own storage after a week without a visit.
+  if (url.searchParams.has("mine") && crewsInCookie(request.headers.get("Cookie")).join() !== mine.join()) answer.headers.append("Set-Cookie", crewCookie(mine, url.protocol === "https:"));
+  return answer;
 }
 
 /**
@@ -129,8 +132,9 @@ async function deal(request: Request, env: Env): Promise<Response> {
   const body = await readBody(request, DEAL_BODY_CHARS);
   if (!body) return json({ error: "bad-request" }, 400);
   await data.loadLibrary(env.DB, LIBRARY_FRESH_MS);
-  const crew = await data.resolveCrew(env.DB, body.crew);
-  const dealt = dealHand(data.library(), body, await data.loadSeen(env.DB, crew, SEEN_FRESH_MS));
+  const crew = crewIdFrom(body.crew);
+  const { seen } = await data.loadCrew(env.DB, crew, SEEN_FRESH_MS);
+  const dealt = dealHand(data.libraryFor(crew), body, seen);
   const urls = dealt.map((q) => q.img).filter((url): url is string => Boolean(url));
   if (!urls.length) return json({ questions: dealt });
   const id = `d-${Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("")}`;
@@ -149,7 +153,7 @@ async function deal(request: Request, env: Env): Promise<Response> {
 async function seen(request: Request, env: Env): Promise<Response> {
   const body = await readBody(request);
   if (!body) return json({ error: "bad-request" }, 400);
-  const crew = await data.resolveCrew(env.DB, body.crew);
+  const crew = crewIdFrom(body.crew);
   const ids = Array.isArray(body.ids) ? body.ids.filter(data.isQuestion).slice(0, 200) : [];
   if (ids.length) data.markSeen(env.DB, crew, ids);
   const results = Array.isArray(body.results) ? (body.results.slice(0, 200) as unknown[]) : [];

@@ -146,10 +146,10 @@ const database = () => {
 };
 
 engine.setRoomDeps({
-  library: data.library,
+  library: data.libraryFor,
   seen: data.seenBy,
   markSeen: (crew, ids) => data.markSeen(database(), crew, ids),
-  flagQuestion: (id) => data.flagQuestion(database(), id),
+  flagQuestion: (crew, id) => data.flagQuestion(database(), crew, id),
   recordAnswers: (id, results) => data.recordAnswers(database(), id, results),
   imageKey: (url) => current!.room.imageKey(url),
   isWarm: (url) => current!.room.isWarm(url),
@@ -196,7 +196,7 @@ export class Room extends DurableObject<Env> {
     return this.exclusive(async () => {
       if (this.stored) return fail("taken", 409);
       await data.loadLibrary(this.env.DB, LIBRARY_FRESH_MS);
-      await data.loadSeen(this.env.DB, crew, 0);
+      await data.loadCrew(this.env.DB, crew, 0);
       // Nobody is connected yet, so an unused room goes the way of an empty one.
       this.stored = { room: engine.newRoom(code, format, crew), hostAway: "", hostAwayAt: 0, emptySince: Date.now(), keys: {}, photos: {} };
       await this.save();
@@ -471,7 +471,7 @@ export class Room extends DurableObject<Env> {
     const stored = this.stored!;
     const room = stored.room;
     await data.loadLibrary(this.env.DB, opts.fresh ? 0 : LIBRARY_FRESH_MS);
-    await data.loadSeen(this.env.DB, room.crew, opts.fresh ? 0 : Infinity);
+    await data.loadCrew(this.env.DB, room.crew, opts.fresh ? 0 : Infinity);
     const due = room.due;
     const effects: Effects = { changed: false, reacts: [], dismissed: [] };
     current = { room: this, effects };

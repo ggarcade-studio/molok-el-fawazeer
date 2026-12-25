@@ -356,18 +356,19 @@ describe("choosing what to ask", () => {
   });
 
   it("spreads the special rounds through a game, and never on the first or last round", () => {
-    expect(specialRounds(2)).toEqual({ show: [], mixed: [] });
-    expect(specialRounds(4)).toEqual({ show: [2], mixed: [] });
-    expect(specialRounds(6)).toEqual({ show: [3], mixed: [1] });
-    expect(specialRounds(8)).toEqual({ show: [4], mixed: [2] });
-    expect(specialRounds(20)).toEqual({ show: [5, 10, 15], mixed: [3, 8, 13] });
+    expect(specialRounds(2)).toEqual({ show: [], mixed: [], bluff: [] });
+    expect(specialRounds(4)).toEqual({ show: [2], mixed: [], bluff: [1] });
+    expect(specialRounds(6)).toEqual({ show: [3], mixed: [1], bluff: [4] });
+    expect(specialRounds(8)).toEqual({ show: [4], mixed: [2], bluff: [6] });
+    expect(specialRounds(12)).toEqual({ show: [4, 8], mixed: [2, 6], bluff: [5, 10] });
+    expect(specialRounds(20)).toEqual({ show: [5, 10, 15], mixed: [3, 8, 13], bluff: [7, 12, 17] });
     for (const n of QUESTION_CHOICES) {
       const rounds = roundsOf(n);
-      const { show, mixed } = specialRounds(rounds);
-      const all = [...show, ...mixed];
+      const { show, mixed, bluff } = specialRounds(rounds);
+      const all = [...show, ...mixed, ...bluff];
       expect(new Set(all).size, `${n} questions`).toBe(all.length);
       for (const r of all) expect(r > 0 && r < rounds - 1, `${n} questions: round ${r}`).toBe(true);
-      expect(all.length, `${n} questions: mostly ordinary rounds`).toBeLessThanOrEqual(rounds / 2);
+      expect(all.length, `${n} questions: at least half ordinary rounds`).toBeLessThanOrEqual(rounds / 2);
     }
   });
 

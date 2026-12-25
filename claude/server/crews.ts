@@ -1,3 +1,4 @@
+import { isCrewId, newCrewId } from "@/lib/crew-id";
 import type { CrewInfo } from "@/lib/types";
 import { runtime, writer } from "../runtime";
 
@@ -9,19 +10,18 @@ import { runtime, writer } from "../runtime";
 // pages save the same crew, what both have seen is kept (a question seen on
 // either counts as seen), except what a "start over" cleared.
 
-export const DEFAULT_CREW = "main";
-const MAX_CREWS = 30;
+// A crew is known by its code alone: no screen lists the others.
 
 interface Crew {
   id: string;
   name: string;
   seen: Map<string, number>; // question id → when it was asked
+  flagged: Map<string, number>; // question id → when this crew reported it
   resetAt: number; // when the crew last started over
 }
 
 const crews = new Map<string, Crew>();
 const savers = new Map<string, (body: Record<string, unknown>) => void>();
-const validId = (id: unknown): id is string => typeof id === "string" && /^[a-z0-9]{1,24}$/.test(id);
 
 function save(crew: Crew) {
   if (!runtime.db) return;
@@ -31,16 +31,16 @@ function save(crew: Crew) {
     saveIt = writer(() => runtime.db?.doc(path) ?? null);
     savers.set(crew.id, saveIt);
   }
-  saveIt({ name: crew.name, resetAt: crew.resetAt, seen: Object.fromEntries(crew.seen) });
+  saveIt({ name: crew.name, resetAt: crew.resetAt, seen: Object.fromEntries(crew.seen), flagged: Object.fromEntries(crew.flagged) });
 }
 
 /** Folds a crew document from the shared store into this page's copy. */
 function merge(id: string, data: Record<string, unknown>) {
   const resetAt = Number(data.resetAt) || 0;
-  const remote = data.seen && typeof data.seen === "object" ? (data.seen as Record<string, unknown>) : {};
+  const entries = (value: unknown) => (value && typeof value === "object" ? Object.entries(value as Record<string, unknown>) : []);
   let crew = crews.get(id);
   if (!crew) {
-    crew = { id, name: "", seen: new Map(), resetAt: 0 };
+    crew = { id, name: "", seen: new Map(), flagged: new Map(), resetAt: 0 };
     crews.set(id, crew);
   }
   if (typeof data.name === "string" && data.name) crew.name = data.name.slice(0, 24);
@@ -48,7 +48,8 @@ function merge(id: string, data: Record<string, unknown>) {
     crew.resetAt = resetAt;
     for (const [q, at] of crew.seen) if (at <= resetAt) crew.seen.delete(q);
   }
-  for (const [q, at] of Object.entries(remote)) {
+  for (const [q, at] of entries(data.flagged)) if (!crew.flagged.has(q)) crew.flagged.set(q, Number(at) || 0);
+  for (const [q, at] of entries(data.seen)) {
     const when = Number(at);
     if (when > crew.resetAt && !crew.seen.has(q)) crew.seen.set(q, when);
   }
@@ -64,7 +65,7 @@ export function watchCrews(): Promise<void> {
       (snap) => {
         for (const doc of snap.docs) {
           const data = doc.data();
-          if (data && validId(doc.id)) merge(doc.id, data);
+          if (data && isCrewId(doc.id)) merge(doc.id, data);
         }
         if (!snap.metadata.fromCache) {
           clearTimeout(timer);
@@ -79,36 +80,38 @@ export function watchCrews(): Promise<void> {
   });
 }
 
-/** The crew with this id; an unknown or missing id means the default crew. */
+/** The crew with this code. One nobody has played as yet has seen nothing; a code that is not one gets a new crew. */
 export function getCrew(id: unknown): Crew {
-  const wanted = validId(id) ? id : DEFAULT_CREW;
-  const crew = crews.get(wanted) ?? crews.get(DEFAULT_CREW);
-  if (crew) return crew;
-  const fresh: Crew = { id: DEFAULT_CREW, name: "", seen: new Map(), resetAt: 0 };
-  crews.set(DEFAULT_CREW, fresh);
-  return fresh;
+  const wanted = isCrewId(id) ? id : newCrewId();
+  let crew = crews.get(wanted);
+  if (!crew) {
+    crew = { id: wanted, name: "", seen: new Map(), flagged: new Map(), resetAt: 0 };
+    crews.set(wanted, crew);
+  }
+  return crew;
 }
 
-export function listCrews(): CrewInfo[] {
-  const ids = [...crews.keys()];
-  if (!ids.includes(DEFAULT_CREW)) ids.unshift(DEFAULT_CREW);
-  return ids
-    .sort((a, b) => Number(b === DEFAULT_CREW) - Number(a === DEFAULT_CREW) || a.localeCompare(b))
-    .map((id) => {
-      const crew = getCrew(id);
-      return { id: crew.id, name: crew.name, seen: crew.seen.size };
-    });
+/** The crews a phone has the codes of. */
+export const crewsWith = (ids: string[]): CrewInfo[] =>
+  ids.map((id) => {
+    const crew = getCrew(id);
+    return { id: crew.id, name: crew.name, seen: crew.seen.size };
+  });
+
+/** Has anyone made, or played as, a crew with this code? A mistyped code is one nobody has. */
+export function crewExists(id: string): boolean {
+  const crew = getCrew(id);
+  return Boolean(crew.name) || crew.seen.size > 0;
 }
 
 export function addCrew(rawName: unknown): CrewInfo | null {
   if (typeof rawName !== "string") return null;
   const name = rawName.replace(/\s+/g, " ").trim().slice(0, 24);
-  if (!name || listCrews().length >= MAX_CREWS) return null;
-  const id = Array.from(crypto.getRandomValues(new Uint8Array(5)), (b) => b.toString(16).padStart(2, "0")).join("");
-  const crew: Crew = { id, name, seen: new Map(), resetAt: 0 };
-  crews.set(id, crew);
+  if (!name) return null;
+  const crew = getCrew(newCrewId());
+  crew.name = name;
   save(crew);
-  return { id, name, seen: 0 };
+  return { id: crew.id, name, seen: 0 };
 }
 
 /** Remembers that a crew has been asked these questions. */
@@ -119,11 +122,17 @@ export function markSeen(crewId: string, ids: string[]) {
   save(crew);
 }
 
-/** Forgets everything a crew has seen, so every question can come up again. */
+/** A crew reported a question as wrong or unclear: it is not asked it again. */
+export function flagQuestion(crewId: string, id: string) {
+  const crew = getCrew(crewId);
+  crew.flagged.set(id, Date.now());
+  save(crew);
+}
+
+/** Forgets everything a crew has seen, so every question can come up again (but not the ones it reported). */
 export function resetCrew(crewId: unknown): boolean {
-  if (!validId(crewId)) return false;
-  const crew = crews.get(crewId) ?? (crewId === DEFAULT_CREW ? getCrew(crewId) : null);
-  if (!crew) return false;
+  if (!isCrewId(crewId)) return false;
+  const crew = getCrew(crewId);
   crew.seen.clear();
   crew.resetAt = Date.now();
   save(crew);

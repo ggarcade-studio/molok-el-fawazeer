@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { getCrew, resetCrew } from "@/lib/server/crews";
 import { resetStats, tallyOf } from "@/lib/server/stats";
-import { act, ANSWER_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
+import { act, ANSWER_MS, BLUFF_INTRO_MS, BLUFF_REVEAL_MS, cleanName, createRoom, INTRO_MS, joinRoom, joinScreen, peek, PICK_MS, REVEAL_MS, RoomError, roomSummary, SCORES_MS, subscribe, WAGER_MS } from "@/lib/server/rooms";
 import { readingMs } from "@/lib/engine";
 import { EXTRA_BUZZ_MS, EXTRA_MS, DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type Answer, type Format, type GameSettings, type RoomEvent, type RoomView } from "@/lib/types";
 
@@ -9,10 +9,13 @@ import { EXTRA_BUZZ_MS, EXTRA_MS, DEFAULT_SETTINGS, MAX_PLAYERS, REACTIONS, type
 // send actions. The clock is faked so a whole game runs in milliseconds, and
 // the questions come from the small test library (tests/setup.ts).
 
+/** The crew every room here plays as, unless a test says otherwise. */
+const CREW = "c0ffee0001";
+
 beforeEach(() => {
   vi.useFakeTimers();
   vi.setSystemTime(new Date("2026-11-24T20:00:00Z"));
-  resetCrew("main");
+  resetCrew(CREW);
   resetStats();
 });
 afterEach(() => {
@@ -59,8 +62,8 @@ const sit = (code: string, name: string) => {
 // Twists off unless a test asks: plain scores are easier to reason about.
 const PLAIN: Partial<GameSettings> = { speed: false, joker: false, pick: false, wager: false, questions: 10 };
 
-function room(names: string[], settings: Partial<GameSettings> = {}, format: Format = "all") {
-  const code = createRoom({ format });
+function room(names: string[], settings: Partial<GameSettings> = {}, format: Format = "all", crew = CREW) {
+  const code = createRoom({ format, crew });
   const seats = names.map((n) => sit(code, n));
   seats[0].send("settings", { ...PLAIN, ...settings });
   return { code, seats, host: seats[0] };
@@ -425,7 +428,7 @@ describe("a whole game", () => {
     const settings = { types: ["mc" as const] };
     const first = await play(room(["Hamada", "Mokhtar"], settings));
     expect(first).toHaveLength(10);
-    expect(getCrew("main").seen.size).toBe(10);
+    expect(getCrew(CREW).seen.size).toBe(10);
 
     // A new room, the same crew: the eight left unseen come first, then old ones return.
     const again = room(["Hamada", "Mokhtar"], settings);
@@ -433,7 +436,7 @@ describe("a whole game", () => {
     const second = await play(again);
     const fresh = second.filter((id) => !first.includes(id));
     expect(fresh).toHaveLength(8);
-    expect(getCrew("main").seen.size).toBe(18);
+    expect(getCrew(CREW).seen.size).toBe(18);
     expect(again.host.view.stock.fresh).toBe(0);
   });
 
@@ -620,7 +623,7 @@ describe("the show round", () => {
     expect(new Set(judges)).toEqual(new Set(r.seats.map((s) => s.pid)));
     for (let i = 1; i < judges.length; i++) expect(judges[i]).not.toBe(judges[i - 1]);
     // Made up fresh: nothing from the show round is remembered as seen.
-    expect([...getCrew("main").seen.keys()].some((id) => id.startsWith("show-"))).toBe(false);
+    expect([...getCrew(CREW).seen.keys()].some((id) => id.startsWith("show-"))).toBe(false);
   });
 
   it("gives a singer longer than a reader, and a silent judge's room times out as a miss", async () => {
@@ -672,6 +675,160 @@ describe("the show round", () => {
     await playUntil(off, () => (sawShow ||= off.host.view.cat === "x-show") || off.host.view.phase === "done", (i) => (i === 0 ? "right" : "wrong"));
     expect(sawShow).toBe(false);
     expect(cats).not.toContain("x-show");
+  });
+});
+
+describe("the bluff round", () => {
+  /** A room of phones that show questions in English (the test library's answers are in Latin letters), at the bluff round's first question. */
+  async function bluffing(names: string[], settings: Partial<GameSettings> = {}) {
+    const r = room(names, { types: ["tf"], questions: 20, show: false, mixed: false, bluff: true, ...settings });
+    r.seats.forEach((s) => s.send("lang", { lang: "en" }));
+    await begin(r);
+    await playUntil(r, () => r.host.view.cat === "x-bluff", () => "right");
+    if (r.host.view.phase === "intro") await tick(BLUFF_INTRO_MS + 50);
+    return r;
+  }
+  const at = (seat: Seat, text: string) => seat.view.q!.options!.findIndex((o) => o.en === text);
+
+  it("asks everyone for a false answer, then puts the real one among them", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar", "Salma"]);
+    const [a, b, c] = r.seats;
+    expect(a.view).toMatchObject({ phase: "write", round: 1, perRound: 3, bluff: { lang: "en", authors: null } });
+    expect(a.view.q).toMatchObject({ type: "bluff", options: null });
+    const real = (peek(r.code)!.question.a as { en: string }).en;
+    for (const seat of r.seats) expect(JSON.stringify(seat.view)).not.toContain(real);
+
+    a.send("lie", { text: "  the   Blue whale. " });
+    expect(a.view.yours.lie).toBe("the Blue whale");
+    // The others see that it is written, not what it says.
+    expect(b.view.players.map((p) => p.answered)).toEqual([true, false, false]);
+    expect(JSON.stringify(b.view)).not.toContain("Blue whale");
+    a.send("lie", { text: "Something else" }); // one each
+    expect(a.view.yours.lie).toBe("the Blue whale");
+    b.send("lie", { text: "Taha Hussein" });
+    c.send("lie", { text: "1919" });
+
+    // The vote opens as soon as everyone has written, every answer in the same style.
+    expect(a.view.phase).toBe("question");
+    expect(a.view.q!.options!.map((o) => o.en).sort()).toEqual([real.toUpperCase(), "1919", "BLUE WHALE", "TAHA HUSSEIN"].sort());
+    expect(a.view.bluff!.authors).toBeNull(); // nobody is told who wrote what yet
+    expect(a.view.yours.own).toBe(at(a, "BLUE WHALE"));
+    expect(errorCode(() => a.send("answer", { answer: at(a, "BLUE WHALE") }))).toBe("bad-request");
+
+    const before = r.seats.map((s) => me(s).score);
+    a.send("answer", { answer: at(a, real.toUpperCase()) });
+    b.send("answer", { answer: at(b, "BLUE WHALE") });
+    c.send("answer", { answer: at(c, "BLUE WHALE") });
+    expect(a.view.phase).toBe("reveal");
+    // 100 for the real one and 50 for each rival fooled.
+    expect(r.seats.map((s, i) => me(s).score - before[i])).toEqual([200, 0, 0]);
+    expect(r.seats.map((s) => me(s).correct)).toEqual([true, false, false]);
+    expect(a.view.bluff!.authors![at(a, "BLUE WHALE")]).toEqual([a.pid]);
+    expect(a.view.bluff!.authors![at(a, real.toUpperCase())]).toEqual([]);
+    expect(a.view.sol!.text.en).toBe(real);
+  });
+
+  it("sends back the real answer, the wrong language and an empty one, with the reason", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar"]);
+    const [a] = r.seats;
+    const real = (peek(r.code)!.question.a as { en: string }).en;
+    for (const [text, note] of [[real.toLowerCase(), "truth"], ["الحوت الأزرق", "lang"], ["  ...  ", "empty"]]) {
+      a.send("lie", { text });
+      expect(a.view.yours).toMatchObject({ lie: null, lieNote: note });
+    }
+    expect(r.seats[1].view.yours.lieNote).toBeNull();
+    a.send("lie", { text: "Banana" });
+    expect(a.view.yours).toMatchObject({ lie: "Banana", lieNote: null });
+  });
+
+  it("shares an option between people who wrote the same thing, and fills up with the game's own", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar", "Salma"]);
+    const [a, b, c] = r.seats;
+    a.send("lie", { text: "The Nile" });
+    b.send("lie", { text: "nile" });
+    // Salma writes nothing: the vote opens when the time is up.
+    expect(a.view.phase).toBe("write");
+    await tick(41_000);
+    expect(c.view.phase).toBe("question");
+    expect(c.view.q!.options).toHaveLength(4);
+    expect(b.view.yours.own).toBe(a.view.yours.own);
+    const before = r.seats.map((s) => me(s).score);
+    c.send("answer", { answer: at(c, "NILE") });
+    await tick(26_000);
+    expect(c.view.phase).toBe("reveal");
+    expect(r.seats.map((s, i) => me(s).score - before[i])).toEqual([50, 50, 0]);
+    expect(me(a).correct).toBeNull(); // did not vote
+  });
+
+  it("has three questions, remembers them, and carries on to the next round", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar"]);
+    const ids: string[] = [];
+    for (let i = 0; i < 3; i++) {
+      expect(r.host.view).toMatchObject({ phase: "write", qIndex: i });
+      ids.push(r.host.view.q!.id);
+      r.seats.forEach((s, n) => s.send("lie", { text: `Lie ${n}` }));
+      r.seats.forEach((s) => s.send("answer", { answer: truth(r.code) }));
+      expect(r.host.view.phase).toBe("reveal");
+      await tick(BLUFF_REVEAL_MS + 50);
+    }
+    expect(r.host.view.phase).toBe("scores");
+    expect(new Set(ids).size).toBe(3);
+    for (const id of ids) expect(getCrew(CREW).seen.has(id)).toBe(true);
+    // Answers made up by friends say nothing about how hard the question is.
+    for (const id of ids) expect(tallyOf(id)).toBeNull();
+  });
+
+  it("pays nothing for fooling your own team, and allows no help tools", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar", "Salma", "Omar"], { teams: 2, joker: true, fifty: true, time: true, peek: true });
+    const mates = (seat: Seat) => r.seats.filter((s) => s !== seat && me(s).team === me(seat).team);
+    const a = r.seats[0];
+    const mate = mates(a)[0];
+    const rival = r.seats.find((s) => me(s).team !== me(a).team)!;
+    r.seats.forEach((s, i) => s.send("lie", { text: `Lie ${i}` }));
+    const tools = { ...a.view.yours };
+    for (const tool of ["fifty", "time", "peek"]) a.send(tool);
+    const before = me(a).score;
+    mate.send("answer", { answer: at(mate, "LIE 0") });
+    rival.send("answer", { answer: at(rival, "LIE 0"), joker: true });
+    r.seats.filter((s) => s !== mate && s !== rival).forEach((s) => s.send("answer", { answer: truth(r.code), joker: true }));
+    expect(a.view.phase).toBe("reveal");
+    expect(me(a).score - before).toBe(150);
+    expect(a.view.yours).toMatchObject({ jokers: tools.jokers, fifty: tools.fifty, extra: tools.extra, peeks: tools.peeks });
+  });
+
+  it("plays in the language most phones show, and goes without the round when too few questions suit it", async () => {
+    // Arabic phones: none of the test library's answers are in Arabic letters.
+    const r = room(["Hamada", "Mokhtar"], { types: ["tf"], questions: 20, show: false, mixed: false, bluff: true });
+    await begin(r);
+    const cats = new Set<string | null>();
+    await playUntil(r, () => (cats.add(r.host.view.cat), r.host.view.phase === "done"), (i) => (i === 0 ? "right" : "wrong"));
+    expect(cats.has("x-bluff")).toBe(false);
+    // Two English phones to one Arabic: English.
+    const mixed = room(["Hamada", "Mokhtar", "Salma"], { types: ["tf"], questions: 20, show: false, bluff: true });
+    mixed.seats.slice(1).forEach((s) => s.send("lang", { lang: "en" }));
+    await begin(mixed);
+    await playUntil(mixed, () => mixed.host.view.cat === "x-bluff", () => "right");
+    if (mixed.host.view.phase === "intro") await tick(BLUFF_INTRO_MS + 50);
+    expect(mixed.host.view.bluff!.lang).toBe("en");
+    // And not at all when the host has it off.
+    const off = room(["Hamada", "Mokhtar"], { types: ["tf"], questions: 20, show: false, bluff: false });
+    off.seats.forEach((s) => s.send("lang", { lang: "en" }));
+    await begin(off);
+    const seen = new Set<string | null>();
+    await playUntil(off, () => (seen.add(off.host.view.cat), off.host.view.phase === "done"), (i) => (i === 0 ? "right" : "wrong"));
+    expect(seen.has("x-bluff")).toBe(false);
+  });
+
+  it("does not wait for someone who leaves while writing or voting", async () => {
+    const r = await bluffing(["Hamada", "Mokhtar", "Salma"]);
+    const [a, b, c] = r.seats;
+    a.send("lie", { text: "One" });
+    b.send("lie", { text: "Two" });
+    c.leaveFeed();
+    expect(a.view.phase).toBe("question");
+    a.send("answer", { answer: truth(r.code) });
+    b.leaveFeed();
+    expect(a.view.phase).toBe("reveal");
   });
 });
 
@@ -757,7 +914,7 @@ describe("an empty room", () => {
     await tick(60_000);
     // The question on the table ran out, and the room stopped there.
     expect(screen.view).toMatchObject({ phase: "reveal", qIndex: 0, hold: true });
-    expect(getCrew("main").seen.size).toBe(0);
+    expect(getCrew(CREW).seen.size).toBe(0);
     const back = watch(r.code, r.host.pid, r.host.token);
     expect(back.view.hold).toBe(false);
     await tick(1600);
@@ -766,9 +923,10 @@ describe("an empty room", () => {
 });
 
 describe("reporting a question", () => {
-  it("lets the host pull a wrong question, which is then never asked again", async () => {
+  it("lets the host pull a wrong question, which that crew is then never asked again", async () => {
+    const REPORTERS = "c0ffee0002";
     const settings = { types: ["emoji" as const], cats: ["a-film"] };
-    const r = room(["Hamada", "Mokhtar"], settings);
+    const r = room(["Hamada", "Mokhtar"], settings, "all", REPORTERS);
     expect(r.host.view.stock.total).toBe(6);
     await begin(r);
     const bad = r.host.view.q!.id;
@@ -778,9 +936,9 @@ describe("reporting a question", () => {
     expect(r.host.view.stock.total).toBe(5);
     r.host.send("stop");
 
-    // A fresh crew, so "unseen first" cannot hide it: it still never comes up.
-    resetCrew("main");
-    const next = room(["Hamada", "Mokhtar"], settings);
+    // The crew starts over, so "unseen first" cannot hide it: it still never comes up.
+    resetCrew(REPORTERS);
+    const next = room(["Hamada", "Mokhtar"], settings, "all", REPORTERS);
     expect(next.host.view.stock).toEqual({ total: 5, fresh: 5 });
     await begin(next);
     const asked: string[] = [];
@@ -790,6 +948,9 @@ describe("reporting a question", () => {
       await tick(REVEAL_MS + 50);
     }
     expect(asked).not.toContain(bad);
+
+    // Only for the crew that reported it: any stranger can host a game, and must not empty everyone's library.
+    expect(room(["Salma", "Omar"], settings, "all", "c0ffee0003").host.view.stock.total).toBe(6);
   });
 });
 

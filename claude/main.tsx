@@ -11,7 +11,6 @@ import { install, tidyRooms } from "./relay";
 import { placeOf, usePath } from "./router";
 import { connect, runtime } from "./runtime";
 import { watchCrews } from "./server/crews";
-import { watchFlags } from "./server/flags";
 import { setLibrary } from "./server/library";
 
 // ملوك الفوازير as a page on claude.ai: the same screens and game code as the
@@ -65,7 +64,7 @@ async function boot() {
     fetch("library.json")
       .then((res) => (res.ok ? (res.json() as Promise<{ questions: Question[] }>) : null))
       .catch(() => null),
-    connect().then(() => Promise.all([watchCrews(), watchFlags()])),
+    connect().then(watchCrews),
   ]);
   if (!library?.questions?.length) {
     root.render(<Failed lang={placeOf(location.hash.slice(1) ? `/${location.hash.slice(1).split("-")[0]}` : "/ar").lang} />);
