@@ -1,0 +1,4287 @@
+{
+ "pack": "w-cars-3",
+ "questions": [
+  {
+   "id": "w-cars-3-001",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية كورولا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Corolla?"
+   },
+   "a": {
+    "ar": "تويوتا",
+    "en": "Toyota"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toyota Corolla",
+     "ev": [
+      "Toyota",
+      "corolla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-002",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "سيفيك بتاعة أنهي ماركة عربيات؟",
+    "en": "The Civic is a car by which brand?"
+   },
+   "a": {
+    "ar": "هوندا",
+    "en": "Honda"
+   },
+   "x": [
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    },
+    {
+     "ar": "شيفروليه",
+     "en": "Chevrolet"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Honda Civic",
+     "ev": [
+      "Civic",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-003",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية إلنترا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Elantra?"
+   },
+   "a": {
+    "ar": "هيونداي",
+    "en": "Hyundai"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hyundai Elantra",
+     "ev": [
+      "Elantra",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-004",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "صني بتاعة أنهي ماركة عربيات؟",
+    "en": "The Sunny is a car by which brand?"
+   },
+   "a": {
+    "ar": "نيسان",
+    "en": "Nissan"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nissan Sunny",
+     "ev": [
+      "Sunny",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-005",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية لانسر من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Lancer?"
+   },
+   "a": {
+    "ar": "ميتسوبيشي",
+    "en": "Mitsubishi"
+   },
+   "x": [
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mitsubishi Lancer",
+     "ev": [
+      "Lancer",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-006",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "لوجان بتاعة أنهي ماركة عربيات؟",
+    "en": "The Logan is a car by which brand?"
+   },
+   "a": {
+    "ar": "رينو",
+    "en": "Renault"
+   },
+   "x": [
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dacia Logan",
+     "ev": [
+      "Renault",
+      "logan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-007",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية جولف من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Golf?"
+   },
+   "a": {
+    "ar": "فولكس فاجن",
+    "en": "Volkswagen"
+   },
+   "x": [
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volkswagen Golf",
+     "ev": [
+      "Golf",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-008",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "موستانج بتاعة أنهي ماركة عربيات؟",
+    "en": "The Mustang is a car by which brand?"
+   },
+   "a": {
+    "ar": "فورد",
+    "en": "Ford"
+   },
+   "x": [
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    },
+    {
+     "ar": "جيب",
+     "en": "Jeep"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ford Mustang",
+     "ev": [
+      "Mustang",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-009",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية كامارو من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Camaro?"
+   },
+   "a": {
+    "ar": "شيفروليه",
+    "en": "Chevrolet"
+   },
+   "x": [
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chevrolet Camaro",
+     "ev": [
+      "Chevrolet",
+      "camaro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-010",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "سبورتاج بتاعة أنهي ماركة عربيات؟",
+    "en": "The Sportage is a car by which brand?"
+   },
+   "a": {
+    "ar": "كيا",
+    "en": "Kia"
+   },
+   "x": [
+    {
+     "ar": "سوبارو",
+     "en": "Subaru"
+    },
+    {
+     "ar": "سوزوكي",
+     "en": "Suzuki"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kia Sportage",
+     "ev": [
+      "Kia",
+      "sportage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-011",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية لاند كروزر من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Land Cruiser?"
+   },
+   "a": {
+    "ar": "تويوتا",
+    "en": "Toyota"
+   },
+   "x": [
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toyota Land Cruiser",
+     "ev": [
+      "Toyota",
+      "land",
+      "cruiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-012",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "أكورد بتاعة أنهي ماركة عربيات؟",
+    "en": "The Accord is a car by which brand?"
+   },
+   "a": {
+    "ar": "هوندا",
+    "en": "Honda"
+   },
+   "x": [
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Honda Accord",
+     "ev": [
+      "Accord",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-013",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية باترول من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Patrol?"
+   },
+   "a": {
+    "ar": "نيسان",
+    "en": "Nissan"
+   },
+   "x": [
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    },
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nissan Patrol",
+     "ev": [
+      "Nissan",
+      "patrol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-014",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "توسان بتاعة أنهي ماركة عربيات؟",
+    "en": "The Tucson is a car by which brand?"
+   },
+   "a": {
+    "ar": "هيونداي",
+    "en": "Hyundai"
+   },
+   "x": [
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hyundai Tucson",
+     "ev": [
+      "Tucson",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-015",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية باجيرو من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Pajero?"
+   },
+   "a": {
+    "ar": "ميتسوبيشي",
+    "en": "Mitsubishi"
+   },
+   "x": [
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    },
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mitsubishi Pajero",
+     "ev": [
+      "Mitsubishi",
+      "pajero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-016",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "سويفت بتاعة أنهي ماركة عربيات؟",
+    "en": "The Swift is a car by which brand?"
+   },
+   "a": {
+    "ar": "سوزوكي",
+    "en": "Suzuki"
+   },
+   "x": [
+    {
+     "ar": "سوبارو",
+     "en": "Subaru"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    },
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suzuki Swift",
+     "ev": [
+      "Swift",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-017",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية أوكتافيا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Octavia?"
+   },
+   "a": {
+    "ar": "سكودا",
+    "en": "Škoda"
+   },
+   "x": [
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Škoda Octavia",
+     "ev": [
+      "Octavia",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-018",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "إيبيزا بتاعة أنهي ماركة عربيات؟",
+    "en": "The Ibiza is a car by which brand?"
+   },
+   "a": {
+    "ar": "سيات",
+    "en": "SEAT"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SEAT Ibiza",
+     "ev": [
+      "SEAT",
+      "ibiza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-019",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية أسترا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Astra?"
+   },
+   "a": {
+    "ar": "أوبل",
+    "en": "Opel"
+   },
+   "x": [
+    {
+     "ar": "رولز رويس",
+     "en": "Rolls-Royce"
+    },
+    {
+     "ar": "سكودا",
+     "en": "Škoda"
+    },
+    {
+     "ar": "تسلا",
+     "en": "Tesla"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Opel Astra",
+     "ev": [
+      "Astra",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-020",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "كورسا بتاعة أنهي ماركة عربيات؟",
+    "en": "The Corsa is a car by which brand?"
+   },
+   "a": {
+    "ar": "أوبل",
+    "en": "Opel"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Opel Corsa",
+     "ev": [
+      "Opel",
+      "corsa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-021",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية سايبرتراك من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Cybertruck?"
+   },
+   "a": {
+    "ar": "تسلا",
+    "en": "Tesla"
+   },
+   "x": [
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    },
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tesla Cybertruck",
+     "ev": [
+      "Tesla",
+      "cybertruck"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-022",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "تشيروكي بتاعة أنهي ماركة عربيات؟",
+    "en": "The Cherokee is a car by which brand?"
+   },
+   "a": {
+    "ar": "جيب",
+    "en": "Jeep"
+   },
+   "x": [
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jeep Cherokee",
+     "ev": [
+      "Cherokee",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-023",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية أفينتادور من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Aventador?"
+   },
+   "a": {
+    "ar": "لامبورجيني",
+    "en": "Lamborghini"
+   },
+   "x": [
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini Aventador",
+     "ev": [
+      "Aventador",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-024",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "ديابلو بتاعة أنهي ماركة عربيات؟",
+    "en": "The Diablo is a car by which brand?"
+   },
+   "a": {
+    "ar": "لامبورجيني",
+    "en": "Lamborghini"
+   },
+   "x": [
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini Diablo",
+     "ev": [
+      "Diablo",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-025",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية تيستاروسا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Testarossa?"
+   },
+   "a": {
+    "ar": "فيراري",
+    "en": "Ferrari"
+   },
+   "x": [
+    {
+     "ar": "كيا",
+     "en": "Kia"
+    },
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ferrari Testarossa",
+     "ev": [
+      "Testarossa",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-026",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "كايين بتاعة أنهي ماركة عربيات؟",
+    "en": "The Cayenne is a car by which brand?"
+   },
+   "a": {
+    "ar": "بورش",
+    "en": "Porsche"
+   },
+   "x": [
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Porsche Cayenne",
+     "ev": [
+      "Porsche",
+      "cayenne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-027",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية فيرون من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Veyron?"
+   },
+   "a": {
+    "ar": "بوجاتي",
+    "en": "Bugatti"
+   },
+   "x": [
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    },
+    {
+     "ar": "فورد",
+     "en": "Ford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bugatti Veyron",
+     "ev": [
+      "Bugatti",
+      "veyron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-028",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "كورفيت بتاعة أنهي ماركة عربيات؟",
+    "en": "The Corvette is a car by which brand?"
+   },
+   "a": {
+    "ar": "شيفروليه",
+    "en": "Chevrolet"
+   },
+   "x": [
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    },
+    {
+     "ar": "دودج",
+     "en": "Dodge"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chevrolet Corvette",
+     "ev": [
+      "Corvette",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-029",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية تشالنجر من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Challenger?"
+   },
+   "a": {
+    "ar": "دودج",
+    "en": "Dodge"
+   },
+   "x": [
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dodge Challenger",
+     "ev": [
+      "Dodge",
+      "challenger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-030",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "فانتوم بتاعة أنهي ماركة عربيات؟",
+    "en": "The Phantom is a car by which brand?"
+   },
+   "a": {
+    "ar": "رولز رويس",
+    "en": "Rolls-Royce"
+   },
+   "x": [
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Phantom VIII",
+     "ev": [
+      "Rolls-Royce",
+      "phantom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-031",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية لانوس من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Lanos?"
+   },
+   "a": {
+    "ar": "دايو",
+    "en": "Daewoo"
+   },
+   "x": [
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Daewoo Lanos",
+     "ev": [
+      "Lanos",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-032",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "تيبو بتاعة أنهي ماركة عربيات؟",
+    "en": "The Tipo is a car by which brand?"
+   },
+   "a": {
+    "ar": "فيات",
+    "en": "Fiat"
+   },
+   "x": [
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fiat Tipo",
+     "ev": [
+      "Fiat",
+      "tipo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-033",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية كليو من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Clio?"
+   },
+   "a": {
+    "ar": "رينو",
+    "en": "Renault"
+   },
+   "x": [
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "بوجاتي",
+     "en": "Bugatti"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Renault Clio",
+     "ev": [
+      "Clio",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-034",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "امبريزا بتاعة أنهي ماركة عربيات؟",
+    "en": "The Impreza is a car by which brand?"
+   },
+   "a": {
+    "ar": "سوبارو",
+    "en": "Subaru"
+   },
+   "x": [
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    },
+    {
+     "ar": "مازيراتي",
+     "en": "Maserati"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Subaru Impreza",
+     "ev": [
+      "Subaru",
+      "impreza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-035",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية كواتروبورتي من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Quattroporte?"
+   },
+   "a": {
+    "ar": "مازيراتي",
+    "en": "Maserati"
+   },
+   "x": [
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    },
+    {
+     "ar": "فورد",
+     "en": "Ford"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maserati Quattroporte",
+     "ev": [
+      "Quattroporte",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-036",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "كونتيننتال جي تي بتاعة أنهي ماركة عربيات؟",
+    "en": "The Continental GT is a car by which brand?"
+   },
+   "a": {
+    "ar": "بنتلي",
+    "en": "Bentley"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bentley Continental GT",
+     "ev": [
+      "Bentley",
+      "continental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-037",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية جوليا من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Giulia?"
+   },
+   "a": {
+    "ar": "ألفا روميو",
+    "en": "Alfa Romeo"
+   },
+   "x": [
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    },
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alfa Romeo Giulia",
+     "ev": [
+      "Giulia",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-038",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "إسكاليد بتاعة أنهي ماركة عربيات؟",
+    "en": "The Escalade is a car by which brand?"
+   },
+   "a": {
+    "ar": "كاديلاك",
+    "en": "Cadillac"
+   },
+   "x": [
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cadillac Escalade",
+     "ev": [
+      "Escalade",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-039",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية فانكويش من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Vanquish?"
+   },
+   "a": {
+    "ar": "أستون مارتن",
+    "en": "Aston Martin"
+   },
+   "x": [
+    {
+     "ar": "دايو",
+     "en": "Daewoo"
+    },
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "ماكلارين",
+     "en": "McLaren"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aston Martin Vanquish",
+     "ev": [
+      "Vanquish",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-040",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "ميورا بتاعة أنهي ماركة عربيات؟",
+    "en": "The Miura is a car by which brand?"
+   },
+   "a": {
+    "ar": "لامبورجيني",
+    "en": "Lamborghini"
+   },
+   "x": [
+    {
+     "ar": "نيسان",
+     "en": "Nissan"
+    },
+    {
+     "ar": "سوبارو",
+     "en": "Subaru"
+    },
+    {
+     "ar": "سوزوكي",
+     "en": "Suzuki"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini Miura",
+     "ev": [
+      "Miura",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-041",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "model-maker",
+   "q": {
+    "ar": "عربية بيكانتو من إنتاج أنهي شركة؟",
+    "en": "Which company makes the Picanto?"
+   },
+   "a": {
+    "ar": "كيا",
+    "en": "Kia"
+   },
+   "x": [
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    },
+    {
+     "ar": "شيفروليه",
+     "en": "Chevrolet"
+    },
+    {
+     "ar": "دودج",
+     "en": "Dodge"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kia Picanto",
+     "ev": [
+      "Kia",
+      "picanto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-043",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار هيثرو في أنهي مدينة؟",
+    "en": "Which city does Heathrow airport serve?"
+   },
+   "a": {
+    "ar": "لندن",
+    "en": "London"
+   },
+   "x": [
+    {
+     "ar": "بيروت",
+     "en": "Beirut"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    },
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heathrow Airport",
+     "ev": [
+      "London",
+      "heathrow",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-044",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار شارل ديجول في أنهي مدينة؟",
+    "en": "Which city does Charles de Gaulle airport serve?"
+   },
+   "a": {
+    "ar": "باريس",
+    "en": "Paris"
+   },
+   "x": [
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charles de Gaulle Airport",
+     "ev": [
+      "Paris",
+      "charles",
+      "gaulle",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-045",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار جون كينيدي (JFK) في أنهي مدينة؟",
+    "en": "Which city does John F. Kennedy (JFK) airport serve?"
+   },
+   "a": {
+    "ar": "نيويورك",
+    "en": "New York"
+   },
+   "x": [
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "جدة",
+     "en": "Jeddah"
+    },
+    {
+     "ar": "لندن",
+     "en": "London"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "John F. Kennedy International Airport",
+     "ev": [
+      "New York",
+      "john",
+      "kennedy",
+      "jfk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-046",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار الملكة علياء في أنهي مدينة؟",
+    "en": "Which city does Queen Alia airport serve?"
+   },
+   "a": {
+    "ar": "عمان",
+    "en": "Amman"
+   },
+   "x": [
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "نيودلهي",
+     "en": "Delhi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Queen Alia International Airport",
+     "ev": [
+      "Amman",
+      "queen",
+      "alia",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-047",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار رفيق الحريري في أنهي مدينة؟",
+    "en": "Which city does Rafic Hariri airport serve?"
+   },
+   "a": {
+    "ar": "بيروت",
+    "en": "Beirut"
+   },
+   "x": [
+    {
+     "ar": "أمستردام",
+     "en": "Amsterdam"
+    },
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    },
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beirut–Rafic Hariri International Airport",
+     "ev": [
+      "Beirut",
+      "rafic",
+      "hariri",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-048",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار حمد الدولي في أنهي مدينة؟",
+    "en": "Which city does Hamad International airport serve?"
+   },
+   "a": {
+    "ar": "الدوحة",
+    "en": "Doha"
+   },
+   "x": [
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    },
+    {
+     "ar": "أمستردام",
+     "en": "Amsterdam"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hamad International Airport",
+     "ev": [
+      "Doha",
+      "hamad",
+      "international",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-049",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار الملك عبد العزيز في أنهي مدينة؟",
+    "en": "Which city does King Abdulaziz airport serve?"
+   },
+   "a": {
+    "ar": "جدة",
+    "en": "Jeddah"
+   },
+   "x": [
+    {
+     "ar": "الجزائر العاصمة",
+     "en": "Algiers"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "بيروت",
+     "en": "Beirut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "King Abdulaziz International Airport",
+     "ev": [
+      "Jeddah",
+      "king",
+      "abdulaziz",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-052",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار تشانجي في أنهي مدينة؟",
+    "en": "Which city does Changi airport serve?"
+   },
+   "a": {
+    "ar": "سنغافورة",
+    "en": "Singapore"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "كازابلانكا",
+     "en": "Casablanca"
+    },
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Changi Airport",
+     "ev": [
+      "Singapore",
+      "changi",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-053",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار سخيبول في أنهي مدينة؟",
+    "en": "Which city does Schiphol airport serve?"
+   },
+   "a": {
+    "ar": "أمستردام",
+    "en": "Amsterdam"
+   },
+   "x": [
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "بيروت",
+     "en": "Beirut"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amsterdam Airport Schiphol",
+     "ev": [
+      "Schiphol",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-054",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار ليوناردو دافنشي (فيوميتشينو) في أنهي مدينة؟",
+    "en": "Which city does Leonardo da Vinci (Fiumicino) airport serve?"
+   },
+   "a": {
+    "ar": "روما",
+    "en": "Rome"
+   },
+   "x": [
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leonardo da Vinci–Fiumicino Airport",
+     "ev": [
+      "Rome",
+      "leonardo",
+      "vinci",
+      "fiumicino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-055",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار مالبينسا في أنهي مدينة؟",
+    "en": "Which city does Malpensa airport serve?"
+   },
+   "a": {
+    "ar": "ميلانو",
+    "en": "Milan"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Amman"
+    },
+    {
+     "ar": "نيودلهي",
+     "en": "Delhi"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Milan Malpensa Airport",
+     "ev": [
+      "Milan",
+      "malpensa",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-056",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار أوهير في أنهي مدينة؟",
+    "en": "Which city does O'Hare airport serve?"
+   },
+   "a": {
+    "ar": "شيكاجو",
+    "en": "Chicago"
+   },
+   "x": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    },
+    {
+     "ar": "كازابلانكا",
+     "en": "Casablanca"
+    },
+    {
+     "ar": "الدوحة",
+     "en": "Doha"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "O'Hare International Airport",
+     "ev": [
+      "Chicago",
+      "hare",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-057",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار باراخاس في أنهي مدينة؟",
+    "en": "Which city does Barajas airport serve?"
+   },
+   "a": {
+    "ar": "مدريد",
+    "en": "Madrid"
+   },
+   "x": [
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Madrid–Barajas Airport",
+     "ev": [
+      "Barajas",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-058",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار هانيدا في أنهي مدينة؟",
+    "en": "Which city does Haneda airport serve?"
+   },
+   "a": {
+    "ar": "طوكيو",
+    "en": "Tokyo"
+   },
+   "x": [
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    },
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Haneda Airport",
+     "ev": [
+      "Tokyo",
+      "haneda",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-059",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار إنتشون في أنهي مدينة؟",
+    "en": "Which city does Incheon airport serve?"
+   },
+   "a": {
+    "ar": "سيول",
+    "en": "Seoul"
+   },
+   "x": [
+    {
+     "ar": "عمان",
+     "en": "Amman"
+    },
+    {
+     "ar": "نيودلهي",
+     "en": "Delhi"
+    },
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Incheon International Airport",
+     "ev": [
+      "Seoul",
+      "incheon",
+      "airport",
+      "served"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-060",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار صبيحة كوكجن في أنهي مدينة؟",
+    "en": "Which city does Sabiha Gökçen airport serve?"
+   },
+   "a": {
+    "ar": "إسطنبول",
+    "en": "Istanbul"
+   },
+   "x": [
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "بيروت",
+     "en": "Beirut"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sabiha Gökçen International Airport",
+     "ev": [
+      "Istanbul",
+      "sabiha",
+      "gokcen",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-061",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار هواري بومدين في أنهي مدينة؟",
+    "en": "Which city does Houari Boumediene airport serve?"
+   },
+   "a": {
+    "ar": "الجزائر العاصمة",
+    "en": "Algiers"
+   },
+   "x": [
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "سنغافورة",
+     "en": "Singapore"
+    },
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Houari Boumediene Airport",
+     "ev": [
+      "Algiers",
+      "houari",
+      "boumediene",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-062",
+   "cat": "w-cars",
+   "d": 3,
+   "type": "mc",
+   "set": "airport-city",
+   "q": {
+    "ar": "مطار أنديرا غاندي في أنهي مدينة؟",
+    "en": "Which city does Indira Gandhi airport serve?"
+   },
+   "a": {
+    "ar": "نيودلهي",
+    "en": "Delhi"
+   },
+   "x": [
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Indira Gandhi International Airport",
+     "ev": [
+      "Delhi",
+      "indira",
+      "gandhi",
+      "airport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-063",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ألماني؟",
+    "en": "Which of these is not a German car brand?"
+   },
+   "a": {
+    "ar": "سوبارو",
+    "en": "Subaru"
+   },
+   "x": [
+    {
+     "ar": "مرسيدس",
+     "en": "Mercedes-Benz"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    }
+   ],
+   "why": {
+    "ar": "سوبارو ماركة ياباني، والباقي ماركة ألماني.",
+    "en": "Subaru is a Japanese car brand; each of the others is a German car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Subaru",
+     "ev": [
+      "Subaru",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mercedes-Benz",
+     "ev": [
+      "Mercedes-Benz",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Porsche",
+     "ev": [
+      "Porsche",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Volkswagen",
+     "ev": [
+      "Volkswagen",
+      "German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-064",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ألماني؟",
+    "en": "Which of these is not a German car brand?"
+   },
+   "a": {
+    "ar": "جاجوار",
+    "en": "Jaguar"
+   },
+   "x": [
+    {
+     "ar": "أوبل",
+     "en": "Opel"
+    },
+    {
+     "ar": "أودي",
+     "en": "Audi"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    }
+   ],
+   "why": {
+    "ar": "جاجوار ماركة إنجليزي، والباقي ماركة ألماني.",
+    "en": "Jaguar is a British car brand; each of the others is a German car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaguar Cars",
+     "ev": [
+      "Jaguar Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Opel",
+     "ev": [
+      "Opel",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Audi",
+     "ev": [
+      "Audi",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "BMW",
+     "ev": [
+      "BMW",
+      "German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-065",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ألماني؟",
+    "en": "Which of these is not a German car brand?"
+   },
+   "a": {
+    "ar": "رولز رويس",
+    "en": "Rolls-Royce"
+   },
+   "x": [
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "مرسيدس",
+     "en": "Mercedes-Benz"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    }
+   ],
+   "why": {
+    "ar": "رولز رويس ماركة إنجليزي، والباقي ماركة ألماني.",
+    "en": "Rolls-Royce is a British car brand; each of the others is a German car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Motor Cars",
+     "ev": [
+      "Rolls-Royce Motor Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Volkswagen",
+     "ev": [
+      "Volkswagen",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mercedes-Benz",
+     "ev": [
+      "Mercedes-Benz",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "BMW",
+     "ev": [
+      "BMW",
+      "German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-066",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ألماني؟",
+    "en": "Which of these is not a German car brand?"
+   },
+   "a": {
+    "ar": "بيجو",
+    "en": "Peugeot"
+   },
+   "x": [
+    {
+     "ar": "أوبل",
+     "en": "Opel"
+    },
+    {
+     "ar": "بورش",
+     "en": "Porsche"
+    },
+    {
+     "ar": "أودي",
+     "en": "Audi"
+    }
+   ],
+   "why": {
+    "ar": "بيجو ماركة فرنساوي، والباقي ماركة ألماني.",
+    "en": "Peugeot is a French car brand; each of the others is a German car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peugeot",
+     "ev": [
+      "Peugeot",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Opel",
+     "ev": [
+      "Opel",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Porsche",
+     "ev": [
+      "Porsche",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Audi",
+     "ev": [
+      "Audi",
+      "German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-067",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ياباني؟",
+    "en": "Which of these is not a Japanese car brand?"
+   },
+   "a": {
+    "ar": "دودج",
+    "en": "Dodge"
+   },
+   "x": [
+    {
+     "ar": "لكزس",
+     "en": "Lexus"
+    },
+    {
+     "ar": "نيسان",
+     "en": "Nissan"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    }
+   ],
+   "why": {
+    "ar": "دودج ماركة أمريكاني، والباقي ماركة ياباني.",
+    "en": "Dodge is an American car brand; each of the others is a Japanese car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dodge",
+     "ev": [
+      "Dodge",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lexus",
+     "ev": [
+      "Lexus",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nissan",
+     "ev": [
+      "Nissan",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Toyota",
+     "ev": [
+      "Toyota",
+      "Japanese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-068",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ياباني؟",
+    "en": "Which of these is not a Japanese car brand?"
+   },
+   "a": {
+    "ar": "أستون مارتن",
+    "en": "Aston Martin"
+   },
+   "x": [
+    {
+     "ar": "مازدا",
+     "en": "Mazda"
+    },
+    {
+     "ar": "سوبارو",
+     "en": "Subaru"
+    },
+    {
+     "ar": "سوزوكي",
+     "en": "Suzuki"
+    }
+   ],
+   "why": {
+    "ar": "أستون مارتن ماركة إنجليزي، والباقي ماركة ياباني.",
+    "en": "Aston Martin is a British car brand; each of the others is a Japanese car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aston Martin",
+     "ev": [
+      "Aston Martin",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mazda",
+     "ev": [
+      "Mazda",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Subaru",
+     "ev": [
+      "Subaru",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suzuki",
+     "ev": [
+      "Suzuki",
+      "Japanese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-069",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ياباني؟",
+    "en": "Which of these is not a Japanese car brand?"
+   },
+   "a": {
+    "ar": "أوبل",
+    "en": "Opel"
+   },
+   "x": [
+    {
+     "ar": "نيسان",
+     "en": "Nissan"
+    },
+    {
+     "ar": "مازدا",
+     "en": "Mazda"
+    },
+    {
+     "ar": "سوزوكي",
+     "en": "Suzuki"
+    }
+   ],
+   "why": {
+    "ar": "أوبل ماركة ألماني، والباقي ماركة ياباني.",
+    "en": "Opel is a German car brand; each of the others is a Japanese car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Opel",
+     "ev": [
+      "Opel",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nissan",
+     "ev": [
+      "Nissan",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mazda",
+     "ev": [
+      "Mazda",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suzuki",
+     "ev": [
+      "Suzuki",
+      "Japanese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-070",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة ياباني؟",
+    "en": "Which of these is not a Japanese car brand?"
+   },
+   "a": {
+    "ar": "بي إم دبليو",
+    "en": "BMW"
+   },
+   "x": [
+    {
+     "ar": "سوبارو",
+     "en": "Subaru"
+    },
+    {
+     "ar": "لكزس",
+     "en": "Lexus"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    }
+   ],
+   "why": {
+    "ar": "بي إم دبليو ماركة ألماني، والباقي ماركة ياباني.",
+    "en": "BMW is a German car brand; each of the others is a Japanese car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "BMW",
+     "ev": [
+      "BMW",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Subaru",
+     "ev": [
+      "Subaru",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lexus",
+     "ev": [
+      "Lexus",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Toyota",
+     "ev": [
+      "Toyota",
+      "Japanese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-071",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إيطالي؟",
+    "en": "Which of these is not an Italian car brand?"
+   },
+   "a": {
+    "ar": "جيب",
+    "en": "Jeep"
+   },
+   "x": [
+    {
+     "ar": "مازيراتي",
+     "en": "Maserati"
+    },
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    }
+   ],
+   "why": {
+    "ar": "جيب ماركة أمريكاني، والباقي ماركة إيطالي.",
+    "en": "Jeep is an American car brand; each of the others is an Italian car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jeep",
+     "ev": [
+      "Jeep",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maserati",
+     "ev": [
+      "Maserati",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ferrari",
+     "ev": [
+      "Ferrari",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alfa Romeo",
+     "ev": [
+      "Alfa Romeo",
+      "Italian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-072",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إيطالي؟",
+    "en": "Which of these is not an Italian car brand?"
+   },
+   "a": {
+    "ar": "شيفروليه",
+    "en": "Chevrolet"
+   },
+   "x": [
+    {
+     "ar": "لامبورجيني",
+     "en": "Lamborghini"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    },
+    {
+     "ar": "لانسيا",
+     "en": "Lancia"
+    }
+   ],
+   "why": {
+    "ar": "شيفروليه ماركة أمريكاني، والباقي ماركة إيطالي.",
+    "en": "Chevrolet is an American car brand; each of the others is an Italian car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chevrolet",
+     "ev": [
+      "Chevrolet",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lamborghini",
+     "ev": [
+      "Lamborghini",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fiat",
+     "ev": [
+      "Fiat",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lancia",
+     "ev": [
+      "Lancia",
+      "Italian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-073",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إيطالي؟",
+    "en": "Which of these is not an Italian car brand?"
+   },
+   "a": {
+    "ar": "رينو",
+    "en": "Renault"
+   },
+   "x": [
+    {
+     "ar": "لانسيا",
+     "en": "Lancia"
+    },
+    {
+     "ar": "فيات",
+     "en": "Fiat"
+    },
+    {
+     "ar": "لامبورجيني",
+     "en": "Lamborghini"
+    }
+   ],
+   "why": {
+    "ar": "رينو ماركة فرنساوي، والباقي ماركة إيطالي.",
+    "en": "Renault is a French car brand; each of the others is an Italian car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Renault",
+     "ev": [
+      "Renault",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lancia",
+     "ev": [
+      "Lancia",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fiat",
+     "ev": [
+      "Fiat",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lamborghini",
+     "ev": [
+      "Lamborghini",
+      "Italian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-074",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إيطالي؟",
+    "en": "Which of these is not an Italian car brand?"
+   },
+   "a": {
+    "ar": "سيتروين",
+    "en": "Citroën"
+   },
+   "x": [
+    {
+     "ar": "ألفا روميو",
+     "en": "Alfa Romeo"
+    },
+    {
+     "ar": "فيراري",
+     "en": "Ferrari"
+    },
+    {
+     "ar": "مازيراتي",
+     "en": "Maserati"
+    }
+   ],
+   "why": {
+    "ar": "سيتروين ماركة فرنساوي، والباقي ماركة إيطالي.",
+    "en": "Citroën is a French car brand; each of the others is an Italian car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Citroën",
+     "ev": [
+      "Citroën",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alfa Romeo",
+     "ev": [
+      "Alfa Romeo",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ferrari",
+     "ev": [
+      "Ferrari",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maserati",
+     "ev": [
+      "Maserati",
+      "Italian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-075",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة فرنساوي؟",
+    "en": "Which of these is not a French car brand?"
+   },
+   "a": {
+    "ar": "فولكس فاجن",
+    "en": "Volkswagen"
+   },
+   "x": [
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    },
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    }
+   ],
+   "why": {
+    "ar": "فولكس فاجن ماركة ألماني، والباقي ماركة فرنساوي.",
+    "en": "Volkswagen is a German car brand; each of the others is a French car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volkswagen",
+     "ev": [
+      "Volkswagen",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Citroën",
+     "ev": [
+      "Citroën",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Renault",
+     "ev": [
+      "Renault",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peugeot",
+     "ev": [
+      "Peugeot",
+      "French"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-076",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة فرنساوي؟",
+    "en": "Which of these is not a French car brand?"
+   },
+   "a": {
+    "ar": "بنتلي",
+    "en": "Bentley"
+   },
+   "x": [
+    {
+     "ar": "رينو",
+     "en": "Renault"
+    },
+    {
+     "ar": "بيجو",
+     "en": "Peugeot"
+    },
+    {
+     "ar": "سيتروين",
+     "en": "Citroën"
+    }
+   ],
+   "why": {
+    "ar": "بنتلي ماركة إنجليزي، والباقي ماركة فرنساوي.",
+    "en": "Bentley is a British car brand; each of the others is a French car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bentley",
+     "ev": [
+      "Bentley",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Renault",
+     "ev": [
+      "Renault",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peugeot",
+     "ev": [
+      "Peugeot",
+      "French"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Citroën",
+     "ev": [
+      "Citroën",
+      "French"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-077",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة أمريكاني؟",
+    "en": "Which of these is not an American car brand?"
+   },
+   "a": {
+    "ar": "لاند روفر",
+    "en": "Land Rover"
+   },
+   "x": [
+    {
+     "ar": "شيفروليه",
+     "en": "Chevrolet"
+    },
+    {
+     "ar": "جيب",
+     "en": "Jeep"
+    },
+    {
+     "ar": "فورد",
+     "en": "Ford"
+    }
+   ],
+   "why": {
+    "ar": "لاند روفر ماركة إنجليزي، والباقي ماركة أمريكاني.",
+    "en": "Land Rover is a British car brand; each of the others is an American car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Land Rover",
+     "ev": [
+      "Land Rover",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chevrolet",
+     "ev": [
+      "Chevrolet",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jeep",
+     "ev": [
+      "Jeep",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ford Motor Company",
+     "ev": [
+      "Ford Motor Company",
+      "American"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-078",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة أمريكاني؟",
+    "en": "Which of these is not an American car brand?"
+   },
+   "a": {
+    "ar": "مازيراتي",
+    "en": "Maserati"
+   },
+   "x": [
+    {
+     "ar": "دودج",
+     "en": "Dodge"
+    },
+    {
+     "ar": "تسلا",
+     "en": "Tesla"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    }
+   ],
+   "why": {
+    "ar": "مازيراتي ماركة إيطالي، والباقي ماركة أمريكاني.",
+    "en": "Maserati is an Italian car brand; each of the others is an American car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maserati",
+     "ev": [
+      "Maserati",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dodge",
+     "ev": [
+      "Dodge",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tesla, Inc.",
+     "ev": [
+      "Tesla, Inc.",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cadillac",
+     "ev": [
+      "Cadillac",
+      "American"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-079",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة أمريكاني؟",
+    "en": "Which of these is not an American car brand?"
+   },
+   "a": {
+    "ar": "بورش",
+    "en": "Porsche"
+   },
+   "x": [
+    {
+     "ar": "تسلا",
+     "en": "Tesla"
+    },
+    {
+     "ar": "كاديلاك",
+     "en": "Cadillac"
+    },
+    {
+     "ar": "دودج",
+     "en": "Dodge"
+    }
+   ],
+   "why": {
+    "ar": "بورش ماركة ألماني، والباقي ماركة أمريكاني.",
+    "en": "Porsche is a German car brand; each of the others is an American car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Porsche",
+     "ev": [
+      "Porsche",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tesla, Inc.",
+     "ev": [
+      "Tesla, Inc.",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cadillac",
+     "ev": [
+      "Cadillac",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dodge",
+     "ev": [
+      "Dodge",
+      "American"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-080",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة أمريكاني؟",
+    "en": "Which of these is not an American car brand?"
+   },
+   "a": {
+    "ar": "ألفا روميو",
+    "en": "Alfa Romeo"
+   },
+   "x": [
+    {
+     "ar": "جيب",
+     "en": "Jeep"
+    },
+    {
+     "ar": "فورد",
+     "en": "Ford"
+    },
+    {
+     "ar": "شيفروليه",
+     "en": "Chevrolet"
+    }
+   ],
+   "why": {
+    "ar": "ألفا روميو ماركة إيطالي، والباقي ماركة أمريكاني.",
+    "en": "Alfa Romeo is an Italian car brand; each of the others is an American car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alfa Romeo",
+     "ev": [
+      "Alfa Romeo",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jeep",
+     "ev": [
+      "Jeep",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ford Motor Company",
+     "ev": [
+      "Ford Motor Company",
+      "American"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chevrolet",
+     "ev": [
+      "Chevrolet",
+      "American"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-081",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إنجليزي؟",
+    "en": "Which of these is not a British car brand?"
+   },
+   "a": {
+    "ar": "لامبورجيني",
+    "en": "Lamborghini"
+   },
+   "x": [
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "جاجوار",
+     "en": "Jaguar"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    }
+   ],
+   "why": {
+    "ar": "لامبورجيني ماركة إيطالي، والباقي ماركة إنجليزي.",
+    "en": "Lamborghini is an Italian car brand; each of the others is a British car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini",
+     "ev": [
+      "Lamborghini",
+      "Italian"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bentley",
+     "ev": [
+      "Bentley",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jaguar Cars",
+     "ev": [
+      "Jaguar Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aston Martin",
+     "ev": [
+      "Aston Martin",
+      "British"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-082",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إنجليزي؟",
+    "en": "Which of these is not a British car brand?"
+   },
+   "a": {
+    "ar": "أودي",
+    "en": "Audi"
+   },
+   "x": [
+    {
+     "ar": "رولز رويس",
+     "en": "Rolls-Royce"
+    },
+    {
+     "ar": "لاند روفر",
+     "en": "Land Rover"
+    },
+    {
+     "ar": "لوتس",
+     "en": "Lotus"
+    }
+   ],
+   "why": {
+    "ar": "أودي ماركة ألماني، والباقي ماركة إنجليزي.",
+    "en": "Audi is a German car brand; each of the others is a British car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Audi",
+     "ev": [
+      "Audi",
+      "German"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Motor Cars",
+     "ev": [
+      "Rolls-Royce Motor Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Land Rover",
+     "ev": [
+      "Land Rover",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lotus Cars",
+     "ev": [
+      "Lotus Cars",
+      "British"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-083",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إنجليزي؟",
+    "en": "Which of these is not a British car brand?"
+   },
+   "a": {
+    "ar": "نيسان",
+    "en": "Nissan"
+   },
+   "x": [
+    {
+     "ar": "جاجوار",
+     "en": "Jaguar"
+    },
+    {
+     "ar": "لاند روفر",
+     "en": "Land Rover"
+    },
+    {
+     "ar": "رولز رويس",
+     "en": "Rolls-Royce"
+    }
+   ],
+   "why": {
+    "ar": "نيسان ماركة ياباني، والباقي ماركة إنجليزي.",
+    "en": "Nissan is a Japanese car brand; each of the others is a British car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nissan",
+     "ev": [
+      "Nissan",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jaguar Cars",
+     "ev": [
+      "Jaguar Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Land Rover",
+     "ev": [
+      "Land Rover",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Motor Cars",
+     "ev": [
+      "Rolls-Royce Motor Cars",
+      "British"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-084",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-car",
+   "q": {
+    "ar": "مين فيهم مش ماركة إنجليزي؟",
+    "en": "Which of these is not a British car brand?"
+   },
+   "a": {
+    "ar": "سوزوكي",
+    "en": "Suzuki"
+   },
+   "x": [
+    {
+     "ar": "لوتس",
+     "en": "Lotus"
+    },
+    {
+     "ar": "بنتلي",
+     "en": "Bentley"
+    },
+    {
+     "ar": "أستون مارتن",
+     "en": "Aston Martin"
+    }
+   ],
+   "why": {
+    "ar": "سوزوكي ماركة ياباني، والباقي ماركة إنجليزي.",
+    "en": "Suzuki is a Japanese car brand; each of the others is a British car brand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suzuki",
+     "ev": [
+      "Suzuki",
+      "Japanese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lotus Cars",
+     "ev": [
+      "Lotus Cars",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bentley",
+     "ev": [
+      "Bentley",
+      "British"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aston Martin",
+     "ev": [
+      "Aston Martin",
+      "British"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-085",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "order",
+   "set": "transport-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول رحلة للأخوين رايت",
+     "en": "The Wright brothers' first flight",
+     "v": "1903"
+    },
+    {
+     "ar": "افتتاح قناة بنما",
+     "en": "The Panama Canal opens",
+     "v": "1914"
+    },
+    {
+     "ar": "افتتاح نفق المانش",
+     "en": "The Channel Tunnel opens",
+     "v": "1994"
+    },
+    {
+     "ar": "طيارة A380 تبدأ رحلاتها",
+     "en": "The Airbus A380 enters service",
+     "v": "2007"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wright brothers",
+     "ev": [
+      "1903",
+      "wright",
+      "brothers",
+      "flight"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Panama Canal",
+     "ev": [
+      "1914",
+      "panama",
+      "canal",
+      "put"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Channel Tunnel",
+     "ev": [
+      "1994",
+      "channel",
+      "tunnel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Airbus A380",
+     "ev": [
+      "2007",
+      "airbus",
+      "a380"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-086",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "order",
+   "set": "transport-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "قطر الشرق السريع يبدأ",
+     "en": "The Orient Express starts running",
+     "v": "1883"
+    },
+    {
+     "ar": "كارثة هيندنبورج",
+     "en": "The Hindenburg disaster",
+     "v": "1937"
+    },
+    {
+     "ar": "أول قطر طلقة في اليابان",
+     "en": "Japan's first bullet train",
+     "v": "1964"
+    },
+    {
+     "ar": "أول رحلة للبوينج 747",
+     "en": "The Boeing 747 first flies",
+     "v": "1969"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orient Express",
+     "ev": [
+      "1883",
+      "orient",
+      "express"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hindenburg disaster",
+     "ev": [
+      "1937",
+      "hindenburg",
+      "put",
+      "disaster"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shinkansen",
+     "ev": [
+      "1964",
+      "japan",
+      "shinkansen",
+      "bullet"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boeing 747",
+     "ev": [
+      "1969",
+      "boeing",
+      "747",
+      "orders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-087",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "order",
+   "set": "transport-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول مترو في العالم (لندن)",
+     "en": "London's Underground opens",
+     "v": "1863"
+    },
+    {
+     "ar": "افتتاح قناة السويس",
+     "en": "The Suez Canal opens",
+     "v": "1869"
+    },
+    {
+     "ar": "غرق تيتانيك",
+     "en": "The Titanic sinks",
+     "v": "1912"
+    },
+    {
+     "ar": "افتتاح مترو القاهرة",
+     "en": "The Cairo Metro opens",
+     "v": "1987"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "London Underground",
+     "ev": [
+      "1863",
+      "london",
+      "underground"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suez Canal",
+     "ev": [
+      "1869",
+      "suez",
+      "canal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Titanic",
+     "ev": [
+      "1912",
+      "titanic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cairo Metro",
+     "ev": [
+      "1987",
+      "cairometro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-088",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "order",
+   "set": "transport-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "عربية بنز الأولى",
+     "en": "Karl Benz patents his car",
+     "v": "1886"
+    },
+    {
+     "ar": "أول فورد موديل تي",
+     "en": "The first Ford Model T",
+     "v": "1908"
+    },
+    {
+     "ar": "ليندبرج يعبر الأطلنطي لوحده",
+     "en": "Lindbergh flies the Atlantic alone",
+     "v": "1927"
+    },
+    {
+     "ar": "أول رحلة تجارية للكونكورد",
+     "en": "The Concorde enters service",
+     "v": "1976"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Benz Patent-Motorwagen",
+     "ev": [
+      "1886",
+      "karl",
+      "benz",
+      "patent"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ford Model T",
+     "ev": [
+      "1908",
+      "ford",
+      "model"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Charles Lindbergh",
+     "ev": [
+      "1927",
+      "lindbergh",
+      "charles",
+      "alone"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Concorde",
+     "ev": [
+      "1976",
+      "concorde",
+      "service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-089",
+   "cat": "w-cars",
+   "d": 1,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "أول رحلة للأخوين رايت: كان سنة كام؟",
+    "en": "The Wright brothers' first flight: in which year?"
+   },
+   "a": 1903,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wright brothers",
+     "ev": [
+      "1903",
+      "wright",
+      "brothers",
+      "flight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-090",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "افتتاح قناة بنما: كان سنة كام؟",
+    "en": "The Panama Canal opens: in which year?"
+   },
+   "a": 1914,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Panama Canal",
+     "ev": [
+      "1914",
+      "panama",
+      "canal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-091",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "أول فورد موديل تي: كان سنة كام؟",
+    "en": "The first Ford Model T: in which year?"
+   },
+   "a": 1908,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ford Model T",
+     "ev": [
+      "1908",
+      "ford",
+      "model"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-092",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "افتتاح نفق المانش: كان سنة كام؟",
+    "en": "The Channel Tunnel opens: in which year?"
+   },
+   "a": 1994,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Channel Tunnel",
+     "ev": [
+      "1994",
+      "channel",
+      "tunnel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-093",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "أول رحلة تجارية للكونكورد: كان سنة كام؟",
+    "en": "The Concorde enters service: in which year?"
+   },
+   "a": 1976,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Concorde",
+     "ev": [
+      "1976",
+      "concorde",
+      "service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-094",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "أول رحلة للبوينج 747: كان سنة كام؟",
+    "en": "The Boeing 747 first flies: in which year?"
+   },
+   "a": 1969,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boeing 747",
+     "ev": [
+      "1969",
+      "boeing",
+      "747"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-095",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "افتتاح مترو القاهرة: كان سنة كام؟",
+    "en": "The Cairo Metro opens: in which year?"
+   },
+   "a": 1987,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo Metro",
+     "ev": [
+      "1987",
+      "cairometro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cars-3-096",
+   "cat": "w-cars",
+   "d": 2,
+   "type": "num",
+   "set": "transport-order-num",
+   "q": {
+    "ar": "أول قطر طلقة في اليابان: كان سنة كام؟",
+    "en": "Japan's first bullet train: in which year?"
+   },
+   "a": 1964,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shinkansen",
+     "ev": [
+      "1964",
+      "japan",
+      "bullet",
+      "trains"
+     ]
+    }
+   ]
+  }
+ ]
+}

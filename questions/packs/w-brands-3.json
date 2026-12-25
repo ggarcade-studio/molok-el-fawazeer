@@ -1,0 +1,4121 @@
+{
+ "pack": "w-brands-3",
+ "questions": [
+  {
+   "id": "w-brands-3-001",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Just Do It» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Just Do It\"?"
+   },
+   "a": {
+    "ar": "نايكي",
+    "en": "Nike"
+   },
+   "x": [
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "ماستركارد",
+     "en": "Mastercard"
+    },
+    {
+     "ar": "أديداس",
+     "en": "Adidas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Just Do It",
+     "ev": [
+      "Nike",
+      "just",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-002",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Impossible Is Nothing» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Impossible Is Nothing\"?"
+   },
+   "a": {
+    "ar": "أديداس",
+    "en": "Adidas"
+   },
+   "x": [
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "أودي",
+     "en": "Audi"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adidas",
+     "ev": [
+      "Adidas",
+      "impossible",
+      "nothing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-004",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Think Different» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Think Different\"?"
+   },
+   "a": {
+    "ar": "أبل",
+    "en": "Apple"
+   },
+   "x": [
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "كنتاكي",
+     "en": "KFC"
+    },
+    {
+     "ar": "ماكدونالدز",
+     "en": "McDonald's"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Think different",
+     "ev": [
+      "Apple",
+      "think",
+      "different",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-007",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Because You're Worth It» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Because You're Worth It\"?"
+   },
+   "a": {
+    "ar": "لوريال",
+    "en": "L'Oréal"
+   },
+   "x": [
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "كنتاكي",
+     "en": "KFC"
+    },
+    {
+     "ar": "ماكدونالدز",
+     "en": "McDonald's"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "L'Oréal",
+     "ev": [
+      "L'Oréal",
+      "because",
+      "worth",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-008",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Finger Lickin' Good» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Finger Lickin' Good\"?"
+   },
+   "a": {
+    "ar": "كنتاكي",
+    "en": "KFC"
+   },
+   "x": [
+    {
+     "ar": "كيت كات",
+     "en": "Kit Kat"
+    },
+    {
+     "ar": "لوريال",
+     "en": "L'Oréal"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "KFC",
+     "ev": [
+      "KFC",
+      "finger",
+      "lickin",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-009",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Connecting People» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Connecting People\"?"
+   },
+   "a": {
+    "ar": "نوكيا",
+    "en": "Nokia"
+   },
+   "x": [
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "إنتل",
+     "en": "Intel"
+    },
+    {
+     "ar": "برينجلز",
+     "en": "Pringles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nokia",
+     "ev": [
+      "Nokia",
+      "connected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-010",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Vorsprung durch Technik» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Vorsprung durch Technik\"?"
+   },
+   "a": {
+    "ar": "أودي",
+    "en": "Audi"
+   },
+   "x": [
+    {
+     "ar": "برينجلز",
+     "en": "Pringles"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vorsprung durch Technik",
+     "ev": [
+      "Audi",
+      "vorsprung",
+      "technik",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-011",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Melts in Your Mouth, Not in Your Hand» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Melts in Your Mouth, Not in Your Hand\"?"
+   },
+   "a": {
+    "ar": "إم آند إمز",
+    "en": "M&M's"
+   },
+   "x": [
+    {
+     "ar": "يوتيوب",
+     "en": "YouTube"
+    },
+    {
+     "ar": "فيليبس",
+     "en": "Philips"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "M&M's",
+     "ev": [
+      "M&M's",
+      "handed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-012",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Priceless» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Priceless\"?"
+   },
+   "a": {
+    "ar": "ماستركارد",
+    "en": "Mastercard"
+   },
+   "x": [
+    {
+     "ar": "أديداس",
+     "en": "Adidas"
+    },
+    {
+     "ar": "برجر كينج",
+     "en": "Burger King"
+    },
+    {
+     "ar": "ديزني لاند",
+     "en": "Disneyland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mastercard",
+     "ev": [
+      "Mastercard",
+      "priceless",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-013",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Eat Fresh» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Eat Fresh\"?"
+   },
+   "a": {
+    "ar": "صب واي",
+    "en": "Subway"
+   },
+   "x": [
+    {
+     "ar": "سنيكرز",
+     "en": "Snickers"
+    },
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Subway (restaurant)",
+     "ev": [
+      "Subway",
+      "eat",
+      "fresh",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-014",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Have It Your Way» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Have It Your Way\"?"
+   },
+   "a": {
+    "ar": "برجر كينج",
+    "en": "Burger King"
+   },
+   "x": [
+    {
+     "ar": "برينجلز",
+     "en": "Pringles"
+    },
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "ماستركارد",
+     "en": "Mastercard"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Burger King",
+     "ev": [
+      "Have It Your Way",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-015",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «The Best a Man Can Get» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"The Best a Man Can Get\"?"
+   },
+   "a": {
+    "ar": "جيليت",
+    "en": "Gillette"
+   },
+   "x": [
+    {
+     "ar": "ماستركارد",
+     "en": "Mastercard"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "إنتل",
+     "en": "Intel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gillette",
+     "ev": [
+      "The Best a Man Can Get",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-016",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «The Happiest Place on Earth» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"The Happiest Place on Earth\"?"
+   },
+   "a": {
+    "ar": "ديزني لاند",
+    "en": "Disneyland"
+   },
+   "x": [
+    {
+     "ar": "يوتيوب",
+     "en": "YouTube"
+    },
+    {
+     "ar": "أودي",
+     "en": "Audi"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Disneyland",
+     "ev": [
+      "Disneyland",
+      "happiest",
+      "place",
+      "earth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-017",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «You're Not You When You're Hungry» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"You're Not You When You're Hungry\"?"
+   },
+   "a": {
+    "ar": "سنيكرز",
+    "en": "Snickers"
+   },
+   "x": [
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "جيليت",
+     "en": "Gillette"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snickers",
+     "ev": [
+      "Snickers",
+      "hungry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-018",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Broadcast Yourself» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Broadcast Yourself\"?"
+   },
+   "a": {
+    "ar": "يوتيوب",
+    "en": "YouTube"
+   },
+   "x": [
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "إنتل",
+     "en": "Intel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "YouTube",
+      "broadcast",
+      "yourself",
+      "slogan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-019",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Once You Pop, You Can't Stop» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Once You Pop, the Fun Don't Stop\"?"
+   },
+   "a": {
+    "ar": "برينجلز",
+    "en": "Pringles"
+   },
+   "x": [
+    {
+     "ar": "سنيكرز",
+     "en": "Snickers"
+    },
+    {
+     "ar": "يوتيوب",
+     "en": "YouTube"
+    },
+    {
+     "ar": "جيليت",
+     "en": "Gillette"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pringles",
+     "ev": [
+      "Pringles",
+      "once",
+      "pop",
+      "fun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-020",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Das Auto» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Das Auto\"?"
+   },
+   "a": {
+    "ar": "فولكس فاجن",
+    "en": "Volkswagen"
+   },
+   "x": [
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "كنتاكي",
+     "en": "KFC"
+    },
+    {
+     "ar": "ماكدونالدز",
+     "en": "McDonald's"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volkswagen",
+     "ev": [
+      "Volkswagen",
+      "automobile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-021",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Maybe She's Born with It» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Maybe She's Born with It\"?"
+   },
+   "a": {
+    "ar": "مايبيلين",
+    "en": "Maybelline"
+   },
+   "x": [
+    {
+     "ar": "ماستركارد",
+     "en": "Mastercard"
+    },
+    {
+     "ar": "سنيكرز",
+     "en": "Snickers"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maybelline",
+     "ev": [
+      "Maybelline",
+      "she",
+      "born",
+      "slogans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-022",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "slogan",
+   "q": {
+    "ar": "شعار «Share a Coke» بتاع أنهي ماركة؟",
+    "en": "Whose slogan is \"Share a Coke\"?"
+   },
+   "a": {
+    "ar": "كوكاكولا",
+    "en": "Coca-Cola"
+   },
+   "x": [
+    {
+     "ar": "رد بول",
+     "en": "Red Bull"
+    },
+    {
+     "ar": "فولكس فاجن",
+     "en": "Volkswagen"
+    },
+    {
+     "ar": "مايبيلين",
+     "en": "Maybelline"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Share a Coke",
+     "ev": [
+      "Coca-Cola",
+      "share",
+      "coke",
+      "slogans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-023",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "واتساب ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns WhatsApp?"
+   },
+   "a": {
+    "ar": "ميتا",
+    "en": "Meta"
+   },
+   "x": [
+    {
+     "ar": "إنديتكس (صاحبة زارا)",
+     "en": "Inditex"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Disney"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WhatsApp",
+     "ev": [
+      "Meta",
+      "whatsapp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-024",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "إنستجرام ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Instagram?"
+   },
+   "a": {
+    "ar": "ميتا",
+    "en": "Meta"
+   },
+   "x": [
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Instagram",
+     "ev": [
+      "Meta",
+      "instagram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-025",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "يوتيوب ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns YouTube?"
+   },
+   "a": {
+    "ar": "جوجل (ألفابت)",
+    "en": "Google (Alphabet)"
+   },
+   "x": [
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    },
+    {
+     "ar": "مجموعة فولكس فاجن",
+     "en": "Volkswagen Group"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "YouTube",
+     "ev": [
+      "Google",
+      "youtube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-026",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "أندرويد ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Android?"
+   },
+   "a": {
+    "ar": "جوجل (ألفابت)",
+    "en": "Google (Alphabet)"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Android (operating system)",
+     "ev": [
+      "Google",
+      "android"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-027",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "سفن أب (برا أمريكا) ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns 7 Up (outside the US)?"
+   },
+   "a": {
+    "ar": "بيبسيكو",
+    "en": "PepsiCo"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "7 Up",
+     "ev": [
+      "PepsiCo",
+      "7 Up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-028",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "فانتا ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Fanta?"
+   },
+   "a": {
+    "ar": "كوكاكولا",
+    "en": "Coca-Cola"
+   },
+   "x": [
+    {
+     "ar": "إنديتكس (صاحبة زارا)",
+     "en": "Inditex"
+    },
+    {
+     "ar": "جوجل (ألفابت)",
+     "en": "Google (Alphabet)"
+    },
+    {
+     "ar": "نستله",
+     "en": "Nestlé"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fanta",
+     "ev": [
+      "Coca-Cola",
+      "fanta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-029",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "نوتيلا ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Nutella?"
+   },
+   "a": {
+    "ar": "فيريرو",
+    "en": "Ferrero"
+   },
+   "x": [
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nutella",
+     "ev": [
+      "Ferrero",
+      "nutella"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-030",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "لينكد إن ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns LinkedIn?"
+   },
+   "a": {
+    "ar": "مايكروسوفت",
+    "en": "Microsoft"
+   },
+   "x": [
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    },
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "LinkedIn",
+     "ev": [
+      "Microsoft",
+      "linkedin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-033",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "تويتش ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Twitch?"
+   },
+   "a": {
+    "ar": "أمازون",
+    "en": "Amazon"
+   },
+   "x": [
+    {
+     "ar": "جوجل (ألفابت)",
+     "en": "Google (Alphabet)"
+    },
+    {
+     "ar": "نستله",
+     "en": "Nestlé"
+    },
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twitch (service)",
+     "ev": [
+      "Amazon",
+      "twitch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-034",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "لامبورجيني ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Lamborghini?"
+   },
+   "a": {
+    "ar": "مجموعة فولكس فاجن",
+    "en": "Volkswagen Group"
+   },
+   "x": [
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    },
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamborghini",
+     "ev": [
+      "Volkswagen Group",
+      "lamborˈɡiːni"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-035",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "أودي ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Audi?"
+   },
+   "a": {
+    "ar": "مجموعة فولكس فاجن",
+    "en": "Volkswagen Group"
+   },
+   "x": [
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Audi",
+     "ev": [
+      "Volkswagen Group",
+      "audi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-036",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "ميني كوبر ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Mini?"
+   },
+   "a": {
+    "ar": "بي إم دبليو",
+    "en": "BMW"
+   },
+   "x": [
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mini (marque)",
+     "ev": [
+      "BMW",
+      "mini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-037",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "رولز رويس للعربيات ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Rolls-Royce Motor Cars?"
+   },
+   "a": {
+    "ar": "بي إم دبليو",
+    "en": "BMW"
+   },
+   "x": [
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola"
+    },
+    {
+     "ar": "مجموعة LVMH",
+     "en": "LVMH"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rolls-Royce Motor Cars",
+     "ev": [
+      "BMW",
+      "rolls",
+      "royce",
+      "motors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-038",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "جاجوار لاند روفر ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Jaguar Land Rover?"
+   },
+   "a": {
+    "ar": "تاتا",
+    "en": "Tata Motors"
+   },
+   "x": [
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Disney"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jaguar Land Rover",
+     "ev": [
+      "Tata Motors",
+      "jaguar",
+      "land",
+      "rover"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-039",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "مارفل ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Marvel?"
+   },
+   "a": {
+    "ar": "ديزني",
+    "en": "Disney"
+   },
+   "x": [
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola"
+    },
+    {
+     "ar": "مجموعة LVMH",
+     "en": "LVMH"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marvel Entertainment",
+     "ev": [
+      "Disney",
+      "marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-040",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "بيكسار ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Pixar?"
+   },
+   "a": {
+    "ar": "ديزني",
+    "en": "Disney"
+   },
+   "x": [
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "جوجل (ألفابت)",
+     "en": "Google (Alphabet)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pixar",
+     "ev": [
+      "Disney",
+      "pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-041",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "ماسيمو دوتي ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Massimo Dutti?"
+   },
+   "a": {
+    "ar": "إنديتكس (صاحبة زارا)",
+    "en": "Inditex"
+   },
+   "x": [
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    },
+    {
+     "ar": "بي إم دبليو",
+     "en": "BMW"
+    },
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Massimo Dutti",
+     "ev": [
+      "Inditex",
+      "massimo",
+      "dutti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-042",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "ليز ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Lay's?"
+   },
+   "a": {
+    "ar": "بيبسيكو",
+    "en": "PepsiCo"
+   },
+   "x": [
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    },
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lay's",
+     "ev": [
+      "PepsiCo",
+      "lay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-043",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "سبرايت ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Sprite?"
+   },
+   "a": {
+    "ar": "كوكاكولا",
+    "en": "Coca-Cola"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    },
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sprite (drink)",
+     "ev": [
+      "Coca-Cola",
+      "sprite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-044",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "كيت كات (برا أمريكا) ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Kit Kat (outside the US)?"
+   },
+   "a": {
+    "ar": "نستله",
+    "en": "Nestlé"
+   },
+   "x": [
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    },
+    {
+     "ar": "مجموعة فولكس فاجن",
+     "en": "Volkswagen Group"
+    },
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kit Kat",
+     "ev": [
+      "Nestlé",
+      "kit",
+      "kat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-045",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "نسكافيه ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Nescafé?"
+   },
+   "a": {
+    "ar": "نستله",
+    "en": "Nestlé"
+   },
+   "x": [
+    {
+     "ar": "إنديتكس (صاحبة زارا)",
+     "en": "Inditex"
+    },
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    },
+    {
+     "ar": "مجموعة فولكس فاجن",
+     "en": "Volkswagen Group"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nescafé",
+     "ev": [
+      "Nestlé",
+      "nescafe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-046",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "بامبرز ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Pampers?"
+   },
+   "a": {
+    "ar": "بروكتر آند جامبل",
+    "en": "Procter & Gamble"
+   },
+   "x": [
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Disney"
+    },
+    {
+     "ar": "جوجل (ألفابت)",
+     "en": "Google (Alphabet)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pampers",
+     "ev": [
+      "Procter & Gamble",
+      "pampers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-047",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "جيليت ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Gillette?"
+   },
+   "a": {
+    "ar": "بروكتر آند جامبل",
+    "en": "Procter & Gamble"
+   },
+   "x": [
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola"
+    },
+    {
+     "ar": "مجموعة LVMH",
+     "en": "LVMH"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gillette",
+     "ev": [
+      "Procter & Gamble",
+      "gillette"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-048",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "دوف ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Dove?"
+   },
+   "a": {
+    "ar": "يونيليفر",
+    "en": "Unilever"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "جيلي الصينية",
+     "en": "Geely"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dove (brand)",
+     "ev": [
+      "Unilever",
+      "doves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-049",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "لكزس ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Lexus?"
+   },
+   "a": {
+    "ar": "تويوتا",
+    "en": "Toyota"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    },
+    {
+     "ar": "ديزني",
+     "en": "Disney"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lexus",
+     "ev": [
+      "Toyota",
+      "lexus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-050",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "كيندر ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Kinder?"
+   },
+   "a": {
+    "ar": "فيريرو",
+    "en": "Ferrero"
+   },
+   "x": [
+    {
+     "ar": "نستله",
+     "en": "Nestlé"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kinder Chocolate",
+     "ev": [
+      "Ferrero",
+      "kinder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-051",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "سنيكرز ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Snickers?"
+   },
+   "a": {
+    "ar": "مارس",
+    "en": "Mars"
+   },
+   "x": [
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snickers",
+     "ev": [
+      "Mars",
+      "snickers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-052",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "بيتس (سماعات) ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Beats?"
+   },
+   "a": {
+    "ar": "أبل",
+    "en": "Apple"
+   },
+   "x": [
+    {
+     "ar": "إنديتكس (صاحبة زارا)",
+     "en": "Inditex"
+    },
+    {
+     "ar": "ستيلانتيس",
+     "en": "Stellantis"
+    },
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beats Electronics",
+     "ev": [
+      "Apple",
+      "beats"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-053",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "كونفرس ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Converse?"
+   },
+   "a": {
+    "ar": "نايكي",
+    "en": "Nike"
+   },
+   "x": [
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    },
+    {
+     "ar": "مجموعة فولكس فاجن",
+     "en": "Volkswagen Group"
+    },
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Converse (brand)",
+     "ev": [
+      "Nike",
+      "converse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-054",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "لويس فويتون ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Louis Vuitton?"
+   },
+   "a": {
+    "ar": "مجموعة LVMH",
+    "en": "LVMH"
+   },
+   "x": [
+    {
+     "ar": "بروكتر آند جامبل",
+     "en": "Procter & Gamble"
+    },
+    {
+     "ar": "مجموعة فولكس فاجن",
+     "en": "Volkswagen Group"
+    },
+    {
+     "ar": "هيونداي",
+     "en": "Hyundai"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Louis Vuitton",
+     "ev": [
+      "LVMH",
+      "louisvuitton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-055",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "سيفورا ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Sephora?"
+   },
+   "a": {
+    "ar": "مجموعة LVMH",
+    "en": "LVMH"
+   },
+   "x": [
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "جيلي الصينية",
+     "en": "Geely"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sephora",
+     "ev": [
+      "LVMH",
+      "sephora"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-056",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "فولفو للعربيات ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Volvo Cars?"
+   },
+   "a": {
+    "ar": "جيلي الصينية",
+    "en": "Geely"
+   },
+   "x": [
+    {
+     "ar": "نستله",
+     "en": "Nestlé"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Volvo Cars",
+     "ev": [
+      "Geely",
+      "volvo",
+      "owns"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-057",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "بيجو ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Peugeot?"
+   },
+   "a": {
+    "ar": "ستيلانتيس",
+    "en": "Stellantis"
+   },
+   "x": [
+    {
+     "ar": "فيريرو",
+     "en": "Ferrero"
+    },
+    {
+     "ar": "بيبسيكو",
+     "en": "PepsiCo"
+    },
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peugeot",
+     "ev": [
+      "Stellantis",
+      "peugeot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-058",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-owner",
+   "q": {
+    "ar": "كيا (أكبر مساهم فيها) ملك أو تبع أنهي شركة؟",
+    "en": "Which company owns Kia (its largest shareholder)?"
+   },
+   "a": {
+    "ar": "هيونداي",
+    "en": "Hyundai"
+   },
+   "x": [
+    {
+     "ar": "أبل",
+     "en": "Apple"
+    },
+    {
+     "ar": "جيلي الصينية",
+     "en": "Geely"
+    },
+    {
+     "ar": "يونيليفر",
+     "en": "Unilever"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kia",
+     "ev": [
+      "Hyundai",
+      "kia",
+      "largest",
+      "shareholder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-059",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة رولكس مشهورة بإيه؟",
+    "en": "What is the brand Rolex best known for?"
+   },
+   "a": {
+    "ar": "ساعات",
+    "en": "Watches"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rolex",
+     "ev": [
+      "Watches",
+      "rolex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-060",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة أوميجا مشهورة بإيه؟",
+    "en": "What is the brand Omega best known for?"
+   },
+   "a": {
+    "ar": "ساعات",
+    "en": "Watches"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Omega SA",
+     "ev": [
+      "omegawatches",
+      "Omega SA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-061",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة كاسيو G-Shock مشهورة بإيه؟",
+    "en": "What is the brand G-Shock best known for?"
+   },
+   "a": {
+    "ar": "ساعات",
+    "en": "Watches"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "G-Shock",
+     "ev": [
+      "Watches",
+      "shock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-062",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة مونت بلانك مشهورة بإيه؟",
+    "en": "What is the brand Montblanc best known for?"
+   },
+   "a": {
+    "ar": "أقلام",
+    "en": "Pens"
+   },
+   "x": [
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    },
+    {
+     "ar": "أجهزة منزلية",
+     "en": "Home appliances"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Montblanc (company)",
+     "ev": [
+      "Pens",
+      "montblanc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-063",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة ميشلان مشهورة بإيه؟",
+    "en": "What is the brand Michelin best known for?"
+   },
+   "a": {
+    "ar": "كاوتش عربيات",
+    "en": "Tyres"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michelin",
+     "ev": [
+      "tyre",
+      "michelin",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-064",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة بيريللي مشهورة بإيه؟",
+    "en": "What is the brand Pirelli best known for?"
+   },
+   "a": {
+    "ar": "كاوتش عربيات",
+    "en": "Tyres"
+   },
+   "x": [
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    },
+    {
+     "ar": "موتوسيكلات",
+     "en": "Motorcycles"
+    },
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pirelli",
+     "ev": [
+      "Tyres",
+      "pirelli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-065",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة بريدجستون مشهورة بإيه؟",
+    "en": "What is the brand Bridgestone best known for?"
+   },
+   "a": {
+    "ar": "كاوتش عربيات",
+    "en": "Tyres"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bridgestone",
+     "ev": [
+      "Tyres",
+      "bridgestone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-066",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة شانيل مشهورة بإيه؟",
+    "en": "What is the brand Chanel best known for?"
+   },
+   "a": {
+    "ar": "شنط وموضة",
+    "en": "Handbags and fashion"
+   },
+   "x": [
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    },
+    {
+     "ar": "موتوسيكلات",
+     "en": "Motorcycles"
+    },
+    {
+     "ar": "كاوتش عربيات",
+     "en": "Tyres"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chanel",
+     "ev": [
+      "fashion",
+      "chanel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-067",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة كانون مشهورة بإيه؟",
+    "en": "What is the brand Canon best known for?"
+   },
+   "a": {
+    "ar": "كاميرات",
+    "en": "Cameras"
+   },
+   "x": [
+    {
+     "ar": "مكانس كهربا",
+     "en": "Vacuum cleaners"
+    },
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Canon Inc.",
+     "ev": [
+      "camera",
+      "canon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-068",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة نيكون مشهورة بإيه؟",
+    "en": "What is the brand Nikon best known for?"
+   },
+   "a": {
+    "ar": "كاميرات",
+    "en": "Cameras"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nikon",
+     "ev": [
+      "Cameras",
+      "nikon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-069",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة هارلي ديفيدسون مشهورة بإيه؟",
+    "en": "What is the brand Harley-Davidson best known for?"
+   },
+   "a": {
+    "ar": "موتوسيكلات",
+    "en": "Motorcycles"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harley-Davidson",
+     "ev": [
+      "Motorcycles",
+      "harley",
+      "davidson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-070",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة دوكاتي مشهورة بإيه؟",
+    "en": "What is the brand Ducati best known for?"
+   },
+   "a": {
+    "ar": "موتوسيكلات",
+    "en": "Motorcycles"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ducati",
+     "ev": [
+      "Motorcycles",
+      "ducati"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-071",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة راي بان مشهورة بإيه؟",
+    "en": "What is the brand Ray-Ban best known for?"
+   },
+   "a": {
+    "ar": "نضارات",
+    "en": "Sunglasses"
+   },
+   "x": [
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    },
+    {
+     "ar": "موتوسيكلات",
+     "en": "Motorcycles"
+    },
+    {
+     "ar": "كاوتش عربيات",
+     "en": "Tyres"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ray-Ban",
+     "ev": [
+      "Sunglasses",
+      "ray",
+      "ban",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-072",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة كولجيت مشهورة بإيه؟",
+    "en": "What is the brand Colgate best known for?"
+   },
+   "a": {
+    "ar": "معجون سنان",
+    "en": "Toothpaste"
+   },
+   "x": [
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Colgate (toothpaste)",
+     "ev": [
+      "Toothpaste",
+      "colgate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-073",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة تيفاني مشهورة بإيه؟",
+    "en": "What is the brand Tiffany & Co. best known for?"
+   },
+   "a": {
+    "ar": "مجوهرات",
+    "en": "Jewellery"
+   },
+   "x": [
+    {
+     "ar": "مكانس كهربا",
+     "en": "Vacuum cleaners"
+    },
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiffany & Co.",
+     "ev": [
+      "Jewellery",
+      "Tiffany & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-074",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة كارتييه مشهورة بإيه؟",
+    "en": "What is the brand Cartier best known for?"
+   },
+   "a": {
+    "ar": "مجوهرات",
+    "en": "Jewellery"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cartier (jeweler)",
+     "ev": [
+      "Jewellery",
+      "cartier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-076",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة ليندت مشهورة بإيه؟",
+    "en": "What is the brand Lindt best known for?"
+   },
+   "a": {
+    "ar": "شوكولاتة",
+    "en": "Chocolate"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lindt",
+     "ev": [
+      "Chocolate",
+      "lindt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-077",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة جوديفا مشهورة بإيه؟",
+    "en": "What is the brand Godiva best known for?"
+   },
+   "a": {
+    "ar": "شوكولاتة",
+    "en": "Chocolate"
+   },
+   "x": [
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    },
+    {
+     "ar": "جينز",
+     "en": "Jeans"
+    },
+    {
+     "ar": "مجوهرات",
+     "en": "Jewellery"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Godiva Chocolatier",
+     "ev": [
+      "Chocolate",
+      "godiva"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-078",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة بوينج مشهورة بإيه؟",
+    "en": "What is the brand Boeing best known for?"
+   },
+   "a": {
+    "ar": "طيارات",
+    "en": "Aircraft"
+   },
+   "x": [
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    },
+    {
+     "ar": "جينز",
+     "en": "Jeans"
+    },
+    {
+     "ar": "مجوهرات",
+     "en": "Jewellery"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boeing",
+     "ev": [
+      "Aircraft",
+      "boeing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-079",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة ليفايز مشهورة بإيه؟",
+    "en": "What is the brand Levi's best known for?"
+   },
+   "a": {
+    "ar": "جينز",
+    "en": "Jeans"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Levi Strauss & Co.",
+     "ev": [
+      "Jeans",
+      "levi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-080",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة بيركنستوك مشهورة بإيه؟",
+    "en": "What is the brand Birkenstock best known for?"
+   },
+   "a": {
+    "ar": "جزم وكوتشيات",
+    "en": "Shoes"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Birkenstock",
+     "ev": [
+      "Shoes",
+      "birkenstock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-081",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة كروكس مشهورة بإيه؟",
+    "en": "What is the brand Crocs best known for?"
+   },
+   "a": {
+    "ar": "جزم وكوتشيات",
+    "en": "Shoes"
+   },
+   "x": [
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    },
+    {
+     "ar": "جينز",
+     "en": "Jeans"
+    },
+    {
+     "ar": "مجوهرات",
+     "en": "Jewellery"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Crocs",
+     "ev": [
+      "Shoes",
+      "crocs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-082",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة ليبتون مشهورة بإيه؟",
+    "en": "What is the brand Lipton best known for?"
+   },
+   "a": {
+    "ar": "شاي",
+    "en": "Tea"
+   },
+   "x": [
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    },
+    {
+     "ar": "جينز",
+     "en": "Jeans"
+    },
+    {
+     "ar": "مجوهرات",
+     "en": "Jewellery"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lipton",
+     "ev": [
+      "Tea",
+      "lipton",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-083",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة ماتيل مشهورة بإيه؟",
+    "en": "What is the brand Mattel best known for?"
+   },
+   "a": {
+    "ar": "لعب أطفال",
+    "en": "Toys"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mattel",
+     "ev": [
+      "Toys",
+      "mattel",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-084",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة لافاتزا مشهورة بإيه؟",
+    "en": "What is the brand Lavazza best known for?"
+   },
+   "a": {
+    "ar": "قهوة",
+    "en": "Coffee"
+   },
+   "x": [
+    {
+     "ar": "أجهزة منزلية",
+     "en": "Home appliances"
+    },
+    {
+     "ar": "مكانس كهربا",
+     "en": "Vacuum cleaners"
+    },
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lavazza",
+     "ev": [
+      "Coffee",
+      "lavazza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-085",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة نسبريسو مشهورة بإيه؟",
+    "en": "What is the brand Nespresso best known for?"
+   },
+   "a": {
+    "ar": "قهوة",
+    "en": "Coffee"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nespresso",
+     "ev": [
+      "Coffee",
+      "nespresso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-086",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة أوتيس مشهورة بإيه؟",
+    "en": "What is the brand Otis best known for?"
+   },
+   "a": {
+    "ar": "أسانسيرات",
+    "en": "Lifts"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Otis Worldwide",
+     "ev": [
+      "Lifts",
+      "otis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-087",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة فيندر مشهورة بإيه؟",
+    "en": "What is the brand Fender best known for?"
+   },
+   "a": {
+    "ar": "آلات موسيقية",
+    "en": "Musical instruments"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "نضارات",
+     "en": "Sunglasses"
+    },
+    {
+     "ar": "جينز",
+     "en": "Jeans"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fender (company)",
+     "ev": [
+      "Musical instruments",
+      "fender",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-088",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة سنهايزر مشهورة بإيه؟",
+    "en": "What is the brand Sennheiser best known for?"
+   },
+   "a": {
+    "ar": "سماعات وأجهزة صوت",
+    "en": "Audio equipment"
+   },
+   "x": [
+    {
+     "ar": "أسانسيرات",
+     "en": "Lifts"
+    },
+    {
+     "ar": "أدوات مطبخ بلاستيك",
+     "en": "Food containers"
+    },
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sennheiser",
+     "ev": [
+      "Audio equipment",
+      "sennheiser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-089",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة تابروير مشهورة بإيه؟",
+    "en": "What is the brand Tupperware best known for?"
+   },
+   "a": {
+    "ar": "أدوات مطبخ بلاستيك",
+    "en": "Food containers"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tupperware Brands",
+     "ev": [
+      "Food containers",
+      "tupperware"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-090",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة دايسون مشهورة بإيه؟",
+    "en": "What is the brand Dyson best known for?"
+   },
+   "a": {
+    "ar": "مكانس كهربا",
+    "en": "Vacuum cleaners"
+   },
+   "x": [
+    {
+     "ar": "سماعات وأجهزة صوت",
+     "en": "Audio equipment"
+    },
+    {
+     "ar": "كاميرات",
+     "en": "Cameras"
+    },
+    {
+     "ar": "قهوة",
+     "en": "Coffee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dyson (company)",
+     "ev": [
+      "vacuum",
+      "dyson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-091",
+   "cat": "w-brands",
+   "d": 3,
+   "type": "mc",
+   "set": "brand-product",
+   "q": {
+    "ar": "ماركة إمبراير مشهورة بإيه؟",
+    "en": "What is the brand Embraer best known for?"
+   },
+   "a": {
+    "ar": "طيارات",
+    "en": "Aircraft"
+   },
+   "x": [
+    {
+     "ar": "شنط وموضة",
+     "en": "Handbags and fashion"
+    },
+    {
+     "ar": "أقلام",
+     "en": "Pens"
+    },
+    {
+     "ar": "شاي",
+     "en": "Tea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Embraer",
+     "ev": [
+      "Aircraft",
+      "embraer",
+      "best"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-092",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "نينتندو",
+     "en": "Nintendo",
+     "v": "1889"
+    },
+    {
+     "ar": "أديداس",
+     "en": "Adidas",
+     "v": "1949"
+    },
+    {
+     "ar": "بيتزا هت",
+     "en": "Pizza Hut",
+     "v": "1958"
+    },
+    {
+     "ar": "نايكي",
+     "en": "Nike",
+     "v": "1964"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo",
+     "ev": [
+      "1889",
+      "nintendo",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adidas",
+     "ev": [
+      "1949",
+      "adidas",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pizza Hut",
+     "ev": [
+      "1958",
+      "pizzahut",
+      "companies"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nike, Inc.",
+     "ev": [
+      "1964",
+      "nike",
+      "inc",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-093",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ديزني",
+     "en": "Disney",
+     "v": "1923"
+    },
+    {
+     "ar": "ماكدونالدز",
+     "en": "McDonald's",
+     "v": "1940"
+    },
+    {
+     "ar": "زارا",
+     "en": "Zara",
+     "v": "1975"
+    },
+    {
+     "ar": "هواوي",
+     "en": "Huawei",
+     "v": "1987"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Walt Disney Company",
+     "ev": [
+      "1923",
+      "disney",
+      "walt",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "McDonald's",
+     "ev": [
+      "1940",
+      "mcdonald",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zara (retailer)",
+     "ev": [
+      "1975",
+      "zara",
+      "retail"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Huawei",
+     "ev": [
+      "1987",
+      "huawei",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-094",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "كارتييه",
+     "en": "Cartier",
+     "v": "1847"
+    },
+    {
+     "ar": "تويوتا",
+     "en": "Toyota",
+     "v": "1937"
+    },
+    {
+     "ar": "سوني",
+     "en": "Sony",
+     "v": "1946"
+    },
+    {
+     "ar": "تسلا",
+     "en": "Tesla",
+     "v": "2003"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cartier (jeweler)",
+     "ev": [
+      "1847",
+      "cartier",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Toyota",
+     "ev": [
+      "1937",
+      "toyota",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sony",
+     "ev": [
+      "1946",
+      "sony",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tesla, Inc.",
+     "ev": [
+      "2003",
+      "tesla",
+      "inc",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-095",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "سيمنز",
+     "en": "Siemens",
+     "v": "1847"
+    },
+    {
+     "ar": "نوكيا",
+     "en": "Nokia",
+     "v": "1865"
+    },
+    {
+     "ar": "إيكيا",
+     "en": "IKEA",
+     "v": "1943"
+    },
+    {
+     "ar": "ستاربكس",
+     "en": "Starbucks",
+     "v": "1971"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Siemens",
+     "ev": [
+      "1847",
+      "siemens",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nokia",
+     "ev": [
+      "1865",
+      "nokia",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "IKEA",
+     "ev": [
+      "1943",
+      "ikea",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Starbucks",
+     "ev": [
+      "1971",
+      "starbucks",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-096",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "نستله",
+     "en": "Nestlé",
+     "v": "1866"
+    },
+    {
+     "ar": "كوكاكولا",
+     "en": "Coca-Cola",
+     "v": "1886"
+    },
+    {
+     "ar": "أمازون",
+     "en": "Amazon",
+     "v": "1994"
+    },
+    {
+     "ar": "فيسبوك",
+     "en": "Facebook",
+     "v": "2004"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nestlé",
+     "ev": [
+      "1866",
+      "nestle",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Coca-Cola",
+     "ev": [
+      "1886",
+      "coca",
+      "cola"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Amazon (company)",
+     "ev": [
+      "1994",
+      "amazon",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Facebook",
+     "ev": [
+      "2004",
+      "facebook",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-097",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "لويس فويتون",
+     "en": "Louis Vuitton",
+     "v": "1854"
+    },
+    {
+     "ar": "رولكس",
+     "en": "Rolex",
+     "v": "1905"
+    },
+    {
+     "ar": "ليجو",
+     "en": "Lego",
+     "v": "1932"
+    },
+    {
+     "ar": "فيراري",
+     "en": "Ferrari",
+     "v": "1939"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Louis Vuitton",
+     "ev": [
+      "1854",
+      "louis",
+      "vuitton",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolex",
+     "ev": [
+      "1905",
+      "rolex",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Lego Group",
+     "ev": [
+      "1932",
+      "lego",
+      "group",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ferrari",
+     "ev": [
+      "1939",
+      "ferrari",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-098",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "آي بي إم",
+     "en": "IBM",
+     "v": "1911"
+    },
+    {
+     "ar": "سامسونج",
+     "en": "Samsung",
+     "v": "1938"
+    },
+    {
+     "ar": "أبل",
+     "en": "Apple",
+     "v": "1976"
+    },
+    {
+     "ar": "شاومي",
+     "en": "Xiaomi",
+     "v": "2010"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IBM",
+     "ev": [
+      "1911",
+      "ibm",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Samsung",
+     "ev": [
+      "1938",
+      "samsung",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Apple Inc.",
+     "ev": [
+      "1976",
+      "apple",
+      "inc",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Xiaomi",
+     "ev": [
+      "2010",
+      "xiaomi",
+      "company",
+      "founding"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-099",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "order",
+   "set": "brand-order",
+   "q": {
+    "ar": "رتب الشركات دي من الأقدم للأحدث في التأسيس.",
+    "en": "Put these companies in order of founding, oldest first."
+   },
+   "items": [
+    {
+     "ar": "ليفايز",
+     "en": "Levi's",
+     "v": "1853"
+    },
+    {
+     "ar": "فورد",
+     "en": "Ford",
+     "v": "1903"
+    },
+    {
+     "ar": "مايكروسوفت",
+     "en": "Microsoft",
+     "v": "1975"
+    },
+    {
+     "ar": "جوجل",
+     "en": "Google",
+     "v": "1998"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Levi Strauss & Co.",
+     "ev": [
+      "1853",
+      "levi",
+      "strauss",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ford Motor Company",
+     "ev": [
+      "1903",
+      "ford",
+      "motor",
+      "company"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Microsoft",
+     "ev": [
+      "1975",
+      "microsoft",
+      "companies"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Google",
+     "ev": [
+      "1998",
+      "google",
+      "company"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-101",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة سامسونج اتأسست سنة كام؟",
+    "en": "In which year was Samsung founded?"
+   },
+   "a": 1938,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samsung",
+     "ev": [
+      "1938",
+      "samsung",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-102",
+   "cat": "w-brands",
+   "d": 1,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة تسلا اتأسست سنة كام؟",
+    "en": "In which year was Tesla founded?"
+   },
+   "a": 2003,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tesla, Inc.",
+     "ev": [
+      "2003",
+      "tesla",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-103",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة سوني اتأسست سنة كام؟",
+    "en": "In which year was Sony founded?"
+   },
+   "a": 1946,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sony",
+     "ev": [
+      "1946",
+      "sony",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-104",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة ليجو اتأسست سنة كام؟",
+    "en": "In which year was Lego founded?"
+   },
+   "a": 1932,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Lego Group",
+     "ev": [
+      "1932",
+      "lego",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-105",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة إيكيا اتأسست سنة كام؟",
+    "en": "In which year was IKEA founded?"
+   },
+   "a": 1943,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IKEA",
+     "ev": [
+      "1943",
+      "ikea",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-106",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة فورد اتأسست سنة كام؟",
+    "en": "In which year was Ford founded?"
+   },
+   "a": 1903,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ford Motor Company",
+     "ev": [
+      "1903",
+      "ford",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-107",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة ديزني اتأسست سنة كام؟",
+    "en": "In which year was Disney founded?"
+   },
+   "a": 1923,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Walt Disney Company",
+     "ev": [
+      "1923",
+      "disney",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-brands-3-108",
+   "cat": "w-brands",
+   "d": 2,
+   "type": "num",
+   "set": "brand-order-num",
+   "q": {
+    "ar": "شركة شاومي اتأسست سنة كام؟",
+    "en": "In which year was Xiaomi founded?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Xiaomi",
+     "ev": [
+      "2010",
+      "xiaomi",
+      "founded"
+     ]
+    }
+   ]
+  }
+ ]
+}

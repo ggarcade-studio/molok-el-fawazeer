@@ -1,0 +1,2074 @@
+{
+ "pack": "w-body-3",
+ "questions": [
+  {
+   "id": "w-body-3-001",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي جزء في الجسم مفيهوش دم خالص وبياخد الأكسجين من الهوا؟",
+    "en": "Which part of the body has no blood vessels and gets oxygen from the air?"
+   },
+   "a": {
+    "ar": "قرنية العين",
+    "en": "The cornea"
+   },
+   "x": [
+    {
+     "ar": "شحمة الودن",
+     "en": "The earlobe"
+    },
+    {
+     "ar": "طرف اللسان",
+     "en": "The tip of the tongue"
+    },
+    {
+     "ar": "صوان الأنف",
+     "en": "The nose tip"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cornea",
+     "ev": [
+      "The cornea",
+      "blood vessel",
+      "oxygen dissolves in tears"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-002",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ليه العين بتطلع حمرا في صور الفلاش؟",
+    "en": "Why do eyes come out red in flash photos?"
+   },
+   "a": {
+    "ar": "النور بينعكس من قاع العين المليان دم",
+    "en": "Light bounces off blood at the back"
+   },
+   "x": [
+    {
+     "ar": "العين بتسخن من الفلاش",
+     "en": "The flash heats the eye"
+    },
+    {
+     "ar": "القزحية لونها أحمر من جوه",
+     "en": "The iris is red inside"
+    },
+    {
+     "ar": "الكاميرا بتغلط في الألوان",
+     "en": "The camera mixes up colours"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red-eye effect",
+     "ev": [
+      "retina",
+      "flash",
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-003",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "ليه صوت الواحد في التسجيل بيبان له غريب؟",
+    "en": "Why does your own voice sound strange on a recording?"
+   },
+   "a": {
+    "ar": "عشان بنسمعه كمان عن طريق عضم الدماغ",
+    "en": "We also hear it through our skull"
+   },
+   "x": [
+    {
+     "ar": "المايك بيغير كل الأصوات",
+     "en": "Microphones change every voice"
+    },
+    {
+     "ar": "الودن بتقفل وإحنا بنتكلم",
+     "en": "Our ears close while we speak"
+    },
+    {
+     "ar": "المخ بيتأخر ثانية",
+     "en": "The brain lags a second"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bone conduction",
+     "ev": [
+      "recording of one's own voice",
+      "skull"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-004",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي عضلة بتقفل الفك وكتير بيقولوا إنها أقوى عضلة بالنسبة لحجمها؟",
+    "en": "Which muscle, used to close the jaw, is often called the strongest for its weight?"
+   },
+   "a": {
+    "ar": "العضلة الماضغة",
+    "en": "The masseter"
+   },
+   "x": [
+    {
+     "ar": "عضلة اللسان",
+     "en": "The tongue"
+    },
+    {
+     "ar": "عضلة الفخد",
+     "en": "The thigh muscle"
+    },
+    {
+     "ar": "عضلة القلب",
+     "en": "The heart muscle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Masseter muscle",
+     "ev": [
+      "The masseter",
+      "strongest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-005",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الزايدة اتقال إنها ملهاش لازمة، لكن فيه نظرية إنها بتحافظ على إيه؟",
+    "en": "The appendix was thought useless, but one theory says it shelters what?"
+   },
+   "a": {
+    "ar": "البكتيريا النافعة",
+    "en": "Good gut bacteria"
+   },
+   "x": [
+    {
+     "ar": "الدم الزيادة",
+     "en": "Spare blood"
+    },
+    {
+     "ar": "الفيتامينات",
+     "en": "Vitamins"
+    },
+    {
+     "ar": "الدهون",
+     "en": "Fat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Appendix (anatomy)",
+     "ev": [
+      "gut bacteria",
+      "reservoir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-006",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الطبيب اللي نشر وصف دوران الدم في الجسم سنة 1628؟",
+    "en": "Which doctor published a description of blood circulation in 1628?"
+   },
+   "a": {
+    "ar": "ويليام هارفي",
+    "en": "William Harvey"
+   },
+   "x": [
+    {
+     "ar": "إدوارد جينر",
+     "en": "Edward Jenner"
+    },
+    {
+     "ar": "لويس باستير",
+     "en": "Louis Pasteur"
+    },
+    {
+     "ar": "جوزيف ليستر",
+     "en": "Joseph Lister"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "William Harvey",
+     "ev": [
+      "William Harvey",
+      "circulation",
+      "1628"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-007",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي اكتشف فصايل الدم الأساسية وأخد نوبل عليها؟",
+    "en": "Who discovered the main blood groups and won a Nobel Prize for it?"
+   },
+   "a": {
+    "ar": "كارل لاندشتاينر",
+    "en": "Karl Landsteiner"
+   },
+   "x": [
+    {
+     "ar": "ألكسندر فليمنج",
+     "en": "Alexander Fleming"
+    },
+    {
+     "ar": "روبرت كوخ",
+     "en": "Robert Koch"
+    },
+    {
+     "ar": "جريجور مندل",
+     "en": "Gregor Mendel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Karl Landsteiner",
+     "ev": [
+      "Karl Landsteiner",
+      "1930",
+      "Nobel Prize",
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-008",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "ليه القهوة بتفوقنا؟ الكافيين بيقفل مستقبلات إيه؟",
+    "en": "How does caffeine keep us awake? It blocks receptors for what?"
+   },
+   "a": {
+    "ar": "الأدينوزين",
+    "en": "Adenosine"
+   },
+   "x": [
+    {
+     "ar": "السكر",
+     "en": "Sugar"
+    },
+    {
+     "ar": "الأكسجين",
+     "en": "Oxygen"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caffeine",
+     "ev": [
+      "adenosine",
+      "receptors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-009",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "العلماء بيسموا الصداع اللي بييجي من أكل الآيس كريم بسرعة إيه بالعامية الإنجليزية؟",
+    "en": "What is the everyday English name for the headache from eating ice cream too fast?"
+   },
+   "a": {
+    "ar": "تجميدة المخ",
+    "en": "Brain freeze"
+   },
+   "x": [
+    {
+     "ar": "برد الأسنان",
+     "en": "Tooth chill"
+    },
+    {
+     "ar": "لسعة التلج",
+     "en": "Frost sting"
+    },
+    {
+     "ar": "دوخة التلج",
+     "en": "Ice dizziness"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cold-stimulus headache",
+     "ev": [
+      "brain freeze",
+      "headache",
+      "ice",
+      "cream"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-010",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي هرمون متلقب بـ«هرمون الجوع»؟",
+    "en": "Which hormone is nicknamed the \"hunger hormone\"?"
+   },
+   "a": {
+    "ar": "الجريلين",
+    "en": "Ghrelin"
+   },
+   "x": [
+    {
+     "ar": "اللبتين",
+     "en": "Leptin"
+    },
+    {
+     "ar": "الدوبامين",
+     "en": "Dopamine"
+    },
+    {
+     "ar": "الكورتيزول",
+     "en": "Cortisol"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghrelin",
+     "ev": [
+      "Ghrelin",
+      "hunger hormone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-011",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "لو حلقت شعرك كتير هيطلع أتخن.",
+    "en": "Shaving makes hair grow back thicker."
+   },
+   "a": false,
+   "note": {
+    "ar": "الحلاقة مبتغيرش تخانة الشعر.",
+    "en": "Shaving does not change hair thickness."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shaving",
+     "ev": [
+      "thicker",
+      "shaving",
+      "hair",
+      "grow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-012",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الإنسان بيستخدم 10% بس من مخه.",
+    "en": "People use only 10% of their brain."
+   },
+   "a": false,
+   "note": {
+    "ar": "المخ كله بيستخدم.",
+    "en": "The whole brain gets used."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ten percent of the brain myth",
+     "ev": [
+      "myth",
+      "brain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-013",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "اللسان متقسم لمناطق، كل واحدة بتحس بطعم واحد بس.",
+    "en": "The tongue has separate zones, each tasting only one flavour."
+   },
+   "a": false,
+   "note": {
+    "ar": "كل أجزاء اللسان بتحس بكل الأطعمة.",
+    "en": "All parts of the tongue can taste every flavour."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tongue map",
+     "ev": [
+      "misconception",
+      "tongue",
+      "parts",
+      "taste"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-014",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لو بلعت لبانة هتقعد في معدتك سبع سنين.",
+    "en": "Swallowed chewing gum stays in your stomach for seven years."
+   },
+   "a": false,
+   "note": {
+    "ar": "بتخرج من الجسم طبيعي.",
+    "en": "It passes out of the body normally."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chewing gum",
+     "ev": [
+      "swallow",
+      "seven years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-015",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الأذن والأنف فيهم غضروف مش عضم.",
+    "en": "Ears and the tip of the nose are shaped by cartilage, not bone."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cartilage",
+     "ev": [
+      "ear",
+      "nose"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-016",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "السكر بيخلي الأطفال يتنططوا من الطاقة الزيادة، وده متأكد بالعلم.",
+    "en": "Science has proven that sugar makes children hyperactive."
+   },
+   "a": false,
+   "note": {
+    "ar": "الدراسات ملقتش دليل على كده.",
+    "en": "Studies found no evidence of it."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hyperactivity",
+     "ev": [
+      "sugar",
+      "studies",
+      "children",
+      "hyperactivity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-017",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "العضم اللي جوه الجسم ناشف وميت.",
+    "en": "The bones inside a living body are dry, dead material."
+   },
+   "a": false,
+   "note": {
+    "ar": "العضم نسيج حي.",
+    "en": "Bone is living tissue."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bone",
+     "ev": [
+      "living cells",
+      "osteocytes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-018",
+   "cat": "w-body",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش عضمة من عضم الأذن؟",
+    "en": "Which of these is not one of the ear bones?"
+   },
+   "a": {
+    "ar": "الرضفة",
+    "en": "Patella"
+   },
+   "x": [
+    {
+     "ar": "المطرقة",
+     "en": "Malleus"
+    },
+    {
+     "ar": "السندان",
+     "en": "Incus"
+    },
+    {
+     "ar": "الركاب",
+     "en": "Stapes"
+    }
+   ],
+   "why": {
+    "ar": "الرضفة صابونة الركبة.",
+    "en": "The patella is the kneecap."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patella",
+     "ev": [
+      "kneecap",
+      "Patella"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ossicles",
+     "ev": [
+      "malleus",
+      "incus",
+      "stapes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-019",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من أعضاء الجهاز الهضمي؟",
+    "en": "Which of these is not part of the digestive system?"
+   },
+   "a": {
+    "ar": "الطحال",
+    "en": "Spleen"
+   },
+   "x": [
+    {
+     "ar": "المريء",
+     "en": "Oesophagus"
+    },
+    {
+     "ar": "البنكرياس",
+     "en": "Pancreas"
+    },
+    {
+     "ar": "المرارة",
+     "en": "Gallbladder"
+    }
+   ],
+   "why": {
+    "ar": "الطحال تبع الجهاز الليمفاوي.",
+    "en": "The spleen belongs to the lymphatic system."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spleen",
+     "ev": [
+      "Spleen",
+      "system",
+      "lymphatic"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human digestive system",
+     "ev": [
+      "pancreas",
+      "gallbladder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-020",
+   "cat": "w-body",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "بشتغل ليل ونهار من غير ما حد يطلب مني.",
+     "en": "I work day and night without you asking."
+    },
+    {
+     "ar": "ليّا أربع أوض.",
+     "en": "I have four chambers."
+    },
+    {
+     "ar": "حجمي قد قبضة الإيد تقريبًا.",
+     "en": "I am about the size of a fist."
+    },
+    {
+     "ar": "بدق طول عمرك.",
+     "en": "I beat all your life."
+    }
+   ],
+   "a": {
+    "ar": "القلب",
+    "en": "Heart"
+   },
+   "x": [
+    {
+     "ar": "المعدة",
+     "en": "Stomach"
+    },
+    {
+     "ar": "الرئة",
+     "en": "Lung"
+    },
+    {
+     "ar": "الكبد",
+     "en": "Liver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Heart",
+     "ev": [
+      "Heart",
+      "size of a closed fist",
+      "four chambers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-021",
+   "cat": "w-body",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧠",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "المخ",
+    "en": "Brain"
+   },
+   "x": [
+    {
+     "ar": "جنية السنان",
+     "en": "Tooth fairy"
+    },
+    {
+     "ar": "الحساسية",
+     "en": "Allergy"
+    },
+    {
+     "ar": "قشعريرة",
+     "en": "Goose bumps"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brain",
+     "ev": [
+      "Brain",
+      "body"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-022",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🥱👄",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "التثاؤب",
+    "en": "Yawn"
+   },
+   "x": [
+    {
+     "ar": "قشعريرة",
+     "en": "Goose bumps"
+    },
+    {
+     "ar": "الزغزغة",
+     "en": "Tickling"
+    },
+    {
+     "ar": "جنية السنان",
+     "en": "Tooth fairy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yawn",
+     "ev": [
+      "Yawn",
+      "body"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-023",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "😴🚶",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "المشي أثناء النوم",
+    "en": "Sleepwalking"
+   },
+   "x": [
+    {
+     "ar": "جنية السنان",
+     "en": "Tooth fairy"
+    },
+    {
+     "ar": "الحساسية",
+     "en": "Allergy"
+    },
+    {
+     "ar": "قشعريرة",
+     "en": "Goose bumps"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sleepwalking",
+     "ev": [
+      "Sleepwalking",
+      "human"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-024",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🤧🌸",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "الحساسية",
+    "en": "Allergy"
+   },
+   "x": [
+    {
+     "ar": "قشعريرة",
+     "en": "Goose bumps"
+    },
+    {
+     "ar": "جنية السنان",
+     "en": "Tooth fairy"
+    },
+    {
+     "ar": "التثاؤب",
+     "en": "Yawn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Allergy",
+     "ev": [
+      "Allergy",
+      "body"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-025",
+   "cat": "w-body",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "😂🪶",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "الزغزغة",
+    "en": "Tickling"
+   },
+   "x": [
+    {
+     "ar": "قشعريرة",
+     "en": "Goose bumps"
+    },
+    {
+     "ar": "المشي أثناء النوم",
+     "en": "Sleepwalking"
+    },
+    {
+     "ar": "التثاؤب",
+     "en": "Yawn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tickling",
+     "ev": [
+      "Tickling",
+      "body"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-026",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦷🧚",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "جنية السنان",
+    "en": "Tooth fairy"
+   },
+   "x": [
+    {
+     "ar": "المشي أثناء النوم",
+     "en": "Sleepwalking"
+    },
+    {
+     "ar": "الحساسية",
+     "en": "Allergy"
+    },
+    {
+     "ar": "المخ",
+     "en": "Brain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tooth fairy",
+     "ev": [
+      "Tooth fairy",
+      "human"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-027",
+   "cat": "w-body",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🥶🐔",
+   "q": {
+    "ar": "أنهي جزء أو حالة في الجسم دي؟",
+    "en": "Which body part or thing is this?"
+   },
+   "a": {
+    "ar": "قشعريرة",
+    "en": "Goose bumps"
+   },
+   "x": [
+    {
+     "ar": "المشي أثناء النوم",
+     "en": "Sleepwalking"
+    },
+    {
+     "ar": "الزغزغة",
+     "en": "Tickling"
+    },
+    {
+     "ar": "الحساسية",
+     "en": "Allergy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goose bumps",
+     "ev": [
+      "Goose bumps",
+      "body"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-028",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الدكتور اللي اخترع السماعة الطبية، وبدأها بورق ملفوف؟",
+    "en": "Which doctor invented the stethoscope?"
+   },
+   "a": {
+    "ar": "لينيك",
+    "en": "Laennec"
+   },
+   "x": [
+    {
+     "ar": "باستير",
+     "en": "Pasteur"
+    },
+    {
+     "ar": "فليمنج",
+     "en": "Fleming"
+    },
+    {
+     "ar": "جينر",
+     "en": "Jenner"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stethoscope",
+     "ev": [
+      "Laennec",
+      "1816"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-029",
+   "cat": "w-body",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أول صورة أشعة إكس مشهورة لإنسان كانت لإيد مين؟",
+    "en": "Whose hand appears in the famous first X-ray picture of a person?"
+   },
+   "a": {
+    "ar": "مرات العالم رونتجن",
+    "en": "The scientist Röntgen's wife"
+   },
+   "x": [
+    {
+     "ar": "رونتجن نفسه",
+     "en": "Röntgen himself"
+    },
+    {
+     "ar": "ملكة إنجلترا",
+     "en": "The Queen of England"
+    },
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wilhelm Röntgen",
+     "ev": [
+      "wife",
+      "hand",
+      "X-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-030",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «Vaccine» (تطعيم) جاية من كلمة لاتينية معناها إيه؟",
+    "en": "The word \"vaccine\" comes from the Latin for what?"
+   },
+   "a": {
+    "ar": "بقرة",
+    "en": "Cow"
+   },
+   "x": [
+    {
+     "ar": "إبرة",
+     "en": "Needle"
+    },
+    {
+     "ar": "درع",
+     "en": "Shield"
+    },
+    {
+     "ar": "دم",
+     "en": "Blood"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vaccination",
+     "ev": [
+      "vacca",
+      "cow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-031",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «عضلة» بالإنجليزي muscle جاية من كلمة لاتينية معناها إيه؟",
+    "en": "The word \"muscle\" comes from a Latin word meaning what?"
+   },
+   "a": {
+    "ar": "فار صغير",
+    "en": "Little mouse"
+   },
+   "x": [
+    {
+     "ar": "حبل",
+     "en": "Rope"
+    },
+    {
+     "ar": "قوة",
+     "en": "Strength"
+    },
+    {
+     "ar": "حجر",
+     "en": "Stone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muscle",
+     "ev": [
+      "musculus",
+      "mouse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-032",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "اللهاة اللي في آخر الزور اسمها بالإنجليزي uvula، ومعناها الأصلي إيه؟",
+    "en": "\"Uvula\", the dangling bit at the back of the throat, comes from the Latin for what?"
+   },
+   "a": {
+    "ar": "عنبة صغيرة",
+    "en": "Little grape"
+   },
+   "x": [
+    {
+     "ar": "جرس صغير",
+     "en": "Little bell"
+    },
+    {
+     "ar": "نقطة ميه",
+     "en": "Water drop"
+    },
+    {
+     "ar": "لسان صغير",
+     "en": "Little tongue"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Palatine uvula",
+     "ev": [
+      "Little grape",
+      "uvula",
+      "latin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-033",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "«ديجافو» كلمة فرنساوي معناها إيه؟",
+    "en": "\"Déjà vu\" is French for what?"
+   },
+   "a": {
+    "ar": "اتشاف قبل كده",
+    "en": "Already seen"
+   },
+   "x": [
+    {
+     "ar": "حلم قديم",
+     "en": "An old dream"
+    },
+    {
+     "ar": "ذكرى ضايعة",
+     "en": "A lost memory"
+    },
+    {
+     "ar": "لمحة سريعة",
+     "en": "A quick glance"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Déjà vu",
+     "ev": [
+      "already seen",
+      "deja"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-034",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ليه فيه ناس بتعطس لما تبص للشمس أو لنور قوي؟",
+    "en": "Some people sneeze when they see bright light. What is this called?"
+   },
+   "a": {
+    "ar": "عطسة النور",
+    "en": "Photic sneeze reflex"
+   },
+   "x": [
+    {
+     "ar": "حساسية التراب",
+     "en": "Dust allergy"
+    },
+    {
+     "ar": "دوخة الحركة",
+     "en": "Motion sickness"
+    },
+    {
+     "ar": "رمشة العين",
+     "en": "Blink reflex"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Photic sneeze reflex",
+     "ev": [
+      "Photic sneeze reflex",
+      "bright light"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-035",
+   "cat": "w-body",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "راجل أمريكي دخل موسوعة جينيس لأنه فضل عنده زغطة قد إيه؟",
+    "en": "An American man entered Guinness for having hiccups for how long?"
+   },
+   "a": {
+    "ar": "68 سنة",
+    "en": "68 years"
+   },
+   "x": [
+    {
+     "ar": "3 سنين",
+     "en": "3 years"
+    },
+    {
+     "ar": "11 شهر",
+     "en": "11 months"
+    },
+    {
+     "ar": "20 سنة",
+     "en": "20 years"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hiccup",
+     "ev": [
+      "Charles Osborne",
+      "68 years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-037",
+   "cat": "w-body",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الولد الأمريكي راندي جاردنر عمل تجربة مشهورة وفضل صاحي قد إيه؟",
+    "en": "In a famous experiment, the student Randy Gardner stayed awake for about how long?"
+   },
+   "a": {
+    "ar": "11 يوم",
+    "en": "11 days"
+   },
+   "x": [
+    {
+     "ar": "3 أيام",
+     "en": "3 days"
+    },
+    {
+     "ar": "30 يوم",
+     "en": "30 days"
+    },
+    {
+     "ar": "6 أسابيع",
+     "en": "6 weeks"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Randy Gardner sleep deprivation experiment",
+     "ev": [
+      "11 days",
+      "awake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-038",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كل الناس اللي عينيها زرقا راجعين غالبًا لجد واحد.",
+    "en": "Blue-eyed people likely share a single common ancestor."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eye color",
+     "ev": [
+      "blue",
+      "common ancestor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-039",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "صابونة الركبة عند المولود بتكون غضروف لسه مش عضم.",
+    "en": "A newborn's kneecaps are cartilage that has not yet turned to bone."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Patella",
+     "ev": [
+      "infants",
+      "cartilage",
+      "ossify"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-040",
+   "cat": "w-body",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الحواس عند الإنسان خمسة بس ومفيش غيرهم.",
+    "en": "Humans have only five senses and no others."
+   },
+   "a": false,
+   "note": {
+    "ar": "فيه حواس تانية زي التوازن والإحساس بالحرارة.",
+    "en": "There are others, such as balance and temperature."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sense",
+     "ev": [
+      "balance",
+      "temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-041",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الإنسان الأعسر أقلية بين البشر، حوالي واحد من كل عشرة.",
+    "en": "Left-handers are roughly one person in ten."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Handedness",
+     "ev": [
+      "90%",
+      "right-handed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-042",
+   "cat": "w-body",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "قسم الأطباء المشهور اسمه «قسم ___»",
+    "en": "Doctors' famous pledge is called the ___ Oath"
+   },
+   "a": {
+    "ar": "أبقراط",
+    "en": "Hippocratic"
+   },
+   "x": [
+    {
+     "ar": "جالينوس",
+     "en": "Galenic"
+    },
+    {
+     "ar": "أرسطو",
+     "en": "Aristotelian"
+    },
+    {
+     "ar": "سقراط",
+     "en": "Socratic"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hippocratic Oath",
+     "ev": [
+      "Hippocratic",
+      "physicians",
+      "oath"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-043",
+   "cat": "w-body",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "الحتة البارزة في رقبة الرجالة اسمها «تفاحة ___»",
+    "en": "The lump in a man's throat is called ___ apple"
+   },
+   "a": {
+    "ar": "آدم",
+    "en": "Adam's"
+   },
+   "x": [
+    {
+     "ar": "نوح",
+     "en": "Noah's"
+    },
+    {
+     "ar": "نيوتن",
+     "en": "Newton's"
+    },
+    {
+     "ar": "إسحاق",
+     "en": "Isaac's"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adam's apple",
+     "ev": [
+      "Adam's",
+      "larynx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-044",
+   "cat": "w-body",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "الاسم العلمي للمشي أثناء النوم هو «___»",
+    "en": "The medical name for sleepwalking is ___"
+   },
+   "a": {
+    "ar": "سومنامبوليزم",
+    "en": "Somnambulism"
+   },
+   "x": [
+    {
+     "ar": "إنسومنيا",
+     "en": "Insomnia"
+    },
+    {
+     "ar": "ناركوليبسي",
+     "en": "Narcolepsy"
+    },
+    {
+     "ar": "أمنيزيا",
+     "en": "Amnesia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sleepwalking",
+     "ev": [
+      "somnambulism",
+      "medical",
+      "sleepwalker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-045",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "مفيش اتنين في الدنيا شكلي عندهم زي بعض بالظبط.",
+     "en": "No two people have exactly the same pattern in me."
+    },
+    {
+     "ar": "لوني ممكن يكون أزرق أو بني أو أخضر.",
+     "en": "I can be blue, brown or green."
+    },
+    {
+     "ar": "بضيق في النور وبوسع في الضلمة.",
+     "en": "My opening shrinks in bright light and widens in the dark."
+    },
+    {
+     "ar": "أنا الجزء الملون في العين.",
+     "en": "I am the coloured part of the eye."
+    }
+   ],
+   "a": {
+    "ar": "القزحية",
+    "en": "Iris"
+   },
+   "x": [
+    {
+     "ar": "القرنية",
+     "en": "Cornea"
+    },
+    {
+     "ar": "الشبكية",
+     "en": "Retina"
+    },
+    {
+     "ar": "العدسة",
+     "en": "Lens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iris (anatomy)",
+     "ev": [
+      "Iris",
+      "colored",
+      "pupil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-046",
+   "cat": "w-body",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أنا عضلة قوية بتفصل بين حتتين في جسمك.",
+     "en": "I am a sheet of muscle that divides two parts of your trunk."
+    },
+    {
+     "ar": "بنزل عشان الهوا يدخل.",
+     "en": "I move down to let air in."
+    },
+    {
+     "ar": "لما أتشنج فجأة تحصل الزغطة.",
+     "en": "When I suddenly spasm, you get hiccups."
+    },
+    {
+     "ar": "أنا تحت الرئتين على طول.",
+     "en": "I sit just under your lungs."
+    }
+   ],
+   "a": {
+    "ar": "الحجاب الحاجز",
+    "en": "Diaphragm"
+   },
+   "x": [
+    {
+     "ar": "المعدة",
+     "en": "Stomach"
+    },
+    {
+     "ar": "الكبد",
+     "en": "Liver"
+    },
+    {
+     "ar": "القصبة الهوائية",
+     "en": "Windpipe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thoracic diaphragm",
+     "ev": [
+      "Diaphragm",
+      "muscle",
+      "respiration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-047",
+   "cat": "w-body",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كل الناس عندها واحدة مني، وأنا ذكرى من قبل الولادة.",
+     "en": "Everyone has me, and I am a reminder of life before birth."
+    },
+    {
+     "ar": "ممكن أبقى جوه أو برا.",
+     "en": "I can be an innie or an outie."
+    },
+    {
+     "ar": "مكان الحبل السري.",
+     "en": "I mark where the umbilical cord was."
+    },
+    {
+     "ar": "أنا في نص البطن.",
+     "en": "I sit in the middle of your tummy."
+    }
+   ],
+   "a": {
+    "ar": "السرة",
+    "en": "Navel"
+   },
+   "x": [
+    {
+     "ar": "الركبة",
+     "en": "Knee"
+    },
+    {
+     "ar": "الكوع",
+     "en": "Elbow"
+    },
+    {
+     "ar": "الدقن",
+     "en": "Chin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Navel",
+     "ev": [
+      "Navel",
+      "umbilical cord",
+      "innie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-048",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "صوابع الإيد بتكرمش في الميه بس عشان الجلد بيشرب ميه زي الإسفنجة.",
+    "en": "Fingers wrinkle in water only because the skin soaks up water like a sponge."
+   },
+   "a": false,
+   "note": {
+    "ar": "الجهاز العصبي ليه دور في الموضوع.",
+    "en": "The nervous system plays a part."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wrinkle",
+     "ev": [
+      "nervous system",
+      "wrinkling",
+      "water absorption"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-049",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أصغر عضمة في جسم الإنسان موجودة في الودن.",
+    "en": "The smallest bone in the human body is in the ear."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stapes",
+     "ev": [
+      "smallest",
+      "ear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-050",
+   "cat": "w-body",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "صمغ الودن عند البشر فيه نوعين: ناشف وطري، والجينات هي اللي بتحدد.",
+    "en": "There are wet and dry types of earwax, and genes decide which you have."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Earwax",
+     "ev": [
+      "wet or dry",
+      "genetically"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-051",
+   "cat": "w-body",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لما بنقرا بنرمش أقل بكتير من العادي.",
+    "en": "We blink much less often while reading."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blinking",
+     "ev": [
+      "reading",
+      "blinking decreases"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-052",
+   "cat": "w-body",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب دول من الأكبر للأصغر في العدد عند الإنسان البالغ",
+    "en": "Put these in order of how many an adult has, most first"
+   },
+   "items": [
+    {
+     "ar": "العضم في الجسم",
+     "en": "Bones in the body",
+     "v": "206"
+    },
+    {
+     "ar": "الكروموسومات في الخلية",
+     "en": "Chromosomes per cell",
+     "v": "46"
+    },
+    {
+     "ar": "الأسنان الدايمة",
+     "en": "Adult teeth",
+     "v": "32"
+    },
+    {
+     "ar": "أزواج الضلوع",
+     "en": "Pairs of ribs",
+     "v": "12"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bone",
+     "ev": [
+      "206",
+      "bones",
+      "body"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chromosome",
+     "ev": [
+      "46",
+      "chromosomes",
+      "per"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Human tooth",
+     "ev": [
+      "32",
+      "humans",
+      "adult",
+      "teeth"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rib",
+     "ev": [
+      "12",
+      "pairs",
+      "ribs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-053",
+   "cat": "w-body",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الطفل بيتولد بحوالي كام عضمة؟",
+    "en": "About how many bones is a baby born with?"
+   },
+   "a": 300,
+   "unit": {
+    "ar": "عضمة",
+    "en": "bones"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bone",
+     "ev": [
+      "approximately 300 bones",
+      "at birth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-054",
+   "cat": "w-body",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام في المية من وزن الجسم تقريبًا هو وزن الجلد؟",
+    "en": "About what percentage of body weight is the skin?"
+   },
+   "a": 16,
+   "unit": {
+    "ar": "في المية",
+    "en": "percent"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Human skin",
+     "ev": [
+      "16",
+      "body mass"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-055",
+   "cat": "w-body",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "أشعة إكس اتكتشفت سنة كام؟",
+    "en": "In which year were X-rays discovered?"
+   },
+   "a": 1895,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wilhelm Röntgen",
+     "ev": [
+      "1895",
+      "X-rays"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-056",
+   "cat": "w-body",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش هرمون؟",
+    "en": "Which of these is not a hormone?"
+   },
+   "a": {
+    "ar": "الهيموجلوبين",
+    "en": "Haemoglobin"
+   },
+   "x": [
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin"
+    },
+    {
+     "ar": "الأدرينالين",
+     "en": "Adrenaline"
+    },
+    {
+     "ar": "الميلاتونين",
+     "en": "Melatonin"
+    }
+   ],
+   "why": {
+    "ar": "الهيموجلوبين بروتين بيشيل الأكسجين في الدم.",
+    "en": "Haemoglobin is the protein that carries oxygen in blood."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hemoglobin",
+     "ev": [
+      "protein",
+      "oxygen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "hormone",
+      "Insulin"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adrenaline",
+     "ev": [
+      "hormone",
+      "Adrenaline"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Melatonin",
+     "ev": [
+      "hormone",
+      "Melatonin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-body-3-057",
+   "cat": "w-body",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب الإنجازات الطبية دي من الأقدم للأحدث",
+    "en": "Put these medical breakthroughs in order, earliest first"
+   },
+   "items": [
+    {
+     "ar": "اكتشاف أشعة إكس",
+     "en": "X-rays are discovered",
+     "v": "1895"
+    },
+    {
+     "ar": "اكتشاف الأنسولين",
+     "en": "Insulin is discovered",
+     "v": "1921"
+    },
+    {
+     "ar": "اكتشاف شكل الحمض النووي DNA",
+     "en": "The DNA double helix",
+     "v": "1953"
+    },
+    {
+     "ar": "أول طفلة أنابيب",
+     "en": "The first test-tube baby",
+     "v": "1978"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "X-ray",
+     "ev": [
+      "1895",
+      "rays",
+      "discovered"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Insulin",
+     "ev": [
+      "1921",
+      "insulin",
+      "medical"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nucleic acid double helix",
+     "ev": [
+      "1953",
+      "dna",
+      "double",
+      "helix"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Louise Brown",
+     "ev": [
+      "1978",
+      "louise",
+      "brown",
+      "baby"
+     ]
+    }
+   ]
+  }
+ ]
+}

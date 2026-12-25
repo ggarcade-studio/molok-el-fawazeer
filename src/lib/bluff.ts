@@ -25,11 +25,11 @@ const ARABIC = /[\u0600-\u06FF]/;
 const NEEDS_CHOICES = /\b(these|following)\b/i;
 /**
  * Dull to bluff on, since every answer is one short list everyone knows (a
- * country, a sport), or open to argument, since a made-up answer may be true as
+ * country, a sport, who won which cup), or open to argument, since a made-up answer may be true as
  * well (what a god was the god of). By the words of the question or by its shape.
  */
-const SHORT_LIST = /\b(which|what) (country|continent|national team|city|sport)\b|the match in/i;
-const SHORT_LIST_SETS = /country|city|sport|^(god-of|myth-people|animal-class|animal-home|capital|currency|arab-currency|egypt-place|arab-place|team-nickname|stadium-club|measures)$/;
+const SHORT_LIST = /\b(which|what) (arab |european )?(country|continent|national team|club|city|sport|language|currency)\b|the match in/i;
+const SHORT_LIST_SETS = /country|city|sport|capital|currency|continent|nickname|winner|measures|^(god-of|god-animal|roman-greek|myth-people|animal-class|animal-home|egypt-place|arab-place|arab-club-place|landmark-arab|place-in|player-abroad|stadium-club|model-maker|element|chemical-name)$/;
 
 // ---------- which questions ----------
 

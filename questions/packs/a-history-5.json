@@ -1,0 +1,1925 @@
+{
+ "pack": "a-history-5",
+ "questions": [
+  {
+   "id": "a-history-5-001",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "جامع عمرو بن العاص هو أول جامع اتبنى في مصر.",
+    "en": "The Mosque of Amr ibn al-As was the first mosque built in Egypt."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mosque of Amr ibn al-As",
+     "ev": [
+      "Mosque of Amr ibn al-As",
+      "egyptian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-002",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«خان الخليلي» متسمي على اسم مين؟",
+    "en": "Who is Khan el-Khalili named after?"
+   },
+   "a": {
+    "ar": "أمير مملوكي اسمه جهاركس الخليلي",
+    "en": "A Mamluk emir, Jaharkas al-Khalili"
+   },
+   "x": [
+    {
+     "ar": "تاجر من مدينة الخليل",
+     "en": "A merchant from Hebron"
+    },
+    {
+     "ar": "شاعر اسمه الخليل بن أحمد",
+     "en": "The poet al-Khalil ibn Ahmad"
+    },
+    {
+     "ar": "وزير فاطمي اسمه خليل",
+     "en": "A Fatimid vizier named Khalil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khan el-Khalili",
+     "ev": [
+      "Jaharkas al-Khalili",
+      "Khan el-Khalili"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-003",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي خليفة فاطمي اتشهر إنه منع أكل الملوخية؟",
+    "en": "Which Fatimid caliph is famous for banning molokhia?"
+   },
+   "a": {
+    "ar": "الحاكم بأمر الله",
+    "en": "Al-Hakim"
+   },
+   "x": [
+    {
+     "ar": "المعز لدين الله",
+     "en": "Al-Muizz"
+    },
+    {
+     "ar": "المستنصر",
+     "en": "Al-Mustansir"
+    },
+    {
+     "ar": "العزيز بالله",
+     "en": "Al-Aziz"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Hakim bi-Amr Allah",
+     "ev": [
+      "Al-Hakim",
+      "fatimid",
+      "caliph"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-004",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أوبرا القاهرة الخديوية افتتحت سنة 1869 بأنهي أوبرا؟ (مش عايدة!)",
+    "en": "With which opera did Cairo's Khedivial Opera House open in 1869? (Not Aida!)"
+   },
+   "a": {
+    "ar": "ريجوليتو",
+    "en": "Rigoletto"
+   },
+   "x": [
+    {
+     "ar": "لا ترافياتا",
+     "en": "La Traviata"
+    },
+    {
+     "ar": "كارمن",
+     "en": "Carmen"
+    },
+    {
+     "ar": "توسكا",
+     "en": "Tosca"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khedivial Opera House",
+     "ev": [
+      "Rigoletto",
+      "opera",
+      "khedivial",
+      "house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-005",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "تمثال الحرية بدأ كفكرة لمشروع تمثال كان المفروض يتحط فين في مصر؟",
+    "en": "Bartholdi's Statue of Liberty grew out of an idea for a statue meant to stand where in Egypt?"
+   },
+   "a": {
+    "ar": "عند مدخل قناة السويس",
+    "en": "At the entrance of the Suez Canal"
+   },
+   "x": [
+    {
+     "ar": "قدام الأهرامات",
+     "en": "In front of the pyramids"
+    },
+    {
+     "ar": "في ميناء إسكندرية",
+     "en": "In Alexandria harbour"
+    },
+    {
+     "ar": "في ميدان العتبة",
+     "en": "In Ataba Square"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frédéric Auguste Bartholdi",
+     "ev": [
+      "At the entrance of the Suez Canal",
+      "bartholdi",
+      "egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-006",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "اليخت الملكي اللي الملك فاروق ساب عليه مصر، وقبله جده الخديوي إسماعيل، اسمه إيه؟",
+    "en": "Which royal yacht carried King Farouk into exile, as it had his grandfather Ismail?"
+   },
+   "a": {
+    "ar": "المحروسة",
+    "en": "Al Mahrousa"
+   },
+   "x": [
+    {
+     "ar": "فخر البحار",
+     "en": "Fakhr El Bihar"
+    },
+    {
+     "ar": "الحرية الملكية",
+     "en": "Royal Liberty"
+    },
+    {
+     "ar": "النيل",
+     "en": "The Nile"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "El Mahrousa",
+     "ev": [
+      "Al Mahrousa",
+      "royal",
+      "yacht"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-007",
+   "cat": "a-history",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "البارون إمبان، صاحب القصر المشهور في مصر الجديدة، كان فرنساوي.",
+    "en": "Baron Empain, owner of the famous Heliopolis palace, was French."
+   },
+   "a": false,
+   "note": {
+    "ar": "كان بلجيكي.",
+    "en": "He was Belgian."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Édouard Empain",
+     "ev": [
+      "Belgian",
+      "baron",
+      "empain",
+      "heliopolis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-008",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الإنجليز نفوا سعد زغلول لمالطا سنة 1919، فقامت الثورة.",
+    "en": "The British exiled Saad Zaghloul to Malta in 1919, and revolution broke out."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian Revolution of 1919",
+     "ev": [
+      "Malta",
+      "1919",
+      "british",
+      "exiled"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-009",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أول فيلم روائي مصري طويل (1927) كان اسمه إيه؟",
+    "en": "What was the title of the 1927 film usually called Egypt's first full-length feature?"
+   },
+   "a": {
+    "ar": "ليلى",
+    "en": "Laila"
+   },
+   "x": [
+    {
+     "ar": "زينب",
+     "en": "Zeinab"
+    },
+    {
+     "ar": "أولاد الذوات",
+     "en": "Sons of Aristocrats"
+    },
+    {
+     "ar": "الوردة البيضا",
+     "en": "The White Rose"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aziza Amir",
+     "ev": [
+      "Laila, 1927",
+      "egyptian"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-010",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أول صوت قرآن اتذاع في افتتاح الإذاعة المصرية سنة 1934 كان لمين؟",
+    "en": "Whose Quran recitation opened Egyptian Radio in 1934?"
+   },
+   "a": {
+    "ar": "الشيخ محمد رفعت",
+    "en": "Sheikh Mohamed Rifaat"
+   },
+   "x": [
+    {
+     "ar": "الشيخ عبد الباسط",
+     "en": "Sheikh Abdul Basit"
+    },
+    {
+     "ar": "الشيخ مصطفى إسماعيل",
+     "en": "Sheikh Mustafa Ismail"
+    },
+    {
+     "ar": "الشيخ الحصري",
+     "en": "Sheikh al-Husary"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "محمد رفعت",
+     "ev": [
+      "الشيخ محمد رفعت",
+      "1934",
+      "قران",
+      "الاذاعه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-011",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الأخين اللي أسسوا جريدة «الأهرام»؟",
+    "en": "Which two brothers founded the Al-Ahram newspaper?"
+   },
+   "a": {
+    "ar": "بشارة وسليم تقلا",
+    "en": "Beshara and Saleem Takla"
+   },
+   "x": [
+    {
+     "ar": "مصطفى وعلي أمين",
+     "en": "Mustafa and Ali Amin"
+    },
+    {
+     "ar": "إميل وشكري زيدان",
+     "en": "Emile and Shukri Zaidan"
+    },
+    {
+     "ar": "فارس ويعقوب صروف",
+     "en": "Faris and Yacoub Sarrouf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Ahram",
+     "ev": [
+      "Takla",
+      "brothers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-012",
+   "cat": "a-history",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "اسم «Gibraltar» جاي من «جبل ___».",
+    "en": "The name \"Gibraltar\" comes from \"the mountain of ___\"."
+   },
+   "a": {
+    "ar": "طارق",
+    "en": "Tariq"
+   },
+   "x": [
+    {
+     "ar": "موسى",
+     "en": "Musa"
+    },
+    {
+     "ar": "الصقر",
+     "en": "the Falcon"
+    },
+    {
+     "ar": "النصر",
+     "en": "Victory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gibraltar",
+     "ev": [
+      "Tariq ibn Ziyad",
+      "gibraltar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-013",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الموسيقي اللي جه من بغداد لقرطبة وعلم أهلها الأزياء وترتيب أطباق الأكل؟",
+    "en": "Which musician moved from Baghdad to Cordoba and set trends in fashion and the order of courses at meals?"
+   },
+   "a": {
+    "ar": "زرياب",
+    "en": "Ziryab"
+   },
+   "x": [
+    {
+     "ar": "إسحاق الموصلي",
+     "en": "Ishaq al-Mawsili"
+    },
+    {
+     "ar": "الفارابي",
+     "en": "Al-Farabi"
+    },
+    {
+     "ar": "ابن باجة",
+     "en": "Ibn Bajja"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ziryab",
+     "ev": [
+      "Ziryab",
+      "baghdad",
+      "cordoba",
+      "musician"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-014",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الرحالة ابن فضلان اتبعت من بغداد، وكتب وصف مشهور لمين؟",
+    "en": "The envoy Ibn Fadlan left Baghdad and wrote a famous description of whom?"
+   },
+   "a": {
+    "ar": "الفايكنج",
+    "en": "The Vikings"
+   },
+   "x": [
+    {
+     "ar": "أهل الصين",
+     "en": "The Chinese"
+    },
+    {
+     "ar": "المغول",
+     "en": "The Mongols"
+    },
+    {
+     "ar": "ملوك الهند",
+     "en": "The kings of India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmad ibn Fadlan",
+     "ev": [
+      "Vikings",
+      "account"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-015",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "العالم الإدريسي رسم خريطة العالم المشهورة لملك أنهي جزيرة؟",
+    "en": "Al-Idrisi made his famous world map for the king of which island?"
+   },
+   "a": {
+    "ar": "صقلية",
+    "en": "Sicily"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "كريت",
+     "en": "Crete"
+    },
+    {
+     "ar": "سردينيا",
+     "en": "Sardinia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhammad al-Idrisi",
+     "ev": [
+      "Sicily",
+      "idrisi",
+      "map",
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-016",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "ابن خلدون نزل بحبل من على سور دمشق عشان يقابل مين؟",
+    "en": "Ibn Khaldun was lowered by rope from the walls of Damascus to meet which conqueror?"
+   },
+   "a": {
+    "ar": "تيمورلنك",
+    "en": "Timur (Tamerlane)"
+   },
+   "x": [
+    {
+     "ar": "هولاكو",
+     "en": "Hulagu"
+    },
+    {
+     "ar": "جنكيز خان",
+     "en": "Genghis Khan"
+    },
+    {
+     "ar": "محمد الفاتح",
+     "en": "Mehmed II"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn Khaldun",
+     "ev": [
+      "Timur",
+      "lowered"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-017",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أوبرا «عايدة» اتعرضت لأول مرة في حفلة افتتاح قناة السويس.",
+    "en": "The opera Aida premiered at the opening of the Suez Canal."
+   },
+   "a": false,
+   "note": {
+    "ar": "عايدة اتعرضت لأول مرة في القاهرة سنة 1871، بعد الافتتاح بسنتين.",
+    "en": "Aida premiered in Cairo in 1871, two years later."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aida",
+     "ev": [
+      "1871, Cairo",
+      "aida",
+      "premiere"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-018",
+   "cat": "a-history",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "خط سكة حديد إسكندرية القاهرة كان أول سكة حديد في أفريقيا.",
+    "en": "The Alexandria to Cairo line was the first railway in Africa."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Egyptian National Railways",
+     "ev": [
+      "Egyptian National Railways",
+      "cairo",
+      "africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-019",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "محمد علي باشا اتولد في القاهرة لعيلة مصرية.",
+    "en": "Muhammad Ali Pasha was born in Cairo to an Egyptian family."
+   },
+   "a": false,
+   "note": {
+    "ar": "اتولد في مدينة قولة، في اليونان حاليًا، من أصل ألباني.",
+    "en": "He was born in Kavala, now in Greece, of Albanian origin."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muhammad Ali of Egypt",
+     "ev": [
+      "Muhammad Ali of Egypt",
+      "pasha",
+      "kavalalı"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-020",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الملك فاروق كان عنده مجموعة ضخمة من العملات النادرة.",
+    "en": "King Farouk amassed a huge collection of rare coins."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Farouk of Egypt",
+     "ev": [
+      "coin collection",
+      "farouk",
+      "rare",
+      "coins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-021",
+   "cat": "a-history",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أول عرض سينمائي في مصر كان سنة 1896، بعد أقل من سنة من أول عرض في باريس.",
+    "en": "The first film screening in Egypt was in 1896, less than a year after the first in Paris."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cinema of Egypt",
+     "ev": [
+      "1896",
+      "egypt",
+      "paris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-022",
+   "cat": "a-history",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "ابن بطوطة كتب رحلته بإيده يوم بيوم وهو مسافر.",
+    "en": "Ibn Battuta wrote his travels himself, day by day, on the road."
+   },
+   "a": false,
+   "note": {
+    "ar": "أملاها بعد ما رجع على كاتب اسمه ابن جزي.",
+    "en": "He dictated it after returning, to a scholar named Ibn Juzayy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn Battuta",
+     "ev": [
+      "Ibn Battuta",
+      "juzayy",
+      "travel",
+      "dictated"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-023",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "ابن بطوطة لف مسافة تقريبية كام ألف كيلومتر في رحلاته؟",
+    "en": "About how many thousands of kilometres did Ibn Battuta travel?"
+   },
+   "a": 117,
+   "unit": {
+    "ar": "ألف كم",
+    "en": "thousand km"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn Battuta",
+     "ev": [
+      "117,000",
+      "Ibn Battuta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-024",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "أول ترام كهربا في القاهرة اشتغل سنة كام؟",
+    "en": "In which year did Cairo's first electric tram start running?"
+   },
+   "a": 1896,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trams in Cairo",
+     "ev": [
+      "1896",
+      "cairo",
+      "trams"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-025",
+   "cat": "a-history",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "جامعة القاهرة اتأسست (كجامعة أهلية) سنة كام؟",
+    "en": "In which year was Cairo University founded?"
+   },
+   "a": 1908,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo University",
+     "ev": [
+      "1908",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-026",
+   "cat": "a-history",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "رتب الأحداث دي من تاريخ مصر من الأقدم للأحدث",
+    "en": "Put these events from Egypt's past in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "تأسيس القاهرة",
+     "en": "The founding of Cairo",
+     "v": "969"
+    },
+    {
+     "ar": "موقعة عين جالوت",
+     "en": "The Battle of Ain Jalut",
+     "v": "1260"
+    },
+    {
+     "ar": "الحملة الفرنسية توصل مصر",
+     "en": "The French expedition reaches Egypt",
+     "v": "1798"
+    },
+    {
+     "ar": "ثورة 1919",
+     "en": "The 1919 revolution",
+     "v": "1919"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo",
+     "ev": [
+      "969",
+      "cairo"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Battle of Ain Jalut",
+     "ev": [
+      "1260",
+      "battle",
+      "ain",
+      "jalut"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "French campaign in Egypt and Syria",
+     "ev": [
+      "1798",
+      "french",
+      "egypt",
+      "syria"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Egyptian Revolution of 1919",
+     "ev": [
+      "1919",
+      "revolution",
+      "egyptian",
+      "ثوره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-027",
+   "cat": "a-history",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "من القناة لنوبل: رتب من الأقدم للأحدث",
+    "en": "From the canal to the Nobel: put these in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "افتتاح قناة السويس",
+     "en": "The Suez Canal opens",
+     "v": "1869"
+    },
+    {
+     "ar": "تأسيس بنك مصر",
+     "en": "Banque Misr is founded",
+     "v": "1920"
+    },
+    {
+     "ar": "السد العالي يبدأ بناؤه",
+     "en": "Construction of the High Dam begins",
+     "v": "1960"
+    },
+    {
+     "ar": "نجيب محفوظ ياخد نوبل",
+     "en": "Naguib Mahfouz wins the Nobel",
+     "v": "1988"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suez Canal",
+     "ev": [
+      "1869",
+      "suez",
+      "canal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Banque Misr",
+     "ev": [
+      "1920",
+      "banque",
+      "misr",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aswan Dam",
+     "ev": [
+      "1960",
+      "construction",
+      "high",
+      "dam"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naguib Mahfouz",
+     "ev": [
+      "1988",
+      "naguibmahfouz",
+      "nobelprize"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-028",
+   "cat": "a-history",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مش من أسرة محمد علي؟",
+    "en": "Who did not belong to Muhammad Ali's dynasty?"
+   },
+   "a": {
+    "ar": "أحمد عرابي",
+    "en": "Ahmed Urabi"
+   },
+   "x": [
+    {
+     "ar": "الخديوي توفيق",
+     "en": "Khedive Tewfik"
+    },
+    {
+     "ar": "الملك فؤاد",
+     "en": "King Fuad"
+    },
+    {
+     "ar": "إبراهيم باشا",
+     "en": "Ibrahim Pasha"
+    }
+   ],
+   "why": {
+    "ar": "عرابي كان ظابط فلاح قاد الثورة العرابية.",
+    "en": "Urabi was an army officer of peasant origin who led a revolt."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmed Urabi",
+     "ev": [
+      "Urabi",
+      "army"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tewfik Pasha",
+     "ev": [
+      "Tewfik",
+      "khedive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fuad I of Egypt",
+     "ev": [
+      "Fuad",
+      "king"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ibrahim Pasha of Egypt",
+     "ev": [
+      "Ibrahim",
+      "Muhammad Ali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-029",
+   "cat": "a-history",
+   "d": 3,
+   "type": "odd",
+   "q": {
+    "ar": "مين فيهم مكانش من سلاطين المماليك؟",
+    "en": "Who was not a Mamluk sultan?"
+   },
+   "a": {
+    "ar": "الكامل محمد",
+    "en": "Al-Kamil"
+   },
+   "x": [
+    {
+     "ar": "الظاهر بيبرس",
+     "en": "Baybars"
+    },
+    {
+     "ar": "المنصور قلاوون",
+     "en": "Qalawun"
+    },
+    {
+     "ar": "قانصوه الغوري",
+     "en": "Al-Ghuri"
+    }
+   ],
+   "why": {
+    "ar": "الكامل كان سلطان أيوبي، ابن أخو صلاح الدين.",
+    "en": "Al-Kamil was an Ayyubid sultan, Saladin's nephew."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Kamil",
+     "ev": [
+      "Ayyubid",
+      "Al-Kamil",
+      "sultan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baybars",
+     "ev": [
+      "Mamluk",
+      "Baybars"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Qalawun",
+     "ev": [
+      "Mamluk",
+      "Al-Kamil",
+      "sultan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Al-Ashraf Qansuh al-Ghuri",
+     "ev": [
+      "Mamluk",
+      "Al-Ashraf Qansuh al-Ghuri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-030",
+   "cat": "a-history",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كنت من البصرة وجيت القاهرة أيام الحاكم بأمر الله.",
+     "en": "I came from Basra to Cairo in the days of the Fatimid caliph."
+    },
+    {
+     "ar": "بيقولوا إني عملت نفسي مجنون عشان أهرب من وعد معرفتش أنفذه.",
+     "en": "They say I pretended to be mad to escape a promise I could not keep."
+    },
+    {
+     "ar": "المشروع كان إني أتحكم في فيضان النيل.",
+     "en": "The project was to control the Nile flood."
+    },
+    {
+     "ar": "أنا رائد علم البصريات وصاحب «كتاب المناظر».",
+     "en": "I am the pioneer of optics who wrote the Book of Optics."
+    }
+   ],
+   "a": {
+    "ar": "الحسن بن الهيثم",
+    "en": "Ibn al-Haytham"
+   },
+   "x": [
+    {
+     "ar": "البيروني",
+     "en": "Al-Biruni"
+    },
+    {
+     "ar": "ابن النفيس",
+     "en": "Ibn al-Nafis"
+    },
+    {
+     "ar": "جابر بن حيان",
+     "en": "Jabir ibn Hayyan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn al-Haytham",
+     "ev": [
+      "Ibn al-Haytham",
+      "basra",
+      "cairo",
+      "fatimid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-031",
+   "cat": "a-history",
+   "d": 3,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "كنت طبيب من دمشق واشتغلت في القاهرة.",
+     "en": "I was a doctor from Damascus who worked in Cairo."
+    },
+    {
+     "ar": "كتبت قصة عن طفل بيكبر لوحده على جزيرة.",
+     "en": "I wrote a tale about a boy raised alone."
+    },
+    {
+     "ar": "سبت بيتي ومكتبتي للبيمارستان المنصوري.",
+     "en": "I left my house and library to the Mansuri hospital."
+    },
+    {
+     "ar": "وصفت الدورة الدموية الصغرى قبل أوروبا بقرون.",
+     "en": "I described the pulmonary circulation centuries before Europe."
+    }
+   ],
+   "a": {
+    "ar": "ابن النفيس",
+    "en": "Ibn al-Nafis"
+   },
+   "x": [
+    {
+     "ar": "ابن سينا",
+     "en": "Avicenna"
+    },
+    {
+     "ar": "الرازي",
+     "en": "Al-Razi"
+    },
+    {
+     "ar": "ابن البيطار",
+     "en": "Ibn al-Baitar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibn al-Nafis",
+     "ev": [
+      "Ibn al-Nafis",
+      "pulmonary circulation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-032",
+   "cat": "a-history",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الإذاعة المصرية كانت بتبدأ كلامها بالعبارة المشهورة «هنا ___».",
+    "en": "Egyptian Radio's famous station call was \"Here is ___\"."
+   },
+   "a": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "المحروسة",
+     "en": "The Protected City"
+    },
+    {
+     "ar": "النيل",
+     "en": "The Nile"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الإذاعة المصرية",
+     "ev": [
+      "هنا القاهرة",
+      "الاذاعه",
+      "المصريه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-033",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مدينة «بورسعيد» متسمية على اسم مين؟",
+    "en": "Who is Port Said named after?"
+   },
+   "a": {
+    "ar": "الوالي محمد سعيد باشا",
+    "en": "The ruler Said Pasha"
+   },
+   "x": [
+    {
+     "ar": "سعد زغلول",
+     "en": "Saad Zaghloul"
+    },
+    {
+     "ar": "مهندس القناة سعيد بك",
+     "en": "An engineer called Said Bey"
+    },
+    {
+     "ar": "الشيخ سعيد الصياد",
+     "en": "A fisherman called Sheikh Said"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بورسعيد",
+     "ev": [
+      "محمد سعيد باشا",
+      "اسم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-034",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين المؤرخ المصري اللي كتب يوميات الحملة الفرنسية وهو شايفها بعينه؟",
+    "en": "Which Egyptian chronicler recorded the French occupation as he witnessed it?"
+   },
+   "a": {
+    "ar": "عبد الرحمن الجبرتي",
+    "en": "Abd al-Rahman al-Jabarti"
+   },
+   "x": [
+    {
+     "ar": "المقريزي",
+     "en": "Al-Maqrizi"
+    },
+    {
+     "ar": "ابن إياس",
+     "en": "Ibn Iyas"
+    },
+    {
+     "ar": "علي مبارك",
+     "en": "Ali Mubarak"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Abd al-Rahman al-Jabarti",
+     "ev": [
+      "Jabarti",
+      "French"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-035",
+   "cat": "a-history",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الكتاب الضخم اللي علماء الحملة الفرنسية عملوه اسمه «وصف ___».",
+    "en": "The huge work by the French expedition's scholars is the \"Description of ___\"."
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "الشرق",
+     "en": "the East"
+    },
+    {
+     "ar": "النيل",
+     "en": "the Nile"
+    },
+    {
+     "ar": "الأهرام",
+     "en": "the Pyramids"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Description de l'Égypte",
+     "ev": [
+      "Description de l'Égypte",
+      "french",
+      "expedition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-036",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "نهر «Guadalquivir» في إسبانيا اسمه جاي من إيه بالعربي؟",
+    "en": "Spain's Guadalquivir takes its name from which Arabic phrase?"
+   },
+   "a": {
+    "ar": "الوادي الكبير",
+    "en": "The great river valley"
+   },
+   "x": [
+    {
+     "ar": "وادي القبر",
+     "en": "Valley of the grave"
+    },
+    {
+     "ar": "وادي الكبريت",
+     "en": "Sulphur valley"
+    },
+    {
+     "ar": "وادي القصور",
+     "en": "Valley of palaces"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guadalquivir",
+     "ev": [
+      "الوادي الكبير",
+      "spain",
+      "guadalquivir",
+      "arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-037",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شارع «سليمان باشا» (طلعت حرب دلوقتي)، سليمان باشا ده كان أصله إيه؟",
+    "en": "Cairo's old Soliman Pasha Street honoured a man who was originally what?"
+   },
+   "a": {
+    "ar": "ظابط فرنساوي",
+    "en": "A French army officer"
+   },
+   "x": [
+    {
+     "ar": "تاجر تركي",
+     "en": "A Turkish merchant"
+    },
+    {
+     "ar": "مهندس إنجليزي",
+     "en": "An English engineer"
+    },
+    {
+     "ar": "أمير ألباني",
+     "en": "An Albanian prince"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Soliman Pasha al-Faransawi",
+     "ev": [
+      "French",
+      "Soliman Pasha al-Faransawi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-038",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الطبيب الفرنساوي اللي أسس أول مدرسة طب حديثة في مصر أيام محمد علي؟",
+    "en": "Which French doctor founded Egypt's first modern medical school under Muhammad Ali?"
+   },
+   "a": {
+    "ar": "كلوت بك",
+    "en": "Clot Bey"
+   },
+   "x": [
+    {
+     "ar": "لويس باستير",
+     "en": "Louis Pasteur"
+    },
+    {
+     "ar": "بلهارس",
+     "en": "Bilharz"
+    },
+    {
+     "ar": "لينان دي بلفون",
+     "en": "Linant de Bellefonds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Antoine Clot",
+     "ev": [
+      "Clot",
+      "school of medicine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-039",
+   "cat": "a-history",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "محمد علي بعت لملك فرنسا زرافة هدية، وباريس اتجننت بيها.",
+    "en": "Muhammad Ali sent the king of France a giraffe, and Paris went wild over it."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zarafa (giraffe)",
+     "ev": [
+      "A giraffe",
+      "Muhammad Ali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-040",
+   "cat": "a-history",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "فرنسا ردت على هدية المسلة بـ___ اتحطت في قلعة صلاح الدين.",
+    "en": "France answered the gift of the obelisk with a ___ installed at the Cairo Citadel."
+   },
+   "a": {
+    "ar": "ساعة",
+    "en": "Clock"
+   },
+   "x": [
+    {
+     "ar": "مدفع",
+     "en": "Cannon"
+    },
+    {
+     "ar": "نافورة",
+     "en": "Fountain"
+    },
+    {
+     "ar": "تمثال",
+     "en": "Statue"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Luxor Obelisk",
+     "ev": [
+      "clock",
+      "france",
+      "cairo",
+      "citadel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-041",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "باب زويلة في القاهرة متسمي على إيه؟",
+    "en": "What is Cairo's Bab Zuweila named after?"
+   },
+   "a": {
+    "ar": "قبيلة أمازيغية جت مع الفاطميين",
+    "en": "A Berber tribe"
+   },
+   "x": [
+    {
+     "ar": "أول حارس للباب",
+     "en": "The gate's first guard"
+    },
+    {
+     "ar": "تاجر توابل غني",
+     "en": "A rich spice merchant"
+    },
+    {
+     "ar": "أميرة فاطمية",
+     "en": "A Fatimid princess"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bab Zuweila",
+     "ev": [
+      "Berber tribe",
+      "Zuwayla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-042",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مسجد الرفاعي اللي قدام السلطان حسن، مين اللي أمرت ببناه؟",
+    "en": "Who ordered the building of the Al-Rifa'i Mosque?"
+   },
+   "a": {
+    "ar": "خوشيار، أم الخديوي إسماعيل",
+    "en": "Khedive Ismail's mother"
+   },
+   "x": [
+    {
+     "ar": "الملكة نازلي",
+     "en": "Queen Nazli"
+    },
+    {
+     "ar": "الأميرة فاطمة إسماعيل",
+     "en": "Princess Fatma Ismail"
+    },
+    {
+     "ar": "الملكة فريدة",
+     "en": "Queen Farida"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Rifa'i Mosque",
+     "ev": [
+      "mother",
+      "Pasha",
+      "commissioned"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-043",
+   "cat": "a-history",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مأذنة وشكل جامع أحمد بن طولون متأثرين بعمارة أنهي مدينة عاش فيها ابن طولون؟",
+    "en": "Ibn Tulun's mosque takes after the architecture of which city where he grew up?"
+   },
+   "a": {
+    "ar": "سامراء",
+    "en": "Samarra"
+   },
+   "x": [
+    {
+     "ar": "دمشق",
+     "en": "Damascus"
+    },
+    {
+     "ar": "القيروان",
+     "en": "Kairouan"
+    },
+    {
+     "ar": "حلب",
+     "en": "Aleppo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mosque of Ibn Tulun",
+     "ev": [
+      "Samarra",
+      "ibn",
+      "tulun",
+      "mosque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-044",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في أولمبياد 1928، سيد نصير جاب لمصر دهب في أنهي لعبة؟",
+    "en": "At the 1928 Olympics, in which sport did Sayed Nosseir win gold for Egypt?"
+   },
+   "a": {
+    "ar": "رفع الأثقال",
+    "en": "Weightlifting"
+   },
+   "x": [
+    {
+     "ar": "الملاكمة",
+     "en": "Boxing"
+    },
+    {
+     "ar": "السلاح",
+     "en": "Fencing"
+    },
+    {
+     "ar": "السباحة",
+     "en": "Swimming"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "El Sayed Nosseir",
+     "ev": [
+      "Weightlifting",
+      "1928"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-045",
+   "cat": "a-history",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "خديوي مصر إسماعيل بنى قصر الجزيرة (فندق الماريوت دلوقتي) عشان ضيوف افتتاح قناة السويس.",
+    "en": "Khedive Ismail's Gezira Palace, now a Marriott hotel, hosted guests for the opening of the Suez Canal."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cairo Marriott Hotel",
+     "ev": [
+      "Suez Canal",
+      "khedive",
+      "ismail",
+      "palace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-046",
+   "cat": "a-history",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "لقب عبد الرحمن الداخل «صقر قريش» بيقولوا إن اللي أطلقه عليه خصمه أبو جعفر المنصور.",
+    "en": "Abd al-Rahman I's nickname \"Falcon of Quraysh\" is said to come from his rival al-Mansur."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عبد الرحمن الداخل",
+     "ev": [
+      "صقر قريش",
+      "عبد",
+      "الرحمن",
+      "الداخل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-047",
+   "cat": "a-history",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الجرّاح الأندلسي اللي كتابه فيه رسومات لأدوات الجراحة اسمه إيه؟",
+    "en": "Which Andalusian surgeon's book is famous for drawings of surgical tools?"
+   },
+   "a": {
+    "ar": "الزهراوي",
+    "en": "Al-Zahrawi"
+   },
+   "x": [
+    {
+     "ar": "ابن زهر",
+     "en": "Ibn Zuhr"
+    },
+    {
+     "ar": "ابن البيطار",
+     "en": "Ibn al-Baitar"
+    },
+    {
+     "ar": "ابن طفيل",
+     "en": "Ibn Tufayl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al-Zahrawi",
+     "ev": [
+      "Al-Zahrawi",
+      "surgical instruments"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-048",
+   "cat": "a-history",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "صيحة قطز المشهورة في عين جالوت: «وا ___».",
+    "en": "Qutuz's famous cry at Ain Jalut was \"Wa ___!\""
+   },
+   "a": {
+    "ar": "إسلاماه",
+    "en": "Islamah (O Islam)"
+   },
+   "x": [
+    {
+     "ar": "معتصماه",
+     "en": "Mutasimah"
+    },
+    {
+     "ar": "قدساه",
+     "en": "Qudsah (O Jerusalem)"
+    },
+    {
+     "ar": "عروبتاه",
+     "en": "Urubatah (O Arabism)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سيف الدين قطز",
+     "ev": [
+      "وا إسلاماه",
+      "قطز",
+      "معركه",
+      "عين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-049",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أول فيلم مصري ناطق كان اسمه إيه؟",
+    "en": "What was the first Egyptian talking film?"
+   },
+   "a": {
+    "ar": "أولاد الذوات",
+    "en": "Sons of Aristocrats"
+   },
+   "x": [
+    {
+     "ar": "أنشودة الفؤاد",
+     "en": "Song of the Heart"
+    },
+    {
+     "ar": "الوردة البيضاء",
+     "en": "The White Rose"
+    },
+    {
+     "ar": "وداد",
+     "en": "Wedad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أولاد الذوات",
+     "ev": [
+      "أولاد الذوات",
+      "أول فيلم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-050",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«المحمل» اللي كان بيخرج من القاهرة كل سنة في زفة كبيرة، كان رايح فين؟",
+    "en": "The Mahmal left Cairo every year in a grand procession. Where was it going?"
+   },
+   "a": {
+    "ar": "مكة",
+    "en": "Mecca"
+   },
+   "x": [
+    {
+     "ar": "إسطنبول",
+     "en": "Istanbul"
+    },
+    {
+     "ar": "القدس",
+     "en": "Jerusalem"
+    },
+    {
+     "ar": "دمشق",
+     "en": "Damascus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mahmal",
+     "ev": [
+      "Mecca",
+      "mahmal",
+      "cairo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-051",
+   "cat": "a-history",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "أول طوابع بريد مصرية طلعت سنة كام؟",
+    "en": "In which year did Egypt issue its first postage stamps?"
+   },
+   "a": 1866,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Postage stamps and postal history of Egypt",
+     "ev": [
+      "1866",
+      "first stamps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-history-5-052",
+   "cat": "a-history",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إمبراطورة أنهي بلد كانت أشهر ضيفة في حفلة افتتاح قناة السويس؟",
+    "en": "The star guest at the opening of the Suez Canal was the empress of which country?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eugénie de Montijo",
+     "ev": [
+      "France",
+      "Suez Canal"
+     ]
+    }
+   ]
+  }
+ ]
+}

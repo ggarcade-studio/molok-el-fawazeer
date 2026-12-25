@@ -1,0 +1,2265 @@
+{
+ "pack": "a-music-5",
+ "questions": [
+  {
+   "id": "a-music-5-002",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «ألف ليلة وليلة» بصوت مين؟",
+    "en": "Whose song is \"Alf Leila wa Leila\"?"
+   },
+   "a": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "x": [
+    {
+     "ar": "شيرين",
+     "en": "Sherine"
+    },
+    {
+     "ar": "روبي",
+     "en": "Ruby"
+    },
+    {
+     "ar": "أنغام",
+     "en": "Angham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ألف ليلة وليلة (أغنية)",
+     "ev": [
+      "أم كلثوم",
+      "الف",
+      "وليله"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-004",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «نور العين» بصوت مين؟",
+    "en": "Whose song is \"Nour El Ain\"?"
+   },
+   "a": {
+    "ar": "عمرو دياب",
+    "en": "Amr Diab"
+   },
+   "x": [
+    {
+     "ar": "محمد عبده",
+     "en": "Mohammed Abdu"
+    },
+    {
+     "ar": "عمرو مصطفى",
+     "en": "Amr Mostafa"
+    },
+    {
+     "ar": "إيهاب توفيق",
+     "en": "Ehab Tawfik"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نور العين (ألبوم)",
+     "ev": [
+      "عمرو دياب",
+      "نور",
+      "العين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-006",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «لمعلم» بصوت مين؟",
+    "en": "Whose song is \"Lm3allem\"?"
+   },
+   "a": {
+    "ar": "سعد لمجرد",
+    "en": "Saad Lamjarred"
+   },
+   "x": [
+    {
+     "ar": "مصطفى قمر",
+     "en": "Moustafa Amar"
+    },
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "محمد فؤاد",
+     "en": "Mohamed Fouad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lm3allem",
+     "ev": [
+      "Saad Lamjarred",
+      "lm3allem",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-007",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «الأطلال»؟",
+    "en": "Who sang \"Al-Atlal\"?"
+   },
+   "a": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "x": [
+    {
+     "ar": "شيرين",
+     "en": "Sherine"
+    },
+    {
+     "ar": "أنغام",
+     "en": "Angham"
+    },
+    {
+     "ar": "أصالة",
+     "en": "Assala"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "قصيدة الأطلال",
+     "ev": [
+      "أم كلثوم",
+      "الاطلال"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-008",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «سيرة الحب» بصوت مين؟",
+    "en": "Whose song is \"Sirat el Hob\"?"
+   },
+   "a": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "x": [
+    {
+     "ar": "أنغام",
+     "en": "Angham"
+    },
+    {
+     "ar": "أصالة",
+     "en": "Assala"
+    },
+    {
+     "ar": "كارمن سليمان",
+     "en": "Carmen Soliman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سيرة الحب (أغنية)",
+     "ev": [
+      "أم كلثوم",
+      "سيره",
+      "الحب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-009",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «أمل حياتي»؟",
+    "en": "Who sang \"Amal Hayati\"?"
+   },
+   "a": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "x": [
+    {
+     "ar": "بلقيس",
+     "en": "Balqees"
+    },
+    {
+     "ar": "روبي",
+     "en": "Ruby"
+    },
+    {
+     "ar": "هيفاء وهبي",
+     "en": "Haifa Wehbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أمل حياتي",
+     "ev": [
+      "أم كلثوم",
+      "امل",
+      "حياتي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-010",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «رسالة من تحت الماء» بصوت مين؟",
+    "en": "Whose song is \"Risala min Taht al-Maa\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "محمد عبده",
+     "en": "Mohammed Abdu"
+    },
+    {
+     "ar": "عمرو مصطفى",
+     "en": "Amr Mostafa"
+    },
+    {
+     "ar": "عمرو دياب",
+     "en": "Amr Diab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رسالة من تحت الماء",
+     "ev": [
+      "عبد الحليم حافظ",
+      "رساله",
+      "تحت",
+      "الماء"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-011",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «سواح»؟",
+    "en": "Who sang \"Sawah\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "أحمد عدوية",
+     "en": "Ahmed Adaweya"
+    },
+    {
+     "ar": "محمد عبده",
+     "en": "Mohammed Abdu"
+    },
+    {
+     "ar": "عمرو مصطفى",
+     "en": "Amr Mostafa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سواح (أغنية)",
+     "ev": [
+      "عبد الحليم حافظ",
+      "سواح"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-012",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «جانا الهوى» بصوت مين؟",
+    "en": "Whose song is \"Gana El Hawa\"?"
+   },
+   "a": {
+    "ar": "عبد الحليم حافظ",
+    "en": "Abdel Halim Hafez"
+   },
+   "x": [
+    {
+     "ar": "الشاب خالد",
+     "en": "Cheb Khaled"
+    },
+    {
+     "ar": "محمد منير",
+     "en": "Mohamed Mounir"
+    },
+    {
+     "ar": "راغب علامة",
+     "en": "Ragheb Alama"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "جانا الهوى",
+     "ev": [
+      "عبد الحليم حافظ",
+      "جانا",
+      "الهوي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-013",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «الجندول»؟",
+    "en": "Who sang \"El Gondol\"?"
+   },
+   "a": {
+    "ar": "محمد عبد الوهاب",
+    "en": "Mohammed Abdel Wahab"
+   },
+   "x": [
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "محمد فؤاد",
+     "en": "Mohamed Fouad"
+    },
+    {
+     "ar": "حكيم",
+     "en": "Hakim"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الجندول",
+     "ev": [
+      "محمد عبد الوهاب",
+      "الجندول"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-014",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "أغنية «زهرة المدائن» بصوت مين؟",
+    "en": "Whose song is \"Zahrat al-Madaen\"?"
+   },
+   "a": {
+    "ar": "فيروز",
+    "en": "Fairuz"
+   },
+   "x": [
+    {
+     "ar": "كارمن سليمان",
+     "en": "Carmen Soliman"
+    },
+    {
+     "ar": "داليدا",
+     "en": "Dalida"
+    },
+    {
+     "ar": "إليسا",
+     "en": "Elissa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "زهرة المدائن",
+     "ev": [
+      "فيروز",
+      "زهره",
+      "المداين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-015",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «بتونس بيك»؟",
+    "en": "Who sang \"Batwannes Beek\"?"
+   },
+   "a": {
+    "ar": "وردة",
+    "en": "Warda"
+   },
+   "x": [
+    {
+     "ar": "أنغام",
+     "en": "Angham"
+    },
+    {
+     "ar": "أصالة",
+     "en": "Assala"
+    },
+    {
+     "ar": "هيفاء وهبي",
+     "en": "Haifa Wehbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بتونس بيك",
+     "ev": [
+      "وردة",
+      "بتونس",
+      "بيك"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-017",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «مدرسة الحب»؟",
+    "en": "Who sang \"Madrasat al-Hob\"?"
+   },
+   "a": {
+    "ar": "كاظم الساهر",
+    "en": "Kadim Al Sahir"
+   },
+   "x": [
+    {
+     "ar": "مصطفى قمر",
+     "en": "Moustafa Amar"
+    },
+    {
+     "ar": "فريد الأطرش",
+     "en": "Farid al-Atrash"
+    },
+    {
+     "ar": "محمد فؤاد",
+     "en": "Mohamed Fouad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مدرسة الحب",
+     "ev": [
+      "كاظم الساهر",
+      "مدرسه",
+      "الحب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-021",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «سالمة يا سلامة (نسخة 1977)»؟",
+    "en": "Who sang \"Salma Ya Salama (1977)\"?"
+   },
+   "a": {
+    "ar": "داليدا",
+    "en": "Dalida"
+   },
+   "x": [
+    {
+     "ar": "فيروز",
+     "en": "Fairuz"
+    },
+    {
+     "ar": "لطيفة",
+     "en": "Latifa"
+    },
+    {
+     "ar": "أم كلثوم",
+     "en": "Umm Kulthum"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سالمة يا سلامة",
+     "ev": [
+      "داليدا",
+      "1977",
+      "سالمه",
+      "سلامه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-023",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «كلمات»؟",
+    "en": "Who sang \"Kalimat\"?"
+   },
+   "a": {
+    "ar": "ماجدة الرومي",
+    "en": "Majida El Roumi"
+   },
+   "x": [
+    {
+     "ar": "شيرين",
+     "en": "Sherine"
+    },
+    {
+     "ar": "أم كلثوم",
+     "en": "Umm Kulthum"
+    },
+    {
+     "ar": "أنغام",
+     "en": "Angham"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كلمات (أغنية)",
+     "ev": [
+      "ماجدة الرومي",
+      "كلمات"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-025",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "song-singer",
+   "q": {
+    "ar": "مين غنى «الأماكن»؟",
+    "en": "Who sang \"Al Amaken\"?"
+   },
+   "a": {
+    "ar": "محمد عبده",
+    "en": "Mohammed Abdu"
+   },
+   "x": [
+    {
+     "ar": "سعد لمجرد",
+     "en": "Saad Lamjarred"
+    },
+    {
+     "ar": "محمد حماقي",
+     "en": "Mohamed Hamaki"
+    },
+    {
+     "ar": "مصطفى قمر",
+     "en": "Moustafa Amar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الأماكن (أغنية)",
+     "ev": [
+      "محمد عبده",
+      "الاماكن"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-026",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "نانسي عجرم من أنهي بلد؟",
+    "en": "Which country is Nancy Ajram from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nancy Ajram",
+     "ev": [
+      "Lebanon",
+      "nancy",
+      "ajram"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-027",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد إليسا الأصلي إيه؟",
+    "en": "Where does the singer Elissa come from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Elissa (singer)",
+     "ev": [
+      "Lebanon",
+      "elissa",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-028",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "كاظم الساهر من أنهي بلد؟",
+    "en": "Which country is Kadim Al Sahir from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kadim Al Sahir",
+     "ev": [
+      "Iraq",
+      "kadim",
+      "sahir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-029",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد شيرين عبد الوهاب الأصلي إيه؟",
+    "en": "Where does the singer Sherine Abdel-Wahab come from?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sherine",
+     "ev": [
+      "Egypt",
+      "sherine",
+      "abdel",
+      "wahab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-030",
+   "cat": "a-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "سعد لمجرد من أنهي بلد؟",
+    "en": "Which country is Saad Lamjarred from?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saad Lamjarred",
+     "ev": [
+      "Morocco",
+      "saad",
+      "lamjarred"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-031",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد وائل كفوري الأصلي إيه؟",
+    "en": "Where does the singer Wael Kfoury come from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wael Kfoury",
+     "ev": [
+      "Lebanon",
+      "kfoury",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-032",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "راغب علامة من أنهي بلد؟",
+    "en": "Which country is Ragheb Alama from?"
+   },
+   "a": {
+    "ar": "لبنان",
+    "en": "Lebanon"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ragheb Alama",
+     "ev": [
+      "Lebanon",
+      "ragheb",
+      "alama"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-033",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد أصالة نصري الأصلي إيه؟",
+    "en": "Where does the singer Assala Nasri come from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Assala Nasri",
+     "ev": [
+      "Syria",
+      "assala",
+      "nasri",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-034",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "جورج وسوف من أنهي بلد؟",
+    "en": "Which country is George Wassouf from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "George Wassouf",
+     "ev": [
+      "Syria",
+      "george",
+      "wassouf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-035",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد ميادة الحناوي الأصلي إيه؟",
+    "en": "Where does the singer Mayada El Hennawy come from?"
+   },
+   "a": {
+    "ar": "سوريا",
+    "en": "Syria"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mayada El Hennawy",
+     "ev": [
+      "Syria",
+      "mayada",
+      "hennawy",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-036",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "سميرة سعيد من أنهي بلد؟",
+    "en": "Which country is Samira Said from?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samira Said",
+     "ev": [
+      "Morocco",
+      "samira",
+      "said"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-037",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد الشاب خالد الأصلي إيه؟",
+    "en": "Where does the singer Cheb Khaled come from?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khaled (musician)",
+     "ev": [
+      "Algeria",
+      "cheb",
+      "khaled",
+      "singers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-039",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد لطيفة الأصلي إيه؟",
+    "en": "Where does the singer Latifa come from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Latifa (singer)",
+     "ev": [
+      "Tunisia",
+      "latifah",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-040",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "صابر الرباعي من أنهي بلد؟",
+    "en": "Which country is Saber Rebaï from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saber Rebaï",
+     "ev": [
+      "Tunisia",
+      "saber",
+      "rebai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-041",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد محمد عساف الأصلي إيه؟",
+    "en": "Where does the singer Mohammed Assaf come from?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mohammed Assaf",
+     "ev": [
+      "Palestine",
+      "mohammed",
+      "assaf",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-042",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "راشد الماجد من أنهي بلد؟",
+    "en": "Which country is Rashed Al-Majed from?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rashed Al-Majed",
+     "ev": [
+      "Saudi",
+      "rashed",
+      "majed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-043",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد محمد عبده الأصلي إيه؟",
+    "en": "Where does the singer Mohammed Abdu come from?"
+   },
+   "a": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mohammed Abdu",
+     "ev": [
+      "Saudi Arabia",
+      "mohammed",
+      "abdu",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-044",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "حسين الجسمي من أنهي بلد؟",
+    "en": "Which country is Hussain Al Jassmi from?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hussain Al Jassmi",
+     "ev": [
+      "United Arab Emirates",
+      "hussain",
+      "jassmi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-045",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد أحلام الأصلي إيه؟",
+    "en": "Where does the singer Ahlam come from?"
+   },
+   "a": {
+    "ar": "الإمارات",
+    "en": "United Arab Emirates"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahlam (singer)",
+     "ev": [
+      "United Arab Emirates",
+      "ahlam",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-046",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "ديانا كرزون من أنهي بلد؟",
+    "en": "Which country is Diana Karazon from?"
+   },
+   "a": {
+    "ar": "الأردن",
+    "en": "Jordan"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diana Karazon",
+     "ev": [
+      "Jordan",
+      "diana",
+      "karazon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-047",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد ماجد المهندس الأصلي إيه؟",
+    "en": "Where does the singer Majid Al Mohandis come from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "الكويت",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Majid Al Mohandis",
+     "ev": [
+      "Iraq",
+      "majid",
+      "mohandis",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-048",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "رحمة رياض من أنهي بلد؟",
+    "en": "Which country is Rahma Riad from?"
+   },
+   "a": {
+    "ar": "العراق",
+    "en": "Iraq"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rahma Riad",
+     "ev": [
+      "Iraq",
+      "rahma",
+      "riad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-049",
+   "cat": "a-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد إليانا الأصلي إيه؟",
+    "en": "Where does the singer Elyanna come from?"
+   },
+   "a": {
+    "ar": "فلسطين",
+    "en": "Palestine"
+   },
+   "x": [
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "السودان",
+     "en": "Sudan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Elyanna",
+     "ev": [
+      "Palestine",
+      "elyanna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-050",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلقيس فتحي من أنهي بلد؟",
+    "en": "Which country is Balqees Fathi from?"
+   },
+   "a": {
+    "ar": "اليمن",
+    "en": "Yemen"
+   },
+   "x": [
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الجزائر",
+     "en": "Algeria"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Balqees (singer)",
+     "ev": [
+      "Yemen",
+      "balqees",
+      "fathi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-051",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد ذكرى الأصلي إيه؟",
+    "en": "Where does the singer Thekra come from?"
+   },
+   "a": {
+    "ar": "تونس",
+    "en": "Tunisia"
+   },
+   "x": [
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thekra",
+     "ev": [
+      "Tunisia",
+      "thekra",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-052",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "محمد وردي من أنهي بلد؟",
+    "en": "Which country is Mohammed Wardi from?"
+   },
+   "a": {
+    "ar": "السودان",
+    "en": "Sudan"
+   },
+   "x": [
+    {
+     "ar": "فلسطين",
+     "en": "Palestine"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mohammed Wardi",
+     "ev": [
+      "Sudan",
+      "mohammed",
+      "wardi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-053",
+   "cat": "a-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-country",
+   "q": {
+    "ar": "بلد سعاد ماسي الأصلي إيه؟",
+    "en": "Where does the singer Souad Massi come from?"
+   },
+   "a": {
+    "ar": "الجزائر",
+    "en": "Algeria"
+   },
+   "x": [
+    {
+     "ar": "السعودية",
+     "en": "Saudi Arabia"
+    },
+    {
+     "ar": "الإمارات",
+     "en": "United Arab Emirates"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Souad Massi",
+     "ev": [
+      "Algeria",
+      "souad",
+      "massi",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-054",
+   "cat": "a-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عمرو دياب؟",
+    "en": "Which of these is not an Amr Diab song or album?"
+   },
+   "a": {
+    "ar": "رسالة من تحت الماء",
+    "en": "Risala min Taht al-Maa"
+   },
+   "x": [
+    {
+     "ar": "تملي معاك",
+     "en": "Tamally Maak"
+    },
+    {
+     "ar": "وياه",
+     "en": "Wayah"
+    },
+    {
+     "ar": "نور العين",
+     "en": "Nour El Ain"
+    }
+   ],
+   "why": {
+    "ar": "رسالة من تحت الماء من أغاني عبد الحليم حافظ، والباقي من أغاني عمرو دياب.",
+    "en": "Risala min Taht al-Maa is an Abdel Halim Hafez song; each of the others is an Amr Diab song or album."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "رسالة من تحت الماء",
+     "ev": [
+      "رسالة من تحت الماء",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "تملي معاك (ألبوم)",
+     "ev": [
+      "تملي معاك",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "وياه",
+     "ev": [
+      "وياه",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "نور العين (ألبوم)",
+     "ev": [
+      "نور العين",
+      "عمرو دياب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-055",
+   "cat": "a-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عمرو دياب؟",
+    "en": "Which of these is not an Amr Diab song or album?"
+   },
+   "a": {
+    "ar": "أهواك",
+    "en": "Ahwak"
+   },
+   "x": [
+    {
+     "ar": "وياه",
+     "en": "Wayah"
+    },
+    {
+     "ar": "تملي معاك",
+     "en": "Tamally Maak"
+    },
+    {
+     "ar": "نور العين",
+     "en": "Nour El Ain"
+    }
+   ],
+   "why": {
+    "ar": "أهواك من أغاني عبد الحليم حافظ، والباقي من أغاني عمرو دياب.",
+    "en": "Ahwak is an Abdel Halim Hafez song; each of the others is an Amr Diab song or album."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أهواك",
+     "ev": [
+      "أهواك",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "وياه",
+     "ev": [
+      "وياه",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "تملي معاك (ألبوم)",
+     "ev": [
+      "تملي معاك",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "نور العين (ألبوم)",
+     "ev": [
+      "نور العين",
+      "عمرو دياب"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-056",
+   "cat": "a-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أم كلثوم؟",
+    "en": "Which of these is not an Umm Kulthum song?"
+   },
+   "a": {
+    "ar": "موعود",
+    "en": "Mawoud"
+   },
+   "x": [
+    {
+     "ar": "أمل حياتي",
+     "en": "Amal Hayati"
+    },
+    {
+     "ar": "سيرة الحب",
+     "en": "Sirat el Hob"
+    },
+    {
+     "ar": "هذه ليلتي",
+     "en": "Hathihi Laylati"
+    }
+   ],
+   "why": {
+    "ar": "موعود من أغاني عبد الحليم حافظ، والباقي من أغاني أم كلثوم.",
+    "en": "Mawoud is an Abdel Halim Hafez song; each of the others is an Umm Kulthum song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "موعود",
+     "ev": [
+      "موعود",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أمل حياتي",
+     "ev": [
+      "أمل حياتي",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "سيرة الحب (أغنية)",
+     "ev": [
+      "سيرة الحب",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "هذه ليلتي",
+     "ev": [
+      "هذه ليلتي",
+      "أم كلثوم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-059",
+   "cat": "a-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أم كلثوم؟",
+    "en": "Which of these is not an Umm Kulthum song?"
+   },
+   "a": {
+    "ar": "تملي معاك",
+    "en": "Tamally Maak"
+   },
+   "x": [
+    {
+     "ar": "رباعيات الخيام",
+     "en": "Rubaiyat al-Khayyam"
+    },
+    {
+     "ar": "سيرة الحب",
+     "en": "Sirat el Hob"
+    },
+    {
+     "ar": "أمل حياتي",
+     "en": "Amal Hayati"
+    }
+   ],
+   "why": {
+    "ar": "تملي معاك من أغاني عمرو دياب، والباقي من أغاني أم كلثوم.",
+    "en": "Tamally Maak is an Amr Diab song or album; each of the others is an Umm Kulthum song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "تملي معاك (ألبوم)",
+     "ev": [
+      "تملي معاك",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "رباعيات الخيام",
+     "ev": [
+      "رباعيات الخيام",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "سيرة الحب (أغنية)",
+     "ev": [
+      "سيرة الحب",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أمل حياتي",
+     "ev": [
+      "أمل حياتي",
+      "أم كلثوم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-060",
+   "cat": "a-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez song?"
+   },
+   "a": {
+    "ar": "سيرة الحب",
+    "en": "Sirat el Hob"
+   },
+   "x": [
+    {
+     "ar": "قارئة الفنجان",
+     "en": "Qariat al-Fingan"
+    },
+    {
+     "ar": "زي الهوا",
+     "en": "Zay El Hawa"
+    },
+    {
+     "ar": "أهواك",
+     "en": "Ahwak"
+    }
+   ],
+   "why": {
+    "ar": "سيرة الحب من أغاني أم كلثوم، والباقي من أغاني عبد الحليم حافظ.",
+    "en": "Sirat el Hob is an Umm Kulthum song; each of the others is an Abdel Halim Hafez song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "سيرة الحب (أغنية)",
+     "ev": [
+      "سيرة الحب",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "قارئة الفنجان",
+     "ev": [
+      "قارئة الفنجان",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "زي الهوا",
+     "ev": [
+      "زي الهوا",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أهواك",
+     "ev": [
+      "أهواك",
+      "عبد الحليم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-061",
+   "cat": "a-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez song?"
+   },
+   "a": {
+    "ar": "أمل حياتي",
+    "en": "Amal Hayati"
+   },
+   "x": [
+    {
+     "ar": "رسالة من تحت الماء",
+     "en": "Risala min Taht al-Maa"
+    },
+    {
+     "ar": "موعود",
+     "en": "Mawoud"
+    },
+    {
+     "ar": "حاول تفتكرني",
+     "en": "Hawel Teftekerni"
+    }
+   ],
+   "why": {
+    "ar": "أمل حياتي من أغاني أم كلثوم، والباقي من أغاني عبد الحليم حافظ.",
+    "en": "Amal Hayati is an Umm Kulthum song; each of the others is an Abdel Halim Hafez song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أمل حياتي",
+     "ev": [
+      "أمل حياتي",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "رسالة من تحت الماء",
+     "ev": [
+      "رسالة من تحت الماء",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "موعود",
+     "ev": [
+      "موعود",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "حاول تفتكرني",
+     "ev": [
+      "حاول تفتكرني",
+      "عبد الحليم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-062",
+   "cat": "a-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez song?"
+   },
+   "a": {
+    "ar": "الأطلال",
+    "en": "Al-Atlal"
+   },
+   "x": [
+    {
+     "ar": "زي الهوا",
+     "en": "Zay El Hawa"
+    },
+    {
+     "ar": "أهواك",
+     "en": "Ahwak"
+    },
+    {
+     "ar": "حاول تفتكرني",
+     "en": "Hawel Teftekerni"
+    }
+   ],
+   "why": {
+    "ar": "الأطلال من أغاني أم كلثوم، والباقي من أغاني عبد الحليم حافظ.",
+    "en": "Al-Atlal is an Umm Kulthum song; each of the others is an Abdel Halim Hafez song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "قصيدة الأطلال",
+     "ev": [
+      "قصيدة الأطلال",
+      "أم كلثوم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "زي الهوا",
+     "ev": [
+      "زي الهوا",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "أهواك",
+     "ev": [
+      "أهواك",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "حاول تفتكرني",
+     "ev": [
+      "حاول تفتكرني",
+      "عبد الحليم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-music-5-063",
+   "cat": "a-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-arab-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني عبد الحليم حافظ؟",
+    "en": "Which of these is not an Abdel Halim Hafez song?"
+   },
+   "a": {
+    "ar": "نور العين",
+    "en": "Nour El Ain"
+   },
+   "x": [
+    {
+     "ar": "قارئة الفنجان",
+     "en": "Qariat al-Fingan"
+    },
+    {
+     "ar": "موعود",
+     "en": "Mawoud"
+    },
+    {
+     "ar": "رسالة من تحت الماء",
+     "en": "Risala min Taht al-Maa"
+    }
+   ],
+   "why": {
+    "ar": "نور العين من أغاني عمرو دياب، والباقي من أغاني عبد الحليم حافظ.",
+    "en": "Nour El Ain is an Amr Diab song or album; each of the others is an Abdel Halim Hafez song."
+   },
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نور العين (ألبوم)",
+     "ev": [
+      "نور العين",
+      "عمرو دياب"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "قارئة الفنجان",
+     "ev": [
+      "قارئة الفنجان",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "موعود",
+     "ev": [
+      "موعود",
+      "عبد الحليم"
+     ]
+    },
+    {
+     "wiki": "ar",
+     "title": "رسالة من تحت الماء",
+     "ev": [
+      "رسالة من تحت الماء",
+      "عبد الحليم"
+     ]
+    }
+   ]
+  }
+ ]
+}

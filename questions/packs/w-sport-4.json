@@ -1,0 +1,4980 @@
+{
+ "pack": "w-sport-4",
+ "questions": [
+  {
+   "id": "w-sport-4-001",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "يوسين بولت من أنهي بلد؟",
+    "en": "Which country is Usain Bolt from?"
+   },
+   "a": {
+    "ar": "جامايكا",
+    "en": "Jamaica"
+   },
+   "x": [
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Usain Bolt",
+     "ev": [
+      "Jamaica",
+      "usain",
+      "bolt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-002",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد روجر فيدرر إيه؟",
+    "en": "Which country does Roger Federer represent?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roger Federer",
+     "ev": [
+      "Switzerland",
+      "roger",
+      "federer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-003",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "نوفاك ديوكوفيتش من أنهي بلد؟",
+    "en": "Which country is Novak Djokovic from?"
+   },
+   "a": {
+    "ar": "صربيا",
+    "en": "Serbia"
+   },
+   "x": [
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Novak Djokovic",
+     "ev": [
+      "Serbia",
+      "novak",
+      "djokovic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-004",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد رافاييل نادال إيه؟",
+    "en": "Which country does Rafael Nadal represent?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rafael Nadal",
+     "ev": [
+      "Spain",
+      "rafael",
+      "nadal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-005",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "لويس هاميلتون من أنهي بلد؟",
+    "en": "Which country is Lewis Hamilton from?"
+   },
+   "a": {
+    "ar": "بريطانيا",
+    "en": "United Kingdom"
+   },
+   "x": [
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lewis Hamilton",
+     "ev": [
+      "United Kingdom",
+      "lewishamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-006",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد مايكل فيلبس إيه؟",
+    "en": "Which country does Michael Phelps represent?"
+   },
+   "a": {
+    "ar": "أمريكا",
+    "en": "United States"
+   },
+   "x": [
+    {
+     "ar": "صربيا",
+     "en": "Serbia"
+    },
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Phelps",
+     "ev": [
+      "United States",
+      "michael",
+      "phelps",
+      "represent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-007",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "مايكل شوماخر من أنهي بلد؟",
+    "en": "Which country is Michael Schumacher from?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Schumacher",
+     "ev": [
+      "Germany",
+      "michael",
+      "schumacher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-008",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد ماكس فيرستابن إيه؟",
+    "en": "Which country does Max Verstappen represent?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Max Verstappen",
+     "ev": [
+      "Netherlands",
+      "max",
+      "verstappen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-009",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "كونور ماكجريجور من أنهي بلد؟",
+    "en": "Which country is Conor McGregor from?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Conor McGregor",
+     "ev": [
+      "Ireland",
+      "conor",
+      "mcgregor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-010",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد ماني باكياو إيه؟",
+    "en": "Which country does Manny Pacquiao represent?"
+   },
+   "a": {
+    "ar": "الفلبين",
+    "en": "Philippines"
+   },
+   "x": [
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manny Pacquiao",
+     "ev": [
+      "Philippines",
+      "manny",
+      "pacquiao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-011",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "أيرتون سينا من أنهي بلد؟",
+    "en": "Which country is Ayrton Senna from?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "النرويج",
+     "en": "Norway"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ayrton Senna",
+     "ev": [
+      "Brazil",
+      "ayrton",
+      "senna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-013",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "إليود كيبتشوجي من أنهي بلد؟",
+    "en": "Which country is Eliud Kipchoge from?"
+   },
+   "a": {
+    "ar": "كينيا",
+    "en": "Kenya"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eliud Kipchoge",
+     "ev": [
+      "Kenya",
+      "eliud",
+      "kipchoge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-014",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد يانيك سينر إيه؟",
+    "en": "Which country does Jannik Sinner represent?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jannik Sinner",
+     "ev": [
+      "Italy",
+      "jannik",
+      "sinner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-015",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "إيجا شفيونتيك من أنهي بلد؟",
+    "en": "Which country is Iga Świątek from?"
+   },
+   "a": {
+    "ar": "بولندا",
+    "en": "Poland"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iga Świątek",
+     "ev": [
+      "Poland",
+      "iga",
+      "swiatek"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-016",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد ماريا شارابوفا إيه؟",
+    "en": "Which country does Maria Sharapova represent?"
+   },
+   "a": {
+    "ar": "روسيا",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maria Sharapova",
+     "ev": [
+      "Russia",
+      "maria",
+      "sharapova"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-017",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "كيمي رايكونن من أنهي بلد؟",
+    "en": "Which country is Kimi Räikkönen from?"
+   },
+   "a": {
+    "ar": "فنلندا",
+    "en": "Finland"
+   },
+   "x": [
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kimi Räikkönen",
+     "ev": [
+      "Finland",
+      "kimi",
+      "raikkonen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-018",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد شارل لوكلير إيه؟",
+    "en": "Which country does Charles Leclerc represent?"
+   },
+   "a": {
+    "ar": "موناكو",
+    "en": "Monaco"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Charles Leclerc",
+     "ev": [
+      "Monaco",
+      "charles",
+      "leclerc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-019",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "فيرات كوهلي من أنهي بلد؟",
+    "en": "Which country is Virat Kohli from?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "نيجيريا",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Virat Kohli",
+     "ev": [
+      "India",
+      "virat",
+      "kohli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-020",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد ياو مينج إيه؟",
+    "en": "Which country does Yao Ming represent?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yao Ming",
+     "ev": [
+      "China",
+      "yao",
+      "ming"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-021",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "يانيس أنتيتوكونمبو من أنهي بلد؟",
+    "en": "Which country is Giannis Antetokounmpo from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giannis Antetokounmpo",
+     "ev": [
+      "Greece",
+      "giannis",
+      "antetokounmpo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-022",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد لوكا دونتشيتش إيه؟",
+    "en": "Which country does Luka Dončić represent?"
+   },
+   "a": {
+    "ar": "سلوفينيا",
+    "en": "Slovenia"
+   },
+   "x": [
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Luka Dončić",
+     "ev": [
+      "Slovenia",
+      "luka",
+      "doncic",
+      "represents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-023",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "فالنتينو روسي من أنهي بلد؟",
+    "en": "Which country is Valentino Rossi from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    },
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valentino Rossi",
+     "ev": [
+      "Italy",
+      "valentino",
+      "rossi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-024",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد نعومي أوساكا إيه؟",
+    "en": "Which country does Naomi Osaka represent?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Naomi Osaka",
+     "ev": [
+      "Japan",
+      "naomi",
+      "osaka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-026",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد هشام الكروج إيه؟",
+    "en": "Which country does Hicham El Guerrouj represent?"
+   },
+   "a": {
+    "ar": "المغرب",
+    "en": "Morocco"
+   },
+   "x": [
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hicham El Guerrouj",
+     "ev": [
+      "Morocco",
+      "hicham",
+      "guerrouj"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-027",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "نوران جوهر من أنهي بلد؟",
+    "en": "Which country is Nouran Gohar from?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "المغرب",
+     "en": "Morocco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nouran Gohar",
+     "ev": [
+      "Egypt",
+      "nouran",
+      "gohar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-028",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد فرناندو ألونسو إيه؟",
+    "en": "Which country does Fernando Alonso represent?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "رومانيا",
+     "en": "Romania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fernando Alonso",
+     "ev": [
+      "Spain",
+      "fernando",
+      "alonso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-029",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "هيلا جبريسلاسي من أنهي بلد؟",
+    "en": "Which country is Haile Gebrselassie from?"
+   },
+   "a": {
+    "ar": "إثيوبيا",
+    "en": "Ethiopia"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Haile Gebrselassie",
+     "ev": [
+      "Ethiopia",
+      "haile",
+      "gebrselassie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-030",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد حكيم أولاجوان (مولود في) إيه؟",
+    "en": "Which country does Hakeem Olajuwon (born in) represent?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hakeem Olajuwon",
+     "ev": [
+      "Nigeria",
+      "hakeem",
+      "olajuwon",
+      "born"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-031",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "ناديا كومانتشي من أنهي بلد؟",
+    "en": "Which country is Nadia Comăneci from?"
+   },
+   "a": {
+    "ar": "رومانيا",
+    "en": "Romania"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "بريطانيا",
+     "en": "United Kingdom"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nadia Comăneci",
+     "ev": [
+      "Romania",
+      "nadia",
+      "comaneci"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-032",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد خوان مانويل فانجيو إيه؟",
+    "en": "Which country does Juan Manuel Fangio represent?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "فنلندا",
+     "en": "Finland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Juan Manuel Fangio",
+     "ev": [
+      "Argentina",
+      "juan",
+      "manuel",
+      "fangio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-033",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "نيكولا يوكيتش من أنهي بلد؟",
+    "en": "Which country is Nikola Jokić from?"
+   },
+   "a": {
+    "ar": "صربيا",
+    "en": "Serbia"
+   },
+   "x": [
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "موناكو",
+     "en": "Monaco"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nikola Jokić",
+     "ev": [
+      "Serbia",
+      "nikola",
+      "jokic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-034",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "athlete-country",
+   "q": {
+    "ar": "بلد جيل فيلنوف إيه؟",
+    "en": "Which country does Gilles Villeneuve represent?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "تونس",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gilles Villeneuve",
+     "ev": [
+      "Canada",
+      "gilles",
+      "villeneuve"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-036",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 2016 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 2016 Summer Olympics?"
+   },
+   "a": {
+    "ar": "ريو دي جانيرو",
+    "en": "Rio de Janeiro"
+   },
+   "x": [
+    {
+     "ar": "أتلانتا",
+     "en": "Atlanta"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2016 Summer Olympics",
+     "ev": [
+      "Rio de Janeiro",
+      "2016",
+      "summer",
+      "olympics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-037",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 2012 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 2012 Summer Olympics?"
+   },
+   "a": {
+    "ar": "لندن",
+    "en": "London"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    },
+    {
+     "ar": "ريو دي جانيرو",
+     "en": "Rio de Janeiro"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2012 Summer Olympics",
+     "ev": [
+      "London",
+      "2012",
+      "summer",
+      "olympics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-038",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 2008 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 2008 Summer Olympics?"
+   },
+   "a": {
+    "ar": "بكين",
+    "en": "Beijing"
+   },
+   "x": [
+    {
+     "ar": "مونتريال",
+     "en": "Montreal"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2008 Summer Olympics",
+     "ev": [
+      "Beijing",
+      "2008",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-039",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 2004 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 2004 Summer Olympics?"
+   },
+   "a": {
+    "ar": "أثينا",
+    "en": "Athens"
+   },
+   "x": [
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "سيول",
+     "en": "Seoul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2004 Summer Olympics",
+     "ev": [
+      "Athens",
+      "2004",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-040",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 2000 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 2000 Summer Olympics?"
+   },
+   "a": {
+    "ar": "سيدني",
+    "en": "Sydney"
+   },
+   "x": [
+    {
+     "ar": "أتلانتا",
+     "en": "Atlanta"
+    },
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "بكين",
+     "en": "Beijing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2000 Summer Olympics",
+     "ev": [
+      "Sydney",
+      "2000",
+      "summer",
+      "olympics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-041",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1992 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1992 Summer Olympics?"
+   },
+   "a": {
+    "ar": "برشلونة",
+    "en": "Barcelona"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "مكسيكو سيتي",
+     "en": "Mexico City"
+    },
+    {
+     "ar": "موسكو",
+     "en": "Moscow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1992 Summer Olympics",
+     "ev": [
+      "Barcelona",
+      "1992",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-042",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1996 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1996 Summer Olympics?"
+   },
+   "a": {
+    "ar": "أتلانتا",
+    "en": "Atlanta"
+   },
+   "x": [
+    {
+     "ar": "روما",
+     "en": "Rome"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "سيول",
+     "en": "Seoul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1996 Summer Olympics",
+     "ev": [
+      "Atlanta",
+      "1996",
+      "summer",
+      "olympiad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-043",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1988 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1988 Summer Olympics?"
+   },
+   "a": {
+    "ar": "سيول",
+    "en": "Seoul"
+   },
+   "x": [
+    {
+     "ar": "أتلانتا",
+     "en": "Atlanta"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1988 Summer Olympics",
+     "ev": [
+      "Seoul",
+      "1988",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-044",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1984 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1984 Summer Olympics?"
+   },
+   "a": {
+    "ar": "لوس أنجلوس",
+    "en": "Los Angeles"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "مكسيكو سيتي",
+     "en": "Mexico City"
+    },
+    {
+     "ar": "موسكو",
+     "en": "Moscow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1984 Summer Olympics",
+     "ev": [
+      "Los Angeles",
+      "1984",
+      "summer",
+      "olympics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-045",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1980 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1980 Summer Olympics?"
+   },
+   "a": {
+    "ar": "موسكو",
+    "en": "Moscow"
+   },
+   "x": [
+    {
+     "ar": "روما",
+     "en": "Rome"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "سيول",
+     "en": "Seoul"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1980 Summer Olympics",
+     "ev": [
+      "Moscow",
+      "1980",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-046",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1976 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1976 Summer Olympics?"
+   },
+   "a": {
+    "ar": "مونتريال",
+    "en": "Montreal"
+   },
+   "x": [
+    {
+     "ar": "لندن",
+     "en": "London"
+    },
+    {
+     "ar": "مكسيكو سيتي",
+     "en": "Mexico City"
+    },
+    {
+     "ar": "موسكو",
+     "en": "Moscow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1976 Summer Olympics",
+     "ev": [
+      "Montreal",
+      "1976",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-048",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "olympic-city",
+   "q": {
+    "ar": "أوليمبياد 1960 كانت في أنهي مدينة؟",
+    "en": "Which city hosted the 1960 Summer Olympics?"
+   },
+   "a": {
+    "ar": "روما",
+    "en": "Rome"
+   },
+   "x": [
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1960 Summer Olympics",
+     "ev": [
+      "Rome",
+      "1960",
+      "summer",
+      "olympic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-049",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة ليكرز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Lakers play?"
+   },
+   "a": {
+    "ar": "لوس أنجلوس",
+    "en": "Los Angeles"
+   },
+   "x": [
+    {
+     "ar": "كليفلاند",
+     "en": "Cleveland"
+    },
+    {
+     "ar": "فينيكس",
+     "en": "Phoenix"
+    },
+    {
+     "ar": "ميلووكي",
+     "en": "Milwaukee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Los Angeles Lakers",
+     "ev": [
+      "Lakers",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-050",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة بولز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Bulls play?"
+   },
+   "a": {
+    "ar": "شيكاجو",
+    "en": "Chicago"
+   },
+   "x": [
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    },
+    {
+     "ar": "دالاس",
+     "en": "Dallas"
+    },
+    {
+     "ar": "دنفر",
+     "en": "Denver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chicago Bulls",
+     "ev": [
+      "Bulls",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-051",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة سيلتكس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Celtics play?"
+   },
+   "a": {
+    "ar": "بوسطن",
+    "en": "Boston"
+   },
+   "x": [
+    {
+     "ar": "أورلاندو",
+     "en": "Orlando"
+    },
+    {
+     "ar": "تورنتو",
+     "en": "Toronto"
+    },
+    {
+     "ar": "كليفلاند",
+     "en": "Cleveland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boston Celtics",
+     "ev": [
+      "Celtics",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-052",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة هيت من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Heat play?"
+   },
+   "a": {
+    "ar": "ميامي",
+    "en": "Miami"
+   },
+   "x": [
+    {
+     "ar": "ديترويت",
+     "en": "Detroit"
+    },
+    {
+     "ar": "كليفلاند",
+     "en": "Cleveland"
+    },
+    {
+     "ar": "ميلووكي",
+     "en": "Milwaukee"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Miami Heat",
+     "ev": [
+      "Heat",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-053",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة ووريورز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Warriors play?"
+   },
+   "a": {
+    "ar": "سان فرانسيسكو",
+    "en": "San Francisco"
+   },
+   "x": [
+    {
+     "ar": "أورلاندو",
+     "en": "Orlando"
+    },
+    {
+     "ar": "تورنتو",
+     "en": "Toronto"
+    },
+    {
+     "ar": "ميامي",
+     "en": "Miami"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Golden State Warriors",
+     "ev": [
+      "San Francisco",
+      "nba",
+      "warriors",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-054",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة مافريكس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Mavericks play?"
+   },
+   "a": {
+    "ar": "دالاس",
+    "en": "Dallas"
+   },
+   "x": [
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "سان فرانسيسكو",
+     "en": "San Francisco"
+    },
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dallas Mavericks",
+     "ev": [
+      "Mavericks",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-055",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة سبيرز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Spurs play?"
+   },
+   "a": {
+    "ar": "سان أنطونيو",
+    "en": "San Antonio"
+   },
+   "x": [
+    {
+     "ar": "أورلاندو",
+     "en": "Orlando"
+    },
+    {
+     "ar": "تورنتو",
+     "en": "Toronto"
+    },
+    {
+     "ar": "فينيكس",
+     "en": "Phoenix"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "San Antonio Spurs",
+     "ev": [
+      "Spurs",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-056",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة رابتورز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Raptors play?"
+   },
+   "a": {
+    "ar": "تورنتو",
+    "en": "Toronto"
+   },
+   "x": [
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    },
+    {
+     "ar": "دالاس",
+     "en": "Dallas"
+    },
+    {
+     "ar": "دنفر",
+     "en": "Denver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toronto Raptors",
+     "ev": [
+      "Raptors",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-057",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة باكس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Bucks play?"
+   },
+   "a": {
+    "ar": "ميلووكي",
+    "en": "Milwaukee"
+   },
+   "x": [
+    {
+     "ar": "ديترويت",
+     "en": "Detroit"
+    },
+    {
+     "ar": "سان فرانسيسكو",
+     "en": "San Francisco"
+    },
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Milwaukee Bucks",
+     "ev": [
+      "Milwaukee",
+      "nba",
+      "bucks",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-058",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة روكتس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Rockets play?"
+   },
+   "a": {
+    "ar": "هيوستن",
+    "en": "Houston"
+   },
+   "x": [
+    {
+     "ar": "ديترويت",
+     "en": "Detroit"
+    },
+    {
+     "ar": "أورلاندو",
+     "en": "Orlando"
+    },
+    {
+     "ar": "تورنتو",
+     "en": "Toronto"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Houston Rockets",
+     "ev": [
+      "Rockets",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-059",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة ناجتس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Nuggets play?"
+   },
+   "a": {
+    "ar": "دنفر",
+    "en": "Denver"
+   },
+   "x": [
+    {
+     "ar": "أورلاندو",
+     "en": "Orlando"
+    },
+    {
+     "ar": "تورنتو",
+     "en": "Toronto"
+    },
+    {
+     "ar": "سان فرانسيسكو",
+     "en": "San Francisco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Denver Nuggets",
+     "ev": [
+      "Nuggets",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-060",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة بيستونز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Pistons play?"
+   },
+   "a": {
+    "ar": "ديترويت",
+    "en": "Detroit"
+   },
+   "x": [
+    {
+     "ar": "ميلووكي",
+     "en": "Milwaukee"
+    },
+    {
+     "ar": "سان فرانسيسكو",
+     "en": "San Francisco"
+    },
+    {
+     "ar": "لوس أنجلوس",
+     "en": "Los Angeles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Detroit Pistons",
+     "ev": [
+      "Pistons",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-061",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة نيكس من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Knicks play?"
+   },
+   "a": {
+    "ar": "نيويورك",
+    "en": "New York"
+   },
+   "x": [
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    },
+    {
+     "ar": "دالاس",
+     "en": "Dallas"
+    },
+    {
+     "ar": "دنفر",
+     "en": "Denver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New York Knicks",
+     "ev": [
+      "Knicks",
+      "single"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-062",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "nba-city",
+   "q": {
+    "ar": "فريق السلة كافالييرز من أنهي مدينة أو ولاية؟",
+    "en": "Where does the NBA team called the Cavaliers play?"
+   },
+   "a": {
+    "ar": "كليفلاند",
+    "en": "Cleveland"
+   },
+   "x": [
+    {
+     "ar": "فينيكس",
+     "en": "Phoenix"
+    },
+    {
+     "ar": "ميامي",
+     "en": "Miami"
+    },
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cleveland Cavaliers",
+     "ev": [
+      "Cleveland",
+      "nba",
+      "cavaliers",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-063",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "ويمبلدون: دي بطولة في أنهي رياضة؟",
+    "en": "Wimbledon is a competition in which sport?"
+   },
+   "a": {
+    "ar": "تنس",
+    "en": "Tennis"
+   },
+   "x": [
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "سباق خيل",
+     "en": "Horse racing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wimbledon Championships",
+     "ev": [
+      "Tennis",
+      "wimbledon",
+      "sportsman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-064",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "سوبر بول: دي بطولة في أنهي رياضة؟",
+    "en": "The Super Bowl is a competition in which sport?"
+   },
+   "a": {
+    "ar": "كورة أمريكية",
+    "en": "American football"
+   },
+   "x": [
+    {
+     "ar": "كورة سلة",
+     "en": "Basketball"
+    },
+    {
+     "ar": "هوكي الجليد",
+     "en": "Ice hockey"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Super Bowl",
+     "ev": [
+      "American football",
+      "super",
+      "bowl",
+      "competing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-065",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "رولان جاروس: دي بطولة في أنهي رياضة؟",
+    "en": "Roland-Garros is a competition in which sport?"
+   },
+   "a": {
+    "ar": "تنس",
+    "en": "Tennis"
+   },
+   "x": [
+    {
+     "ar": "سباق خيل",
+     "en": "Horse racing"
+    },
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    },
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "French Open",
+     "ev": [
+      "Tennis",
+      "roland",
+      "garros"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-066",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "تور دو فرانس: دي بطولة في أنهي رياضة؟",
+    "en": "The Tour de France is a competition in which sport?"
+   },
+   "a": {
+    "ar": "عجل",
+    "en": "Cycling"
+   },
+   "x": [
+    {
+     "ar": "ريشة طايرة",
+     "en": "Badminton"
+    },
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tour de France",
+     "ev": [
+      "Cycling",
+      "tour",
+      "france",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-067",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "سباق موناكو: دي بطولة في أنهي رياضة؟",
+    "en": "The Monaco Grand Prix is a competition in which sport?"
+   },
+   "a": {
+    "ar": "سباق عربيات",
+    "en": "Motor racing"
+   },
+   "x": [
+    {
+     "ar": "سباق خيل",
+     "en": "Horse racing"
+    },
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    },
+    {
+     "ar": "كورة سلة",
+     "en": "Basketball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monaco Grand Prix",
+     "ev": [
+      "Motor racing",
+      "monaco",
+      "grand",
+      "prix"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-068",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "الماسترز في أوجوستا: دي بطولة في أنهي رياضة؟",
+    "en": "The Masters at Augusta is a competition in which sport?"
+   },
+   "a": {
+    "ar": "جولف",
+    "en": "Golf"
+   },
+   "x": [
+    {
+     "ar": "يخوت شراعية",
+     "en": "Sailing"
+    },
+    {
+     "ar": "تنس طاولة",
+     "en": "Table tennis"
+    },
+    {
+     "ar": "سباق خيل",
+     "en": "Horse racing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Masters Tournament",
+     "ev": [
+      "Golf",
+      "masters",
+      "augusta",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-069",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "بطولة الأمم الستة: دي بطولة في أنهي رياضة؟",
+    "en": "The Six Nations Championship is a competition in which sport?"
+   },
+   "a": {
+    "ar": "رجبي",
+    "en": "Rugby"
+   },
+   "x": [
+    {
+     "ar": "سباق عربيات",
+     "en": "Motor racing"
+    },
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Six Nations Championship",
+     "ev": [
+      "Rugby",
+      "six",
+      "nations",
+      "champions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-070",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس ستانلي: دي بطولة في أنهي رياضة؟",
+    "en": "The Stanley Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "هوكي الجليد",
+    "en": "Ice hockey"
+   },
+   "x": [
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "سباق عربيات",
+     "en": "Motor racing"
+    },
+    {
+     "ar": "ريشة طايرة",
+     "en": "Badminton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stanley Cup",
+     "ev": [
+      "Ice hockey",
+      "stanley",
+      "cup",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-071",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "الوورلد سيريز: دي بطولة في أنهي رياضة؟",
+    "en": "The World Series is a competition in which sport?"
+   },
+   "a": {
+    "ar": "بيسبول",
+    "en": "Baseball"
+   },
+   "x": [
+    {
+     "ar": "تنس طاولة",
+     "en": "Table tennis"
+    },
+    {
+     "ar": "سباق خيل",
+     "en": "Horse racing"
+    },
+    {
+     "ar": "رجبي",
+     "en": "Rugby"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "World Series",
+     "ev": [
+      "Baseball",
+      "sport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-072",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس دبي العالمي: دي بطولة في أنهي رياضة؟",
+    "en": "The Dubai World Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "سباق خيل",
+    "en": "Horse racing"
+   },
+   "x": [
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "سومو",
+     "en": "Sumo"
+    },
+    {
+     "ar": "ريشة طايرة",
+     "en": "Badminton"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dubai World Cup",
+     "ev": [
+      "horse",
+      "dubai",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-073",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس أمريكا (الأقدم في البحر): دي بطولة في أنهي رياضة؟",
+    "en": "The America's Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "يخوت شراعية",
+    "en": "Sailing"
+   },
+   "x": [
+    {
+     "ar": "كورة سلة",
+     "en": "Basketball"
+    },
+    {
+     "ar": "هوكي الجليد",
+     "en": "Ice hockey"
+    },
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "America's Cup",
+     "ev": [
+      "Sailing",
+      "americascup",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-074",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "جيرو ديتاليا: دي بطولة في أنهي رياضة؟",
+    "en": "The Giro d'Italia is a competition in which sport?"
+   },
+   "a": {
+    "ar": "عجل",
+    "en": "Cycling"
+   },
+   "x": [
+    {
+     "ar": "كورة سلة",
+     "en": "Basketball"
+    },
+    {
+     "ar": "هوكي الجليد",
+     "en": "Ice hockey"
+    },
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giro d'Italia",
+     "ev": [
+      "Cycling",
+      "giro",
+      "italia",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-075",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس ديفيز: دي بطولة في أنهي رياضة؟",
+    "en": "The Davis Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "تنس",
+    "en": "Tennis"
+   },
+   "x": [
+    {
+     "ar": "يخوت شراعية",
+     "en": "Sailing"
+    },
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Davis Cup",
+     "ev": [
+      "Tennis",
+      "daviscup",
+      "competing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-076",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس رايدر: دي بطولة في أنهي رياضة؟",
+    "en": "The Ryder Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "جولف",
+    "en": "Golf"
+   },
+   "x": [
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    },
+    {
+     "ar": "عجل",
+     "en": "Cycling"
+    },
+    {
+     "ar": "يخوت شراعية",
+     "en": "Sailing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ryder Cup",
+     "ev": [
+      "Golf",
+      "ryder",
+      "cup",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-077",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "الدوري الهندي الممتاز IPL: دي بطولة في أنهي رياضة؟",
+    "en": "The Indian Premier League is a competition in which sport?"
+   },
+   "a": {
+    "ar": "كريكيت",
+    "en": "Cricket"
+   },
+   "x": [
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "سومو",
+     "en": "Sumo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Indian Premier League",
+     "ev": [
+      "Cricket",
+      "indian",
+      "premier",
+      "leagues"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-078",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "سباق 24 ساعة في لومان: دي بطولة في أنهي رياضة؟",
+    "en": "The 24 Hours of Le Mans is a competition in which sport?"
+   },
+   "a": {
+    "ar": "سباق عربيات",
+    "en": "Motor racing"
+   },
+   "x": [
+    {
+     "ar": "بيسبول",
+     "en": "Baseball"
+    },
+    {
+     "ar": "تنس طاولة",
+     "en": "Table tennis"
+    },
+    {
+     "ar": "كورة أمريكية",
+     "en": "American football"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "24 Hours of Le Mans",
+     "ev": [
+      "racing",
+      "hours",
+      "mans",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-079",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كاس توماس: دي بطولة في أنهي رياضة؟",
+    "en": "The Thomas Cup is a competition in which sport?"
+   },
+   "a": {
+    "ar": "ريشة طايرة",
+    "en": "Badminton"
+   },
+   "x": [
+    {
+     "ar": "هوكي الجليد",
+     "en": "Ice hockey"
+    },
+    {
+     "ar": "سباق عربيات",
+     "en": "Motor racing"
+    },
+    {
+     "ar": "تجديف",
+     "en": "Rowing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thomas Cup",
+     "ev": [
+      "Badminton",
+      "thomas",
+      "cup",
+      "competition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-080",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "كنتاكي ديربي: دي بطولة في أنهي رياضة؟",
+    "en": "The Kentucky Derby is a competition in which sport?"
+   },
+   "a": {
+    "ar": "سباق خيل",
+    "en": "Horse racing"
+   },
+   "x": [
+    {
+     "ar": "ريشة طايرة",
+     "en": "Badminton"
+    },
+    {
+     "ar": "سباق عربيات",
+     "en": "Motor racing"
+    },
+    {
+     "ar": "كريكيت",
+     "en": "Cricket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kentucky Derby",
+     "ev": [
+      "horse",
+      "kentucky",
+      "derby",
+      "sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-081",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "mc",
+   "set": "event-sport",
+   "q": {
+    "ar": "سباق أوكسفورد وكامبريدج في النهر: دي بطولة في أنهي رياضة؟",
+    "en": "The Oxford–Cambridge Boat Race is a competition in which sport?"
+   },
+   "a": {
+    "ar": "تجديف",
+    "en": "Rowing"
+   },
+   "x": [
+    {
+     "ar": "جولف",
+     "en": "Golf"
+    },
+    {
+     "ar": "سومو",
+     "en": "Sumo"
+    },
+    {
+     "ar": "كورة سلة",
+     "en": "Basketball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Boat Race",
+     "ev": [
+      "Rowing",
+      "oxford",
+      "cambridge",
+      "boat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-082",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب تنس؟",
+    "en": "Which of these is not a tennis player?"
+   },
+   "a": {
+    "ar": "كايليب دريسل",
+    "en": "Caeleb Dressel"
+   },
+   "x": [
+    {
+     "ar": "بوريس بيكر",
+     "en": "Boris Becker"
+    },
+    {
+     "ar": "رافاييل نادال",
+     "en": "Rafael Nadal"
+    },
+    {
+     "ar": "كارلوس ألكاراز",
+     "en": "Carlos Alcaraz"
+    }
+   ],
+   "why": {
+    "ar": "كايليب دريسل سباح، والباقي لاعب تنس.",
+    "en": "Caeleb Dressel is a swimmer; each of the others is a tennis player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caeleb Dressel",
+     "ev": [
+      "Caeleb Dressel",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boris Becker",
+     "ev": [
+      "Boris Becker",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rafael Nadal",
+     "ev": [
+      "Rafael Nadal",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carlos Alcaraz",
+     "ev": [
+      "Carlos Alcaraz",
+      "tennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-083",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب تنس؟",
+    "en": "Which of these is not a tennis player?"
+   },
+   "a": {
+    "ar": "لاندو نوريس",
+    "en": "Lando Norris"
+   },
+   "x": [
+    {
+     "ar": "أندريه أجاسي",
+     "en": "Andre Agassi"
+    },
+    {
+     "ar": "بيت سامبراس",
+     "en": "Pete Sampras"
+    },
+    {
+     "ar": "آندي موراي",
+     "en": "Andy Murray"
+    }
+   ],
+   "why": {
+    "ar": "لاندو نوريس سواق فورمولا 1، والباقي لاعب تنس.",
+    "en": "Lando Norris is a Formula One driver; each of the others is a tennis player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lando Norris",
+     "ev": [
+      "Lando Norris",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andre Agassi",
+     "ev": [
+      "Andre Agassi",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pete Sampras",
+     "ev": [
+      "Pete Sampras",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andy Murray",
+     "ev": [
+      "Andy Murray",
+      "tennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-084",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب تنس؟",
+    "en": "Which of these is not a tennis player?"
+   },
+   "a": {
+    "ar": "تايسون فيوري",
+    "en": "Tyson Fury"
+   },
+   "x": [
+    {
+     "ar": "أندريه أجاسي",
+     "en": "Andre Agassi"
+    },
+    {
+     "ar": "بيت سامبراس",
+     "en": "Pete Sampras"
+    },
+    {
+     "ar": "رافاييل نادال",
+     "en": "Rafael Nadal"
+    }
+   ],
+   "why": {
+    "ar": "تايسون فيوري ملاكم، والباقي لاعب تنس.",
+    "en": "Tyson Fury is a boxer; each of the others is a tennis player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tyson Fury",
+     "ev": [
+      "Tyson Fury",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andre Agassi",
+     "ev": [
+      "Andre Agassi",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pete Sampras",
+     "ev": [
+      "Pete Sampras",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rafael Nadal",
+     "ev": [
+      "Rafael Nadal",
+      "tennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-085",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب تنس؟",
+    "en": "Which of these is not a tennis player?"
+   },
+   "a": {
+    "ar": "سيباستيان فيتيل",
+    "en": "Sebastian Vettel"
+   },
+   "x": [
+    {
+     "ar": "كارلوس ألكاراز",
+     "en": "Carlos Alcaraz"
+    },
+    {
+     "ar": "بوريس بيكر",
+     "en": "Boris Becker"
+    },
+    {
+     "ar": "آندي موراي",
+     "en": "Andy Murray"
+    }
+   ],
+   "why": {
+    "ar": "سيباستيان فيتيل سواق فورمولا 1، والباقي لاعب تنس.",
+    "en": "Sebastian Vettel is a Formula One driver; each of the others is a tennis player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sebastian Vettel",
+     "ev": [
+      "Sebastian Vettel",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carlos Alcaraz",
+     "ev": [
+      "Carlos Alcaraz",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boris Becker",
+     "ev": [
+      "Boris Becker",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andy Murray",
+     "ev": [
+      "Andy Murray",
+      "tennis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-086",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سواق فورمولا 1؟",
+    "en": "Which of these is not a Formula One driver?"
+   },
+   "a": {
+    "ar": "آندي موراي",
+    "en": "Andy Murray"
+   },
+   "x": [
+    {
+     "ar": "أيرتون سينا",
+     "en": "Ayrton Senna"
+    },
+    {
+     "ar": "سيباستيان فيتيل",
+     "en": "Sebastian Vettel"
+    },
+    {
+     "ar": "نيكي لاودا",
+     "en": "Niki Lauda"
+    }
+   ],
+   "why": {
+    "ar": "آندي موراي لاعب تنس، والباقي سواق فورمولا 1.",
+    "en": "Andy Murray is a tennis player; each of the others is a Formula One driver."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Andy Murray",
+     "ev": [
+      "Andy Murray",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ayrton Senna",
+     "ev": [
+      "Ayrton Senna",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sebastian Vettel",
+     "ev": [
+      "Sebastian Vettel",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Niki Lauda",
+     "ev": [
+      "Niki Lauda",
+      "Formula One"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-087",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سواق فورمولا 1؟",
+    "en": "Which of these is not a Formula One driver?"
+   },
+   "a": {
+    "ar": "آدم بيتي",
+    "en": "Adam Peaty"
+   },
+   "x": [
+    {
+     "ar": "لويس هاميلتون",
+     "en": "Lewis Hamilton"
+    },
+    {
+     "ar": "لاندو نوريس",
+     "en": "Lando Norris"
+    },
+    {
+     "ar": "آلان بروست",
+     "en": "Alain Prost"
+    }
+   ],
+   "why": {
+    "ar": "آدم بيتي سباح، والباقي سواق فورمولا 1.",
+    "en": "Adam Peaty is a swimmer; each of the others is a Formula One driver."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adam Peaty",
+     "ev": [
+      "Adam Peaty",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lewis Hamilton",
+     "ev": [
+      "Lewis Hamilton",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lando Norris",
+     "ev": [
+      "Lando Norris",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alain Prost",
+     "ev": [
+      "Alain Prost",
+      "Formula One"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-088",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سواق فورمولا 1؟",
+    "en": "Which of these is not a Formula One driver?"
+   },
+   "a": {
+    "ar": "شوجر راي ليونارد",
+    "en": "Sugar Ray Leonard"
+   },
+   "x": [
+    {
+     "ar": "سيباستيان فيتيل",
+     "en": "Sebastian Vettel"
+    },
+    {
+     "ar": "أيرتون سينا",
+     "en": "Ayrton Senna"
+    },
+    {
+     "ar": "آلان بروست",
+     "en": "Alain Prost"
+    }
+   ],
+   "why": {
+    "ar": "شوجر راي ليونارد ملاكم، والباقي سواق فورمولا 1.",
+    "en": "Sugar Ray Leonard is a boxer; each of the others is a Formula One driver."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sugar Ray Leonard",
+     "ev": [
+      "Sugar Ray Leonard",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sebastian Vettel",
+     "ev": [
+      "Sebastian Vettel",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ayrton Senna",
+     "ev": [
+      "Ayrton Senna",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alain Prost",
+     "ev": [
+      "Alain Prost",
+      "Formula One"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-089",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سواق فورمولا 1؟",
+    "en": "Which of these is not a Formula One driver?"
+   },
+   "a": {
+    "ar": "مايكل فيلبس",
+    "en": "Michael Phelps"
+   },
+   "x": [
+    {
+     "ar": "لاندو نوريس",
+     "en": "Lando Norris"
+    },
+    {
+     "ar": "نيكي لاودا",
+     "en": "Niki Lauda"
+    },
+    {
+     "ar": "لويس هاميلتون",
+     "en": "Lewis Hamilton"
+    }
+   ],
+   "why": {
+    "ar": "مايكل فيلبس سباح، والباقي سواق فورمولا 1.",
+    "en": "Michael Phelps is a swimmer; each of the others is a Formula One driver."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Phelps",
+     "ev": [
+      "Michael Phelps",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lando Norris",
+     "ev": [
+      "Lando Norris",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Niki Lauda",
+     "ev": [
+      "Niki Lauda",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lewis Hamilton",
+     "ev": [
+      "Lewis Hamilton",
+      "Formula One"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-090",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب سلة؟",
+    "en": "Which of these is not a basketball player?"
+   },
+   "a": {
+    "ar": "مو فرح",
+    "en": "Mo Farah"
+   },
+   "x": [
+    {
+     "ar": "ليبرون جيمس",
+     "en": "LeBron James"
+    },
+    {
+     "ar": "كوبي براينت",
+     "en": "Kobe Bryant"
+    },
+    {
+     "ar": "ستيفن كيري",
+     "en": "Stephen Curry"
+    }
+   ],
+   "why": {
+    "ar": "مو فرح بطل ألعاب قوى، والباقي لاعب سلة.",
+    "en": "Mo Farah is a track athlete; each of the others is a basketball player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mo Farah",
+     "ev": [
+      "Mo Farah",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "LeBron James",
+     "ev": [
+      "LeBron James",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kobe Bryant",
+     "ev": [
+      "Kobe Bryant",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stephen Curry",
+     "ev": [
+      "Stephen Curry",
+      "basketball"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-091",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب سلة؟",
+    "en": "Which of these is not a basketball player?"
+   },
+   "a": {
+    "ar": "بوبي فيشر",
+    "en": "Bobby Fischer"
+   },
+   "x": [
+    {
+     "ar": "شاكيل أونيل",
+     "en": "Shaquille O'Neal"
+    },
+    {
+     "ar": "ماجيك جونسون",
+     "en": "Magic Johnson"
+    },
+    {
+     "ar": "كيفن دورانت",
+     "en": "Kevin Durant"
+    }
+   ],
+   "why": {
+    "ar": "بوبي فيشر لاعب شطرنج، والباقي لاعب سلة.",
+    "en": "Bobby Fischer is a chess player; each of the others is a basketball player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bobby Fischer",
+     "ev": [
+      "Bobby Fischer",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shaquille O'Neal",
+     "ev": [
+      "Shaquille O'Neal",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Magic Johnson",
+     "ev": [
+      "Magic Johnson",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kevin Durant",
+     "ev": [
+      "Kevin Durant",
+      "basketball"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-092",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب سلة؟",
+    "en": "Which of these is not a basketball player?"
+   },
+   "a": {
+    "ar": "مايك تايسون",
+    "en": "Mike Tyson"
+   },
+   "x": [
+    {
+     "ar": "كوبي براينت",
+     "en": "Kobe Bryant"
+    },
+    {
+     "ar": "كيفن دورانت",
+     "en": "Kevin Durant"
+    },
+    {
+     "ar": "ليبرون جيمس",
+     "en": "LeBron James"
+    }
+   ],
+   "why": {
+    "ar": "مايك تايسون ملاكم، والباقي لاعب سلة.",
+    "en": "Mike Tyson is a boxer; each of the others is a basketball player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mike Tyson",
+     "ev": [
+      "Mike Tyson",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kobe Bryant",
+     "ev": [
+      "Kobe Bryant",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kevin Durant",
+     "ev": [
+      "Kevin Durant",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "LeBron James",
+     "ev": [
+      "LeBron James",
+      "basketball"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-093",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب سلة؟",
+    "en": "Which of these is not a basketball player?"
+   },
+   "a": {
+    "ar": "فيسواناثان أناند",
+    "en": "Viswanathan Anand"
+   },
+   "x": [
+    {
+     "ar": "ستيفن كيري",
+     "en": "Stephen Curry"
+    },
+    {
+     "ar": "ماجيك جونسون",
+     "en": "Magic Johnson"
+    },
+    {
+     "ar": "شاكيل أونيل",
+     "en": "Shaquille O'Neal"
+    }
+   ],
+   "why": {
+    "ar": "فيسواناثان أناند لاعب شطرنج، والباقي لاعب سلة.",
+    "en": "Viswanathan Anand is a chess player; each of the others is a basketball player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Viswanathan Anand",
+     "ev": [
+      "Viswanathan Anand",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stephen Curry",
+     "ev": [
+      "Stephen Curry",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Magic Johnson",
+     "ev": [
+      "Magic Johnson",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shaquille O'Neal",
+     "ev": [
+      "Shaquille O'Neal",
+      "basketball"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-094",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش ملاكم؟",
+    "en": "Which of these is not a boxer?"
+   },
+   "a": {
+    "ar": "إليود كيبتشوجي",
+    "en": "Eliud Kipchoge"
+   },
+   "x": [
+    {
+     "ar": "فلويد مايويذر",
+     "en": "Floyd Mayweather Jr."
+    },
+    {
+     "ar": "إيفاندر هوليفيلد",
+     "en": "Evander Holyfield"
+    },
+    {
+     "ar": "مايك تايسون",
+     "en": "Mike Tyson"
+    }
+   ],
+   "why": {
+    "ar": "إليود كيبتشوجي بطل ألعاب قوى، والباقي ملاكم.",
+    "en": "Eliud Kipchoge is a track athlete; each of the others is a boxer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eliud Kipchoge",
+     "ev": [
+      "Eliud Kipchoge",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Floyd Mayweather Jr.",
+     "ev": [
+      "Floyd Mayweather Jr.",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Evander Holyfield",
+     "ev": [
+      "Evander Holyfield",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mike Tyson",
+     "ev": [
+      "Mike Tyson",
+      "boxer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-095",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش ملاكم؟",
+    "en": "Which of these is not a boxer?"
+   },
+   "a": {
+    "ar": "كيفن دورانت",
+    "en": "Kevin Durant"
+   },
+   "x": [
+    {
+     "ar": "شوجر راي ليونارد",
+     "en": "Sugar Ray Leonard"
+    },
+    {
+     "ar": "جورج فورمان",
+     "en": "George Foreman"
+    },
+    {
+     "ar": "تايسون فيوري",
+     "en": "Tyson Fury"
+    }
+   ],
+   "why": {
+    "ar": "كيفن دورانت لاعب سلة، والباقي ملاكم.",
+    "en": "Kevin Durant is a basketball player; each of the others is a boxer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kevin Durant",
+     "ev": [
+      "Kevin Durant",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sugar Ray Leonard",
+     "ev": [
+      "Sugar Ray Leonard",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "George Foreman",
+     "ev": [
+      "George Foreman",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyson Fury",
+     "ev": [
+      "Tyson Fury",
+      "boxer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-096",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش ملاكم؟",
+    "en": "Which of these is not a boxer?"
+   },
+   "a": {
+    "ar": "جيسي أوينز",
+    "en": "Jesse Owens"
+   },
+   "x": [
+    {
+     "ar": "تايسون فيوري",
+     "en": "Tyson Fury"
+    },
+    {
+     "ar": "فلويد مايويذر",
+     "en": "Floyd Mayweather Jr."
+    },
+    {
+     "ar": "مايك تايسون",
+     "en": "Mike Tyson"
+    }
+   ],
+   "why": {
+    "ar": "جيسي أوينز بطل ألعاب قوى، والباقي ملاكم.",
+    "en": "Jesse Owens is a track athlete; each of the others is a boxer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jesse Owens",
+     "ev": [
+      "Jesse Owens",
+      "sprinter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tyson Fury",
+     "ev": [
+      "Tyson Fury",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Floyd Mayweather Jr.",
+     "ev": [
+      "Floyd Mayweather Jr.",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mike Tyson",
+     "ev": [
+      "Mike Tyson",
+      "boxer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-097",
+   "cat": "w-sport",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش ملاكم؟",
+    "en": "Which of these is not a boxer?"
+   },
+   "a": {
+    "ar": "أسامة الملولي",
+    "en": "Oussama Mellouli"
+   },
+   "x": [
+    {
+     "ar": "إيفاندر هوليفيلد",
+     "en": "Evander Holyfield"
+    },
+    {
+     "ar": "جورج فورمان",
+     "en": "George Foreman"
+    },
+    {
+     "ar": "شوجر راي ليونارد",
+     "en": "Sugar Ray Leonard"
+    }
+   ],
+   "why": {
+    "ar": "أسامة الملولي سباح، والباقي ملاكم.",
+    "en": "Oussama Mellouli is a swimmer; each of the others is a boxer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Oussama Mellouli",
+     "ev": [
+      "Oussama Mellouli",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Evander Holyfield",
+     "ev": [
+      "Evander Holyfield",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "George Foreman",
+     "ev": [
+      "George Foreman",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sugar Ray Leonard",
+     "ev": [
+      "Sugar Ray Leonard",
+      "boxer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-098",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش بطل ألعاب قوى؟",
+    "en": "Which of these is not a track athlete?"
+   },
+   "a": {
+    "ar": "إيان ثورب",
+    "en": "Ian Thorpe"
+   },
+   "x": [
+    {
+     "ar": "مو فرح",
+     "en": "Mo Farah"
+    },
+    {
+     "ar": "يوسين بولت",
+     "en": "Usain Bolt"
+    },
+    {
+     "ar": "هشام الكروج",
+     "en": "Hicham El Guerrouj"
+    }
+   ],
+   "why": {
+    "ar": "إيان ثورب سباح، والباقي بطل ألعاب قوى.",
+    "en": "Ian Thorpe is a swimmer; each of the others is a track athlete."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ian Thorpe",
+     "ev": [
+      "Ian Thorpe",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mo Farah",
+     "ev": [
+      "Mo Farah",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Usain Bolt",
+     "ev": [
+      "Usain Bolt",
+      "sprinter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hicham El Guerrouj",
+     "ev": [
+      "Hicham El Guerrouj",
+      "runner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-099",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش بطل ألعاب قوى؟",
+    "en": "Which of these is not a track athlete?"
+   },
+   "a": {
+    "ar": "أناتولي كاربوف",
+    "en": "Anatoly Karpov"
+   },
+   "x": [
+    {
+     "ar": "جيسي أوينز",
+     "en": "Jesse Owens"
+    },
+    {
+     "ar": "إليود كيبتشوجي",
+     "en": "Eliud Kipchoge"
+    },
+    {
+     "ar": "كارل لويس",
+     "en": "Carl Lewis"
+    }
+   ],
+   "why": {
+    "ar": "أناتولي كاربوف لاعب شطرنج، والباقي بطل ألعاب قوى.",
+    "en": "Anatoly Karpov is a chess player; each of the others is a track athlete."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anatoly Karpov",
+     "ev": [
+      "Anatoly Karpov",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jesse Owens",
+     "ev": [
+      "Jesse Owens",
+      "sprinter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eliud Kipchoge",
+     "ev": [
+      "Eliud Kipchoge",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carl Lewis",
+     "ev": [
+      "Carl Lewis",
+      "sprinter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-100",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش بطل ألعاب قوى؟",
+    "en": "Which of these is not a track athlete?"
+   },
+   "a": {
+    "ar": "ليبرون جيمس",
+    "en": "LeBron James"
+   },
+   "x": [
+    {
+     "ar": "جيسي أوينز",
+     "en": "Jesse Owens"
+    },
+    {
+     "ar": "هشام الكروج",
+     "en": "Hicham El Guerrouj"
+    },
+    {
+     "ar": "يوسين بولت",
+     "en": "Usain Bolt"
+    }
+   ],
+   "why": {
+    "ar": "ليبرون جيمس لاعب سلة، والباقي بطل ألعاب قوى.",
+    "en": "LeBron James is a basketball player; each of the others is a track athlete."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "LeBron James",
+     "ev": [
+      "LeBron James",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jesse Owens",
+     "ev": [
+      "Jesse Owens",
+      "sprinter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hicham El Guerrouj",
+     "ev": [
+      "Hicham El Guerrouj",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Usain Bolt",
+     "ev": [
+      "Usain Bolt",
+      "sprinter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-101",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش بطل ألعاب قوى؟",
+    "en": "Which of these is not a track athlete?"
+   },
+   "a": {
+    "ar": "ماجنوس كارلسن",
+    "en": "Magnus Carlsen"
+   },
+   "x": [
+    {
+     "ar": "مو فرح",
+     "en": "Mo Farah"
+    },
+    {
+     "ar": "إليود كيبتشوجي",
+     "en": "Eliud Kipchoge"
+    },
+    {
+     "ar": "كارل لويس",
+     "en": "Carl Lewis"
+    }
+   ],
+   "why": {
+    "ar": "ماجنوس كارلسن لاعب شطرنج، والباقي بطل ألعاب قوى.",
+    "en": "Magnus Carlsen is a chess player; each of the others is a track athlete."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Magnus Carlsen",
+     "ev": [
+      "Magnus Carlsen",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mo Farah",
+     "ev": [
+      "Mo Farah",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eliud Kipchoge",
+     "ev": [
+      "Eliud Kipchoge",
+      "runner"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carl Lewis",
+     "ev": [
+      "Carl Lewis",
+      "sprinter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-102",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سباح؟",
+    "en": "Which of these is not a swimmer?"
+   },
+   "a": {
+    "ar": "جاري كاسباروف",
+    "en": "Garry Kasparov"
+   },
+   "x": [
+    {
+     "ar": "أسامة الملولي",
+     "en": "Oussama Mellouli"
+    },
+    {
+     "ar": "مايكل فيلبس",
+     "en": "Michael Phelps"
+    },
+    {
+     "ar": "آدم بيتي",
+     "en": "Adam Peaty"
+    }
+   ],
+   "why": {
+    "ar": "جاري كاسباروف لاعب شطرنج، والباقي سباح.",
+    "en": "Garry Kasparov is a chess player; each of the others is a swimmer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Garry Kasparov",
+     "ev": [
+      "Garry Kasparov",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oussama Mellouli",
+     "ev": [
+      "Oussama Mellouli",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Phelps",
+     "ev": [
+      "Michael Phelps",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adam Peaty",
+     "ev": [
+      "Adam Peaty",
+      "swimmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-103",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سباح؟",
+    "en": "Which of these is not a swimmer?"
+   },
+   "a": {
+    "ar": "أيرتون سينا",
+    "en": "Ayrton Senna"
+   },
+   "x": [
+    {
+     "ar": "مارك سبيتز",
+     "en": "Mark Spitz"
+    },
+    {
+     "ar": "كايليب دريسل",
+     "en": "Caeleb Dressel"
+    },
+    {
+     "ar": "إيان ثورب",
+     "en": "Ian Thorpe"
+    }
+   ],
+   "why": {
+    "ar": "أيرتون سينا سواق فورمولا 1، والباقي سباح.",
+    "en": "Ayrton Senna is a Formula One driver; each of the others is a swimmer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ayrton Senna",
+     "ev": [
+      "Ayrton Senna",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mark Spitz",
+     "ev": [
+      "Mark Spitz",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caeleb Dressel",
+     "ev": [
+      "Caeleb Dressel",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ian Thorpe",
+     "ev": [
+      "Ian Thorpe",
+      "swimmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-104",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سباح؟",
+    "en": "Which of these is not a swimmer?"
+   },
+   "a": {
+    "ar": "لويس هاميلتون",
+    "en": "Lewis Hamilton"
+   },
+   "x": [
+    {
+     "ar": "أسامة الملولي",
+     "en": "Oussama Mellouli"
+    },
+    {
+     "ar": "آدم بيتي",
+     "en": "Adam Peaty"
+    },
+    {
+     "ar": "مارك سبيتز",
+     "en": "Mark Spitz"
+    }
+   ],
+   "why": {
+    "ar": "لويس هاميلتون سواق فورمولا 1، والباقي سباح.",
+    "en": "Lewis Hamilton is a Formula One driver; each of the others is a swimmer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lewis Hamilton",
+     "ev": [
+      "Lewis Hamilton",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Oussama Mellouli",
+     "ev": [
+      "Oussama Mellouli",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Adam Peaty",
+     "ev": [
+      "Adam Peaty",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mark Spitz",
+     "ev": [
+      "Mark Spitz",
+      "swimmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-105",
+   "cat": "w-sport",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش سباح؟",
+    "en": "Which of these is not a swimmer?"
+   },
+   "a": {
+    "ar": "آلان بروست",
+    "en": "Alain Prost"
+   },
+   "x": [
+    {
+     "ar": "إيان ثورب",
+     "en": "Ian Thorpe"
+    },
+    {
+     "ar": "كايليب دريسل",
+     "en": "Caeleb Dressel"
+    },
+    {
+     "ar": "مايكل فيلبس",
+     "en": "Michael Phelps"
+    }
+   ],
+   "why": {
+    "ar": "آلان بروست سواق فورمولا 1، والباقي سباح.",
+    "en": "Alain Prost is a Formula One driver; each of the others is a swimmer."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alain Prost",
+     "ev": [
+      "Alain Prost",
+      "Formula One"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ian Thorpe",
+     "ev": [
+      "Ian Thorpe",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caeleb Dressel",
+     "ev": [
+      "Caeleb Dressel",
+      "swimmer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michael Phelps",
+     "ev": [
+      "Michael Phelps",
+      "swimmer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-106",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب شطرنج؟",
+    "en": "Which of these is not a chess player?"
+   },
+   "a": {
+    "ar": "ماجيك جونسون",
+    "en": "Magic Johnson"
+   },
+   "x": [
+    {
+     "ar": "بوبي فيشر",
+     "en": "Bobby Fischer"
+    },
+    {
+     "ar": "فيسواناثان أناند",
+     "en": "Viswanathan Anand"
+    },
+    {
+     "ar": "هيكارو ناكامورا",
+     "en": "Hikaru Nakamura"
+    }
+   ],
+   "why": {
+    "ar": "ماجيك جونسون لاعب سلة، والباقي لاعب شطرنج.",
+    "en": "Magic Johnson is a basketball player; each of the others is a chess player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Magic Johnson",
+     "ev": [
+      "Magic Johnson",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bobby Fischer",
+     "ev": [
+      "Bobby Fischer",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Viswanathan Anand",
+     "ev": [
+      "Viswanathan Anand",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hikaru Nakamura",
+     "ev": [
+      "Hikaru Nakamura",
+      "chess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-107",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب شطرنج؟",
+    "en": "Which of these is not a chess player?"
+   },
+   "a": {
+    "ar": "كوبي براينت",
+    "en": "Kobe Bryant"
+   },
+   "x": [
+    {
+     "ar": "أناتولي كاربوف",
+     "en": "Anatoly Karpov"
+    },
+    {
+     "ar": "جاري كاسباروف",
+     "en": "Garry Kasparov"
+    },
+    {
+     "ar": "ماجنوس كارلسن",
+     "en": "Magnus Carlsen"
+    }
+   ],
+   "why": {
+    "ar": "كوبي براينت لاعب سلة، والباقي لاعب شطرنج.",
+    "en": "Kobe Bryant is a basketball player; each of the others is a chess player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kobe Bryant",
+     "ev": [
+      "Kobe Bryant",
+      "basketball"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anatoly Karpov",
+     "ev": [
+      "Anatoly Karpov",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Garry Kasparov",
+     "ev": [
+      "Garry Kasparov",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Magnus Carlsen",
+     "ev": [
+      "Magnus Carlsen",
+      "chess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-108",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب شطرنج؟",
+    "en": "Which of these is not a chess player?"
+   },
+   "a": {
+    "ar": "رافاييل نادال",
+    "en": "Rafael Nadal"
+   },
+   "x": [
+    {
+     "ar": "فيسواناثان أناند",
+     "en": "Viswanathan Anand"
+    },
+    {
+     "ar": "هيكارو ناكامورا",
+     "en": "Hikaru Nakamura"
+    },
+    {
+     "ar": "ماجنوس كارلسن",
+     "en": "Magnus Carlsen"
+    }
+   ],
+   "why": {
+    "ar": "رافاييل نادال لاعب تنس، والباقي لاعب شطرنج.",
+    "en": "Rafael Nadal is a tennis player; each of the others is a chess player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rafael Nadal",
+     "ev": [
+      "Rafael Nadal",
+      "tennis"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Viswanathan Anand",
+     "ev": [
+      "Viswanathan Anand",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hikaru Nakamura",
+     "ev": [
+      "Hikaru Nakamura",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Magnus Carlsen",
+     "ev": [
+      "Magnus Carlsen",
+      "chess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-sport-4-109",
+   "cat": "w-sport",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-athlete",
+   "q": {
+    "ar": "مين فيهم مش لاعب شطرنج؟",
+    "en": "Which of these is not a chess player?"
+   },
+   "a": {
+    "ar": "جورج فورمان",
+    "en": "George Foreman"
+   },
+   "x": [
+    {
+     "ar": "بوبي فيشر",
+     "en": "Bobby Fischer"
+    },
+    {
+     "ar": "أناتولي كاربوف",
+     "en": "Anatoly Karpov"
+    },
+    {
+     "ar": "جاري كاسباروف",
+     "en": "Garry Kasparov"
+    }
+   ],
+   "why": {
+    "ar": "جورج فورمان ملاكم، والباقي لاعب شطرنج.",
+    "en": "George Foreman is a boxer; each of the others is a chess player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "George Foreman",
+     "ev": [
+      "George Foreman",
+      "boxer"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bobby Fischer",
+     "ev": [
+      "Bobby Fischer",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anatoly Karpov",
+     "ev": [
+      "Anatoly Karpov",
+      "chess"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Garry Kasparov",
+     "ev": [
+      "Garry Kasparov",
+      "chess"
+     ]
+    }
+   ]
+  }
+ ]
+}

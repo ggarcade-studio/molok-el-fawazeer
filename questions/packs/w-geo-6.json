@@ -1,0 +1,8651 @@
+{
+ "pack": "w-geo-6",
+ "questions": [
+  {
+   "id": "w-geo-6-002",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة السويد إيه؟",
+    "en": "What is the capital of Sweden?"
+   },
+   "a": {
+    "ar": "ستوكهولم",
+    "en": "Stockholm"
+   },
+   "x": [
+    {
+     "ar": "براغ",
+     "en": "Prague"
+    },
+    {
+     "ar": "تالين",
+     "en": "Tallinn"
+    },
+    {
+     "ar": "سكوبيه",
+     "en": "Skopje"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sweden",
+     "ev": [
+      "Stockholm",
+      "sweden",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-006",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة بلجيكا إيه؟",
+    "en": "What is the capital of Belgium?"
+   },
+   "a": {
+    "ar": "بروكسل",
+    "en": "Brussels"
+   },
+   "x": [
+    {
+     "ar": "ريكيافيك",
+     "en": "Reykjavík"
+    },
+    {
+     "ar": "فيلنيوس",
+     "en": "Vilnius"
+    },
+    {
+     "ar": "براتيسلافا",
+     "en": "Bratislava"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Belgium",
+     "ev": [
+      "Brussels",
+      "belgium",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-010",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة التشيك إيه؟",
+    "en": "What is the capital of the Czech Republic?"
+   },
+   "a": {
+    "ar": "براغ",
+    "en": "Prague"
+   },
+   "x": [
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    },
+    {
+     "ar": "ليوبليانا",
+     "en": "Ljubljana"
+    },
+    {
+     "ar": "برن",
+     "en": "Bern"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Czech Republic",
+     "ev": [
+      "Prague",
+      "czech",
+      "republic",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-013",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أيرلندا إيه؟",
+    "en": "What is the capital of Ireland?"
+   },
+   "a": {
+    "ar": "دبلن",
+    "en": "Dublin"
+   },
+   "x": [
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    },
+    {
+     "ar": "براتيسلافا",
+     "en": "Bratislava"
+    },
+    {
+     "ar": "ليوبليانا",
+     "en": "Ljubljana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Republic of Ireland",
+     "ev": [
+      "Dublin",
+      "ireland",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-014",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة بلغاريا إيه؟",
+    "en": "What is the capital of Bulgaria?"
+   },
+   "a": {
+    "ar": "صوفيا",
+    "en": "Sofia"
+   },
+   "x": [
+    {
+     "ar": "كوبنهاجن",
+     "en": "Copenhagen"
+    },
+    {
+     "ar": "هلسنكي",
+     "en": "Helsinki"
+    },
+    {
+     "ar": "مينسك",
+     "en": "Minsk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bulgaria",
+     "ev": [
+      "Sofia",
+      "bulgaria",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-016",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة صربيا إيه؟",
+    "en": "What is the capital of Serbia?"
+   },
+   "a": {
+    "ar": "بلجراد",
+    "en": "Belgrade"
+   },
+   "x": [
+    {
+     "ar": "برن",
+     "en": "Bern"
+    },
+    {
+     "ar": "كييف",
+     "en": "Kyiv"
+    },
+    {
+     "ar": "أوسلو",
+     "en": "Oslo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Serbia",
+     "ev": [
+      "Belgrade",
+      "serbia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-017",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة كرواتيا إيه؟",
+    "en": "What is the capital of Croatia?"
+   },
+   "a": {
+    "ar": "زغرب",
+    "en": "Zagreb"
+   },
+   "x": [
+    {
+     "ar": "تالين",
+     "en": "Tallinn"
+    },
+    {
+     "ar": "بودابست",
+     "en": "Budapest"
+    },
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Croatia",
+     "ev": [
+      "Zagreb",
+      "croatian",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-019",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة ألبانيا إيه؟",
+    "en": "What is the capital of Albania?"
+   },
+   "a": {
+    "ar": "تيرانا",
+    "en": "Tirana"
+   },
+   "x": [
+    {
+     "ar": "فيلنيوس",
+     "en": "Vilnius"
+    },
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    },
+    {
+     "ar": "كيشيناو",
+     "en": "Chișinău"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Albania",
+     "ev": [
+      "Tirana",
+      "albania",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-020",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة البوسنة والهرسك إيه؟",
+    "en": "What is the capital of Bosnia and Herzegovina?"
+   },
+   "a": {
+    "ar": "سراييفو",
+    "en": "Sarajevo"
+   },
+   "x": [
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    },
+    {
+     "ar": "بروكسل",
+     "en": "Brussels"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bosnia and Herzegovina",
+     "ev": [
+      "Sarajevo",
+      "bosnia",
+      "herzegovina",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-022",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة غانا إيه؟",
+    "en": "What is the capital of Ghana?"
+   },
+   "a": {
+    "ar": "أكرا",
+    "en": "Accra"
+   },
+   "x": [
+    {
+     "ar": "نجامينا",
+     "en": "N'Djamena"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    },
+    {
+     "ar": "باماكو",
+     "en": "Bamako"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghana",
+     "ev": [
+      "Accra",
+      "ghana",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-026",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة رواندا إيه؟",
+    "en": "What is the capital of Rwanda?"
+   },
+   "a": {
+    "ar": "كيجالي",
+    "en": "Kigali"
+   },
+   "x": [
+    {
+     "ar": "كينشاسا",
+     "en": "Kinshasa"
+    },
+    {
+     "ar": "نجامينا",
+     "en": "N'Djamena"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rwanda",
+     "ev": [
+      "Kigali",
+      "rwanda",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-028",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة مالي إيه؟",
+    "en": "What is the capital of Mali?"
+   },
+   "a": {
+    "ar": "باماكو",
+    "en": "Bamako"
+   },
+   "x": [
+    {
+     "ar": "نيامي",
+     "en": "Niamey"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    },
+    {
+     "ar": "نجامينا",
+     "en": "N'Djamena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mali",
+     "ev": [
+      "Bamako",
+      "mali",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-029",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة تشاد إيه؟",
+    "en": "What is the capital of Chad?"
+   },
+   "a": {
+    "ar": "نجامينا",
+    "en": "N'Djamena"
+   },
+   "x": [
+    {
+     "ar": "كيجالي",
+     "en": "Kigali"
+    },
+    {
+     "ar": "لواندا",
+     "en": "Luanda"
+    },
+    {
+     "ar": "لوساكا",
+     "en": "Lusaka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chad",
+     "ev": [
+      "N'Djamena",
+      "chad",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-032",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة تشيلي إيه؟",
+    "en": "What is the capital of Chile?"
+   },
+   "a": {
+    "ar": "سانتياجو",
+    "en": "Santiago"
+   },
+   "x": [
+    {
+     "ar": "ليما",
+     "en": "Lima"
+    },
+    {
+     "ar": "سان خوسيه",
+     "en": "San José"
+    },
+    {
+     "ar": "كينجستون",
+     "en": "Kingston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chile",
+     "ev": [
+      "Santiago",
+      "chile",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-034",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة فنزويلا إيه؟",
+    "en": "What is the capital of Venezuela?"
+   },
+   "a": {
+    "ar": "كاراكاس",
+    "en": "Caracas"
+   },
+   "x": [
+    {
+     "ar": "سان خوسيه",
+     "en": "San José"
+    },
+    {
+     "ar": "مونتفيديو",
+     "en": "Montevideo"
+    },
+    {
+     "ar": "كينجستون",
+     "en": "Kingston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venezuela",
+     "ev": [
+      "Caracas",
+      "venezuela",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-036",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة جامايكا إيه؟",
+    "en": "What is the capital of Jamaica?"
+   },
+   "a": {
+    "ar": "كينجستون",
+    "en": "Kingston"
+   },
+   "x": [
+    {
+     "ar": "كيتو",
+     "en": "Quito"
+    },
+    {
+     "ar": "سان خوسيه",
+     "en": "San José"
+    },
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jamaica",
+     "ev": [
+      "Kingston",
+      "jamaica",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-038",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة تايلاند إيه؟",
+    "en": "What is the capital of Thailand?"
+   },
+   "a": {
+    "ar": "بانكوك",
+    "en": "Bangkok"
+   },
+   "x": [
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    },
+    {
+     "ar": "تبليسي",
+     "en": "Tbilisi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thailand",
+     "ev": [
+      "Bangkok",
+      "thailand",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-040",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أفغانستان إيه؟",
+    "en": "What is the capital of Afghanistan?"
+   },
+   "a": {
+    "ar": "كابول",
+    "en": "Kabul"
+   },
+   "x": [
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    },
+    {
+     "ar": "مانيلا",
+     "en": "Manila"
+    },
+    {
+     "ar": "إسلام آباد",
+     "en": "Islamabad"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Afghanistan",
+     "ev": [
+      "Kabul",
+      "afghanistan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-042",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة بنجلاديش إيه؟",
+    "en": "What is the capital of Bangladesh?"
+   },
+   "a": {
+    "ar": "دكا",
+    "en": "Dhaka"
+   },
+   "x": [
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "عشق آباد",
+     "en": "Ashgabat"
+    },
+    {
+     "ar": "طشقند",
+     "en": "Tashkent"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bangladesh",
+     "ev": [
+      "Dhaka",
+      "bangladesh",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-044",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أذربيجان إيه؟",
+    "en": "What is the capital of Azerbaijan?"
+   },
+   "a": {
+    "ar": "باكو",
+    "en": "Baku"
+   },
+   "x": [
+    {
+     "ar": "تبليسي",
+     "en": "Tbilisi"
+    },
+    {
+     "ar": "تيمفو",
+     "en": "Thimphu"
+    },
+    {
+     "ar": "دكا",
+     "en": "Dhaka"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Azerbaijan",
+     "ev": [
+      "Baku",
+      "azerbaijan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-045",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أرمينيا إيه؟",
+    "en": "What is the capital of Armenia?"
+   },
+   "a": {
+    "ar": "يريفان",
+    "en": "Yerevan"
+   },
+   "x": [
+    {
+     "ar": "مانيلا",
+     "en": "Manila"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    },
+    {
+     "ar": "بانكوك",
+     "en": "Bangkok"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Armenia",
+     "ev": [
+      "Yerevan",
+      "armenia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-046",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة كوريا الشمالية إيه؟",
+    "en": "What is the capital of North Korea?"
+   },
+   "a": {
+    "ar": "بيونج يانج",
+    "en": "Pyongyang"
+   },
+   "x": [
+    {
+     "ar": "عشق آباد",
+     "en": "Ashgabat"
+    },
+    {
+     "ar": "طشقند",
+     "en": "Tashkent"
+    },
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "North Korea",
+     "ev": [
+      "Pyongyang",
+      "north",
+      "korea",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-050",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة مالطا إيه؟",
+    "en": "What is the capital of Malta?"
+   },
+   "a": {
+    "ar": "فاليتا",
+    "en": "Valletta"
+   },
+   "x": [
+    {
+     "ar": "سراييفو",
+     "en": "Sarajevo"
+    },
+    {
+     "ar": "سكوبيه",
+     "en": "Skopje"
+    },
+    {
+     "ar": "تيرانا",
+     "en": "Tirana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Malta",
+     "ev": [
+      "Valletta",
+      "malta",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-051",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة سلوفاكيا إيه؟",
+    "en": "What is the capital of Slovakia?"
+   },
+   "a": {
+    "ar": "براتيسلافا",
+    "en": "Bratislava"
+   },
+   "x": [
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    },
+    {
+     "ar": "كيشيناو",
+     "en": "Chișinău"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Slovakia",
+     "ev": [
+      "Bratislava",
+      "slovak",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-052",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة سلوفينيا إيه؟",
+    "en": "What is the capital of Slovenia?"
+   },
+   "a": {
+    "ar": "ليوبليانا",
+    "en": "Ljubljana"
+   },
+   "x": [
+    {
+     "ar": "تالين",
+     "en": "Tallinn"
+    },
+    {
+     "ar": "بودابست",
+     "en": "Budapest"
+    },
+    {
+     "ar": "فاليتا",
+     "en": "Valletta"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Slovenia",
+     "ev": [
+      "Ljubljana",
+      "slovenia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-053",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة إستونيا إيه؟",
+    "en": "What is the capital of Estonia?"
+   },
+   "a": {
+    "ar": "تالين",
+    "en": "Tallinn"
+   },
+   "x": [
+    {
+     "ar": "كيشيناو",
+     "en": "Chișinău"
+    },
+    {
+     "ar": "سراييفو",
+     "en": "Sarajevo"
+    },
+    {
+     "ar": "بودابست",
+     "en": "Budapest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Estonia",
+     "ev": [
+      "Tallinn",
+      "estonia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-054",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة لاتفيا إيه؟",
+    "en": "What is the capital of Latvia?"
+   },
+   "a": {
+    "ar": "ريجا",
+    "en": "Riga"
+   },
+   "x": [
+    {
+     "ar": "بودابست",
+     "en": "Budapest"
+    },
+    {
+     "ar": "فاليتا",
+     "en": "Valletta"
+    },
+    {
+     "ar": "بوخارست",
+     "en": "Bucharest"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Latvia",
+     "ev": [
+      "Riga",
+      "latvia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-055",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة ليتوانيا إيه؟",
+    "en": "What is the capital of Lithuania?"
+   },
+   "a": {
+    "ar": "فيلنيوس",
+    "en": "Vilnius"
+   },
+   "x": [
+    {
+     "ar": "ريكيافيك",
+     "en": "Reykjavík"
+    },
+    {
+     "ar": "سراييفو",
+     "en": "Sarajevo"
+    },
+    {
+     "ar": "كوبنهاجن",
+     "en": "Copenhagen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lithuania",
+     "ev": [
+      "Vilnius",
+      "lithuania",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-056",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة مولدوفا إيه؟",
+    "en": "What is the capital of Moldova?"
+   },
+   "a": {
+    "ar": "كيشيناو",
+    "en": "Chișinău"
+   },
+   "x": [
+    {
+     "ar": "بروكسل",
+     "en": "Brussels"
+    },
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "دبلن",
+     "en": "Dublin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moldova",
+     "ev": [
+      "Chișinău",
+      "moldova",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-057",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة بيلاروسيا إيه؟",
+    "en": "What is the capital of Belarus?"
+   },
+   "a": {
+    "ar": "مينسك",
+    "en": "Minsk"
+   },
+   "x": [
+    {
+     "ar": "أثينا",
+     "en": "Athens"
+    },
+    {
+     "ar": "سراييفو",
+     "en": "Sarajevo"
+    },
+    {
+     "ar": "دبلن",
+     "en": "Dublin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Belarus",
+     "ev": [
+      "Minsk",
+      "belarus",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-058",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة مقدونيا الشمالية إيه؟",
+    "en": "What is the capital of North Macedonia?"
+   },
+   "a": {
+    "ar": "سكوبيه",
+    "en": "Skopje"
+   },
+   "x": [
+    {
+     "ar": "بروكسل",
+     "en": "Brussels"
+    },
+    {
+     "ar": "برن",
+     "en": "Bern"
+    },
+    {
+     "ar": "كييف",
+     "en": "Kyiv"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "North Macedonia",
+     "ev": [
+      "Skopje",
+      "north",
+      "macedonia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-059",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة زيمبابوي إيه؟",
+    "en": "What is the capital of Zimbabwe?"
+   },
+   "a": {
+    "ar": "هراري",
+    "en": "Harare"
+   },
+   "x": [
+    {
+     "ar": "باماكو",
+     "en": "Bamako"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    },
+    {
+     "ar": "كيجالي",
+     "en": "Kigali"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zimbabwe",
+     "ev": [
+      "Harare",
+      "zimbabwe",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-060",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة زامبيا إيه؟",
+    "en": "What is the capital of Zambia?"
+   },
+   "a": {
+    "ar": "لوساكا",
+    "en": "Lusaka"
+   },
+   "x": [
+    {
+     "ar": "أبوجا",
+     "en": "Abuja"
+    },
+    {
+     "ar": "أكرا",
+     "en": "Accra"
+    },
+    {
+     "ar": "أديس أبابا",
+     "en": "Addis Ababa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zambia",
+     "ev": [
+      "Lusaka",
+      "zambia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-061",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة أنجولا إيه؟",
+    "en": "What is the capital of Angola?"
+   },
+   "a": {
+    "ar": "لواندا",
+    "en": "Luanda"
+   },
+   "x": [
+    {
+     "ar": "كينشاسا",
+     "en": "Kinshasa"
+    },
+    {
+     "ar": "نيروبي",
+     "en": "Nairobi"
+    },
+    {
+     "ar": "نجامينا",
+     "en": "N'Djamena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angola",
+     "ev": [
+      "Luanda",
+      "angola",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-062",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة مدغشقر إيه؟",
+    "en": "What is the capital of Madagascar?"
+   },
+   "a": {
+    "ar": "أنتاناناريفو",
+    "en": "Antananarivo"
+   },
+   "x": [
+    {
+     "ar": "ويندهوك",
+     "en": "Windhoek"
+    },
+    {
+     "ar": "ياوندي",
+     "en": "Yaoundé"
+    },
+    {
+     "ar": "كينشاسا",
+     "en": "Kinshasa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Madagascar",
+     "ev": [
+      "Antananarivo",
+      "madagascar",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-063",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة الكاميرون إيه؟",
+    "en": "What is the capital of Cameroon?"
+   },
+   "a": {
+    "ar": "ياوندي",
+    "en": "Yaoundé"
+   },
+   "x": [
+    {
+     "ar": "أبوجا",
+     "en": "Abuja"
+    },
+    {
+     "ar": "أكرا",
+     "en": "Accra"
+    },
+    {
+     "ar": "أديس أبابا",
+     "en": "Addis Ababa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cameroon",
+     "ev": [
+      "Yaoundé",
+      "cameroon",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-064",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة النيجر إيه؟",
+    "en": "What is the capital of Niger?"
+   },
+   "a": {
+    "ar": "نيامي",
+    "en": "Niamey"
+   },
+   "x": [
+    {
+     "ar": "ويندهوك",
+     "en": "Windhoek"
+    },
+    {
+     "ar": "كينشاسا",
+     "en": "Kinshasa"
+    },
+    {
+     "ar": "نجامينا",
+     "en": "N'Djamena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Niger",
+     "ev": [
+      "Niamey",
+      "niger",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-065",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة الكونغو الديمقراطية إيه؟",
+    "en": "What is the capital of DR Congo?"
+   },
+   "a": {
+    "ar": "كينشاسا",
+    "en": "Kinshasa"
+   },
+   "x": [
+    {
+     "ar": "ياوندي",
+     "en": "Yaoundé"
+    },
+    {
+     "ar": "ويندهوك",
+     "en": "Windhoek"
+    },
+    {
+     "ar": "كمبالا",
+     "en": "Kampala"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Democratic Republic of the Congo",
+     "ev": [
+      "Kinshasa",
+      "congo",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-066",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة الإكوادور إيه؟",
+    "en": "What is the capital of Ecuador?"
+   },
+   "a": {
+    "ar": "كيتو",
+    "en": "Quito"
+   },
+   "x": [
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    },
+    {
+     "ar": "بوجوتا",
+     "en": "Bogotá"
+    },
+    {
+     "ar": "هافانا",
+     "en": "Havana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ecuador",
+     "ev": [
+      "Quito",
+      "ecuador",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-067",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة باراجواي إيه؟",
+    "en": "What is the capital of Paraguay?"
+   },
+   "a": {
+    "ar": "أسونسيون",
+    "en": "Asunción"
+   },
+   "x": [
+    {
+     "ar": "سان خوسيه",
+     "en": "San José"
+    },
+    {
+     "ar": "بوجوتا",
+     "en": "Bogotá"
+    },
+    {
+     "ar": "كينجستون",
+     "en": "Kingston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paraguay",
+     "ev": [
+      "Asunción",
+      "paraguayan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-068",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة كوستاريكا إيه؟",
+    "en": "What is the capital of Costa Rica?"
+   },
+   "a": {
+    "ar": "سان خوسيه",
+    "en": "San José"
+   },
+   "x": [
+    {
+     "ar": "كاراكاس",
+     "en": "Caracas"
+    },
+    {
+     "ar": "ماناجوا",
+     "en": "Managua"
+    },
+    {
+     "ar": "سانتياجو",
+     "en": "Santiago"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Costa Rica",
+     "ev": [
+      "San José",
+      "costa",
+      "rica",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-069",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة منغوليا إيه؟",
+    "en": "What is the capital of Mongolia?"
+   },
+   "a": {
+    "ar": "أولان باتور",
+    "en": "Ulaanbaatar"
+   },
+   "x": [
+    {
+     "ar": "باكو",
+     "en": "Baku"
+    },
+    {
+     "ar": "ماليه",
+     "en": "Malé"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mongolia",
+     "ev": [
+      "Ulaanbaatar",
+      "mongolian",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-070",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة كمبوديا إيه؟",
+    "en": "What is the capital of Cambodia?"
+   },
+   "a": {
+    "ar": "بنوم بنه",
+    "en": "Phnom Penh"
+   },
+   "x": [
+    {
+     "ar": "باكو",
+     "en": "Baku"
+    },
+    {
+     "ar": "ماليه",
+     "en": "Malé"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cambodia",
+     "ev": [
+      "Phnom Penh",
+      "cambodia",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-071",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة لاوس إيه؟",
+    "en": "What is the capital of Laos?"
+   },
+   "a": {
+    "ar": "فيينتيان",
+    "en": "Vientiane"
+   },
+   "x": [
+    {
+     "ar": "كاتماندو",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "أستانا",
+     "en": "Astana"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Laos",
+     "ev": [
+      "Vientiane",
+      "laos",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-072",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة قيرغيزستان إيه؟",
+    "en": "What is the capital of Kyrgyzstan?"
+   },
+   "a": {
+    "ar": "بيشكيك",
+    "en": "Bishkek"
+   },
+   "x": [
+    {
+     "ar": "يريفان",
+     "en": "Yerevan"
+    },
+    {
+     "ar": "دوشانبه",
+     "en": "Dushanbe"
+    },
+    {
+     "ar": "باكو",
+     "en": "Baku"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kyrgyzstan",
+     "ev": [
+      "Bishkek",
+      "kyrgyzstan",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-073",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "capital",
+   "q": {
+    "ar": "عاصمة فيجي إيه؟",
+    "en": "What is the capital of Fiji?"
+   },
+   "a": {
+    "ar": "سوفا",
+    "en": "Suva"
+   },
+   "x": [
+    {
+     "ar": "ولينجتون",
+     "en": "Wellington"
+    },
+    {
+     "ar": "بورت مورسبي",
+     "en": "Port Moresby"
+    },
+    {
+     "ar": "بلجراد",
+     "en": "Belgrade"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fiji",
+     "ev": [
+      "Suva",
+      "fijian",
+      "capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-074",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "نيكاراجوا",
+    "en": "Nicaragua"
+   },
+   "x": [
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    },
+    {
+     "ar": "كينيا",
+     "en": "Kenya"
+    },
+    {
+     "ar": "مالي",
+     "en": "Mali"
+    }
+   ],
+   "why": {
+    "ar": "نيكاراجوا في أمريكا الوسطى والكاريبي، والباقي في أفريقيا.",
+    "en": "Nicaragua is in Central America or the Caribbean; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nicaragua",
+     "ev": [
+      "Nicaragua",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zambia",
+     "ev": [
+      "Zambia",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kenya",
+     "ev": [
+      "Kenya",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mali",
+     "ev": [
+      "Mali",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-075",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "البرتغال",
+    "en": "Portugal"
+   },
+   "x": [
+    {
+     "ar": "أنجولا",
+     "en": "Angola"
+    },
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "ناميبيا",
+     "en": "Namibia"
+    }
+   ],
+   "why": {
+    "ar": "البرتغال في أوروبا، والباقي في أفريقيا.",
+    "en": "Portugal is in Europe; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Portugal",
+     "ev": [
+      "Portugal",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Angola",
+     "ev": [
+      "Angola",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ghana",
+     "ev": [
+      "Ghana",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Namibia",
+     "ev": [
+      "Namibia",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-076",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "الدنمارك",
+    "en": "Denmark"
+   },
+   "x": [
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    },
+    {
+     "ar": "رواندا",
+     "en": "Rwanda"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    }
+   ],
+   "why": {
+    "ar": "الدنمارك في أوروبا، والباقي في أفريقيا.",
+    "en": "Denmark is in Europe; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Denmark",
+     "ev": [
+      "Denmark",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Senegal",
+     "ev": [
+      "Senegal",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rwanda",
+     "ev": [
+      "Rwanda",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Madagascar",
+     "ev": [
+      "Madagascar",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-077",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "تونجا",
+    "en": "Tonga"
+   },
+   "x": [
+    {
+     "ar": "رواندا",
+     "en": "Rwanda"
+    },
+    {
+     "ar": "ناميبيا",
+     "en": "Namibia"
+    },
+    {
+     "ar": "كينيا",
+     "en": "Kenya"
+    }
+   ],
+   "why": {
+    "ar": "تونجا في أوقيانوسيا، والباقي في أفريقيا.",
+    "en": "Tonga is in Oceania; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tonga",
+     "ev": [
+      "Tonga",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rwanda",
+     "ev": [
+      "Rwanda",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Namibia",
+     "ev": [
+      "Namibia",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kenya",
+     "ev": [
+      "Kenya",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-078",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "كوستاريكا",
+    "en": "Costa Rica"
+   },
+   "x": [
+    {
+     "ar": "غانا",
+     "en": "Ghana"
+    },
+    {
+     "ar": "مالي",
+     "en": "Mali"
+    },
+    {
+     "ar": "زامبيا",
+     "en": "Zambia"
+    }
+   ],
+   "why": {
+    "ar": "كوستاريكا في أمريكا الوسطى والكاريبي، والباقي في أفريقيا.",
+    "en": "Costa Rica is in Central America or the Caribbean; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Costa Rica",
+     "ev": [
+      "Costa Rica",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ghana",
+     "ev": [
+      "Ghana",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mali",
+     "ev": [
+      "Mali",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zambia",
+     "ev": [
+      "Zambia",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-079",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أفريقيا؟",
+    "en": "Which of these countries is not in Africa?"
+   },
+   "a": {
+    "ar": "الإكوادور",
+    "en": "Ecuador"
+   },
+   "x": [
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "أنجولا",
+     "en": "Angola"
+    },
+    {
+     "ar": "السنغال",
+     "en": "Senegal"
+    }
+   ],
+   "why": {
+    "ar": "الإكوادور في أمريكا الجنوبية، والباقي في أفريقيا.",
+    "en": "Ecuador is in South America; each of the others is in Africa."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ecuador",
+     "ev": [
+      "Ecuador",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Madagascar",
+     "ev": [
+      "Madagascar",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Angola",
+     "ev": [
+      "Angola",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Senegal",
+     "ev": [
+      "Senegal",
+      "Africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-080",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "أنجولا",
+    "en": "Angola"
+   },
+   "x": [
+    {
+     "ar": "الفلبين",
+     "en": "The Philippines"
+    },
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    }
+   ],
+   "why": {
+    "ar": "أنجولا في أفريقيا، والباقي في آسيا.",
+    "en": "Angola is in Africa; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angola",
+     "ev": [
+      "Angola",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Philippines",
+     "ev": [
+      "Philippines",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mongolia",
+     "ev": [
+      "Mongolia",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cambodia",
+     "ev": [
+      "Cambodia",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-081",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "مالي",
+    "en": "Mali"
+   },
+   "x": [
+    {
+     "ar": "بوتان",
+     "en": "Bhutan"
+    },
+    {
+     "ar": "نيبال",
+     "en": "Nepal"
+    },
+    {
+     "ar": "سريلانكا",
+     "en": "Sri Lanka"
+    }
+   ],
+   "why": {
+    "ar": "مالي في أفريقيا، والباقي في آسيا.",
+    "en": "Mali is in Africa; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mali",
+     "ev": [
+      "Mali",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bhutan",
+     "ev": [
+      "Bhutan",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nepal",
+     "ev": [
+      "Nepal",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sri Lanka",
+     "ev": [
+      "Sri Lanka",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-082",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "جزر سليمان",
+    "en": "The Solomon Islands"
+   },
+   "x": [
+    {
+     "ar": "لاوس",
+     "en": "Laos"
+    },
+    {
+     "ar": "المالديف",
+     "en": "The Maldives"
+    },
+    {
+     "ar": "أوزبكستان",
+     "en": "Uzbekistan"
+    }
+   ],
+   "why": {
+    "ar": "جزر سليمان في أوقيانوسيا، والباقي في آسيا.",
+    "en": "The Solomon Islands is in Oceania; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Solomon Islands",
+     "ev": [
+      "Solomon Islands",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Laos",
+     "ev": [
+      "Laos",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maldives",
+     "ev": [
+      "Maldives",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uzbekistan",
+     "ev": [
+      "Uzbekistan",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-083",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "بلغاريا",
+    "en": "Bulgaria"
+   },
+   "x": [
+    {
+     "ar": "أوزبكستان",
+     "en": "Uzbekistan"
+    },
+    {
+     "ar": "منغوليا",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "المالديف",
+     "en": "The Maldives"
+    }
+   ],
+   "why": {
+    "ar": "بلغاريا في أوروبا، والباقي في آسيا.",
+    "en": "Bulgaria is in Europe; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bulgaria",
+     "ev": [
+      "Bulgaria",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uzbekistan",
+     "ev": [
+      "Uzbekistan",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mongolia",
+     "ev": [
+      "Mongolia",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Maldives",
+     "ev": [
+      "Maldives",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-084",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "هندوراس",
+    "en": "Honduras"
+   },
+   "x": [
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    },
+    {
+     "ar": "بوتان",
+     "en": "Bhutan"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "The Philippines"
+    }
+   ],
+   "why": {
+    "ar": "هندوراس في أمريكا الوسطى والكاريبي، والباقي في آسيا.",
+    "en": "Honduras is in Central America or the Caribbean; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Honduras",
+     "ev": [
+      "Honduras",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cambodia",
+     "ev": [
+      "Cambodia",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bhutan",
+     "ev": [
+      "Bhutan",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Philippines",
+     "ev": [
+      "Philippines",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-085",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في آسيا؟",
+    "en": "Which of these countries is not in Asia?"
+   },
+   "a": {
+    "ar": "زامبيا",
+    "en": "Zambia"
+   },
+   "x": [
+    {
+     "ar": "نيبال",
+     "en": "Nepal"
+    },
+    {
+     "ar": "لاوس",
+     "en": "Laos"
+    },
+    {
+     "ar": "سريلانكا",
+     "en": "Sri Lanka"
+    }
+   ],
+   "why": {
+    "ar": "زامبيا في أفريقيا، والباقي في آسيا.",
+    "en": "Zambia is in Africa; each of the others is in Asia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zambia",
+     "ev": [
+      "Zambia",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nepal",
+     "ev": [
+      "Nepal",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Laos",
+     "ev": [
+      "Laos",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sri Lanka",
+     "ev": [
+      "Sri Lanka",
+      "Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-086",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "لاوس",
+    "en": "Laos"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "why": {
+    "ar": "لاوس في آسيا، والباقي في أوروبا.",
+    "en": "Laos is in Asia; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Laos",
+     "ev": [
+      "Laos",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Belgium",
+     "ev": [
+      "Belgium",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Albania",
+     "ev": [
+      "Albania",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hungary",
+     "ev": [
+      "Hungary",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-087",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "كوبا",
+    "en": "Cuba"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    }
+   ],
+   "why": {
+    "ar": "كوبا في أمريكا الوسطى والكاريبي، والباقي في أوروبا.",
+    "en": "Cuba is in Central America or the Caribbean; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cuba",
+     "ev": [
+      "Cuba",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Portugal",
+     "ev": [
+      "Portugal",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Denmark",
+     "ev": [
+      "Denmark",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iceland",
+     "ev": [
+      "Iceland",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-088",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "بوتان",
+    "en": "Bhutan"
+   },
+   "x": [
+    {
+     "ar": "إستونيا",
+     "en": "Estonia"
+    },
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "why": {
+    "ar": "بوتان في آسيا، والباقي في أوروبا.",
+    "en": "Bhutan is in Asia; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bhutan",
+     "ev": [
+      "Bhutan",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Estonia",
+     "ev": [
+      "Estonia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Slovenia",
+     "ev": [
+      "Slovenia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bulgaria",
+     "ev": [
+      "Bulgaria",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-089",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "سورينام",
+    "en": "Suriname"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    }
+   ],
+   "why": {
+    "ar": "سورينام في أمريكا الجنوبية، والباقي في أوروبا.",
+    "en": "Suriname is in South America; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suriname",
+     "ev": [
+      "Suriname",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Denmark",
+     "ev": [
+      "Denmark",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bulgaria",
+     "ev": [
+      "Bulgaria",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hungary",
+     "ev": [
+      "Hungary",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-090",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "نيوزيلندا",
+    "en": "New Zealand"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "سلوفينيا",
+     "en": "Slovenia"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "why": {
+    "ar": "نيوزيلندا في أوقيانوسيا، والباقي في أوروبا.",
+    "en": "New Zealand is in Oceania; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New Zealand",
+     "ev": [
+      "New Zealand",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Portugal",
+     "ev": [
+      "Portugal",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Slovenia",
+     "ev": [
+      "Slovenia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Belgium",
+     "ev": [
+      "Belgium",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-091",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوروبا؟",
+    "en": "Which of these countries is not in Europe?"
+   },
+   "a": {
+    "ar": "سريلانكا",
+    "en": "Sri Lanka"
+   },
+   "x": [
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "إستونيا",
+     "en": "Estonia"
+    },
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    }
+   ],
+   "why": {
+    "ar": "سريلانكا في آسيا، والباقي في أوروبا.",
+    "en": "Sri Lanka is in Asia; each of the others is in Europe."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sri Lanka",
+     "ev": [
+      "Sri Lanka",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iceland",
+     "ev": [
+      "Iceland",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Estonia",
+     "ev": [
+      "Estonia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Albania",
+     "ev": [
+      "Albania",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-092",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الجنوبية؟",
+    "en": "Which of these countries is not in South America?"
+   },
+   "a": {
+    "ar": "ألبانيا",
+    "en": "Albania"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "الإكوادور",
+     "en": "Ecuador"
+    },
+    {
+     "ar": "بوليفيا",
+     "en": "Bolivia"
+    }
+   ],
+   "why": {
+    "ar": "ألبانيا في أوروبا، والباقي في أمريكا الجنوبية.",
+    "en": "Albania is in Europe; each of the others is in South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Albania",
+     "ev": [
+      "Albania",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uruguay",
+     "ev": [
+      "Uruguay",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ecuador",
+     "ev": [
+      "Ecuador",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bolivia",
+     "ev": [
+      "Bolivia",
+      "South America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-093",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الجنوبية؟",
+    "en": "Which of these countries is not in South America?"
+   },
+   "a": {
+    "ar": "نيبال",
+    "en": "Nepal"
+   },
+   "x": [
+    {
+     "ar": "سورينام",
+     "en": "Suriname"
+    },
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "باراجواي",
+     "en": "Paraguay"
+    }
+   ],
+   "why": {
+    "ar": "نيبال في آسيا، والباقي في أمريكا الجنوبية.",
+    "en": "Nepal is in Asia; each of the others is in South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nepal",
+     "ev": [
+      "Nepal",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suriname",
+     "ev": [
+      "Suriname",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peru",
+     "ev": [
+      "Peru",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paraguay",
+     "ev": [
+      "Paraguay",
+      "South America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-094",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الجنوبية؟",
+    "en": "Which of these countries is not in South America?"
+   },
+   "a": {
+    "ar": "كمبوديا",
+    "en": "Cambodia"
+   },
+   "x": [
+    {
+     "ar": "بوليفيا",
+     "en": "Bolivia"
+    },
+    {
+     "ar": "باراجواي",
+     "en": "Paraguay"
+    },
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    }
+   ],
+   "why": {
+    "ar": "كمبوديا في آسيا، والباقي في أمريكا الجنوبية.",
+    "en": "Cambodia is in Asia; each of the others is in South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cambodia",
+     "ev": [
+      "Cambodia",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bolivia",
+     "ev": [
+      "Bolivia",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paraguay",
+     "ev": [
+      "Paraguay",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uruguay",
+     "ev": [
+      "Uruguay",
+      "South America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-095",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الجنوبية؟",
+    "en": "Which of these countries is not in South America?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "سورينام",
+     "en": "Suriname"
+    },
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "الإكوادور",
+     "en": "Ecuador"
+    }
+   ],
+   "why": {
+    "ar": "بلجيكا في أوروبا، والباقي في أمريكا الجنوبية.",
+    "en": "Belgium is in Europe; each of the others is in South America."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Belgium",
+     "ev": [
+      "Belgium",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Suriname",
+     "ev": [
+      "Suriname",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Peru",
+     "ev": [
+      "Peru",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ecuador",
+     "ev": [
+      "Ecuador",
+      "South America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-096",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الوسطى والكاريبي؟",
+    "en": "Which of these countries is not in Central America or the Caribbean?"
+   },
+   "a": {
+    "ar": "المالديف",
+    "en": "The Maldives"
+   },
+   "x": [
+    {
+     "ar": "كوستاريكا",
+     "en": "Costa Rica"
+    },
+    {
+     "ar": "هايتي",
+     "en": "Haiti"
+    },
+    {
+     "ar": "هندوراس",
+     "en": "Honduras"
+    }
+   ],
+   "why": {
+    "ar": "المالديف في آسيا، والباقي في أمريكا الوسطى والكاريبي.",
+    "en": "The Maldives is in Asia; each of the others is in Central America or the Caribbean."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maldives",
+     "ev": [
+      "Maldives",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Costa Rica",
+     "ev": [
+      "Costa Rica",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Haiti",
+     "ev": [
+      "Haiti",
+      "Caribbean"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Honduras",
+     "ev": [
+      "Honduras",
+      "Central America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-097",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الوسطى والكاريبي؟",
+    "en": "Which of these countries is not in Central America or the Caribbean?"
+   },
+   "a": {
+    "ar": "سلوفينيا",
+    "en": "Slovenia"
+   },
+   "x": [
+    {
+     "ar": "كوبا",
+     "en": "Cuba"
+    },
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "نيكاراجوا",
+     "en": "Nicaragua"
+    }
+   ],
+   "why": {
+    "ar": "سلوفينيا في أوروبا، والباقي في أمريكا الوسطى والكاريبي.",
+    "en": "Slovenia is in Europe; each of the others is in Central America or the Caribbean."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Slovenia",
+     "ev": [
+      "Slovenia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cuba",
+     "ev": [
+      "Cuba",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jamaica",
+     "ev": [
+      "Jamaica",
+      "Caribbean"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nicaragua",
+     "ev": [
+      "Nicaragua",
+      "Central America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-098",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الوسطى والكاريبي؟",
+    "en": "Which of these countries is not in Central America or the Caribbean?"
+   },
+   "a": {
+    "ar": "منغوليا",
+    "en": "Mongolia"
+   },
+   "x": [
+    {
+     "ar": "هندوراس",
+     "en": "Honduras"
+    },
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "نيكاراجوا",
+     "en": "Nicaragua"
+    }
+   ],
+   "why": {
+    "ar": "منغوليا في آسيا، والباقي في أمريكا الوسطى والكاريبي.",
+    "en": "Mongolia is in Asia; each of the others is in Central America or the Caribbean."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mongolia",
+     "ev": [
+      "Mongolia",
+      "Asia"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Honduras",
+     "ev": [
+      "Honduras",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jamaica",
+     "ev": [
+      "Jamaica",
+      "Caribbean"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nicaragua",
+     "ev": [
+      "Nicaragua",
+      "Central America"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-099",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أمريكا الوسطى والكاريبي؟",
+    "en": "Which of these countries is not in Central America or the Caribbean?"
+   },
+   "a": {
+    "ar": "باراجواي",
+    "en": "Paraguay"
+   },
+   "x": [
+    {
+     "ar": "كوبا",
+     "en": "Cuba"
+    },
+    {
+     "ar": "كوستاريكا",
+     "en": "Costa Rica"
+    },
+    {
+     "ar": "هايتي",
+     "en": "Haiti"
+    }
+   ],
+   "why": {
+    "ar": "باراجواي في أمريكا الجنوبية، والباقي في أمريكا الوسطى والكاريبي.",
+    "en": "Paraguay is in South America; each of the others is in Central America or the Caribbean."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paraguay",
+     "ev": [
+      "Paraguay",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cuba",
+     "ev": [
+      "Cuba",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Costa Rica",
+     "ev": [
+      "Costa Rica",
+      "Central America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Haiti",
+     "ev": [
+      "Haiti",
+      "Caribbean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-100",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوقيانوسيا؟",
+    "en": "Which of these countries is not in Oceania?"
+   },
+   "a": {
+    "ar": "أوروجواي",
+    "en": "Uruguay"
+   },
+   "x": [
+    {
+     "ar": "جزر سليمان",
+     "en": "The Solomon Islands"
+    },
+    {
+     "ar": "تونجا",
+     "en": "Tonga"
+    },
+    {
+     "ar": "ساموا",
+     "en": "Samoa"
+    }
+   ],
+   "why": {
+    "ar": "أوروجواي في أمريكا الجنوبية، والباقي في أوقيانوسيا.",
+    "en": "Uruguay is in South America; each of the others is in Oceania."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uruguay",
+     "ev": [
+      "Uruguay",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Solomon Islands",
+     "ev": [
+      "Solomon Islands",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tonga",
+     "ev": [
+      "Tonga",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Samoa",
+     "ev": [
+      "Samoa",
+      "Oceania"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-101",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوقيانوسيا؟",
+    "en": "Which of these countries is not in Oceania?"
+   },
+   "a": {
+    "ar": "السنغال",
+    "en": "Senegal"
+   },
+   "x": [
+    {
+     "ar": "فانواتو",
+     "en": "Vanuatu"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "فيجي",
+     "en": "Fiji"
+    }
+   ],
+   "why": {
+    "ar": "السنغال في أفريقيا، والباقي في أوقيانوسيا.",
+    "en": "Senegal is in Africa; each of the others is in Oceania."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Senegal",
+     "ev": [
+      "Senegal",
+      "Africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vanuatu",
+     "ev": [
+      "Vanuatu",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Zealand",
+     "ev": [
+      "New Zealand",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fiji",
+     "ev": [
+      "Fiji",
+      "Oceania"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-102",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوقيانوسيا؟",
+    "en": "Which of these countries is not in Oceania?"
+   },
+   "a": {
+    "ar": "إستونيا",
+    "en": "Estonia"
+   },
+   "x": [
+    {
+     "ar": "فانواتو",
+     "en": "Vanuatu"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "تونجا",
+     "en": "Tonga"
+    }
+   ],
+   "why": {
+    "ar": "إستونيا في أوروبا، والباقي في أوقيانوسيا.",
+    "en": "Estonia is in Europe; each of the others is in Oceania."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Estonia",
+     "ev": [
+      "Estonia",
+      "Europe"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Vanuatu",
+     "ev": [
+      "Vanuatu",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "New Zealand",
+     "ev": [
+      "New Zealand",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tonga",
+     "ev": [
+      "Tonga",
+      "Oceania"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-103",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-continent",
+   "q": {
+    "ar": "أنهي بلد من دول مش في أوقيانوسيا؟",
+    "en": "Which of these countries is not in Oceania?"
+   },
+   "a": {
+    "ar": "بوليفيا",
+    "en": "Bolivia"
+   },
+   "x": [
+    {
+     "ar": "ساموا",
+     "en": "Samoa"
+    },
+    {
+     "ar": "فيجي",
+     "en": "Fiji"
+    },
+    {
+     "ar": "جزر سليمان",
+     "en": "The Solomon Islands"
+    }
+   ],
+   "why": {
+    "ar": "بوليفيا في أمريكا الجنوبية، والباقي في أوقيانوسيا.",
+    "en": "Bolivia is in South America; each of the others is in Oceania."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bolivia",
+     "ev": [
+      "Bolivia",
+      "South America"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Samoa",
+     "ev": [
+      "Samoa",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fiji",
+     "ev": [
+      "Fiji",
+      "Oceania"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Solomon Islands",
+     "ev": [
+      "Solomon Islands",
+      "Oceania"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-104",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إيطاليا؟",
+    "en": "Which of these cities is not in Italy?"
+   },
+   "a": {
+    "ar": "دنفر",
+    "en": "Denver"
+   },
+   "x": [
+    {
+     "ar": "فيرونا",
+     "en": "Verona"
+    },
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    }
+   ],
+   "why": {
+    "ar": "دنفر في أمريكا، والباقي في إيطاليا.",
+    "en": "Denver is in the United States; each of the others is in Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Denver",
+     "ev": [
+      "Denver",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Verona",
+     "ev": [
+      "Verona",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Milan",
+     "ev": [
+      "Milan",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Florence",
+     "ev": [
+      "Florence",
+      "Italy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-105",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إيطاليا؟",
+    "en": "Which of these cities is not in Italy?"
+   },
+   "a": {
+    "ar": "كلكتا",
+    "en": "Kolkata"
+   },
+   "x": [
+    {
+     "ar": "نابولي",
+     "en": "Naples"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    },
+    {
+     "ar": "بولونيا",
+     "en": "Bologna"
+    }
+   ],
+   "why": {
+    "ar": "كلكتا في الهند، والباقي في إيطاليا.",
+    "en": "Kolkata is in India; each of the others is in Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kolkata",
+     "ev": [
+      "Kolkata",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naples",
+     "ev": [
+      "Naples",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turin",
+     "ev": [
+      "Turin",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bologna",
+     "ev": [
+      "Bologna",
+      "Italy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-106",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إيطاليا؟",
+    "en": "Which of these cities is not in Italy?"
+   },
+   "a": {
+    "ar": "ريسيفي",
+    "en": "Recife"
+   },
+   "x": [
+    {
+     "ar": "فيرونا",
+     "en": "Verona"
+    },
+    {
+     "ar": "تورينو",
+     "en": "Turin"
+    },
+    {
+     "ar": "بولونيا",
+     "en": "Bologna"
+    }
+   ],
+   "why": {
+    "ar": "ريسيفي في البرازيل، والباقي في إيطاليا.",
+    "en": "Recife is in Brazil; each of the others is in Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Recife",
+     "ev": [
+      "Recife",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Verona",
+     "ev": [
+      "Verona",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turin",
+     "ev": [
+      "Turin",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bologna",
+     "ev": [
+      "Bologna",
+      "Italy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-107",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إيطاليا؟",
+    "en": "Which of these cities is not in Italy?"
+   },
+   "a": {
+    "ar": "سلفادور",
+    "en": "Salvador, Bahia"
+   },
+   "x": [
+    {
+     "ar": "نابولي",
+     "en": "Naples"
+    },
+    {
+     "ar": "ميلانو",
+     "en": "Milan"
+    },
+    {
+     "ar": "فلورنسا",
+     "en": "Florence"
+    }
+   ],
+   "why": {
+    "ar": "سلفادور في البرازيل، والباقي في إيطاليا.",
+    "en": "Salvador, Bahia is in Brazil; each of the others is in Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Salvador, Bahia",
+     "ev": [
+      "Salvador, Bahia",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naples",
+     "ev": [
+      "Naples",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Milan",
+     "ev": [
+      "Milan",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Florence",
+     "ev": [
+      "Florence",
+      "Italy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-108",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إسبانيا؟",
+    "en": "Which of these cities is not in Spain?"
+   },
+   "a": {
+    "ar": "نابولي",
+    "en": "Naples"
+   },
+   "x": [
+    {
+     "ar": "غرناطة",
+     "en": "Granada"
+    },
+    {
+     "ar": "إشبيلية",
+     "en": "Seville"
+    },
+    {
+     "ar": "بلباو",
+     "en": "Bilbao"
+    }
+   ],
+   "why": {
+    "ar": "نابولي في إيطاليا، والباقي في إسبانيا.",
+    "en": "Naples is in Italy; each of the others is in Spain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Naples",
+     "ev": [
+      "Naples",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Granada",
+     "ev": [
+      "Granada",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seville",
+     "ev": [
+      "Seville",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bilbao",
+     "ev": [
+      "Bilbao",
+      "Spain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-109",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إسبانيا؟",
+    "en": "Which of these cities is not in Spain?"
+   },
+   "a": {
+    "ar": "ميلانو",
+    "en": "Milan"
+   },
+   "x": [
+    {
+     "ar": "ملقة",
+     "en": "Málaga"
+    },
+    {
+     "ar": "سرقسطة",
+     "en": "Zaragoza"
+    },
+    {
+     "ar": "فالنسيا",
+     "en": "Valencia"
+    }
+   ],
+   "why": {
+    "ar": "ميلانو في إيطاليا، والباقي في إسبانيا.",
+    "en": "Milan is in Italy; each of the others is in Spain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Milan",
+     "ev": [
+      "Milan",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Málaga",
+     "ev": [
+      "Málaga",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zaragoza",
+     "ev": [
+      "Zaragoza",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Valencia",
+     "ev": [
+      "Valencia",
+      "Spain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-110",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إسبانيا؟",
+    "en": "Which of these cities is not in Spain?"
+   },
+   "a": {
+    "ar": "بنجالور",
+    "en": "Bengaluru"
+   },
+   "x": [
+    {
+     "ar": "ملقة",
+     "en": "Málaga"
+    },
+    {
+     "ar": "سرقسطة",
+     "en": "Zaragoza"
+    },
+    {
+     "ar": "إشبيلية",
+     "en": "Seville"
+    }
+   ],
+   "why": {
+    "ar": "بنجالور في الهند، والباقي في إسبانيا.",
+    "en": "Bengaluru is in India; each of the others is in Spain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bengaluru",
+     "ev": [
+      "Bengaluru",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Málaga",
+     "ev": [
+      "Málaga",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Zaragoza",
+     "ev": [
+      "Zaragoza",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seville",
+     "ev": [
+      "Seville",
+      "Spain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-111",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في إسبانيا؟",
+    "en": "Which of these cities is not in Spain?"
+   },
+   "a": {
+    "ar": "ناجويا",
+    "en": "Nagoya"
+   },
+   "x": [
+    {
+     "ar": "فالنسيا",
+     "en": "Valencia"
+    },
+    {
+     "ar": "غرناطة",
+     "en": "Granada"
+    },
+    {
+     "ar": "بلباو",
+     "en": "Bilbao"
+    }
+   ],
+   "why": {
+    "ar": "ناجويا في اليابان، والباقي في إسبانيا.",
+    "en": "Nagoya is in Japan; each of the others is in Spain."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nagoya",
+     "ev": [
+      "Nagoya",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Valencia",
+     "ev": [
+      "Valencia",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Granada",
+     "ev": [
+      "Granada",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bilbao",
+     "ev": [
+      "Bilbao",
+      "Spain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-112",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في ألمانيا؟",
+    "en": "Which of these cities is not in Germany?"
+   },
+   "a": {
+    "ar": "أوساكا",
+    "en": "Osaka"
+   },
+   "x": [
+    {
+     "ar": "شتوتجارت",
+     "en": "Stuttgart"
+    },
+    {
+     "ar": "هامبورج",
+     "en": "Hamburg"
+    },
+    {
+     "ar": "فرانكفورت",
+     "en": "Frankfurt"
+    }
+   ],
+   "why": {
+    "ar": "أوساكا في اليابان، والباقي في ألمانيا.",
+    "en": "Osaka is in Japan; each of the others is in Germany."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Osaka",
+     "ev": [
+      "Osaka",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stuttgart",
+     "ev": [
+      "Stuttgart",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hamburg",
+     "ev": [
+      "Hamburg",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frankfurt",
+     "ev": [
+      "Frankfurt",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-113",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في ألمانيا؟",
+    "en": "Which of these cities is not in Germany?"
+   },
+   "a": {
+    "ar": "سياتل",
+    "en": "Seattle"
+   },
+   "x": [
+    {
+     "ar": "لايبزيج",
+     "en": "Leipzig"
+    },
+    {
+     "ar": "كولونيا",
+     "en": "Cologne"
+    },
+    {
+     "ar": "دورتموند",
+     "en": "Dortmund"
+    }
+   ],
+   "why": {
+    "ar": "سياتل في أمريكا، والباقي في ألمانيا.",
+    "en": "Seattle is in the United States; each of the others is in Germany."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seattle",
+     "ev": [
+      "Seattle",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leipzig",
+     "ev": [
+      "Leipzig",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cologne",
+     "ev": [
+      "Cologne",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dortmund",
+     "ev": [
+      "Dortmund",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-114",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في ألمانيا؟",
+    "en": "Which of these cities is not in Germany?"
+   },
+   "a": {
+    "ar": "دالاس",
+    "en": "Dallas"
+   },
+   "x": [
+    {
+     "ar": "دورتموند",
+     "en": "Dortmund"
+    },
+    {
+     "ar": "كولونيا",
+     "en": "Cologne"
+    },
+    {
+     "ar": "شتوتجارت",
+     "en": "Stuttgart"
+    }
+   ],
+   "why": {
+    "ar": "دالاس في أمريكا، والباقي في ألمانيا.",
+    "en": "Dallas is in the United States; each of the others is in Germany."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dallas",
+     "ev": [
+      "Dallas",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dortmund",
+     "ev": [
+      "Dortmund",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cologne",
+     "ev": [
+      "Cologne",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Stuttgart",
+     "ev": [
+      "Stuttgart",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-115",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في ألمانيا؟",
+    "en": "Which of these cities is not in Germany?"
+   },
+   "a": {
+    "ar": "فلورنسا",
+    "en": "Florence"
+   },
+   "x": [
+    {
+     "ar": "لايبزيج",
+     "en": "Leipzig"
+    },
+    {
+     "ar": "هامبورج",
+     "en": "Hamburg"
+    },
+    {
+     "ar": "فرانكفورت",
+     "en": "Frankfurt"
+    }
+   ],
+   "why": {
+    "ar": "فلورنسا في إيطاليا، والباقي في ألمانيا.",
+    "en": "Florence is in Italy; each of the others is in Germany."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Florence",
+     "ev": [
+      "Florence",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Leipzig",
+     "ev": [
+      "Leipzig",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hamburg",
+     "ev": [
+      "Hamburg",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Frankfurt",
+     "ev": [
+      "Frankfurt",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-116",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في فرنسا؟",
+    "en": "Which of these cities is not in France?"
+   },
+   "a": {
+    "ar": "هامبورج",
+    "en": "Hamburg"
+   },
+   "x": [
+    {
+     "ar": "نيس",
+     "en": "Nice"
+    },
+    {
+     "ar": "تولوز",
+     "en": "Toulouse"
+    },
+    {
+     "ar": "مارسيليا",
+     "en": "Marseille"
+    }
+   ],
+   "why": {
+    "ar": "هامبورج في ألمانيا، والباقي في فرنسا.",
+    "en": "Hamburg is in Germany; each of the others is in France."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hamburg",
+     "ev": [
+      "Hamburg",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nice",
+     "ev": [
+      "Nice",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Toulouse",
+     "ev": [
+      "Toulouse",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marseille",
+     "ev": [
+      "Marseille",
+      "France"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-117",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في فرنسا؟",
+    "en": "Which of these cities is not in France?"
+   },
+   "a": {
+    "ar": "شيكاجو",
+    "en": "Chicago"
+   },
+   "x": [
+    {
+     "ar": "ستراسبورج",
+     "en": "Strasbourg"
+    },
+    {
+     "ar": "ليون",
+     "en": "Lyon"
+    },
+    {
+     "ar": "بوردو",
+     "en": "Bordeaux"
+    }
+   ],
+   "why": {
+    "ar": "شيكاجو في أمريكا، والباقي في فرنسا.",
+    "en": "Chicago is in the United States; each of the others is in France."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chicago",
+     "ev": [
+      "Chicago",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Strasbourg",
+     "ev": [
+      "Strasbourg",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lyon",
+     "ev": [
+      "Lyon",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bordeaux",
+     "ev": [
+      "Bordeaux",
+      "France"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-118",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في فرنسا؟",
+    "en": "Which of these cities is not in France?"
+   },
+   "a": {
+    "ar": "دورتموند",
+    "en": "Dortmund"
+   },
+   "x": [
+    {
+     "ar": "تولوز",
+     "en": "Toulouse"
+    },
+    {
+     "ar": "مارسيليا",
+     "en": "Marseille"
+    },
+    {
+     "ar": "ستراسبورج",
+     "en": "Strasbourg"
+    }
+   ],
+   "why": {
+    "ar": "دورتموند في ألمانيا، والباقي في فرنسا.",
+    "en": "Dortmund is in Germany; each of the others is in France."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dortmund",
+     "ev": [
+      "Dortmund",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Toulouse",
+     "ev": [
+      "Toulouse",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marseille",
+     "ev": [
+      "Marseille",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Strasbourg",
+     "ev": [
+      "Strasbourg",
+      "France"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-119",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في فرنسا؟",
+    "en": "Which of these cities is not in France?"
+   },
+   "a": {
+    "ar": "هيروشيما",
+    "en": "Hiroshima"
+   },
+   "x": [
+    {
+     "ar": "نيس",
+     "en": "Nice"
+    },
+    {
+     "ar": "ليون",
+     "en": "Lyon"
+    },
+    {
+     "ar": "بوردو",
+     "en": "Bordeaux"
+    }
+   ],
+   "why": {
+    "ar": "هيروشيما في اليابان، والباقي في فرنسا.",
+    "en": "Hiroshima is in Japan; each of the others is in France."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hiroshima",
+     "ev": [
+      "Hiroshima",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nice",
+     "ev": [
+      "Nice",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lyon",
+     "ev": [
+      "Lyon",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bordeaux",
+     "ev": [
+      "Bordeaux",
+      "France"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-120",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في أمريكا؟",
+    "en": "Which of these cities is not in the United States?"
+   },
+   "a": {
+    "ar": "مومباي",
+    "en": "Mumbai"
+   },
+   "x": [
+    {
+     "ar": "دنفر",
+     "en": "Denver"
+    },
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    }
+   ],
+   "why": {
+    "ar": "مومباي في الهند، والباقي في أمريكا.",
+    "en": "Mumbai is in India; each of the others is in the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mumbai",
+     "ev": [
+      "Mumbai",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Denver",
+     "ev": [
+      "Denver",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chicago",
+     "ev": [
+      "Chicago",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boston",
+     "ev": [
+      "Boston",
+      "United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-121",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في أمريكا؟",
+    "en": "Which of these cities is not in the United States?"
+   },
+   "a": {
+    "ar": "ساو باولو",
+    "en": "São Paulo"
+   },
+   "x": [
+    {
+     "ar": "سياتل",
+     "en": "Seattle"
+    },
+    {
+     "ar": "دالاس",
+     "en": "Dallas"
+    },
+    {
+     "ar": "أتلانتا",
+     "en": "Atlanta"
+    }
+   ],
+   "why": {
+    "ar": "ساو باولو في البرازيل، والباقي في أمريكا.",
+    "en": "São Paulo is in Brazil; each of the others is in the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "São Paulo",
+     "ev": [
+      "São Paulo",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seattle",
+     "ev": [
+      "Seattle",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dallas",
+     "ev": [
+      "Dallas",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Atlanta",
+     "ev": [
+      "Atlanta",
+      "United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-122",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في أمريكا؟",
+    "en": "Which of these cities is not in the United States?"
+   },
+   "a": {
+    "ar": "ملقة",
+    "en": "Málaga"
+   },
+   "x": [
+    {
+     "ar": "دالاس",
+     "en": "Dallas"
+    },
+    {
+     "ar": "بوسطن",
+     "en": "Boston"
+    },
+    {
+     "ar": "أتلانتا",
+     "en": "Atlanta"
+    }
+   ],
+   "why": {
+    "ar": "ملقة في إسبانيا، والباقي في أمريكا.",
+    "en": "Málaga is in Spain; each of the others is in the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Málaga",
+     "ev": [
+      "Málaga",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dallas",
+     "ev": [
+      "Dallas",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boston",
+     "ev": [
+      "Boston",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Atlanta",
+     "ev": [
+      "Atlanta",
+      "United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-123",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في أمريكا؟",
+    "en": "Which of these cities is not in the United States?"
+   },
+   "a": {
+    "ar": "بولونيا",
+    "en": "Bologna"
+   },
+   "x": [
+    {
+     "ar": "سياتل",
+     "en": "Seattle"
+    },
+    {
+     "ar": "دنفر",
+     "en": "Denver"
+    },
+    {
+     "ar": "شيكاجو",
+     "en": "Chicago"
+    }
+   ],
+   "why": {
+    "ar": "بولونيا في إيطاليا، والباقي في أمريكا.",
+    "en": "Bologna is in Italy; each of the others is in the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bologna",
+     "ev": [
+      "Bologna",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Seattle",
+     "ev": [
+      "Seattle",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Denver",
+     "ev": [
+      "Denver",
+      "United States"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chicago",
+     "ev": [
+      "Chicago",
+      "United States"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-124",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تركيا؟",
+    "en": "Which of these cities is not in Turkey?"
+   },
+   "a": {
+    "ar": "بيلو هوريزونتي",
+    "en": "Belo Horizonte"
+   },
+   "x": [
+    {
+     "ar": "أنطاليا",
+     "en": "Antalya"
+    },
+    {
+     "ar": "قونية",
+     "en": "Konya"
+    },
+    {
+     "ar": "غازي عنتاب",
+     "en": "Gaziantep"
+    }
+   ],
+   "why": {
+    "ar": "بيلو هوريزونتي في البرازيل، والباقي في تركيا.",
+    "en": "Belo Horizonte is in Brazil; each of the others is in Turkey."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Belo Horizonte",
+     "ev": [
+      "Belo Horizonte",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Antalya",
+     "ev": [
+      "Antalya",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Konya",
+     "ev": [
+      "Konya",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gaziantep",
+     "ev": [
+      "Gaziantep",
+      "Turkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-125",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تركيا؟",
+    "en": "Which of these cities is not in Turkey?"
+   },
+   "a": {
+    "ar": "كولونيا",
+    "en": "Cologne"
+   },
+   "x": [
+    {
+     "ar": "بورصة",
+     "en": "Bursa"
+    },
+    {
+     "ar": "طرابزون",
+     "en": "Trabzon"
+    },
+    {
+     "ar": "إزمير",
+     "en": "İzmir"
+    }
+   ],
+   "why": {
+    "ar": "كولونيا في ألمانيا، والباقي في تركيا.",
+    "en": "Cologne is in Germany; each of the others is in Turkey."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cologne",
+     "ev": [
+      "Cologne",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bursa",
+     "ev": [
+      "Bursa",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Trabzon",
+     "ev": [
+      "Trabzon",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "İzmir",
+     "ev": [
+      "İzmir",
+      "Turkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-126",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تركيا؟",
+    "en": "Which of these cities is not in Turkey?"
+   },
+   "a": {
+    "ar": "ناجازاكي",
+    "en": "Nagasaki"
+   },
+   "x": [
+    {
+     "ar": "قونية",
+     "en": "Konya"
+    },
+    {
+     "ar": "طرابزون",
+     "en": "Trabzon"
+    },
+    {
+     "ar": "غازي عنتاب",
+     "en": "Gaziantep"
+    }
+   ],
+   "why": {
+    "ar": "ناجازاكي في اليابان، والباقي في تركيا.",
+    "en": "Nagasaki is in Japan; each of the others is in Turkey."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nagasaki",
+     "ev": [
+      "Nagasaki",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Konya",
+     "ev": [
+      "Konya",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Trabzon",
+     "ev": [
+      "Trabzon",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gaziantep",
+     "ev": [
+      "Gaziantep",
+      "Turkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-127",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في تركيا؟",
+    "en": "Which of these cities is not in Turkey?"
+   },
+   "a": {
+    "ar": "فالنسيا",
+    "en": "Valencia"
+   },
+   "x": [
+    {
+     "ar": "إزمير",
+     "en": "İzmir"
+    },
+    {
+     "ar": "أنطاليا",
+     "en": "Antalya"
+    },
+    {
+     "ar": "بورصة",
+     "en": "Bursa"
+    }
+   ],
+   "why": {
+    "ar": "فالنسيا في إسبانيا، والباقي في تركيا.",
+    "en": "Valencia is in Spain; each of the others is in Turkey."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Valencia",
+     "ev": [
+      "Valencia",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "İzmir",
+     "ev": [
+      "İzmir",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Antalya",
+     "ev": [
+      "Antalya",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bursa",
+     "ev": [
+      "Bursa",
+      "Turkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-128",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الهند؟",
+    "en": "Which of these cities is not in India?"
+   },
+   "a": {
+    "ar": "بلباو",
+    "en": "Bilbao"
+   },
+   "x": [
+    {
+     "ar": "حيدر آباد",
+     "en": "Hyderabad"
+    },
+    {
+     "ar": "مومباي",
+     "en": "Mumbai"
+    },
+    {
+     "ar": "بنجالور",
+     "en": "Bengaluru"
+    }
+   ],
+   "why": {
+    "ar": "بلباو في إسبانيا، والباقي في الهند.",
+    "en": "Bilbao is in Spain; each of the others is in India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bilbao",
+     "ev": [
+      "Bilbao",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hyderabad",
+     "ev": [
+      "Hyderabad",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mumbai",
+     "ev": [
+      "Mumbai",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bengaluru",
+     "ev": [
+      "Bengaluru",
+      "India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-129",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الهند؟",
+    "en": "Which of these cities is not in India?"
+   },
+   "a": {
+    "ar": "بورتو أليجري",
+    "en": "Porto Alegre"
+   },
+   "x": [
+    {
+     "ar": "كلكتا",
+     "en": "Kolkata"
+    },
+    {
+     "ar": "تشيناي",
+     "en": "Chennai"
+    },
+    {
+     "ar": "جايبور",
+     "en": "Jaipur"
+    }
+   ],
+   "why": {
+    "ar": "بورتو أليجري في البرازيل، والباقي في الهند.",
+    "en": "Porto Alegre is in Brazil; each of the others is in India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Porto Alegre",
+     "ev": [
+      "Porto Alegre",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kolkata",
+     "ev": [
+      "Kolkata",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chennai",
+     "ev": [
+      "Chennai",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jaipur",
+     "ev": [
+      "Jaipur",
+      "India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-130",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الهند؟",
+    "en": "Which of these cities is not in India?"
+   },
+   "a": {
+    "ar": "شتوتجارت",
+    "en": "Stuttgart"
+   },
+   "x": [
+    {
+     "ar": "حيدر آباد",
+     "en": "Hyderabad"
+    },
+    {
+     "ar": "جايبور",
+     "en": "Jaipur"
+    },
+    {
+     "ar": "كلكتا",
+     "en": "Kolkata"
+    }
+   ],
+   "why": {
+    "ar": "شتوتجارت في ألمانيا، والباقي في الهند.",
+    "en": "Stuttgart is in Germany; each of the others is in India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stuttgart",
+     "ev": [
+      "Stuttgart",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hyderabad",
+     "ev": [
+      "Hyderabad",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jaipur",
+     "ev": [
+      "Jaipur",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kolkata",
+     "ev": [
+      "Kolkata",
+      "India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-131",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في الهند؟",
+    "en": "Which of these cities is not in India?"
+   },
+   "a": {
+    "ar": "مارسيليا",
+    "en": "Marseille"
+   },
+   "x": [
+    {
+     "ar": "تشيناي",
+     "en": "Chennai"
+    },
+    {
+     "ar": "مومباي",
+     "en": "Mumbai"
+    },
+    {
+     "ar": "بنجالور",
+     "en": "Bengaluru"
+    }
+   ],
+   "why": {
+    "ar": "مارسيليا في فرنسا، والباقي في الهند.",
+    "en": "Marseille is in France; each of the others is in India."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marseille",
+     "ev": [
+      "Marseille",
+      "France"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chennai",
+     "ev": [
+      "Chennai",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mumbai",
+     "ev": [
+      "Mumbai",
+      "India"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bengaluru",
+     "ev": [
+      "Bengaluru",
+      "India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-132",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في البرازيل؟",
+    "en": "Which of these cities is not in Brazil?"
+   },
+   "a": {
+    "ar": "فيرونا",
+    "en": "Verona"
+   },
+   "x": [
+    {
+     "ar": "ريسيفي",
+     "en": "Recife"
+    },
+    {
+     "ar": "ريو دي جانيرو",
+     "en": "Rio de Janeiro"
+    },
+    {
+     "ar": "بورتو أليجري",
+     "en": "Porto Alegre"
+    }
+   ],
+   "why": {
+    "ar": "فيرونا في إيطاليا، والباقي في البرازيل.",
+    "en": "Verona is in Italy; each of the others is in Brazil."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Verona",
+     "ev": [
+      "Verona",
+      "Italy"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Recife",
+     "ev": [
+      "Recife",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rio de Janeiro",
+     "ev": [
+      "Rio de Janeiro",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Porto Alegre",
+     "ev": [
+      "Porto Alegre",
+      "Brazil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-133",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في البرازيل؟",
+    "en": "Which of these cities is not in Brazil?"
+   },
+   "a": {
+    "ar": "غرناطة",
+    "en": "Granada"
+   },
+   "x": [
+    {
+     "ar": "بيلو هوريزونتي",
+     "en": "Belo Horizonte"
+    },
+    {
+     "ar": "سلفادور",
+     "en": "Salvador, Bahia"
+    },
+    {
+     "ar": "ساو باولو",
+     "en": "São Paulo"
+    }
+   ],
+   "why": {
+    "ar": "غرناطة في إسبانيا، والباقي في البرازيل.",
+    "en": "Granada is in Spain; each of the others is in Brazil."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Granada",
+     "ev": [
+      "Granada",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Belo Horizonte",
+     "ev": [
+      "Belo Horizonte",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salvador, Bahia",
+     "ev": [
+      "Salvador, Bahia",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "São Paulo",
+     "ev": [
+      "São Paulo",
+      "Brazil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-134",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في البرازيل؟",
+    "en": "Which of these cities is not in Brazil?"
+   },
+   "a": {
+    "ar": "قونية",
+    "en": "Konya"
+   },
+   "x": [
+    {
+     "ar": "بورتو أليجري",
+     "en": "Porto Alegre"
+    },
+    {
+     "ar": "ريسيفي",
+     "en": "Recife"
+    },
+    {
+     "ar": "سلفادور",
+     "en": "Salvador, Bahia"
+    }
+   ],
+   "why": {
+    "ar": "قونية في تركيا، والباقي في البرازيل.",
+    "en": "Konya is in Turkey; each of the others is in Brazil."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Konya",
+     "ev": [
+      "Konya",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Porto Alegre",
+     "ev": [
+      "Porto Alegre",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Recife",
+     "ev": [
+      "Recife",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salvador, Bahia",
+     "ev": [
+      "Salvador, Bahia",
+      "Brazil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-135",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في البرازيل؟",
+    "en": "Which of these cities is not in Brazil?"
+   },
+   "a": {
+    "ar": "سابورو",
+    "en": "Sapporo"
+   },
+   "x": [
+    {
+     "ar": "ريو دي جانيرو",
+     "en": "Rio de Janeiro"
+    },
+    {
+     "ar": "بيلو هوريزونتي",
+     "en": "Belo Horizonte"
+    },
+    {
+     "ar": "ساو باولو",
+     "en": "São Paulo"
+    }
+   ],
+   "why": {
+    "ar": "سابورو في اليابان، والباقي في البرازيل.",
+    "en": "Sapporo is in Japan; each of the others is in Brazil."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sapporo",
+     "ev": [
+      "Sapporo",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rio de Janeiro",
+     "ev": [
+      "Rio de Janeiro",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Belo Horizonte",
+     "ev": [
+      "Belo Horizonte",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "São Paulo",
+     "ev": [
+      "São Paulo",
+      "Brazil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-136",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في اليابان؟",
+    "en": "Which of these cities is not in Japan?"
+   },
+   "a": {
+    "ar": "ريو دي جانيرو",
+    "en": "Rio de Janeiro"
+   },
+   "x": [
+    {
+     "ar": "كيوتو",
+     "en": "Kyoto"
+    },
+    {
+     "ar": "أوساكا",
+     "en": "Osaka"
+    },
+    {
+     "ar": "سابورو",
+     "en": "Sapporo"
+    }
+   ],
+   "why": {
+    "ar": "ريو دي جانيرو في البرازيل، والباقي في اليابان.",
+    "en": "Rio de Janeiro is in Brazil; each of the others is in Japan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rio de Janeiro",
+     "ev": [
+      "Rio de Janeiro",
+      "Brazil"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kyoto",
+     "ev": [
+      "Kyoto",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Osaka",
+     "ev": [
+      "Osaka",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sapporo",
+     "ev": [
+      "Sapporo",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-137",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في اليابان؟",
+    "en": "Which of these cities is not in Japan?"
+   },
+   "a": {
+    "ar": "إشبيلية",
+    "en": "Seville"
+   },
+   "x": [
+    {
+     "ar": "ناجويا",
+     "en": "Nagoya"
+    },
+    {
+     "ar": "هيروشيما",
+     "en": "Hiroshima"
+    },
+    {
+     "ar": "ناجازاكي",
+     "en": "Nagasaki"
+    }
+   ],
+   "why": {
+    "ar": "إشبيلية في إسبانيا، والباقي في اليابان.",
+    "en": "Seville is in Spain; each of the others is in Japan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Seville",
+     "ev": [
+      "Seville",
+      "Spain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nagoya",
+     "ev": [
+      "Nagoya",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hiroshima",
+     "ev": [
+      "Hiroshima",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nagasaki",
+     "ev": [
+      "Nagasaki",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-138",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في اليابان؟",
+    "en": "Which of these cities is not in Japan?"
+   },
+   "a": {
+    "ar": "بورصة",
+    "en": "Bursa"
+   },
+   "x": [
+    {
+     "ar": "كيوتو",
+     "en": "Kyoto"
+    },
+    {
+     "ar": "هيروشيما",
+     "en": "Hiroshima"
+    },
+    {
+     "ar": "ناجازاكي",
+     "en": "Nagasaki"
+    }
+   ],
+   "why": {
+    "ar": "بورصة في تركيا، والباقي في اليابان.",
+    "en": "Bursa is in Turkey; each of the others is in Japan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bursa",
+     "ev": [
+      "Bursa",
+      "Turkey"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kyoto",
+     "ev": [
+      "Kyoto",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hiroshima",
+     "ev": [
+      "Hiroshima",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nagasaki",
+     "ev": [
+      "Nagasaki",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-139",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-city",
+   "q": {
+    "ar": "أنهي مدينة من دول مش في اليابان؟",
+    "en": "Which of these cities is not in Japan?"
+   },
+   "a": {
+    "ar": "لايبزيج",
+    "en": "Leipzig"
+   },
+   "x": [
+    {
+     "ar": "أوساكا",
+     "en": "Osaka"
+    },
+    {
+     "ar": "سابورو",
+     "en": "Sapporo"
+    },
+    {
+     "ar": "ناجويا",
+     "en": "Nagoya"
+    }
+   ],
+   "why": {
+    "ar": "لايبزيج في ألمانيا، والباقي في اليابان.",
+    "en": "Leipzig is in Germany; each of the others is in Japan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Leipzig",
+     "ev": [
+      "Leipzig",
+      "Germany"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Osaka",
+     "ev": [
+      "Osaka",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sapporo",
+     "ev": [
+      "Sapporo",
+      "Japan"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nagoya",
+     "ev": [
+      "Nagoya",
+      "Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-140",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت السويد، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Sweden?"
+   },
+   "a": {
+    "ar": "كرونا سويدية",
+    "en": "Swedish krona"
+   },
+   "x": [
+    {
+     "ar": "روبية إندونيسية",
+     "en": "Rupiah"
+    },
+    {
+     "ar": "توجريك",
+     "en": "Tögrög"
+    },
+    {
+     "ar": "بيزو",
+     "en": "Peso"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sweden",
+     "ev": [
+      "Swedish krona",
+      "sweden",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-141",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت النرويج، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Norway?"
+   },
+   "a": {
+    "ar": "كرونة",
+    "en": "Krone"
+   },
+   "x": [
+    {
+     "ar": "بيزو",
+     "en": "Peso"
+    },
+    {
+     "ar": "فورنت",
+     "en": "Forint"
+    },
+    {
+     "ar": "كورونا تشيكية",
+     "en": "Czech koruna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Norway",
+     "ev": [
+      "Krone",
+      "norway"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-143",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت المجر، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Hungary?"
+   },
+   "a": {
+    "ar": "فورنت",
+    "en": "Forint"
+   },
+   "x": [
+    {
+     "ar": "بات",
+     "en": "Baht"
+    },
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "سيدي",
+     "en": "Cedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hungary",
+     "ev": [
+      "Forint",
+      "hungarian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-144",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت التشيك، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in the Czech Republic?"
+   },
+   "a": {
+    "ar": "كورونا تشيكية",
+    "en": "Czech koruna"
+   },
+   "x": [
+    {
+     "ar": "بات",
+     "en": "Baht"
+    },
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "سيدي",
+     "en": "Cedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Czech Republic",
+     "ev": [
+      "Czech koruna",
+      "republic",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-145",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت كوريا الجنوبية، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in South Korea?"
+   },
+   "a": {
+    "ar": "وون",
+    "en": "Won"
+   },
+   "x": [
+    {
+     "ar": "زلوتي",
+     "en": "Złoty"
+    },
+    {
+     "ar": "بيزو",
+     "en": "Peso"
+    },
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "South Korea",
+     "ev": [
+      "Won",
+      "south",
+      "korean",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-148",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت إندونيسيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Indonesia?"
+   },
+   "a": {
+    "ar": "روبية إندونيسية",
+    "en": "Rupiah"
+   },
+   "x": [
+    {
+     "ar": "هريفنيا",
+     "en": "Hryvnia"
+    },
+    {
+     "ar": "رينجت",
+     "en": "Ringgit"
+    },
+    {
+     "ar": "فرنك سويسري",
+     "en": "Swiss franc"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Indonesia",
+     "ev": [
+      "Rupiah",
+      "indonesian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-149",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت ماليزيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Malaysia?"
+   },
+   "a": {
+    "ar": "رينجت",
+    "en": "Ringgit"
+   },
+   "x": [
+    {
+     "ar": "بات",
+     "en": "Baht"
+    },
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "سيدي",
+     "en": "Cedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Malaysia",
+     "ev": [
+      "Ringgit",
+      "malaysian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-150",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت البرازيل، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Brazil?"
+   },
+   "a": {
+    "ar": "ريال برازيلي",
+    "en": "Brazilian real"
+   },
+   "x": [
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    },
+    {
+     "ar": "سول",
+     "en": "Sol"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brazil",
+     "ev": [
+      "Brazilian real",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-151",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت نيجيريا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Nigeria?"
+   },
+   "a": {
+    "ar": "نايرا",
+    "en": "Naira"
+   },
+   "x": [
+    {
+     "ar": "هريفنيا",
+     "en": "Hryvnia"
+    },
+    {
+     "ar": "رينجت",
+     "en": "Ringgit"
+    },
+    {
+     "ar": "فرنك سويسري",
+     "en": "Swiss franc"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nigeria",
+     "ev": [
+      "Naira",
+      "nigerian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-153",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت أوكرانيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Ukraine?"
+   },
+   "a": {
+    "ar": "هريفنيا",
+    "en": "Hryvnia"
+   },
+   "x": [
+    {
+     "ar": "رينجت",
+     "en": "Ringgit"
+    },
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ukraine",
+     "ev": [
+      "Hryvnia",
+      "ukrainian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-155",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت اليونان، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Greece?"
+   },
+   "a": {
+    "ar": "يورو",
+    "en": "Euro"
+   },
+   "x": [
+    {
+     "ar": "بيزو",
+     "en": "Peso"
+    },
+    {
+     "ar": "بات",
+     "en": "Baht"
+    },
+    {
+     "ar": "بر",
+     "en": "Birr"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Greece",
+     "ev": [
+      "Euro",
+      "greece",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-156",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت سويسرا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Switzerland?"
+   },
+   "a": {
+    "ar": "فرنك سويسري",
+    "en": "Swiss franc"
+   },
+   "x": [
+    {
+     "ar": "هريفنيا",
+     "en": "Hryvnia"
+    },
+    {
+     "ar": "رينجت",
+     "en": "Ringgit"
+    },
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Switzerland",
+     "ev": [
+      "Swiss franc",
+      "switzerland",
+      "spending"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-159",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت غانا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Ghana?"
+   },
+   "a": {
+    "ar": "سيدي",
+    "en": "Cedi"
+   },
+   "x": [
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    },
+    {
+     "ar": "سول",
+     "en": "Sol"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ghana",
+     "ev": [
+      "Cedi",
+      "ghanaian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-160",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت بنجلاديش، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Bangladesh?"
+   },
+   "a": {
+    "ar": "تاكا",
+    "en": "Taka"
+   },
+   "x": [
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    },
+    {
+     "ar": "سول",
+     "en": "Sol"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bangladesh",
+     "ev": [
+      "Taka",
+      "bangladeshi",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-161",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت رومانيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Romania?"
+   },
+   "a": {
+    "ar": "ليو",
+    "en": "Leu"
+   },
+   "x": [
+    {
+     "ar": "روبية إندونيسية",
+     "en": "Rupiah"
+    },
+    {
+     "ar": "توجريك",
+     "en": "Tögrög"
+    },
+    {
+     "ar": "هريفنيا",
+     "en": "Hryvnia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Romania",
+     "ev": [
+      "Leu",
+      "romanian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-162",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت كازاخستان، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Kazakhstan?"
+   },
+   "a": {
+    "ar": "تنجي",
+    "en": "Tenge"
+   },
+   "x": [
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    },
+    {
+     "ar": "سول",
+     "en": "Sol"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kazakhstan",
+     "ev": [
+      "Tenge",
+      "kazakhstani",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-163",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت جورجيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Georgia?"
+   },
+   "a": {
+    "ar": "لاري",
+    "en": "Lari"
+   },
+   "x": [
+    {
+     "ar": "بيزو",
+     "en": "Peso"
+    },
+    {
+     "ar": "شلن",
+     "en": "Shilling"
+    },
+    {
+     "ar": "بات",
+     "en": "Baht"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Georgia (country)",
+     "ev": [
+      "Lari",
+      "georgian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-164",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت بيرو، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Peru?"
+   },
+   "a": {
+    "ar": "سول",
+    "en": "Sol"
+   },
+   "x": [
+    {
+     "ar": "فورنت",
+     "en": "Forint"
+    },
+    {
+     "ar": "ليك",
+     "en": "Lek"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peru",
+     "ev": [
+      "Sol",
+      "peruvian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-165",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت ألبانيا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Albania?"
+   },
+   "a": {
+    "ar": "ليك",
+    "en": "Lek"
+   },
+   "x": [
+    {
+     "ar": "هريفنيا",
+     "en": "Hryvnia"
+    },
+    {
+     "ar": "رينجت",
+     "en": "Ringgit"
+    },
+    {
+     "ar": "ليو",
+     "en": "Leu"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Albania",
+     "ev": [
+      "Lek",
+      "albanian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-166",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت منغوليا، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Mongolia?"
+   },
+   "a": {
+    "ar": "توجريك",
+    "en": "Tögrög"
+   },
+   "x": [
+    {
+     "ar": "بات",
+     "en": "Baht"
+    },
+    {
+     "ar": "بر",
+     "en": "Birr"
+    },
+    {
+     "ar": "سيدي",
+     "en": "Cedi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mongolia",
+     "ev": [
+      "Tögrög",
+      "mongolian",
+      "current"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-167",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "currency",
+   "q": {
+    "ar": "لو سافرت الإكوادور، هتدفع بعملة إيه؟",
+    "en": "What currency would you spend in Ecuador?"
+   },
+   "a": {
+    "ar": "دولار أمريكي",
+    "en": "US dollar"
+   },
+   "x": [
+    {
+     "ar": "فورنت",
+     "en": "Forint"
+    },
+    {
+     "ar": "فرنك سويسري",
+     "en": "Swiss franc"
+    },
+    {
+     "ar": "كرونة",
+     "en": "Krone"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ecuador",
+     "ev": [
+      "US dollar",
+      "ecuadorian",
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-169",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جبل فوجي في أنهي بلد؟",
+    "en": "Which country is Mount Fuji in?"
+   },
+   "a": {
+    "ar": "اليابان",
+    "en": "Japan"
+   },
+   "x": [
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Fuji",
+     "ev": [
+      "Japan",
+      "mountain",
+      "fuji"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-170",
+   "cat": "w-geo",
+   "d": 1,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة بالي في أنهي بلد؟",
+    "en": "Which country is Bali in?"
+   },
+   "a": {
+    "ar": "إندونيسيا",
+    "en": "Indonesia"
+   },
+   "x": [
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    },
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bali",
+     "ev": [
+      "Indonesia",
+      "bali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-171",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة بوكيت في تايلاند.",
+    "en": "Phuket is in Thailand."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Phuket Province",
+     "ev": [
+      "Thailand",
+      "phuket"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-172",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "كابادوكيا في أنهي بلد؟",
+    "en": "Which country is Cappadocia in?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cappadocia",
+     "ev": [
+      "Turkey",
+      "cappadocia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-173",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "قلعة نويشفانشتاين في أنهي بلد؟",
+    "en": "Which country is Neuschwanstein Castle in?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Neuschwanstein Castle",
+     "ev": [
+      "Germany",
+      "neuschwanstein",
+      "castle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-175",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "تشيتشن إيتزا في بيرو.",
+    "en": "Chichen Itza is in Peru."
+   },
+   "a": false,
+   "note": {
+    "ar": "تشيتشن إيتزا في المكسيك.",
+    "en": "Chichen Itza is in Mexico."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chichen Itza",
+     "ev": [
+      "Mexico",
+      "chichen",
+      "itza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-176",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "أولورو (الصخرة الحمرا) في أنهي بلد؟",
+    "en": "Which country is Uluru in?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uluru",
+     "ev": [
+      "Australia",
+      "uluru"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-177",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جبل كليمنجارو في أنهي بلد؟",
+    "en": "Which country is Mount Kilimanjaro in?"
+   },
+   "a": {
+    "ar": "تنزانيا",
+    "en": "Tanzania"
+   },
+   "x": [
+    {
+     "ar": "كينيا",
+     "en": "Kenya"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    },
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Kilimanjaro",
+     "ev": [
+      "Tanzania",
+      "mountain",
+      "kilimanjaro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-178",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "محمية ماساي مارا في أنهي بلد؟",
+    "en": "Which country is the Maasai Mara in?"
+   },
+   "a": {
+    "ar": "كينيا",
+    "en": "Kenya"
+   },
+   "x": [
+    {
+     "ar": "تنزانيا",
+     "en": "Tanzania"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maasai Mara",
+     "ev": [
+      "Kenya",
+      "maasai",
+      "mara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-179",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "الحاجز المرجاني العظيم في أستراليا.",
+    "en": "the Great Barrier Reef is in Australia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Barrier Reef",
+     "ev": [
+      "Australia",
+      "great",
+      "barrier",
+      "reef"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-180",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "خليج ها لونج في أنهي بلد؟",
+    "en": "Which country is Hạ Long Bay in?"
+   },
+   "a": {
+    "ar": "فيتنام",
+    "en": "Vietnam"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hạ Long Bay",
+     "ev": [
+      "Vietnam",
+      "long",
+      "bay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-181",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة سانتوريني في أنهي بلد؟",
+    "en": "Which country is Santorini in?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Santorini",
+     "ev": [
+      "Greece",
+      "santorini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-182",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة إيبيزا في أنهي بلد؟",
+    "en": "Which country is Ibiza in?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ibiza",
+     "ev": [
+      "Spain",
+      "ibiza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-183",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة صقلية في ألمانيا.",
+    "en": "Sicily is in Germany."
+   },
+   "a": false,
+   "note": {
+    "ar": "جزيرة صقلية في إيطاليا.",
+    "en": "Sicily is in Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sicily",
+     "ev": [
+      "Italy",
+      "sicily",
+      "germanic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-184",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة كورسيكا في أنهي بلد؟",
+    "en": "Which country is Corsica in?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Corsica",
+     "ev": [
+      "France",
+      "corsica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-185",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة جيجو في أنهي بلد؟",
+    "en": "Which country is Jeju Island in?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jeju Island",
+     "ev": [
+      "South Korea",
+      "jeju",
+      "island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-186",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "مدينة دوبروفنيك في أنهي بلد؟",
+    "en": "Which country is Dubrovnik in?"
+   },
+   "a": {
+    "ar": "كرواتيا",
+    "en": "Croatia"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dubrovnik",
+     "ev": [
+      "Croatia",
+      "dubrovnik"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-187",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "بحيرة لوخ نيس في اسكتلندا.",
+    "en": "Loch Ness is in Scotland."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Loch Ness",
+     "ev": [
+      "Scotland",
+      "loch",
+      "ness"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-188",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "منحدرات موهر في أنهي بلد؟",
+    "en": "Which country is the Cliffs of Moher in?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "روسيا",
+     "en": "Russia"
+    },
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cliffs of Moher",
+     "ev": [
+      "Ireland",
+      "cliffs",
+      "moher"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-189",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "قصر شونبرون في أنهي بلد؟",
+    "en": "Which country is Schönbrunn Palace in?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Schönbrunn Palace",
+     "ev": [
+      "Austria",
+      "schonbrunn",
+      "palace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-190",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "برجي بتروناس في أنهي بلد؟",
+    "en": "Which country is the Petronas Towers in?"
+   },
+   "a": {
+    "ar": "ماليزيا",
+    "en": "Malaysia"
+   },
+   "x": [
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    },
+    {
+     "ar": "الصين",
+     "en": "China"
+    },
+    {
+     "ar": "الهند",
+     "en": "India"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Petronas Towers",
+     "ev": [
+      "Malaysia",
+      "petronas",
+      "towers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-191",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "صحراء أتاكاما في بيرو.",
+    "en": "the Atacama Desert is in Peru."
+   },
+   "a": false,
+   "note": {
+    "ar": "صحراء أتاكاما في تشيلي.",
+    "en": "the Atacama Desert is in Chile."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atacama Desert",
+     "ev": [
+      "Chile",
+      "atacama",
+      "desert",
+      "peru"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-192",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "ساحل أمالفي في أنهي بلد؟",
+    "en": "Which country is the Amalfi Coast in?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amalfi Coast",
+     "ev": [
+      "Italy",
+      "amalfi",
+      "coastal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-193",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "ستونهنج في أنهي بلد؟",
+    "en": "Which country is Stonehenge in?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stonehenge",
+     "ev": [
+      "England",
+      "stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-194",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة الفصح في أنهي بلد؟",
+    "en": "Which country is Easter Island in?"
+   },
+   "a": {
+    "ar": "تشيلي",
+    "en": "Chile"
+   },
+   "x": [
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Easter Island",
+     "ev": [
+      "Chile",
+      "easter",
+      "island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-195",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "بحيرة بايكال في روسيا.",
+    "en": "Lake Baikal is in Russia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lake Baikal",
+     "ev": [
+      "Russia",
+      "lake",
+      "baikal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-196",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "مدينة لومبيني في أنهي بلد؟",
+    "en": "Which country is Lumbini in?"
+   },
+   "a": {
+    "ar": "نيبال",
+    "en": "Nepal"
+   },
+   "x": [
+    {
+     "ar": "الأردن",
+     "en": "Jordan"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "كمبوديا",
+     "en": "Cambodia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lumbini",
+     "ev": [
+      "Nepal",
+      "lumbini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-197",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "البحيرة الزرقا (بلو لاجون) في أنهي بلد؟",
+    "en": "Which country is the Blue Lagoon in?"
+   },
+   "a": {
+    "ar": "أيسلندا",
+    "en": "Iceland"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue Lagoon (geothermal spa)",
+     "ev": [
+      "Iceland",
+      "blue",
+      "lagoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-198",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "نهر بيريتو مورينو الجليدي في أنهي بلد؟",
+    "en": "Which country is the Perito Moreno Glacier in?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "تشيلي",
+     "en": "Chile"
+    },
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Perito Moreno Glacier",
+     "ev": [
+      "Argentina",
+      "perito",
+      "moreno",
+      "glacier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-199",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "tf",
+   "set": "place-country",
+   "q": {
+    "ar": "جزيرة ماديرا في إيطاليا.",
+    "en": "Madeira is in Italy."
+   },
+   "a": false,
+   "note": {
+    "ar": "جزيرة ماديرا في البرتغال.",
+    "en": "Madeira is in Portugal."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Madeira",
+     "ev": [
+      "Portugal",
+      "madeira"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-200",
+   "cat": "w-geo",
+   "d": 3,
+   "type": "mc",
+   "set": "place-country",
+   "q": {
+    "ar": "مدينة زيرمات في أنهي بلد؟",
+    "en": "Which country is Zermatt in?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zermatt",
+     "ev": [
+      "Switzerland",
+      "zermatt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-201",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "mountain-order",
+   "q": {
+    "ar": "رتب الجبال دي من الأوطى للأعلى.",
+    "en": "Put these mountains in order, lowest first."
+   },
+   "items": [
+    {
+     "ar": "فيزوف",
+     "en": "Vesuvius",
+     "v": "1,281 m"
+    },
+    {
+     "ar": "أوليمبوس",
+     "en": "Olympus",
+     "v": "2,917 m"
+    },
+    {
+     "ar": "فوجي",
+     "en": "Fuji",
+     "v": "3,776 m"
+    },
+    {
+     "ar": "إلبروس",
+     "en": "Elbrus",
+     "v": "5,642 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mount Vesuvius",
+     "ev": [
+      "1,281",
+      "vesuvius",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Olympus",
+     "ev": [
+      "2,917",
+      "olympus",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Fuji",
+     "ev": [
+      "3,776",
+      "fujisan",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Elbrus",
+     "ev": [
+      "5,642",
+      "elbrus",
+      "mountain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-202",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "mountain-order",
+   "q": {
+    "ar": "رتب الجبال دي من الأوطى للأعلى.",
+    "en": "Put these mountains in order, lowest first."
+   },
+   "items": [
+    {
+     "ar": "توبقال",
+     "en": "Toubkal",
+     "v": "4,167 m"
+    },
+    {
+     "ar": "كليمنجارو",
+     "en": "Kilimanjaro",
+     "v": "5,895 m"
+    },
+    {
+     "ar": "كيه 2",
+     "en": "K2",
+     "v": "8,611 m"
+    },
+    {
+     "ar": "إيفرست",
+     "en": "Everest",
+     "v": "8,848 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toubkal",
+     "ev": [
+      "4,167",
+      "toubkal",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Kilimanjaro",
+     "ev": [
+      "5,895",
+      "kilimanjaro",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "K2",
+     "ev": [
+      "8,611",
+      "mountain"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mount Everest",
+     "ev": [
+      "8,848",
+      "everest",
+      "mountaineers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-203",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "tower-order",
+   "q": {
+    "ar": "رتبهم من الأقصر للأطول.",
+    "en": "Put these in order of height, shortest first."
+   },
+   "items": [
+    {
+     "ar": "تمثال الحرية (بالقاعدة)",
+     "en": "Statue of Liberty (with base)",
+     "v": "93 m"
+    },
+    {
+     "ar": "تايبيه 101",
+     "en": "Taipei 101",
+     "v": "508 m"
+    },
+    {
+     "ar": "برج سي إن",
+     "en": "CN Tower",
+     "v": "553 m"
+    },
+    {
+     "ar": "برج خليفة",
+     "en": "Burj Khalifa",
+     "v": "828 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Statue of Liberty",
+     "ev": [
+      "93",
+      "statue",
+      "liberty",
+      "height"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taipei 101",
+     "ev": [
+      "508",
+      "taipei",
+      "101",
+      "height"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "CN Tower",
+     "ev": [
+      "553",
+      "tower"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Burj Khalifa",
+     "ev": [
+      "828",
+      "burj",
+      "khalifa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-204",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "tower-order",
+   "q": {
+    "ar": "رتبهم من الأقصر للأطول.",
+    "en": "Put these in order of height, shortest first."
+   },
+   "items": [
+    {
+     "ar": "هرم خوفو (الأصلي)",
+     "en": "Great Pyramid (originally)",
+     "v": "146 m"
+    },
+    {
+     "ar": "برج العرب",
+     "en": "Burj Al Arab",
+     "v": "321 m"
+    },
+    {
+     "ar": "أبراج بتروناس",
+     "en": "Petronas Towers",
+     "v": "452 m"
+    },
+    {
+     "ar": "شنغهاي تاور",
+     "en": "Shanghai Tower",
+     "v": "632 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Pyramid of Giza",
+     "ev": [
+      "146",
+      "great",
+      "pyramid",
+      "original"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Burj Al Arab",
+     "ev": [
+      "321",
+      "burj",
+      "arab"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Petronas Towers",
+     "ev": [
+      "452",
+      "towers"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shanghai Tower",
+     "ev": [
+      "632",
+      "shanghaitower"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-205",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "tower-order",
+   "q": {
+    "ar": "رتبهم من الأقصر للأطول.",
+    "en": "Put these in order of height, shortest first."
+   },
+   "items": [
+    {
+     "ar": "تمثال الحرية (بالقاعدة)",
+     "en": "Statue of Liberty (with base)",
+     "v": "93 m"
+    },
+    {
+     "ar": "برج القاهرة",
+     "en": "Cairo Tower",
+     "v": "187 m"
+    },
+    {
+     "ar": "أبراج بتروناس",
+     "en": "Petronas Towers",
+     "v": "452 m"
+    },
+    {
+     "ar": "برج طوكيو سكاي تري",
+     "en": "Tokyo Skytree",
+     "v": "634 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Statue of Liberty",
+     "ev": [
+      "93",
+      "statue",
+      "liberty",
+      "height"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cairo Tower",
+     "ev": [
+      "187",
+      "cairo",
+      "tower",
+      "برج"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Petronas Towers",
+     "ev": [
+      "452",
+      "towers"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tokyo Skytree",
+     "ev": [
+      "634",
+      "tokyo",
+      "skytree",
+      "height"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-geo-6-206",
+   "cat": "w-geo",
+   "d": 2,
+   "type": "order",
+   "set": "tower-order",
+   "q": {
+    "ar": "رتبهم من الأقصر للأطول.",
+    "en": "Put these in order of height, shortest first."
+   },
+   "items": [
+    {
+     "ar": "هرم خوفو (الأصلي)",
+     "en": "Great Pyramid (originally)",
+     "v": "146 m"
+    },
+    {
+     "ar": "برج إيفل",
+     "en": "Eiffel Tower",
+     "v": "330 m"
+    },
+    {
+     "ar": "تايبيه 101",
+     "en": "Taipei 101",
+     "v": "508 m"
+    },
+    {
+     "ar": "برج سي إن",
+     "en": "CN Tower",
+     "v": "553 m"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Great Pyramid of Giza",
+     "ev": [
+      "146",
+      "great",
+      "pyramid",
+      "original"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eiffel Tower",
+     "ev": [
+      "330",
+      "eiffel",
+      "tower",
+      "height"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Taipei 101",
+     "ev": [
+      "508",
+      "taipei",
+      "101",
+      "height"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "CN Tower",
+     "ev": [
+      "553",
+      "tower"
+     ]
+    }
+   ]
+  }
+ ]
+}

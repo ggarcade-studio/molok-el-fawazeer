@@ -1,0 +1,758 @@
+{
+ "pack": "w-animals-4",
+ "questions": [
+  {
+   "id": "w-animals-4-001",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي حيوان من دول يقدر ينام وهو واقف؟",
+    "en": "Which farm animal can sleep standing up?"
+   },
+   "a": {
+    "ar": "الحصان",
+    "en": "Horse"
+   },
+   "x": [
+    {
+     "ar": "الخروف",
+     "en": "Sheep"
+    },
+    {
+     "ar": "المعزة",
+     "en": "Goat"
+    },
+    {
+     "ar": "الأرنب",
+     "en": "Rabbit"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Horse",
+     "ev": [
+      "Horse",
+      "can",
+      "sleep",
+      "standing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-002",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مجموعة الأسود مع بعض اسمها بالإنجليزي إيه؟",
+    "en": "What is a group of lions called?"
+   },
+   "a": {
+    "ar": "pride",
+    "en": "A pride"
+   },
+   "x": [
+    {
+     "ar": "pack",
+     "en": "A pack"
+    },
+    {
+     "ar": "herd",
+     "en": "A herd"
+    },
+    {
+     "ar": "school",
+     "en": "A school"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lion",
+     "ev": [
+      "pride",
+      "groups",
+      "lions",
+      "social"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-003",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي طائر هو الوحيد اللي يقدر يطير لورا؟",
+    "en": "Which bird can fly backwards?"
+   },
+   "a": {
+    "ar": "الطائر الطنان",
+    "en": "Hummingbird"
+   },
+   "x": [
+    {
+     "ar": "الحمامة",
+     "en": "Pigeon"
+    },
+    {
+     "ar": "النسر",
+     "en": "Eagle"
+    },
+    {
+     "ar": "البومة",
+     "en": "Owl"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hummingbird",
+     "ev": [
+      "Hummingbird",
+      "can",
+      "hover"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-004",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الكوالا بتاكل أساسًا ورق شجر إيه؟",
+    "en": "Koalas live mostly on the leaves of which tree?"
+   },
+   "a": {
+    "ar": "الكافور",
+    "en": "Eucalyptus"
+   },
+   "x": [
+    {
+     "ar": "البامبو",
+     "en": "Bamboo"
+    },
+    {
+     "ar": "المانجا",
+     "en": "Mango"
+    },
+    {
+     "ar": "الزيتون",
+     "en": "Olive"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koala",
+     "ev": [
+      "Eucalyptus",
+      "koalas",
+      "leaves",
+      "trees"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-005",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الباندا بتقضي أغلب يومها بتاكل إيه؟",
+    "en": "What does the giant panda spend most of its day eating?"
+   },
+   "a": {
+    "ar": "البامبو",
+    "en": "Bamboo"
+   },
+   "x": [
+    {
+     "ar": "السمك",
+     "en": "Fish"
+    },
+    {
+     "ar": "العسل",
+     "en": "Honey"
+    },
+    {
+     "ar": "الموز",
+     "en": "Bananas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giant panda",
+     "ev": [
+      "Bamboo",
+      "giant",
+      "panda",
+      "dietary"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-006",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بيضة أنهي طائر هي أكبر بيضة؟",
+    "en": "Which bird lays the largest eggs of any living bird?"
+   },
+   "a": {
+    "ar": "النعامة",
+    "en": "Ostrich"
+   },
+   "x": [
+    {
+     "ar": "البطريق",
+     "en": "Penguin"
+    },
+    {
+     "ar": "البجعة",
+     "en": "Pelican"
+    },
+    {
+     "ar": "النسر",
+     "en": "Eagle"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Common ostrich",
+     "ev": [
+      "Ostrich",
+      "bird",
+      "lays",
+      "largest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-007",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الأخطبوط لون دمه إيه؟",
+    "en": "What colour is an octopus's blood?"
+   },
+   "a": {
+    "ar": "أزرق",
+    "en": "Blue"
+   },
+   "x": [
+    {
+     "ar": "أخضر",
+     "en": "Green"
+    },
+    {
+     "ar": "أسود",
+     "en": "Black"
+    },
+    {
+     "ar": "أصفر",
+     "en": "Yellow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Octopus",
+     "ev": [
+      "Blue",
+      "octopuses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-008",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الحرباية بتغير لونها أساسًا ليه؟",
+    "en": "Chameleons change colour mostly to send signals and to control what?"
+   },
+   "a": {
+    "ar": "حرارة جسمها",
+    "en": "Body temperature"
+   },
+   "x": [
+    {
+     "ar": "جوعها",
+     "en": "Hunger"
+    },
+    {
+     "ar": "سمعها",
+     "en": "Hearing"
+    },
+    {
+     "ar": "سرعتها",
+     "en": "Speed"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chameleon",
+     "ev": [
+      "Body temperature",
+      "chameleon",
+      "change",
+      "colour"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-009",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الدلافين والخفافيش بيعرفوا طريقهم بإيه؟",
+    "en": "What do bats and dolphins use to find their way?"
+   },
+   "a": {
+    "ar": "صدى الصوت",
+    "en": "Echolocation"
+   },
+   "x": [
+    {
+     "ar": "الشم",
+     "en": "Smell"
+    },
+    {
+     "ar": "المغناطيس",
+     "en": "Magnets"
+    },
+    {
+     "ar": "النجوم",
+     "en": "The stars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Animal echolocation",
+     "ev": [
+      "Echolocation",
+      "bats"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-010",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الأنثى في أنهي حيوان عندها كيس بتشيل فيه ابنها؟",
+    "en": "Which of these animals carries its baby in a pouch?"
+   },
+   "a": {
+    "ar": "الوومبات",
+    "en": "Wombat"
+   },
+   "x": [
+    {
+     "ar": "الراكون",
+     "en": "Raccoon"
+    },
+    {
+     "ar": "الثعلب",
+     "en": "Fox"
+    },
+    {
+     "ar": "القندس",
+     "en": "Beaver"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wombat",
+     "ev": [
+      "Wombat",
+      "animals",
+      "pouch",
+      "marsupial"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-011",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "القندس مشهور بإنه بيبني إيه؟",
+    "en": "What is the beaver famous for building?"
+   },
+   "a": {
+    "ar": "سدود",
+    "en": "Dams"
+   },
+   "x": [
+    {
+     "ar": "أعشاش في الشجر",
+     "en": "Tree nests"
+    },
+    {
+     "ar": "أنفاق في الرمل",
+     "en": "Sand tunnels"
+    },
+    {
+     "ar": "كباري",
+     "en": "Bridges"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beaver",
+     "ev": [
+      "Dams",
+      "beavers",
+      "building"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-012",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي حيوان عنده أطول رقبة بس نفس عدد فقرات رقبة الإنسان؟",
+    "en": "Which animal has the same number of neck bones as we do, only far longer?"
+   },
+   "a": {
+    "ar": "الزرافة",
+    "en": "Giraffe"
+   },
+   "x": [
+    {
+     "ar": "النعامة",
+     "en": "Ostrich"
+    },
+    {
+     "ar": "التعبان",
+     "en": "Snake"
+    },
+    {
+     "ar": "اللاما",
+     "en": "Llama"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Giraffe",
+     "ev": [
+      "Giraffe",
+      "neck",
+      "cervical",
+      "vertebrae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-013",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "السمكة اللي بتنفخ نفسها لما تخاف اسمها إيه؟",
+    "en": "Which fish blows itself up like a ball when threatened?"
+   },
+   "a": {
+    "ar": "سمكة الأرنب (القراض)",
+    "en": "Pufferfish"
+   },
+   "x": [
+    {
+     "ar": "السلمون",
+     "en": "Salmon"
+    },
+    {
+     "ar": "التونة",
+     "en": "Tuna"
+    },
+    {
+     "ar": "القرش",
+     "en": "Shark"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pufferfish",
+     "ev": [
+      "Pufferfish",
+      "tetraodontidae",
+      "balloonfishes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-014",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي حيوان بحري عنده 3 قلوب وأغلب خلاياه العصبية في دراعاته؟",
+    "en": "Which sea animal has three hearts and most of its nerve cells in its arms?"
+   },
+   "a": {
+    "ar": "الأخطبوط",
+    "en": "Octopus"
+   },
+   "x": [
+    {
+     "ar": "القرش",
+     "en": "Shark"
+    },
+    {
+     "ar": "السلحفاة",
+     "en": "Turtle"
+    },
+    {
+     "ar": "الدولفين",
+     "en": "Dolphin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Octopus",
+     "ev": [
+      "Octopus",
+      "seabed",
+      "animals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-015",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الحيوان اللي بيرضع وبيبيض في نفس الوقت؟",
+    "en": "Which mammal lays eggs?"
+   },
+   "a": {
+    "ar": "البلاتيبوس",
+    "en": "Platypus"
+   },
+   "x": [
+    {
+     "ar": "الخفاش",
+     "en": "Bat"
+    },
+    {
+     "ar": "الدولفين",
+     "en": "Dolphin"
+    },
+    {
+     "ar": "الكنغر",
+     "en": "Kangaroo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Platypus",
+     "ev": [
+      "Platypus",
+      "mammals",
+      "eggs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-016",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "البطريق طائر بس مش بيطير.",
+    "en": "A penguin is a bird that cannot fly."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penguin",
+     "ev": [
+      "Penguin",
+      "birds",
+      "flightless"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-017",
+   "cat": "w-animals",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "القطط بتقع دايمًا على ضهرها.",
+    "en": "Cats always land on their backs."
+   },
+   "a": false,
+   "note": {
+    "ar": "القطة بتلف جسمها وتقع على رجليها في الغالب.",
+    "en": "Cats twist in the air and usually land on their feet."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cat righting reflex",
+     "ev": [
+      "Cat righting reflex",
+      "cats",
+      "land",
+      "feet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-018",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "السلحفاة ممكن تعيش أكتر من 100 سنة.",
+    "en": "Some tortoises live for more than 100 years."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tortoise",
+     "ev": [
+      "Tortoise",
+      "100"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-019",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "البعوض اللي بيقرص هو الأنثى بس.",
+    "en": "Only female mosquitoes bite."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mosquito",
+     "ev": [
+      "females",
+      "mosquitoes",
+      "blood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-020",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الفراشة بتعيش عشر سنين.",
+    "en": "Butterflies live for about ten years."
+   },
+   "a": false,
+   "note": {
+    "ar": "أغلب الفراشات بتعيش أيام أو أسابيع.",
+    "en": "Most adult butterflies live for days or weeks."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Butterfly",
+     "ev": [
+      "Butterfly",
+      "years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-021",
+   "cat": "w-animals",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "الحوت الأزرق أكبر حيوان عاش على الأرض، أكبر من الديناصورات.",
+    "en": "The blue whale is the largest animal known to have ever lived, bigger than any dinosaur."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue whale",
+     "ev": [
+      "Blue whale",
+      "largest",
+      "animals",
+      "ever"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-animals-4-022",
+   "cat": "w-animals",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الغراب بيستخدم أدوات عشان يوصل للأكل.",
+    "en": "Some crows make and use tools to get food."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "New Caledonian crow",
+     "ev": [
+      "New Caledonian crow",
+      "crows",
+      "tools"
+     ]
+    }
+   ]
+  }
+ ]
+}

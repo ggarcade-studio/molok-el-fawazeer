@@ -1,0 +1,4569 @@
+{
+ "pack": "w-food-4",
+ "questions": [
+  {
+   "id": "w-food-4-001",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لازانيا أكلة من أنهي بلد؟",
+    "en": "Which country is Lasagne from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lasagna",
+     "ev": [
+      "Italy",
+      "lasagna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-004",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "البرياني أكلة أصلها من الهند.",
+    "en": "Biryani is a dish from India."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Biryani",
+     "ev": [
+      "India",
+      "biryani",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-008",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "توم يام أكلة أصلها من الصين.",
+    "en": "Tom yum is a dish from China."
+   },
+   "a": false,
+   "note": {
+    "ar": "توم يام أكلة أصلها من تايلاند.",
+    "en": "Tom yum is a dish from Thailand."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tom yum",
+     "ev": [
+      "Thailand",
+      "tom",
+      "yum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-010",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت بان مي، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Bánh mì, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "فيتنام",
+    "en": "Vietnam"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bánh mì",
+     "ev": [
+      "Vietnam",
+      "banh",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-011",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "دم سم أكلة من أنهي بلد؟",
+    "en": "Which country is Dim sum from?"
+   },
+   "a": {
+    "ar": "الصين",
+    "en": "China"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dim sum",
+     "ev": [
+      "China",
+      "dim",
+      "sum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-012",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "باييا أكلة أصلها من إسبانيا.",
+    "en": "Paella is a dish from Spain."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paella",
+     "ev": [
+      "Spain",
+      "paella",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-014",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت تاباس، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Tapas, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tapas",
+     "ev": [
+      "Spain",
+      "tapas",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-015",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "جيروس أكلة من أنهي بلد؟",
+    "en": "Which country is Gyros from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gyros",
+     "ev": [
+      "Greece",
+      "gyros"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-016",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "سوفلاكي أكلة أصلها من المجر.",
+    "en": "Souvlaki is a dish from Hungary."
+   },
+   "a": false,
+   "note": {
+    "ar": "سوفلاكي أكلة أصلها من اليونان.",
+    "en": "Souvlaki is a dish from Greece."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Souvlaki",
+     "ev": [
+      "Greece",
+      "souvlaki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-018",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت كيش لورين، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Quiche, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Quiche",
+     "ev": [
+      "France",
+      "quiche"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-019",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "بريتزل أكلة من أنهي بلد؟",
+    "en": "Which country is Pretzel from?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pretzel",
+     "ev": [
+      "Germany",
+      "pretzel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-020",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "شنيتزل فيينا أكلة أصلها من النمسا.",
+    "en": "Wiener schnitzel is a dish from Austria."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wiener schnitzel",
+     "ev": [
+      "Austria",
+      "wienerschnitzel",
+      "schnitzel02",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-021",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "ستروجانوف أكلة من أنهي بلد؟",
+    "en": "Which country is Beef Stroganoff from?"
+   },
+   "a": {
+    "ar": "روسيا",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beef Stroganoff",
+     "ev": [
+      "Russia",
+      "beef",
+      "stroganoff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-022",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت جولاش، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Goulash, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "المجر",
+    "en": "Hungary"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Goulash",
+     "ev": [
+      "Hungary",
+      "goulash",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-024",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "بوتين (بطاطس بالجبنة والصوص) أكلة أصلها من فنزويلا.",
+    "en": "Poutine is a dish from Venezuela."
+   },
+   "a": false,
+   "note": {
+    "ar": "بوتين (بطاطس بالجبنة والصوص) أكلة أصلها من كندا.",
+    "en": "Poutine is a dish from Canada."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poutine",
+     "ev": [
+      "Canada",
+      "poutine",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-026",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت ناسي جورنج، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Nasi goreng, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "إندونيسيا",
+    "en": "Indonesia"
+   },
+   "x": [
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "فيتنام",
+     "en": "Vietnam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nasi goreng",
+     "ev": [
+      "Indonesia",
+      "nasi",
+      "goreng",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-028",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "تيمبورا أكلة أصلها من اليابان.",
+    "en": "Tempura is a dish from Japan."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tempura",
+     "ev": [
+      "Japan",
+      "tempura",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-029",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "جواكامولي أكلة من أنهي بلد؟",
+    "en": "Which country is Guacamole from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "فنزويلا",
+     "en": "Venezuela"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guacamole",
+     "ev": [
+      "Mexico",
+      "guacamole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-030",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت ساموسا، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Samosa, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "الهند",
+    "en": "India"
+   },
+   "x": [
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "الفلبين",
+     "en": "Philippines"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samosa",
+     "ev": [
+      "India",
+      "samosa",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-031",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "فيش آند تشيبس أكلة من أنهي بلد؟",
+    "en": "Which country is Fish and chips from?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "المجر",
+     "en": "Hungary"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fish and chips",
+     "ev": [
+      "England",
+      "fish",
+      "chips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-032",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "كلام تشاودر (شوربة المحار) أكلة أصلها من بيرو.",
+    "en": "Clam chowder is a dish from Peru."
+   },
+   "a": false,
+   "note": {
+    "ar": "كلام تشاودر (شوربة المحار) أكلة أصلها من أمريكا.",
+    "en": "Clam chowder is a dish from the United States."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Clam chowder",
+     "ev": [
+      "United States",
+      "clams",
+      "chowder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-036",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "هاجيس أكلة أصلها من اسكتلندا.",
+    "en": "Haggis is a dish from Scotland."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Haggis",
+     "ev": [
+      "Scotland",
+      "haggis",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-038",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت بيروجي، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Pierogi, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "بولندا",
+    "en": "Poland"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pierogi",
+     "ev": [
+      "Poland",
+      "pierogi",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-039",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "ستروبفافل أكلة من أنهي بلد؟",
+    "en": "Which country is Stroopwafel from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stroopwafel",
+     "ev": [
+      "Netherlands",
+      "stroopwafels"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-040",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "خاتشابوري أكلة أصلها من النمسا.",
+    "en": "Khachapuri is a dish from Austria."
+   },
+   "a": false,
+   "note": {
+    "ar": "خاتشابوري أكلة أصلها من جورجيا.",
+    "en": "Khachapuri is a dish from Georgia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khachapuri",
+     "ev": [
+      "Georgia",
+      "khachapuri",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-041",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لامنجتون أكلة من أنهي بلد؟",
+    "en": "Which country is Lamington from?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lamington",
+     "ev": [
+      "Australia",
+      "lamington"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-042",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "لو طلبت بيلتونج، يبقى بتاكل أكل أنهي بلد؟",
+    "en": "If you order Biltong, which country's food are you eating?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "إندونيسيا",
+     "en": "Indonesia"
+    },
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Biltong",
+     "ev": [
+      "South Africa",
+      "biltong",
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-043",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "dish-country",
+   "q": {
+    "ar": "جيرك تشيكن أكلة من أنهي بلد؟",
+    "en": "Which country is Jerk chicken from?"
+   },
+   "a": {
+    "ar": "جامايكا",
+    "en": "Jamaica"
+   },
+   "x": [
+    {
+     "ar": "بيرو",
+     "en": "Peru"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jerk (cooking)",
+     "ev": [
+      "Jamaica",
+      "jerky",
+      "chicken"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-044",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "set": "dish-country",
+   "q": {
+    "ar": "تشيكن كييف أكلة أصلها من أوكرانيا.",
+    "en": "Chicken Kyiv is a dish from Ukraine."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chicken Kiev",
+     "ev": [
+      "Ukraine",
+      "chicken",
+      "kyiv",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-045",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الموتزاريلا أصلها منين؟",
+    "en": "Where does mozzarella cheese come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "mozzarella",
+     "ev": [
+      "Italy",
+      "mozzarella",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-046",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة البارميزان أصلها منين؟",
+    "en": "Where does Parmesan cheese come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parmesan",
+     "ev": [
+      "Italy",
+      "parmesan",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-047",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الشيدر أصلها منين؟",
+    "en": "Where does Cheddar cheese come from?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cheddar",
+     "ev": [
+      "England",
+      "cheddar",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-048",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الجودة أصلها منين؟",
+    "en": "Where does Gouda cheese come from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gouda cheese",
+     "ev": [
+      "Netherlands",
+      "gouda",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-049",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الإيدام (الفلمنك) أصلها منين؟",
+    "en": "Where does Edam cheese come from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edam cheese",
+     "ev": [
+      "Netherlands",
+      "edam",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-050",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الروكفور أصلها منين؟",
+    "en": "Where does Roquefort cheese come from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roquefort",
+     "ev": [
+      "France",
+      "roquefort",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-051",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الكاممبير أصلها منين؟",
+    "en": "Where does Camembert cheese come from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Camembert",
+     "ev": [
+      "France",
+      "camembert",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-052",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة البري أصلها منين؟",
+    "en": "Where does Brie cheese come from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brie",
+     "ev": [
+      "France",
+      "brie",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-053",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الجرويير أصلها منين؟",
+    "en": "Where does Gruyère cheese come from?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gruyère cheese",
+     "ev": [
+      "Switzerland",
+      "gruyere",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-054",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الإيمنتال أم خروم أصلها منين؟",
+    "en": "Where does Emmental cheese come from?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Emmental cheese",
+     "ev": [
+      "Switzerland",
+      "emmental",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-055",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الفيتا أصلها منين؟",
+    "en": "Where does feta cheese come from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Feta",
+     "ev": [
+      "Greece",
+      "feta",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-056",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الحلوم أصلها منين؟",
+    "en": "Where does halloumi cheese come from?"
+   },
+   "a": {
+    "ar": "قبرص",
+    "en": "Cyprus"
+   },
+   "x": [
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "halloumi",
+     "ev": [
+      "Cyprus",
+      "halloumi",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-057",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الدمياطي أصلها منين؟",
+    "en": "Where does Domiati cheese come from?"
+   },
+   "a": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Domiati",
+     "ev": [
+      "Egypt",
+      "domiati",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-058",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الجورجونزولا أصلها منين؟",
+    "en": "Where does Gorgonzola cheese come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gorgonzola",
+     "ev": [
+      "Italy",
+      "gorgonzola",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-059",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة المانشيجو أصلها منين؟",
+    "en": "Where does Manchego cheese come from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Manchego",
+     "ev": [
+      "Spain",
+      "manchego",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-060",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الريكوتا أصلها منين؟",
+    "en": "Where does ricotta cheese come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "قبرص",
+     "en": "Cyprus"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ricotta",
+     "ev": [
+      "Italy",
+      "ricotta",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-061",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "cheese-country",
+   "q": {
+    "ar": "جبنة الهافارتي أصلها منين؟",
+    "en": "Where does Havarti cheese come from?"
+   },
+   "a": {
+    "ar": "الدنمارك",
+    "en": "Denmark"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Havarti",
+     "ev": [
+      "Denmark",
+      "havarti",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-062",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش جبنة؟",
+    "en": "Which of these is not a cheese?"
+   },
+   "a": {
+    "ar": "تاباسكو",
+    "en": "Tabasco"
+   },
+   "x": [
+    {
+     "ar": "جودة",
+     "en": "Gouda"
+    },
+    {
+     "ar": "بارميزان",
+     "en": "Parmesan"
+    },
+    {
+     "ar": "روكفور",
+     "en": "Roquefort"
+    }
+   ],
+   "why": {
+    "ar": "تاباسكو صوص، والباقي جبنة.",
+    "en": "Tabasco is a sauce; each of the others is a cheese."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tabasco sauce",
+     "ev": [
+      "Tabasco",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gouda cheese",
+     "ev": [
+      "Gouda",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Parmesan",
+     "ev": [
+      "Parmesan",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roquefort",
+     "ev": [
+      "Roquefort",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-063",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش جبنة؟",
+    "en": "Which of these is not a cheese?"
+   },
+   "a": {
+    "ar": "القرفة",
+    "en": "Cinnamon"
+   },
+   "x": [
+    {
+     "ar": "موتزاريلا",
+     "en": "Mozzarella"
+    },
+    {
+     "ar": "شيدر",
+     "en": "Cheddar"
+    },
+    {
+     "ar": "بري",
+     "en": "Brie"
+    }
+   ],
+   "why": {
+    "ar": "القرفة بهارات، والباقي جبنة.",
+    "en": "Cinnamon is a spice; each of the others is a cheese."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cinnamon",
+     "ev": [
+      "Cinnamon",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mozzarella",
+     "ev": [
+      "Mozzarella",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheddar",
+     "ev": [
+      "Cheddar",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brie",
+     "ev": [
+      "Brie",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-064",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش جبنة؟",
+    "en": "Which of these is not a cheese?"
+   },
+   "a": {
+    "ar": "كابتشينو",
+    "en": "Cappuccino"
+   },
+   "x": [
+    {
+     "ar": "روكفور",
+     "en": "Roquefort"
+    },
+    {
+     "ar": "بري",
+     "en": "Brie"
+    },
+    {
+     "ar": "جودة",
+     "en": "Gouda"
+    }
+   ],
+   "why": {
+    "ar": "كابتشينو قهوة، والباقي جبنة.",
+    "en": "Cappuccino is a coffee drink; each of the others is a cheese."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cappuccino",
+     "ev": [
+      "Cappuccino",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roquefort",
+     "ev": [
+      "Roquefort",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brie",
+     "ev": [
+      "Brie",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gouda cheese",
+     "ev": [
+      "Gouda",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-065",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش جبنة؟",
+    "en": "Which of these is not a cheese?"
+   },
+   "a": {
+    "ar": "تيراميسو",
+    "en": "Tiramisu"
+   },
+   "x": [
+    {
+     "ar": "بارميزان",
+     "en": "Parmesan"
+    },
+    {
+     "ar": "موتزاريلا",
+     "en": "Mozzarella"
+    },
+    {
+     "ar": "شيدر",
+     "en": "Cheddar"
+    }
+   ],
+   "why": {
+    "ar": "تيراميسو كيك أو حلو، والباقي جبنة.",
+    "en": "Tiramisu is a cake or dessert; each of the others is a cheese."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiramisu",
+     "ev": [
+      "Tiramisu",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Parmesan",
+     "ev": [
+      "Parmesan",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mozzarella",
+     "ev": [
+      "Mozzarella",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheddar",
+     "ev": [
+      "Cheddar",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-066",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش مكرونة؟",
+    "en": "Which of these is not a kind of pasta?"
+   },
+   "a": {
+    "ar": "تشاباتا",
+    "en": "Ciabatta"
+   },
+   "x": [
+    {
+     "ar": "فوسيلي",
+     "en": "Fusilli"
+    },
+    {
+     "ar": "رافيولي",
+     "en": "Ravioli"
+    },
+    {
+     "ar": "سباجيتي",
+     "en": "Spaghetti"
+    }
+   ],
+   "why": {
+    "ar": "تشاباتا عيش، والباقي مكرونة.",
+    "en": "Ciabatta is a kind of bread; each of the others is a kind of pasta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ciabatta",
+     "ev": [
+      "Ciabatta",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fusilli",
+     "ev": [
+      "Fusilli",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ravioli",
+     "ev": [
+      "Ravioli",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spaghetti",
+     "ev": [
+      "Spaghetti",
+      "pasta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-067",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش مكرونة؟",
+    "en": "Which of these is not a kind of pasta?"
+   },
+   "a": {
+    "ar": "هولانديز",
+    "en": "Hollandaise"
+   },
+   "x": [
+    {
+     "ar": "فيتوتشيني",
+     "en": "Fettuccine"
+    },
+    {
+     "ar": "بيني",
+     "en": "Penne"
+    },
+    {
+     "ar": "ماكروني (المقصوصة)",
+     "en": "Macaroni"
+    }
+   ],
+   "why": {
+    "ar": "هولانديز صوص، والباقي مكرونة.",
+    "en": "Hollandaise is a sauce; each of the others is a kind of pasta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hollandaise sauce",
+     "ev": [
+      "Hollandaise",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fettuccine",
+     "ev": [
+      "Fettuccine",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penne",
+     "ev": [
+      "Penne",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macaroni",
+     "ev": [
+      "Macaroni",
+      "pasta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-068",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش مكرونة؟",
+    "en": "Which of these is not a kind of pasta?"
+   },
+   "a": {
+    "ar": "بارميزان",
+    "en": "Parmesan"
+   },
+   "x": [
+    {
+     "ar": "فيتوتشيني",
+     "en": "Fettuccine"
+    },
+    {
+     "ar": "فوسيلي",
+     "en": "Fusilli"
+    },
+    {
+     "ar": "رافيولي",
+     "en": "Ravioli"
+    }
+   ],
+   "why": {
+    "ar": "بارميزان جبنة، والباقي مكرونة.",
+    "en": "Parmesan is a cheese; each of the others is a kind of pasta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Parmesan",
+     "ev": [
+      "Parmesan",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fettuccine",
+     "ev": [
+      "Fettuccine",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fusilli",
+     "ev": [
+      "Fusilli",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ravioli",
+     "ev": [
+      "Ravioli",
+      "pasta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-069",
+   "cat": "w-food",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش مكرونة؟",
+    "en": "Which of these is not a kind of pasta?"
+   },
+   "a": {
+    "ar": "الكمون",
+    "en": "Cumin"
+   },
+   "x": [
+    {
+     "ar": "بيني",
+     "en": "Penne"
+    },
+    {
+     "ar": "سباجيتي",
+     "en": "Spaghetti"
+    },
+    {
+     "ar": "ماكروني (المقصوصة)",
+     "en": "Macaroni"
+    }
+   ],
+   "why": {
+    "ar": "الكمون بهارات، والباقي مكرونة.",
+    "en": "Cumin is a spice; each of the others is a kind of pasta."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cumin",
+     "ev": [
+      "Cumin",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penne",
+     "ev": [
+      "Penne",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spaghetti",
+     "ev": [
+      "Spaghetti",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macaroni",
+     "ev": [
+      "Macaroni",
+      "pasta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-070",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش عيش؟",
+    "en": "Which of these is not a kind of bread?"
+   },
+   "a": {
+    "ar": "موكا",
+    "en": "Mocha"
+   },
+   "x": [
+    {
+     "ar": "فوكاتشيا",
+     "en": "Focaccia"
+    },
+    {
+     "ar": "تورتيلا",
+     "en": "Tortilla"
+    },
+    {
+     "ar": "باجيت",
+     "en": "Baguette"
+    }
+   ],
+   "why": {
+    "ar": "موكا قهوة، والباقي عيش.",
+    "en": "Mocha is a coffee drink; each of the others is a kind of bread."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caffè mocha",
+     "ev": [
+      "Caffè mocha",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Focaccia",
+     "ev": [
+      "Focaccia",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tortilla",
+     "ev": [
+      "Tortilla",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baguette",
+     "ev": [
+      "Baguette",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-071",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش عيش؟",
+    "en": "Which of these is not a kind of bread?"
+   },
+   "a": {
+    "ar": "التونة",
+    "en": "Tuna"
+   },
+   "x": [
+    {
+     "ar": "عيش بيتا",
+     "en": "Pita"
+    },
+    {
+     "ar": "تشاباتا",
+     "en": "Ciabatta"
+    },
+    {
+     "ar": "نان",
+     "en": "Naan"
+    }
+   ],
+   "why": {
+    "ar": "التونة سمك، والباقي عيش.",
+    "en": "Tuna is a fish; each of the others is a kind of bread."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tuna",
+     "ev": [
+      "Tuna",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pita",
+     "ev": [
+      "Pita",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ciabatta",
+     "ev": [
+      "Ciabatta",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naan",
+     "ev": [
+      "Naan",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-072",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش عيش؟",
+    "en": "Which of these is not a kind of bread?"
+   },
+   "a": {
+    "ar": "ماكروني (المقصوصة)",
+    "en": "Macaroni"
+   },
+   "x": [
+    {
+     "ar": "باجيت",
+     "en": "Baguette"
+    },
+    {
+     "ar": "فوكاتشيا",
+     "en": "Focaccia"
+    },
+    {
+     "ar": "تورتيلا",
+     "en": "Tortilla"
+    }
+   ],
+   "why": {
+    "ar": "ماكروني (المقصوصة) مكرونة، والباقي عيش.",
+    "en": "Macaroni is a kind of pasta; each of the others is a kind of bread."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Macaroni",
+     "ev": [
+      "Macaroni",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Baguette",
+     "ev": [
+      "Baguette",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Focaccia",
+     "ev": [
+      "Focaccia",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tortilla",
+     "ev": [
+      "Tortilla",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-073",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش عيش؟",
+    "en": "Which of these is not a kind of bread?"
+   },
+   "a": {
+    "ar": "فيتوتشيني",
+    "en": "Fettuccine"
+   },
+   "x": [
+    {
+     "ar": "تشاباتا",
+     "en": "Ciabatta"
+    },
+    {
+     "ar": "عيش بيتا",
+     "en": "Pita"
+    },
+    {
+     "ar": "نان",
+     "en": "Naan"
+    }
+   ],
+   "why": {
+    "ar": "فيتوتشيني مكرونة، والباقي عيش.",
+    "en": "Fettuccine is a kind of pasta; each of the others is a kind of bread."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fettuccine",
+     "ev": [
+      "Fettuccine",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ciabatta",
+     "ev": [
+      "Ciabatta",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pita",
+     "ev": [
+      "Pita",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Naan",
+     "ev": [
+      "Naan",
+      "bread"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-074",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش بهارات؟",
+    "en": "Which of these is not a spice?"
+   },
+   "a": {
+    "ar": "براونيز",
+    "en": "Brownie"
+   },
+   "x": [
+    {
+     "ar": "القرفة",
+     "en": "Cinnamon"
+    },
+    {
+     "ar": "الحبهان",
+     "en": "Cardamom"
+    },
+    {
+     "ar": "الكركم",
+     "en": "Turmeric"
+    }
+   ],
+   "why": {
+    "ar": "براونيز كيك أو حلو، والباقي بهارات.",
+    "en": "Brownie is a cake or dessert; each of the others is a spice."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chocolate brownie",
+     "ev": [
+      "Chocolate brownie",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cinnamon",
+     "ev": [
+      "Cinnamon",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cardamom",
+     "ev": [
+      "Cardamom",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turmeric",
+     "ev": [
+      "Turmeric",
+      "spice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-075",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش بهارات؟",
+    "en": "Which of these is not a spice?"
+   },
+   "a": {
+    "ar": "لاتيه",
+    "en": "Latte"
+   },
+   "x": [
+    {
+     "ar": "الزعفران",
+     "en": "Saffron"
+    },
+    {
+     "ar": "القرنفل",
+     "en": "Clove"
+    },
+    {
+     "ar": "الكمون",
+     "en": "Cumin"
+    }
+   ],
+   "why": {
+    "ar": "لاتيه قهوة، والباقي بهارات.",
+    "en": "Latte is a coffee drink; each of the others is a spice."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Latte",
+     "ev": [
+      "Latte",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saffron",
+     "ev": [
+      "Saffron",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Clove",
+     "ev": [
+      "Clove",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumin",
+     "ev": [
+      "Cumin",
+      "spice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-076",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش بهارات؟",
+    "en": "Which of these is not a spice?"
+   },
+   "a": {
+    "ar": "فوسيلي",
+    "en": "Fusilli"
+   },
+   "x": [
+    {
+     "ar": "الحبهان",
+     "en": "Cardamom"
+    },
+    {
+     "ar": "الكمون",
+     "en": "Cumin"
+    },
+    {
+     "ar": "القرنفل",
+     "en": "Clove"
+    }
+   ],
+   "why": {
+    "ar": "فوسيلي مكرونة، والباقي بهارات.",
+    "en": "Fusilli is a kind of pasta; each of the others is a spice."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fusilli",
+     "ev": [
+      "Fusilli",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cardamom",
+     "ev": [
+      "Cardamom",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cumin",
+     "ev": [
+      "Cumin",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Clove",
+     "ev": [
+      "Clove",
+      "spice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-077",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش بهارات؟",
+    "en": "Which of these is not a spice?"
+   },
+   "a": {
+    "ar": "جودة",
+    "en": "Gouda"
+   },
+   "x": [
+    {
+     "ar": "الكركم",
+     "en": "Turmeric"
+    },
+    {
+     "ar": "القرفة",
+     "en": "Cinnamon"
+    },
+    {
+     "ar": "الزعفران",
+     "en": "Saffron"
+    }
+   ],
+   "why": {
+    "ar": "جودة جبنة، والباقي بهارات.",
+    "en": "Gouda is a cheese; each of the others is a spice."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gouda cheese",
+     "ev": [
+      "Gouda",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Turmeric",
+     "ev": [
+      "Turmeric",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cinnamon",
+     "ev": [
+      "Cinnamon",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Saffron",
+     "ev": [
+      "Saffron",
+      "spice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-078",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش حمضيات؟",
+    "en": "Which of these is not a citrus fruit?"
+   },
+   "a": {
+    "ar": "كاتشب",
+    "en": "Ketchup"
+   },
+   "x": [
+    {
+     "ar": "الجريب فروت",
+     "en": "Grapefruit"
+    },
+    {
+     "ar": "البرتقان",
+     "en": "Orange"
+    },
+    {
+     "ar": "اللايم",
+     "en": "Lime"
+    }
+   ],
+   "why": {
+    "ar": "كاتشب صوص، والباقي حمضيات.",
+    "en": "Ketchup is a sauce; each of the others is a citrus fruit."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "Ketchup",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Grapefruit",
+     "ev": [
+      "Grapefruit",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Orange (fruit)",
+     "ev": [
+      "Orange",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lime (fruit)",
+     "ev": [
+      "Lime",
+      "citrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-079",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش حمضيات؟",
+    "en": "Which of these is not a citrus fruit?"
+   },
+   "a": {
+    "ar": "الأنشوجة",
+    "en": "Anchovy"
+   },
+   "x": [
+    {
+     "ar": "البوميلو",
+     "en": "Pomelo"
+    },
+    {
+     "ar": "اليوسفي",
+     "en": "Mandarin orange"
+    },
+    {
+     "ar": "الليمون",
+     "en": "Lemon"
+    }
+   ],
+   "why": {
+    "ar": "الأنشوجة سمك، والباقي حمضيات.",
+    "en": "Anchovy is a fish; each of the others is a citrus fruit."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Anchovy",
+     "ev": [
+      "Anchovy",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pomelo",
+     "ev": [
+      "Pomelo",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mandarin orange",
+     "ev": [
+      "Mandarin orange",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lemon",
+     "ev": [
+      "Lemon",
+      "citrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-080",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش حمضيات؟",
+    "en": "Which of these is not a citrus fruit?"
+   },
+   "a": {
+    "ar": "شيدر",
+    "en": "Cheddar"
+   },
+   "x": [
+    {
+     "ar": "الليمون",
+     "en": "Lemon"
+    },
+    {
+     "ar": "اليوسفي",
+     "en": "Mandarin orange"
+    },
+    {
+     "ar": "الجريب فروت",
+     "en": "Grapefruit"
+    }
+   ],
+   "why": {
+    "ar": "شيدر جبنة، والباقي حمضيات.",
+    "en": "Cheddar is a cheese; each of the others is a citrus fruit."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cheddar",
+     "ev": [
+      "Cheddar",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lemon",
+     "ev": [
+      "Lemon",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mandarin orange",
+     "ev": [
+      "Mandarin orange",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Grapefruit",
+     "ev": [
+      "Grapefruit",
+      "citrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-081",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش حمضيات؟",
+    "en": "Which of these is not a citrus fruit?"
+   },
+   "a": {
+    "ar": "مايونيز",
+    "en": "Mayonnaise"
+   },
+   "x": [
+    {
+     "ar": "اللايم",
+     "en": "Lime"
+    },
+    {
+     "ar": "البرتقان",
+     "en": "Orange"
+    },
+    {
+     "ar": "البوميلو",
+     "en": "Pomelo"
+    }
+   ],
+   "why": {
+    "ar": "مايونيز صوص، والباقي حمضيات.",
+    "en": "Mayonnaise is a sauce; each of the others is a citrus fruit."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mayonnaise",
+     "ev": [
+      "Mayonnaise",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lime (fruit)",
+     "ev": [
+      "Lime",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Orange (fruit)",
+     "ev": [
+      "Orange",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pomelo",
+     "ev": [
+      "Pomelo",
+      "citrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-082",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش سمك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "البرتقان",
+    "en": "Orange"
+   },
+   "x": [
+    {
+     "ar": "الأنشوجة",
+     "en": "Anchovy"
+    },
+    {
+     "ar": "الرنجة",
+     "en": "Herring"
+    },
+    {
+     "ar": "التونة",
+     "en": "Tuna"
+    }
+   ],
+   "why": {
+    "ar": "البرتقان حمضيات، والباقي سمك.",
+    "en": "Orange is a citrus fruit; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Orange (fruit)",
+     "ev": [
+      "Orange",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anchovy",
+     "ev": [
+      "Anchovy",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Herring",
+     "ev": [
+      "Herring",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tuna",
+     "ev": [
+      "Tuna",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-083",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش سمك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "الجريب فروت",
+    "en": "Grapefruit"
+   },
+   "x": [
+    {
+     "ar": "المكاريل",
+     "en": "Mackerel"
+    },
+    {
+     "ar": "السلمون",
+     "en": "Salmon"
+    },
+    {
+     "ar": "السردين",
+     "en": "Sardine"
+    }
+   ],
+   "why": {
+    "ar": "الجريب فروت حمضيات، والباقي سمك.",
+    "en": "Grapefruit is a citrus fruit; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grapefruit",
+     "ev": [
+      "Grapefruit",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mackerel",
+     "ev": [
+      "Mackerel",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salmon",
+     "ev": [
+      "Salmon",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sardine",
+     "ev": [
+      "Sardine",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-084",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش سمك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "مافن",
+    "en": "Muffin"
+   },
+   "x": [
+    {
+     "ar": "التونة",
+     "en": "Tuna"
+    },
+    {
+     "ar": "المكاريل",
+     "en": "Mackerel"
+    },
+    {
+     "ar": "السردين",
+     "en": "Sardine"
+    }
+   ],
+   "why": {
+    "ar": "مافن كيك أو حلو، والباقي سمك.",
+    "en": "Muffin is a cake or dessert; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Muffin",
+     "ev": [
+      "Muffin",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tuna",
+     "ev": [
+      "Tuna",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mackerel",
+     "ev": [
+      "Mackerel",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sardine",
+     "ev": [
+      "Sardine",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-085",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش سمك؟",
+    "en": "Which of these is not a fish?"
+   },
+   "a": {
+    "ar": "أمريكانو",
+    "en": "Americano"
+   },
+   "x": [
+    {
+     "ar": "الأنشوجة",
+     "en": "Anchovy"
+    },
+    {
+     "ar": "الرنجة",
+     "en": "Herring"
+    },
+    {
+     "ar": "السلمون",
+     "en": "Salmon"
+    }
+   ],
+   "why": {
+    "ar": "أمريكانو قهوة، والباقي سمك.",
+    "en": "Americano is a coffee drink; each of the others is a fish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caffè americano",
+     "ev": [
+      "Caffè americano",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Anchovy",
+     "ev": [
+      "Anchovy",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Herring",
+     "ev": [
+      "Herring",
+      "fish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Salmon",
+     "ev": [
+      "Salmon",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-086",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش قهوة؟",
+    "en": "Which of these is not a coffee drink?"
+   },
+   "a": {
+    "ar": "بري",
+    "en": "Brie"
+   },
+   "x": [
+    {
+     "ar": "أمريكانو",
+     "en": "Americano"
+    },
+    {
+     "ar": "كابتشينو",
+     "en": "Cappuccino"
+    },
+    {
+     "ar": "ماكياتو",
+     "en": "Macchiato"
+    }
+   ],
+   "why": {
+    "ar": "بري جبنة، والباقي قهوة.",
+    "en": "Brie is a cheese; each of the others is a coffee drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brie",
+     "ev": [
+      "Brie",
+      "cheese"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè americano",
+     "ev": [
+      "Caffè americano",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cappuccino",
+     "ev": [
+      "Cappuccino",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè macchiato",
+     "ev": [
+      "Caffè macchiato",
+      "coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-087",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش قهوة؟",
+    "en": "Which of these is not a coffee drink?"
+   },
+   "a": {
+    "ar": "الحبهان",
+    "en": "Cardamom"
+   },
+   "x": [
+    {
+     "ar": "موكا",
+     "en": "Mocha"
+    },
+    {
+     "ar": "لاتيه",
+     "en": "Latte"
+    },
+    {
+     "ar": "فلات وايت",
+     "en": "Flat white"
+    }
+   ],
+   "why": {
+    "ar": "الحبهان بهارات، والباقي قهوة.",
+    "en": "Cardamom is a spice; each of the others is a coffee drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cardamom",
+     "ev": [
+      "Cardamom",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè mocha",
+     "ev": [
+      "Caffè mocha",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Latte",
+     "ev": [
+      "Latte",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Flat white",
+     "ev": [
+      "Flat white",
+      "coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-088",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش قهوة؟",
+    "en": "Which of these is not a coffee drink?"
+   },
+   "a": {
+    "ar": "بيستو",
+    "en": "Pesto"
+   },
+   "x": [
+    {
+     "ar": "فلات وايت",
+     "en": "Flat white"
+    },
+    {
+     "ar": "لاتيه",
+     "en": "Latte"
+    },
+    {
+     "ar": "ماكياتو",
+     "en": "Macchiato"
+    }
+   ],
+   "why": {
+    "ar": "بيستو صوص، والباقي قهوة.",
+    "en": "Pesto is a sauce; each of the others is a coffee drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pesto",
+     "ev": [
+      "Pesto",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Flat white",
+     "ev": [
+      "Flat white",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Latte",
+     "ev": [
+      "Latte",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè macchiato",
+     "ev": [
+      "Caffè macchiato",
+      "coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-089",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش قهوة؟",
+    "en": "Which of these is not a coffee drink?"
+   },
+   "a": {
+    "ar": "بيني",
+    "en": "Penne"
+   },
+   "x": [
+    {
+     "ar": "أمريكانو",
+     "en": "Americano"
+    },
+    {
+     "ar": "موكا",
+     "en": "Mocha"
+    },
+    {
+     "ar": "كابتشينو",
+     "en": "Cappuccino"
+    }
+   ],
+   "why": {
+    "ar": "بيني مكرونة، والباقي قهوة.",
+    "en": "Penne is a kind of pasta; each of the others is a coffee drink."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penne",
+     "ev": [
+      "Penne",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè americano",
+     "ev": [
+      "Caffè americano",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Caffè mocha",
+     "ev": [
+      "Caffè mocha",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cappuccino",
+     "ev": [
+      "Cappuccino",
+      "coffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-090",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش صوص؟",
+    "en": "Which of these is not a sauce?"
+   },
+   "a": {
+    "ar": "تورتيلا",
+    "en": "Tortilla"
+   },
+   "x": [
+    {
+     "ar": "تاباسكو",
+     "en": "Tabasco"
+    },
+    {
+     "ar": "بيستو",
+     "en": "Pesto"
+    },
+    {
+     "ar": "مايونيز",
+     "en": "Mayonnaise"
+    }
+   ],
+   "why": {
+    "ar": "تورتيلا عيش، والباقي صوص.",
+    "en": "Tortilla is a kind of bread; each of the others is a sauce."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tortilla",
+     "ev": [
+      "Tortilla",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabasco sauce",
+     "ev": [
+      "Tabasco",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pesto",
+     "ev": [
+      "Pesto",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mayonnaise",
+     "ev": [
+      "Mayonnaise",
+      "sauce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-091",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش صوص؟",
+    "en": "Which of these is not a sauce?"
+   },
+   "a": {
+    "ar": "الزعفران",
+    "en": "Saffron"
+   },
+   "x": [
+    {
+     "ar": "كاتشب",
+     "en": "Ketchup"
+    },
+    {
+     "ar": "هولانديز",
+     "en": "Hollandaise"
+    },
+    {
+     "ar": "صويا صوص",
+     "en": "Soy sauce"
+    }
+   ],
+   "why": {
+    "ar": "الزعفران بهارات، والباقي صوص.",
+    "en": "Saffron is a spice; each of the others is a sauce."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saffron",
+     "ev": [
+      "Saffron",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "Ketchup",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hollandaise sauce",
+     "ev": [
+      "Hollandaise",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Soy sauce",
+     "ev": [
+      "Soy",
+      "sauce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-092",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش صوص؟",
+    "en": "Which of these is not a sauce?"
+   },
+   "a": {
+    "ar": "البوميلو",
+    "en": "Pomelo"
+   },
+   "x": [
+    {
+     "ar": "كاتشب",
+     "en": "Ketchup"
+    },
+    {
+     "ar": "تاباسكو",
+     "en": "Tabasco"
+    },
+    {
+     "ar": "بيستو",
+     "en": "Pesto"
+    }
+   ],
+   "why": {
+    "ar": "البوميلو حمضيات، والباقي صوص.",
+    "en": "Pomelo is a citrus fruit; each of the others is a sauce."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pomelo",
+     "ev": [
+      "Pomelo",
+      "citrus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "Ketchup",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tabasco sauce",
+     "ev": [
+      "Tabasco",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pesto",
+     "ev": [
+      "Pesto",
+      "sauce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-093",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش صوص؟",
+    "en": "Which of these is not a sauce?"
+   },
+   "a": {
+    "ar": "فوكاتشيا",
+    "en": "Focaccia"
+   },
+   "x": [
+    {
+     "ar": "مايونيز",
+     "en": "Mayonnaise"
+    },
+    {
+     "ar": "صويا صوص",
+     "en": "Soy sauce"
+    },
+    {
+     "ar": "هولانديز",
+     "en": "Hollandaise"
+    }
+   ],
+   "why": {
+    "ar": "فوكاتشيا عيش، والباقي صوص.",
+    "en": "Focaccia is a kind of bread; each of the others is a sauce."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Focaccia",
+     "ev": [
+      "Focaccia",
+      "bread"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mayonnaise",
+     "ev": [
+      "Mayonnaise",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Soy sauce",
+     "ev": [
+      "Soy",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hollandaise sauce",
+     "ev": [
+      "Hollandaise",
+      "sauce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-094",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش كيك أو حلو؟",
+    "en": "Which of these is not a cake or dessert?"
+   },
+   "a": {
+    "ar": "صويا صوص",
+    "en": "Soy sauce"
+   },
+   "x": [
+    {
+     "ar": "مافن",
+     "en": "Muffin"
+    },
+    {
+     "ar": "تشيز كيك",
+     "en": "Cheesecake"
+    },
+    {
+     "ar": "براونيز",
+     "en": "Brownie"
+    }
+   ],
+   "why": {
+    "ar": "صويا صوص صوص، والباقي كيك أو حلو.",
+    "en": "Soy sauce is a sauce; each of the others is a cake or dessert."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Soy sauce",
+     "ev": [
+      "Soy",
+      "sauce"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muffin",
+     "ev": [
+      "Muffin",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheesecake",
+     "ev": [
+      "Cheese",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chocolate brownie",
+     "ev": [
+      "Chocolate brownie",
+      "cake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-095",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش كيك أو حلو؟",
+    "en": "Which of these is not a cake or dessert?"
+   },
+   "a": {
+    "ar": "فلات وايت",
+    "en": "Flat white"
+   },
+   "x": [
+    {
+     "ar": "رد فيلفت",
+     "en": "Red velvet cake"
+    },
+    {
+     "ar": "تيراميسو",
+     "en": "Tiramisu"
+    },
+    {
+     "ar": "بلاك فورست",
+     "en": "Black Forest gateau"
+    }
+   ],
+   "why": {
+    "ar": "فلات وايت قهوة، والباقي كيك أو حلو.",
+    "en": "Flat white is a coffee drink; each of the others is a cake or dessert."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flat white",
+     "ev": [
+      "Flat white",
+      "coffee"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red velvet cake",
+     "ev": [
+      "Red velvet",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiramisu",
+     "ev": [
+      "Tiramisu",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Forest gâteau",
+     "ev": [
+      "Black Forest gâteau",
+      "cake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-096",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش كيك أو حلو؟",
+    "en": "Which of these is not a cake or dessert?"
+   },
+   "a": {
+    "ar": "رافيولي",
+    "en": "Ravioli"
+   },
+   "x": [
+    {
+     "ar": "تيراميسو",
+     "en": "Tiramisu"
+    },
+    {
+     "ar": "مافن",
+     "en": "Muffin"
+    },
+    {
+     "ar": "بلاك فورست",
+     "en": "Black Forest gateau"
+    }
+   ],
+   "why": {
+    "ar": "رافيولي مكرونة، والباقي كيك أو حلو.",
+    "en": "Ravioli is a kind of pasta; each of the others is a cake or dessert."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ravioli",
+     "ev": [
+      "Ravioli",
+      "pasta"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tiramisu",
+     "ev": [
+      "Tiramisu",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Muffin",
+     "ev": [
+      "Muffin",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Forest gâteau",
+     "ev": [
+      "Black Forest gâteau",
+      "cake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-097",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-food",
+   "q": {
+    "ar": "مين فيهم مش كيك أو حلو؟",
+    "en": "Which of these is not a cake or dessert?"
+   },
+   "a": {
+    "ar": "الكركم",
+    "en": "Turmeric"
+   },
+   "x": [
+    {
+     "ar": "براونيز",
+     "en": "Brownie"
+    },
+    {
+     "ar": "رد فيلفت",
+     "en": "Red velvet cake"
+    },
+    {
+     "ar": "تشيز كيك",
+     "en": "Cheesecake"
+    }
+   ],
+   "why": {
+    "ar": "الكركم بهارات، والباقي كيك أو حلو.",
+    "en": "Turmeric is a spice; each of the others is a cake or dessert."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turmeric",
+     "ev": [
+      "Turmeric",
+      "spice"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Chocolate brownie",
+     "ev": [
+      "Chocolate brownie",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red velvet cake",
+     "ev": [
+      "Red velvet",
+      "cake"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cheesecake",
+     "ev": [
+      "Cheese",
+      "cake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-101",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "التورتيلا المكسيكي الأصلية بتتعمل أساسًا من إيه؟",
+    "en": "The original Mexican tortilla is mostly made from what?"
+   },
+   "a": {
+    "ar": "درة",
+    "en": "Corn"
+   },
+   "x": [
+    {
+     "ar": "حنطة سودا",
+     "en": "Buckwheat"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Corn tortilla",
+     "ev": [
+      "Corn",
+      "mexican",
+      "tortillas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-102",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الأومليت أساسها إيه؟",
+    "en": "What is the main ingredient of an omelette?"
+   },
+   "a": {
+    "ar": "بيض",
+    "en": "Eggs"
+   },
+   "x": [
+    {
+     "ar": "فول صويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "ريحان",
+     "en": "Basil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Omelette",
+     "ev": [
+      "Eggs",
+      "main",
+      "ingredient",
+      "omelette"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-106",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "البيستو أساسها إيه؟",
+    "en": "What is the main ingredient of pesto?"
+   },
+   "a": {
+    "ar": "ريحان",
+    "en": "Basil"
+   },
+   "x": [
+    {
+     "ar": "لوز",
+     "en": "Almonds"
+    },
+    {
+     "ar": "بنجر",
+     "en": "Beetroot"
+    },
+    {
+     "ar": "درة",
+     "en": "Corn"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "pesto",
+     "ev": [
+      "Basil",
+      "main",
+      "ingredient",
+      "pesto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-107",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "البابا غنوج بتتعمل أساسًا من إيه؟",
+    "en": "Baba ghanoush is mostly made from what?"
+   },
+   "a": {
+    "ar": "باذنجان",
+    "en": "Aubergine (eggplant)"
+   },
+   "x": [
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    },
+    {
+     "ar": "فول صويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "حنطة سودا",
+     "en": "Buckwheat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "baba ghanoush",
+     "ev": [
+      "eggplant",
+      "baba",
+      "ghanoush"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-108",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الساشيمي أساسها إيه؟",
+    "en": "What is the main ingredient of sashimi?"
+   },
+   "a": {
+    "ar": "سمك",
+    "en": "Fish"
+   },
+   "x": [
+    {
+     "ar": "حنطة سودا",
+     "en": "Buckwheat"
+    },
+    {
+     "ar": "ريحان",
+     "en": "Basil"
+    },
+    {
+     "ar": "شطة",
+     "en": "Chili peppers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "sashimi",
+     "ev": [
+      "Fish",
+      "ingredient",
+      "sashimi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-109",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "التزاتزيكي بتتعمل أساسًا من إيه؟",
+    "en": "Tzatziki is mostly made from what?"
+   },
+   "a": {
+    "ar": "زبادي",
+    "en": "Yogurt"
+   },
+   "x": [
+    {
+     "ar": "ريحان",
+     "en": "Basil"
+    },
+    {
+     "ar": "شطة",
+     "en": "Chili peppers"
+    },
+    {
+     "ar": "قشطة وكريمة",
+     "en": "Cream"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "tzatziki",
+     "ev": [
+      "Yogurt",
+      "tzatziki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-110",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الهاريسا أساسها إيه؟",
+    "en": "What is the main ingredient of harissa?"
+   },
+   "a": {
+    "ar": "شطة",
+    "en": "Chili peppers"
+   },
+   "x": [
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    },
+    {
+     "ar": "فول صويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "harissa",
+     "ev": [
+      "chili",
+      "main",
+      "ingredi",
+      "harissa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-112",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الباناكوتا أساسها إيه؟",
+    "en": "What is the main ingredient of panna cotta?"
+   },
+   "a": {
+    "ar": "قشطة وكريمة",
+    "en": "Cream"
+   },
+   "x": [
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "حنطة سودا",
+     "en": "Buckwheat"
+    },
+    {
+     "ar": "باذنجان",
+     "en": "Aubergine (eggplant)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "panna cotta",
+     "ev": [
+      "Cream",
+      "main",
+      "ingredient",
+      "panna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-116",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الجاناش أساسها إيه؟",
+    "en": "What is the main ingredient of ganache?"
+   },
+   "a": {
+    "ar": "شوكولاتة",
+    "en": "Chocolate"
+   },
+   "x": [
+    {
+     "ar": "حمص",
+     "en": "Chickpeas"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "ريحان",
+     "en": "Basil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ganache",
+     "ev": [
+      "Chocolate",
+      "main",
+      "ingredient",
+      "ganache"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-117",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "نودلز السوبا بتتعمل أساسًا من إيه؟",
+    "en": "Soba noodles is mostly made from what?"
+   },
+   "a": {
+    "ar": "حنطة سودا",
+    "en": "Buckwheat"
+   },
+   "x": [
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    },
+    {
+     "ar": "فول صويا",
+     "en": "Soybeans"
+    },
+    {
+     "ar": "بنجر",
+     "en": "Beetroot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Soba",
+     "ev": [
+      "Buckwheat",
+      "soba",
+      "noodle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-118",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الميسو أساسها إيه؟",
+    "en": "What is the main ingredient of miso?"
+   },
+   "a": {
+    "ar": "فول صويا",
+    "en": "Soybeans"
+   },
+   "x": [
+    {
+     "ar": "بيض",
+     "en": "Eggs"
+    },
+    {
+     "ar": "حنطة سودا",
+     "en": "Buckwheat"
+    },
+    {
+     "ar": "لوز",
+     "en": "Almonds"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "miso",
+     "ev": [
+      "soybean",
+      "main",
+      "ingredient",
+      "miso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-4-119",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "set": "made-of",
+   "q": {
+    "ar": "الدولسي دي ليتشي بتتعمل أساسًا من إيه؟",
+    "en": "Dulce de leche is mostly made from what?"
+   },
+   "a": {
+    "ar": "لبن",
+    "en": "Milk"
+   },
+   "x": [
+    {
+     "ar": "شوكولاتة",
+     "en": "Chocolate"
+    },
+    {
+     "ar": "كرنب",
+     "en": "Cabbage"
+    },
+    {
+     "ar": "بنجر",
+     "en": "Beetroot"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "dulce de leche",
+     "ev": [
+      "Milk",
+      "dulcedeleche"
+     ]
+    }
+   ]
+  }
+ ]
+}

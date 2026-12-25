@@ -1,0 +1,4939 @@
+{
+ "pack": "w-cartoon-4",
+ "questions": [
+  {
+   "id": "w-cartoon-4-001",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "شازام",
+    "en": "Shazam"
+   },
+   "x": [
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man"
+    },
+    {
+     "ar": "ثور",
+     "en": "Thor"
+    },
+    {
+     "ar": "مون نايت",
+     "en": "Moon Knight"
+    }
+   ],
+   "why": {
+    "ar": "شازام من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Shazam is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain Marvel (DC Comics)",
+     "ev": [
+      "Captain Marvel",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "Spider-Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thor (Marvel Comics)",
+     "ev": [
+      "Thor",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Moon Knight",
+     "ev": [
+      "Moon Knight",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-002",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "أكوا مان",
+    "en": "Aquaman"
+   },
+   "x": [
+    {
+     "ar": "ديدبول",
+     "en": "Deadpool"
+    },
+    {
+     "ar": "بلاك بانثر",
+     "en": "Black Panther"
+    },
+    {
+     "ar": "دكتور سترينج",
+     "en": "Doctor Strange"
+    }
+   ],
+   "why": {
+    "ar": "أكوا مان من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Aquaman is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Aquaman",
+     "ev": [
+      "Aquaman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deadpool",
+     "ev": [
+      "Deadpool",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Panther (character)",
+     "ev": [
+      "Black Panther",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Doctor Strange",
+     "ev": [
+      "Doctor Strange",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-003",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "روبن",
+    "en": "Robin"
+   },
+   "x": [
+    {
+     "ar": "أيرون مان",
+     "en": "Iron Man"
+    },
+    {
+     "ar": "هالك",
+     "en": "Hulk"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    }
+   ],
+   "why": {
+    "ar": "روبن من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Robin is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robin (character)",
+     "ev": [
+      "Robin",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iron Man",
+     "ev": [
+      "Iron Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hulk",
+     "ev": [
+      "Hulk",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain America",
+     "ev": [
+      "Captain America",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-004",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "سايبورج",
+    "en": "Cyborg"
+   },
+   "x": [
+    {
+     "ar": "وولفرين",
+     "en": "Wolverine"
+    },
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "بلاك ويدو",
+     "en": "Black Widow"
+    }
+   ],
+   "why": {
+    "ar": "سايبورج من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Cyborg is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cyborg (DC Comics)",
+     "ev": [
+      "Cyborg",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wolverine (character)",
+     "ev": [
+      "Wolverine",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ant-Man (Scott Lang)",
+     "ev": [
+      "Ant-Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Widow (Natasha Romanova)",
+     "ev": [
+      "Black Widow",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-005",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "هارلي كوين",
+    "en": "Harley Quinn"
+   },
+   "x": [
+    {
+     "ar": "مون نايت",
+     "en": "Moon Knight"
+    },
+    {
+     "ar": "أيرون مان",
+     "en": "Iron Man"
+    },
+    {
+     "ar": "ديدبول",
+     "en": "Deadpool"
+    }
+   ],
+   "why": {
+    "ar": "هارلي كوين من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Harley Quinn is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harley Quinn",
+     "ev": [
+      "Harley Quinn",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Moon Knight",
+     "ev": [
+      "Moon Knight",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iron Man",
+     "ev": [
+      "Iron Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Deadpool",
+     "ev": [
+      "Deadpool",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-006",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "جرين لانترن",
+    "en": "Green Lantern"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بلاك ويدو",
+     "en": "Black Widow"
+    },
+    {
+     "ar": "دكتور سترينج",
+     "en": "Doctor Strange"
+    }
+   ],
+   "why": {
+    "ar": "جرين لانترن من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Green Lantern is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hal Jordan",
+     "ev": [
+      "Hal Jordan",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain America",
+     "ev": [
+      "Captain America",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Widow (Natasha Romanova)",
+     "ev": [
+      "Black Widow",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Doctor Strange",
+     "ev": [
+      "Doctor Strange",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-007",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "فلاش",
+    "en": "The Flash"
+   },
+   "x": [
+    {
+     "ar": "وولفرين",
+     "en": "Wolverine"
+    },
+    {
+     "ar": "بلاك بانثر",
+     "en": "Black Panther"
+    },
+    {
+     "ar": "هالك",
+     "en": "Hulk"
+    }
+   ],
+   "why": {
+    "ar": "فلاش من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "The Flash is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flash (Barry Allen)",
+     "ev": [
+      "Flash",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wolverine (character)",
+     "ev": [
+      "Wolverine",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black Panther (character)",
+     "ev": [
+      "Black Panther",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hulk",
+     "ev": [
+      "Hulk",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-008",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من أبطال مارفل؟",
+    "en": "Which of these is not a Marvel character?"
+   },
+   "a": {
+    "ar": "سوبر مان",
+    "en": "Superman"
+   },
+   "x": [
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man"
+    },
+    {
+     "ar": "أنت مان",
+     "en": "Ant-Man"
+    },
+    {
+     "ar": "ثور",
+     "en": "Thor"
+    }
+   ],
+   "why": {
+    "ar": "سوبر مان من عالم دي سي، والباقي من أبطال مارفل.",
+    "en": "Superman is a DC character; each of the others is a Marvel character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Superman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "Spider-Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ant-Man (Scott Lang)",
+     "ev": [
+      "Ant-Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thor (Marvel Comics)",
+     "ev": [
+      "Thor",
+      "Marvel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-009",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "بلاك ويدو",
+    "en": "Black Widow"
+   },
+   "x": [
+    {
+     "ar": "أكوا مان",
+     "en": "Aquaman"
+    },
+    {
+     "ar": "فلاش",
+     "en": "The Flash"
+    },
+    {
+     "ar": "سوبر جيرل",
+     "en": "Supergirl"
+    }
+   ],
+   "why": {
+    "ar": "بلاك ويدو من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Black Widow is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black Widow (Natasha Romanova)",
+     "ev": [
+      "Black Widow",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aquaman",
+     "ev": [
+      "Aquaman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Flash (Barry Allen)",
+     "ev": [
+      "Flash",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Supergirl",
+     "ev": [
+      "Supergirl",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-010",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "سبايدر مان",
+    "en": "Spider-Man"
+   },
+   "x": [
+    {
+     "ar": "جرين لانترن",
+     "en": "Green Lantern"
+    },
+    {
+     "ar": "شازام",
+     "en": "Shazam"
+    },
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    }
+   ],
+   "why": {
+    "ar": "سبايدر مان من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Spider-Man is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spider-Man",
+     "ev": [
+      "Spider-Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hal Jordan",
+     "ev": [
+      "Hal Jordan",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain Marvel (DC Comics)",
+     "ev": [
+      "Captain Marvel",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wonder Woman",
+     "ev": [
+      "Wonder Woman",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-011",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "مون نايت",
+    "en": "Moon Knight"
+   },
+   "x": [
+    {
+     "ar": "روبن",
+     "en": "Robin"
+    },
+    {
+     "ar": "كات وومن",
+     "en": "Catwoman"
+    },
+    {
+     "ar": "سايبورج",
+     "en": "Cyborg"
+    }
+   ],
+   "why": {
+    "ar": "مون نايت من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Moon Knight is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moon Knight",
+     "ev": [
+      "Moon Knight",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robin (character)",
+     "ev": [
+      "Robin",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Catwoman",
+     "ev": [
+      "Catwoman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cyborg (DC Comics)",
+     "ev": [
+      "Cyborg",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-012",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "هالك",
+    "en": "Hulk"
+   },
+   "x": [
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    },
+    {
+     "ar": "هارلي كوين",
+     "en": "Harley Quinn"
+    }
+   ],
+   "why": {
+    "ar": "هالك من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Hulk is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hulk",
+     "ev": [
+      "Hulk",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "Batman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Superman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Harley Quinn",
+     "ev": [
+      "Harley Quinn",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-013",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "أيرون مان",
+    "en": "Iron Man"
+   },
+   "x": [
+    {
+     "ar": "جرين لانترن",
+     "en": "Green Lantern"
+    },
+    {
+     "ar": "هارلي كوين",
+     "en": "Harley Quinn"
+    },
+    {
+     "ar": "سوبر جيرل",
+     "en": "Supergirl"
+    }
+   ],
+   "why": {
+    "ar": "أيرون مان من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Iron Man is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iron Man",
+     "ev": [
+      "Iron Man",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hal Jordan",
+     "ev": [
+      "Hal Jordan",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Harley Quinn",
+     "ev": [
+      "Harley Quinn",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Supergirl",
+     "ev": [
+      "Supergirl",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-014",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "كابتن أمريكا",
+    "en": "Captain America"
+   },
+   "x": [
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    },
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "why": {
+    "ar": "كابتن أمريكا من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Captain America is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain America",
+     "ev": [
+      "Captain America",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Superman",
+     "ev": [
+      "Superman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wonder Woman",
+     "ev": [
+      "Wonder Woman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Batman",
+     "ev": [
+      "Batman",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-015",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "ثور",
+    "en": "Thor"
+   },
+   "x": [
+    {
+     "ar": "كات وومن",
+     "en": "Catwoman"
+    },
+    {
+     "ar": "سايبورج",
+     "en": "Cyborg"
+    },
+    {
+     "ar": "فلاش",
+     "en": "The Flash"
+    }
+   ],
+   "why": {
+    "ar": "ثور من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Thor is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thor (Marvel Comics)",
+     "ev": [
+      "Thor",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Catwoman",
+     "ev": [
+      "Catwoman",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cyborg (DC Comics)",
+     "ev": [
+      "Cyborg",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Flash (Barry Allen)",
+     "ev": [
+      "Flash",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-016",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-hero",
+   "q": {
+    "ar": "مين فيهم مش من عالم دي سي؟",
+    "en": "Which of these is not a DC character?"
+   },
+   "a": {
+    "ar": "دكتور سترينج",
+    "en": "Doctor Strange"
+   },
+   "x": [
+    {
+     "ar": "روبن",
+     "en": "Robin"
+    },
+    {
+     "ar": "شازام",
+     "en": "Shazam"
+    },
+    {
+     "ar": "أكوا مان",
+     "en": "Aquaman"
+    }
+   ],
+   "why": {
+    "ar": "دكتور سترينج من أبطال مارفل، والباقي من عالم دي سي.",
+    "en": "Doctor Strange is a Marvel character; each of the others is a DC character."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doctor Strange",
+     "ev": [
+      "Doctor Strange",
+      "Marvel"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robin (character)",
+     "ev": [
+      "Robin",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Captain Marvel (DC Comics)",
+     "ev": [
+      "Captain Marvel",
+      "DC"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Aquaman",
+     "ev": [
+      "Aquaman",
+      "DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-017",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام بيكسار؟",
+    "en": "Which of these is not a Pixar film?"
+   },
+   "a": {
+    "ar": "أنا الحقير",
+    "en": "Despicable Me"
+   },
+   "x": [
+    {
+     "ar": "شجاعة (بريف)",
+     "en": "Brave"
+    },
+    {
+     "ar": "راتاتوي",
+     "en": "Ratatouille"
+    },
+    {
+     "ar": "سيارات",
+     "en": "Cars"
+    }
+   ],
+   "why": {
+    "ar": "أنا الحقير من أفلام إلومينيشن، والباقي من أفلام بيكسار.",
+    "en": "Despicable Me is an Illumination film; each of the others is a Pixar film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Despicable Me (film)",
+     "ev": [
+      "Despicable Me",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brave (2012 film)",
+     "ev": [
+      "Brave",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ratatouille (film)",
+     "ev": [
+      "Ratatouille",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cars (film)",
+     "ev": [
+      "Cars",
+      "Pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-018",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام بيكسار؟",
+    "en": "Which of these is not a Pixar film?"
+   },
+   "a": {
+    "ar": "المخطوفة (سبيريتد أواي)",
+    "en": "Spirited Away"
+   },
+   "x": [
+    {
+     "ar": "وول-إي",
+     "en": "WALL-E"
+    },
+    {
+     "ar": "الخارقون",
+     "en": "The Incredibles"
+    },
+    {
+     "ar": "قلبًا وقالبًا",
+     "en": "Inside Out"
+    }
+   ],
+   "why": {
+    "ar": "المخطوفة (سبيريتد أواي) من أفلام استوديو جيبلي، والباقي من أفلام بيكسار.",
+    "en": "Spirited Away is a Studio Ghibli film; each of the others is a Pixar film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Spirited Away",
+     "ev": [
+      "Spirited Away",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "WALL-E",
+     "ev": [
+      "WALL-E",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Incredibles",
+     "ev": [
+      "Incredibles",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Inside Out (2015 film)",
+     "ev": [
+      "Inside Out",
+      "Pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-019",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام بيكسار؟",
+    "en": "Which of these is not a Pixar film?"
+   },
+   "a": {
+    "ar": "كيكي لخدمة التوصيل",
+    "en": "Kiki's Delivery Service"
+   },
+   "x": [
+    {
+     "ar": "الخارقون",
+     "en": "The Incredibles"
+    },
+    {
+     "ar": "راتاتوي",
+     "en": "Ratatouille"
+    },
+    {
+     "ar": "وول-إي",
+     "en": "WALL-E"
+    }
+   ],
+   "why": {
+    "ar": "كيكي لخدمة التوصيل من أفلام استوديو جيبلي، والباقي من أفلام بيكسار.",
+    "en": "Kiki's Delivery Service is a Studio Ghibli film; each of the others is a Pixar film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kiki's Delivery Service",
+     "ev": [
+      "Kiki's Delivery Service",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Incredibles",
+     "ev": [
+      "Incredibles",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ratatouille (film)",
+     "ev": [
+      "Ratatouille",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "WALL-E",
+     "ev": [
+      "WALL-E",
+      "Pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-020",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام بيكسار؟",
+    "en": "Which of these is not a Pixar film?"
+   },
+   "a": {
+    "ar": "ذو القط الحذاء (بوس إن بوتس)",
+    "en": "Puss in Boots"
+   },
+   "x": [
+    {
+     "ar": "سيارات",
+     "en": "Cars"
+    },
+    {
+     "ar": "شجاعة (بريف)",
+     "en": "Brave"
+    },
+    {
+     "ar": "قلبًا وقالبًا",
+     "en": "Inside Out"
+    }
+   ],
+   "why": {
+    "ar": "ذو القط الحذاء (بوس إن بوتس) من أفلام دريم ووركس، والباقي من أفلام بيكسار.",
+    "en": "Puss in Boots is a DreamWorks film; each of the others is a Pixar film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Puss in Boots (2011 film)",
+     "ev": [
+      "Puss in Boots",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Cars (film)",
+     "ev": [
+      "Cars",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brave (2012 film)",
+     "ev": [
+      "Brave",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Inside Out (2015 film)",
+     "ev": [
+      "Inside Out",
+      "Pixar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-021",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام دريم ووركس؟",
+    "en": "Which of these is not a DreamWorks film?"
+   },
+   "a": {
+    "ar": "شجاعة (بريف)",
+    "en": "Brave"
+   },
+   "x": [
+    {
+     "ar": "آل كرود",
+     "en": "The Croods"
+    },
+    {
+     "ar": "ذو القط الحذاء (بوس إن بوتس)",
+     "en": "Puss in Boots"
+    },
+    {
+     "ar": "كيف تروض تنينك",
+     "en": "How to Train Your Dragon"
+    }
+   ],
+   "why": {
+    "ar": "شجاعة (بريف) من أفلام بيكسار، والباقي من أفلام دريم ووركس.",
+    "en": "Brave is a Pixar film; each of the others is a DreamWorks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Brave (2012 film)",
+     "ev": [
+      "Brave",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Croods",
+     "ev": [
+      "Croods",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Puss in Boots (2011 film)",
+     "ev": [
+      "Puss in Boots",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "How to Train Your Dragon (2010 film)",
+     "ev": [
+      "How to Train Your Dragon",
+      "DreamWorks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-022",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام دريم ووركس؟",
+    "en": "Which of these is not a DreamWorks film?"
+   },
+   "a": {
+    "ar": "جاري توتورو",
+    "en": "My Neighbor Totoro"
+   },
+   "x": [
+    {
+     "ar": "حكاية سمكة قرش",
+     "en": "Shark Tale"
+    },
+    {
+     "ar": "ميجا مايند",
+     "en": "Megamind"
+    },
+    {
+     "ar": "الأشرار (ذا باد جايز)",
+     "en": "The Bad Guys"
+    }
+   ],
+   "why": {
+    "ar": "جاري توتورو من أفلام استوديو جيبلي، والباقي من أفلام دريم ووركس.",
+    "en": "My Neighbor Totoro is a Studio Ghibli film; each of the others is a DreamWorks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "My Neighbor Totoro",
+     "ev": [
+      "My Neighbor Totoro",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shark Tale",
+     "ev": [
+      "Shark Tale",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Megamind",
+     "ev": [
+      "Megamind",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Bad Guys (film)",
+     "ev": [
+      "Bad Guys",
+      "DreamWorks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-023",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام دريم ووركس؟",
+    "en": "Which of these is not a DreamWorks film?"
+   },
+   "a": {
+    "ar": "فيلم سوبر ماريو",
+    "en": "The Super Mario Bros. Movie"
+   },
+   "x": [
+    {
+     "ar": "كيف تروض تنينك",
+     "en": "How to Train Your Dragon"
+    },
+    {
+     "ar": "ذو القط الحذاء (بوس إن بوتس)",
+     "en": "Puss in Boots"
+    },
+    {
+     "ar": "آل كرود",
+     "en": "The Croods"
+    }
+   ],
+   "why": {
+    "ar": "فيلم سوبر ماريو من أفلام إلومينيشن، والباقي من أفلام دريم ووركس.",
+    "en": "The Super Mario Bros. Movie is an Illumination film; each of the others is a DreamWorks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Super Mario Bros. Movie",
+     "ev": [
+      "Super Mario Bros. Movie",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "How to Train Your Dragon (2010 film)",
+     "ev": [
+      "How to Train Your Dragon",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Puss in Boots (2011 film)",
+     "ev": [
+      "Puss in Boots",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Croods",
+     "ev": [
+      "Croods",
+      "DreamWorks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-024",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام دريم ووركس؟",
+    "en": "Which of these is not a DreamWorks film?"
+   },
+   "a": {
+    "ar": "راتاتوي",
+    "en": "Ratatouille"
+   },
+   "x": [
+    {
+     "ar": "حكاية سمكة قرش",
+     "en": "Shark Tale"
+    },
+    {
+     "ar": "الأشرار (ذا باد جايز)",
+     "en": "The Bad Guys"
+    },
+    {
+     "ar": "ميجا مايند",
+     "en": "Megamind"
+    }
+   ],
+   "why": {
+    "ar": "راتاتوي من أفلام بيكسار، والباقي من أفلام دريم ووركس.",
+    "en": "Ratatouille is a Pixar film; each of the others is a DreamWorks film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ratatouille (film)",
+     "ev": [
+      "Ratatouille",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shark Tale",
+     "ev": [
+      "Shark Tale",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Bad Guys (film)",
+     "ev": [
+      "Bad Guys",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Megamind",
+     "ev": [
+      "Megamind",
+      "DreamWorks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-025",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام استوديو جيبلي؟",
+    "en": "Which of these is not a Studio Ghibli film?"
+   },
+   "a": {
+    "ar": "مينيونز",
+    "en": "Minions"
+   },
+   "x": [
+    {
+     "ar": "الأميرة مونونوكي",
+     "en": "Princess Mononoke"
+    },
+    {
+     "ar": "قلعة هاول المتحركة",
+     "en": "Howl's Moving Castle"
+    },
+    {
+     "ar": "المخطوفة (سبيريتد أواي)",
+     "en": "Spirited Away"
+    }
+   ],
+   "why": {
+    "ar": "مينيونز من أفلام إلومينيشن، والباقي من أفلام استوديو جيبلي.",
+    "en": "Minions is an Illumination film; each of the others is a Studio Ghibli film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minions (film)",
+     "ev": [
+      "Minions",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Princess Mononoke",
+     "ev": [
+      "Princess Mononoke",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Howl's Moving Castle (film)",
+     "ev": [
+      "Howl's Moving Castle",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spirited Away",
+     "ev": [
+      "Spirited Away",
+      "Ghibli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-026",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام استوديو جيبلي؟",
+    "en": "Which of these is not a Studio Ghibli film?"
+   },
+   "a": {
+    "ar": "قلبًا وقالبًا",
+    "en": "Inside Out"
+   },
+   "x": [
+    {
+     "ar": "جاري توتورو",
+     "en": "My Neighbor Totoro"
+    },
+    {
+     "ar": "بونيو",
+     "en": "Ponyo"
+    },
+    {
+     "ar": "كيكي لخدمة التوصيل",
+     "en": "Kiki's Delivery Service"
+    }
+   ],
+   "why": {
+    "ar": "قلبًا وقالبًا من أفلام بيكسار، والباقي من أفلام استوديو جيبلي.",
+    "en": "Inside Out is a Pixar film; each of the others is a Studio Ghibli film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inside Out (2015 film)",
+     "ev": [
+      "Inside Out",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "My Neighbor Totoro",
+     "ev": [
+      "My Neighbor Totoro",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ponyo",
+     "ev": [
+      "Ponyo",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kiki's Delivery Service",
+     "ev": [
+      "Kiki's Delivery Service",
+      "Ghibli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-027",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام استوديو جيبلي؟",
+    "en": "Which of these is not a Studio Ghibli film?"
+   },
+   "a": {
+    "ar": "حكاية سمكة قرش",
+    "en": "Shark Tale"
+   },
+   "x": [
+    {
+     "ar": "بونيو",
+     "en": "Ponyo"
+    },
+    {
+     "ar": "المخطوفة (سبيريتد أواي)",
+     "en": "Spirited Away"
+    },
+    {
+     "ar": "كيكي لخدمة التوصيل",
+     "en": "Kiki's Delivery Service"
+    }
+   ],
+   "why": {
+    "ar": "حكاية سمكة قرش من أفلام دريم ووركس، والباقي من أفلام استوديو جيبلي.",
+    "en": "Shark Tale is a DreamWorks film; each of the others is a Studio Ghibli film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shark Tale",
+     "ev": [
+      "Shark Tale",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ponyo",
+     "ev": [
+      "Ponyo",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Spirited Away",
+     "ev": [
+      "Spirited Away",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kiki's Delivery Service",
+     "ev": [
+      "Kiki's Delivery Service",
+      "Ghibli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-028",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام استوديو جيبلي؟",
+    "en": "Which of these is not a Studio Ghibli film?"
+   },
+   "a": {
+    "ar": "الخارقون",
+    "en": "The Incredibles"
+   },
+   "x": [
+    {
+     "ar": "جاري توتورو",
+     "en": "My Neighbor Totoro"
+    },
+    {
+     "ar": "قلعة هاول المتحركة",
+     "en": "Howl's Moving Castle"
+    },
+    {
+     "ar": "الأميرة مونونوكي",
+     "en": "Princess Mononoke"
+    }
+   ],
+   "why": {
+    "ar": "الخارقون من أفلام بيكسار، والباقي من أفلام استوديو جيبلي.",
+    "en": "The Incredibles is a Pixar film; each of the others is a Studio Ghibli film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Incredibles",
+     "ev": [
+      "Incredibles",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "My Neighbor Totoro",
+     "ev": [
+      "My Neighbor Totoro",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Howl's Moving Castle (film)",
+     "ev": [
+      "Howl's Moving Castle",
+      "Ghibli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Princess Mononoke",
+     "ev": [
+      "Princess Mononoke",
+      "Ghibli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-029",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام إلومينيشن؟",
+    "en": "Which of these is not an Illumination film?"
+   },
+   "a": {
+    "ar": "الأشرار (ذا باد جايز)",
+    "en": "The Bad Guys"
+   },
+   "x": [
+    {
+     "ar": "مينيونز",
+     "en": "Minions"
+    },
+    {
+     "ar": "فيلم سوبر ماريو",
+     "en": "The Super Mario Bros. Movie"
+    },
+    {
+     "ar": "هوب",
+     "en": "Hop"
+    }
+   ],
+   "why": {
+    "ar": "الأشرار (ذا باد جايز) من أفلام دريم ووركس، والباقي من أفلام إلومينيشن.",
+    "en": "The Bad Guys is a DreamWorks film; each of the others is an Illumination film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Bad Guys (film)",
+     "ev": [
+      "Bad Guys",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Minions (film)",
+     "ev": [
+      "Minions",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Super Mario Bros. Movie",
+     "ev": [
+      "Super Mario Bros. Movie",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hop (film)",
+     "ev": [
+      "Hop",
+      "Illumination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-030",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام إلومينيشن؟",
+    "en": "Which of these is not an Illumination film?"
+   },
+   "a": {
+    "ar": "سيارات",
+    "en": "Cars"
+   },
+   "x": [
+    {
+     "ar": "الحياة السرية للحيوانات",
+     "en": "The Secret Life of Pets"
+    },
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    },
+    {
+     "ar": "سينج",
+     "en": "Sing"
+    }
+   ],
+   "why": {
+    "ar": "سيارات من أفلام بيكسار، والباقي من أفلام إلومينيشن.",
+    "en": "Cars is a Pixar film; each of the others is an Illumination film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cars (film)",
+     "ev": [
+      "Cars",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Secret Life of Pets",
+     "ev": [
+      "Secret Life of Pets",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Despicable Me (film)",
+     "ev": [
+      "Despicable Me",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sing (2016 American film)",
+     "ev": [
+      "Sing",
+      "Illumination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-031",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام إلومينيشن؟",
+    "en": "Which of these is not an Illumination film?"
+   },
+   "a": {
+    "ar": "ميجا مايند",
+    "en": "Megamind"
+   },
+   "x": [
+    {
+     "ar": "فيلم سوبر ماريو",
+     "en": "The Super Mario Bros. Movie"
+    },
+    {
+     "ar": "مينيونز",
+     "en": "Minions"
+    },
+    {
+     "ar": "الحياة السرية للحيوانات",
+     "en": "The Secret Life of Pets"
+    }
+   ],
+   "why": {
+    "ar": "ميجا مايند من أفلام دريم ووركس، والباقي من أفلام إلومينيشن.",
+    "en": "Megamind is a DreamWorks film; each of the others is an Illumination film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Megamind",
+     "ev": [
+      "Megamind",
+      "DreamWorks"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Super Mario Bros. Movie",
+     "ev": [
+      "Super Mario Bros. Movie",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Minions (film)",
+     "ev": [
+      "Minions",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Secret Life of Pets",
+     "ev": [
+      "Secret Life of Pets",
+      "Illumination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-032",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-toon-studio",
+   "q": {
+    "ar": "مين فيهم مش من أفلام إلومينيشن؟",
+    "en": "Which of these is not an Illumination film?"
+   },
+   "a": {
+    "ar": "وول-إي",
+    "en": "WALL-E"
+   },
+   "x": [
+    {
+     "ar": "هوب",
+     "en": "Hop"
+    },
+    {
+     "ar": "أنا الحقير",
+     "en": "Despicable Me"
+    },
+    {
+     "ar": "سينج",
+     "en": "Sing"
+    }
+   ],
+   "why": {
+    "ar": "وول-إي من أفلام بيكسار، والباقي من أفلام إلومينيشن.",
+    "en": "WALL-E is a Pixar film; each of the others is an Illumination film."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WALL-E",
+     "ev": [
+      "WALL-E",
+      "Pixar"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hop (film)",
+     "ev": [
+      "Hop",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Despicable Me (film)",
+     "ev": [
+      "Despicable Me",
+      "Illumination"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sing (2016 American film)",
+     "ev": [
+      "Sing",
+      "Illumination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-033",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "الجوكر عدو أنهي بطل؟",
+    "en": "The Joker is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "باتمان",
+    "en": "Batman"
+   },
+   "x": [
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Joker (character)",
+     "ev": [
+      "Batman",
+      "joker",
+      "archenemy",
+      "heroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-034",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب ليكس لوثر؟",
+    "en": "Which hero fights Lex Luthor?"
+   },
+   "a": {
+    "ar": "سوبر مان",
+    "en": "Superman"
+   },
+   "x": [
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "الأربعة الرائعين",
+     "en": "The Fantastic Four"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lex Luthor",
+     "ev": [
+      "Superman",
+      "lex",
+      "luthor",
+      "heroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-035",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "جرين جوبلن عدو أنهي بطل؟",
+    "en": "The Green Goblin is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "سبايدر مان",
+    "en": "Spider-Man"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "تويتي",
+     "en": "Tweety"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Green Goblin",
+     "ev": [
+      "Spider-Man",
+      "green",
+      "goblin",
+      "archenemies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-036",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب القط سيلفستر؟",
+    "en": "Which hero fights Sylvester the cat?"
+   },
+   "a": {
+    "ar": "تويتي",
+    "en": "Tweety"
+   },
+   "x": [
+    {
+     "ar": "الأربعة الرائعين",
+     "en": "The Fantastic Four"
+    },
+    {
+     "ar": "جوكو",
+     "en": "Goku"
+    },
+    {
+     "ar": "لوك سكاي ووكر",
+     "en": "Luke Skywalker"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sylvester the Cat",
+     "ev": [
+      "Tweety",
+      "sylvester",
+      "cat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-037",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "الكابتن هوك عدو أنهي بطل؟",
+    "en": "Captain Hook is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "بيتر بان",
+    "en": "Peter Pan"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "باباي",
+     "en": "Popeye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Captain Hook",
+     "ev": [
+      "Peter Pan",
+      "captain",
+      "hook",
+      "archenemy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-038",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب البطريق؟",
+    "en": "Which hero fights The Penguin?"
+   },
+   "a": {
+    "ar": "باتمان",
+    "en": "Batman"
+   },
+   "x": [
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    },
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Penguin (character)",
+     "ev": [
+      "Batman",
+      "penguin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-039",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "بين عدو أنهي بطل؟",
+    "en": "Bane is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "باتمان",
+    "en": "Batman"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "باباي",
+     "en": "Popeye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bane (DC Comics)",
+     "ev": [
+      "Batman",
+      "bane"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-040",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب دكتور أوكتوبوس؟",
+    "en": "Which hero fights Doctor Octopus?"
+   },
+   "a": {
+    "ar": "سبايدر مان",
+    "en": "Spider-Man"
+   },
+   "x": [
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "الأربعة الرائعين",
+     "en": "The Fantastic Four"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doctor Octopus",
+     "ev": [
+      "Spider-Man",
+      "doctor",
+      "octopus",
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-041",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "فينوم عدو أنهي بطل؟",
+    "en": "Venom is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "سبايدر مان",
+    "en": "Spider-Man"
+   },
+   "x": [
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Venom (character)",
+     "ev": [
+      "Spider-Man",
+      "venom",
+      "archenemy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-042",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب ماجنيتو؟",
+    "en": "Which hero fights Magneto?"
+   },
+   "a": {
+    "ar": "رجال إكس (إكس مين)",
+    "en": "The X-Men"
+   },
+   "x": [
+    {
+     "ar": "تويتي",
+     "en": "Tweety"
+    },
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Magneto (Marvel Comics)",
+     "ev": [
+      "the X-Men",
+      "magneto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-043",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "دكتور دوم عدو أنهي بطل؟",
+    "en": "Doctor Doom is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "الأربعة الرائعين",
+    "en": "The Fantastic Four"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doctor Doom",
+     "ev": [
+      "the Fantastic Four",
+      "doctor",
+      "doom",
+      "heroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-044",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب لوكي؟",
+    "en": "Which hero fights Loki?"
+   },
+   "a": {
+    "ar": "ثور",
+    "en": "Thor"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "الأربعة الرائعين",
+     "en": "The Fantastic Four"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Loki (Marvel Comics)",
+     "ev": [
+      "Thor",
+      "loki",
+      "heroes",
+      "fights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-045",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "ريد سكل عدو أنهي بطل؟",
+    "en": "Red Skull is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "كابتن أمريكا",
+    "en": "Captain America"
+   },
+   "x": [
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "باباي",
+     "en": "Popeye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Skull",
+     "ev": [
+      "Captain America",
+      "red",
+      "skull"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-046",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب شريدر؟",
+    "en": "Which hero fights Shredder?"
+   },
+   "a": {
+    "ar": "سلاحف النينجا",
+    "en": "The Teenage Mutant Ninja Turtles"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shredder (Teenage Mutant Ninja Turtles)",
+     "ev": [
+      "the Teenage Mutant Ninja Turtles",
+      "shredder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-047",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "بلوتو الضخم عدو أنهي بطل؟",
+    "en": "Bluto is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "باباي",
+    "en": "Popeye"
+   },
+   "x": [
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "هاري بوتر",
+     "en": "Harry Potter"
+    },
+    {
+     "ar": "سبايدر مان",
+     "en": "Spider-Man"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bluto",
+     "ev": [
+      "Popeye",
+      "bluto",
+      "archrival",
+      "enemy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-048",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب فيجيتا (في الأول)؟",
+    "en": "Which hero fights Vegeta (at first)?"
+   },
+   "a": {
+    "ar": "جوكو",
+    "en": "Goku"
+   },
+   "x": [
+    {
+     "ar": "واندر وومن",
+     "en": "Wonder Woman"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    },
+    {
+     "ar": "باباي",
+     "en": "Popeye"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vegeta",
+     "ev": [
+      "Goku",
+      "vegeta",
+      "heroes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-049",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "جنرال زود عدو أنهي بطل؟",
+    "en": "General Zod is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "سوبر مان",
+    "en": "Superman"
+   },
+   "x": [
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    },
+    {
+     "ar": "بيتر بان",
+     "en": "Peter Pan"
+    },
+    {
+     "ar": "باتمان",
+     "en": "Batman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "General Zod",
+     "ev": [
+      "Superman",
+      "general",
+      "zod"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-050",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "مين البطل اللي بيحارب ريدلر (صاحب الألغاز)؟",
+    "en": "Which hero fights The Riddler?"
+   },
+   "a": {
+    "ar": "باتمان",
+    "en": "Batman"
+   },
+   "x": [
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    },
+    {
+     "ar": "كابتن أمريكا",
+     "en": "Captain America"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Riddler",
+     "ev": [
+      "Batman",
+      "riddler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-051",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "villain-hero",
+   "q": {
+    "ar": "تشيتا عدو أنهي بطل؟",
+    "en": "Cheetah is the arch-enemy of which hero?"
+   },
+   "a": {
+    "ar": "واندر وومن",
+    "en": "Wonder Woman"
+   },
+   "x": [
+    {
+     "ar": "سلاحف النينجا",
+     "en": "The Teenage Mutant Ninja Turtles"
+    },
+    {
+     "ar": "سوبر مان",
+     "en": "Superman"
+    },
+    {
+     "ar": "الأربعة الرائعين",
+     "en": "The Fantastic Four"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cheetah (character)",
+     "ev": [
+      "Wonder Woman",
+      "cheetah",
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-052",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "بارت من أنهي كرتون؟",
+    "en": "Which cartoon is Bart Simpson from?"
+   },
+   "a": {
+    "ar": "عائلة سيمبسون",
+    "en": "The Simpsons"
+   },
+   "x": [
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "مختبر ديكستر",
+     "en": "Dexter's Laboratory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bart Simpson",
+     "ev": [
+      "The Simpsons",
+      "bart",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-053",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي سكويدوارد في أنهي كرتون؟",
+    "en": "In which cartoon would you find Squidward?"
+   },
+   "a": {
+    "ar": "سبونج بوب",
+    "en": "SpongeBob SquarePants"
+   },
+   "x": [
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    },
+    {
+     "ar": "ريك آند مورتي",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "سلام دانك",
+     "en": "Slam Dunk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Squidward Tentacles",
+     "ev": [
+      "SpongeBob SquarePants",
+      "squidw"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-054",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "لوفي من أنهي كرتون؟",
+    "en": "Which cartoon is Monkey D. Luffy from?"
+   },
+   "a": {
+    "ar": "ون بيس",
+    "en": "One Piece"
+   },
+   "x": [
+    {
+     "ar": "ريك آند مورتي",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "سلام دانك",
+     "en": "Slam Dunk"
+    },
+    {
+     "ar": "يويو هاكوشو",
+     "en": "YuYu Hakusho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Monkey D. Luffy",
+     "ev": [
+      "One Piece",
+      "monkey",
+      "luffy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-057",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي جيسي من فريق روكيت في أنهي كرتون؟",
+    "en": "In which cartoon would you find Jessie of Team Rocket?"
+   },
+   "a": {
+    "ar": "بوكيمون",
+    "en": "Pokémon"
+   },
+   "x": [
+    {
+     "ar": "المحقق كونان",
+     "en": "Detective Conan (Case Closed)"
+    },
+    {
+     "ar": "ديث نوت",
+     "en": "Death Note"
+    },
+    {
+     "ar": "قاتل الشياطين",
+     "en": "Demon Slayer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Team Rocket",
+     "ev": [
+      "Pokémon",
+      "jessie",
+      "team",
+      "rocket"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-058",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "شاجي من أنهي كرتون؟",
+    "en": "Which cartoon is Shaggy from?"
+   },
+   "a": {
+    "ar": "سكوبي دو",
+    "en": "Scooby-Doo"
+   },
+   "x": [
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "مختبر ديكستر",
+     "en": "Dexter's Laboratory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shaggy Rogers",
+     "ev": [
+      "Scooby-Doo",
+      "shaggy",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-059",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي رود رانر (الطائر السريع) في أنهي كرتون؟",
+    "en": "In which cartoon would you find the Road Runner?"
+   },
+   "a": {
+    "ar": "لوني تيونز",
+    "en": "Looney Tunes"
+   },
+   "x": [
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    },
+    {
+     "ar": "ريك آند مورتي",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "سلام دانك",
+     "en": "Slam Dunk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wile E. Coyote and the Road Runner",
+     "ev": [
+      "Looney Tunes",
+      "road",
+      "runner",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-061",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي كيلوا في أنهي كرتون؟",
+    "en": "In which cartoon would you find Killua Zoldyck?"
+   },
+   "a": {
+    "ar": "القناص (هنتر × هنتر)",
+    "en": "Hunter × Hunter"
+   },
+   "x": [
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    },
+    {
+     "ar": "ريك آند مورتي",
+     "en": "Rick and Morty"
+    },
+    {
+     "ar": "سلام دانك",
+     "en": "Slam Dunk"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Killua Zoldyck",
+     "ev": [
+      "Hunter × Hunter",
+      "killua",
+      "zoldyck",
+      "find"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-062",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "شينتشي كودو من أنهي كرتون؟",
+    "en": "Which cartoon is Shinichi Kudo from?"
+   },
+   "a": {
+    "ar": "المحقق كونان",
+    "en": "Detective Conan (Case Closed)"
+   },
+   "x": [
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jimmy Kudo",
+     "ev": [
+      "Case Closed",
+      "shinichi",
+      "kudo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-063",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي لايت ياجامي في أنهي كرتون؟",
+    "en": "In which cartoon would you find Light Yagami?"
+   },
+   "a": {
+    "ar": "ديث نوت",
+    "en": "Death Note"
+   },
+   "x": [
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    },
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "المحقق كونان",
+     "en": "Detective Conan (Case Closed)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Light Yagami",
+     "ev": [
+      "Death Note",
+      "light",
+      "yagami",
+      "finds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-064",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "إيرين ييجر من أنهي كرتون؟",
+    "en": "Which cartoon is Eren Yeager from?"
+   },
+   "a": {
+    "ar": "هجوم العمالقة",
+    "en": "Attack on Titan"
+   },
+   "x": [
+    {
+     "ar": "ساموراي جاك",
+     "en": "Samurai Jack"
+    },
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "المحقق كونان",
+     "en": "Detective Conan (Case Closed)"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eren Yeager",
+     "ev": [
+      "Attack on Titan",
+      "eren",
+      "yeager"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-066",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "نيزوكو من أنهي كرتون؟",
+    "en": "Which cartoon is Nezuko from?"
+   },
+   "a": {
+    "ar": "قاتل الشياطين",
+    "en": "Demon Slayer"
+   },
+   "x": [
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    },
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Demon Slayer: Kimetsu no Yaiba",
+     "ev": [
+      "Demon Slayer",
+      "nezuko"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-067",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي زورو أبو تلات سيوف في أنهي كرتون؟",
+    "en": "In which cartoon would you find Roronoa Zoro?"
+   },
+   "a": {
+    "ar": "ون بيس",
+    "en": "One Piece"
+   },
+   "x": [
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "مختبر ديكستر",
+     "en": "Dexter's Laboratory"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roronoa Zoro",
+     "ev": [
+      "One Piece",
+      "roronoa",
+      "zoro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-068",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "كاكاشي من أنهي كرتون؟",
+    "en": "Which cartoon is Kakashi from?"
+   },
+   "a": {
+    "ar": "ناروتو",
+    "en": "Naruto"
+   },
+   "x": [
+    {
+     "ar": "لوني تيونز",
+     "en": "Looney Tunes"
+    },
+    {
+     "ar": "سيلور مون",
+     "en": "Sailor Moon"
+    },
+    {
+     "ar": "سكوبي دو",
+     "en": "Scooby-Doo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kakashi Hatake",
+     "ev": [
+      "Naruto",
+      "kakashi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-069",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي بيري خلد المية في أنهي كرتون؟",
+    "en": "In which cartoon would you find Perry the Platypus?"
+   },
+   "a": {
+    "ar": "فينياس وفيرب",
+    "en": "Phineas and Ferb"
+   },
+   "x": [
+    {
+     "ar": "ساموراي جاك",
+     "en": "Samurai Jack"
+    },
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "وقت المغامرة",
+     "en": "Adventure Time"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Perry the Platypus",
+     "ev": [
+      "Phineas and Ferb",
+      "perry",
+      "platypus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-070",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "فين وجيك من أنهي كرتون؟",
+    "en": "Which cartoon is Finn and Jake from?"
+   },
+   "a": {
+    "ar": "وقت المغامرة",
+    "en": "Adventure Time"
+   },
+   "x": [
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    },
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    },
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Finn the Human",
+     "ev": [
+      "Adventure Time",
+      "finn",
+      "jake",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-071",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي ستوي جريفين في أنهي كرتون؟",
+    "en": "In which cartoon would you find Stewie Griffin?"
+   },
+   "a": {
+    "ar": "فاميلي جاي",
+    "en": "Family Guy"
+   },
+   "x": [
+    {
+     "ar": "لوني تيونز",
+     "en": "Looney Tunes"
+    },
+    {
+     "ar": "ناروتو",
+     "en": "Naruto"
+    },
+    {
+     "ar": "سيلور مون",
+     "en": "Sailor Moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stewie Griffin",
+     "ev": [
+      "Family Guy",
+      "stewie",
+      "griffin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-072",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "مستر ميسيكس من أنهي كرتون؟",
+    "en": "Which cartoon is Mr. Meeseeks from?"
+   },
+   "a": {
+    "ar": "ريك آند مورتي",
+    "en": "Rick and Morty"
+   },
+   "x": [
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    },
+    {
+     "ar": "سلام دانك",
+     "en": "Slam Dunk"
+    },
+    {
+     "ar": "يويو هاكوشو",
+     "en": "YuYu Hakusho"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Meeseeks and Destroy",
+     "ev": [
+      "Rick and Morty",
+      "meeseeks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-073",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي الأمير زوكو في أنهي كرتون؟",
+    "en": "In which cartoon would you find Prince Zuko?"
+   },
+   "a": {
+    "ar": "أفاتار: أسطورة أنج",
+    "en": "Avatar: The Last Airbender"
+   },
+   "x": [
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    },
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zuko",
+     "ev": [
+      "Avatar: The Last Airbender",
+      "prince",
+      "zuko"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-074",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "فريد وويلما من أنهي كرتون؟",
+    "en": "Which cartoon is Fred and Wilma from?"
+   },
+   "a": {
+    "ar": "عائلة فلينستون",
+    "en": "The Flintstones"
+   },
+   "x": [
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    },
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fred Flintstone",
+     "ev": [
+      "The Flintstones",
+      "fred",
+      "wilma",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-075",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي دي دي في أنهي كرتون؟",
+    "en": "In which cartoon would you find Dee Dee?"
+   },
+   "a": {
+    "ar": "مختبر ديكستر",
+    "en": "Dexter's Laboratory"
+   },
+   "x": [
+    {
+     "ar": "ساموراي جاك",
+     "en": "Samurai Jack"
+    },
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "دراجون بول",
+     "en": "Dragon Ball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dee Dee",
+     "ev": [
+      "Dexter's Laboratory",
+      "dee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-076",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "أكو الشرير من أنهي كرتون؟",
+    "en": "Which cartoon is the evil Aku from?"
+   },
+   "a": {
+    "ar": "ساموراي جاك",
+    "en": "Samurai Jack"
+   },
+   "x": [
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    },
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    },
+    {
+     "ar": "بليتش",
+     "en": "Bleach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samurai Jack",
+     "ev": [
+      "Samurai Jack",
+      "aku",
+      "evil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-077",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي هاناميتشي ساكوراجي (حسان) في أنهي كرتون؟",
+    "en": "In which cartoon would you find Hanamichi Sakuragi?"
+   },
+   "a": {
+    "ar": "سلام دانك",
+    "en": "Slam Dunk"
+   },
+   "x": [
+    {
+     "ar": "ساموراي جاك",
+     "en": "Samurai Jack"
+    },
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "عائلة سيمبسون",
+     "en": "The Simpsons"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hanamichi Sakuragi",
+     "ev": [
+      "Slam Dunk",
+      "hanamichi",
+      "sakuragi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-078",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "يوسكي أوراميشي من أنهي كرتون؟",
+    "en": "Which cartoon is Yusuke Urameshi from?"
+   },
+   "a": {
+    "ar": "يويو هاكوشو",
+    "en": "YuYu Hakusho"
+   },
+   "x": [
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    },
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    },
+    {
+     "ar": "أفاتار: أسطورة أنج",
+     "en": "Avatar: The Last Airbender"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yusuke Urameshi",
+     "ev": [
+      "YuYu Hakusho",
+      "yusuke",
+      "urameshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-080",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "أوساجي من أنهي كرتون؟",
+    "en": "Which cartoon is Usagi Tsukino from?"
+   },
+   "a": {
+    "ar": "سيلور مون",
+    "en": "Sailor Moon"
+   },
+   "x": [
+    {
+     "ar": "كابتن ماجد",
+     "en": "Captain Tsubasa"
+    },
+    {
+     "ar": "فينياس وفيرب",
+     "en": "Phineas and Ferb"
+    },
+    {
+     "ar": "بوكيمون",
+     "en": "Pokémon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sailor Moon (character)",
+     "ev": [
+      "Sailor Moon",
+      "usagi",
+      "tsukino"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-081",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "mc",
+   "set": "toon-show",
+   "q": {
+    "ar": "هتلاقي مو صاحب البار في أنهي كرتون؟",
+    "en": "In which cartoon would you find Moe Szyslak?"
+   },
+   "a": {
+    "ar": "عائلة سيمبسون",
+    "en": "The Simpsons"
+   },
+   "x": [
+    {
+     "ar": "لوني تيونز",
+     "en": "Looney Tunes"
+    },
+    {
+     "ar": "ناروتو",
+     "en": "Naruto"
+    },
+    {
+     "ar": "سيلور مون",
+     "en": "Sailor Moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moe Szyslak",
+     "ev": [
+      "The Simpsons",
+      "moe",
+      "szyslak",
+      "cartoon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-085",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🍌💛👓",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "مينيونز",
+    "en": "Minions"
+   },
+   "x": [
+    {
+     "ar": "العصر الجليدي",
+     "en": "Ice Age"
+    },
+    {
+     "ar": "ليلو وستيتش",
+     "en": "Lilo & Stitch"
+    },
+    {
+     "ar": "رابونزل",
+     "en": "Tangled"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minions (film)",
+     "ev": [
+      "Minions",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-087",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "👹🫏🐱🏰",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "شريك",
+    "en": "Shrek"
+   },
+   "x": [
+    {
+     "ar": "موانا",
+     "en": "Moana"
+    },
+    {
+     "ar": "مينيونز",
+     "en": "Minions"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shrek",
+     "ev": [
+      "Shrek",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-090",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "💀🎸👦",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "كوكو",
+    "en": "Coco"
+   },
+   "x": [
+    {
+     "ar": "101 كلب مرقش",
+     "en": "One Hundred and One Dalmatians"
+    },
+    {
+     "ar": "البحث عن نيمو",
+     "en": "Finding Nemo"
+    },
+    {
+     "ar": "سيارات",
+     "en": "Cars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coco (2017 film)",
+     "ev": [
+      "Coco",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-091",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🥀👹👸📚",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "الجميلة والوحش",
+    "en": "Beauty and the Beast"
+   },
+   "x": [
+    {
+     "ar": "حياة حشرة",
+     "en": "A Bug's Life"
+    },
+    {
+     "ar": "101 كلب مرقش",
+     "en": "One Hundred and One Dalmatians"
+    },
+    {
+     "ar": "رابونزل",
+     "en": "Tangled"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beauty and the Beast (1991 film)",
+     "ev": [
+      "Beauty and the Beast",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-094",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐘🎪👂",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "دامبو",
+    "en": "Dumbo"
+   },
+   "x": [
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin"
+    },
+    {
+     "ar": "سول",
+     "en": "Soul"
+    },
+    {
+     "ar": "حورية البحر الصغيرة",
+     "en": "The Little Mermaid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dumbo",
+     "ev": [
+      "Dumbo",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-096",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐰🦊🚓",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "زوتوبيا",
+    "en": "Zootopia"
+   },
+   "x": [
+    {
+     "ar": "كتاب الأدغال",
+     "en": "The Jungle Book"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "رابونزل",
+     "en": "Tangled"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zootopia",
+     "ev": [
+      "Zootopia",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-097",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👦🐻🐆🌴",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "كتاب الأدغال",
+    "en": "The Jungle Book"
+   },
+   "x": [
+    {
+     "ar": "مولان",
+     "en": "Mulan"
+    },
+    {
+     "ar": "101 كلب مرقش",
+     "en": "One Hundred and One Dalmatians"
+    },
+    {
+     "ar": "موانا",
+     "en": "Moana"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Jungle Book (1967 film)",
+     "ev": [
+      "Jungle Book",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-099",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐲👦🛶",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "كيف تروض تنينك",
+    "en": "How to Train Your Dragon"
+   },
+   "x": [
+    {
+     "ar": "فروزن",
+     "en": "Frozen"
+    },
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin"
+    },
+    {
+     "ar": "سينج",
+     "en": "Sing"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "How to Train Your Dragon (2010 film)",
+     "ev": [
+      "How to Train Your Dragon",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-100",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👸💇‍♀️🍳🏰",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "رابونزل",
+    "en": "Tangled"
+   },
+   "x": [
+    {
+     "ar": "الخارقون",
+     "en": "The Incredibles"
+    },
+    {
+     "ar": "101 كلب مرقش",
+     "en": "One Hundred and One Dalmatians"
+    },
+    {
+     "ar": "ليلو وستيتش",
+     "en": "Lilo & Stitch"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tangled",
+     "ev": [
+      "Tangled",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-101",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌺🌊🚣‍♀️🐓",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "موانا",
+    "en": "Moana"
+   },
+   "x": [
+    {
+     "ar": "علاء الدين",
+     "en": "Aladdin"
+    },
+    {
+     "ar": "هابي فيت",
+     "en": "Happy Feet"
+    },
+    {
+     "ar": "مينيونز",
+     "en": "Minions"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Moana (2016 film)",
+     "ev": [
+      "Moana",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-103",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦣🥜❄️",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "العصر الجليدي",
+    "en": "Ice Age"
+   },
+   "x": [
+    {
+     "ar": "حورية البحر الصغيرة",
+     "en": "The Little Mermaid"
+    },
+    {
+     "ar": "سول",
+     "en": "Soul"
+    },
+    {
+     "ar": "سنو وايت",
+     "en": "Snow White"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ice Age (2002 film)",
+     "ev": [
+      "Ice Age",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-107",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦌🔫😢🌲",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "بامبي",
+    "en": "Bambi"
+   },
+   "x": [
+    {
+     "ar": "ليلو وستيتش",
+     "en": "Lilo & Stitch"
+    },
+    {
+     "ar": "هابي فيت",
+     "en": "Happy Feet"
+    },
+    {
+     "ar": "حورية البحر الصغيرة",
+     "en": "The Little Mermaid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bambi",
+     "ev": [
+      "Bambi",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-108",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👧🐉🇨🇳⚔️",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "مولان",
+    "en": "Mulan"
+   },
+   "x": [
+    {
+     "ar": "حياة حشرة",
+     "en": "A Bug's Life"
+    },
+    {
+     "ar": "موانا",
+     "en": "Moana"
+    },
+    {
+     "ar": "كتاب الأدغال",
+     "en": "The Jungle Book"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mulan (1998 film)",
+     "ev": [
+      "Mulan",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-109",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐜🍂🎪",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "حياة حشرة",
+    "en": "A Bug's Life"
+   },
+   "x": [
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    },
+    {
+     "ar": "حورية البحر الصغيرة",
+     "en": "The Little Mermaid"
+    },
+    {
+     "ar": "101 كلب مرقش",
+     "en": "One Hundred and One Dalmatians"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "A Bug's Life",
+     "ev": [
+      "Bug's Life",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-110",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🎹👻🎺",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "سول",
+    "en": "Soul"
+   },
+   "x": [
+    {
+     "ar": "البحث عن نيمو",
+     "en": "Finding Nemo"
+    },
+    {
+     "ar": "كتاب الأدغال",
+     "en": "The Jungle Book"
+    },
+    {
+     "ar": "الجميلة والوحش",
+     "en": "Beauty and the Beast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Soul (2020 film)",
+     "ev": [
+      "Soul",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-111",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🐧💃🎶",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "هابي فيت",
+    "en": "Happy Feet"
+   },
+   "x": [
+    {
+     "ar": "بامبي",
+     "en": "Bambi"
+    },
+    {
+     "ar": "سنو وايت",
+     "en": "Snow White"
+    },
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Happy Feet",
+     "ev": [
+      "Happy Feet",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-112",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "👽👧🌺🏄",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "ليلو وستيتش",
+    "en": "Lilo & Stitch"
+   },
+   "x": [
+    {
+     "ar": "حياة حشرة",
+     "en": "A Bug's Life"
+    },
+    {
+     "ar": "كوكو",
+     "en": "Coco"
+    },
+    {
+     "ar": "رابونزل",
+     "en": "Tangled"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lilo & Stitch",
+     "ev": [
+      "Lilo & Stitch",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-113",
+   "cat": "w-cartoon",
+   "d": 3,
+   "type": "emoji",
+   "emoji": "🐷🎶🐘🎤",
+   "q": {
+    "ar": "فيلم كرتون إيه ده؟",
+    "en": "Which animated film is this?"
+   },
+   "a": {
+    "ar": "سينج",
+    "en": "Sing"
+   },
+   "x": [
+    {
+     "ar": "دامبو",
+     "en": "Dumbo"
+    },
+    {
+     "ar": "كتاب الأدغال",
+     "en": "The Jungle Book"
+    },
+    {
+     "ar": "شريك",
+     "en": "Shrek"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sing (2016 American film)",
+     "ev": [
+      "Sing",
+      "film"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-114",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "سيباستيان في حورية البحر في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Sebastian from The Little Mermaid?"
+   },
+   "a": {
+    "ar": "كابوريا",
+    "en": "a crab"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "a bear"
+    },
+    {
+     "ar": "فيل",
+     "en": "an elephant"
+    },
+    {
+     "ar": "سرقاط",
+     "en": "a meerkat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sebastian (The Little Mermaid)",
+     "ev": [
+      "crab",
+      "disney",
+      "sebastian",
+      "little"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-115",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "تيمون في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Timon?"
+   },
+   "a": {
+    "ar": "سرقاط",
+    "en": "a meerkat"
+   },
+   "x": [
+    {
+     "ar": "دب",
+     "en": "a bear"
+    },
+    {
+     "ar": "كابوريا",
+     "en": "a crab"
+    },
+    {
+     "ar": "صرصور غيط",
+     "en": "a cricket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Timon and Pumbaa",
+     "ev": [
+      "meerkat",
+      "disney",
+      "timon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-116",
+   "cat": "w-cartoon",
+   "d": 1,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "بومبا في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Pumbaa?"
+   },
+   "a": {
+    "ar": "خنزير بري",
+    "en": "a warthog"
+   },
+   "x": [
+    {
+     "ar": "فيل",
+     "en": "an elephant"
+    },
+    {
+     "ar": "رجل تلج",
+     "en": "a snowman"
+    },
+    {
+     "ar": "دب",
+     "en": "a bear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Timon and Pumbaa",
+     "ev": [
+      "warthog",
+      "disney",
+      "pumbaa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-117",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "موشو في مولان في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Mushu from Mulan?"
+   },
+   "a": {
+    "ar": "تنين",
+    "en": "a dragon"
+   },
+   "x": [
+    {
+     "ar": "سرقاط",
+     "en": "a meerkat"
+    },
+    {
+     "ar": "صرصور غيط",
+     "en": "a cricket"
+    },
+    {
+     "ar": "خنزير بري",
+     "en": "a warthog"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mulan (1998 film)",
+     "ev": [
+      "dragon",
+      "disney",
+      "mushu",
+      "mulan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-119",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "مسز بوتس في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Mrs. Potts?"
+   },
+   "a": {
+    "ar": "براد شاي",
+    "en": "a teapot"
+   },
+   "x": [
+    {
+     "ar": "فيل",
+     "en": "an elephant"
+    },
+    {
+     "ar": "نمر",
+     "en": "a tiger"
+    },
+    {
+     "ar": "دب",
+     "en": "a bear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beauty and the Beast (1991 film)",
+     "ev": [
+      "a teapot",
+      "mrs",
+      "potts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-120",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "إياجو في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Iago?"
+   },
+   "a": {
+    "ar": "بغبغان",
+    "en": "a parrot"
+   },
+   "x": [
+    {
+     "ar": "سرقاط",
+     "en": "a meerkat"
+    },
+    {
+     "ar": "صرصور غيط",
+     "en": "a cricket"
+    },
+    {
+     "ar": "خنزير بري",
+     "en": "a warthog"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iago (Aladdin)",
+     "ev": [
+      "parrot",
+      "iago"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-122",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "شير خان في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Shere Khan?"
+   },
+   "a": {
+    "ar": "نمر",
+    "en": "a tiger"
+   },
+   "x": [
+    {
+     "ar": "فيل",
+     "en": "an elephant"
+    },
+    {
+     "ar": "سرقاط",
+     "en": "a meerkat"
+    },
+    {
+     "ar": "صرصور غيط",
+     "en": "a cricket"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shere Khan",
+     "ev": [
+      "a tiger",
+      "disney",
+      "shere",
+      "khan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-cartoon-4-123",
+   "cat": "w-cartoon",
+   "d": 2,
+   "type": "mc",
+   "set": "disney-animal",
+   "q": {
+    "ar": "ثامبر صاحب بامبي في عالم ديزني تبقى إيه؟",
+    "en": "In the Disney world, who or what is Thumper from Bambi?"
+   },
+   "a": {
+    "ar": "أرنب",
+    "en": "a rabbit"
+   },
+   "x": [
+    {
+     "ar": "بغبغان",
+     "en": "a parrot"
+    },
+    {
+     "ar": "براد شاي",
+     "en": "a teapot"
+    },
+    {
+     "ar": "دب",
+     "en": "a bear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thumper (Bambi)",
+     "ev": [
+      "rabbit",
+      "disney",
+      "thumper",
+      "bambi"
+     ]
+    }
+   ]
+  }
+ ]
+}

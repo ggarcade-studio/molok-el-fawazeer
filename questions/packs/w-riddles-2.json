@@ -1,0 +1,1828 @@
+{
+ "pack": "w-riddles-2",
+ "questions": [
+  {
+   "id": "w-riddles-2-001",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "له راس واحد وملوش مخ، إيه هو؟",
+    "en": "It has a head but no brain. What is it?"
+   },
+   "a": {
+    "ar": "الدبوس",
+    "en": "A pin"
+   },
+   "x": [
+    {
+     "ar": "السمكة",
+     "en": "A fish"
+    },
+    {
+     "ar": "التمثال",
+     "en": "A statue"
+    },
+    {
+     "ar": "الشمعة",
+     "en": "A candle"
+    }
+   ],
+   "note": {
+    "ar": "راس الدبوس مجرد حديدة.",
+    "en": "A pin's head is only metal."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A pin's head is only metal."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-002",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كل ما يكبر يقصر، إيه هو؟",
+    "en": "The older it gets, the shorter it becomes. What is it?"
+   },
+   "a": {
+    "ar": "الشمعة",
+    "en": "A candle"
+   },
+   "x": [
+    {
+     "ar": "الشجرة",
+     "en": "A tree"
+    },
+    {
+     "ar": "الشعر",
+     "en": "Hair"
+    },
+    {
+     "ar": "النهر",
+     "en": "A river"
+    }
+   ],
+   "note": {
+    "ar": "الشمعة بتسيح وهي منورة.",
+    "en": "A candle melts as it burns."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A candle melts as it burns."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-003",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "حاجة تشتريها عشان تاكل بيها، ومتتاكلش. إيه هي؟",
+    "en": "You buy it to eat with, but you never eat it. What is it?"
+   },
+   "a": {
+    "ar": "الشوكة",
+    "en": "A fork"
+   },
+   "x": [
+    {
+     "ar": "العيش",
+     "en": "Bread"
+    },
+    {
+     "ar": "السكر",
+     "en": "Sugar"
+    },
+    {
+     "ar": "الملح",
+     "en": "Salt"
+    }
+   ],
+   "note": {
+    "ar": "بناكل بيها ومش بناكلها.",
+    "en": "We eat with it, not the thing itself."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "We eat with it, not the thing itself."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-004",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اللي يقدر يلف العالم وهو قاعد في ركن؟",
+    "en": "What can travel round the world while staying in a corner?"
+   },
+   "a": {
+    "ar": "طابع البريد",
+    "en": "A stamp"
+   },
+   "x": [
+    {
+     "ar": "الطيارة",
+     "en": "A plane"
+    },
+    {
+     "ar": "الكورة",
+     "en": "A ball"
+    },
+    {
+     "ar": "المروحة",
+     "en": "A fan"
+    }
+   ],
+   "note": {
+    "ar": "الطابع ملزوق في ركن الجواب.",
+    "en": "It is stuck in the corner of the letter."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "It is stuck in the corner of the letter."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-005",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه الحاجة اللي مليانة خروم وبتشيل مية؟",
+    "en": "What is full of holes yet still holds water?"
+   },
+   "a": {
+    "ar": "السفنجة",
+    "en": "A sponge"
+   },
+   "x": [
+    {
+     "ar": "المصفاة",
+     "en": "A sieve"
+    },
+    {
+     "ar": "الشبكة",
+     "en": "A net"
+    },
+    {
+     "ar": "الجردل",
+     "en": "A bucket"
+    }
+   ],
+   "note": {
+    "ar": "السفنجة بتمتص المية جوه خرومها.",
+    "en": "A sponge soaks water into its holes."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A sponge soaks water into its holes."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-006",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "عنده أربع رجلين ومبيمشيش، إيه هو؟",
+    "en": "It has four legs and never walks. What is it?"
+   },
+   "a": {
+    "ar": "الترابيزة",
+    "en": "A table"
+   },
+   "x": [
+    {
+     "ar": "القطة",
+     "en": "A cat"
+    },
+    {
+     "ar": "السلحفاة",
+     "en": "A tortoise"
+    },
+    {
+     "ar": "العجلة",
+     "en": "A bicycle"
+    }
+   ],
+   "note": {
+    "ar": "رجلين الترابيزة خشب.",
+    "en": "A table's legs are only wood."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A table's legs are only wood."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-007",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لو رميته في المية يغرق وهو فاضي، ولو مليته بالهوا يطفو. إيه هو؟",
+    "en": "Empty it sinks, but fill it with air and it floats. What is it?"
+   },
+   "a": {
+    "ar": "العوامة",
+    "en": "A swim ring"
+   },
+   "x": [
+    {
+     "ar": "الحجر",
+     "en": "A stone"
+    },
+    {
+     "ar": "الكوباية",
+     "en": "A glass"
+    },
+    {
+     "ar": "المفتاح",
+     "en": "A key"
+    }
+   ],
+   "note": {
+    "ar": "الهوا جواها هو اللي بيشيلها.",
+    "en": "The air inside keeps it up."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "The air inside keeps it up."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-008",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه الأوضة اللي ملهاش أبواب ولا شبابيك وبتتاكل؟",
+    "en": "Which \"room\" has no doors or windows, and can be eaten?"
+   },
+   "a": {
+    "ar": "المشروم",
+    "en": "A mushroom"
+   },
+   "x": [
+    {
+     "ar": "المطبخ",
+     "en": "A kitchen"
+    },
+    {
+     "ar": "التلاجة",
+     "en": "A fridge"
+    },
+    {
+     "ar": "الخيمة",
+     "en": "A tent"
+    }
+   ],
+   "note": {
+    "ar": "بالإنجليزي اسمه mush-room.",
+    "en": "It is hiding in the word mush-room."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "It is hiding in the word mush-room."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-009",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "بيتكسر من غير ما حد يلمسه ولا يقع، إيه هو؟",
+    "en": "You can break it without touching or dropping it. What is it?"
+   },
+   "a": {
+    "ar": "الوعد",
+    "en": "A promise"
+   },
+   "x": [
+    {
+     "ar": "الكوباية",
+     "en": "A glass"
+    },
+    {
+     "ar": "البيضة",
+     "en": "An egg"
+    },
+    {
+     "ar": "القلم",
+     "en": "A pencil"
+    }
+   ],
+   "note": {
+    "ar": "اللي ميوفيش بوعده كسره.",
+    "en": "Not keeping a promise breaks it."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Not keeping a promise breaks it."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-010",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه اللي كلنا بنمشي عليه وعمره ما بيتحرك؟",
+    "en": "We all walk on it and it never moves. What is it?"
+   },
+   "a": {
+    "ar": "الشارع",
+    "en": "The road"
+   },
+   "x": [
+    {
+     "ar": "الأسانسير",
+     "en": "A lift"
+    },
+    {
+     "ar": "المركب",
+     "en": "A boat"
+    },
+    {
+     "ar": "العجلة",
+     "en": "A bicycle"
+    }
+   ],
+   "note": {
+    "ar": "إحنا اللي بنتحرك والشارع ثابت.",
+    "en": "We move; the road stays put."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "We move; the road stays put."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-011",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه الشهر اللي الناس بتاكل فيه أقل أكل؟ (ركز في السؤال)",
+    "en": "In which month do people eat the least? (Read carefully)"
+   },
+   "a": {
+    "ar": "فبراير",
+    "en": "February"
+   },
+   "x": [
+    {
+     "ar": "يناير",
+     "en": "January"
+    },
+    {
+     "ar": "رمضان كل سنة",
+     "en": "Every Ramadan"
+    },
+    {
+     "ar": "ديسمبر",
+     "en": "December"
+    }
+   ],
+   "note": {
+    "ar": "لأنه أقصر شهر في السنة.",
+    "en": "It is the shortest month."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "It is the shortest month."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-012",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "قطة وراها قطتين، وقطة قدامها قطتين، وقطة في النص. أقل عدد قطط كام؟",
+    "en": "A cat with two cats behind it, a cat with two in front, and one in the middle. What is the fewest cats?"
+   },
+   "a": {
+    "ar": "3",
+    "en": "Three"
+   },
+   "x": [
+    {
+     "ar": "5",
+     "en": "Five"
+    },
+    {
+     "ar": "7",
+     "en": "Seven"
+    },
+    {
+     "ar": "9",
+     "en": "Nine"
+    }
+   ],
+   "note": {
+    "ar": "تلات قطط ماشيين ورا بعض.",
+    "en": "Three cats walking in a line."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Three cats walking in a line."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-013",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "إيه أكتر حاجة ممكن تحطها في برميل فاضي عشان يبقى أخف؟",
+    "en": "What can you put in an empty barrel to make it lighter?"
+   },
+   "a": {
+    "ar": "خرم",
+    "en": "A hole"
+   },
+   "x": [
+    {
+     "ar": "هوا",
+     "en": "Air"
+    },
+    {
+     "ar": "ريش",
+     "en": "Feathers"
+    },
+    {
+     "ar": "قطن",
+     "en": "Cotton"
+    }
+   ],
+   "note": {
+    "ar": "الخرم بيشيل حتة من البرميل.",
+    "en": "A hole takes some of the barrel away."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A hole takes some of the barrel away."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-014",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لو معاك 10 برتقانات في إيد و8 في التانية، يبقى معاك إيه؟",
+    "en": "You have 10 oranges in one hand and 8 in the other. What do you have?"
+   },
+   "a": {
+    "ar": "إيدين كبيرة جدًا",
+    "en": "Very big hands"
+   },
+   "x": [
+    {
+     "ar": "80 برتقانة",
+     "en": "80 oranges"
+    },
+    {
+     "ar": "عصير",
+     "en": "Juice"
+    },
+    {
+     "ar": "ميزان",
+     "en": "A scale"
+    }
+   ],
+   "note": {
+    "ar": "محدش يعرف يمسك 18 برتقانة في إيديه.",
+    "en": "Nobody can hold 18 oranges otherwise."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Nobody can hold 18 oranges otherwise."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-015",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "عندك 12 جورب إسود و12 أبيض في الضلمة. أقل عدد تسحبه عشان تضمن جوز لون واحد؟",
+    "en": "12 black socks and 12 white in the dark. How many must you take to be sure of a matching pair?"
+   },
+   "a": {
+    "ar": "3",
+    "en": "Three"
+   },
+   "x": [
+    {
+     "ar": "2",
+     "en": "Two"
+    },
+    {
+     "ar": "13",
+     "en": "Thirteen"
+    },
+    {
+     "ar": "12",
+     "en": "Twelve"
+    }
+   ],
+   "note": {
+    "ar": "لو التلاتة طلعوا، لازم اتنين منهم نفس اللون.",
+    "en": "Of any three, two must match."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Of any three, two must match."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-016",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "قطر طوله كيلو داخل نفق طوله كيلو بسرعة 60 كم في الساعة. ياخد كام دقيقة يعدي بالكامل؟",
+    "en": "A 1 km train enters a 1 km tunnel at 60 km/h. How many minutes to pass through completely?"
+   },
+   "a": {
+    "ar": "2",
+    "en": "Two"
+   },
+   "x": [
+    {
+     "ar": "1",
+     "en": "One"
+    },
+    {
+     "ar": "3",
+     "en": "Three"
+    },
+    {
+     "ar": "4",
+     "en": "Four"
+    }
+   ],
+   "note": {
+    "ar": "لازم يمشي 2 كيلو عشان آخره يخرج.",
+    "en": "It must travel 2 km for its tail to leave."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "It must travel 2 km for its tail to leave.",
+     "calc": "(1 + 1) / 60 * 60"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-017",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لو رقم الشهر زائد رقم اليوم في راس السنة يبقى كام؟",
+    "en": "Add the month number and the day number of New Year's Day. What do you get?"
+   },
+   "a": {
+    "ar": "2",
+    "en": "Two"
+   },
+   "x": [
+    {
+     "ar": "13",
+     "en": "Thirteen"
+    },
+    {
+     "ar": "32",
+     "en": "Thirty-two"
+    },
+    {
+     "ar": "1",
+     "en": "One"
+    }
+   ],
+   "note": {
+    "ar": "أول يناير يعني 1 زائد 1.",
+    "en": "1 January is 1 plus 1."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "1 January is 1 plus 1.",
+     "calc": "1 + 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-018",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "رقم لو ضربته في نفسه وطرحت منه نفسه يطلع 20. إيه هو؟",
+    "en": "Multiply a number by itself, take the number away, and you get 20. What is it?"
+   },
+   "a": {
+    "ar": "5",
+    "en": "Five"
+   },
+   "x": [
+    {
+     "ar": "4",
+     "en": "Four"
+    },
+    {
+     "ar": "6",
+     "en": "Six"
+    },
+    {
+     "ar": "10",
+     "en": "Ten"
+    }
+   ],
+   "note": {
+    "ar": "25 ناقص 5 يساوي 20.",
+    "en": "25 minus 5 is 20."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "25 minus 5 is 20.",
+     "calc": "25 / 5"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-019",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في البيت 3 أخوات، كل واحد أصغر من التاني بسنتين ومجموعهم 30. الكبير عنده كام؟",
+    "en": "Three siblings are two years apart and their ages add up to 30. How old is the eldest?"
+   },
+   "a": {
+    "ar": "12",
+    "en": "Twelve"
+   },
+   "x": [
+    {
+     "ar": "10",
+     "en": "Ten"
+    },
+    {
+     "ar": "14",
+     "en": "Fourteen"
+    },
+    {
+     "ar": "15",
+     "en": "Fifteen"
+    }
+   ],
+   "note": {
+    "ar": "8 و10 و12.",
+    "en": "8, 10 and 12."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "8, 10 and 12.",
+     "calc": "30 / 3 + 2"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-020",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "ساعة بتقدم 5 دقايق كل ساعة. اتظبطت 12 الضهر، لما تقول 6:30 الوقت الحقيقي كام؟",
+    "en": "A clock gains 5 minutes every hour. Set right at noon, what is the true time when it says 6:30?"
+   },
+   "a": {
+    "ar": "6:00",
+    "en": "6:00"
+   },
+   "x": [
+    {
+     "ar": "6:05",
+     "en": "6:05"
+    },
+    {
+     "ar": "5:55",
+     "en": "5:55"
+    },
+    {
+     "ar": "6:25",
+     "en": "6:25"
+    }
+   ],
+   "note": {
+    "ar": "في 6 ساعات بتقدم 30 دقيقة.",
+    "en": "In six hours it gains 30 minutes."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "In six hours it gains 30 minutes."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-021",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل: 3، 6، 12، 24، …",
+    "en": "What comes next: 3, 6, 12, 24, …"
+   },
+   "a": {
+    "ar": "48",
+    "en": "48"
+   },
+   "x": [
+    {
+     "ar": "36",
+     "en": "36"
+    },
+    {
+     "ar": "30",
+     "en": "30"
+    },
+    {
+     "ar": "42",
+     "en": "42"
+    }
+   ],
+   "note": {
+    "ar": "كل رقم ضعف اللي قبله.",
+    "en": "Each number is double the last."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Each number is double the last.",
+     "calc": "24 * 2"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-022",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل: 1، 3، 6، 10، 15، …",
+    "en": "What comes next: 1, 3, 6, 10, 15, …"
+   },
+   "a": {
+    "ar": "21",
+    "en": "21"
+   },
+   "x": [
+    {
+     "ar": "20",
+     "en": "20"
+    },
+    {
+     "ar": "25",
+     "en": "25"
+    },
+    {
+     "ar": "18",
+     "en": "18"
+    }
+   ],
+   "note": {
+    "ar": "بنزود 2 وبعدين 3 وبعدين 4 وهكذا.",
+    "en": "Add 2, then 3, then 4 and so on."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Add 2, then 3, then 4 and so on.",
+     "calc": "15 + 6"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-023",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل: 81، 27، 9، 3، …",
+    "en": "What comes next: 81, 27, 9, 3, …"
+   },
+   "a": {
+    "ar": "1",
+    "en": "1"
+   },
+   "x": [
+    {
+     "ar": "0",
+     "en": "0"
+    },
+    {
+     "ar": "2",
+     "en": "2"
+    },
+    {
+     "ar": "6",
+     "en": "6"
+    }
+   ],
+   "note": {
+    "ar": "كل مرة بنقسم على 3.",
+    "en": "Divide by 3 each time."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Divide by 3 each time.",
+     "calc": "3 / 3"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-024",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل: 1، 8، 27، 64، …",
+    "en": "What comes next: 1, 8, 27, 64, …"
+   },
+   "a": {
+    "ar": "125",
+    "en": "125"
+   },
+   "x": [
+    {
+     "ar": "100",
+     "en": "100"
+    },
+    {
+     "ar": "81",
+     "en": "81"
+    },
+    {
+     "ar": "128",
+     "en": "128"
+    }
+   ],
+   "note": {
+    "ar": "الأرقام مكعبة: 1 و2 و3 و4 و5.",
+    "en": "They are cubes: 1, 2, 3, 4 and 5."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "They are cubes: 1, 2, 3, 4 and 5.",
+     "calc": "5 * 5 * 5"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-025",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل الحروف: J, F, M, A, M, J, …",
+    "en": "What letter comes next: J, F, M, A, M, J, …"
+   },
+   "a": {
+    "ar": "J",
+    "en": "J"
+   },
+   "x": [
+    {
+     "ar": "A",
+     "en": "A"
+    },
+    {
+     "ar": "S",
+     "en": "S"
+    },
+    {
+     "ar": "F",
+     "en": "F"
+    }
+   ],
+   "note": {
+    "ar": "أول حروف شهور السنة، والجاي July.",
+    "en": "They are the months; next is July."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "They are the months; next is July."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-026",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كمل الحروف: O, T, T, F, F, S, …",
+    "en": "What letter comes next: O, T, T, F, F, S, …"
+   },
+   "a": {
+    "ar": "S",
+    "en": "S"
+   },
+   "x": [
+    {
+     "ar": "E",
+     "en": "E"
+    },
+    {
+     "ar": "N",
+     "en": "N"
+    },
+    {
+     "ar": "T",
+     "en": "T"
+    }
+   ],
+   "note": {
+    "ar": "أول حروف الأرقام بالإنجليزي، والجاي Seven.",
+    "en": "One, two, three… next is seven."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "One, two, three… next is seven."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-027",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لو كل القطط بتحب اللبن، ومشمش قطة، يبقى أكيد إيه؟",
+    "en": "All cats love milk, and Mishmish is a cat. What must be true?"
+   },
+   "a": {
+    "ar": "مشمش بيحب اللبن",
+    "en": "Mishmish loves milk"
+   },
+   "x": [
+    {
+     "ar": "مشمش لونه برتقاني",
+     "en": "Mishmish is orange"
+    },
+    {
+     "ar": "كل اللي بيحب اللبن قطط",
+     "en": "All milk lovers are cats"
+    },
+    {
+     "ar": "مشمش مبيحبش السمك",
+     "en": "Mishmish hates fish"
+    }
+   ],
+   "note": {
+    "ar": "اللي ينطبق على كل القطط ينطبق على مشمش.",
+    "en": "What holds for all cats holds for Mishmish."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "What holds for all cats holds for Mishmish."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-028",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "في غرفة 4 أركان، في كل ركن قطة، وقدام كل قطة 3 قطط. كام قطة؟",
+    "en": "A room has 4 corners with a cat in each, and each cat sees 3 cats. How many cats?"
+   },
+   "a": {
+    "ar": "4",
+    "en": "Four"
+   },
+   "x": [
+    {
+     "ar": "12",
+     "en": "Twelve"
+    },
+    {
+     "ar": "16",
+     "en": "Sixteen"
+    },
+    {
+     "ar": "7",
+     "en": "Seven"
+    }
+   ],
+   "note": {
+    "ar": "كل قطة شايفة التلاتة التانيين.",
+    "en": "Each cat simply sees the other three."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Each cat simply sees the other three."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-029",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "سلم مركب نازل في البحر، المية بتعلى متر كل ساعة، والسلم 10 درجات بين كل درجة نص متر. بعد 3 ساعات كام درجة تغرق زيادة؟",
+    "en": "A ship's ladder hangs in the sea. The tide rises 1 metre an hour and rungs are half a metre apart. After 3 hours, how many more rungs are under water?"
+   },
+   "a": {
+    "ar": "ولا واحدة",
+    "en": "None"
+   },
+   "x": [
+    {
+     "ar": "6",
+     "en": "Six"
+    },
+    {
+     "ar": "3",
+     "en": "Three"
+    },
+    {
+     "ar": "10",
+     "en": "Ten"
+    }
+   ],
+   "note": {
+    "ar": "المركب بتعلى مع المية والسلم معاها.",
+    "en": "The ship rises with the tide, ladder and all."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "The ship rises with the tide, ladder and all."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-030",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "طيارة وقعت بالظبط على الحدود بين دولتين. الناجين يتدفنوا فين؟",
+    "en": "A plane crashes right on a border. Where do they bury the survivors?"
+   },
+   "a": {
+    "ar": "مبيتدفنوش أصلًا",
+    "en": "Nowhere: they are alive"
+   },
+   "x": [
+    {
+     "ar": "في أقرب دولة",
+     "en": "In the nearer country"
+    },
+    {
+     "ar": "على الحدود",
+     "en": "On the border"
+    },
+    {
+     "ar": "في بلد الطيارة",
+     "en": "In the plane's country"
+    }
+   ],
+   "note": {
+    "ar": "الناجين عايشين.",
+    "en": "Survivors are alive."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Survivors are alive."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-031",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "دكتور إدالك 3 برشامات وقالك خد واحدة كل نص ساعة. يخلصوا بعد قد إيه؟",
+    "en": "A doctor gives you 3 pills to take one every half hour. How long do they last?"
+   },
+   "a": {
+    "ar": "ساعة",
+    "en": "One hour"
+   },
+   "x": [
+    {
+     "ar": "ساعة ونص",
+     "en": "An hour and a half"
+    },
+    {
+     "ar": "ساعتين",
+     "en": "Two hours"
+    },
+    {
+     "ar": "نص ساعة",
+     "en": "Half an hour"
+    }
+   ],
+   "note": {
+    "ar": "الأولى دلوقتي، وبعد نص ساعة، وبعد ساعة.",
+    "en": "Now, in half an hour, and in an hour."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Now, in half an hour, and in an hour."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-032",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "حطيت 5 شموع منورين وطفيت 2 منهم. الصبح يفضل كام شمعة؟",
+    "en": "Five candles are burning and you blow out two. How many candles are left in the morning?"
+   },
+   "a": {
+    "ar": "2",
+    "en": "Two"
+   },
+   "x": [
+    {
+     "ar": "3",
+     "en": "Three"
+    },
+    {
+     "ar": "5",
+     "en": "Five"
+    },
+    {
+     "ar": "0",
+     "en": "None"
+    }
+   ],
+   "note": {
+    "ar": "التلاتة اللي فضلوا منورين خلصوا.",
+    "en": "The three left burning melted away."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "The three left burning melted away."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-033",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لو قسمت 100 على نص وزودت 7، يطلع كام؟",
+    "en": "Divide 100 by a half and add 7. What do you get?"
+   },
+   "a": {
+    "ar": "207",
+    "en": "207"
+   },
+   "x": [
+    {
+     "ar": "57",
+     "en": "57"
+    },
+    {
+     "ar": "107",
+     "en": "107"
+    },
+    {
+     "ar": "157",
+     "en": "157"
+    }
+   ],
+   "note": {
+    "ar": "القسمة على نص زي الضرب في 2.",
+    "en": "Dividing by a half is doubling."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Dividing by a half is doubling.",
+     "calc": "100 / 0.5 + 7"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-034",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بنت عندها إخوات صبيان قد إخواتها البنات. أخوها عنده بنات ضعف الصبيان. كام ولد وبنت؟",
+    "en": "A girl has as many brothers as sisters. Her brother has twice as many sisters as brothers. How many children?"
+   },
+   "a": {
+    "ar": "4 بنات و3 صبيان",
+    "en": "4 girls and 3 boys"
+   },
+   "x": [
+    {
+     "ar": "3 بنات و3 صبيان",
+     "en": "3 girls and 3 boys"
+    },
+    {
+     "ar": "5 بنات و4 صبيان",
+     "en": "5 girls and 4 boys"
+    },
+    {
+     "ar": "2 بنات و2 صبيان",
+     "en": "2 girls and 2 boys"
+    }
+   ],
+   "note": {
+    "ar": "البنت: 3 و3. الولد: 4 بنات و2 صبيان.",
+    "en": "Girl: 3 and 3. Boy: 4 sisters, 2 brothers."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Girl: 3 and 3. Boy: 4 sisters, 2 brothers."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-035",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "في مسابقة 16 فريق خروج المغلوب من أول ماتش. كام ماتش عشان نعرف البطل؟",
+    "en": "16 teams play a knockout cup. How many matches until there is a champion?"
+   },
+   "a": {
+    "ar": "15",
+    "en": "Fifteen"
+   },
+   "x": [
+    {
+     "ar": "16",
+     "en": "Sixteen"
+    },
+    {
+     "ar": "8",
+     "en": "Eight"
+    },
+    {
+     "ar": "31",
+     "en": "Thirty-one"
+    }
+   ],
+   "note": {
+    "ar": "كل ماتش بيخرج فريق، ولازم 15 يخرجوا.",
+    "en": "Each match knocks out one team, and 15 must go."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Each match knocks out one team, and 15 must go.",
+     "calc": "16 - 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-036",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "كام مرة عقرب الدقايق بيعدي على عقرب الساعات في 12 ساعة؟",
+    "en": "How many times do a clock's hands line up in 12 hours?"
+   },
+   "a": {
+    "ar": "11",
+    "en": "Eleven"
+   },
+   "x": [
+    {
+     "ar": "12",
+     "en": "Twelve"
+    },
+    {
+     "ar": "24",
+     "en": "Twenty-four"
+    },
+    {
+     "ar": "13",
+     "en": "Thirteen"
+    }
+   ],
+   "note": {
+    "ar": "بيتقابلوا كل ساعة وحوالي 5 دقايق.",
+    "en": "They meet about every 65 minutes."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "They meet about every 65 minutes."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-037",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مكعب كبير متلون من برا اتقطع 27 مكعب صغير متساوي. كام واحد منهم مفيهوش ولا لون؟",
+    "en": "A painted cube is cut into 27 equal small cubes. How many have no paint at all?"
+   },
+   "a": {
+    "ar": "1",
+    "en": "One"
+   },
+   "x": [
+    {
+     "ar": "3",
+     "en": "Three"
+    },
+    {
+     "ar": "6",
+     "en": "Six"
+    },
+    {
+     "ar": "9",
+     "en": "Nine"
+    }
+   ],
+   "note": {
+    "ar": "المكعب اللي في القلب بس.",
+    "en": "Only the one in the very middle."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Only the one in the very middle."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-038",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "دستة ونص فيها كام حاجة؟",
+    "en": "How many things are in a dozen and a half?"
+   },
+   "a": 18,
+   "note": {
+    "ar": "الدستة 12 ونصها 6.",
+    "en": "A dozen is 12, and half is 6."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A dozen is 12, and half is 6.",
+     "calc": "12 * 1.5"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-039",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "num",
+   "q": {
+    "ar": "كام يوم في السنة الكبيسة؟",
+    "en": "How many days are in a leap year?"
+   },
+   "a": 366,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "note": {
+    "ar": "يوم زيادة في فبراير.",
+    "en": "One extra day in February."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "One extra day in February.",
+     "calc": "365 + 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-040",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "كام صفر في المليار؟",
+    "en": "How many zeros are in a billion?"
+   },
+   "a": 9,
+   "unit": {
+    "ar": "أصفار",
+    "en": "zeros"
+   },
+   "note": {
+    "ar": "مليار يعني ألف مليون: 1,000,000,000.",
+    "en": "A thousand million: 1,000,000,000."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A thousand million: 1,000,000,000.",
+     "calc": "3 * 3"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-041",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "مجموع الأرقام من 1 لـ10 كام؟",
+    "en": "What do you get if you add up every number from 1 to 10?"
+   },
+   "a": 55,
+   "note": {
+    "ar": "خمس أزواج كل واحد فيهم 11.",
+    "en": "Five pairs that each make 11."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Five pairs that each make 11.",
+     "calc": "10 * 11 / 2"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-042",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "مجموع كل الأرقام من 1 لـ100 كام؟",
+    "en": "What do you get if you add up every number from 1 to 100?"
+   },
+   "a": 5050,
+   "note": {
+    "ar": "خمسين زوج كل واحد فيهم 101.",
+    "en": "Fifty pairs that each make 101."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Fifty pairs that each make 101.",
+     "calc": "100 * 101 / 2"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-043",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "عربية ماشية 90 كيلو في الساعة. تقطع كام كيلو في 40 دقيقة؟",
+    "en": "A car does 90 km/h. How many km does it cover in 40 minutes?"
+   },
+   "a": 60,
+   "unit": {
+    "ar": "كم",
+    "en": "km"
+   },
+   "note": {
+    "ar": "40 دقيقة تلتين ساعة.",
+    "en": "40 minutes is two thirds of an hour."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "40 minutes is two thirds of an hour.",
+     "calc": "90 * 40 / 60"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-044",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "تيشيرت بـ400 جنيه وعليه خصم 35%. هتدفع كام؟",
+    "en": "A 400-pound T-shirt is 35% off. How much do you pay?"
+   },
+   "a": 260,
+   "unit": {
+    "ar": "جنيه",
+    "en": "pounds"
+   },
+   "note": {
+    "ar": "الخصم 140 جنيه.",
+    "en": "The discount is 140."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "The discount is 140.",
+     "calc": "400 * 65 / 100"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-045",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "كام دقيقة في ربع يوم؟",
+    "en": "How many minutes are in a quarter of a day?"
+   },
+   "a": 360,
+   "unit": {
+    "ar": "دقيقة",
+    "en": "minutes"
+   },
+   "note": {
+    "ar": "ربع اليوم 6 ساعات.",
+    "en": "A quarter of a day is six hours."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A quarter of a day is six hours.",
+     "calc": "24 * 60 / 4"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-046",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "لو كتبت كل الأرقام من 1 لـ100، هتكتب رقم 1 كام مرة؟",
+    "en": "Writing every number from 1 to 100, how many times do you write the digit 1?"
+   },
+   "a": 21,
+   "unit": {
+    "ar": "مرة",
+    "en": "times"
+   },
+   "note": {
+    "ar": "10 في الآحاد و10 في العشرات وواحد في الـ100.",
+    "en": "10 in the units, 10 in the tens, 1 in 100."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "10 in the units, 10 in the tens, 1 in 100.",
+     "calc": "10 + 10 + 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-047",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام مربع بكل المقاسات في رقعة شطرنج 8 في 8؟",
+    "en": "How many squares of every size are on an 8 by 8 chessboard?"
+   },
+   "a": 204,
+   "unit": {
+    "ar": "مربع",
+    "en": "squares"
+   },
+   "note": {
+    "ar": "بنعد مربعات 1×1 لحد 8×8.",
+    "en": "Count every size from 1×1 to 8×8."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Count every size from 1×1 to 8×8.",
+     "calc": "64 + 49 + 36 + 25 + 16 + 9 + 4 + 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-048",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "فيه 10 أصحاب وكل اتنين بيلعبوا مع بعض ماتش واحد. كام ماتش؟",
+    "en": "Ten friends each play every other friend once. How many games is that?"
+   },
+   "a": 45,
+   "unit": {
+    "ar": "ماتش",
+    "en": "games"
+   },
+   "note": {
+    "ar": "كل ماتش فيه اتنين، فبنقسم على 2.",
+    "en": "Each game has two players, so halve it."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Each game has two players, so halve it.",
+     "calc": "10 * 9 / 2"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-049",
+   "cat": "w-riddles",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "كام طريقة ترص بيها 4 كتب جنب بعض على الرف؟",
+    "en": "In how many orders can you line up 4 books on a shelf?"
+   },
+   "a": 24,
+   "unit": {
+    "ar": "طريقة",
+    "en": "ways"
+   },
+   "note": {
+    "ar": "4 اختيارات وبعدين 3 وبعدين 2 وبعدين 1.",
+    "en": "4 choices, then 3, then 2, then 1."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "4 choices, then 3, then 2, then 1.",
+     "calc": "4 * 3 * 2 * 1"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-050",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "لو رميت عملة وطلعت ملك 5 مرات، المرة الجاية لازم كتابة.",
+    "en": "A coin landed heads five times, so the next flip must be tails."
+   },
+   "a": false,
+   "note": {
+    "ar": "العملة ملهاش ذاكرة، الاحتمال لسه نص ونص.",
+    "en": "A coin has no memory: it is still half and half."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "A coin has no memory: it is still half and half."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-051",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الرقم اللي مجموع خاناته بيقبل القسمة على 3 هو كمان بيقبل القسمة على 3.",
+    "en": "If a number's digits add up to a multiple of 3, the number divides by 3 too."
+   },
+   "a": true,
+   "note": {
+    "ar": "مثال: 141 مجموعه 6.",
+    "en": "For example 141 adds up to 6."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "For example 141 adds up to 6."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-052",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "لو طبقت ورقة نصين 10 مرات هتبقى أكتر من ألف طبقة.",
+    "en": "Fold a sheet of paper in half ten times and you get over a thousand layers."
+   },
+   "a": true,
+   "note": {
+    "ar": "كل طية بتضاعف الطبقات: 1024.",
+    "en": "Each fold doubles the layers: 1,024."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Each fold doubles the layers: 1,024."
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-053",
+   "cat": "w-riddles",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "المربع اللي ضلعه 4 مساحته 8.",
+    "en": "A square with sides of 4 has an area of 8."
+   },
+   "a": false,
+   "note": {
+    "ar": "مساحته 16.",
+    "en": "Its area is 16."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "Its area is 16.",
+     "calc": "4 * 4"
+    }
+   ]
+  },
+  {
+   "id": "w-riddles-2-054",
+   "cat": "w-riddles",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "10% من 200 أكبر من 20% من 100.",
+    "en": "10% of 200 is more than 20% of 100."
+   },
+   "a": false,
+   "note": {
+    "ar": "الاتنين يساووا 20.",
+    "en": "They are both 20."
+   },
+   "src": [
+    {
+     "wiki": "puzzle",
+     "title": "They are both 20.",
+     "calc": "200 / 10"
+    }
+   ]
+  }
+ ]
+}

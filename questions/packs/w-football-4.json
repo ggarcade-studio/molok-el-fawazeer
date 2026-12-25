@@ -1,0 +1,6256 @@
+{
+ "pack": "w-football-4",
+ "questions": [
+  {
+   "id": "w-football-4-001",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "كيفن دي بروين لعب لأنهي منتخب؟",
+    "en": "Which national team did Kevin De Bruyne play for?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kevin De Bruyne",
+     "ev": [
+      "Belgium",
+      "kevin",
+      "bruyne",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-002",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "إيرلينج هالاند لعب لأنهي منتخب؟",
+    "en": "Which national team did Erling Haaland play for?"
+   },
+   "a": {
+    "ar": "النرويج",
+    "en": "Norway"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Erling Haaland",
+     "ev": [
+      "Norway",
+      "erling",
+      "haaland",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-003",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "سون هيونج مين لعب لأنهي منتخب؟",
+    "en": "Which national team did Son Heung-min play for?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Son Heung-min",
+     "ev": [
+      "South Korea",
+      "son",
+      "heung",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-004",
+   "cat": "w-football",
+   "d": 1,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "ساديو ماني لعب لمنتخب السنغال.",
+    "en": "Sadio Mané played for Senegal."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sadio Mané",
+     "ev": [
+      "Senegal",
+      "sadio",
+      "mane"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-005",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "لوكا مودريتش لعب لأنهي منتخب؟",
+    "en": "Which national team did Luka Modrić play for?"
+   },
+   "a": {
+    "ar": "كرواتيا",
+    "en": "Croatia"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ويلز",
+     "en": "Wales"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Luka Modrić",
+     "ev": [
+      "Croatia",
+      "luka",
+      "modric",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-006",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "روبرت ليفاندوفسكي لعب لأنهي منتخب؟",
+    "en": "Which national team did Robert Lewandowski play for?"
+   },
+   "a": {
+    "ar": "بولندا",
+    "en": "Poland"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robert Lewandowski",
+     "ev": [
+      "Poland national",
+      "robert",
+      "lewandowski",
+      "team2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-007",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "فيرجيل فان دايك لعب لأنهي منتخب؟",
+    "en": "Which national team did Virgil van Dijk play for?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ويلز",
+     "en": "Wales"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Virgil van Dijk",
+     "ev": [
+      "Netherlands",
+      "virgil",
+      "dijk",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-008",
+   "cat": "w-football",
+   "d": 1,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "جاريث بيل لعب لمنتخب فرنسا.",
+    "en": "Gareth Bale played for France."
+   },
+   "a": false,
+   "note": {
+    "ar": "جاريث بيل لعب لمنتخب ويلز.",
+    "en": "Gareth Bale played for Wales."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gareth Bale",
+     "ev": [
+      "Wales",
+      "gareth",
+      "bale",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-010",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "ديدييه دروجبا لعب لأنهي منتخب؟",
+    "en": "Which national team did Didier Drogba play for?"
+   },
+   "a": {
+    "ar": "كوت ديفوار",
+    "en": "Ivory Coast"
+   },
+   "x": [
+    {
+     "ar": "مالي",
+     "en": "Mali"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "الجابون",
+     "en": "Gabon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Didier Drogba",
+     "ev": [
+      "Ivory Coast",
+      "didier",
+      "drogba",
+      "team1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-011",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "لويس سواريز لعب لأنهي منتخب؟",
+    "en": "Which national team did Luis Suárez play for?"
+   },
+   "a": {
+    "ar": "أوروجواي",
+    "en": "Uruguay"
+   },
+   "x": [
+    {
+     "ar": "تشيلي",
+     "en": "Chile"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Luis Suárez",
+     "ev": [
+      "Uruguay",
+      "luis",
+      "suarez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-012",
+   "cat": "w-football",
+   "d": 1,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "زلاتان إبراهيموفيتش لعب لمنتخب السويد.",
+    "en": "Zlatan Ibrahimović played for Sweden."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zlatan Ibrahimović",
+     "ev": [
+      "Sweden",
+      "zlatan",
+      "ibrahimovic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-015",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "مايكل إيسيان لعب لأنهي منتخب؟",
+    "en": "Which national team did Michael Essien play for?"
+   },
+   "a": {
+    "ar": "غانا",
+    "en": "Ghana"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    },
+    {
+     "ar": "الجابون",
+     "en": "Gabon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michael Essien",
+     "ev": [
+      "Ghana",
+      "michael",
+      "essien",
+      "player"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-016",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "جاي جاي أوكوشا لعب لمنتخب الكاميرون.",
+    "en": "Jay-Jay Okocha played for Cameroon."
+   },
+   "a": false,
+   "note": {
+    "ar": "جاي جاي أوكوشا لعب لمنتخب نيجيريا.",
+    "en": "Jay-Jay Okocha played for Nigeria."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jay-Jay Okocha",
+     "ev": [
+      "Nigeria",
+      "jay",
+      "okocha",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-017",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "فيكتور أوسيمين لعب لأنهي منتخب؟",
+    "en": "Which national team did Victor Osimhen play for?"
+   },
+   "a": {
+    "ar": "نيجيريا",
+    "en": "Nigeria"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    },
+    {
+     "ar": "الجابون",
+     "en": "Gabon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Victor Osimhen",
+     "ev": [
+      "Nigeria",
+      "victor",
+      "osimhen",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-018",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "بيير إيميريك أوباميانج لعب لأنهي منتخب؟",
+    "en": "Which national team did Pierre-Emerick Aubameyang play for?"
+   },
+   "a": {
+    "ar": "الجابون",
+    "en": "Gabon"
+   },
+   "x": [
+    {
+     "ar": "مالي",
+     "en": "Mali"
+    },
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pierre-Emerick Aubameyang",
+     "ev": [
+      "Gabon",
+      "pierre",
+      "emerick",
+      "aubameyang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-019",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "فريدريك كانوتيه لعب لأنهي منتخب؟",
+    "en": "Which national team did Frédéric Kanouté play for?"
+   },
+   "a": {
+    "ar": "مالي",
+    "en": "Mali"
+   },
+   "x": [
+    {
+     "ar": "الكاميرون",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "كوت ديفوار",
+     "en": "Ivory Coast"
+    },
+    {
+     "ar": "الجابون",
+     "en": "Gabon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frédéric Kanouté",
+     "ev": [
+      "Mali",
+      "frederic",
+      "kanoute",
+      "team1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-020",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "إدينسون كافاني لعب لمنتخب أوروجواي.",
+    "en": "Edinson Cavani played for Uruguay."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Edinson Cavani",
+     "ev": [
+      "Uruguay",
+      "edinson",
+      "cavani"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-021",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "رادميل فالكاو لعب لأنهي منتخب؟",
+    "en": "Which national team did Radamel Falcao play for?"
+   },
+   "a": {
+    "ar": "كولومبيا",
+    "en": "Colombia"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Radamel Falcao",
+     "ev": [
+      "Colombia",
+      "radamel",
+      "falcao",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-022",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "أليكسيس سانشيز لعب لأنهي منتخب؟",
+    "en": "Which national team did Alexis Sánchez play for?"
+   },
+   "a": {
+    "ar": "تشيلي",
+    "en": "Chile"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alexis Sánchez",
+     "ev": [
+      "Chile",
+      "alexis",
+      "sanchez",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-023",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "ديفيد ألابا لعب لأنهي منتخب؟",
+    "en": "Which national team did David Alaba play for?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ويلز",
+     "en": "Wales"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "David Alaba",
+     "ev": [
+      "Austria",
+      "david",
+      "alaba",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-024",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "كريستيان إريكسن لعب لمنتخب فرنسا.",
+    "en": "Christian Eriksen played for France."
+   },
+   "a": false,
+   "note": {
+    "ar": "كريستيان إريكسن لعب لمنتخب الدنمارك.",
+    "en": "Christian Eriksen played for Denmark."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Christian Eriksen",
+     "ev": [
+      "Denmark",
+      "christian",
+      "eriksen",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-025",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "أندريه شيفتشينكو لعب لأنهي منتخب؟",
+    "en": "Which national team did Andriy Shevchenko play for?"
+   },
+   "a": {
+    "ar": "أوكرانيا",
+    "en": "Ukraine"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Andriy Shevchenko",
+     "ev": [
+      "Ukraine",
+      "andriy",
+      "shevchenko",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-026",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "بافيل نيدفيد لعب لأنهي منتخب؟",
+    "en": "Which national team did Pavel Nedvěd play for?"
+   },
+   "a": {
+    "ar": "التشيك",
+    "en": "Czech Republic"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pavel Nedvěd",
+     "ev": [
+      "Czech Republic",
+      "pavel",
+      "nedved",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-027",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "نيمانيا فيديتش لعب لأنهي منتخب؟",
+    "en": "Which national team did Nemanja Vidić play for?"
+   },
+   "a": {
+    "ar": "صربيا",
+    "en": "Serbia"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nemanja Vidić",
+     "ev": [
+      "Serbia",
+      "nemanja",
+      "vidic",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-028",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "روبي كين لعب لمنتخب أيرلندا.",
+    "en": "Robbie Keane played for Republic of Ireland."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robbie Keane",
+     "ev": [
+      "Republic of Ireland",
+      "robbie",
+      "keane"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-029",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "جرانيت تشاكا لعب لأنهي منتخب؟",
+    "en": "Which national team did Granit Xhaka play for?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Granit Xhaka",
+     "ev": [
+      "Switzerland",
+      "granit",
+      "xhaka",
+      "playing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-030",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "كريستيان بوليسيك لعب لأنهي منتخب؟",
+    "en": "Which national team did Christian Pulisic play for?"
+   },
+   "a": {
+    "ar": "أمريكا",
+    "en": "United States"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "مالي",
+     "en": "Mali"
+    },
+    {
+     "ar": "تشيلي",
+     "en": "Chile"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Christian Pulisic",
+     "ev": [
+      "United States",
+      "christian",
+      "pulisic",
+      "national"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-031",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "خفيتشا كفاراتسخيليا لعب لأنهي منتخب؟",
+    "en": "Which national team did Khvicha Kvaratskhelia play for?"
+   },
+   "a": {
+    "ar": "جورجيا",
+    "en": "Georgia"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ويلز",
+     "en": "Wales"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Khvicha Kvaratskhelia",
+     "ev": [
+      "Georgia",
+      "khvicha",
+      "kvaratskhelia",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-032",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "يان أوبلاك لعب لمنتخب فرنسا.",
+    "en": "Jan Oblak played for France."
+   },
+   "a": false,
+   "note": {
+    "ar": "يان أوبلاك لعب لمنتخب سلوفينيا.",
+    "en": "Jan Oblak played for Slovenia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jan Oblak",
+     "ev": [
+      "Slovenia",
+      "jan",
+      "oblak",
+      "france"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-033",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "تيبو كورتوا لعب لأنهي منتخب؟",
+    "en": "Which national team did Thibaut Courtois play for?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    },
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thibaut Courtois",
+     "ev": [
+      "Belgium",
+      "thibaut",
+      "courtois",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-034",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "رايان جيجز لعب لأنهي منتخب؟",
+    "en": "Which national team did Ryan Giggs play for?"
+   },
+   "a": {
+    "ar": "ويلز",
+    "en": "Wales"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ryan Giggs",
+     "ev": [
+      "Wales",
+      "ryan",
+      "giggs",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-035",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "إيفان راكيتيتش لعب لأنهي منتخب؟",
+    "en": "Which national team did Ivan Rakitić play for?"
+   },
+   "a": {
+    "ar": "كرواتيا",
+    "en": "Croatia"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ivan Rakitić",
+     "ev": [
+      "Croatia",
+      "ivan",
+      "rakitic",
+      "playing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-036",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "نيكولو باريلا لعب لمنتخب إيطاليا.",
+    "en": "Nicolò Barella played for Italy."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nicolò Barella",
+     "ev": [
+      "Italy",
+      "nicolo",
+      "barella"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-037",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "هريستو ستويتشكوف لعب لأنهي منتخب؟",
+    "en": "Which national team did Hristo Stoichkov play for?"
+   },
+   "a": {
+    "ar": "بلغاريا",
+    "en": "Bulgaria"
+   },
+   "x": [
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ويلز",
+     "en": "Wales"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hristo Stoichkov",
+     "ev": [
+      "Bulgaria",
+      "hristo",
+      "stoichkov"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-038",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "جورجي هاجي لعب لأنهي منتخب؟",
+    "en": "Which national team did Gheorghe Hagi play for?"
+   },
+   "a": {
+    "ar": "رومانيا",
+    "en": "Romania"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gheorghe Hagi",
+     "ev": [
+      "Romania",
+      "gheorghe",
+      "hagi",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-039",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "بيتر شمايكل لعب لأنهي منتخب؟",
+    "en": "Which national team did Peter Schmeichel play for?"
+   },
+   "a": {
+    "ar": "الدنمارك",
+    "en": "Denmark"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "بلغاريا",
+     "en": "Bulgaria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peter Schmeichel",
+     "ev": [
+      "Denmark",
+      "peter",
+      "schmeichel",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-040",
+   "cat": "w-football",
+   "d": 3,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "شينجي كاجاوا لعب لمنتخب كوريا الجنوبية.",
+    "en": "Shinji Kagawa played for South Korea."
+   },
+   "a": false,
+   "note": {
+    "ar": "شينجي كاجاوا لعب لمنتخب اليابان.",
+    "en": "Shinji Kagawa played for Japan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shinji Kagawa",
+     "ev": [
+      "Japan",
+      "kagawa",
+      "south",
+      "korea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-041",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "بارك جي سونج لعب لأنهي منتخب؟",
+    "en": "Which national team did Park Ji-sung play for?"
+   },
+   "a": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "تشيلي",
+     "en": "Chile"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Park Ji-sung",
+     "ev": [
+      "South Korea",
+      "park",
+      "sung",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-042",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "مارسيلو سالاس لعب لأنهي منتخب؟",
+    "en": "Which national team did Marcelo Salas play for?"
+   },
+   "a": {
+    "ar": "تشيلي",
+    "en": "Chile"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marcelo Salas",
+     "ev": [
+      "Chile",
+      "marcelo",
+      "salas",
+      "played"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-043",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "دييجو جودين لعب لأنهي منتخب؟",
+    "en": "Which national team did Diego Godín play for?"
+   },
+   "a": {
+    "ar": "أوروجواي",
+    "en": "Uruguay"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    },
+    {
+     "ar": "تشيلي",
+     "en": "Chile"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diego Godín",
+     "ev": [
+      "Uruguay",
+      "diego",
+      "godin",
+      "team"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-044",
+   "cat": "w-football",
+   "d": 3,
+   "type": "tf",
+   "set": "player-country",
+   "q": {
+    "ar": "أريين روبن لعب لمنتخب هولندا.",
+    "en": "Arjen Robben played for the Netherlands."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Arjen Robben",
+     "ev": [
+      "Netherlands",
+      "arjen",
+      "robben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-045",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-country",
+   "q": {
+    "ar": "بيبي لعب لأنهي منتخب؟",
+    "en": "Which national team did Pepe play for?"
+   },
+   "a": {
+    "ar": "البرتغال",
+    "en": "Portugal"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pepe (footballer, born 1983)",
+     "ev": [
+      "Portugal",
+      "pepe",
+      "team",
+      "play"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-046",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 2014 في البرازيل؟",
+    "en": "Who won the 2014 (Brazil) World Cup?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2014 FIFA World Cup",
+     "ev": [
+      "Germany",
+      "2014",
+      "brazil",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-047",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 2010 في جنوب أفريقيا؟",
+    "en": "Who won the 2010 (South Africa) World Cup?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2010 FIFA World Cup",
+     "ev": [
+      "Spain",
+      "2010",
+      "south",
+      "africa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-048",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 2006 في ألمانيا؟",
+    "en": "Who won the 2006 (Germany) World Cup?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2006 FIFA World Cup",
+     "ev": [
+      "Italy",
+      "2006",
+      "germany",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-049",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 2002 في كوريا واليابان؟",
+    "en": "Who won the 2002 (Korea and Japan) World Cup?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2002 FIFA World Cup",
+     "ev": [
+      "Brazil",
+      "2002",
+      "korea",
+      "japan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-050",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1994 في أمريكا؟",
+    "en": "Who won the 1994 (United States) World Cup?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1994 FIFA World Cup",
+     "ev": [
+      "Brazil",
+      "1994",
+      "united",
+      "states"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-051",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1986 في المكسيك؟",
+    "en": "Who won the 1986 (Mexico) World Cup?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1986 FIFA World Cup",
+     "ev": [
+      "Argentina",
+      "1986",
+      "mexico",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-052",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1990 في إيطاليا؟",
+    "en": "Who won the 1990 (Italy) World Cup?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1990 FIFA World Cup",
+     "ev": [
+      "Germany",
+      "1990",
+      "italy",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-053",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1982 في إسبانيا؟",
+    "en": "Who won the 1982 (Spain) World Cup?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1982 FIFA World Cup",
+     "ev": [
+      "Italy",
+      "1982",
+      "spain",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-054",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1978 في الأرجنتين؟",
+    "en": "Who won the 1978 (Argentina) World Cup?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1978 FIFA World Cup",
+     "ev": [
+      "Argentina",
+      "1978",
+      "cup",
+      "won"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-055",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1970 في المكسيك؟",
+    "en": "Who won the 1970 (Mexico) World Cup?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1970 FIFA World Cup",
+     "ev": [
+      "Brazil",
+      "1970",
+      "mexico",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-056",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم 1966 في إنجلترا؟",
+    "en": "Who won the 1966 (England) World Cup?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "أوروجواي",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1966 FIFA World Cup",
+     "ev": [
+      "England",
+      "1966",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-057",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "world-cup-winner",
+   "q": {
+    "ar": "مين كسب كاس العالم أول واحد سنة 1930؟",
+    "en": "Who won the first (1930) World Cup?"
+   },
+   "a": {
+    "ar": "أوروجواي",
+    "en": "Uruguay"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1930 FIFA World Cup",
+     "ev": [
+      "Uruguay",
+      "1930",
+      "cup",
+      "won"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-058",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2019؟",
+    "en": "Which club won the 2019 Champions League?"
+   },
+   "a": {
+    "ar": "ليفربول",
+    "en": "Liverpool"
+   },
+   "x": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2019 UEFA Champions League final",
+     "ev": [
+      "Liverpool",
+      "2019",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-060",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2021؟",
+    "en": "Which club won the 2021 Champions League?"
+   },
+   "a": {
+    "ar": "تشيلسي",
+    "en": "Chelsea"
+   },
+   "x": [
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2021 UEFA Champions League final",
+     "ev": [
+      "Chelsea",
+      "2021",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-061",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2022؟",
+    "en": "Which club won the 2022 Champions League?"
+   },
+   "a": {
+    "ar": "ريال مدريد",
+    "en": "Real Madrid"
+   },
+   "x": [
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    },
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2022 UEFA Champions League final",
+     "ev": [
+      "Real Madrid",
+      "2022",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-062",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2023؟",
+    "en": "Which club won the 2023 Champions League?"
+   },
+   "a": {
+    "ar": "مانشستر سيتي",
+    "en": "Manchester City"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2023 UEFA Champions League final",
+     "ev": [
+      "Manchester City",
+      "2023",
+      "champion",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-063",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2015؟",
+    "en": "Which club won the 2015 Champions League?"
+   },
+   "a": {
+    "ar": "برشلونة",
+    "en": "Barcelona"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2015 UEFA Champions League final",
+     "ev": [
+      "Barcelona",
+      "2015",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-064",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2013؟",
+    "en": "Which club won the 2013 Champions League?"
+   },
+   "a": {
+    "ar": "بايرن ميونخ",
+    "en": "Bayern Munich"
+   },
+   "x": [
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    },
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2013 UEFA Champions League final",
+     "ev": [
+      "Bayern Munich",
+      "2013",
+      "champion",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-065",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2012؟",
+    "en": "Which club won the 2012 Champions League?"
+   },
+   "a": {
+    "ar": "تشيلسي",
+    "en": "Chelsea"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "en": "Paris Saint-Germain"
+    },
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2012 UEFA Champions League final",
+     "ev": [
+      "Chelsea",
+      "2012",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-066",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2010؟",
+    "en": "Which club won the 2010 Champions League?"
+   },
+   "a": {
+    "ar": "إنتر ميلان",
+    "en": "Inter Milan"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2010 UEFA Champions League final",
+     "ev": [
+      "Inter Milan",
+      "2010",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-067",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2008؟",
+    "en": "Which club won the 2008 Champions League?"
+   },
+   "a": {
+    "ar": "مانشستر يونايتد",
+    "en": "Manchester United"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "إنتر ميلان",
+     "en": "Inter Milan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2008 UEFA Champions League final",
+     "ev": [
+      "Manchester United",
+      "2008",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-068",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2007؟",
+    "en": "Which club won the 2007 Champions League?"
+   },
+   "a": {
+    "ar": "ميلان",
+    "en": "Milan"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United"
+    },
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2007 UEFA Champions League final",
+     "ev": [
+      "Milan",
+      "2007",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-069",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2005؟",
+    "en": "Which club won the 2005 Champions League?"
+   },
+   "a": {
+    "ar": "ليفربول",
+    "en": "Liverpool"
+   },
+   "x": [
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "إنتر ميلان",
+     "en": "Inter Milan"
+    },
+    {
+     "ar": "ميلان",
+     "en": "Milan"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2005 UEFA Champions League final",
+     "ev": [
+      "Liverpool",
+      "2005",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-070",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2004؟",
+    "en": "Which club won the 2004 Champions League?"
+   },
+   "a": {
+    "ar": "بورتو",
+    "en": "Porto"
+   },
+   "x": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "برشلونة",
+     "en": "Barcelona"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2004 UEFA Champions League final",
+     "ev": [
+      "Porto",
+      "2004",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-071",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 2025؟",
+    "en": "Which club won the 2025 Champions League?"
+   },
+   "a": {
+    "ar": "باريس سان جيرمان",
+    "en": "Paris Saint-Germain"
+   },
+   "x": [
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "2025 UEFA Champions League final",
+     "ev": [
+      "Paris Saint-Germain",
+      "2025",
+      "champion",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-072",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 1999؟",
+    "en": "Which club won the 1999 Champions League?"
+   },
+   "a": {
+    "ar": "مانشستر يونايتد",
+    "en": "Manchester United"
+   },
+   "x": [
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    },
+    {
+     "ar": "يوفنتوس",
+     "en": "Juventus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1999 UEFA Champions League final",
+     "ev": [
+      "Manchester United",
+      "1999",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-073",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 1997؟",
+    "en": "Which club won the 1997 Champions League?"
+   },
+   "a": {
+    "ar": "بوروسيا دورتموند",
+    "en": "Borussia Dortmund"
+   },
+   "x": [
+    {
+     "ar": "بايرن ميونخ",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1997 UEFA Champions League final",
+     "ev": [
+      "Borussia Dortmund",
+      "1997",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-074",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 1996؟",
+    "en": "Which club won the 1996 Champions League?"
+   },
+   "a": {
+    "ar": "يوفنتوس",
+    "en": "Juventus"
+   },
+   "x": [
+    {
+     "ar": "أياكس",
+     "en": "Ajax"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    },
+    {
+     "ar": "ريال مدريد",
+     "en": "Real Madrid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1996 UEFA Champions League final",
+     "ev": [
+      "Juventus",
+      "1996",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-075",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "champions-winner",
+   "q": {
+    "ar": "مين كسب دوري أبطال أوروبا 1995؟",
+    "en": "Which club won the 1995 Champions League?"
+   },
+   "a": {
+    "ar": "أياكس",
+    "en": "Ajax"
+   },
+   "x": [
+    {
+     "ar": "مانشستر سيتي",
+     "en": "Manchester City"
+    },
+    {
+     "ar": "يوفنتوس",
+     "en": "Juventus"
+    },
+    {
+     "ar": "ريال مدريد",
+     "en": "Real Madrid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1995 UEFA Champions League final",
+     "ev": [
+      "Ajax",
+      "1995",
+      "champions",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-076",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «El Pistolero (المسدس)»؟",
+    "en": "Which footballer is nicknamed \"El Pistolero\"?"
+   },
+   "a": {
+    "ar": "لويس سواريز",
+    "en": "Luis Suárez"
+   },
+   "x": [
+    {
+     "ar": "دييجو مارادونا",
+     "en": "Diego Maradona"
+    },
+    {
+     "ar": "سيرجيو أجويرو",
+     "en": "Sergio Agüero"
+    },
+    {
+     "ar": "جيانلويجي بوفون",
+     "en": "Gianluigi Buffon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "El Pistolero",
+     "ev": [
+      "Luis Suárez",
+      "pistolero",
+      "footballer",
+      "nicknamed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-077",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «الظاهرة O Fenômeno»؟",
+    "en": "Which footballer is nicknamed \"O Fenômeno (the Phenomenon)\"?"
+   },
+   "a": {
+    "ar": "رونالدو البرازيلي",
+    "en": "Ronaldo (Brazil)"
+   },
+   "x": [
+    {
+     "ar": "أنخيل دي ماريا",
+     "en": "Ángel Di María"
+    },
+    {
+     "ar": "دييجو مارادونا",
+     "en": "Diego Maradona"
+    },
+    {
+     "ar": "كريستيانو رونالدو",
+     "en": "Cristiano Ronaldo"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ronaldo (Brazilian footballer)",
+     "ev": [
+      "Ronaldo",
+      "fenomeno",
+      "phenomenon",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-078",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «القيصر Der Kaiser»؟",
+    "en": "Which footballer is nicknamed \"Der Kaiser\"?"
+   },
+   "a": {
+    "ar": "فرانز بيكنباور",
+    "en": "Franz Beckenbauer"
+   },
+   "x": [
+    {
+     "ar": "ديفيد بيكهام",
+     "en": "David Beckham"
+    },
+    {
+     "ar": "خافيير هيرنانديز",
+     "en": "Javier Hernández"
+    },
+    {
+     "ar": "ستيفن جيرارد",
+     "en": "Steven Gerrard"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Der Kaiser",
+     "ev": [
+      "Franz Beckenbauer",
+      "der",
+      "kaiserschutzen",
+      "football"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-079",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «النمر El Tigre»؟",
+    "en": "Which footballer is nicknamed \"El Tigre\"?"
+   },
+   "a": {
+    "ar": "رادميل فالكاو",
+    "en": "Radamel Falcao"
+   },
+   "x": [
+    {
+     "ar": "فرانز بيكنباور",
+     "en": "Franz Beckenbauer"
+    },
+    {
+     "ar": "أوليفر كان",
+     "en": "Oliver Kahn"
+    },
+    {
+     "ar": "بيليه",
+     "en": "Pelé"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Radamel Falcao",
+     "ev": [
+      "Radamel Falcao",
+      "football",
+      "nicknamed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-080",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «لا بولجا (البرغوت)»؟",
+    "en": "Which footballer is nicknamed \"La Pulga (the Flea)\"?"
+   },
+   "a": {
+    "ar": "ليونيل ميسي",
+    "en": "Lionel Messi"
+   },
+   "x": [
+    {
+     "ar": "رونالدو البرازيلي",
+     "en": "Ronaldo (Brazil)"
+    },
+    {
+     "ar": "أنخيل دي ماريا",
+     "en": "Ángel Di María"
+    },
+    {
+     "ar": "كارلوس تيفيز",
+     "en": "Carlos Tevez"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lionel Messi",
+     "ev": [
+      "Lionel Messi",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-081",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «تشيتشاريتو (حباية البسلة)»؟",
+    "en": "Which footballer is nicknamed \"Chicharito (little pea)\"?"
+   },
+   "a": {
+    "ar": "خافيير هيرنانديز",
+    "en": "Javier Hernández"
+   },
+   "x": [
+    {
+     "ar": "ديفيد بيكهام",
+     "en": "David Beckham"
+    },
+    {
+     "ar": "ستيفن جيرارد",
+     "en": "Steven Gerrard"
+    },
+    {
+     "ar": "إيرلينج هالاند",
+     "en": "Erling Haaland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Javier Hernández Balcázar",
+     "ev": [
+      "Javier Hernández",
+      "chicharito",
+      "football",
+      "nickname"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-082",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «El Pibe de Oro (الولد الدهبي)»؟",
+    "en": "Which footballer is nicknamed \"El Pibe de Oro (the Golden Boy)\"?"
+   },
+   "a": {
+    "ar": "دييجو مارادونا",
+    "en": "Diego Maradona"
+   },
+   "x": [
+    {
+     "ar": "فرانز بيكنباور",
+     "en": "Franz Beckenbauer"
+    },
+    {
+     "ar": "أوليفر كان",
+     "en": "Oliver Kahn"
+    },
+    {
+     "ar": "بيليه",
+     "en": "Pelé"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diego Maradona",
+     "ev": [
+      "Diego Maradona",
+      "boys",
+      "football"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-083",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «لا جويا (الجوهرة)»؟",
+    "en": "Which footballer is nicknamed \"La Joya (the Jewel)\"?"
+   },
+   "a": {
+    "ar": "باولو ديبالا",
+    "en": "Paulo Dybala"
+   },
+   "x": [
+    {
+     "ar": "خافيير هيرنانديز",
+     "en": "Javier Hernández"
+    },
+    {
+     "ar": "كريستيانو رونالدو",
+     "en": "Cristiano Ronaldo"
+    },
+    {
+     "ar": "فرانز بيكنباور",
+     "en": "Franz Beckenbauer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paulo Dybala",
+     "ev": [
+      "Paulo Dybala",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-084",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «El Fideo (الشعرية)»؟",
+    "en": "Which footballer is nicknamed \"El Fideo (the Noodle)\"?"
+   },
+   "a": {
+    "ar": "أنخيل دي ماريا",
+    "en": "Ángel Di María"
+   },
+   "x": [
+    {
+     "ar": "فرانز بيكنباور",
+     "en": "Franz Beckenbauer"
+    },
+    {
+     "ar": "أوليفر كان",
+     "en": "Oliver Kahn"
+    },
+    {
+     "ar": "بيليه",
+     "en": "Pelé"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ángel Di María",
+     "ev": [
+      "Ángel Di María",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-085",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «كون»؟",
+    "en": "Which footballer is nicknamed \"Kun\"?"
+   },
+   "a": {
+    "ar": "سيرجيو أجويرو",
+    "en": "Sergio Agüero"
+   },
+   "x": [
+    {
+     "ar": "جيانلويجي بوفون",
+     "en": "Gianluigi Buffon"
+    },
+    {
+     "ar": "باولو ديبالا",
+     "en": "Paulo Dybala"
+    },
+    {
+     "ar": "ستيفن جيرارد",
+     "en": "Steven Gerrard"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sergio Agüero",
+     "ev": [
+      "Sergio Agüero",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-086",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "player-nickname",
+   "q": {
+    "ar": "مين اللاعب اللي لقبه «الأباتشي»؟",
+    "en": "Which footballer is nicknamed \"El Apache\"?"
+   },
+   "a": {
+    "ar": "كارلوس تيفيز",
+    "en": "Carlos Tevez"
+   },
+   "x": [
+    {
+     "ar": "ديفيد بيكهام",
+     "en": "David Beckham"
+    },
+    {
+     "ar": "ليونيل ميسي",
+     "en": "Lionel Messi"
+    },
+    {
+     "ar": "فرانشيسكو توتي",
+     "en": "Francesco Totti"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carlos Tevez",
+     "ev": [
+      "Carlos Tevez",
+      "footballer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-087",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لريال مدريد؟",
+    "en": "Which of these is not a former Real Madrid player?"
+   },
+   "a": {
+    "ar": "فريدي ليونبيرج",
+    "en": "Freddie Ljungberg"
+   },
+   "x": [
+    {
+     "ar": "جوتي",
+     "en": "Guti"
+    },
+    {
+     "ar": "كريم بنزيما",
+     "en": "Karim Benzema"
+    },
+    {
+     "ar": "راؤول",
+     "en": "Raúl"
+    }
+   ],
+   "why": {
+    "ar": "فريدي ليونبيرج لعب لأرسنال، والباقي لعب لريال مدريد.",
+    "en": "Freddie Ljungberg is a former Arsenal player; each of the others is a former Real Madrid player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Freddie Ljungberg",
+     "ev": [
+      "Freddie Ljungberg",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Guti (footballer, born 1976)",
+     "ev": [
+      "Guti",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Karim Benzema",
+     "ev": [
+      "Karim Benzema",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Raúl (footballer)",
+     "ev": [
+      "Raúl",
+      "Real Madrid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-088",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لريال مدريد؟",
+    "en": "Which of these is not a former Real Madrid player?"
+   },
+   "a": {
+    "ar": "بافيل نيدفيد",
+    "en": "Pavel Nedvěd"
+   },
+   "x": [
+    {
+     "ar": "إيكر كاسياس",
+     "en": "Iker Casillas"
+    },
+    {
+     "ar": "روبرتو كارلوس",
+     "en": "Roberto Carlos"
+    },
+    {
+     "ar": "مارسيلو",
+     "en": "Marcelo"
+    }
+   ],
+   "why": {
+    "ar": "بافيل نيدفيد لعب ليوفنتوس، والباقي لعب لريال مدريد.",
+    "en": "Pavel Nedvěd is a former Juventus player; each of the others is a former Real Madrid player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pavel Nedvěd",
+     "ev": [
+      "Pavel Nedvěd",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iker Casillas",
+     "ev": [
+      "Iker Casillas",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roberto Carlos (footballer)",
+     "ev": [
+      "Roberto Carlos",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marcelo (footballer, born 1988)",
+     "ev": [
+      "Marcelo",
+      "Real Madrid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-089",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لريال مدريد؟",
+    "en": "Which of these is not a former Real Madrid player?"
+   },
+   "a": {
+    "ar": "رايان جيجز",
+    "en": "Ryan Giggs"
+   },
+   "x": [
+    {
+     "ar": "مارسيلو",
+     "en": "Marcelo"
+    },
+    {
+     "ar": "إيكر كاسياس",
+     "en": "Iker Casillas"
+    },
+    {
+     "ar": "روبرتو كارلوس",
+     "en": "Roberto Carlos"
+    }
+   ],
+   "why": {
+    "ar": "رايان جيجز لعب لمانشستر يونايتد، والباقي لعب لريال مدريد.",
+    "en": "Ryan Giggs is a former Manchester United player; each of the others is a former Real Madrid player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ryan Giggs",
+     "ev": [
+      "Ryan Giggs",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Marcelo (footballer, born 1988)",
+     "ev": [
+      "Marcelo",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Iker Casillas",
+     "ev": [
+      "Iker Casillas",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roberto Carlos (footballer)",
+     "ev": [
+      "Roberto Carlos",
+      "Real Madrid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-090",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لريال مدريد؟",
+    "en": "Which of these is not a former Real Madrid player?"
+   },
+   "a": {
+    "ar": "إيان راش",
+    "en": "Ian Rush"
+   },
+   "x": [
+    {
+     "ar": "راؤول",
+     "en": "Raúl"
+    },
+    {
+     "ar": "جوتي",
+     "en": "Guti"
+    },
+    {
+     "ar": "كريم بنزيما",
+     "en": "Karim Benzema"
+    }
+   ],
+   "why": {
+    "ar": "إيان راش لعب لليفربول، والباقي لعب لريال مدريد.",
+    "en": "Ian Rush is a former Liverpool player; each of the others is a former Real Madrid player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ian Rush",
+     "ev": [
+      "Ian Rush",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Raúl (footballer)",
+     "ev": [
+      "Raúl",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Guti (footballer, born 1976)",
+     "ev": [
+      "Guti",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Karim Benzema",
+     "ev": [
+      "Karim Benzema",
+      "Real Madrid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-091",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لبرشلونة؟",
+    "en": "Which of these is not a former Barcelona player?"
+   },
+   "a": {
+    "ar": "ميشيل بلاتيني",
+    "en": "Michel Platini"
+   },
+   "x": [
+    {
+     "ar": "تشافي",
+     "en": "Xavi"
+    },
+    {
+     "ar": "كارليس بويول",
+     "en": "Carles Puyol"
+    },
+    {
+     "ar": "صامويل إيتو",
+     "en": "Samuel Eto'o"
+    }
+   ],
+   "why": {
+    "ar": "ميشيل بلاتيني لعب ليوفنتوس، والباقي لعب لبرشلونة.",
+    "en": "Michel Platini is a former Juventus player; each of the others is a former Barcelona player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Michel Platini",
+     "ev": [
+      "Michel Platini",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Xavi Hernández",
+     "ev": [
+      "Xavi Hernández",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carles Puyol",
+     "ev": [
+      "Carles Puyol",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Samuel Eto'o",
+     "ev": [
+      "Samuel Eto'o",
+      "Barcelona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-092",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لبرشلونة؟",
+    "en": "Which of these is not a former Barcelona player?"
+   },
+   "a": {
+    "ar": "بول سكولز",
+    "en": "Paul Scholes"
+   },
+   "x": [
+    {
+     "ar": "أندريس إنييستا",
+     "en": "Andrés Iniesta"
+    },
+    {
+     "ar": "رونالدينيو",
+     "en": "Ronaldinho"
+    },
+    {
+     "ar": "سيرجيو بوسكيتس",
+     "en": "Sergio Busquets"
+    }
+   ],
+   "why": {
+    "ar": "بول سكولز لعب لمانشستر يونايتد، والباقي لعب لبرشلونة.",
+    "en": "Paul Scholes is a former Manchester United player; each of the others is a former Barcelona player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paul Scholes",
+     "ev": [
+      "Paul Scholes",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andrés Iniesta",
+     "ev": [
+      "Andrés Iniesta",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ronaldinho",
+     "ev": [
+      "Ronaldinho",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sergio Busquets",
+     "ev": [
+      "Sergio Busquets",
+      "Barcelona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-093",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لبرشلونة؟",
+    "en": "Which of these is not a former Barcelona player?"
+   },
+   "a": {
+    "ar": "إيكر كاسياس",
+    "en": "Iker Casillas"
+   },
+   "x": [
+    {
+     "ar": "صامويل إيتو",
+     "en": "Samuel Eto'o"
+    },
+    {
+     "ar": "أندريس إنييستا",
+     "en": "Andrés Iniesta"
+    },
+    {
+     "ar": "تشافي",
+     "en": "Xavi"
+    }
+   ],
+   "why": {
+    "ar": "إيكر كاسياس لعب لريال مدريد، والباقي لعب لبرشلونة.",
+    "en": "Iker Casillas is a former Real Madrid player; each of the others is a former Barcelona player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Iker Casillas",
+     "ev": [
+      "Iker Casillas",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Samuel Eto'o",
+     "ev": [
+      "Samuel Eto'o",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Andrés Iniesta",
+     "ev": [
+      "Andrés Iniesta",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Xavi Hernández",
+     "ev": [
+      "Xavi Hernández",
+      "Barcelona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-094",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لبرشلونة؟",
+    "en": "Which of these is not a former Barcelona player?"
+   },
+   "a": {
+    "ar": "دينيس بيركامب",
+    "en": "Dennis Bergkamp"
+   },
+   "x": [
+    {
+     "ar": "سيرجيو بوسكيتس",
+     "en": "Sergio Busquets"
+    },
+    {
+     "ar": "رونالدينيو",
+     "en": "Ronaldinho"
+    },
+    {
+     "ar": "كارليس بويول",
+     "en": "Carles Puyol"
+    }
+   ],
+   "why": {
+    "ar": "دينيس بيركامب لعب لأرسنال، والباقي لعب لبرشلونة.",
+    "en": "Dennis Bergkamp is a former Arsenal player; each of the others is a former Barcelona player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dennis Bergkamp",
+     "ev": [
+      "Dennis Bergkamp",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sergio Busquets",
+     "ev": [
+      "Sergio Busquets",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ronaldinho",
+     "ev": [
+      "Ronaldinho",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Carles Puyol",
+     "ev": [
+      "Carles Puyol",
+      "Barcelona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-095",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لمانشستر يونايتد؟",
+    "en": "Which of these is not a former Manchester United player?"
+   },
+   "a": {
+    "ar": "توني آدمز",
+    "en": "Tony Adams"
+   },
+   "x": [
+    {
+     "ar": "إريك كانتونا",
+     "en": "Eric Cantona"
+    },
+    {
+     "ar": "رايان جيجز",
+     "en": "Ryan Giggs"
+    },
+    {
+     "ar": "بول سكولز",
+     "en": "Paul Scholes"
+    }
+   ],
+   "why": {
+    "ar": "توني آدمز لعب لأرسنال، والباقي لعب لمانشستر يونايتد.",
+    "en": "Tony Adams is a former Arsenal player; each of the others is a former Manchester United player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tony Adams (footballer)",
+     "ev": [
+      "Tony Adams",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eric Cantona",
+     "ev": [
+      "Eric Cantona",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ryan Giggs",
+     "ev": [
+      "Ryan Giggs",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paul Scholes",
+     "ev": [
+      "Paul Scholes",
+      "Manchester United"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-096",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لمانشستر يونايتد؟",
+    "en": "Which of these is not a former Manchester United player?"
+   },
+   "a": {
+    "ar": "رونالدينيو",
+    "en": "Ronaldinho"
+   },
+   "x": [
+    {
+     "ar": "روي كين",
+     "en": "Roy Keane"
+    },
+    {
+     "ar": "واين روني",
+     "en": "Wayne Rooney"
+    },
+    {
+     "ar": "ريو فيرديناند",
+     "en": "Rio Ferdinand"
+    }
+   ],
+   "why": {
+    "ar": "رونالدينيو لعب لبرشلونة، والباقي لعب لمانشستر يونايتد.",
+    "en": "Ronaldinho is a former Barcelona player; each of the others is a former Manchester United player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ronaldinho",
+     "ev": [
+      "Ronaldinho",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roy Keane",
+     "ev": [
+      "Roy Keane",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wayne Rooney",
+     "ev": [
+      "Wayne Rooney",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rio Ferdinand",
+     "ev": [
+      "Rio Ferdinand",
+      "Manchester United"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-097",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لمانشستر يونايتد؟",
+    "en": "Which of these is not a former Manchester United player?"
+   },
+   "a": {
+    "ar": "كريم بنزيما",
+    "en": "Karim Benzema"
+   },
+   "x": [
+    {
+     "ar": "بول سكولز",
+     "en": "Paul Scholes"
+    },
+    {
+     "ar": "روي كين",
+     "en": "Roy Keane"
+    },
+    {
+     "ar": "واين روني",
+     "en": "Wayne Rooney"
+    }
+   ],
+   "why": {
+    "ar": "كريم بنزيما لعب لريال مدريد، والباقي لعب لمانشستر يونايتد.",
+    "en": "Karim Benzema is a former Real Madrid player; each of the others is a former Manchester United player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Karim Benzema",
+     "ev": [
+      "Karim Benzema",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paul Scholes",
+     "ev": [
+      "Paul Scholes",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Roy Keane",
+     "ev": [
+      "Roy Keane",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wayne Rooney",
+     "ev": [
+      "Wayne Rooney",
+      "Manchester United"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-098",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لمانشستر يونايتد؟",
+    "en": "Which of these is not a former Manchester United player?"
+   },
+   "a": {
+    "ar": "جوتي",
+    "en": "Guti"
+   },
+   "x": [
+    {
+     "ar": "إريك كانتونا",
+     "en": "Eric Cantona"
+    },
+    {
+     "ar": "ريو فيرديناند",
+     "en": "Rio Ferdinand"
+    },
+    {
+     "ar": "رايان جيجز",
+     "en": "Ryan Giggs"
+    }
+   ],
+   "why": {
+    "ar": "جوتي لعب لريال مدريد، والباقي لعب لمانشستر يونايتد.",
+    "en": "Guti is a former Real Madrid player; each of the others is a former Manchester United player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Guti (footballer, born 1976)",
+     "ev": [
+      "Guti",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Eric Cantona",
+     "ev": [
+      "Eric Cantona",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rio Ferdinand",
+     "ev": [
+      "Rio Ferdinand",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ryan Giggs",
+     "ev": [
+      "Ryan Giggs",
+      "Manchester United"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-099",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لليفربول؟",
+    "en": "Which of these is not a former Liverpool player?"
+   },
+   "a": {
+    "ar": "واين روني",
+    "en": "Wayne Rooney"
+   },
+   "x": [
+    {
+     "ar": "إيان راش",
+     "en": "Ian Rush"
+    },
+    {
+     "ar": "ستيفن جيرارد",
+     "en": "Steven Gerrard"
+    },
+    {
+     "ar": "روبي فاولر",
+     "en": "Robbie Fowler"
+    }
+   ],
+   "why": {
+    "ar": "واين روني لعب لمانشستر يونايتد، والباقي لعب لليفربول.",
+    "en": "Wayne Rooney is a former Manchester United player; each of the others is a former Liverpool player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wayne Rooney",
+     "ev": [
+      "Wayne Rooney",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ian Rush",
+     "ev": [
+      "Ian Rush",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Steven Gerrard",
+     "ev": [
+      "Steven Gerrard",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robbie Fowler",
+     "ev": [
+      "Robbie Fowler",
+      "Liverpool"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-100",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لليفربول؟",
+    "en": "Which of these is not a former Liverpool player?"
+   },
+   "a": {
+    "ar": "راؤول",
+    "en": "Raúl"
+   },
+   "x": [
+    {
+     "ar": "سامي هيبيا",
+     "en": "Sami Hyypiä"
+    },
+    {
+     "ar": "جيمي كاراجر",
+     "en": "Jamie Carragher"
+    },
+    {
+     "ar": "كيني دالجليش",
+     "en": "Kenny Dalglish"
+    }
+   ],
+   "why": {
+    "ar": "راؤول لعب لريال مدريد، والباقي لعب لليفربول.",
+    "en": "Raúl is a former Real Madrid player; each of the others is a former Liverpool player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Raúl (footballer)",
+     "ev": [
+      "Raúl",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sami Hyypiä",
+     "ev": [
+      "Sami Hyypiä",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jamie Carragher",
+     "ev": [
+      "Jamie Carragher",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kenny Dalglish",
+     "ev": [
+      "Kenny Dalglish",
+      "Liverpool"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-101",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لليفربول؟",
+    "en": "Which of these is not a former Liverpool player?"
+   },
+   "a": {
+    "ar": "صامويل إيتو",
+    "en": "Samuel Eto'o"
+   },
+   "x": [
+    {
+     "ar": "سامي هيبيا",
+     "en": "Sami Hyypiä"
+    },
+    {
+     "ar": "إيان راش",
+     "en": "Ian Rush"
+    },
+    {
+     "ar": "جيمي كاراجر",
+     "en": "Jamie Carragher"
+    }
+   ],
+   "why": {
+    "ar": "صامويل إيتو لعب لبرشلونة، والباقي لعب لليفربول.",
+    "en": "Samuel Eto'o is a former Barcelona player; each of the others is a former Liverpool player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samuel Eto'o",
+     "ev": [
+      "Samuel Eto'o",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sami Hyypiä",
+     "ev": [
+      "Sami Hyypiä",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ian Rush",
+     "ev": [
+      "Ian Rush",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Jamie Carragher",
+     "ev": [
+      "Jamie Carragher",
+      "Liverpool"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-102",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لليفربول؟",
+    "en": "Which of these is not a former Liverpool player?"
+   },
+   "a": {
+    "ar": "روبير بيريس",
+    "en": "Robert Pires"
+   },
+   "x": [
+    {
+     "ar": "روبي فاولر",
+     "en": "Robbie Fowler"
+    },
+    {
+     "ar": "كيني دالجليش",
+     "en": "Kenny Dalglish"
+    },
+    {
+     "ar": "ستيفن جيرارد",
+     "en": "Steven Gerrard"
+    }
+   ],
+   "why": {
+    "ar": "روبير بيريس لعب لأرسنال، والباقي لعب لليفربول.",
+    "en": "Robert Pires is a former Arsenal player; each of the others is a former Liverpool player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robert Pires",
+     "ev": [
+      "Robert Pires",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robbie Fowler",
+     "ev": [
+      "Robbie Fowler",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kenny Dalglish",
+     "ev": [
+      "Kenny Dalglish",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Steven Gerrard",
+     "ev": [
+      "Steven Gerrard",
+      "Liverpool"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-103",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لأرسنال؟",
+    "en": "Which of these is not a former Arsenal player?"
+   },
+   "a": {
+    "ar": "مارسيلو",
+    "en": "Marcelo"
+   },
+   "x": [
+    {
+     "ar": "توني آدمز",
+     "en": "Tony Adams"
+    },
+    {
+     "ar": "فريدي ليونبيرج",
+     "en": "Freddie Ljungberg"
+    },
+    {
+     "ar": "تييري هنري",
+     "en": "Thierry Henry"
+    }
+   ],
+   "why": {
+    "ar": "مارسيلو لعب لريال مدريد، والباقي لعب لأرسنال.",
+    "en": "Marcelo is a former Real Madrid player; each of the others is a former Arsenal player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Marcelo (footballer, born 1988)",
+     "ev": [
+      "Marcelo",
+      "Real Madrid"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tony Adams (footballer)",
+     "ev": [
+      "Tony Adams",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Freddie Ljungberg",
+     "ev": [
+      "Freddie Ljungberg",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thierry Henry",
+     "ev": [
+      "Thierry Henry",
+      "Arsenal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-104",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لأرسنال؟",
+    "en": "Which of these is not a former Arsenal player?"
+   },
+   "a": {
+    "ar": "سيرجيو بوسكيتس",
+    "en": "Sergio Busquets"
+   },
+   "x": [
+    {
+     "ar": "باتريك فييرا",
+     "en": "Patrick Vieira"
+    },
+    {
+     "ar": "دينيس بيركامب",
+     "en": "Dennis Bergkamp"
+    },
+    {
+     "ar": "روبير بيريس",
+     "en": "Robert Pires"
+    }
+   ],
+   "why": {
+    "ar": "سيرجيو بوسكيتس لعب لبرشلونة، والباقي لعب لأرسنال.",
+    "en": "Sergio Busquets is a former Barcelona player; each of the others is a former Arsenal player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sergio Busquets",
+     "ev": [
+      "Sergio Busquets",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Patrick Vieira",
+     "ev": [
+      "Patrick Vieira",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dennis Bergkamp",
+     "ev": [
+      "Dennis Bergkamp",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robert Pires",
+     "ev": [
+      "Robert Pires",
+      "Arsenal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-105",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لأرسنال؟",
+    "en": "Which of these is not a former Arsenal player?"
+   },
+   "a": {
+    "ar": "أليساندرو ديل بييرو",
+    "en": "Alessandro Del Piero"
+   },
+   "x": [
+    {
+     "ar": "توني آدمز",
+     "en": "Tony Adams"
+    },
+    {
+     "ar": "دينيس بيركامب",
+     "en": "Dennis Bergkamp"
+    },
+    {
+     "ar": "روبير بيريس",
+     "en": "Robert Pires"
+    }
+   ],
+   "why": {
+    "ar": "أليساندرو ديل بييرو لعب ليوفنتوس، والباقي لعب لأرسنال.",
+    "en": "Alessandro Del Piero is a former Juventus player; each of the others is a former Arsenal player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alessandro Del Piero",
+     "ev": [
+      "Alessandro Del Piero",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Tony Adams (footballer)",
+     "ev": [
+      "Tony Adams",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dennis Bergkamp",
+     "ev": [
+      "Dennis Bergkamp",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Robert Pires",
+     "ev": [
+      "Robert Pires",
+      "Arsenal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-106",
+   "cat": "w-football",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب لأرسنال؟",
+    "en": "Which of these is not a former Arsenal player?"
+   },
+   "a": {
+    "ar": "أندريس إنييستا",
+    "en": "Andrés Iniesta"
+   },
+   "x": [
+    {
+     "ar": "تييري هنري",
+     "en": "Thierry Henry"
+    },
+    {
+     "ar": "فريدي ليونبيرج",
+     "en": "Freddie Ljungberg"
+    },
+    {
+     "ar": "باتريك فييرا",
+     "en": "Patrick Vieira"
+    }
+   ],
+   "why": {
+    "ar": "أندريس إنييستا لعب لبرشلونة، والباقي لعب لأرسنال.",
+    "en": "Andrés Iniesta is a former Barcelona player; each of the others is a former Arsenal player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Andrés Iniesta",
+     "ev": [
+      "Andrés Iniesta",
+      "Barcelona"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thierry Henry",
+     "ev": [
+      "Thierry Henry",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Freddie Ljungberg",
+     "ev": [
+      "Freddie Ljungberg",
+      "Arsenal"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Patrick Vieira",
+     "ev": [
+      "Patrick Vieira",
+      "Arsenal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-107",
+   "cat": "w-football",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب ليوفنتوس؟",
+    "en": "Which of these is not a former Juventus player?"
+   },
+   "a": {
+    "ar": "ريو فيرديناند",
+    "en": "Rio Ferdinand"
+   },
+   "x": [
+    {
+     "ar": "جورجيو كيليني",
+     "en": "Giorgio Chiellini"
+    },
+    {
+     "ar": "دافيد تريزيجيه",
+     "en": "David Trezeguet"
+    },
+    {
+     "ar": "ميشيل بلاتيني",
+     "en": "Michel Platini"
+    }
+   ],
+   "why": {
+    "ar": "ريو فيرديناند لعب لمانشستر يونايتد، والباقي لعب ليوفنتوس.",
+    "en": "Rio Ferdinand is a former Manchester United player; each of the others is a former Juventus player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rio Ferdinand",
+     "ev": [
+      "Rio Ferdinand",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Giorgio Chiellini",
+     "ev": [
+      "Giorgio Chiellini",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "David Trezeguet",
+     "ev": [
+      "David Trezeguet",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michel Platini",
+     "ev": [
+      "Michel Platini",
+      "Juventus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-108",
+   "cat": "w-football",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب ليوفنتوس؟",
+    "en": "Which of these is not a former Juventus player?"
+   },
+   "a": {
+    "ar": "إريك كانتونا",
+    "en": "Eric Cantona"
+   },
+   "x": [
+    {
+     "ar": "بافيل نيدفيد",
+     "en": "Pavel Nedvěd"
+    },
+    {
+     "ar": "جيانلويجي بوفون",
+     "en": "Gianluigi Buffon"
+    },
+    {
+     "ar": "أليساندرو ديل بييرو",
+     "en": "Alessandro Del Piero"
+    }
+   ],
+   "why": {
+    "ar": "إريك كانتونا لعب لمانشستر يونايتد، والباقي لعب ليوفنتوس.",
+    "en": "Eric Cantona is a former Manchester United player; each of the others is a former Juventus player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eric Cantona",
+     "ev": [
+      "Eric Cantona",
+      "Manchester United"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pavel Nedvěd",
+     "ev": [
+      "Pavel Nedvěd",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gianluigi Buffon",
+     "ev": [
+      "Gianluigi Buffon",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alessandro Del Piero",
+     "ev": [
+      "Alessandro Del Piero",
+      "Juventus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-109",
+   "cat": "w-football",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب ليوفنتوس؟",
+    "en": "Which of these is not a former Juventus player?"
+   },
+   "a": {
+    "ar": "روبي فاولر",
+    "en": "Robbie Fowler"
+   },
+   "x": [
+    {
+     "ar": "أليساندرو ديل بييرو",
+     "en": "Alessandro Del Piero"
+    },
+    {
+     "ar": "دافيد تريزيجيه",
+     "en": "David Trezeguet"
+    },
+    {
+     "ar": "بافيل نيدفيد",
+     "en": "Pavel Nedvěd"
+    }
+   ],
+   "why": {
+    "ar": "روبي فاولر لعب لليفربول، والباقي لعب ليوفنتوس.",
+    "en": "Robbie Fowler is a former Liverpool player; each of the others is a former Juventus player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Robbie Fowler",
+     "ev": [
+      "Robbie Fowler",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Alessandro Del Piero",
+     "ev": [
+      "Alessandro Del Piero",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "David Trezeguet",
+     "ev": [
+      "David Trezeguet",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pavel Nedvěd",
+     "ev": [
+      "Pavel Nedvěd",
+      "Juventus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-110",
+   "cat": "w-football",
+   "d": 3,
+   "type": "odd",
+   "set": "odd-club",
+   "q": {
+    "ar": "مين فيهم عمره ما لعب ليوفنتوس؟",
+    "en": "Which of these is not a former Juventus player?"
+   },
+   "a": {
+    "ar": "ستيفن جيرارد",
+    "en": "Steven Gerrard"
+   },
+   "x": [
+    {
+     "ar": "جيانلويجي بوفون",
+     "en": "Gianluigi Buffon"
+    },
+    {
+     "ar": "جورجيو كيليني",
+     "en": "Giorgio Chiellini"
+    },
+    {
+     "ar": "ميشيل بلاتيني",
+     "en": "Michel Platini"
+    }
+   ],
+   "why": {
+    "ar": "ستيفن جيرارد لعب لليفربول، والباقي لعب ليوفنتوس.",
+    "en": "Steven Gerrard is a former Liverpool player; each of the others is a former Juventus player."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Steven Gerrard",
+     "ev": [
+      "Steven Gerrard",
+      "Liverpool"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gianluigi Buffon",
+     "ev": [
+      "Gianluigi Buffon",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Giorgio Chiellini",
+     "ev": [
+      "Giorgio Chiellini",
+      "Juventus"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Michel Platini",
+     "ev": [
+      "Michel Platini",
+      "Juventus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-111",
+   "cat": "w-football",
+   "d": 2,
+   "type": "order",
+   "set": "football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these moments in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول كاس عالم",
+     "en": "the first World Cup",
+     "v": "1930"
+    },
+    {
+     "ar": "الدنمارك تكسب اليورو",
+     "en": "Denmark win the Euros",
+     "v": "1992"
+    },
+    {
+     "ar": "فرنسا تكسب كاس العالم على أرضها",
+     "en": "France win the World Cup at home",
+     "v": "1998"
+    },
+    {
+     "ar": "نطحة زيدان",
+     "en": "Zidane's headbutt",
+     "v": "2006"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "1930 FIFA World Cup",
+     "ev": [
+      "1930",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "UEFA Euro 1992",
+     "ev": [
+      "1992",
+      "denmark",
+      "uefa",
+      "euro"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1998 FIFA World Cup",
+     "ev": [
+      "1998",
+      "france",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2006 FIFA World Cup final",
+     "ev": [
+      "2006",
+      "zidane",
+      "fifa",
+      "cup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-112",
+   "cat": "w-football",
+   "d": 3,
+   "type": "order",
+   "set": "football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these moments in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "أول نسخة من كاس أوروبا للأندية",
+     "en": "the first European Cup",
+     "v": "1955"
+    },
+    {
+     "ar": "أول كاس عالم للستات",
+     "en": "the first Women's World Cup",
+     "v": "1991"
+    },
+    {
+     "ar": "اليونان تفاجئ الكل وتكسب اليورو",
+     "en": "Greece's surprise Euro win",
+     "v": "2004"
+    },
+    {
+     "ar": "البرازيل تخسر 7-1",
+     "en": "Brazil lose 7–1",
+     "v": "2014"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "European Champion Clubs' Cup",
+     "ev": [
+      "1955",
+      "european",
+      "cup",
+      "champion"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "FIFA Women's World Cup",
+     "ev": [
+      "1991",
+      "women",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "UEFA Euro 2004",
+     "ev": [
+      "2004",
+      "greece",
+      "euro",
+      "uefa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Brazil v Germany (2014 FIFA World Cup)",
+     "ev": [
+      "2014",
+      "brazil",
+      "germany",
+      "fifa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-113",
+   "cat": "w-football",
+   "d": 2,
+   "type": "order",
+   "set": "football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these moments in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "انطلاق الدوري الإنجليزي الممتاز",
+     "en": "the Premier League begins",
+     "v": "1992"
+    },
+    {
+     "ar": "ليفربول يرجع في إسطنبول",
+     "en": "Liverpool's Istanbul comeback",
+     "v": "2005"
+    },
+    {
+     "ar": "إسبانيا تكسب كاس العالم",
+     "en": "Spain win the World Cup",
+     "v": "2010"
+    },
+    {
+     "ar": "ليستر سيتي يكسب الدوري الإنجليزي",
+     "en": "Leicester City win the Premier League",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Premier League",
+     "ev": [
+      "1992",
+      "premier",
+      "league"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2005 UEFA Champions League final",
+     "ev": [
+      "2005",
+      "liverpool",
+      "istanbul",
+      "uefa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2010 FIFA World Cup",
+     "ev": [
+      "2010",
+      "spain",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2015–16 Leicester City F.C. season",
+     "ev": [
+      "2016",
+      "leicester",
+      "premier",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-114",
+   "cat": "w-football",
+   "d": 2,
+   "type": "order",
+   "set": "football-order",
+   "q": {
+    "ar": "رتب الأحداث دي من الأقدم للأحدث.",
+    "en": "Put these moments in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "تأسيس الفيفا",
+     "en": "FIFA is founded",
+     "v": "1904"
+    },
+    {
+     "ar": "إنجلترا تكسب كاس العالم",
+     "en": "England win the World Cup",
+     "v": "1966"
+    },
+    {
+     "ar": "هدف مارادونا بإيده",
+     "en": "Maradona's Hand of God goal",
+     "v": "1986"
+    },
+    {
+     "ar": "الأرجنتين تكسب كاس العالم في قطر",
+     "en": "Argentina win the World Cup in Qatar",
+     "v": "2022"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FIFA",
+     "ev": [
+      "1904",
+      "fifa",
+      "founded"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "1966 FIFA World Cup",
+     "ev": [
+      "1966",
+      "england",
+      "cup",
+      "fifa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Hand of God",
+     "ev": [
+      "1986",
+      "maradona",
+      "hand",
+      "god"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "2022 FIFA World Cup",
+     "ev": [
+      "2022",
+      "cup",
+      "qatar",
+      "fifa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-115",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي إشبيلية من أنهي بلد؟",
+    "en": "Which country is the club Sevilla from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sevilla FC",
+     "ev": [
+      "Spain",
+      "sevilla",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-116",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي بنفيكا من أنهي بلد؟",
+    "en": "Which country is the club Benfica from?"
+   },
+   "a": {
+    "ar": "البرتغال",
+    "en": "Portugal"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "S.L. Benfica",
+     "ev": [
+      "Portugal",
+      "benfica",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-117",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي أياكس من أنهي بلد؟",
+    "en": "Which country is the club Ajax from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "AFC Ajax",
+     "ev": [
+      "Netherlands",
+      "ajax",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-118",
+   "cat": "w-football",
+   "d": 1,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي جلطة سراي من تركيا.",
+    "en": "The club Galatasaray is from Turkey."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Galatasaray S.K. (football)",
+     "ev": [
+      "Turkey",
+      "galatasaray",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-119",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي سيلتك من أنهي بلد؟",
+    "en": "Which country is the club Celtic from?"
+   },
+   "a": {
+    "ar": "اسكتلندا",
+    "en": "Scotland"
+   },
+   "x": [
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    },
+    {
+     "ar": "البرتغال",
+     "en": "Portugal"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Celtic F.C.",
+     "ev": [
+      "Scotland",
+      "celtic",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-120",
+   "cat": "w-football",
+   "d": 1,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي بوكا جونيورز من أنهي بلد؟",
+    "en": "Which country is the club Boca Juniors from?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boca Juniors",
+     "ev": [
+      "Argentina",
+      "boca",
+      "juniors",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-121",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي سبورتنج لشبونة من أنهي بلد؟",
+    "en": "Which country is the club Sporting CP from?"
+   },
+   "a": {
+    "ar": "البرتغال",
+    "en": "Portugal"
+   },
+   "x": [
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sporting CP",
+     "ev": [
+      "Portugal",
+      "sporting",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-122",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي فنربخشة من سويسرا.",
+    "en": "The club Fenerbahçe is from Switzerland."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي فنربخشة من تركيا.",
+    "en": "The club Fenerbahçe is from Turkey."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fenerbahçe S.K. (football)",
+     "ev": [
+      "Turkey",
+      "fenerbahce",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-123",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي بشكتاش من أنهي بلد؟",
+    "en": "Which country is the club Beşiktaş from?"
+   },
+   "a": {
+    "ar": "تركيا",
+    "en": "Turkey"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "أوكرانيا",
+     "en": "Ukraine"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beşiktaş J.K.",
+     "ev": [
+      "Turkey",
+      "besiktas",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-124",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي آيندهوفن من أنهي بلد؟",
+    "en": "Which country is the club PSV Eindhoven from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PSV Eindhoven",
+     "ev": [
+      "Netherlands",
+      "psv",
+      "eindhoven",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-125",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي فينورد من أنهي بلد؟",
+    "en": "Which country is the club Feyenoord from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Feyenoord",
+     "ev": [
+      "Netherlands",
+      "feyenoord",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-126",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي أوليمبياكوس من اليونان.",
+    "en": "The club Olympiacos is from Greece."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Olympiacos F.C.",
+     "ev": [
+      "Greece",
+      "olympic",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-127",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي باناثينايكوس من أنهي بلد؟",
+    "en": "Which country is the club Panathinaikos from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "صربيا",
+     "en": "Serbia"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Panathinaikos F.C.",
+     "ev": [
+      "Greece",
+      "panathinaikos",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-128",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي شاختار دونيتسك من أنهي بلد؟",
+    "en": "Which country is the club Shakhtar Donetsk from?"
+   },
+   "a": {
+    "ar": "أوكرانيا",
+    "en": "Ukraine"
+   },
+   "x": [
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Shakhtar Donetsk",
+     "ev": [
+      "Ukraine",
+      "shakhtyor",
+      "donetsk",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-129",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي دينامو كييف من أنهي بلد؟",
+    "en": "Which country is the club Dynamo Kyiv from?"
+   },
+   "a": {
+    "ar": "أوكرانيا",
+    "en": "Ukraine"
+   },
+   "x": [
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Dynamo Kyiv",
+     "ev": [
+      "Ukraine",
+      "dynamo",
+      "kyiv",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-130",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي النجم الأحمر من اليونان.",
+    "en": "The club Red Star Belgrade is from Greece."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي النجم الأحمر من صربيا.",
+    "en": "The club Red Star Belgrade is from Serbia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Red Star Belgrade",
+     "ev": [
+      "Serbia",
+      "redirect",
+      "star",
+      "belgrade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-131",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي فلامنجو من أنهي بلد؟",
+    "en": "Which country is the club Flamengo from?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "CR Flamengo",
+     "ev": [
+      "Brazil",
+      "flamengo",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-132",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي سانتوس من أنهي بلد؟",
+    "en": "Which country is the club Santos from?"
+   },
+   "a": {
+    "ar": "البرازيل",
+    "en": "Brazil"
+   },
+   "x": [
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Santos FC",
+     "ev": [
+      "Brazil",
+      "santos",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-133",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي ريفر بليت من أنهي بلد؟",
+    "en": "Which country is the club River Plate from?"
+   },
+   "a": {
+    "ar": "الأرجنتين",
+    "en": "Argentina"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Club Atlético River Plate",
+     "ev": [
+      "Argentina",
+      "river",
+      "plate",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-134",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي باير ليفركوزن من ألمانيا.",
+    "en": "The club Bayer Leverkusen is from Germany."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bayer 04 Leverkusen",
+     "ev": [
+      "Germany",
+      "bayer",
+      "leverkusen",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-135",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي شالكه من أنهي بلد؟",
+    "en": "Which country is the club Schalke 04 from?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Schalke 04",
+     "ev": [
+      "Germany",
+      "schalke",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-136",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي ليل من أنهي بلد؟",
+    "en": "Which country is the club Lille from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lille OSC",
+     "ev": [
+      "France",
+      "lille",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-137",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي موناكو (بيلعب في الدوري ده) من أنهي بلد؟",
+    "en": "Which country is the club AS Monaco (the league it plays in) from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "AS Monaco FC",
+     "ev": [
+      "France",
+      "monaco",
+      "club",
+      "league"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-138",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي أتالانتا من اسكتلندا.",
+    "en": "The club Atalanta is from Scotland."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي أتالانتا من إيطاليا.",
+    "en": "The club Atalanta is from Italy."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atalanta BC",
+     "ev": [
+      "Italy",
+      "atalanti",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-139",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي كلوب بروج من أنهي بلد؟",
+    "en": "Which country is the club Club Brugge from?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    },
+    {
+     "ar": "اسكتلندا",
+     "en": "Scotland"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Club Brugge KV",
+     "ev": [
+      "Belgium",
+      "club",
+      "brugge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-140",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي ريد بول سالزبورج من أنهي بلد؟",
+    "en": "Which country is the club Red Bull Salzburg from?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "صربيا",
+     "en": "Serbia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Red Bull Salzburg",
+     "ev": [
+      "Austria",
+      "red",
+      "bull",
+      "salzburg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-142",
+   "cat": "w-football",
+   "d": 2,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي كايزر تشيفز من جنوب أفريقيا.",
+    "en": "The club Kaizer Chiefs is from South Africa."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kaizer Chiefs F.C.",
+     "ev": [
+      "South Africa",
+      "kaizer",
+      "chiefs",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-144",
+   "cat": "w-football",
+   "d": 2,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي إنتر ميامي من أنهي بلد؟",
+    "en": "Which country is the club Inter Miami from?"
+   },
+   "a": {
+    "ar": "أمريكا",
+    "en": "United States"
+   },
+   "x": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "المكسيك",
+     "en": "Mexico"
+    },
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Inter Miami CF",
+     "ev": [
+      "United States",
+      "inter",
+      "miami",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-145",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي بازل من أنهي بلد؟",
+    "en": "Which country is the club Basel from?"
+   },
+   "a": {
+    "ar": "سويسرا",
+    "en": "Switzerland"
+   },
+   "x": [
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    },
+    {
+     "ar": "الدنمارك",
+     "en": "Denmark"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Basel",
+     "ev": [
+      "Switzerland",
+      "basel",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-146",
+   "cat": "w-football",
+   "d": 3,
+   "type": "tf",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي دينامو زغرب من النمسا.",
+    "en": "The club Dinamo Zagreb is from Austria."
+   },
+   "a": false,
+   "note": {
+    "ar": "نادي دينامو زغرب من كرواتيا.",
+    "en": "The club Dinamo Zagreb is from Croatia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "GNK Dinamo Zagreb",
+     "ev": [
+      "Croatia",
+      "dinamo",
+      "zagreb",
+      "austria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-147",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي كوبنهاجن من أنهي بلد؟",
+    "en": "Which country is the club FC Copenhagen from?"
+   },
+   "a": {
+    "ar": "الدنمارك",
+    "en": "Denmark"
+   },
+   "x": [
+    {
+     "ar": "كرواتيا",
+     "en": "Croatia"
+    },
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "FC Copenhagen",
+     "ev": [
+      "Denmark",
+      "copenhagen",
+      "club"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-football-4-148",
+   "cat": "w-football",
+   "d": 3,
+   "type": "mc",
+   "set": "club-country",
+   "q": {
+    "ar": "نادي كلوب أمريكا من أنهي بلد؟",
+    "en": "Which country is the club Club América from?"
+   },
+   "a": {
+    "ar": "المكسيك",
+    "en": "Mexico"
+   },
+   "x": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Club América",
+     "ev": [
+      "Mexico",
+      "club",
+      "america"
+     ]
+    }
+   ]
+  }
+ ]
+}

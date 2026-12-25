@@ -1,0 +1,1987 @@
+{
+ "pack": "w-food-3",
+ "questions": [
+  {
+   "id": "w-food-3-001",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الكرواسون المشهور في فرنسا أصله من أنهي بلد؟",
+    "en": "The croissant, famous in France, comes from a pastry of which country?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Croissant",
+     "ev": [
+      "Austria",
+      "kipferl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-002",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الكاتشب في الأصل الأول كان صلصة من إيه؟",
+    "en": "The ancestor of ketchup was a sauce made from what?"
+   },
+   "a": {
+    "ar": "سمك",
+    "en": "Fish"
+   },
+   "x": [
+    {
+     "ar": "المانجا",
+     "en": "Mango"
+    },
+    {
+     "ar": "البلح",
+     "en": "Dates"
+    },
+    {
+     "ar": "الفطير",
+     "en": "Pumpkin"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ketchup",
+     "ev": [
+      "fish",
+      "fermented"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-003",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "ليه اتسمت البيتزا المارجريتا بالاسم ده؟",
+    "en": "Pizza Margherita is named after whom?"
+   },
+   "a": {
+    "ar": "ملكة إيطاليا",
+    "en": "A queen of Italy"
+   },
+   "x": [
+    {
+     "ar": "مرات الطباخ",
+     "en": "The chef's wife"
+    },
+    {
+     "ar": "مغنية أوبرا",
+     "en": "An opera singer"
+    },
+    {
+     "ar": "بنت صاحب المطعم",
+     "en": "The owner's daughter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pizza Margherita",
+     "ev": [
+      "Queen",
+      "Margherita of Savoy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-004",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "حسب الحكاية المشهورة، الشيبسي اتعمل عشان زبون اشتكى إن البطاطس المحمرة إيه؟",
+    "en": "As the legend goes, chips were invented after a customer complained the fries were too what?"
+   },
+   "a": {
+    "ar": "تخينة",
+    "en": "thick"
+   },
+   "x": [
+    {
+     "ar": "باردة",
+     "en": "cold"
+    },
+    {
+     "ar": "مملحة زيادة",
+     "en": "salty"
+    },
+    {
+     "ar": "نية",
+     "en": "raw"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Potato chip",
+     "ev": [
+      "too thick",
+      "complaining"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-005",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الآيس كريم في كونو بسكوت انتشر بعد معرض عالمي سنة 1904 في أنهي مدينة؟",
+    "en": "The ice cream cone became popular at the 1904 World's Fair in which city?"
+   },
+   "a": {
+    "ar": "سانت لويس",
+    "en": "St. Louis"
+   },
+   "x": [
+    {
+     "ar": "شيكاغو",
+     "en": "Chicago"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris"
+    },
+    {
+     "ar": "نيويورك",
+     "en": "New York"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ice cream cone",
+     "ev": [
+      "St. Louis",
+      "1904"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-006",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بحار أمريكي قال إنه أول من خرم الدونات. ليه عمل كده حسب حكايته؟",
+    "en": "A sailor, Hanson Gregory, said he put the hole in the doughnut. Why?"
+   },
+   "a": {
+    "ar": "عشان النص كان بيطلع ني",
+    "en": "To get rid of the raw center"
+   },
+   "x": [
+    {
+     "ar": "عشان توفير العجين",
+     "en": "To save dough"
+    },
+    {
+     "ar": "عشان يعلقها على دفة المركب",
+     "en": "To hang it on the ship's wheel"
+    },
+    {
+     "ar": "عشان تبان أكبر",
+     "en": "To make it look bigger"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Doughnut",
+     "ev": [
+      "raw center",
+      "hole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-007",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي مشروب اتعمل أصلًا في ألمانيا أيام الحرب العالمية التانية لما مكونات الكوكاكولا ما بقتش تيجي؟",
+    "en": "Which drink was created in Germany during WWII when Coca-Cola ingredients could not be imported?"
+   },
+   "a": {
+    "ar": "فانتا",
+    "en": "Fanta"
+   },
+   "x": [
+    {
+     "ar": "سبرايت",
+     "en": "Sprite"
+    },
+    {
+     "ar": "ميراندا",
+     "en": "Mirinda"
+    },
+    {
+     "ar": "سفن أب",
+     "en": "7 Up"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fanta",
+     "ev": [
+      "Fanta",
+      "Germany",
+      "Coca-Cola"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-008",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "السفن أب في بدايته كان فيه مادة بتستخدم لعلاج المزاج. إيه هي؟",
+    "en": "When first sold, 7 Up contained which mood-stabilising drug?"
+   },
+   "a": {
+    "ar": "الليثيوم",
+    "en": "Lithium"
+   },
+   "x": [
+    {
+     "ar": "الكافيين",
+     "en": "Caffeine"
+    },
+    {
+     "ar": "الأسبرين",
+     "en": "Aspirin"
+    },
+    {
+     "ar": "الكينين",
+     "en": "Quinine"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "7 Up",
+     "ev": [
+      "lithium citrate",
+      "contain",
+      "mood",
+      "stabilizer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-009",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أكلة Carpaccio الإيطالية متسمية على اسم مين؟",
+    "en": "The dish carpaccio is named after whom?"
+   },
+   "a": {
+    "ar": "رسام إيطالي",
+    "en": "An Italian painter"
+   },
+   "x": [
+    {
+     "ar": "طباخ من روما",
+     "en": "A Roman cook"
+    },
+    {
+     "ar": "مدينة صغيرة",
+     "en": "A small town"
+    },
+    {
+     "ar": "مغني أوبرا",
+     "en": "An opera singer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carpaccio",
+     "ev": [
+      "painter",
+      "Vittore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-010",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "سلطة سيزر اتسمت على مين؟",
+    "en": "Caesar salad is named after whom?"
+   },
+   "a": {
+    "ar": "صاحب مطعم اسمه Caesar Cardini",
+    "en": "A restaurateur, Caesar Cardini"
+   },
+   "x": [
+    {
+     "ar": "يوليوس قيصر",
+     "en": "Julius Caesar"
+    },
+    {
+     "ar": "الإمبراطور أغسطس",
+     "en": "Emperor Augustus"
+    },
+    {
+     "ar": "قيصر روسيا",
+     "en": "A Russian tsar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Caesar salad",
+     "ev": [
+      "Cardini",
+      "restaurant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-011",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "صوص المايونيز اسمه في الأغلب متعلق بمدينة Mahón، ودي موجودة في أنهي جزيرة؟",
+    "en": "Mayonnaise is often linked to the town of Mahón on which island?"
+   },
+   "a": {
+    "ar": "مينوركا",
+    "en": "Menorca"
+   },
+   "x": [
+    {
+     "ar": "صقلية",
+     "en": "Sicily"
+    },
+    {
+     "ar": "كورسيكا",
+     "en": "Corsica"
+    },
+    {
+     "ar": "كريت",
+     "en": "Crete"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mayonnaise",
+     "ev": [
+      "Mahón",
+      "Menorca"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-012",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "القهوة اتسمت «موكا» على اسم ميناء في أنهي دولة؟",
+    "en": "Mocha coffee is named after a port in which country?"
+   },
+   "a": {
+    "ar": "اليمن",
+    "en": "Yemen"
+   },
+   "x": [
+    {
+     "ar": "إثيوبيا",
+     "en": "Ethiopia"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    },
+    {
+     "ar": "عمان",
+     "en": "Oman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mocha coffee bean",
+     "ev": [
+      "Yemen",
+      "port"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-013",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي فاكهة ليها ريحة قوية لدرجة إنها ممنوعة في مترو سنغافورة؟",
+    "en": "Which fruit smells so strong that it is banned on Singapore's metro?"
+   },
+   "a": {
+    "ar": "الدوريان",
+    "en": "Durian"
+   },
+   "x": [
+    {
+     "ar": "الجوافة",
+     "en": "Guava"
+    },
+    {
+     "ar": "الأناناس",
+     "en": "Pineapple"
+    },
+    {
+     "ar": "المانجا",
+     "en": "Mango"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Durian",
+     "ev": [
+      "Durian",
+      "Singapore",
+      "rapid transit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-014",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "الفراولة بالمعنى النباتي ليها حاجة غريبة، البذور بتاعتها فين؟",
+    "en": "Where are a strawberry's \"seeds\"?"
+   },
+   "a": {
+    "ar": "على السطح من برا",
+    "en": "On the outside"
+   },
+   "x": [
+    {
+     "ar": "في النص",
+     "en": "In the core"
+    },
+    {
+     "ar": "في الساق",
+     "en": "In the stem"
+    },
+    {
+     "ar": "مفيهاش بذور خالص",
+     "en": "It has none at all"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Strawberry",
+     "ev": [
+      "achene",
+      "outside"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-015",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "ليه اتسمى الكيوي بالاسم ده؟",
+    "en": "Why is the kiwifruit called that?"
+   },
+   "a": {
+    "ar": "على اسم طائر من نيوزيلندا",
+    "en": "After a New Zealand bird"
+   },
+   "x": [
+    {
+     "ar": "على اسم جزيرة",
+     "en": "After an island"
+    },
+    {
+     "ar": "على اسم مزارع",
+     "en": "After a farmer"
+    },
+    {
+     "ar": "من كلمة صينية معناها أخضر",
+     "en": "From a Chinese word for green"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kiwifruit",
+     "ev": [
+      "New Zealand",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-016",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "جزر زمان قبل البرتقاني كان غالبًا لونه إيه؟",
+    "en": "Before orange carrots became common, cultivated carrots were mostly what colour?"
+   },
+   "a": {
+    "ar": "بنفسجي أو أصفر",
+    "en": "Purple or yellow"
+   },
+   "x": [
+    {
+     "ar": "أسود",
+     "en": "Black"
+    },
+    {
+     "ar": "أخضر",
+     "en": "Green"
+    },
+    {
+     "ar": "أزرق",
+     "en": "Blue"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Carrot",
+     "ev": [
+      "purple",
+      "yellow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-017",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "القرفة بتيجي من أنهي جزء في الشجرة؟",
+    "en": "Which part of the tree does cinnamon come from?"
+   },
+   "a": {
+    "ar": "اللحاء",
+    "en": "Bark"
+   },
+   "x": [
+    {
+     "ar": "الجذور",
+     "en": "The roots"
+    },
+    {
+     "ar": "البذور",
+     "en": "The seeds"
+    },
+    {
+     "ar": "الورق",
+     "en": "The leaves"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cinnamon",
+     "ev": [
+      "inner bark",
+      "particular",
+      "tree",
+      "cinnamomum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-018",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الفانيليا بتيجي من ثمرة أنهي نوع زهرة؟",
+    "en": "Vanilla comes from the pods of which kind of flower?"
+   },
+   "a": {
+    "ar": "الأوركيد",
+    "en": "Orchid"
+   },
+   "x": [
+    {
+     "ar": "الياسمين",
+     "en": "Jasmine"
+    },
+    {
+     "ar": "الورد",
+     "en": "Rose"
+    },
+    {
+     "ar": "اللوتس",
+     "en": "Lotus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Vanilla",
+     "ev": [
+      "orchid",
+      "vanilla",
+      "flower"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-019",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "الواسابي اللي في أغلب المطاعم برا اليابان بيكون في الحقيقة إيه؟",
+    "en": "Much of the \"wasabi\" served outside Japan is actually what?"
+   },
+   "a": {
+    "ar": "فجل حصان مصبوغ",
+    "en": "Dyed horseradish"
+   },
+   "x": [
+    {
+     "ar": "زنجبيل مطحون",
+     "en": "Ground ginger"
+    },
+    {
+     "ar": "فلفل أخضر",
+     "en": "Green pepper"
+    },
+    {
+     "ar": "أعشاب بحر",
+     "en": "Seaweed"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wasabi",
+     "ev": [
+      "horseradish",
+      "Wasabi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-020",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شاي الفقاعات Bubble tea اتعمل لأول مرة فين؟",
+    "en": "Bubble tea was invented in which place?"
+   },
+   "a": {
+    "ar": "تايوان",
+    "en": "Taiwan"
+   },
+   "x": [
+    {
+     "ar": "اليابان",
+     "en": "Japan"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand"
+    },
+    {
+     "ar": "كوريا",
+     "en": "Korea"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bubble tea",
+     "ev": [
+      "Taiwan",
+      "bubble",
+      "tea",
+      "place"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-021",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الموز بينمو على شجرة خشبها صلب.",
+    "en": "Bananas grow on a woody tree."
+   },
+   "a": false,
+   "note": {
+    "ar": "نبات الموز عشب ضخم مش شجرة.",
+    "en": "The banana plant is a giant herb, not a tree."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Banana",
+     "ev": [
+      "herbaceous",
+      "banana",
+      "grow",
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-022",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "في علم النبات، البطيخ والخيار من نفس العيلة.",
+    "en": "Watermelon and cucumber belong to the same plant family."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Watermelon",
+     "ev": [
+      "Cucurbitaceae",
+      "watermelon",
+      "plant",
+      "family"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-023",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الفول السوداني من المكسرات اللي بتنمو على شجر.",
+    "en": "Peanuts are tree nuts."
+   },
+   "a": false,
+   "note": {
+    "ar": "السوداني بقوليات وبينمو تحت الأرض.",
+    "en": "Peanuts are legumes and grow underground."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Peanut",
+     "ev": [
+      "legume",
+      "underground"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-024",
+   "cat": "w-food",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "السوشي معناها السمك النيء.",
+    "en": "\"Sushi\" means raw fish."
+   },
+   "a": false,
+   "note": {
+    "ar": "الكلمة مرتبطة بالرز المتبل بالخل.",
+    "en": "The word refers to the vinegared rice."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sushi",
+     "ev": [
+      "vinegar",
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-025",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الأناناس بياخد حوالي سنة أو أكتر عشان النبات يطلع ثمرة.",
+    "en": "A pineapple plant can take over a year to produce its fruit."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pineapple",
+     "ev": [
+      "months",
+      "pineapples",
+      "plant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-026",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الفلفل الحراق بيلسع العصافير زي ما بيلسعنا.",
+    "en": "Birds feel the burn of chilli peppers just as we do."
+   },
+   "a": false,
+   "note": {
+    "ar": "الطيور مش حساسة للكابسيسين.",
+    "en": "Birds are not sensitive to capsaicin."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Capsaicin",
+     "ev": [
+      "birds",
+      "pepper",
+      "sensitive",
+      "capsaicin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-028",
+   "cat": "w-food",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الأكلة الأمريكية Big Mac اتعرضت أول مرة سنة كام؟",
+    "en": "In which year was the Big Mac first sold?"
+   },
+   "a": 1967,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Big Mac",
+     "ev": [
+      "1967",
+      "big",
+      "mac",
+      "sold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-029",
+   "cat": "w-food",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "كام نوع أعشاب وبهارات في خلطة كنتاكي السرية حسب الإعلانات؟",
+    "en": "How many herbs and spices are in KFC's famous secret recipe?"
+   },
+   "a": 11,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "KFC Original Recipe",
+     "ev": [
+      "11 herbs and spices",
+      "kfc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-030",
+   "cat": "w-food",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "المية بتمثل كام في المية تقريبًا من الموزة؟",
+    "en": "About what percentage of a raw banana is water?"
+   },
+   "a": 75,
+   "unit": {
+    "ar": "%",
+    "en": "%"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Banana",
+     "ev": [
+      "75% water",
+      "raw",
+      "banana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-031",
+   "cat": "w-food",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب السلاسل دي حسب سنة التأسيس، من الأقدم للأحدث",
+    "en": "Put these chains in order of founding, oldest first"
+   },
+   "items": [
+    {
+     "ar": "White Castle",
+     "en": "White Castle",
+     "v": "1921"
+    },
+    {
+     "ar": "Pizza Hut",
+     "en": "Pizza Hut",
+     "v": "1958"
+    },
+    {
+     "ar": "Subway",
+     "en": "Subway",
+     "v": "1965"
+    },
+    {
+     "ar": "Starbucks",
+     "en": "Starbucks",
+     "v": "1971"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "White Castle (restaurant)",
+     "ev": [
+      "1921",
+      "white",
+      "castle",
+      "restaurants"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Pizza Hut",
+     "ev": [
+      "1958",
+      "pizzahut",
+      "chains"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Subway (restaurant)",
+     "ev": [
+      "1965",
+      "subway",
+      "restaurant",
+      "order"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Starbucks",
+     "ev": [
+      "1971",
+      "starbucks",
+      "chains"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-032",
+   "cat": "w-food",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب المشروبات دي من الأقدم ظهورًا للأحدث",
+    "en": "Put these drinks in order of launch, oldest first"
+   },
+   "items": [
+    {
+     "ar": "Coca-Cola",
+     "en": "Coca-Cola",
+     "v": "1886"
+    },
+    {
+     "ar": "7 Up",
+     "en": "7 Up",
+     "v": "1929"
+    },
+    {
+     "ar": "Sprite",
+     "en": "Sprite",
+     "v": "1961"
+    },
+    {
+     "ar": "Red Bull",
+     "en": "Red Bull",
+     "v": "1987"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coca-Cola",
+     "ev": [
+      "1886",
+      "coca",
+      "cola"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "7 Up",
+     "ev": [
+      "1929",
+      "launched"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Sprite (drink)",
+     "ev": [
+      "1961",
+      "sprite",
+      "drink"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Red Bull",
+     "ev": [
+      "1987",
+      "red",
+      "bull",
+      "launch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-033",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحد فيهم مش من الحمضيات؟",
+    "en": "Which of these is not a citrus fruit?"
+   },
+   "a": {
+    "ar": "الرمان",
+    "en": "Pomegranate"
+   },
+   "x": [
+    {
+     "ar": "الجريب فروت",
+     "en": "Grapefruit"
+    },
+    {
+     "ar": "اليوسفي",
+     "en": "Mandarin"
+    },
+    {
+     "ar": "البرجموت",
+     "en": "Bergamot"
+    }
+   ],
+   "why": {
+    "ar": "الرمان مش من عيلة الموالح.",
+    "en": "Pomegranate is not a citrus."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pomegranate",
+     "ev": [
+      "Punica",
+      "Pomegranate",
+      "fruit"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Citrus",
+     "ev": [
+      "grapefruit",
+      "mandarin",
+      "bergamot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-034",
+   "cat": "w-food",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي واحدة فيهم مش من أنواع الباستا؟",
+    "en": "Which of these is not a kind of pasta?"
+   },
+   "a": {
+    "ar": "ريزوتو",
+    "en": "Risotto"
+   },
+   "x": [
+    {
+     "ar": "بيني",
+     "en": "Penne"
+    },
+    {
+     "ar": "فوسيلي",
+     "en": "Fusilli"
+    },
+    {
+     "ar": "رافيولي",
+     "en": "Ravioli"
+    }
+   ],
+   "why": {
+    "ar": "الريزوتو أكلة رز.",
+    "en": "Risotto is a rice dish."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Risotto",
+     "ev": [
+      "rice",
+      "Risotto",
+      "dish"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Penne",
+     "ev": [
+      "pasta",
+      "Penne"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fusilli",
+     "ev": [
+      "pasta",
+      "Fusilli"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Ravioli",
+     "ev": [
+      "pasta",
+      "Ravioli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-035",
+   "cat": "w-food",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أصلي من أمريكا الجنوبية، والأوروبيين في الأول شكوا إني سامة.",
+     "en": "I come from South America, and some Europeans first feared I was poisonous."
+    },
+    {
+     "ar": "المزارعين الفرنسيين اقتنعوا بيا بفضل رجل اسمه Parmentier.",
+     "en": "A man called Parmentier persuaded the French to eat me."
+    },
+    {
+     "ar": "المجاعة الكبيرة في أيرلندا حصلت بسبب مرض ضربني.",
+     "en": "A disease that struck me caused Ireland's Great Famine."
+    },
+    {
+     "ar": "بيعملوا مني الشيبسي.",
+     "en": "Chips are made from me."
+    }
+   ],
+   "a": {
+    "ar": "البطاطس",
+    "en": "The potato"
+   },
+   "x": [
+    {
+     "ar": "الطماطم",
+     "en": "The tomato"
+    },
+    {
+     "ar": "الذرة",
+     "en": "Maize"
+    },
+    {
+     "ar": "البطاطا الحلوة",
+     "en": "The sweet potato"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Antoine-Augustin Parmentier",
+     "ev": [
+      "potato",
+      "French"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-036",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي عرّف اليابانيين على طريقة القلي اللي بقت التمبورا؟",
+    "en": "Which visitors brought the frying technique that became Japanese tempura?"
+   },
+   "a": {
+    "ar": "البرتغاليين",
+    "en": "The Portuguese"
+   },
+   "x": [
+    {
+     "ar": "الصينيين",
+     "en": "The Chinese"
+    },
+    {
+     "ar": "الهولنديين",
+     "en": "The Dutch"
+    },
+    {
+     "ar": "الإسبان",
+     "en": "The Spanish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tempura",
+     "ev": [
+      "Portuguese",
+      "japanese",
+      "brought",
+      "frying"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-037",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "بيتزا هاواي بالأناناس اتعملت لأول مرة في أنهي دولة؟",
+    "en": "In which country was Hawaiian pizza, with pineapple, invented?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "The United States"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hawaiian pizza",
+     "ev": [
+      "Canada",
+      "Panopoulos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-038",
+   "cat": "w-food",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "البطاطس المحمرة، فرنسا بتتخانق على أصلها مع أنهي دولة؟",
+    "en": "France disputes the origin of French fries with which country?"
+   },
+   "a": {
+    "ar": "بلجيكا",
+    "en": "Belgium"
+   },
+   "x": [
+    {
+     "ar": "سويسرا",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "هولندا",
+     "en": "The Netherlands"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "French fries",
+     "ev": [
+      "Belgium",
+      "Belgian",
+      "origin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-039",
+   "cat": "w-food",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🌭🔥🐶",
+   "q": {
+    "ar": "أنهي أكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "a": {
+    "ar": "هوت دوج",
+    "en": "Hot dog"
+   },
+   "x": [
+    {
+     "ar": "وافل",
+     "en": "Waffle"
+    },
+    {
+     "ar": "رامن",
+     "en": "Ramen"
+    },
+    {
+     "ar": "تاكو",
+     "en": "Taco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hot dog",
+     "ev": [
+      "Hot dog",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-040",
+   "cat": "w-food",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🫔🌯🇲🇽",
+   "q": {
+    "ar": "أنهي أكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "a": {
+    "ar": "بوريتو",
+    "en": "Burrito"
+   },
+   "x": [
+    {
+     "ar": "وافل",
+     "en": "Waffle"
+    },
+    {
+     "ar": "هوت دوج",
+     "en": "Hot dog"
+    },
+    {
+     "ar": "رامن",
+     "en": "Ramen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Burrito",
+     "ev": [
+      "Burrito",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-041",
+   "cat": "w-food",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧇🇧🇪🍓",
+   "q": {
+    "ar": "أنهي أكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "a": {
+    "ar": "وافل",
+    "en": "Waffle"
+   },
+   "x": [
+    {
+     "ar": "بوريتو",
+     "en": "Burrito"
+    },
+    {
+     "ar": "هوت دوج",
+     "en": "Hot dog"
+    },
+    {
+     "ar": "تاكو",
+     "en": "Taco"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Waffle",
+     "ev": [
+      "Waffle",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-042",
+   "cat": "w-food",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🍜🥚🇯🇵",
+   "q": {
+    "ar": "أنهي أكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "a": {
+    "ar": "رامن",
+    "en": "Ramen"
+   },
+   "x": [
+    {
+     "ar": "بوريتو",
+     "en": "Burrito"
+    },
+    {
+     "ar": "تاكو",
+     "en": "Taco"
+    },
+    {
+     "ar": "هوت دوج",
+     "en": "Hot dog"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramen",
+     "ev": [
+      "Ramen",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-043",
+   "cat": "w-food",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🌮🇲🇽🌽",
+   "q": {
+    "ar": "أنهي أكلة دي؟",
+    "en": "Which dish is this?"
+   },
+   "a": {
+    "ar": "تاكو",
+    "en": "Taco"
+   },
+   "x": [
+    {
+     "ar": "بوريتو",
+     "en": "Burrito"
+    },
+    {
+     "ar": "رامن",
+     "en": "Ramen"
+    },
+    {
+     "ar": "هوت دوج",
+     "en": "Hot dog"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Taco",
+     "ev": [
+      "Taco",
+      "dish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-044",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "Worcestershire sauce متسمية على مقاطعة في أنهي دولة؟",
+    "en": "Worcestershire sauce is named after a county in which country?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "The United States"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Worcestershire sauce",
+     "ev": [
+      "England",
+      "Worcester"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-046",
+   "cat": "w-food",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "النوتيلا أصلها معجون بالبندق اتعمل عشان كان فيه قلة في إيه؟",
+    "en": "Nutella grew out of a spread made with hazelnuts because what was scarce?"
+   },
+   "a": {
+    "ar": "الكاكاو",
+    "en": "cocoa"
+   },
+   "x": [
+    {
+     "ar": "السكر",
+     "en": "sugar"
+    },
+    {
+     "ar": "اللبن",
+     "en": "milk"
+    },
+    {
+     "ar": "الزبدة",
+     "en": "butter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nutella",
+     "ev": [
+      "lack of cocoa",
+      "rationing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-047",
+   "cat": "w-food",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي اخترع النودلز سريعة التحضير Instant ramen؟",
+    "en": "Who invented instant noodles?"
+   },
+   "a": {
+    "ar": "Momofuku Ando",
+    "en": "Momofuku Ando"
+   },
+   "x": [
+    {
+     "ar": "Kiichiro Toyoda",
+     "en": "Kiichiro Toyoda"
+    },
+    {
+     "ar": "Akio Morita",
+     "en": "Akio Morita"
+    },
+    {
+     "ar": "Soichiro Honda",
+     "en": "Soichiro Honda"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Momofuku Ando",
+     "ev": [
+      "Momofuku Ando",
+      "instant noodles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-048",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الأفوكادو من الناحية النباتية بيتصنف توتة.",
+    "en": "Botanically, an avocado is classed as a berry."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avocado",
+     "ev": [
+      "berry",
+      "botanically",
+      "avocado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-049",
+   "cat": "w-food",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "الكاجو بيتباع بقشره لإنه سهل يتقشر وآمن.",
+    "en": "Cashews are easy and safe to shell at home."
+   },
+   "a": false,
+   "note": {
+    "ar": "قشرة الكاجو فيها مادة بتهيج الجلد جدًا.",
+    "en": "The shell contains a substance that badly irritates the skin."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Cashew",
+     "ev": [
+      "shell",
+      "skin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-050",
+   "cat": "w-food",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "الكيلو الواحد من الزعفران محتاج حوالي كام ألف زهرة؟ (اكتب بالآلاف)",
+    "en": "About how many thousand flowers are needed for one kilogram of saffron?"
+   },
+   "a": 150,
+   "unit": {
+    "ar": "ألف زهرة",
+    "en": "thousand flowers"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Saffron",
+     "ev": [
+      "150,000",
+      "flowers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-051",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الطماطم ما كانتش معروفة في أوروبا قبل ما الأوروبيين يوصلوا الأمريكتين.",
+    "en": "Tomatoes were unknown in Europe before Europeans reached the Americas."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Columbian exchange",
+     "ev": [
+      "tomato",
+      "Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-052",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الشوكولاتة البيضا فيها نفس كمية الكاكاو الصلب زي الغامقة.",
+    "en": "White chocolate has as much cocoa solids as dark chocolate."
+   },
+   "a": false,
+   "note": {
+    "ar": "الشوكولاتة البيضا مفيهاش مواد الكاكاو الصلبة، فيها زبدة الكاكاو.",
+    "en": "White chocolate contains cocoa butter but no cocoa solids."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "White chocolate",
+     "ev": [
+      "cocoa butter",
+      "does not contain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-053",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الفشار بيفرقع لإن جوه الحباية مية بتتحول بخار.",
+    "en": "Popcorn pops because water inside the kernel turns to steam."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Popcorn",
+     "ev": [
+      "steam",
+      "moisture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-054",
+   "cat": "w-food",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الأكل الحراق بيبقى حراق لإنه بيرفع حرارة اللسان فعلًا.",
+    "en": "Chilli feels hot because it really raises the temperature of your tongue."
+   },
+   "a": false,
+   "note": {
+    "ar": "الكابسيسين بيخدع مستقبلات الحرارة من غير ما يسخن حاجة.",
+    "en": "Capsaicin only tricks the heat receptors."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Capsaicin",
+     "ev": [
+      "sensation of burning",
+      "capsaicin",
+      "hot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-055",
+   "cat": "w-food",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الإيطاليين بيقولوا على المكرونة المطبوخة صح «al ___»، يعني لسه فيها قرمشة خفيفة.",
+    "en": "Italians call pasta cooked with a bit of bite \"al ___\"."
+   },
+   "a": {
+    "ar": "dente",
+    "en": "dente"
+   },
+   "x": [
+    {
+     "ar": "forno",
+     "en": "forno"
+    },
+    {
+     "ar": "fresco",
+     "en": "fresco"
+    },
+    {
+     "ar": "pesto",
+     "en": "pesto"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Al dente",
+     "ev": [
+      "dente",
+      "tooth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-food-3-056",
+   "cat": "w-food",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أصلي من شرق آسيا، وأشهر أنواعي أخضر وأسود.",
+     "en": "I come from East Asia, and my best-known kinds are green and black."
+    },
+    {
+     "ar": "بيقولوا إمبراطور صيني اكتشفني لما ورقة وقعت في مية بتغلي.",
+     "en": "Legend says a Chinese emperor discovered me when leaves fell into boiling water."
+    },
+    {
+     "ar": "الإنجليز بيشربوني العصر، وساعات بلبن.",
+     "en": "The British drink me in the afternoon, often with milk."
+    },
+    {
+     "ar": "المصريين بيشربوني بالنعناع.",
+     "en": "Egyptians like me with mint."
+    }
+   ],
+   "a": {
+    "ar": "الشاي",
+    "en": "Tea"
+   },
+   "x": [
+    {
+     "ar": "القهوة",
+     "en": "Coffee"
+    },
+    {
+     "ar": "اليانسون",
+     "en": "Anise"
+    },
+    {
+     "ar": "الكركديه",
+     "en": "Hibiscus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "History of tea",
+     "ev": [
+      "Shennong",
+      "tea"
+     ]
+    }
+   ]
+  }
+ ]
+}

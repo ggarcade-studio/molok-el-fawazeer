@@ -1,0 +1,7168 @@
+{
+ "pack": "w-music-5",
+ "questions": [
+  {
+   "id": "w-music-5-001",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Thriller»؟",
+    "en": "Who sang \"Thriller\"?"
+   },
+   "a": {
+    "ar": "مايكل جاكسون",
+    "en": "Michael Jackson"
+   },
+   "x": [
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    },
+    {
+     "ar": "دريك",
+     "en": "Drake"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thriller (song)",
+     "ev": [
+      "Michael Jackson",
+      "thriller"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-002",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Smooth Criminal» بصوت مين؟",
+    "en": "Whose hit is \"Smooth Criminal\"?"
+   },
+   "a": {
+    "ar": "مايكل جاكسون",
+    "en": "Michael Jackson"
+   },
+   "x": [
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    },
+    {
+     "ar": "دريك",
+     "en": "Drake"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Smooth Criminal",
+     "ev": [
+      "Michael Jackson",
+      "smooth",
+      "criminal",
+      "hit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-003",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Someone Like You»؟",
+    "en": "Who sang \"Someone Like You\"?"
+   },
+   "a": {
+    "ar": "أديل",
+    "en": "Adele"
+   },
+   "x": [
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    },
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Someone Like You (Adele song)",
+     "ev": [
+      "Adele",
+      "someone",
+      "like"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-005",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Diamonds»؟",
+    "en": "Who sang \"Diamonds\"?"
+   },
+   "a": {
+    "ar": "ريهانا",
+    "en": "Rihanna"
+   },
+   "x": [
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    },
+    {
+     "ar": "سيا",
+     "en": "Sia"
+    },
+    {
+     "ar": "أريانا جراندي",
+     "en": "Ariana Grande"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diamonds (Rihanna song)",
+     "ev": [
+      "Rihanna",
+      "diamonds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-007",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Poker Face»؟",
+    "en": "Who sang \"Poker Face\"?"
+   },
+   "a": {
+    "ar": "ليدي جاجا",
+    "en": "Lady Gaga"
+   },
+   "x": [
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    },
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "ريهانا",
+     "en": "Rihanna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "Lady Gaga",
+      "poker",
+      "face"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-008",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Roar» بصوت مين؟",
+    "en": "Whose hit is \"Roar\"?"
+   },
+   "a": {
+    "ar": "كيتي بيري",
+    "en": "Katy Perry"
+   },
+   "x": [
+    {
+     "ar": "أديل",
+     "en": "Adele"
+    },
+    {
+     "ar": "كارلي راي جيبسن",
+     "en": "Carly Rae Jepsen"
+    },
+    {
+     "ar": "مايلي سايرس",
+     "en": "Miley Cyrus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roar (song)",
+     "ev": [
+      "Katy Perry",
+      "roar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-009",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Shake It Off»؟",
+    "en": "Who sang \"Shake It Off\"?"
+   },
+   "a": {
+    "ar": "تايلور سويفت",
+    "en": "Taylor Swift"
+   },
+   "x": [
+    {
+     "ar": "أريانا جراندي",
+     "en": "Ariana Grande"
+    },
+    {
+     "ar": "بيلي أيليش",
+     "en": "Billie Eilish"
+    },
+    {
+     "ar": "سيلين ديون",
+     "en": "Celine Dion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shake It Off",
+     "ev": [
+      "Taylor Swift",
+      "shake",
+      "off"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-010",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Hips Don't Lie» بصوت مين؟",
+    "en": "Whose hit is \"Hips Don't Lie\"?"
+   },
+   "a": {
+    "ar": "شاكيرا",
+    "en": "Shakira"
+   },
+   "x": [
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    },
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    },
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hips Don't Lie",
+     "ev": [
+      "Shakira",
+      "hips",
+      "don",
+      "lie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-011",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Toxic»؟",
+    "en": "Who sang \"Toxic\"?"
+   },
+   "a": {
+    "ar": "بريتني سبيرز",
+    "en": "Britney Spears"
+   },
+   "x": [
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    },
+    {
+     "ar": "أريانا جراندي",
+     "en": "Ariana Grande"
+    },
+    {
+     "ar": "بيلي أيليش",
+     "en": "Billie Eilish"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Toxic (song)",
+     "ev": [
+      "Britney Spears",
+      "toxic",
+      "sang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-015",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Perfect»؟",
+    "en": "Who sang \"Perfect\"?"
+   },
+   "a": {
+    "ar": "إد شيران",
+    "en": "Ed Sheeran"
+   },
+   "x": [
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    },
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Perfect (Ed Sheeran song)",
+     "ev": [
+      "Ed Sheeran",
+      "perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-016",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Uptown Funk» بصوت مين؟",
+    "en": "Whose hit is \"Uptown Funk\"?"
+   },
+   "a": {
+    "ar": "برونو مارس",
+    "en": "Bruno Mars"
+   },
+   "x": [
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    },
+    {
+     "ar": "إيمينيم",
+     "en": "Eminem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Uptown Funk",
+     "ev": [
+      "Bruno Mars",
+      "uptown",
+      "funk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-017",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Baby»؟",
+    "en": "Who sang \"Baby\"?"
+   },
+   "a": {
+    "ar": "جاستن بيبر",
+    "en": "Justin Bieber"
+   },
+   "x": [
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Baby (Justin Bieber song)",
+     "ev": [
+      "Justin Bieber",
+      "baby"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-018",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Lose Yourself» بصوت مين؟",
+    "en": "Whose hit is \"Lose Yourself\"?"
+   },
+   "a": {
+    "ar": "إيمينيم",
+    "en": "Eminem"
+   },
+   "x": [
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lose Yourself",
+     "ev": [
+      "Eminem",
+      "lose",
+      "yourself"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-019",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «As It Was»؟",
+    "en": "Who sang \"As It Was\"?"
+   },
+   "a": {
+    "ar": "هاري ستايلز",
+    "en": "Harry Styles"
+   },
+   "x": [
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    },
+    {
+     "ar": "مايكل جاكسون",
+     "en": "Michael Jackson"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "As It Was",
+     "ev": [
+      "Harry Styles",
+      "As It Was"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-020",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Dance Monkey» بصوت مين؟",
+    "en": "Whose hit is \"Dance Monkey\"?"
+   },
+   "a": {
+    "ar": "تونز آند آي",
+    "en": "Tones and I"
+   },
+   "x": [
+    {
+     "ar": "ريهانا",
+     "en": "Rihanna"
+    },
+    {
+     "ar": "ويتني هيوستن",
+     "en": "Whitney Houston"
+    },
+    {
+     "ar": "سابرينا كاربنتر",
+     "en": "Sabrina Carpenter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dance Monkey",
+     "ev": [
+      "Tones and I",
+      "dance",
+      "monkey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-022",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Love the Way You Lie» بصوت مين؟",
+    "en": "Whose hit is \"Love the Way You Lie\"?"
+   },
+   "a": {
+    "ar": "إيمينيم",
+    "en": "Eminem"
+   },
+   "x": [
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    },
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Love the Way You Lie",
+     "ev": [
+      "Eminem",
+      "love",
+      "way",
+      "lie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-023",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Set Fire to the Rain»؟",
+    "en": "Who sang \"Set Fire to the Rain\"?"
+   },
+   "a": {
+    "ar": "أديل",
+    "en": "Adele"
+   },
+   "x": [
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    },
+    {
+     "ar": "سيا",
+     "en": "Sia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Set Fire to the Rain",
+     "ev": [
+      "Adele",
+      "set",
+      "fire",
+      "rain"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-024",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Wrecking Ball» بصوت مين؟",
+    "en": "Whose hit is \"Wrecking Ball\"?"
+   },
+   "a": {
+    "ar": "مايلي سايرس",
+    "en": "Miley Cyrus"
+   },
+   "x": [
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "ريهانا",
+     "en": "Rihanna"
+    },
+    {
+     "ar": "ويتني هيوستن",
+     "en": "Whitney Houston"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wrecking Ball (Miley Cyrus song)",
+     "ev": [
+      "Miley Cyrus",
+      "wrecking",
+      "ball"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-025",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Firework»؟",
+    "en": "Who sang \"Firework\"?"
+   },
+   "a": {
+    "ar": "كيتي بيري",
+    "en": "Katy Perry"
+   },
+   "x": [
+    {
+     "ar": "أريانا جراندي",
+     "en": "Ariana Grande"
+    },
+    {
+     "ar": "بيلي أيليش",
+     "en": "Billie Eilish"
+    },
+    {
+     "ar": "سيلين ديون",
+     "en": "Celine Dion"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Firework (song)",
+     "ev": [
+      "Katy Perry",
+      "firework"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-026",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Grenade» بصوت مين؟",
+    "en": "Whose hit is \"Grenade\"?"
+   },
+   "a": {
+    "ar": "برونو مارس",
+    "en": "Bruno Mars"
+   },
+   "x": [
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grenade (song)",
+     "ev": [
+      "Bruno Mars",
+      "grenade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-027",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Just the Way You Are»؟",
+    "en": "Who sang \"Just the Way You Are\"?"
+   },
+   "a": {
+    "ar": "برونو مارس",
+    "en": "Bruno Mars"
+   },
+   "x": [
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    },
+    {
+     "ar": "مايكل جاكسون",
+     "en": "Michael Jackson"
+    },
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Just the Way You Are (Bruno Mars song)",
+     "ev": [
+      "Bruno Mars",
+      "just",
+      "way"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-028",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Starboy» بصوت مين؟",
+    "en": "Whose hit is \"Starboy\"?"
+   },
+   "a": {
+    "ar": "ذا ويكند",
+    "en": "The Weeknd"
+   },
+   "x": [
+    {
+     "ar": "ساي",
+     "en": "Psy"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Starboy (song)",
+     "ev": [
+      "The Weeknd",
+      "starboy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-029",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Save Your Tears»؟",
+    "en": "Who sang \"Save Your Tears\"?"
+   },
+   "a": {
+    "ar": "ذا ويكند",
+    "en": "The Weeknd"
+   },
+   "x": [
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    },
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Save Your Tears",
+     "ev": [
+      "The Weeknd",
+      "save",
+      "tears"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-030",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Hotline Bling» بصوت مين؟",
+    "en": "Whose hit is \"Hotline Bling\"?"
+   },
+   "a": {
+    "ar": "دريك",
+    "en": "Drake"
+   },
+   "x": [
+    {
+     "ar": "جاستن بيبر",
+     "en": "Justin Bieber"
+    },
+    {
+     "ar": "بوب مارلي",
+     "en": "Bob Marley"
+    },
+    {
+     "ar": "ذا ويكند",
+     "en": "The Weeknd"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hotline Bling",
+     "ev": [
+      "Drake",
+      "hotline",
+      "bling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-031",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «God's Plan»؟",
+    "en": "Who sang \"God's Plan\"?"
+   },
+   "a": {
+    "ar": "دريك",
+    "en": "Drake"
+   },
+   "x": [
+    {
+     "ar": "إيمينيم",
+     "en": "Eminem"
+    },
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    },
+    {
+     "ar": "هوزير",
+     "en": "Hozier"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "God's Plan (song)",
+     "ev": [
+      "Drake",
+      "god",
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-032",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Sunflower» بصوت مين؟",
+    "en": "Whose hit is \"Sunflower\"?"
+   },
+   "a": {
+    "ar": "بوست مالون",
+    "en": "Post Malone"
+   },
+   "x": [
+    {
+     "ar": "جاستن بيبر",
+     "en": "Justin Bieber"
+    },
+    {
+     "ar": "بوب مارلي",
+     "en": "Bob Marley"
+    },
+    {
+     "ar": "ذا ويكند",
+     "en": "The Weeknd"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sunflower (Post Malone and Swae Lee song)",
+     "ev": [
+      "Post Malone",
+      "sunflower"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-034",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Bailando» بصوت مين؟",
+    "en": "Whose hit is \"Bailando\"?"
+   },
+   "a": {
+    "ar": "إنريكي إجليسياس",
+    "en": "Enrique Iglesias"
+   },
+   "x": [
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "لويس أرمسترونج",
+     "en": "Louis Armstrong"
+    },
+    {
+     "ar": "إيمينيم",
+     "en": "Eminem"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bailando (Enrique Iglesias song)",
+     "ev": [
+      "Enrique Iglesias",
+      "bailando"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-035",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Livin' la Vida Loca»؟",
+    "en": "Who sang \"Livin' la Vida Loca\"?"
+   },
+   "a": {
+    "ar": "ريكي مارتن",
+    "en": "Ricky Martin"
+   },
+   "x": [
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    },
+    {
+     "ar": "دريك",
+     "en": "Drake"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Livin' la Vida Loca",
+     "ev": [
+      "Ricky Martin",
+      "livin",
+      "vida",
+      "loca"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-036",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Someone You Loved» بصوت مين؟",
+    "en": "Whose hit is \"Someone You Loved\"?"
+   },
+   "a": {
+    "ar": "لويس كابالدي",
+    "en": "Lewis Capaldi"
+   },
+   "x": [
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    },
+    {
+     "ar": "دريك",
+     "en": "Drake"
+    },
+    {
+     "ar": "إلتون جون",
+     "en": "Elton John"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Someone You Loved",
+     "ev": [
+      "Lewis Capaldi",
+      "someone",
+      "loved"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-039",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Take Me to Church»؟",
+    "en": "Who sang \"Take Me to Church\"?"
+   },
+   "a": {
+    "ar": "هوزير",
+    "en": "Hozier"
+   },
+   "x": [
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    },
+    {
+     "ar": "دريك",
+     "en": "Drake"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Take Me to Church",
+     "ev": [
+      "Hozier",
+      "take",
+      "church"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-040",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Chandelier» بصوت مين؟",
+    "en": "Whose hit is \"Chandelier\"?"
+   },
+   "a": {
+    "ar": "سيا",
+    "en": "Sia"
+   },
+   "x": [
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    },
+    {
+     "ar": "بيونسيه",
+     "en": "Beyoncé"
+    },
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chandelier (song)",
+     "ev": [
+      "Sia",
+      "chandelier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-041",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Call Me Maybe»؟",
+    "en": "Who sang \"Call Me Maybe\"?"
+   },
+   "a": {
+    "ar": "كارلي راي جيبسن",
+    "en": "Carly Rae Jepsen"
+   },
+   "x": [
+    {
+     "ar": "أديل",
+     "en": "Adele"
+    },
+    {
+     "ar": "مايلي سايرس",
+     "en": "Miley Cyrus"
+    },
+    {
+     "ar": "تونز آند آي",
+     "en": "Tones and I"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Call Me Maybe",
+     "ev": [
+      "Carly Rae Jepsen",
+      "call",
+      "maybe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-043",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Yellow»؟",
+    "en": "Who sang \"Yellow\"?"
+   },
+   "a": {
+    "ar": "كولدبلاي",
+    "en": "Coldplay"
+   },
+   "x": [
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    },
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "بي تي إس",
+     "en": "BTS"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yellow (Coldplay song)",
+     "ev": [
+      "Coldplay",
+      "yellow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-044",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Sugar» بصوت مين؟",
+    "en": "Whose hit is \"Sugar\"?"
+   },
+   "a": {
+    "ar": "مارون فايف",
+    "en": "Maroon 5"
+   },
+   "x": [
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    },
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sugar (Maroon 5 song)",
+     "ev": [
+      "Maroon 5",
+      "sugar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-045",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Believer»؟",
+    "en": "Who sang \"Believer\"?"
+   },
+   "a": {
+    "ar": "إيماجن دراجونز",
+    "en": "Imagine Dragons"
+   },
+   "x": [
+    {
+     "ar": "إيجلز",
+     "en": "Eagles"
+    },
+    {
+     "ar": "لينكين بارك",
+     "en": "Linkin Park"
+    },
+    {
+     "ar": "مارون فايف",
+     "en": "Maroon 5"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Believer (Imagine Dragons song)",
+     "ev": [
+      "Imagine Dragons",
+      "believer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-046",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «In the End» بصوت مين؟",
+    "en": "Whose hit is \"In the End\"?"
+   },
+   "a": {
+    "ar": "لينكين بارك",
+    "en": "Linkin Park"
+   },
+   "x": [
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "بي تي إس",
+     "en": "BTS"
+    },
+    {
+     "ar": "جنز آند روزز",
+     "en": "Guns N' Roses"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "In the End (Linkin Park song)",
+     "ev": [
+      "Linkin Park",
+      "end",
+      "hits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-047",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Smells Like Teen Spirit»؟",
+    "en": "Who sang \"Smells Like Teen Spirit\"?"
+   },
+   "a": {
+    "ar": "نيرفانا",
+    "en": "Nirvana"
+   },
+   "x": [
+    {
+     "ar": "إيجلز",
+     "en": "Eagles"
+    },
+    {
+     "ar": "لينكين بارك",
+     "en": "Linkin Park"
+    },
+    {
+     "ar": "مارون فايف",
+     "en": "Maroon 5"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Smells Like Teen Spirit",
+     "ev": [
+      "Nirvana",
+      "smells",
+      "like",
+      "teen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-048",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Sweet Child o' Mine» بصوت مين؟",
+    "en": "Whose hit is \"Sweet Child o' Mine\"?"
+   },
+   "a": {
+    "ar": "جنز آند روزز",
+    "en": "Guns N' Roses"
+   },
+   "x": [
+    {
+     "ar": "إيجلز",
+     "en": "Eagles"
+    },
+    {
+     "ar": "لينكين بارك",
+     "en": "Linkin Park"
+    },
+    {
+     "ar": "مارون فايف",
+     "en": "Maroon 5"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sweet Child o' Mine",
+     "ev": [
+      "Guns N' Roses",
+      "sweet",
+      "child",
+      "mine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-049",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «We Will Rock You»؟",
+    "en": "Who sang \"We Will Rock You\"?"
+   },
+   "a": {
+    "ar": "كوين",
+    "en": "Queen"
+   },
+   "x": [
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    },
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "We Will Rock You",
+     "ev": [
+      "Queen",
+      "will",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-052",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Mamma Mia» بصوت مين؟",
+    "en": "Whose hit is \"Mamma Mia\"?"
+   },
+   "a": {
+    "ar": "آبا",
+    "en": "ABBA"
+   },
+   "x": [
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    },
+    {
+     "ar": "كوين",
+     "en": "Queen"
+    },
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mamma Mia (ABBA song)",
+     "ev": [
+      "ABBA",
+      "mamma",
+      "mia",
+      "hit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-053",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «What Makes You Beautiful»؟",
+    "en": "Who sang \"What Makes You Beautiful\"?"
+   },
+   "a": {
+    "ar": "وان دايركشن",
+    "en": "One Direction"
+   },
+   "x": [
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    },
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "What Makes You Beautiful",
+     "ev": [
+      "One Direction",
+      "beautiful"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-054",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «How You Like That» بصوت مين؟",
+    "en": "Whose hit is \"How You Like That\"?"
+   },
+   "a": {
+    "ar": "بلاكبينك",
+    "en": "Blackpink"
+   },
+   "x": [
+    {
+     "ar": "آبا",
+     "en": "ABBA"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    },
+    {
+     "ar": "كوين",
+     "en": "Queen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "How You Like That",
+     "ev": [
+      "Blackpink",
+      "how",
+      "like",
+      "hit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-055",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Good 4 U»؟",
+    "en": "Who sang \"Good 4 U\"?"
+   },
+   "a": {
+    "ar": "أوليفيا رودريجو",
+    "en": "Olivia Rodrigo"
+   },
+   "x": [
+    {
+     "ar": "ويتني هيوستن",
+     "en": "Whitney Houston"
+    },
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    },
+    {
+     "ar": "ليدي جاجا",
+     "en": "Lady Gaga"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Good 4 U",
+     "ev": [
+      "Olivia Rodrigo",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-056",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Espresso» بصوت مين؟",
+    "en": "Whose hit is \"Espresso\"?"
+   },
+   "a": {
+    "ar": "سابرينا كاربنتر",
+    "en": "Sabrina Carpenter"
+   },
+   "x": [
+    {
+     "ar": "ريهانا",
+     "en": "Rihanna"
+    },
+    {
+     "ar": "ويتني هيوستن",
+     "en": "Whitney Houston"
+    },
+    {
+     "ar": "شاكيرا",
+     "en": "Shakira"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Espresso (song)",
+     "ev": [
+      "Sabrina Carpenter",
+      "espresso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-057",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Like a Prayer»؟",
+    "en": "Who sang \"Like a Prayer\"?"
+   },
+   "a": {
+    "ar": "مادونا",
+    "en": "Madonna"
+   },
+   "x": [
+    {
+     "ar": "شاكيرا",
+     "en": "Shakira"
+    },
+    {
+     "ar": "أوليفيا رودريجو",
+     "en": "Olivia Rodrigo"
+    },
+    {
+     "ar": "تايلور سويفت",
+     "en": "Taylor Swift"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Like a Prayer (song)",
+     "ev": [
+      "Madonna",
+      "like",
+      "prayer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-058",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «Thank U, Next» بصوت مين؟",
+    "en": "Whose hit is \"Thank U, Next\"?"
+   },
+   "a": {
+    "ar": "أريانا جراندي",
+    "en": "Ariana Grande"
+   },
+   "x": [
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "دوا ليبا",
+     "en": "Dua Lipa"
+    },
+    {
+     "ar": "سيا",
+     "en": "Sia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thank U, Next (song)",
+     "ev": [
+      "Ariana Grande",
+      "thank",
+      "next"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-059",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «My Way»؟",
+    "en": "Who sang \"My Way\"?"
+   },
+   "a": {
+    "ar": "فرانك سيناترا",
+    "en": "Frank Sinatra"
+   },
+   "x": [
+    {
+     "ar": "ستروماي",
+     "en": "Stromae"
+    },
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "My Way",
+     "ev": [
+      "Frank Sinatra",
+      "way"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-061",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «Rocket Man»؟",
+    "en": "Who sang \"Rocket Man\"?"
+   },
+   "a": {
+    "ar": "إلتون جون",
+    "en": "Elton John"
+   },
+   "x": [
+    {
+     "ar": "فرانك سيناترا",
+     "en": "Frank Sinatra"
+    },
+    {
+     "ar": "فاريل ويليامز",
+     "en": "Pharrell Williams"
+    },
+    {
+     "ar": "إد شيران",
+     "en": "Ed Sheeran"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocket Man (song)",
+     "ev": [
+      "Elton John",
+      "rocket",
+      "man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-062",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "أغنية «I Will Survive» بصوت مين؟",
+    "en": "Whose hit is \"I Will Survive\"?"
+   },
+   "a": {
+    "ar": "جلوريا جاينور",
+    "en": "Gloria Gaynor"
+   },
+   "x": [
+    {
+     "ar": "بريتني سبيرز",
+     "en": "Britney Spears"
+    },
+    {
+     "ar": "مادونا",
+     "en": "Madonna"
+    },
+    {
+     "ar": "ريهانا",
+     "en": "Rihanna"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "I Will Survive",
+     "ev": [
+      "Gloria Gaynor",
+      "will",
+      "survive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-063",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "hit-singer",
+   "q": {
+    "ar": "مين غنى «What a Wonderful World»؟",
+    "en": "Who sang \"What a Wonderful World\"?"
+   },
+   "a": {
+    "ar": "لويس أرمسترونج",
+    "en": "Louis Armstrong"
+   },
+   "x": [
+    {
+     "ar": "إنريكي إجليسياس",
+     "en": "Enrique Iglesias"
+    },
+    {
+     "ar": "بوست مالون",
+     "en": "Post Malone"
+    },
+    {
+     "ar": "برونو مارس",
+     "en": "Bruno Mars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "What a Wonderful World",
+     "ev": [
+      "Louis Armstrong",
+      "wonderful"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-064",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "جاستن بيبر من أنهي بلد؟",
+    "en": "Which country does Justin Bieber come from?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Justin Bieber",
+     "ev": [
+      "Canada",
+      "justin",
+      "bieber"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-065",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "أديل من أنهي بلد؟",
+    "en": "Which country does Adele come from?"
+   },
+   "a": {
+    "ar": "إنجلترا",
+    "en": "England"
+   },
+   "x": [
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    },
+    {
+     "ar": "كندا",
+     "en": "Canada"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adele",
+     "ev": [
+      "England",
+      "adele"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-067",
+   "cat": "w-music",
+   "d": 1,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "بوب مارلي من جامايكا.",
+    "en": "Bob Marley comes from Jamaica."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bob Marley",
+     "ev": [
+      "Jamaica",
+      "bob",
+      "marley"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-069",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "دريك من أنهي بلد؟",
+    "en": "Which country does Drake come from?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "أيرلندا",
+     "en": "Ireland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Drake (musician)",
+     "ev": [
+      "Canada",
+      "drake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-071",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة آبا من إيطاليا.",
+    "en": "ABBA comes from Italy."
+   },
+   "a": false,
+   "note": {
+    "ar": "فرقة آبا من السويد.",
+    "en": "ABBA comes from Sweden."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "ABBA",
+     "ev": [
+      "Sweden",
+      "abba"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-075",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "إديث بياف من فرنسا.",
+    "en": "Édith Piaf comes from France."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Édith Piaf",
+     "ev": [
+      "France",
+      "piaf",
+      "edith"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-076",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "أندريا بوتشيلي من أنهي بلد؟",
+    "en": "Which country does Andrea Bocelli come from?"
+   },
+   "a": {
+    "ar": "إيطاليا",
+    "en": "Italy"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Andrea Bocelli",
+     "ev": [
+      "Italy",
+      "andreabocelli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-078",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "تييستو من أنهي بلد؟",
+    "en": "Which country does Tiësto come from?"
+   },
+   "a": {
+    "ar": "هولندا",
+    "en": "Netherlands"
+   },
+   "x": [
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "بلجيكا",
+     "en": "Belgium"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tiësto",
+     "ev": [
+      "Netherlands",
+      "tiesto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-079",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "آلان ووكر من إيطاليا.",
+    "en": "Alan Walker comes from Italy."
+   },
+   "a": false,
+   "note": {
+    "ar": "آلان ووكر من النرويج.",
+    "en": "Alan Walker comes from Norway."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Alan Walker (music producer)",
+     "ev": [
+      "Norway",
+      "alan",
+      "walker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-080",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "أفيتشي من أنهي بلد؟",
+    "en": "Which country does Avicii come from?"
+   },
+   "a": {
+    "ar": "السويد",
+    "en": "Sweden"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avicii",
+     "ev": [
+      "Sweden",
+      "avicii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-081",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "دادي يانكي من أنهي بلد؟",
+    "en": "Which country does Daddy Yankee come from?"
+   },
+   "a": {
+    "ar": "بورتوريكو",
+    "en": "Puerto Rico"
+   },
+   "x": [
+    {
+     "ar": "كولومبيا",
+     "en": "Colombia"
+    },
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "باربادوس",
+     "en": "Barbados"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Daddy Yankee",
+     "ev": [
+      "Puerto Rico",
+      "daddy",
+      "yankee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-083",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "مالوما من كولومبيا.",
+    "en": "Maluma comes from Colombia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Maluma",
+     "ev": [
+      "Colombia",
+      "maluma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-084",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "ياني من أنهي بلد؟",
+    "en": "Which country does Yanni come from?"
+   },
+   "a": {
+    "ar": "اليونان",
+    "en": "Greece"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yanni",
+     "ev": [
+      "Greece",
+      "yanni"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-085",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "خوليو إجليسياس من أنهي بلد؟",
+    "en": "Which country does Julio Iglesias come from?"
+   },
+   "a": {
+    "ar": "إسبانيا",
+    "en": "Spain"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Julio Iglesias",
+     "ev": [
+      "Spain",
+      "julio",
+      "iglesias"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-086",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "سيا من أنهي بلد؟",
+    "en": "Which country does Sia come from?"
+   },
+   "a": {
+    "ar": "أستراليا",
+    "en": "Australia"
+   },
+   "x": [
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sia",
+     "ev": [
+      "Australia",
+      "sia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-087",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "بيتهوفن من أيسلندا.",
+    "en": "Ludwig van Beethoven comes from Iceland."
+   },
+   "a": false,
+   "note": {
+    "ar": "بيتهوفن من ألمانيا.",
+    "en": "Ludwig van Beethoven comes from Germany."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ludwig van Beethoven",
+     "ev": [
+      "German",
+      "ludwig",
+      "beethoven",
+      "van"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-088",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "موتسارت من أنهي بلد؟",
+    "en": "Which country does Wolfgang Amadeus Mozart come from?"
+   },
+   "a": {
+    "ar": "النمسا",
+    "en": "Austria"
+   },
+   "x": [
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wolfgang Amadeus Mozart",
+     "ev": [
+      "Austria",
+      "wolfgang",
+      "amadeus",
+      "mozart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-089",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "شوبان من أنهي بلد؟",
+    "en": "Which country does Frédéric Chopin come from?"
+   },
+   "a": {
+    "ar": "بولندا",
+    "en": "Poland"
+   },
+   "x": [
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    },
+    {
+     "ar": "النمسا",
+     "en": "Austria"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Frédéric Chopin",
+     "ev": [
+      "Poland",
+      "frederic",
+      "chopin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-090",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "تشايكوفسكي من أنهي بلد؟",
+    "en": "Which country does Pyotr Ilyich Tchaikovsky come from?"
+   },
+   "a": {
+    "ar": "روسيا",
+    "en": "Russia"
+   },
+   "x": [
+    {
+     "ar": "أيسلندا",
+     "en": "Iceland"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pyotr Ilyich Tchaikovsky",
+     "ev": [
+      "Russia",
+      "pyotr",
+      "ilyich",
+      "tchaikovsky"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-091",
+   "cat": "w-music",
+   "d": 2,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "فيفالدي من إيطاليا.",
+    "en": "Antonio Vivaldi comes from Italy."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Antonio Vivaldi",
+     "ev": [
+      "Italy",
+      "vivaldi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-094",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "تايلا (صاحبة Water) من أنهي بلد؟",
+    "en": "Which country does Tyla come from?"
+   },
+   "a": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa"
+   },
+   "x": [
+    {
+     "ar": "جامايكا",
+     "en": "Jamaica"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tyla",
+     "ev": [
+      "South Africa",
+      "tyla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-095",
+   "cat": "w-music",
+   "d": 3,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "كايلي مينوج من نيوزيلندا.",
+    "en": "Kylie Minogue comes from New Zealand."
+   },
+   "a": false,
+   "note": {
+    "ar": "كايلي مينوج من أستراليا.",
+    "en": "Kylie Minogue comes from Australia."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kylie Minogue",
+     "ev": [
+      "Australia",
+      "kylie",
+      "minogue",
+      "news"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-096",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "أفريل لافين من أنهي بلد؟",
+    "en": "Which country does Avril Lavigne come from?"
+   },
+   "a": {
+    "ar": "كندا",
+    "en": "Canada"
+   },
+   "x": [
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    },
+    {
+     "ar": "أمريكا",
+     "en": "United States"
+    },
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Avril Lavigne",
+     "ev": [
+      "Canada",
+      "avril",
+      "lavigne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-097",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة سكوربيونز من أنهي بلد؟",
+    "en": "Which country does Scorpions come from?"
+   },
+   "a": {
+    "ar": "ألمانيا",
+    "en": "Germany"
+   },
+   "x": [
+    {
+     "ar": "فرنسا",
+     "en": "France"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Scorpions (band)",
+     "ev": [
+      "Germany",
+      "scorpions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-098",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "فرقة دافت بانك من أنهي بلد؟",
+    "en": "Which country does Daft Punk come from?"
+   },
+   "a": {
+    "ar": "فرنسا",
+    "en": "France"
+   },
+   "x": [
+    {
+     "ar": "إيطاليا",
+     "en": "Italy"
+    },
+    {
+     "ar": "إسبانيا",
+     "en": "Spain"
+    },
+    {
+     "ar": "ألبانيا",
+     "en": "Albania"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Daft Punk",
+     "ev": [
+      "France",
+      "daft",
+      "punk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-099",
+   "cat": "w-music",
+   "d": 3,
+   "type": "tf",
+   "set": "artist-country",
+   "q": {
+    "ar": "إيد شيران من إنجلترا.",
+    "en": "Ed Sheeran comes from England."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ed Sheeran",
+     "ev": [
+      "England",
+      "sheeran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-100",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "artist-country",
+   "q": {
+    "ar": "هوزير من أنهي بلد؟",
+    "en": "Which country does Hozier come from?"
+   },
+   "a": {
+    "ar": "أيرلندا",
+    "en": "Ireland"
+   },
+   "x": [
+    {
+     "ar": "نيوزيلندا",
+     "en": "New Zealand"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England"
+    },
+    {
+     "ar": "أستراليا",
+     "en": "Australia"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hozier",
+     "ev": [
+      "Ireland",
+      "hozier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-102",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها هاري ستايلز؟",
+    "en": "Which band did Harry Styles come from?"
+   },
+   "a": {
+    "ar": "وان دايركشن",
+    "en": "One Direction"
+   },
+   "x": [
+    {
+     "ar": "ذا بوليس",
+     "en": "The Police"
+    },
+    {
+     "ar": "رولينج ستونز",
+     "en": "The Rolling Stones"
+    },
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Harry Styles",
+     "ev": [
+      "One Direction",
+      "harry",
+      "styles",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-103",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة زين مالك بدأت مع أنهي فرقة؟",
+    "en": "Zayn Malik rose to fame with which band?"
+   },
+   "a": {
+    "ar": "وان دايركشن",
+    "en": "One Direction"
+   },
+   "x": [
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    },
+    {
+     "ar": "نيرفانا",
+     "en": "Nirvana"
+    },
+    {
+     "ar": "نو داوت",
+     "en": "No Doubt"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Zayn (singer)",
+     "ev": [
+      "One Direction",
+      "zayn",
+      "malik"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-105",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة فيكتوريا بيكهام بدأت مع أنهي فرقة؟",
+    "en": "Victoria Beckham rose to fame with which band?"
+   },
+   "a": {
+    "ar": "سبايس جيرلز",
+    "en": "The Spice Girls"
+   },
+   "x": [
+    {
+     "ar": "نو داوت",
+     "en": "No Doubt"
+    },
+    {
+     "ar": "جاكسون فايف",
+     "en": "The Jackson 5"
+    },
+    {
+     "ar": "لينكين بارك",
+     "en": "Linkin Park"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Victoria Beckham",
+     "ev": [
+      "the Spice Girls",
+      "victoria",
+      "beckham",
+      "rose"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-107",
+   "cat": "w-music",
+   "d": 1,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة جونجكوك بدأت مع أنهي فرقة؟",
+    "en": "Jungkook rose to fame with which band?"
+   },
+   "a": {
+    "ar": "بي تي إس",
+    "en": "BTS"
+   },
+   "x": [
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "يو تو",
+     "en": "U2"
+    },
+    {
+     "ar": "ديستنيز تشايلد",
+     "en": "Destiny's Child"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Jungkook",
+     "ev": [
+      "BTS",
+      "jungkook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-108",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها جاستن تيمبرليك؟",
+    "en": "Which band did Justin Timberlake come from?"
+   },
+   "a": {
+    "ar": "إن سينك",
+    "en": "NSYNC"
+   },
+   "x": [
+    {
+     "ar": "جنز آند روزز",
+     "en": "Guns N' Roses"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    },
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Justin Timberlake",
+     "ev": [
+      "NSYNC",
+      "justin",
+      "timberlake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-110",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها آدم ليفين؟",
+    "en": "Which band did Adam Levine come from?"
+   },
+   "a": {
+    "ar": "مارون فايف",
+    "en": "Maroon 5"
+   },
+   "x": [
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    },
+    {
+     "ar": "يو تو",
+     "en": "U2"
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Adam Levine",
+     "ev": [
+      "Maroon 5",
+      "adam",
+      "levine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-111",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة كيرت كوبين بدأت مع أنهي فرقة؟",
+    "en": "Kurt Cobain rose to fame with which band?"
+   },
+   "a": {
+    "ar": "نيرفانا",
+    "en": "Nirvana"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "فيفث هارموني",
+     "en": "Fifth Harmony"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Kurt Cobain",
+     "ev": [
+      "Nirvana",
+      "kurt",
+      "cobain",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-112",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها بونو؟",
+    "en": "Which band did Bono come from?"
+   },
+   "a": {
+    "ar": "يو تو",
+    "en": "U2"
+   },
+   "x": [
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    },
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bono",
+     "ev": [
+      "U2",
+      "bono",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-113",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة ميك جاجر بدأت مع أنهي فرقة؟",
+    "en": "Mick Jagger rose to fame with which band?"
+   },
+   "a": {
+    "ar": "رولينج ستونز",
+    "en": "The Rolling Stones"
+   },
+   "x": [
+    {
+     "ar": "ذا بوليس",
+     "en": "The Police"
+    },
+    {
+     "ar": "ديستنيز تشايلد",
+     "en": "Destiny's Child"
+    },
+    {
+     "ar": "يو تو",
+     "en": "U2"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mick Jagger",
+     "ev": [
+      "the Rolling Stones",
+      "mickjagger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-114",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها بول مكارتني؟",
+    "en": "Which band did Paul McCartney come from?"
+   },
+   "a": {
+    "ar": "البيتلز",
+    "en": "The Beatles"
+   },
+   "x": [
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    },
+    {
+     "ar": "بي تي إس",
+     "en": "BTS"
+    },
+    {
+     "ar": "فيفث هارموني",
+     "en": "Fifth Harmony"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paul McCartney",
+     "ev": [
+      "the Beatles",
+      "paul",
+      "mccartney",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-115",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة تشيستر بنينجتون بدأت مع أنهي فرقة؟",
+    "en": "Chester Bennington rose to fame with which band?"
+   },
+   "a": {
+    "ar": "لينكين بارك",
+    "en": "Linkin Park"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    },
+    {
+     "ar": "بي تي إس",
+     "en": "BTS"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Chester Bennington",
+     "ev": [
+      "Linkin Park",
+      "chester",
+      "bennington",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-116",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها ستينج؟",
+    "en": "Which band did Sting come from?"
+   },
+   "a": {
+    "ar": "ذا بوليس",
+    "en": "The Police"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "جنز آند روزز",
+     "en": "Guns N' Roses"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sting (musician)",
+     "ev": [
+      "the Police",
+      "sting",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-117",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة كاميلا كابيلو بدأت مع أنهي فرقة؟",
+    "en": "Camila Cabello rose to fame with which band?"
+   },
+   "a": {
+    "ar": "فيفث هارموني",
+    "en": "Fifth Harmony"
+   },
+   "x": [
+    {
+     "ar": "جاكسون فايف",
+     "en": "The Jackson 5"
+    },
+    {
+     "ar": "كولدبلاي",
+     "en": "Coldplay"
+    },
+    {
+     "ar": "إن سينك",
+     "en": "NSYNC"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Camila Cabello",
+     "ev": [
+      "Fifth Harmony",
+      "camila",
+      "cabello"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-118",
+   "cat": "w-music",
+   "d": 2,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها دان رينولدز؟",
+    "en": "Which band did Dan Reynolds come from?"
+   },
+   "a": {
+    "ar": "إيماجن دراجونز",
+    "en": "Imagine Dragons"
+   },
+   "x": [
+    {
+     "ar": "جاكسون فايف",
+     "en": "The Jackson 5"
+    },
+    {
+     "ar": "يو تو",
+     "en": "U2"
+    },
+    {
+     "ar": "لينكين بارك",
+     "en": "Linkin Park"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dan Reynolds (musician)",
+     "ev": [
+      "Imagine Dragons",
+      "dan",
+      "reynolds",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-119",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة جوين ستيفاني بدأت مع أنهي فرقة؟",
+    "en": "Gwen Stefani rose to fame with which band?"
+   },
+   "a": {
+    "ar": "نو داوت",
+    "en": "No Doubt"
+   },
+   "x": [
+    {
+     "ar": "فيفث هارموني",
+     "en": "Fifth Harmony"
+    },
+    {
+     "ar": "إن سينك",
+     "en": "NSYNC"
+    },
+    {
+     "ar": "كوين",
+     "en": "Queen"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gwen Stefani",
+     "ev": [
+      "No Doubt",
+      "stefani",
+      "rose",
+      "fame"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-120",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "أنهي فرقة كان فيها أكسل روز؟",
+    "en": "Which band did Axl Rose come from?"
+   },
+   "a": {
+    "ar": "جنز آند روزز",
+    "en": "Guns N' Roses"
+   },
+   "x": [
+    {
+     "ar": "ديستنيز تشايلد",
+     "en": "Destiny's Child"
+    },
+    {
+     "ar": "بلاكبينك",
+     "en": "Blackpink"
+    },
+    {
+     "ar": "إيماجن دراجونز",
+     "en": "Imagine Dragons"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Axl Rose",
+     "ev": [
+      "Guns N' Roses",
+      "axl",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-121",
+   "cat": "w-music",
+   "d": 3,
+   "type": "mc",
+   "set": "singer-band",
+   "q": {
+    "ar": "شهرة ريكي مارتن بدأت مع أنهي فرقة؟",
+    "en": "Ricky Martin rose to fame with which band?"
+   },
+   "a": {
+    "ar": "مينودو",
+    "en": "Menudo"
+   },
+   "x": [
+    {
+     "ar": "البيتلز",
+     "en": "The Beatles"
+    },
+    {
+     "ar": "جنز آند روزز",
+     "en": "Guns N' Roses"
+    },
+    {
+     "ar": "وان دايركشن",
+     "en": "One Direction"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ricky Martin",
+     "ev": [
+      "Menudo",
+      "ricky",
+      "martin",
+      "band"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-122",
+   "cat": "w-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني مايكل جاكسون؟",
+    "en": "Which of these is not a Michael Jackson song?"
+   },
+   "a": {
+    "ar": "Born This Way",
+    "en": "Born This Way"
+   },
+   "x": [
+    {
+     "ar": "Black or White",
+     "en": "Black or White"
+    },
+    {
+     "ar": "Beat It",
+     "en": "Beat It"
+    },
+    {
+     "ar": "Heal the World",
+     "en": "Heal the World"
+    }
+   ],
+   "why": {
+    "ar": "Born This Way من أغاني ليدي جاجا، والباقي من أغاني مايكل جاكسون.",
+    "en": "Born This Way is a Lady Gaga song; each of the others is a Michael Jackson song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Born This Way (song)",
+     "ev": [
+      "Born This Way",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black or White",
+     "ev": [
+      "Black or White",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Beat It",
+     "ev": [
+      "Beat It",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Heal the World",
+     "ev": [
+      "Heal the World",
+      "Michael Jackson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-123",
+   "cat": "w-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني مايكل جاكسون؟",
+    "en": "Which of these is not a Michael Jackson song?"
+   },
+   "a": {
+    "ar": "Permission to Dance",
+    "en": "Permission to Dance"
+   },
+   "x": [
+    {
+     "ar": "Thriller",
+     "en": "Thriller"
+    },
+    {
+     "ar": "Bad",
+     "en": "Bad"
+    },
+    {
+     "ar": "Billie Jean",
+     "en": "Billie Jean"
+    }
+   ],
+   "why": {
+    "ar": "Permission to Dance من أغاني بي تي إس، والباقي من أغاني مايكل جاكسون.",
+    "en": "Permission to Dance is a BTS song; each of the others is a Michael Jackson song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Permission to Dance",
+     "ev": [
+      "Permission to Dance",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thriller (song)",
+     "ev": [
+      "Thriller",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad (Michael Jackson song)",
+     "ev": [
+      "Bad",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Billie Jean",
+     "ev": [
+      "Billie Jean",
+      "Michael Jackson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-124",
+   "cat": "w-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني مايكل جاكسون؟",
+    "en": "Which of these is not a Michael Jackson song?"
+   },
+   "a": {
+    "ar": "Here Comes the Sun",
+    "en": "Here Comes the Sun"
+   },
+   "x": [
+    {
+     "ar": "Thriller",
+     "en": "Thriller"
+    },
+    {
+     "ar": "Beat It",
+     "en": "Beat It"
+    },
+    {
+     "ar": "Heal the World",
+     "en": "Heal the World"
+    }
+   ],
+   "why": {
+    "ar": "Here Comes the Sun من أغاني البيتلز، والباقي من أغاني مايكل جاكسون.",
+    "en": "Here Comes the Sun is a Beatles song; each of the others is a Michael Jackson song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Here Comes the Sun",
+     "ev": [
+      "Here Comes the Sun",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thriller (song)",
+     "ev": [
+      "Thriller",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Beat It",
+     "ev": [
+      "Beat It",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Heal the World",
+     "ev": [
+      "Heal the World",
+      "Michael Jackson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-125",
+   "cat": "w-music",
+   "d": 1,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني مايكل جاكسون؟",
+    "en": "Which of these is not a Michael Jackson song?"
+   },
+   "a": {
+    "ar": "Work",
+    "en": "Work"
+   },
+   "x": [
+    {
+     "ar": "Black or White",
+     "en": "Black or White"
+    },
+    {
+     "ar": "Bad",
+     "en": "Bad"
+    },
+    {
+     "ar": "Billie Jean",
+     "en": "Billie Jean"
+    }
+   ],
+   "why": {
+    "ar": "Work من أغاني ريهانا، والباقي من أغاني مايكل جاكسون.",
+    "en": "Work is a Rihanna song; each of the others is a Michael Jackson song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Work (Rihanna song)",
+     "ev": [
+      "Work",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Black or White",
+     "ev": [
+      "Black or White",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad (Michael Jackson song)",
+     "ev": [
+      "Bad",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Billie Jean",
+     "ev": [
+      "Billie Jean",
+      "Michael Jackson"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-126",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أديل؟",
+    "en": "Which of these is not an Adele song?"
+   },
+   "a": {
+    "ar": "Money, Money, Money",
+    "en": "Money, Money, Money"
+   },
+   "x": [
+    {
+     "ar": "Hello",
+     "en": "Hello"
+    },
+    {
+     "ar": "Set Fire to the Rain",
+     "en": "Set Fire to the Rain"
+    },
+    {
+     "ar": "Rolling in the Deep",
+     "en": "Rolling in the Deep"
+    }
+   ],
+   "why": {
+    "ar": "Money, Money, Money من أغاني آبا، والباقي من أغاني أديل.",
+    "en": "Money, Money, Money is an ABBA song; each of the others is an Adele song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Money, Money, Money",
+     "ev": [
+      "Money, Money, Money",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hello (Adele song)",
+     "ev": [
+      "Hello",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Set Fire to the Rain",
+     "ev": [
+      "Set Fire to the Rain",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolling in the Deep",
+     "ev": [
+      "Rolling in the Deep",
+      "Adele"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-127",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أديل؟",
+    "en": "Which of these is not an Adele song?"
+   },
+   "a": {
+    "ar": "Poker Face",
+    "en": "Poker Face"
+   },
+   "x": [
+    {
+     "ar": "Skyfall",
+     "en": "Skyfall"
+    },
+    {
+     "ar": "Easy on Me",
+     "en": "Easy on Me"
+    },
+    {
+     "ar": "Someone Like You",
+     "en": "Someone Like You"
+    }
+   ],
+   "why": {
+    "ar": "Poker Face من أغاني ليدي جاجا، والباقي من أغاني أديل.",
+    "en": "Poker Face is a Lady Gaga song; each of the others is an Adele song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "Poker Face",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Skyfall (song)",
+     "ev": [
+      "Skyfall",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Easy on Me",
+     "ev": [
+      "Easy on Me",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Someone Like You (Adele song)",
+     "ev": [
+      "Someone Like You",
+      "Adele"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-128",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أديل؟",
+    "en": "Which of these is not an Adele song?"
+   },
+   "a": {
+    "ar": "Umbrella",
+    "en": "Umbrella"
+   },
+   "x": [
+    {
+     "ar": "Rolling in the Deep",
+     "en": "Rolling in the Deep"
+    },
+    {
+     "ar": "Easy on Me",
+     "en": "Easy on Me"
+    },
+    {
+     "ar": "Hello",
+     "en": "Hello"
+    }
+   ],
+   "why": {
+    "ar": "Umbrella من أغاني ريهانا، والباقي من أغاني أديل.",
+    "en": "Umbrella is a Rihanna song; each of the others is an Adele song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Umbrella (song)",
+     "ev": [
+      "Umbrella",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolling in the Deep",
+     "ev": [
+      "Rolling in the Deep",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Easy on Me",
+     "ev": [
+      "Easy on Me",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hello (Adele song)",
+     "ev": [
+      "Hello",
+      "Adele"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-129",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني أديل؟",
+    "en": "Which of these is not an Adele song?"
+   },
+   "a": {
+    "ar": "Castle on the Hill",
+    "en": "Castle on the Hill"
+   },
+   "x": [
+    {
+     "ar": "Skyfall",
+     "en": "Skyfall"
+    },
+    {
+     "ar": "Someone Like You",
+     "en": "Someone Like You"
+    },
+    {
+     "ar": "Set Fire to the Rain",
+     "en": "Set Fire to the Rain"
+    }
+   ],
+   "why": {
+    "ar": "Castle on the Hill من أغاني إد شيران، والباقي من أغاني أديل.",
+    "en": "Castle on the Hill is an Ed Sheeran song; each of the others is an Adele song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Castle on the Hill",
+     "ev": [
+      "Castle on the Hill",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Skyfall (song)",
+     "ev": [
+      "Skyfall",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Someone Like You (Adele song)",
+     "ev": [
+      "Someone Like You",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Set Fire to the Rain",
+     "ev": [
+      "Set Fire to the Rain",
+      "Adele"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-130",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ريهانا؟",
+    "en": "Which of these is not a Rihanna song?"
+   },
+   "a": {
+    "ar": "Shallow",
+    "en": "Shallow"
+   },
+   "x": [
+    {
+     "ar": "Work",
+     "en": "Work"
+    },
+    {
+     "ar": "Only Girl",
+     "en": "Only Girl (In the World)"
+    },
+    {
+     "ar": "Don't Stop the Music",
+     "en": "Don't Stop the Music"
+    }
+   ],
+   "why": {
+    "ar": "Shallow من أغاني ليدي جاجا، والباقي من أغاني ريهانا.",
+    "en": "Shallow is a Lady Gaga song; each of the others is a Rihanna song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Shallow (Lady Gaga and Bradley Cooper song)",
+     "ev": [
+      "Shallow",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Work (Rihanna song)",
+     "ev": [
+      "Work",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Only Girl (In the World)",
+     "ev": [
+      "Only Girl",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Don't Stop the Music (Rihanna song)",
+     "ev": [
+      "Don't Stop the Music",
+      "Rihanna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-131",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ريهانا؟",
+    "en": "Which of these is not a Rihanna song?"
+   },
+   "a": {
+    "ar": "Black or White",
+    "en": "Black or White"
+   },
+   "x": [
+    {
+     "ar": "Diamonds",
+     "en": "Diamonds"
+    },
+    {
+     "ar": "We Found Love",
+     "en": "We Found Love"
+    },
+    {
+     "ar": "Umbrella",
+     "en": "Umbrella"
+    }
+   ],
+   "why": {
+    "ar": "Black or White من أغاني مايكل جاكسون، والباقي من أغاني ريهانا.",
+    "en": "Black or White is a Michael Jackson song; each of the others is a Rihanna song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Black or White",
+     "ev": [
+      "Black or White",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Diamonds (Rihanna song)",
+     "ev": [
+      "Diamonds",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "We Found Love",
+     "ev": [
+      "We Found Love",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Umbrella (song)",
+     "ev": [
+      "Umbrella",
+      "Rihanna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-132",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ريهانا؟",
+    "en": "Which of these is not a Rihanna song?"
+   },
+   "a": {
+    "ar": "Set Fire to the Rain",
+    "en": "Set Fire to the Rain"
+   },
+   "x": [
+    {
+     "ar": "Umbrella",
+     "en": "Umbrella"
+    },
+    {
+     "ar": "Don't Stop the Music",
+     "en": "Don't Stop the Music"
+    },
+    {
+     "ar": "We Found Love",
+     "en": "We Found Love"
+    }
+   ],
+   "why": {
+    "ar": "Set Fire to the Rain من أغاني أديل، والباقي من أغاني ريهانا.",
+    "en": "Set Fire to the Rain is an Adele song; each of the others is a Rihanna song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Set Fire to the Rain",
+     "ev": [
+      "Set Fire to the Rain",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Umbrella (song)",
+     "ev": [
+      "Umbrella",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Don't Stop the Music (Rihanna song)",
+     "ev": [
+      "Don't Stop the Music",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "We Found Love",
+     "ev": [
+      "We Found Love",
+      "Rihanna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-133",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ريهانا؟",
+    "en": "Which of these is not a Rihanna song?"
+   },
+   "a": {
+    "ar": "Bad Romance",
+    "en": "Bad Romance"
+   },
+   "x": [
+    {
+     "ar": "Work",
+     "en": "Work"
+    },
+    {
+     "ar": "Diamonds",
+     "en": "Diamonds"
+    },
+    {
+     "ar": "Only Girl",
+     "en": "Only Girl (In the World)"
+    }
+   ],
+   "why": {
+    "ar": "Bad Romance من أغاني ليدي جاجا، والباقي من أغاني ريهانا.",
+    "en": "Bad Romance is a Lady Gaga song; each of the others is a Rihanna song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bad Romance",
+     "ev": [
+      "Bad Romance",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Work (Rihanna song)",
+     "ev": [
+      "Work",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Diamonds (Rihanna song)",
+     "ev": [
+      "Diamonds",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Only Girl (In the World)",
+     "ev": [
+      "Only Girl",
+      "Rihanna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-134",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني البيتلز؟",
+    "en": "Which of these is not a Beatles song?"
+   },
+   "a": {
+    "ar": "Beat It",
+    "en": "Beat It"
+   },
+   "x": [
+    {
+     "ar": "All You Need Is Love",
+     "en": "All You Need Is Love"
+    },
+    {
+     "ar": "Here Comes the Sun",
+     "en": "Here Comes the Sun"
+    },
+    {
+     "ar": "Let It Be",
+     "en": "Let It Be"
+    }
+   ],
+   "why": {
+    "ar": "Beat It من أغاني مايكل جاكسون، والباقي من أغاني البيتلز.",
+    "en": "Beat It is a Michael Jackson song; each of the others is a Beatles song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Beat It",
+     "ev": [
+      "Beat It",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "All You Need Is Love",
+     "ev": [
+      "All You Need Is Love",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Here Comes the Sun",
+     "ev": [
+      "Here Comes the Sun",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Let It Be (song)",
+     "ev": [
+      "Let It Be",
+      "Beatles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-135",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني البيتلز؟",
+    "en": "Which of these is not a Beatles song?"
+   },
+   "a": {
+    "ar": "Bad",
+    "en": "Bad"
+   },
+   "x": [
+    {
+     "ar": "Yellow Submarine",
+     "en": "Yellow Submarine"
+    },
+    {
+     "ar": "Yesterday",
+     "en": "Yesterday"
+    },
+    {
+     "ar": "Hey Jude",
+     "en": "Hey Jude"
+    }
+   ],
+   "why": {
+    "ar": "Bad من أغاني مايكل جاكسون، والباقي من أغاني البيتلز.",
+    "en": "Bad is a Michael Jackson song; each of the others is a Beatles song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bad (Michael Jackson song)",
+     "ev": [
+      "Bad",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yellow Submarine (song)",
+     "ev": [
+      "Yellow Submarine",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yesterday (song)",
+     "ev": [
+      "Yesterday",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hey Jude",
+     "ev": [
+      "Hey Jude",
+      "Beatles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-136",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني البيتلز؟",
+    "en": "Which of these is not a Beatles song?"
+   },
+   "a": {
+    "ar": "Butter",
+    "en": "Butter"
+   },
+   "x": [
+    {
+     "ar": "Let It Be",
+     "en": "Let It Be"
+    },
+    {
+     "ar": "Hey Jude",
+     "en": "Hey Jude"
+    },
+    {
+     "ar": "All You Need Is Love",
+     "en": "All You Need Is Love"
+    }
+   ],
+   "why": {
+    "ar": "Butter من أغاني بي تي إس، والباقي من أغاني البيتلز.",
+    "en": "Butter is a BTS song; each of the others is a Beatles song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Butter (BTS song)",
+     "ev": [
+      "Butter",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Let It Be (song)",
+     "ev": [
+      "Let It Be",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hey Jude",
+     "ev": [
+      "Hey Jude",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "All You Need Is Love",
+     "ev": [
+      "All You Need Is Love",
+      "Beatles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-137",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني البيتلز؟",
+    "en": "Which of these is not a Beatles song?"
+   },
+   "a": {
+    "ar": "Dancing Queen",
+    "en": "Dancing Queen"
+   },
+   "x": [
+    {
+     "ar": "Here Comes the Sun",
+     "en": "Here Comes the Sun"
+    },
+    {
+     "ar": "Yesterday",
+     "en": "Yesterday"
+    },
+    {
+     "ar": "Yellow Submarine",
+     "en": "Yellow Submarine"
+    }
+   ],
+   "why": {
+    "ar": "Dancing Queen من أغاني آبا، والباقي من أغاني البيتلز.",
+    "en": "Dancing Queen is an ABBA song; each of the others is a Beatles song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dancing Queen",
+     "ev": [
+      "Dancing Queen",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Here Comes the Sun",
+     "ev": [
+      "Here Comes the Sun",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yesterday (song)",
+     "ev": [
+      "Yesterday",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yellow Submarine (song)",
+     "ev": [
+      "Yellow Submarine",
+      "Beatles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-138",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني آبا؟",
+    "en": "Which of these is not an ABBA song?"
+   },
+   "a": {
+    "ar": "Yellow Submarine",
+    "en": "Yellow Submarine"
+   },
+   "x": [
+    {
+     "ar": "Gimme! Gimme! Gimme!",
+     "en": "Gimme! Gimme! Gimme!"
+    },
+    {
+     "ar": "Waterloo",
+     "en": "Waterloo"
+    },
+    {
+     "ar": "Money, Money, Money",
+     "en": "Money, Money, Money"
+    }
+   ],
+   "why": {
+    "ar": "Yellow Submarine من أغاني البيتلز، والباقي من أغاني آبا.",
+    "en": "Yellow Submarine is a Beatles song; each of the others is an ABBA song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yellow Submarine (song)",
+     "ev": [
+      "Yellow Submarine",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+     "ev": [
+      "Gimme! Gimme! Gimme!",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Waterloo (ABBA song)",
+     "ev": [
+      "Waterloo",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Money, Money, Money",
+     "ev": [
+      "Money, Money, Money",
+      "ABBA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-139",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني آبا؟",
+    "en": "Which of these is not an ABBA song?"
+   },
+   "a": {
+    "ar": "Dynamite",
+    "en": "Dynamite"
+   },
+   "x": [
+    {
+     "ar": "Dancing Queen",
+     "en": "Dancing Queen"
+    },
+    {
+     "ar": "Super Trouper",
+     "en": "Super Trouper"
+    },
+    {
+     "ar": "Mamma Mia",
+     "en": "Mamma Mia"
+    }
+   ],
+   "why": {
+    "ar": "Dynamite من أغاني بي تي إس، والباقي من أغاني آبا.",
+    "en": "Dynamite is a BTS song; each of the others is an ABBA song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dynamite (BTS song)",
+     "ev": [
+      "Dynamite",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dancing Queen",
+     "ev": [
+      "Dancing Queen",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Super Trouper (song)",
+     "ev": [
+      "Super Trouper",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mamma Mia (ABBA song)",
+     "ev": [
+      "Mamma Mia",
+      "ABBA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-140",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني آبا؟",
+    "en": "Which of these is not an ABBA song?"
+   },
+   "a": {
+    "ar": "Thriller",
+    "en": "Thriller"
+   },
+   "x": [
+    {
+     "ar": "Waterloo",
+     "en": "Waterloo"
+    },
+    {
+     "ar": "Dancing Queen",
+     "en": "Dancing Queen"
+    },
+    {
+     "ar": "Money, Money, Money",
+     "en": "Money, Money, Money"
+    }
+   ],
+   "why": {
+    "ar": "Thriller من أغاني مايكل جاكسون، والباقي من أغاني آبا.",
+    "en": "Thriller is a Michael Jackson song; each of the others is an ABBA song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thriller (song)",
+     "ev": [
+      "Thriller",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Waterloo (ABBA song)",
+     "ev": [
+      "Waterloo",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dancing Queen",
+     "ev": [
+      "Dancing Queen",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Money, Money, Money",
+     "ev": [
+      "Money, Money, Money",
+      "ABBA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-141",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني آبا؟",
+    "en": "Which of these is not an ABBA song?"
+   },
+   "a": {
+    "ar": "Photograph",
+    "en": "Photograph"
+   },
+   "x": [
+    {
+     "ar": "Mamma Mia",
+     "en": "Mamma Mia"
+    },
+    {
+     "ar": "Gimme! Gimme! Gimme!",
+     "en": "Gimme! Gimme! Gimme!"
+    },
+    {
+     "ar": "Super Trouper",
+     "en": "Super Trouper"
+    }
+   ],
+   "why": {
+    "ar": "Photograph من أغاني إد شيران، والباقي من أغاني آبا.",
+    "en": "Photograph is an Ed Sheeran song; each of the others is an ABBA song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Photograph (Ed Sheeran song)",
+     "ev": [
+      "Photograph",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mamma Mia (ABBA song)",
+     "ev": [
+      "Mamma Mia",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+     "ev": [
+      "Gimme! Gimme! Gimme!",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Super Trouper (song)",
+     "ev": [
+      "Super Trouper",
+      "ABBA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-142",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني إد شيران؟",
+    "en": "Which of these is not an Ed Sheeran song?"
+   },
+   "a": {
+    "ar": "Skyfall",
+    "en": "Skyfall"
+   },
+   "x": [
+    {
+     "ar": "Photograph",
+     "en": "Photograph"
+    },
+    {
+     "ar": "Bad Habits",
+     "en": "Bad Habits"
+    },
+    {
+     "ar": "Thinking Out Loud",
+     "en": "Thinking Out Loud"
+    }
+   ],
+   "why": {
+    "ar": "Skyfall من أغاني أديل، والباقي من أغاني إد شيران.",
+    "en": "Skyfall is an Adele song; each of the others is an Ed Sheeran song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Skyfall (song)",
+     "ev": [
+      "Skyfall",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Photograph (Ed Sheeran song)",
+     "ev": [
+      "Photograph",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad Habits (Ed Sheeran song)",
+     "ev": [
+      "Bad Habits",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thinking Out Loud",
+     "ev": [
+      "Thinking Out Loud",
+      "Ed Sheeran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-143",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني إد شيران؟",
+    "en": "Which of these is not an Ed Sheeran song?"
+   },
+   "a": {
+    "ar": "Only Girl",
+    "en": "Only Girl (In the World)"
+   },
+   "x": [
+    {
+     "ar": "Shape of You",
+     "en": "Shape of You"
+    },
+    {
+     "ar": "Perfect",
+     "en": "Perfect"
+    },
+    {
+     "ar": "Castle on the Hill",
+     "en": "Castle on the Hill"
+    }
+   ],
+   "why": {
+    "ar": "Only Girl من أغاني ريهانا، والباقي من أغاني إد شيران.",
+    "en": "Only Girl (In the World) is a Rihanna song; each of the others is an Ed Sheeran song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Only Girl (In the World)",
+     "ev": [
+      "Only Girl",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shape of You",
+     "ev": [
+      "Shape of You",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Perfect (Ed Sheeran song)",
+     "ev": [
+      "Perfect",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Castle on the Hill",
+     "ev": [
+      "Castle on the Hill",
+      "Ed Sheeran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-144",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني إد شيران؟",
+    "en": "Which of these is not an Ed Sheeran song?"
+   },
+   "a": {
+    "ar": "Just Dance",
+    "en": "Just Dance"
+   },
+   "x": [
+    {
+     "ar": "Thinking Out Loud",
+     "en": "Thinking Out Loud"
+    },
+    {
+     "ar": "Perfect",
+     "en": "Perfect"
+    },
+    {
+     "ar": "Castle on the Hill",
+     "en": "Castle on the Hill"
+    }
+   ],
+   "why": {
+    "ar": "Just Dance من أغاني ليدي جاجا، والباقي من أغاني إد شيران.",
+    "en": "Just Dance is a Lady Gaga song; each of the others is an Ed Sheeran song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Just Dance (song)",
+     "ev": [
+      "Just Dance",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Thinking Out Loud",
+     "ev": [
+      "Thinking Out Loud",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Perfect (Ed Sheeran song)",
+     "ev": [
+      "Perfect",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Castle on the Hill",
+     "ev": [
+      "Castle on the Hill",
+      "Ed Sheeran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-145",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني إد شيران؟",
+    "en": "Which of these is not an Ed Sheeran song?"
+   },
+   "a": {
+    "ar": "Yesterday",
+    "en": "Yesterday"
+   },
+   "x": [
+    {
+     "ar": "Bad Habits",
+     "en": "Bad Habits"
+    },
+    {
+     "ar": "Shape of You",
+     "en": "Shape of You"
+    },
+    {
+     "ar": "Photograph",
+     "en": "Photograph"
+    }
+   ],
+   "why": {
+    "ar": "Yesterday من أغاني البيتلز، والباقي من أغاني إد شيران.",
+    "en": "Yesterday is a Beatles song; each of the others is an Ed Sheeran song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yesterday (song)",
+     "ev": [
+      "Yesterday",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad Habits (Ed Sheeran song)",
+     "ev": [
+      "Bad Habits",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shape of You",
+     "ev": [
+      "Shape of You",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Photograph (Ed Sheeran song)",
+     "ev": [
+      "Photograph",
+      "Ed Sheeran"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-146",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ليدي جاجا؟",
+    "en": "Which of these is not a Lady Gaga song?"
+   },
+   "a": {
+    "ar": "Perfect",
+    "en": "Perfect"
+   },
+   "x": [
+    {
+     "ar": "Just Dance",
+     "en": "Just Dance"
+    },
+    {
+     "ar": "Born This Way",
+     "en": "Born This Way"
+    },
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face"
+    }
+   ],
+   "why": {
+    "ar": "Perfect من أغاني إد شيران، والباقي من أغاني ليدي جاجا.",
+    "en": "Perfect is an Ed Sheeran song; each of the others is a Lady Gaga song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Perfect (Ed Sheeran song)",
+     "ev": [
+      "Perfect",
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Just Dance (song)",
+     "ev": [
+      "Just Dance",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Born This Way (song)",
+     "ev": [
+      "Born This Way",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "Poker Face",
+      "Lady Gaga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-147",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ليدي جاجا؟",
+    "en": "Which of these is not a Lady Gaga song?"
+   },
+   "a": {
+    "ar": "Hello",
+    "en": "Hello"
+   },
+   "x": [
+    {
+     "ar": "Paparazzi",
+     "en": "Paparazzi"
+    },
+    {
+     "ar": "Bad Romance",
+     "en": "Bad Romance"
+    },
+    {
+     "ar": "Shallow",
+     "en": "Shallow"
+    }
+   ],
+   "why": {
+    "ar": "Hello من أغاني أديل، والباقي من أغاني ليدي جاجا.",
+    "en": "Hello is an Adele song; each of the others is a Lady Gaga song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hello (Adele song)",
+     "ev": [
+      "Hello",
+      "Adele"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paparazzi (Lady Gaga song)",
+     "ev": [
+      "Paparazzi",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad Romance",
+     "ev": [
+      "Bad Romance",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shallow (Lady Gaga and Bradley Cooper song)",
+     "ev": [
+      "Shallow",
+      "Lady Gaga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-148",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ليدي جاجا؟",
+    "en": "Which of these is not a Lady Gaga song?"
+   },
+   "a": {
+    "ar": "Boy with Luv",
+    "en": "Boy with Luv"
+   },
+   "x": [
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face"
+    },
+    {
+     "ar": "Born This Way",
+     "en": "Born This Way"
+    },
+    {
+     "ar": "Paparazzi",
+     "en": "Paparazzi"
+    }
+   ],
+   "why": {
+    "ar": "Boy with Luv من أغاني بي تي إس، والباقي من أغاني ليدي جاجا.",
+    "en": "Boy with Luv is a BTS song; each of the others is a Lady Gaga song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Boy with Luv",
+     "ev": [
+      "Boy with Luv",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "Poker Face",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Born This Way (song)",
+     "ev": [
+      "Born This Way",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Paparazzi (Lady Gaga song)",
+     "ev": [
+      "Paparazzi",
+      "Lady Gaga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-149",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني ليدي جاجا؟",
+    "en": "Which of these is not a Lady Gaga song?"
+   },
+   "a": {
+    "ar": "All You Need Is Love",
+    "en": "All You Need Is Love"
+   },
+   "x": [
+    {
+     "ar": "Shallow",
+     "en": "Shallow"
+    },
+    {
+     "ar": "Just Dance",
+     "en": "Just Dance"
+    },
+    {
+     "ar": "Bad Romance",
+     "en": "Bad Romance"
+    }
+   ],
+   "why": {
+    "ar": "All You Need Is Love من أغاني البيتلز، والباقي من أغاني ليدي جاجا.",
+    "en": "All You Need Is Love is a Beatles song; each of the others is a Lady Gaga song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "All You Need Is Love",
+     "ev": [
+      "All You Need Is Love",
+      "Beatles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shallow (Lady Gaga and Bradley Cooper song)",
+     "ev": [
+      "Shallow",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Just Dance (song)",
+     "ev": [
+      "Just Dance",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad Romance",
+     "ev": [
+      "Bad Romance",
+      "Lady Gaga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-150",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني بي تي إس؟",
+    "en": "Which of these is not a BTS song?"
+   },
+   "a": {
+    "ar": "Paparazzi",
+    "en": "Paparazzi"
+   },
+   "x": [
+    {
+     "ar": "Boy with Luv",
+     "en": "Boy with Luv"
+    },
+    {
+     "ar": "Butter",
+     "en": "Butter"
+    },
+    {
+     "ar": "Dynamite",
+     "en": "Dynamite"
+    }
+   ],
+   "why": {
+    "ar": "Paparazzi من أغاني ليدي جاجا، والباقي من أغاني بي تي إس.",
+    "en": "Paparazzi is a Lady Gaga song; each of the others is a BTS song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Paparazzi (Lady Gaga song)",
+     "ev": [
+      "Paparazzi",
+      "Lady Gaga"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boy with Luv",
+     "ev": [
+      "Boy with Luv",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Butter (BTS song)",
+     "ev": [
+      "Butter",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dynamite (BTS song)",
+     "ev": [
+      "Dynamite",
+      "BTS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-151",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني بي تي إس؟",
+    "en": "Which of these is not a BTS song?"
+   },
+   "a": {
+    "ar": "Diamonds",
+    "en": "Diamonds"
+   },
+   "x": [
+    {
+     "ar": "Permission to Dance",
+     "en": "Permission to Dance"
+    },
+    {
+     "ar": "Fake Love",
+     "en": "Fake Love"
+    },
+    {
+     "ar": "Mic Drop",
+     "en": "Mic Drop"
+    }
+   ],
+   "why": {
+    "ar": "Diamonds من أغاني ريهانا، والباقي من أغاني بي تي إس.",
+    "en": "Diamonds is a Rihanna song; each of the others is a BTS song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diamonds (Rihanna song)",
+     "ev": [
+      "Diamonds",
+      "Rihanna"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Permission to Dance",
+     "ev": [
+      "Permission to Dance",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fake Love (BTS song)",
+     "ev": [
+      "Fake Love",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mic Drop (song)",
+     "ev": [
+      "Mic Drop",
+      "BTS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-152",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني بي تي إس؟",
+    "en": "Which of these is not a BTS song?"
+   },
+   "a": {
+    "ar": "Mamma Mia",
+    "en": "Mamma Mia"
+   },
+   "x": [
+    {
+     "ar": "Mic Drop",
+     "en": "Mic Drop"
+    },
+    {
+     "ar": "Dynamite",
+     "en": "Dynamite"
+    },
+    {
+     "ar": "Permission to Dance",
+     "en": "Permission to Dance"
+    }
+   ],
+   "why": {
+    "ar": "Mamma Mia من أغاني آبا، والباقي من أغاني بي تي إس.",
+    "en": "Mamma Mia is an ABBA song; each of the others is a BTS song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mamma Mia (ABBA song)",
+     "ev": [
+      "Mamma Mia",
+      "ABBA"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Mic Drop (song)",
+     "ev": [
+      "Mic Drop",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Dynamite (BTS song)",
+     "ev": [
+      "Dynamite",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Permission to Dance",
+     "ev": [
+      "Permission to Dance",
+      "BTS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-153",
+   "cat": "w-music",
+   "d": 2,
+   "type": "odd",
+   "set": "odd-song",
+   "q": {
+    "ar": "مين فيهم مش من أغاني بي تي إس؟",
+    "en": "Which of these is not a BTS song?"
+   },
+   "a": {
+    "ar": "Billie Jean",
+    "en": "Billie Jean"
+   },
+   "x": [
+    {
+     "ar": "Butter",
+     "en": "Butter"
+    },
+    {
+     "ar": "Fake Love",
+     "en": "Fake Love"
+    },
+    {
+     "ar": "Boy with Luv",
+     "en": "Boy with Luv"
+    }
+   ],
+   "why": {
+    "ar": "Billie Jean من أغاني مايكل جاكسون، والباقي من أغاني بي تي إس.",
+    "en": "Billie Jean is a Michael Jackson song; each of the others is a BTS song."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Billie Jean",
+     "ev": [
+      "Billie Jean",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Butter (BTS song)",
+     "ev": [
+      "Butter",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Fake Love (BTS song)",
+     "ev": [
+      "Fake Love",
+      "BTS"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Boy with Luv",
+     "ev": [
+      "Boy with Luv",
+      "BTS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-154",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Stayin' Alive",
+     "en": "Stayin' Alive",
+     "v": "1977"
+    },
+    {
+     "ar": "The Final Countdown",
+     "en": "The Final Countdown",
+     "v": "1986"
+    },
+    {
+     "ar": "Umbrella (ريهانا)",
+     "en": "Umbrella (Rihanna)",
+     "v": "2007"
+    },
+    {
+     "ar": "Despacito",
+     "en": "Despacito",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Stayin' Alive",
+     "ev": [
+      "1977",
+      "staying",
+      "alive"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "The Final Countdown (song)",
+     "ev": [
+      "1986",
+      "final",
+      "countdown",
+      "song"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Umbrella (song)",
+     "ev": [
+      "2007",
+      "umbrella",
+      "rihanna",
+      "songs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Despacito",
+     "ev": [
+      "2017",
+      "despacio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-155",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Hey Jude",
+     "en": "Hey Jude",
+     "v": "1968"
+    },
+    {
+     "ar": "Smells Like Teen Spirit",
+     "en": "Smells Like Teen Spirit",
+     "v": "1991"
+    },
+    {
+     "ar": "My Heart Will Go On",
+     "en": "My Heart Will Go On",
+     "v": "1997"
+    },
+    {
+     "ar": "Flowers (مايلي سايرس)",
+     "en": "Flowers (Miley Cyrus)",
+     "v": "2023"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hey Jude",
+     "ev": [
+      "1968",
+      "hey",
+      "jude"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Smells Like Teen Spirit",
+     "ev": [
+      "1991",
+      "smells",
+      "like",
+      "teen"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "My Heart Will Go On",
+     "ev": [
+      "1997",
+      "heart",
+      "will"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Flowers (Miley Cyrus song)",
+     "ev": [
+      "2023",
+      "flowers",
+      "miley",
+      "cyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-156",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Bohemian Rhapsody",
+     "en": "Bohemian Rhapsody",
+     "v": "1975"
+    },
+    {
+     "ar": "Baby One More Time",
+     "en": "...Baby One More Time",
+     "v": "1998"
+    },
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face",
+     "v": "2008"
+    },
+    {
+     "ar": "Gangnam Style",
+     "en": "Gangnam Style",
+     "v": "2012"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bohemian Rhapsody",
+     "ev": [
+      "1975",
+      "bohemian",
+      "rhapsody",
+      "songs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "...Baby One More Time (song)",
+     "ev": [
+      "1998",
+      "baby",
+      "time",
+      "songwriter"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "2008",
+      "poker",
+      "face",
+      "lady"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Gangnam Style",
+     "ev": [
+      "2012",
+      "gangnam",
+      "style"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-157",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Dancing Queen",
+     "en": "Dancing Queen",
+     "v": "1976"
+    },
+    {
+     "ar": "I Will Always Love You (ويتني هيوستن)",
+     "en": "I Will Always Love You (Houston)",
+     "v": "1992"
+    },
+    {
+     "ar": "Waka Waka",
+     "en": "Waka Waka",
+     "v": "2010"
+    },
+    {
+     "ar": "Hello (أديل)",
+     "en": "Hello (Adele)",
+     "v": "2015"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dancing Queen",
+     "ev": [
+      "1976",
+      "dancing",
+      "queen",
+      "songs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "I Will Always Love You",
+     "ev": [
+      "1992",
+      "will",
+      "always",
+      "love"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Waka Waka (This Time for Africa)",
+     "ev": [
+      "2010",
+      "waka",
+      "time",
+      "africa"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hello (Adele song)",
+     "ev": [
+      "2015",
+      "hello",
+      "adele",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-158",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California",
+     "v": "1977"
+    },
+    {
+     "ar": "Macarena",
+     "en": "Macarena",
+     "v": "1993"
+    },
+    {
+     "ar": "Barbie Girl",
+     "en": "Barbie Girl",
+     "v": "1997"
+    },
+    {
+     "ar": "Bad Guy (بيلي أيليش)",
+     "en": "Bad Guy (Billie Eilish)",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hotel California",
+     "ev": [
+      "1977",
+      "hotel",
+      "california"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Macarena (song)",
+     "ev": [
+      "1993",
+      "macarena",
+      "song"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Barbie Girl",
+     "ev": [
+      "1997",
+      "barbie",
+      "girl"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bad Guy (Billie Eilish song)",
+     "ev": [
+      "2019",
+      "bad",
+      "guy",
+      "billie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-159",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "La Bamba (ريتشي فالنس)",
+     "en": "La Bamba (Ritchie Valens)",
+     "v": "1958"
+    },
+    {
+     "ar": "Billie Jean (مايكل جاكسون)",
+     "en": "Billie Jean (Michael Jackson)",
+     "v": "1983"
+    },
+    {
+     "ar": "Uptown Funk",
+     "en": "Uptown Funk",
+     "v": "2014"
+    },
+    {
+     "ar": "Blinding Lights",
+     "en": "Blinding Lights",
+     "v": "2019"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "La Bamba (song)",
+     "ev": [
+      "1958",
+      "bamba",
+      "ritchie",
+      "valens"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Billie Jean",
+     "ev": [
+      "1983",
+      "billie",
+      "jean",
+      "michael"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Uptown Funk",
+     "ev": [
+      "2014",
+      "uptown",
+      "funk"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Blinding Lights",
+     "ev": [
+      "2019",
+      "blinding",
+      "lights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-160",
+   "cat": "w-music",
+   "d": 3,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Take On Me",
+     "en": "Take On Me",
+     "v": "1985"
+    },
+    {
+     "ar": "Lose Yourself",
+     "en": "Lose Yourself",
+     "v": "2002"
+    },
+    {
+     "ar": "Hung Up",
+     "en": "Hung Up",
+     "v": "2005"
+    },
+    {
+     "ar": "Shape of You",
+     "en": "Shape of You",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Take On Me",
+     "ev": [
+      "1985",
+      "take"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Lose Yourself",
+     "ev": [
+      "2002",
+      "lose",
+      "yourself",
+      "putting"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Hung Up",
+     "ev": [
+      "2005",
+      "hung"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Shape of You",
+     "ev": [
+      "2017",
+      "shape"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-161",
+   "cat": "w-music",
+   "d": 2,
+   "type": "order",
+   "set": "song-order",
+   "q": {
+    "ar": "رتب الأغاني دي من الأقدم للأحدث.",
+    "en": "Put these songs in order, oldest first."
+   },
+   "items": [
+    {
+     "ar": "Imagine (جون لينون)",
+     "en": "Imagine (John Lennon)",
+     "v": "1971"
+    },
+    {
+     "ar": "Like a Virgin",
+     "en": "Like a Virgin",
+     "v": "1984"
+    },
+    {
+     "ar": "Crazy in Love",
+     "en": "Crazy in Love",
+     "v": "2003"
+    },
+    {
+     "ar": "Rolling in the Deep",
+     "en": "Rolling in the Deep",
+     "v": "2010"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Imagine (song)",
+     "ev": [
+      "1971",
+      "imagine",
+      "john",
+      "lennon"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Like a Virgin (song)",
+     "ev": [
+      "1984",
+      "like",
+      "virgin",
+      "put"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Crazy in Love",
+     "ev": [
+      "2003",
+      "crazy",
+      "love",
+      "songs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Rolling in the Deep",
+     "ev": [
+      "2010",
+      "rolling",
+      "deep"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-162",
+   "cat": "w-music",
+   "d": 1,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية Gangnam Style نزلت سنة كام؟",
+    "en": "In which year was Gangnam Style released?"
+   },
+   "a": 2012,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Gangnam Style",
+     "ev": [
+      "2012",
+      "gangnam",
+      "style",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-163",
+   "cat": "w-music",
+   "d": 1,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية My Heart Will Go On نزلت سنة كام؟",
+    "en": "In which year was My Heart Will Go On released?"
+   },
+   "a": 1997,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "My Heart Will Go On",
+     "ev": [
+      "1997",
+      "heart",
+      "will"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-164",
+   "cat": "w-music",
+   "d": 1,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية Bohemian Rhapsody نزلت سنة كام؟",
+    "en": "In which year was Bohemian Rhapsody released?"
+   },
+   "a": 1975,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bohemian Rhapsody",
+     "ev": [
+      "1975",
+      "bohemian",
+      "rhapsody",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-165",
+   "cat": "w-music",
+   "d": 1,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية Waka Waka نزلت سنة كام؟",
+    "en": "In which year was Waka Waka released?"
+   },
+   "a": 2010,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Waka Waka (This Time for Africa)",
+     "ev": [
+      "2010",
+      "waka",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-166",
+   "cat": "w-music",
+   "d": 2,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية Hotel California نزلت سنة كام؟",
+    "en": "In which year was Hotel California released?"
+   },
+   "a": 1977,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hotel California",
+     "ev": [
+      "1977",
+      "hotel",
+      "california",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-167",
+   "cat": "w-music",
+   "d": 2,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية Baby One More Time نزلت سنة كام؟",
+    "en": "In which year was ...Baby One More Time released?"
+   },
+   "a": 1998,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "...Baby One More Time (song)",
+     "ev": [
+      "1998",
+      "baby",
+      "time",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-168",
+   "cat": "w-music",
+   "d": 3,
+   "type": "num",
+   "set": "song-order-num",
+   "q": {
+    "ar": "أغنية The Final Countdown نزلت سنة كام؟",
+    "en": "In which year was The Final Countdown released?"
+   },
+   "a": 1986,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "The Final Countdown (song)",
+     "ev": [
+      "1986",
+      "final",
+      "countdown",
+      "released"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-170",
+   "cat": "w-music",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "💎💎🌌",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Diamonds",
+    "en": "Diamonds"
+   },
+   "x": [
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face"
+    },
+    {
+     "ar": "Espresso",
+     "en": "Espresso"
+    },
+    {
+     "ar": "Dance Monkey",
+     "en": "Dance Monkey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Diamonds (Rihanna song)",
+     "ev": [
+      "Diamonds",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-171",
+   "cat": "w-music",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🌸💐💅",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Flowers",
+    "en": "Flowers"
+   },
+   "x": [
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    },
+    {
+     "ar": "Hello",
+     "en": "Hello"
+    },
+    {
+     "ar": "Thriller",
+     "en": "Thriller"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Flowers (Miley Cyrus song)",
+     "ev": [
+      "Flowers",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-172",
+   "cat": "w-music",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🎆👩",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Firework",
+    "en": "Firework"
+   },
+   "x": [
+    {
+     "ar": "Here Comes the Sun",
+     "en": "Here Comes the Sun"
+    },
+    {
+     "ar": "Thriller",
+     "en": "Thriller"
+    },
+    {
+     "ar": "Flowers",
+     "en": "Flowers"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Firework (song)",
+     "ev": [
+      "Firework",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-173",
+   "cat": "w-music",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🐒💃",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Dance Monkey",
+    "en": "Dance Monkey"
+   },
+   "x": [
+    {
+     "ar": "Diamonds",
+     "en": "Diamonds"
+    },
+    {
+     "ar": "Espresso",
+     "en": "Espresso"
+    },
+    {
+     "ar": "Umbrella",
+     "en": "Umbrella"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dance Monkey",
+     "ev": [
+      "Dance Monkey",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-174",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏨🌴🇺🇸",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Hotel California",
+    "en": "Hotel California"
+   },
+   "x": [
+    {
+     "ar": "Dynamite",
+     "en": "Dynamite"
+    },
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face"
+    },
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hotel California",
+     "ev": [
+      "Hotel California",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-175",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧟‍♂️🕺🌕",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Thriller",
+    "en": "Thriller"
+   },
+   "x": [
+    {
+     "ar": "Dance Monkey",
+     "en": "Dance Monkey"
+    },
+    {
+     "ar": "Wrecking Ball",
+     "en": "Wrecking Ball"
+    },
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Thriller (song)",
+     "ev": [
+      "Thriller",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-176",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "👋☎️🌊",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Hello",
+    "en": "Hello"
+   },
+   "x": [
+    {
+     "ar": "Blinding Lights",
+     "en": "Blinding Lights"
+    },
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    },
+    {
+     "ar": "Set Fire to the Rain",
+     "en": "Set Fire to the Rain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Hello (Adele song)",
+     "ev": [
+      "Hello",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-177",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🃏😐",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Poker Face",
+    "en": "Poker Face"
+   },
+   "x": [
+    {
+     "ar": "Sunflower",
+     "en": "Sunflower"
+    },
+    {
+     "ar": "Blinding Lights",
+     "en": "Blinding Lights"
+    },
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Poker Face (Lady Gaga song)",
+     "ev": [
+      "Poker Face",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-178",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🟡🚢🌊",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Yellow Submarine",
+    "en": "Yellow Submarine"
+   },
+   "x": [
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    },
+    {
+     "ar": "Umbrella",
+     "en": "Umbrella"
+    },
+    {
+     "ar": "Wrecking Ball",
+     "en": "Wrecking Ball"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Yellow Submarine (song)",
+     "ev": [
+      "Yellow Submarine",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-180",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🦁📢",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Roar",
+    "en": "Roar"
+   },
+   "x": [
+    {
+     "ar": "Firework",
+     "en": "Firework"
+    },
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    },
+    {
+     "ar": "Espresso",
+     "en": "Espresso"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roar (song)",
+     "ev": [
+      "Roar",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-181",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🏗️⚫💥🧱",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Wrecking Ball",
+    "en": "Wrecking Ball"
+   },
+   "x": [
+    {
+     "ar": "Dynamite",
+     "en": "Dynamite"
+    },
+    {
+     "ar": "Yellow Submarine",
+     "en": "Yellow Submarine"
+    },
+    {
+     "ar": "Set Fire to the Rain",
+     "en": "Set Fire to the Rain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Wrecking Ball (Miley Cyrus song)",
+     "ev": [
+      "Wrecking Ball",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-182",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚀👨",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Rocket Man",
+    "en": "Rocket Man"
+   },
+   "x": [
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    },
+    {
+     "ar": "Here Comes the Sun",
+     "en": "Here Comes the Sun"
+    },
+    {
+     "ar": "Firework",
+     "en": "Firework"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Rocket Man (song)",
+     "ev": [
+      "Rocket Man",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-183",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🌻✨",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Sunflower",
+    "en": "Sunflower"
+   },
+   "x": [
+    {
+     "ar": "Wrecking Ball",
+     "en": "Wrecking Ball"
+    },
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    },
+    {
+     "ar": "Umbrella",
+     "en": "Umbrella"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sunflower (Post Malone and Swae Lee song)",
+     "ev": [
+      "Sunflower",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-184",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "💡😵",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Blinding Lights",
+    "en": "Blinding Lights"
+   },
+   "x": [
+    {
+     "ar": "Hotel California",
+     "en": "Hotel California"
+    },
+    {
+     "ar": "Firework",
+     "en": "Firework"
+    },
+    {
+     "ar": "Sunflower",
+     "en": "Sunflower"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blinding Lights",
+     "ev": [
+      "Blinding Lights",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-186",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🧨💥🕺",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Dynamite",
+    "en": "Dynamite"
+   },
+   "x": [
+    {
+     "ar": "Rocket Man",
+     "en": "Rocket Man"
+    },
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    },
+    {
+     "ar": "Firework",
+     "en": "Firework"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dynamite (BTS song)",
+     "ev": [
+      "Dynamite",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-187",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "☀️👉",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Here Comes the Sun",
+    "en": "Here Comes the Sun"
+   },
+   "x": [
+    {
+     "ar": "Firework",
+     "en": "Firework"
+    },
+    {
+     "ar": "Roar",
+     "en": "Roar"
+    },
+    {
+     "ar": "Blinding Lights",
+     "en": "Blinding Lights"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Here Comes the Sun",
+     "ev": [
+      "Here Comes the Sun",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-music-5-188",
+   "cat": "w-music",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "☕🥱🎤",
+   "q": {
+    "ar": "أغنية إيه دي؟",
+    "en": "Which song is this?"
+   },
+   "a": {
+    "ar": "Espresso",
+    "en": "Espresso"
+   },
+   "x": [
+    {
+     "ar": "Flowers",
+     "en": "Flowers"
+    },
+    {
+     "ar": "Poker Face",
+     "en": "Poker Face"
+    },
+    {
+     "ar": "Dynamite",
+     "en": "Dynamite"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Espresso (song)",
+     "ev": [
+      "Espresso",
+      "song"
+     ]
+    }
+   ]
+  }
+ ]
+}

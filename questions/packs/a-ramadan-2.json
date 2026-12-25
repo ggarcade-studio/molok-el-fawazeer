@@ -1,0 +1,1500 @@
+{
+ "pack": "a-ramadan-2",
+ "questions": [
+  {
+   "id": "a-ramadan-2-001",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "احتفال شم النسيم أصله عيد الربيع عند المصريين القدماء، واسمه كان مرتبط بفصل إيه؟",
+    "en": "Sham el-Nessim's name is linked to which ancient Egyptian season?"
+   },
+   "a": {
+    "ar": "شمو (فصل الحصاد)",
+    "en": "Shemu, the harvest season"
+   },
+   "x": [
+    {
+     "ar": "أخت (فصل الفيضان)",
+     "en": "Akhet, the flood season"
+    },
+    {
+     "ar": "برت (فصل الزرع)",
+     "en": "Peret, the growing season"
+    },
+    {
+     "ar": "شتا طيبة",
+     "en": "The Theban winter"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham Ennessim",
+     "ev": [
+      "shemu",
+      "harvest season"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-002",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "مصر بتحتفل بعيد الأم يوم 21 مارس.",
+    "en": "Egypt celebrates Mother's Day on 21 March."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عيد الأم",
+     "ev": [
+      "21 مارس",
+      "عيد",
+      "الام",
+      "يوم"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-003",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الصحفي اللي دعا لفكرة عيد الأم في مصر؟",
+    "en": "Which journalist campaigned for a Mother's Day in Egypt?"
+   },
+   "a": {
+    "ar": "مصطفى أمين",
+    "en": "Mustafa Amin"
+   },
+   "x": [
+    {
+     "ar": "محمد حسنين هيكل",
+     "en": "Mohamed Hassanein Heikal"
+    },
+    {
+     "ar": "أنيس منصور",
+     "en": "Anis Mansour"
+    },
+    {
+     "ar": "إحسان عبد القدوس",
+     "en": "Ihsan Abdel Quddous"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مصطفى أمين",
+     "ev": [
+      "Mustafa Amin",
+      "الامين",
+      "مصر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-004",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الفانوس زمان كان بينور من جواه بـ___.",
+    "en": "The old Ramadan lantern was lit from inside by ___."
+   },
+   "a": {
+    "ar": "شمعة",
+    "en": "A candle"
+   },
+   "x": [
+    {
+     "ar": "لمبة جاز كبيرة",
+     "en": "A large oil lamp"
+    },
+    {
+     "ar": "فحم",
+     "en": "Charcoal"
+    },
+    {
+     "ar": "فسفور",
+     "en": "Phosphorus"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fanous",
+     "ev": [
+      "candle",
+      "traditional"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-005",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أغنية «وحوي يا وحوي» المشهورة بتاعة مين؟",
+    "en": "Who is famous for the Ramadan song \"Wahawi ya wahawi\"?"
+   },
+   "a": {
+    "ar": "أحمد عبد القادر",
+    "en": "Ahmed Abdel Qader"
+   },
+   "x": [
+    {
+     "ar": "كارم محمود",
+     "en": "Karem Mahmoud"
+    },
+    {
+     "ar": "شفيق جلال",
+     "en": "Shafik Galal"
+    },
+    {
+     "ar": "سيد مكاوي",
+     "en": "Sayed Mekawy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "وحوي يا وحوي",
+     "ev": [
+      "أحمد عبد القادر",
+      "أغنية"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-006",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين الشاعر اللي كتب كلمات «المسحراتي» اللي غناها سيد مكاوي في الإذاعة؟",
+    "en": "Sayed Mekawy's radio mesaharaty was famous; which poet wrote its words?"
+   },
+   "a": {
+    "ar": "فؤاد حداد",
+    "en": "Fouad Haddad"
+   },
+   "x": [
+    {
+     "ar": "صلاح جاهين",
+     "en": "Salah Jahin"
+    },
+    {
+     "ar": "بيرم التونسي",
+     "en": "Bayram al-Tunisi"
+    },
+    {
+     "ar": "أحمد فؤاد نجم",
+     "en": "Ahmed Fouad Negm"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فؤاد حداد",
+     "ev": [
+      "فؤاد حداد",
+      "المسحراتي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-007",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "بطل كارتون «بكار» ولد من النوبة.",
+    "en": "The hero of the cartoon \"Bakkar\" is a boy from Nubia."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بكار (مسلسل)",
+     "ev": [
+      "النوبة",
+      "بكار",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-008",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«بوجي وطمطم» كانوا إيه؟",
+    "en": "What were \"Bogy and Tamtam\"?"
+   },
+   "a": {
+    "ar": "عرايس في مسلسل رمضان",
+    "en": "Puppets in a Ramadan series"
+   },
+   "x": [
+    {
+     "ar": "رسوم متحركة يابانية مدبلجة",
+     "en": "A dubbed Japanese cartoon"
+    },
+    {
+     "ar": "مقدمين برنامج مسابقات",
+     "en": "Quiz-show hosts"
+    },
+    {
+     "ar": "فرقة مزيكا للأطفال",
+     "en": "A children's band"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بوجي وطمطم (مسلسل)",
+     "ev": [
+      "عرائس",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-009",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "عروسة المولد التقليدية معمولة من ___.",
+    "en": "The traditional Mawlid doll is made of ___."
+   },
+   "a": {
+    "ar": "السكر",
+    "en": "Sugar"
+   },
+   "x": [
+    {
+     "ar": "العجين المخبوز",
+     "en": "Baked dough"
+    },
+    {
+     "ar": "الشمع",
+     "en": "Wax"
+    },
+    {
+     "ar": "الجبس",
+     "en": "Plaster"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "عروسة المولد",
+     "ev": [
+      "السكر",
+      "عروسه",
+      "المولد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-010",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "من الحكايات عن أصل الكنافة إنها اتعملت مخصوص لمين عشان تصبّره في الصيام؟",
+    "en": "One origin story says kunafa was first made to keep whom full while fasting?"
+   },
+   "a": {
+    "ar": "معاوية بن أبي سفيان",
+    "en": "Muawiya ibn Abi Sufyan"
+   },
+   "x": [
+    {
+     "ar": "هارون الرشيد",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "المعز لدين الله",
+     "en": "Al-Muizz"
+    },
+    {
+     "ar": "أحمد بن طولون",
+     "en": "Ahmad ibn Tulun"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "كنافة",
+     "ev": [
+      "معاوية بن أبي سفيان",
+      "الكنافه",
+      "الصيام"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-012",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "من أكلات شم النسيم الترمس والبصل الأخضر.",
+    "en": "Green onions and lupin beans are part of the Sham el-Nessim table."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham Ennessim",
+     "ev": [
+      "green onions",
+      "lupin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-013",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "كلمة «سحور» جاية من «السَّحَر»، وهو الوقت قبل الفجر.",
+    "en": "The word suhoor comes from \"sahar\", the time just before dawn."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Suhur",
+     "ev": [
+      "dawn",
+      "time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-015",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "عيد النيروز القبطي معروف بأكل البلح الأحمر.",
+    "en": "The Coptic feast of Nayrouz is associated with red dates."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nayrouz",
+     "ev": [
+      "red dates",
+      "Thout"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-016",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "التقويم الهجري سنته أقصر من الميلادية بحوالي كام يوم؟",
+    "en": "About how many days shorter is the Hijri year than the Gregorian year?"
+   },
+   "a": 11,
+   "unit": {
+    "ar": "يوم",
+    "en": "days"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Islamic calendar",
+     "ev": [
+      "11",
+      "hijri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-017",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي أكلة من دول مش من سفرة شم النسيم؟",
+    "en": "Which of these is not on the Sham el-Nessim table?"
+   },
+   "a": {
+    "ar": "الكنافة",
+    "en": "Kunafa"
+   },
+   "x": [
+    {
+     "ar": "الفسيخ",
+     "en": "Fesikh"
+    },
+    {
+     "ar": "الرنجة",
+     "en": "Smoked herring"
+    },
+    {
+     "ar": "البيض الملون",
+     "en": "Coloured eggs"
+    }
+   ],
+   "why": {
+    "ar": "الكنافة مرتبطة برمضان.",
+    "en": "Kunafa belongs to Ramadan."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sham Ennessim",
+     "ev": [
+      "fesikh",
+      "eggs"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Kunafa",
+     "ev": [
+      "Ramadan",
+      "Kunafa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-018",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "من تهاني رمضان المشهورة: «رمضان ___».",
+    "en": "A popular Ramadan greeting is \"Ramadan ___\"."
+   },
+   "a": {
+    "ar": "كريم",
+    "en": "Kareem"
+   },
+   "x": [
+    {
+     "ar": "سعيد",
+     "en": "Saeed"
+    },
+    {
+     "ar": "مبروك",
+     "en": "Mabrouk"
+    },
+    {
+     "ar": "جميل",
+     "en": "Gameel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan",
+     "ev": [
+      "Kareem",
+      "ramadan",
+      "greetings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-020",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "فوازير «الخاطبة» و«عروستي» اشتهرت بيها أنهي نجمة؟",
+    "en": "Which star is known for the \"Al-Khatba\" and \"Aroosty\" Ramadan riddle shows?"
+   },
+   "a": {
+    "ar": "نيللي",
+    "en": "Nelly"
+   },
+   "x": [
+    {
+     "ar": "شيريهان",
+     "en": "Sherihan"
+    },
+    {
+     "ar": "سعاد حسني",
+     "en": "Souad Hosny"
+    },
+    {
+     "ar": "صفاء أبو السعود",
+     "en": "Safaa Abu al-Saud"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "نيللي",
+     "ev": [
+      "نيللي",
+      "فوازير",
+      "الخاطبه",
+      "عروستي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-021",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مسلسل «ليالي الحلمية» اللي الناس كانت بتستناه في رمضان، مين مؤلفه؟",
+    "en": "Who wrote \"Layali El Helmeya\", the classic Ramadan saga?"
+   },
+   "a": {
+    "ar": "أسامة أنور عكاشة",
+    "en": "Osama Anwar Okasha"
+   },
+   "x": [
+    {
+     "ar": "وحيد حامد",
+     "en": "Wahid Hamed"
+    },
+    {
+     "ar": "محفوظ عبد الرحمن",
+     "en": "Mahfouz Abdel Rahman"
+    },
+    {
+     "ar": "صالح مرسي",
+     "en": "Saleh Morsi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "ليالي الحلمية",
+     "ev": [
+      "أسامة أنور عكاشة",
+      "ليالي",
+      "الحلميه"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-022",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة «tamarind» بالإنجليزي جاية من عبارة عربية. إيه هي؟",
+    "en": "The English word \"tamarind\" comes from an Arabic phrase meaning what?"
+   },
+   "a": {
+    "ar": "تمر هندي",
+    "en": "Indian date"
+   },
+   "x": [
+    {
+     "ar": "ثمر الهدى",
+     "en": "Fruit of guidance"
+    },
+    {
+     "ar": "تمر العيد",
+     "en": "Date of Eid"
+    },
+    {
+     "ar": "التين الهندي",
+     "en": "Indian fig"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tamarind",
+     "ev": [
+      "Indian date",
+      "tamr hindi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-023",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "الكركديه المصري بيتعمل من أنهي جزء في النبات؟",
+    "en": "Which part of the plant is Egyptian karkade made from?"
+   },
+   "a": {
+    "ar": "كأس الزهرة",
+    "en": "The flower calyx"
+   },
+   "x": [
+    {
+     "ar": "الجذور",
+     "en": "The roots"
+    },
+    {
+     "ar": "اللحا",
+     "en": "The bark"
+    },
+    {
+     "ar": "ورق الشجر",
+     "en": "The leaves"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Roselle (plant)",
+     "ev": [
+      "The flower calyx",
+      "calyces",
+      "infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-024",
+   "cat": "a-ramadan",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أشهر حكايات مدفع رمضان في القاهرة بتقول إنه بدأ صدفة أيام أنهي سلطان مملوكي؟",
+    "en": "The best-known Cairo tale says the Ramadan cannon began by accident under which Mamluk sultan?"
+   },
+   "a": {
+    "ar": "خشقدم",
+    "en": "Khushqadam"
+   },
+   "x": [
+    {
+     "ar": "قايتباي",
+     "en": "Qaitbay"
+    },
+    {
+     "ar": "برقوق",
+     "en": "Barquq"
+    },
+    {
+     "ar": "الغوري",
+     "en": "Al-Ghuri"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "مدفع الإفطار",
+     "ev": [
+      "خشقدم",
+      "رمضان"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-025",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "الفلوس اللي الأطفال بيستنوها من الكبار في العيد اسمها ___.",
+    "en": "The Eid money children wait for is called ___."
+   },
+   "a": {
+    "ar": "العيدية",
+    "en": "Eidiya"
+   },
+   "x": [
+    {
+     "ar": "النقطة",
+     "en": "Noqta"
+    },
+    {
+     "ar": "الحلاوة",
+     "en": "Halawa"
+    },
+    {
+     "ar": "الفطرة",
+     "en": "Fitra"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eidi (gift)",
+     "ev": [
+      "Eidiya",
+      "children"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-026",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي غنى تتر كارتون «بكار»؟",
+    "en": "Who sang the theme of the cartoon \"Bakkar\"?"
+   },
+   "a": {
+    "ar": "محمد منير",
+    "en": "Mohamed Mounir"
+   },
+   "x": [
+    {
+     "ar": "علي الحجار",
+     "en": "Ali El Haggar"
+    },
+    {
+     "ar": "مدحت صالح",
+     "en": "Medhat Saleh"
+    },
+    {
+     "ar": "محمد الحلو",
+     "en": "Mohamed El Helw"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بكار (مسلسل)",
+     "ev": [
+      "محمد منير",
+      "كارتون",
+      "بكار"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-027",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في «لن أعيش في جلباب أبي»، مين اللي عمل دور عبد الغفور البرعي؟",
+    "en": "In \"I Won't Live in My Father's Robe\", who played Abdel Ghafour el-Borai?"
+   },
+   "a": {
+    "ar": "نور الشريف",
+    "en": "Nour El-Sherif"
+   },
+   "x": [
+    {
+     "ar": "يحيى الفخراني",
+     "en": "Yehia El-Fakharany"
+    },
+    {
+     "ar": "صلاح السعدني",
+     "en": "Salah El-Saadany"
+    },
+    {
+     "ar": "حسين فهمي",
+     "en": "Hussein Fahmy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "لن أعيش في جلباب أبي (مسلسل)",
+     "ev": [
+      "نور الشريف",
+      "اعيش",
+      "جلباب",
+      "ابي"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-028",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "«عمو فؤاد» اللي الأطفال كانوا بيستنوه في رمضان، مين كان بيعمله؟",
+    "en": "Who played \"Amm Fouad\", the children's Ramadan favourite?"
+   },
+   "a": {
+    "ar": "فؤاد المهندس",
+    "en": "Fouad el-Mohandes"
+   },
+   "x": [
+    {
+     "ar": "عبد المنعم مدبولي",
+     "en": "Abdel Moneim Madbouly"
+    },
+    {
+     "ar": "محمد عوض",
+     "en": "Mohamed Awad"
+    },
+    {
+     "ar": "أمين الهنيدي",
+     "en": "Amin el-Henedy"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فؤاد المهندس",
+     "ev": [
+      "المهندس",
+      "عمو فؤاد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-029",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شخصية «زكية زكريا» في الكاميرا الخفية كان بيعملها مين؟",
+    "en": "Who played Zakeya Zakareya in the hidden-camera shows?"
+   },
+   "a": {
+    "ar": "إبراهيم نصر",
+    "en": "Ibrahim Nasr"
+   },
+   "x": [
+    {
+     "ar": "محمد هنيدي",
+     "en": "Mohamed Henedy"
+    },
+    {
+     "ar": "إسماعيل يسري",
+     "en": "Ismail Yousri"
+    },
+    {
+     "ar": "فيصل خورشيد",
+     "en": "Faisal Khorshid"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "إبراهيم نصر",
+     "ev": [
+      "إبراهيم نصر",
+      "زكية زكريا"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-030",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "أقباط مصر بيجدلوا سعف النخل في أحد الشعانين.",
+    "en": "Egypt's Copts plait palm fronds on Palm Sunday."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "أحد الشعانين",
+     "ev": [
+      "السعف",
+      "أحد الشعانين"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-031",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "عيد الأضحى المصريين بيسموه «العيد الكبير».",
+    "en": "Egyptians call Eid al-Adha \"the Big Feast\"."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eid al-Adha",
+     "ev": [
+      "Big",
+      "Eid al-Adha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-032",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "التقويم القبطي فيه 13 شهر.",
+    "en": "The Coptic calendar has 13 months."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Coptic calendar",
+     "ev": [
+      "13 months",
+      "coptic",
+      "calendar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-034",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أنهي شهر قبطي مشهور بسهرات التسبيح الطويلة قبل عيد الميلاد؟",
+    "en": "Which Coptic month is known for long night praises before Christmas?"
+   },
+   "a": {
+    "ar": "كيهك",
+    "en": "Kiahk"
+   },
+   "x": [
+    {
+     "ar": "توت",
+     "en": "Thout"
+    },
+    {
+     "ar": "طوبة",
+     "en": "Tobi"
+    },
+    {
+     "ar": "برمهات",
+     "en": "Paremhat"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Koiak",
+     "ev": [
+      "Kiahk",
+      "praise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-035",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "emoji",
+   "q": {
+    "ar": "أنهي مسلسل رمضاني هو ده؟",
+    "en": "Which Ramadan series is this?"
+   },
+   "emoji": "💰👶💰",
+   "a": {
+    "ar": "المال والبنون",
+    "en": "Money and Children"
+   },
+   "x": [
+    {
+     "ar": "الشهد والدموع",
+     "en": "Honey and Tears"
+    },
+    {
+     "ar": "أرابيسك",
+     "en": "Arabesque"
+    },
+    {
+     "ar": "الليل وآخره",
+     "en": "The Night and Its End"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "المال والبنون",
+     "ev": [
+      "المال والبنون",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-036",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "emoji",
+   "q": {
+    "ar": "أنهي مسلسل؟",
+    "en": "Which series is this?"
+   },
+   "emoji": "🍯😢",
+   "a": {
+    "ar": "الشهد والدموع",
+    "en": "Honey and Tears"
+   },
+   "x": [
+    {
+     "ar": "المال والبنون",
+     "en": "Money and Children"
+    },
+    {
+     "ar": "ليالي الحلمية",
+     "en": "Nights of Helmeya"
+    },
+    {
+     "ar": "الوتد",
+     "en": "The Tent Peg"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الشهد والدموع",
+     "ev": [
+      "الشهد والدموع",
+      "مسلسل"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-037",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "مين لحن «الليلة الكبيرة»، أوبريت المولد الشهير بالعرايس؟",
+    "en": "Who composed \"El Leila El Kebira\", the famous puppet operetta about a moulid?"
+   },
+   "a": {
+    "ar": "سيد مكاوي",
+    "en": "Sayed Mekawy"
+   },
+   "x": [
+    {
+     "ar": "محمد الموجي",
+     "en": "Mohamed El-Mougi"
+    },
+    {
+     "ar": "كمال الطويل",
+     "en": "Kamal El-Taweel"
+    },
+    {
+     "ar": "بليغ حمدي",
+     "en": "Baligh Hamdi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الليلة الكبيرة",
+     "ev": [
+      "سيد مكاوي",
+      "الليله",
+      "الكبيره",
+      "اوبريت"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-038",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أوبريت «الليلة الكبيرة» بتاع المولد، مين اللي كتب كلماته؟",
+    "en": "Who wrote the words of the moulid puppet operetta \"El Leila El Kebira\"?"
+   },
+   "a": {
+    "ar": "صلاح جاهين",
+    "en": "Salah Jahin"
+   },
+   "x": [
+    {
+     "ar": "بيرم التونسي",
+     "en": "Bayram al-Tunisi"
+    },
+    {
+     "ar": "فؤاد حداد",
+     "en": "Fouad Haddad"
+    },
+    {
+     "ar": "عبد الرحمن الأبنودي",
+     "en": "Abdel Rahman el-Abnudi"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "الليلة الكبيرة",
+     "ev": [
+      "صلاح جاهين",
+      "اوبريت",
+      "الليله",
+      "الكبيره"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-039",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين المخرج اللي اسمه ارتبط بفوازير رمضان الاستعراضية؟",
+    "en": "Which director is famous for the big Ramadan riddle spectaculars?"
+   },
+   "a": {
+    "ar": "فهمي عبد الحميد",
+    "en": "Fahmy Abdel Hamid"
+   },
+   "x": [
+    {
+     "ar": "نور الدمرداش",
+     "en": "Nour El-Demerdash"
+    },
+    {
+     "ar": "إسماعيل عبد الحافظ",
+     "en": "Ismail Abdel Hafez"
+    },
+    {
+     "ar": "محمد فاضل",
+     "en": "Mohamed Fadel"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "فهمي عبد الحميد",
+     "ev": [
+      "فهمي عبد الحميد",
+      "فوازير"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-040",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مسلسل «بوابة الحلواني» كان بيحكي عن فترة حفر إيه؟",
+    "en": "The series \"Bawabet el-Halawany\" is set around the digging of what?"
+   },
+   "a": {
+    "ar": "قناة السويس",
+    "en": "The Suez Canal"
+   },
+   "x": [
+    {
+     "ar": "ترعة المحمودية",
+     "en": "The Mahmoudiya Canal"
+    },
+    {
+     "ar": "مترو الأنفاق",
+     "en": "The metro"
+    },
+    {
+     "ar": "السد العالي",
+     "en": "The High Dam"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "بوابة الحلواني",
+     "ev": [
+      "قناة السويس",
+      "بوابه",
+      "الحلواني",
+      "حفر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-042",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "عيد الأضحى بييجي في شهر ___ الهجري.",
+    "en": "Eid al-Adha falls in the Hijri month of ___."
+   },
+   "a": {
+    "ar": "ذو الحجة",
+    "en": "Dhul Hijjah"
+   },
+   "x": [
+    {
+     "ar": "شوال",
+     "en": "Shawwal"
+    },
+    {
+     "ar": "محرم",
+     "en": "Muharram"
+    },
+    {
+     "ar": "رجب",
+     "en": "Rajab"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Eid al-Adha",
+     "ev": [
+      "Dhul Hijjah",
+      "eid",
+      "adha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-043",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "حلاوة السوداني والسكر في علبة المولد اسمها ___.",
+    "en": "The peanut-and-sugar candy in the Mawlid box is called ___."
+   },
+   "a": {
+    "ar": "الفولية",
+    "en": "Fouleya"
+   },
+   "x": [
+    {
+     "ar": "السمسمية",
+     "en": "Semsemeya"
+    },
+    {
+     "ar": "الملبن",
+     "en": "Malban"
+    },
+    {
+     "ar": "الحمصية",
+     "en": "Hommoseya"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "ar",
+     "title": "حلاوة المولد",
+     "ev": [
+      "الفولية",
+      "فول سوداني"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-044",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الملبن المصري من عيلة الحلقوم التركي.",
+    "en": "Egyptian malban is a form of Turkish delight."
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Turkish delight",
+     "ev": [
+      "Turkish delight",
+      "malban"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-045",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "في أنهي مدينة بيتعمل أكبر مولد في مصر، مولد السيد البدوي؟",
+    "en": "Which city hosts the big moulid of al-Sayyid al-Badawi?"
+   },
+   "a": {
+    "ar": "طنطا",
+    "en": "Tanta"
+   },
+   "x": [
+    {
+     "ar": "دسوق",
+     "en": "Desouk"
+    },
+    {
+     "ar": "المنصورة",
+     "en": "Mansoura"
+    },
+    {
+     "ar": "قنا",
+     "en": "Qena"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ahmad al-Badawi",
+     "ev": [
+      "Tanta",
+      "mawlid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-046",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "الرنجة سمكة بتتصاد من النيل.",
+    "en": "Smoked \"renga\" herring is a fish caught in the Nile."
+   },
+   "a": false,
+   "note": {
+    "ar": "الرنجة سمكة بحرية، من بحار الشمال.",
+    "en": "Herring is a sea fish from northern waters."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Herring",
+     "ev": [
+      "North Atlantic",
+      "herring",
+      "fishing",
+      "sea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-047",
+   "cat": "a-ramadan",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "كلمة «رمضان» أصلها في العربي مرتبط بشدة ___.",
+    "en": "The Arabic root of \"Ramadan\" is linked to scorching ___."
+   },
+   "a": {
+    "ar": "الحر",
+    "en": "Heat"
+   },
+   "x": [
+    {
+     "ar": "البرد",
+     "en": "Cold"
+    },
+    {
+     "ar": "الرياح",
+     "en": "Wind"
+    },
+    {
+     "ar": "المطر",
+     "en": "Rain"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Ramadan",
+     "ev": [
+      "scorching heat",
+      "arabic",
+      "ramadan",
+      "root"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-ramadan-2-048",
+   "cat": "a-ramadan",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "يوم الوقفة الحجاج بيبقوا واقفين على جبل ___.",
+    "en": "On the day before Eid al-Adha, pilgrims stand on Mount ___."
+   },
+   "a": {
+    "ar": "عرفات",
+    "en": "Arafat"
+   },
+   "x": [
+    {
+     "ar": "أحد",
+     "en": "Uhud"
+    },
+    {
+     "ar": "الطور",
+     "en": "Sinai"
+    },
+    {
+     "ar": "النور",
+     "en": "Al-Nour"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Day of Arafah",
+     "ev": [
+      "Arafat",
+      "pilgrims"
+     ]
+    }
+   ]
+  }
+ ]
+}

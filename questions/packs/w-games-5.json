@@ -1,0 +1,2120 @@
+{
+ "pack": "w-games-5",
+ "questions": [
+  {
+   "id": "w-games-5-001",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "شركة نينتندو قبل ألعاب الفيديو كانت بتعمل إيه؟",
+    "en": "What did Nintendo make before video games?"
+   },
+   "a": {
+    "ar": "كروت لعب",
+    "en": "Playing cards"
+   },
+   "x": [
+    {
+     "ar": "ساعات",
+     "en": "Watches"
+    },
+    {
+     "ar": "مكن خياطة",
+     "en": "Sewing machines"
+    },
+    {
+     "ar": "آلات موسيقية",
+     "en": "Musical instruments"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo",
+     "ev": [
+      "playing cards",
+      "hanafuda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-002",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شخصية ماريو اتسمت على اسم مين؟",
+    "en": "Who was the character Mario named after?"
+   },
+   "a": {
+    "ar": "صاحب المخزن اللي الشركة مأجراه",
+    "en": "The landlord of the company's warehouse"
+   },
+   "x": [
+    {
+     "ar": "مخترع اللعبة",
+     "en": "The game's creator"
+    },
+    {
+     "ar": "لاعب كورة إيطالي",
+     "en": "An Italian footballer"
+    },
+    {
+     "ar": "طباخ البيتزا في الشركة",
+     "en": "The company's pizza cook"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Mario",
+     "ev": [
+      "Mario Segale",
+      "landlord"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-003",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Pac-Man شكل بطلها جه من إيه حسب مخترعها؟",
+    "en": "According to its creator, what inspired the shape of Pac-Man?"
+   },
+   "a": {
+    "ar": "بيتزا ناقصة حتة",
+    "en": "A pizza with a slice missing"
+   },
+   "x": [
+    {
+     "ar": "ساعة حائط",
+     "en": "A wall clock"
+    },
+    {
+     "ar": "كورة مفسية",
+     "en": "A flat ball"
+    },
+    {
+     "ar": "هلال رمضان",
+     "en": "A crescent moon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pac-Man",
+     "ev": [
+      "pizza",
+      "slice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-004",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "مين اللي اخترع لعبة Tetris؟",
+    "en": "Who created Tetris?"
+   },
+   "a": {
+    "ar": "مبرمج سوفيتي",
+    "en": "A Soviet programmer"
+   },
+   "x": [
+    {
+     "ar": "مدرس ياباني",
+     "en": "A Japanese teacher"
+    },
+    {
+     "ar": "طالب أمريكي",
+     "en": "An American student"
+    },
+    {
+     "ar": "مهندس سويدي",
+     "en": "A Swedish engineer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tetris",
+     "ev": [
+      "Alexey Pajitnov",
+      "Soviet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-005",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول PlayStation بدأ كمشروع تعاون بين Sony وشركة إيه؟",
+    "en": "The first PlayStation began as a joint project between Sony and which company?"
+   },
+   "a": {
+    "ar": "Nintendo",
+    "en": "Nintendo"
+   },
+   "x": [
+    {
+     "ar": "Sega",
+     "en": "Sega"
+    },
+    {
+     "ar": "Atari",
+     "en": "Atari"
+    },
+    {
+     "ar": "Microsoft",
+     "en": "Microsoft"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "PlayStation (console)",
+     "ev": [
+      "Nintendo",
+      "CD-ROM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-006",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Minecraft كان اسمها إيه في الأول؟",
+    "en": "What was Minecraft first called?"
+   },
+   "a": {
+    "ar": "Cave Game",
+    "en": "Cave Game"
+   },
+   "x": [
+    {
+     "ar": "Block World",
+     "en": "Block World"
+    },
+    {
+     "ar": "Dig House",
+     "en": "Dig House"
+    },
+    {
+     "ar": "Cube Land",
+     "en": "Cube Land"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Minecraft",
+     "ev": [
+      "Cave Game",
+      "minecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-007",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة Bluetooth جاية من لقب مين؟",
+    "en": "Whose nickname gave Bluetooth its name?"
+   },
+   "a": {
+    "ar": "ملك من الفايكنج",
+    "en": "A Viking king"
+   },
+   "x": [
+    {
+     "ar": "قرصان إنجليزي",
+     "en": "An English pirate"
+    },
+    {
+     "ar": "مهندس فنلندي",
+     "en": "A Finnish engineer"
+    },
+    {
+     "ar": "بطل رواية خيال علمي",
+     "en": "A science-fiction hero"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Bluetooth",
+     "ev": [
+      "Harald",
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-008",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول فيديو اترفع على YouTube كان متصور فين؟",
+    "en": "Where was the first YouTube video filmed?"
+   },
+   "a": {
+    "ar": "في جنينة حيوانات",
+    "en": "At a zoo"
+   },
+   "x": [
+    {
+     "ar": "في مطعم",
+     "en": "In a restaurant"
+    },
+    {
+     "ar": "في جامعة",
+     "en": "At a university"
+    },
+    {
+     "ar": "على البحر",
+     "en": "At the beach"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Me at the zoo",
+     "ev": [
+      "zoo",
+      "elephants"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-009",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أول كاميرا ويب مشهورة في العالم كانت بتراقب إيه؟",
+    "en": "What did the first famous webcam watch?"
+   },
+   "a": {
+    "ar": "ماكينة قهوة",
+    "en": "A coffee pot"
+   },
+   "x": [
+    {
+     "ar": "حوض سمك",
+     "en": "A fish tank"
+    },
+    {
+     "ar": "باب جراج",
+     "en": "A garage door"
+    },
+    {
+     "ar": "إشارة مرور",
+     "en": "A traffic light"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Trojan Room coffee pot",
+     "ev": [
+      "coffee",
+      "webcam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-010",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "شركة Nokia بدأت في القرن التسعتاشر بإيه؟",
+    "en": "What did Nokia start out as in the 19th century?"
+   },
+   "a": {
+    "ar": "مصنع ورق ولب خشب",
+    "en": "A pulp mill"
+   },
+   "x": [
+    {
+     "ar": "ورشة ساعات",
+     "en": "A watch workshop"
+    },
+    {
+     "ar": "مصنع شوكولاتة",
+     "en": "A chocolate factory"
+    },
+    {
+     "ar": "شركة مراكب",
+     "en": "A boat company"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nokia",
+     "ev": [
+      "A pulp mill",
+      "nokia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-011",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "نغمة Nokia الشهيرة متاخدة من مقطوعة لآلة إيه؟",
+    "en": "The famous Nokia tune comes from a piece for which instrument?"
+   },
+   "a": {
+    "ar": "الجيتار",
+    "en": "Guitar"
+   },
+   "x": [
+    {
+     "ar": "الكمان",
+     "en": "Violin"
+    },
+    {
+     "ar": "البيانو",
+     "en": "Piano"
+    },
+    {
+     "ar": "الفلوت",
+     "en": "Flute"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nokia tune",
+     "ev": [
+      "guitar",
+      "Francisco Tárrega"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-012",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لعبة Donkey Kong كان اسم ماريو فيها إيه في الأول؟",
+    "en": "What was Mario first called in Donkey Kong?"
+   },
+   "a": {
+    "ar": "Jumpman",
+    "en": "Jumpman"
+   },
+   "x": [
+    {
+     "ar": "Runner",
+     "en": "Runner"
+    },
+    {
+     "ar": "Mr. Red",
+     "en": "Mr. Red"
+    },
+    {
+     "ar": "Climber",
+     "en": "Climber"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Donkey Kong (1981 video game)",
+     "ev": [
+      "Jumpman",
+      "Mario"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-013",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "لارا كروفت بطلة Tomb Raider كان هيبقى اسمها إيه؟",
+    "en": "What was Lara Croft almost called?"
+   },
+   "a": {
+    "ar": "Laura Cruz",
+    "en": "Laura Cruz"
+   },
+   "x": [
+    {
+     "ar": "Linda Cross",
+     "en": "Linda Cross"
+    },
+    {
+     "ar": "Lisa Craft",
+     "en": "Lisa Craft"
+    },
+    {
+     "ar": "Lena Crow",
+     "en": "Lena Crow"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Lara Croft",
+     "ev": [
+      "Laura Cruz",
+      "lara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-014",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "أول كمبيوتر bug اتسجل كان عبارة عن إيه فعلا؟",
+    "en": "The famous first recorded computer \"bug\" was actually what?"
+   },
+   "a": {
+    "ar": "فراشة ليل",
+    "en": "A moth"
+   },
+   "x": [
+    {
+     "ar": "صرصار",
+     "en": "A cockroach"
+    },
+    {
+     "ar": "نملة",
+     "en": "An ant"
+    },
+    {
+     "ar": "عنكبوت",
+     "en": "A spider"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Software bug",
+     "ev": [
+      "moth",
+      "relay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-015",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "أول ماوس كمبيوتر كان جسمه معمول من إيه؟",
+    "en": "What was the first computer mouse's body made of?"
+   },
+   "a": {
+    "ar": "خشب",
+    "en": "Wood"
+   },
+   "x": [
+    {
+     "ar": "حديد",
+     "en": "Iron"
+    },
+    {
+     "ar": "إزاز",
+     "en": "Glass"
+    },
+    {
+     "ar": "جلد",
+     "en": "Leather"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Douglas Engelbart",
+     "ev": [
+      "wooden",
+      "mouse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-016",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "شعار شركة Apple الأولاني كان فيه رسمة مين؟",
+    "en": "Who appeared on Apple's very first logo?"
+   },
+   "a": {
+    "ar": "إسحاق نيوتن",
+    "en": "Isaac Newton"
+   },
+   "x": [
+    {
+     "ar": "ألبرت أينشتاين",
+     "en": "Albert Einstein"
+    },
+    {
+     "ar": "ستيف جوبز",
+     "en": "Steve Jobs"
+    },
+    {
+     "ar": "توماس إديسون",
+     "en": "Thomas Edison"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Apple Inc.",
+     "ev": [
+      "Newton",
+      "logo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-017",
+   "cat": "w-games",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة Snake اتعرفت أكتر لما نزلت على موبايلات Nokia",
+    "en": "Snake became widely known after it came on Nokia phones"
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snake (video game genre)",
+     "ev": [
+      "Nokia",
+      "snake"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-018",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "أول Game Boy كان شاشته ملونة",
+    "en": "The first Game Boy had a colour screen"
+   },
+   "a": false,
+   "note": {
+    "ar": "شاشته كانت درجات لون واحد مايل للأخضر",
+    "en": "Its screen showed only shades of one greenish colour"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Game Boy",
+     "ev": [
+      "monochrome",
+      "green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-019",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "علامة @ اتعملت مخصوص عشان الإيميل",
+    "en": "The @ sign was invented specially for email"
+   },
+   "a": false,
+   "note": {
+    "ar": "العلامة كانت مستخدمة في الحسابات التجارية من قبل الإيميل بكتير",
+    "en": "The sign was used in commerce long before email"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "At sign",
+     "ev": [
+      "commercial",
+      "email"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-020",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "تصميم لوحة مفاتيح QWERTY اتعمل أصلاً للكمبيوتر",
+    "en": "The QWERTY layout was first designed for computers"
+   },
+   "a": false,
+   "note": {
+    "ar": "اتعمل للآلة الكاتبة في القرن التسعتاشر",
+    "en": "It was designed for typewriters in the 19th century"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "QWERTY",
+     "ev": [
+      "typewriter",
+      "Sholes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-021",
+   "cat": "w-games",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "شركة Samsung بدأت كمحل تجارة بيبيع سمك مجفف وأكل",
+    "en": "Samsung began as a trading company dealing in dried fish and food"
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Samsung",
+     "ev": [
+      "dried",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-022",
+   "cat": "w-games",
+   "d": 1,
+   "type": "tf",
+   "q": {
+    "ar": "لعبة Angry Birds شركتها من فنلندا",
+    "en": "The company behind Angry Birds is from Finland"
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Angry Birds",
+     "ev": [
+      "Finnish",
+      "Rovio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-023",
+   "cat": "w-games",
+   "d": 2,
+   "type": "tf",
+   "q": {
+    "ar": "كاميرا الموبايل اسمها selfie لأن مخترعها اسمه Selfie",
+    "en": "The word selfie comes from the name of its inventor"
+   },
+   "a": false,
+   "note": {
+    "ar": "الكلمة جاية من self وأول استخدام معروف ليها كان في منتدى أسترالي",
+    "en": "It comes from \"self\"; the first known use was on an Australian forum"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Selfie",
+     "ev": [
+      "Australian",
+      "forum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-024",
+   "cat": "w-games",
+   "d": 3,
+   "type": "tf",
+   "q": {
+    "ar": "أول دومين .com اتسجل في التاريخ كان اسمه symbolics.com",
+    "en": "The first .com domain ever registered was symbolics.com"
+   },
+   "a": true,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Symbolics",
+     "ev": [
+      "symbolics.com",
+      "first"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-025",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "الرسالة الواحدة SMS كانت بتشيل كام حرف إنجليزي؟",
+    "en": "How many English characters fit in one SMS?"
+   },
+   "a": 160,
+   "unit": {
+    "ar": "حرف",
+    "en": "characters"
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "SMS",
+     "ev": [
+      "160 characters",
+      "however",
+      "fit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-026",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "أول جهاز Game Boy نزل سنة كام؟",
+    "en": "In which year was the Game Boy first released?"
+   },
+   "a": 1989,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Game Boy",
+     "ev": [
+      "1989",
+      "boy",
+      "release"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-027",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي جهاز مش من إنتاج Nintendo؟",
+    "en": "Which console is not made by Nintendo?"
+   },
+   "a": {
+    "ar": "Dreamcast",
+    "en": "Dreamcast"
+   },
+   "x": [
+    {
+     "ar": "Wii",
+     "en": "Wii"
+    },
+    {
+     "ar": "GameCube",
+     "en": "GameCube"
+    },
+    {
+     "ar": "Switch",
+     "en": "Nintendo Switch"
+    }
+   ],
+   "why": {
+    "ar": "الـDreamcast بتاع Sega والباقي بتوع Nintendo.",
+    "en": "The Dreamcast is Sega's; the others are Nintendo's."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Dreamcast",
+     "ev": [
+      "Sega",
+      "Dreamcast",
+      "console"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wii",
+     "ev": [
+      "Nintendo",
+      "Wii"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "GameCube",
+     "ev": [
+      "Nintendo",
+      "Dreamcast",
+      "sega",
+      "consoles"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nintendo Switch",
+     "ev": [
+      "Nintendo",
+      "Nintendo Switch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-028",
+   "cat": "w-games",
+   "d": 1,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي شخصية مش من عالم Super Mario؟",
+    "en": "Which of these is not from the Super Mario world?"
+   },
+   "a": {
+    "ar": "Tails",
+    "en": "Tails"
+   },
+   "x": [
+    {
+     "ar": "Luigi",
+     "en": "Luigi"
+    },
+    {
+     "ar": "Yoshi",
+     "en": "Yoshi"
+    },
+    {
+     "ar": "Bowser",
+     "en": "Bowser"
+    }
+   ],
+   "why": {
+    "ar": "Tails صاحب Sonic والباقي من عالم ماريو.",
+    "en": "Tails is Sonic's friend; the others are Mario characters."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Tails (Sonic the Hedgehog)",
+     "ev": [
+      "Sonic",
+      "Tails",
+      "superstars",
+      "mario"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Luigi",
+     "ev": [
+      "Mario",
+      "Luigi"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Yoshi",
+     "ev": [
+      "Mario",
+      "Yoshi"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Bowser",
+     "ev": [
+      "Mario",
+      "Bowser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-029",
+   "cat": "w-games",
+   "d": 2,
+   "type": "odd",
+   "q": {
+    "ar": "أنهي موقع أو تطبيق مش تابع لشركة Meta؟",
+    "en": "Which of these is not owned by Meta?"
+   },
+   "a": {
+    "ar": "Snapchat",
+    "en": "Snapchat"
+   },
+   "x": [
+    {
+     "ar": "Instagram",
+     "en": "Instagram"
+    },
+    {
+     "ar": "WhatsApp",
+     "en": "WhatsApp"
+    },
+    {
+     "ar": "Threads",
+     "en": "Threads"
+    }
+   ],
+   "why": {
+    "ar": "Snapchat تابع لشركة Snap.",
+    "en": "Snapchat belongs to Snap Inc."
+   },
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Snapchat",
+     "ev": [
+      "Snap Inc.",
+      "Snapchat"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Meta Platforms",
+     "ev": [
+      "Instagram",
+      "acquisition"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "WhatsApp",
+     "ev": [
+      "Meta Platforms",
+      "WhatsApp"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Threads (social network)",
+     "ev": [
+      "Meta",
+      "Threads"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-030",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "في الألعاب لما تخسر خالص بيظهرلك Game ___",
+    "en": "When you lose completely the screen says \"Game ___\""
+   },
+   "a": {
+    "ar": "Over",
+    "en": "Over"
+   },
+   "x": [
+    {
+     "ar": "End",
+     "en": "End"
+    },
+    {
+     "ar": "Out",
+     "en": "Out"
+    },
+    {
+     "ar": "Lost",
+     "en": "Lost"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Game over",
+     "ev": [
+      "Game over",
+      "screen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-031",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "أول برنامج بيتعلمه المبرمجين بيطبع جملة Hello ___",
+    "en": "The first program beginners write prints \"Hello, ___\""
+   },
+   "a": {
+    "ar": "World",
+    "en": "World"
+   },
+   "x": [
+    {
+     "ar": "Friend",
+     "en": "Friend"
+    },
+    {
+     "ar": "There",
+     "en": "There"
+    },
+    {
+     "ar": "Computer",
+     "en": "Computer"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "\"Hello, World!\" program",
+     "ev": [
+      "Hello, World",
+      "program"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-032",
+   "cat": "w-games",
+   "d": 2,
+   "type": "fill",
+   "q": {
+    "ar": "الرسالة اللي بتظهر لما الموقع مش موجود: Error 404 Not ___",
+    "en": "The message for a missing page: Error 404 Not ___"
+   },
+   "a": {
+    "ar": "Found",
+    "en": "Found"
+   },
+   "x": [
+    {
+     "ar": "Here",
+     "en": "Here"
+    },
+    {
+     "ar": "Allowed",
+     "en": "Allowed"
+    },
+    {
+     "ar": "Ready",
+     "en": "Ready"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "HTTP 404",
+     "ev": [
+      "Not Found",
+      "error",
+      "404",
+      "message"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-033",
+   "cat": "w-games",
+   "d": 1,
+   "type": "fill",
+   "q": {
+    "ar": "شاشة Windows الزرقا المشهورة اسمها Blue Screen of ___",
+    "en": "Windows' famous blue error screen is the Blue Screen of ___"
+   },
+   "a": {
+    "ar": "Death",
+    "en": "Death"
+   },
+   "x": [
+    {
+     "ar": "Doom",
+     "en": "Doom"
+    },
+    {
+     "ar": "Sleep",
+     "en": "Sleep"
+    },
+    {
+     "ar": "Fear",
+     "en": "Fear"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Blue screen of death",
+     "ev": [
+      "death",
+      "Windows"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-034",
+   "cat": "w-games",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "رتب أجهزة الألعاب دي من الأقدم للأحدث",
+    "en": "Put these consoles in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "Atari 2600",
+     "en": "Atari 2600",
+     "v": "1977"
+    },
+    {
+     "ar": "Game Boy",
+     "en": "Game Boy",
+     "v": "1989"
+    },
+    {
+     "ar": "PlayStation 2",
+     "en": "PlayStation 2",
+     "v": "2000"
+    },
+    {
+     "ar": "Nintendo Switch",
+     "en": "Nintendo Switch",
+     "v": "2017"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Atari 2600",
+     "ev": [
+      "1977",
+      "atari2600logo",
+      "console"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Game Boy",
+     "ev": [
+      "1989",
+      "boy",
+      "console"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "PlayStation 2",
+     "ev": [
+      "2000",
+      "playstation",
+      "console"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Nintendo Switch",
+     "ev": [
+      "2017",
+      "nintendo",
+      "switch",
+      "console"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-035",
+   "cat": "w-games",
+   "d": 1,
+   "type": "order",
+   "q": {
+    "ar": "رتب المواقع والتطبيقات دي من الأقدم للأحدث",
+    "en": "Put these sites and apps in order of launch, oldest first"
+   },
+   "items": [
+    {
+     "ar": "Google",
+     "en": "Google",
+     "v": "1998"
+    },
+    {
+     "ar": "Facebook",
+     "en": "Facebook",
+     "v": "2004"
+    },
+    {
+     "ar": "WhatsApp",
+     "en": "WhatsApp",
+     "v": "2009"
+    },
+    {
+     "ar": "TikTok",
+     "en": "TikTok",
+     "v": "2016"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Google",
+     "ev": [
+      "1998",
+      "google"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Facebook",
+     "ev": [
+      "2004",
+      "facebook",
+      "launched"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "WhatsApp",
+     "ev": [
+      "2009",
+      "whatsapp",
+      "launched"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "TikTok",
+     "ev": [
+      "2016",
+      "tiktok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-036",
+   "cat": "w-games",
+   "d": 2,
+   "type": "order",
+   "q": {
+    "ar": "رتب إصدارات Windows دي من الأقدم للأحدث",
+    "en": "Put these Windows versions in order, oldest first"
+   },
+   "items": [
+    {
+     "ar": "Windows 95",
+     "en": "Windows 95",
+     "v": "1995"
+    },
+    {
+     "ar": "Windows XP",
+     "en": "Windows XP",
+     "v": "2001"
+    },
+    {
+     "ar": "Windows 7",
+     "en": "Windows 7",
+     "v": "2009"
+    },
+    {
+     "ar": "Windows 10",
+     "en": "Windows 10",
+     "v": "2015"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Windows 95",
+     "ev": [
+      "1995",
+      "windows",
+      "version"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Windows XP",
+     "ev": [
+      "2001",
+      "windows",
+      "version"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Windows 7",
+     "ev": [
+      "2009",
+      "windows",
+      "version"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Windows 10",
+     "ev": [
+      "2015",
+      "windows",
+      "version"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-037",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🍉🔪🥷",
+   "q": {
+    "ar": "أنهي لعبة دي؟",
+    "en": "Which game is this?"
+   },
+   "a": {
+    "ar": "Fruit Ninja",
+    "en": "Fruit Ninja"
+   },
+   "x": [
+    {
+     "ar": "Candy Crush Saga",
+     "en": "Candy Crush Saga"
+    },
+    {
+     "ar": "Subway Surfers",
+     "en": "Subway Surfers"
+    },
+    {
+     "ar": "Plants vs. Zombies",
+     "en": "Plants vs. Zombies"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Fruit Ninja",
+     "ev": [
+      "Fruit Ninja",
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-038",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🍬🍭💥",
+   "q": {
+    "ar": "أنهي لعبة دي؟",
+    "en": "Which game is this?"
+   },
+   "a": {
+    "ar": "Candy Crush Saga",
+    "en": "Candy Crush Saga"
+   },
+   "x": [
+    {
+     "ar": "Fruit Ninja",
+     "en": "Fruit Ninja"
+    },
+    {
+     "ar": "Grand Theft Auto: Vice City",
+     "en": "Grand Theft Auto: Vice City"
+    },
+    {
+     "ar": "Plants vs. Zombies",
+     "en": "Plants vs. Zombies"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Candy Crush Saga",
+     "ev": [
+      "Candy Crush Saga",
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-039",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🧟🌻🌱",
+   "q": {
+    "ar": "أنهي لعبة دي؟",
+    "en": "Which game is this?"
+   },
+   "a": {
+    "ar": "Plants vs. Zombies",
+    "en": "Plants vs. Zombies"
+   },
+   "x": [
+    {
+     "ar": "Candy Crush Saga",
+     "en": "Candy Crush Saga"
+    },
+    {
+     "ar": "Subway Surfers",
+     "en": "Subway Surfers"
+    },
+    {
+     "ar": "Fruit Ninja",
+     "en": "Fruit Ninja"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Plants vs. Zombies (video game)",
+     "ev": [
+      "Plants vs. Zombies",
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-040",
+   "cat": "w-games",
+   "d": 1,
+   "type": "emoji",
+   "emoji": "🏃🚇🛹",
+   "q": {
+    "ar": "أنهي لعبة دي؟",
+    "en": "Which game is this?"
+   },
+   "a": {
+    "ar": "Subway Surfers",
+    "en": "Subway Surfers"
+   },
+   "x": [
+    {
+     "ar": "Plants vs. Zombies",
+     "en": "Plants vs. Zombies"
+    },
+    {
+     "ar": "Fruit Ninja",
+     "en": "Fruit Ninja"
+    },
+    {
+     "ar": "Candy Crush Saga",
+     "en": "Candy Crush Saga"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Subway Surfers",
+     "ev": [
+      "Subway Surfers",
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-041",
+   "cat": "w-games",
+   "d": 2,
+   "type": "emoji",
+   "emoji": "🚗🔫🌴",
+   "q": {
+    "ar": "أنهي لعبة دي؟",
+    "en": "Which game is this?"
+   },
+   "a": {
+    "ar": "Grand Theft Auto: Vice City",
+    "en": "Grand Theft Auto: Vice City"
+   },
+   "x": [
+    {
+     "ar": "Candy Crush Saga",
+     "en": "Candy Crush Saga"
+    },
+    {
+     "ar": "Subway Surfers",
+     "en": "Subway Surfers"
+    },
+    {
+     "ar": "Plants vs. Zombies",
+     "en": "Plants vs. Zombies"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Grand Theft Auto: Vice City",
+     "ev": [
+      "Grand Theft Auto: Vice City",
+      "game"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-042",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "لغة البرمجة Python اتسمت على إيه؟",
+    "en": "What is the Python programming language named after?"
+   },
+   "a": {
+    "ar": "فرقة كوميدية إنجليزية",
+    "en": "A British comedy group"
+   },
+   "x": [
+    {
+     "ar": "تعبان المبرمج",
+     "en": "The programmer's pet snake"
+    },
+    {
+     "ar": "وحش في الأساطير الإغريقية",
+     "en": "A monster from Greek myth"
+    },
+    {
+     "ar": "لعبة التعبان",
+     "en": "The Snake game"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Python (programming language)",
+     "ev": [
+      "British comedy group",
+      "Monty Python",
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-043",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "نظام Android في الأول كان معمول لأنهي جهاز؟",
+    "en": "Which device was Android first designed for?"
+   },
+   "a": {
+    "ar": "الكاميرات الديجيتال",
+    "en": "Digital cameras"
+   },
+   "x": [
+    {
+     "ar": "التلفزيونات",
+     "en": "Televisions"
+    },
+    {
+     "ar": "الساعات",
+     "en": "Watches"
+    },
+    {
+     "ar": "العربيات",
+     "en": "Cars"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Android (operating system)",
+     "ev": [
+      "digital camera",
+      "Rubin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-044",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "موقع Amazon كان اسمه إيه في أول تسجيل للشركة؟",
+    "en": "What name was Amazon first registered under?"
+   },
+   "a": {
+    "ar": "Cadabra",
+    "en": "Cadabra"
+   },
+   "x": [
+    {
+     "ar": "Bookly",
+     "en": "Bookly"
+    },
+    {
+     "ar": "Nile",
+     "en": "Nile"
+    },
+    {
+     "ar": "Everything",
+     "en": "Everything"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Amazon (company)",
+     "ev": [
+      "Cadabra",
+      "amazon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-045",
+   "cat": "w-games",
+   "d": 3,
+   "type": "mc",
+   "q": {
+    "ar": "عصفورة Twitter الزرقا القديمة كان اسمها إيه؟",
+    "en": "What was the old blue Twitter bird called?"
+   },
+   "a": {
+    "ar": "Larry",
+    "en": "Larry"
+   },
+   "x": [
+    {
+     "ar": "Jack",
+     "en": "Jack"
+    },
+    {
+     "ar": "Tweety",
+     "en": "Tweety"
+    },
+    {
+     "ar": "Bluey",
+     "en": "Bluey"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Twitter",
+     "ev": [
+      "Larry",
+      "bird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-046",
+   "cat": "w-games",
+   "d": 2,
+   "type": "mc",
+   "q": {
+    "ar": "كلمة Firefox في الأصل اسم تاني لأنهي حيوان؟",
+    "en": "\"Firefox\" is originally another name for which animal?"
+   },
+   "a": {
+    "ar": "الباندا الحمرا",
+    "en": "The red panda"
+   },
+   "x": [
+    {
+     "ar": "التعلب الأحمر",
+     "en": "The red fox"
+    },
+    {
+     "ar": "النمس",
+     "en": "The mongoose"
+    },
+    {
+     "ar": "الراكون",
+     "en": "The raccoon"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Firefox",
+     "ev": [
+      "red panda",
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-047",
+   "cat": "w-games",
+   "d": 1,
+   "type": "mc",
+   "q": {
+    "ar": "لغة البرمجة Java واخدة اسمها من إيه؟",
+    "en": "What inspired the name of the Java programming language?"
+   },
+   "a": {
+    "ar": "القهوة",
+    "en": "Coffee"
+   },
+   "x": [
+    {
+     "ar": "اسم بنت المبرمج",
+     "en": "The programmer's daughter"
+    },
+    {
+     "ar": "اسم كلب المبرمج",
+     "en": "The programmer's dog"
+    },
+    {
+     "ar": "رقصة",
+     "en": "A dance"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Java (programming language)",
+     "ev": [
+      "coffee",
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-048",
+   "cat": "w-games",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "ظهرت في برامج Office في أواخر التسعينات",
+     "en": "I appeared in Office programs in the late 1990s"
+    },
+    {
+     "ar": "كنت بنط على الشاشة من غير ما حد يطلبني",
+     "en": "I popped up on screen without being asked"
+    },
+    {
+     "ar": "كنت بقول إن شكلك بتكتب جواب وعايز مساعدة",
+     "en": "I would say it looks like you are writing a letter and offer help"
+    },
+    {
+     "ar": "شكلي دبوس ورق بعينين",
+     "en": "I am a paperclip with eyes"
+    }
+   ],
+   "a": {
+    "ar": "Clippy",
+    "en": "Clippy"
+   },
+   "x": [
+    {
+     "ar": "Siri",
+     "en": "Siri"
+    },
+    {
+     "ar": "Cortana",
+     "en": "Cortana"
+    },
+    {
+     "ar": "Alexa",
+     "en": "Alexa"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Office Assistant",
+     "ev": [
+      "Clippy",
+      "paper"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-049",
+   "cat": "w-games",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "أول ظهور ليا في لعبة خاصة بيا كان سنة 1991",
+     "en": "My first game of my own came out in 1991"
+    },
+    {
+     "ar": "بلم خواتم دهب",
+     "en": "I collect gold rings"
+    },
+    {
+     "ar": "عدوي دكتور اسمه Eggman",
+     "en": "My enemy is a doctor called Eggman"
+    },
+    {
+     "ar": "قنفذ أزرق سريع جداً",
+     "en": "I am a very fast blue hedgehog"
+    }
+   ],
+   "a": {
+    "ar": "سونيك",
+    "en": "Sonic"
+   },
+   "x": [
+    {
+     "ar": "كراش",
+     "en": "Crash Bandicoot"
+    },
+    {
+     "ar": "كيربي",
+     "en": "Kirby"
+    },
+    {
+     "ar": "ميجا مان",
+     "en": "Mega Man"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Sonic the Hedgehog (character)",
+     "ev": [
+      "Sonic",
+      "1991",
+      "rings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-050",
+   "cat": "w-games",
+   "d": 1,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "اتطلقت في يناير 2001",
+     "en": "I was launched in January 2001"
+    },
+    {
+     "ar": "اسمي نصه الأول كلمة معناها سريع بلغة أهل هاواي",
+     "en": "The first half of my name is a Hawaiian word for quick"
+    },
+    {
+     "ar": "أي حد ممكن يعدل فيا",
+     "en": "Anyone can edit me"
+    },
+    {
+     "ar": "أنا موسوعة على الإنترنت",
+     "en": "I am an online encyclopedia"
+    }
+   ],
+   "a": {
+    "ar": "ويكيبيديا",
+    "en": "Wikipedia"
+   },
+   "x": [
+    {
+     "ar": "بريتانيكا",
+     "en": "Britannica"
+    },
+    {
+     "ar": "كورا",
+     "en": "Quora"
+    },
+    {
+     "ar": "جوجل",
+     "en": "Google"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "WikiWikiWeb",
+     "ev": [
+      "Hawaiian",
+      "quick"
+     ]
+    },
+    {
+     "wiki": "en",
+     "title": "Wikipedia",
+     "ev": [
+      "2001",
+      "Sanger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-051",
+   "cat": "w-games",
+   "d": 3,
+   "type": "num",
+   "q": {
+    "ar": "شركة Nintendo اتأسست سنة كام؟",
+    "en": "In which year was Nintendo founded?"
+   },
+   "a": 1889,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Nintendo",
+     "ev": [
+      "1889",
+      "nintendo",
+      "founded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-052",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "لعبة Pong الشهيرة بتاعة Atari نزلت سنة كام؟",
+    "en": "In which year did Atari's Pong come out?"
+   },
+   "a": 1972,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Pong",
+     "ev": [
+      "1972",
+      "atari",
+      "pong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-053",
+   "cat": "w-games",
+   "d": 2,
+   "type": "num",
+   "q": {
+    "ar": "لعبة Super Mario Bros. الأولى نزلت سنة كام؟",
+    "en": "In which year was the first Super Mario Bros. released?"
+   },
+   "a": 1985,
+   "src": [
+    {
+     "wiki": "en",
+     "title": "Super Mario Bros.",
+     "ev": [
+      "1985",
+      "super",
+      "mario",
+      "bros"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-games-5-055",
+   "cat": "w-games",
+   "d": 2,
+   "type": "who",
+   "clues": [
+    {
+     "ar": "ظهرت للعالم سنة 2001",
+     "en": "I arrived in 2001"
+    },
+    {
+     "ar": "إعلاني كان بيقول ألف أغنية في جيبك",
+     "en": "My slogan promised a thousand songs in your pocket"
+    },
+    {
+     "ar": "كان فيا عجلة بتلف بالإصبع",
+     "en": "I had a wheel you scrolled with your finger"
+    },
+    {
+     "ar": "أنا مشغل الموسيقى بتاع Apple",
+     "en": "I am Apple's music player"
+    }
+   ],
+   "a": {
+    "ar": "iPod",
+    "en": "iPod"
+   },
+   "x": [
+    {
+     "ar": "Walkman",
+     "en": "Walkman"
+    },
+    {
+     "ar": "Zune",
+     "en": "Zune"
+    },
+    {
+     "ar": "Discman",
+     "en": "Discman"
+    }
+   ],
+   "src": [
+    {
+     "wiki": "en",
+     "title": "IPod",
+     "ev": [
+      "iPod",
+      "1,000 songs",
+      "pocket"
+     ]
+    }
+   ]
+  }
+ ]
+}

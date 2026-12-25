@@ -156,7 +156,7 @@ export function present(
     emoji: q.emoji ?? null,
     img: o.img ?? null,
     spot: o.spot ?? null,
-    whole: q.kind === "flag",
+    whole: q.kind === "flag" || q.kind === "map" || q.kind === "logo",
     kind: q.type === "say" ? (q.kind ?? null) : null,
     big: q.big ?? null,
     unit: q.unit ?? null,

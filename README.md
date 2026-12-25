@@ -1,12 +1,12 @@
 # ملوك الفوازير
 
-A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 5,214 source-checked questions in 33 categories, and the game remembers what your crew has already been asked.
+A trivia night for up to 10 friends, each on their own phone. Arabic (Egyptian colloquial) and English, a library of 10,171 source-checked questions in 33 categories, and the game remembers what your crew has already been asked.
 
 ![A question on a phone](demo/4-question.jpg)
 
 ## What makes it different
 
-- **A library, not a quiz.** 5,214 questions and growing: Egyptian and Arab football, films, series, music, food, history, ancient Egypt, Ramadan, geography, proverbs and everyday culture, next to world football and sport, film, TV, cartoons and anime, music, games and tech, animals, science, space, the human body, food, brands, cars, books and art, myths, words and languages, history, geography, the flags of the world, general knowledge, and riddles worthy of the name فوازير. Every question is written in both languages.
+- **A library, not a quiz.** 10,171 questions and growing: Egyptian and Arab football, films, series, music, food, history, ancient Egypt, Ramadan, geography, proverbs and everyday culture, next to world football and sport, film, TV, cartoons and anime, music, games and tech, animals, science, space, the human body, food, brands, cars, books and art, myths, words and languages, history, geography, the flags of the world, general knowledge, and riddles worthy of the name فوازير. Every question is written in both languages.
 - **Questions in your language.** Each phone shows the questions in Arabic or English, whichever its player picks in the lobby, and one tap on the ع / EN button in the game switches it mid-question. One friend can read in Arabic while another reads the same question in English.
 - **No repeats.** The server remembers which questions your crew has seen, on disk, across game nights. A question only returns when everything that fits your choices has been asked, oldest first. The home page shows how many are still new.
 - **Your crew is yours.** Every phone starts with a crew of its own, known only by a random code: no list shows it, and strangers' games never use up your new questions. The code opens the same crew on another phone, so whoever hosts tonight carries on from last time.
@@ -159,16 +159,16 @@ npm run check:load               # a busy day against the free plan's daily limi
 npm run check:deploy             # after a deploy: the live site (FAWAZEER_BASE_URL for another address)
 ```
 
-`check:load` replays a busy day: 20 rooms of 6 phones (6 of them on the buzzer), each playing 2 games of 20 questions with the default twists, plus 60 one-phone games of 20 questions. Measured on 2026-12-25 with 5,214 questions and the bluff round, with ملوك السوق's and ملوك التريند's use of the same account added:
+`check:load` replays a busy day: 20 rooms of 6 phones (6 of them on the buzzer), each playing 2 games of 20 questions with the default twists, plus 60 one-phone games of 20 questions. Measured on 2026-12-25 with 10,171 questions and the bluff round, with ملوك السوق's and ملوك التريند's use of the same account added:
 
 | Per day (Free plan) | This game | All three games | Limit |
 |---|---|---|---|
-| Worker requests | 1,870 (1.9%) | 6,630 (6.6%) | 100,000 |
-| Durable Object requests | 2,104 (2.1%) | 9,063 (9.1%) | 100,000 |
-| Durable Object rows written | 8,771 (8.8%) | 16,051 (16.1%) | 100,000 |
+| Worker requests | 1,863 (1.9%) | 6,623 (6.6%) | 100,000 |
+| Durable Object requests | 2,101 (2.1%) | 9,060 (9.1%) | 100,000 |
+| Durable Object rows written | 8,797 (8.8%) | 16,077 (16.1%) | 100,000 |
 | Durable Object duration | about 3,000 GB-s (23%) | about 3,000 GB-s (23%) | 13,000 GB-s |
-| D1 rows written | 3,620 (3.6%) | 3,620 (3.6%) | 100,000 |
-| D1 rows read | 786 (0.02%) | 786 (0.02%) | 5,000,000 |
+| D1 rows written | 3,601 (3.6%) | 3,601 (3.6%) | 100,000 |
+| D1 rows read | 716 (0.01%) | 716 (0.01%) | 5,000,000 |
 
 Duration is the figure to watch. During a game something happens at least every 10 seconds, so a room never sleeps while it plays and is billed for the whole game, about 8 minutes, at 128 MB. It cannot be measured locally: it is worked out from the game's real timings. After the first busy night, read the real figure in the dashboard (Workers & Pages → `molok-el-fawazeer` → Metrics).
 
